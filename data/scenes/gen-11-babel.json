@@ -1,0 +1,445 @@
+{
+ "id": "gen-11-babel",
+ "version": 1,
+ "title": "The Tower of Babel",
+ "ref": "Genesis 11:1–9",
+ "deepLink": "#/scene/gen-11-babel",
+ "picker": "beats",
+ "end": {
+  "eyebrow": "Genesis 11:1–9",
+  "title": "Scattered Abroad",
+  "read": "Read Genesis 11"
+ },
+ "shots": [
+  {
+   "id": "b1",
+   "label": "One Language",
+   "sub": "Genesis 11:1–2",
+   "art": "art/babel/k1-shinar.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.3,
+     "fy": 0.5,
+     "z": 1.15
+    },
+    "to": {
+     "fx": 0.55,
+     "fy": 0.5,
+     "z": 1.05
+    }
+   },
+   "captions": [
+    "Gen.11.1",
+    "Gen.11.2"
+   ],
+   "capStart": 3,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "pad",
+     "chord": [
+      43,
+      50,
+      55,
+      59,
+      62
+     ]
+    },
+    {
+     "at": 3,
+     "cue": "pluck",
+     "notes": [
+      67,
+      71,
+      74,
+      79
+     ],
+     "step": 0.9,
+     "n": 14,
+     "vol": 0.04
+    },
+    {
+     "at": 8,
+     "cue": "swell"
+    },
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/birds.mp3",
+     "vol": 0.1
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "bloom",
+     "x": 0.88,
+     "y": 0.2,
+     "r": 0.3,
+     "color": "#ffe0a0",
+     "intensity": 0.4,
+     "pulse": 0.08
+    },
+    {
+     "kit": "mist",
+     "count": 8,
+     "color": "#f0e0c0",
+     "alpha": 0.06
+    },
+    {
+     "kit": "dust",
+     "count": 60,
+     "color": "#ffe2a0"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "label": "Brick and Slime",
+   "sub": "Genesis 11:3",
+   "art": "art/babel/k2-bricks.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.4,
+     "fy": 0.5,
+     "z": 1.05
+    },
+    "to": {
+     "fx": 0.55,
+     "fy": 0.55,
+     "z": 1.2
+    }
+   },
+   "captions": [
+    "Gen.11.3"
+   ],
+   "capStart": 3,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "pad",
+     "chord": [
+      45,
+      52,
+      57,
+      60,
+      64
+     ]
+    },
+    {
+     "at": 2,
+     "cue": "pluck",
+     "notes": [
+      69,
+      72,
+      76
+     ],
+     "step": 0.6,
+     "n": 20,
+     "vol": 0.035
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "bloom",
+     "x": 0.38,
+     "y": 0.25,
+     "r": 0.15,
+     "color": "#ff9a50",
+     "intensity": 0.35,
+     "pulse": 0.2
+    },
+    {
+     "kit": "dust",
+     "count": 90,
+     "color": "#e8c890"
+    },
+    {
+     "kit": "mist",
+     "count": 8,
+     "color": "#c0a080",
+     "alpha": 0.06
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "label": "A Tower unto Heaven",
+   "sub": "Genesis 11:4",
+   "art": "art/babel/k3-tower.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.65,
+     "fy": 0.7,
+     "z": 1.2
+    },
+    "to": {
+     "fx": 0.65,
+     "fy": 0.35,
+     "z": 1.3
+    }
+   },
+   "captions": [
+    "Gen.11.4"
+   ],
+   "capStart": 3,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "pad",
+     "chord": [
+      38,
+      45,
+      50,
+      53,
+      57
+     ]
+    },
+    {
+     "at": 6,
+     "cue": "swell"
+    },
+    {
+     "at": 12,
+     "cue": "boom"
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "mist",
+     "count": 8,
+     "color": "#a0a0a8",
+     "alpha": 0.08
+    },
+    {
+     "kit": "dust",
+     "count": 60,
+     "color": "#d8c0a0"
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "label": "The LORD Came Down",
+   "sub": "Genesis 11:5–6",
+   "art": "art/babel/k4-descend.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.3,
+     "fy": 0.5,
+     "z": 1.05
+    },
+    "to": {
+     "fx": 0.35,
+     "fy": 0.5,
+     "z": 1.2
+    }
+   },
+   "captions": [
+    "Gen.11.5",
+    "Gen.11.6"
+   ],
+   "capStart": 3,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "pad",
+     "chord": [
+      40,
+      47,
+      52,
+      56,
+      59
+     ]
+    },
+    {
+     "at": 3,
+     "cue": "bells"
+    },
+    {
+     "at": 10,
+     "cue": "swell"
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "rays",
+     "x": 0.33,
+     "y": 0.05,
+     "color": "#ffe6b0",
+     "intensity": 0.3,
+     "count": 16,
+     "grow": 3
+    },
+    {
+     "kit": "bloom",
+     "x": 0.33,
+     "y": 0.6,
+     "r": 0.2,
+     "color": "#ffe0a0",
+     "intensity": 0.45,
+     "pulse": 0.12
+    },
+    {
+     "kit": "dust",
+     "count": 50,
+     "color": "#fff0c0"
+    }
+   ]
+  },
+  {
+   "id": "b5",
+   "label": "Confound Their Language",
+   "sub": "Genesis 11:7",
+   "art": "art/babel/k5-confound.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.55,
+     "z": 1.1
+    },
+    "to": {
+     "fx": 0.45,
+     "fy": 0.6,
+     "z": 1.25
+    }
+   },
+   "captions": [
+    "Gen.11.7"
+   ],
+   "capStart": 3,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "pad",
+     "chord": [
+      36,
+      43,
+      46,
+      51,
+      55
+     ]
+    },
+    {
+     "at": 1,
+     "cue": "boom"
+    },
+    {
+     "at": 8,
+     "cue": "swell"
+    },
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/wind.mp3",
+     "vol": 0.22
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "mist",
+     "count": 12,
+     "color": "#9090a0",
+     "alpha": 0.1
+    },
+    {
+     "kit": "dust",
+     "count": 140,
+     "color": "#c8b8a0"
+    }
+   ]
+  },
+  {
+   "id": "b6",
+   "label": "Babel",
+   "sub": "Genesis 11:8–9",
+   "art": "art/babel/k6-scattered.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.55,
+     "fy": 0.5,
+     "z": 1.15
+    },
+    "to": {
+     "fx": 0.55,
+     "fy": 0.55,
+     "z": 1.02
+    }
+   },
+   "captions": [
+    "Gen.11.8",
+    "Gen.11.9"
+   ],
+   "capStart": 3,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "pad",
+     "chord": [
+      41,
+      48,
+      53,
+      57,
+      60
+     ]
+    },
+    {
+     "at": 4,
+     "cue": "pluck",
+     "notes": [
+      65,
+      69,
+      72,
+      77
+     ],
+     "step": 1,
+     "n": 12,
+     "vol": 0.035
+    },
+    {
+     "at": 16,
+     "cue": "bells"
+    },
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/wind.mp3",
+     "vol": 0.08
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "bloom",
+     "x": 0.62,
+     "y": 0.45,
+     "r": 0.25,
+     "color": "#ffb060",
+     "intensity": 0.4,
+     "pulse": 0.08
+    },
+    {
+     "kit": "dust",
+     "count": 50,
+     "color": "#ffd890"
+    }
+   ]
+  }
+ ]
+}

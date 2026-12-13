@@ -1,0 +1,654 @@
+{
+ "id": "gen-1-creation",
+ "version": 1,
+ "title": "In the Beginning",
+ "ref": "Genesis 1:1 – 2:3",
+ "deepLink": "#/scene/gen-1-creation",
+ "shots": [
+  {
+   "id": "beginning",
+   "label": "In the Beginning",
+   "sub": "Genesis 1:1–2",
+   "art": "art/d0-void.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.45,
+     "z": 1.3
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.06
+    }
+   },
+   "captions": [
+    "Gen.1.1",
+    "Gen.1.2"
+   ],
+   "audio": [
+    {
+     "at": 0,
+     "cue": "pad",
+     "chord": [
+      38,
+      45,
+      50,
+      52,
+      53
+     ]
+    },
+    {
+     "at": 6,
+     "cue": "swell"
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "mist",
+     "count": 12,
+     "color": "#8fa6d8",
+     "alpha": 0.1
+    },
+    {
+     "kit": "bloom",
+     "x": 0.52,
+     "y": 0.4,
+     "r": 0.35,
+     "color": "#b8cdfa",
+     "intensity": 0.32,
+     "pulse": 0.15
+    },
+    {
+     "kit": "spirit",
+     "count": 180,
+     "color": "#d6e4ff",
+     "y": 0.56
+    },
+    {
+     "kit": "water",
+     "horizon": 0.6,
+     "color": "#9fb6e8",
+     "intensity": 0.35
+    }
+   ]
+  },
+  {
+   "id": "day1",
+   "label": "The First Day",
+   "sub": "Genesis 1:3–5",
+   "art": "art/d1-light.jpg",
+   "transition": "light",
+   "capStart": 1.4,
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.55,
+     "z": 1
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.38,
+     "z": 1.22
+    }
+   },
+   "captions": [
+    "Gen.1.3",
+    "Gen.1.4",
+    "Gen.1.5"
+   ],
+   "audio": [
+    {
+     "at": 0,
+     "cue": "boom"
+    },
+    {
+     "at": 0,
+     "cue": "pad",
+     "chord": [
+      50,
+      57,
+      62,
+      66,
+      69,
+      74
+     ]
+    },
+    {
+     "at": 0.2,
+     "cue": "swell"
+    },
+    {
+     "at": 3,
+     "cue": "bells"
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "rays",
+     "x": 0.52,
+     "y": 0.33,
+     "color": "#ffe6b0",
+     "intensity": 0.22,
+     "count": 18,
+     "grow": 2.5
+    },
+    {
+     "kit": "bloom",
+     "x": 0.52,
+     "y": 0.33,
+     "r": 0.45,
+     "color": "#fff0c8",
+     "intensity": 0.55,
+     "pulse": 0.08,
+     "grow": 1.5
+    },
+    {
+     "kit": "dust",
+     "count": 140,
+     "color": "#ffd890"
+    },
+    {
+     "kit": "water",
+     "horizon": 0.82,
+     "color": "#ffe2a0",
+     "intensity": 0.6
+    },
+    {
+     "kit": "mist",
+     "count": 8,
+     "color": "#f5d9a0",
+     "alpha": 0.07
+    }
+   ]
+  },
+  {
+   "id": "day2",
+   "label": "The Second Day",
+   "sub": "Genesis 1:6–8",
+   "art": "art/d2-firmament.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.62,
+     "z": 1.18
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.4,
+     "z": 1
+    }
+   },
+   "captions": [
+    "Gen.1.6",
+    "Gen.1.8"
+   ],
+   "audio": [
+    {
+     "at": 0,
+     "cue": "pad",
+     "chord": [
+      43,
+      50,
+      59,
+      62,
+      66
+     ]
+    },
+    {
+     "at": 0.5,
+     "cue": "swell"
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "rays",
+     "x": 0.5,
+     "y": 0.45,
+     "color": "#fff4dc",
+     "intensity": 0.14,
+     "count": 14,
+     "grow": 4
+    },
+    {
+     "kit": "bloom",
+     "x": 0.5,
+     "y": 0.5,
+     "r": 0.4,
+     "color": "#fff2d8",
+     "intensity": 0.35,
+     "grow": 3
+    },
+    {
+     "kit": "mist",
+     "count": 10,
+     "color": "#e8eef8",
+     "alpha": 0.1
+    },
+    {
+     "kit": "water",
+     "horizon": 0.8,
+     "color": "#fff1d0",
+     "intensity": 0.55
+    },
+    {
+     "kit": "dust",
+     "count": 60,
+     "color": "#fff2dc"
+    }
+   ]
+  },
+  {
+   "id": "day3",
+   "label": "The Third Day",
+   "sub": "Genesis 1:9–13",
+   "art": "art/d3-land.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.3,
+     "fy": 0.62,
+     "z": 1.06
+    },
+    "to": {
+     "fx": 0.62,
+     "fy": 0.5,
+     "z": 1.28
+    }
+   },
+   "captions": [
+    "Gen.1.9",
+    "Gen.1.11"
+   ],
+   "audio": [
+    {
+     "at": 0,
+     "cue": "pad",
+     "chord": [
+      45,
+      52,
+      57,
+      59,
+      64
+     ]
+    },
+    {
+     "at": 4,
+     "cue": "bells"
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "rays",
+     "x": 0.57,
+     "y": 0.22,
+     "color": "#ffe6b0",
+     "intensity": 0.18,
+     "count": 14,
+     "grow": 3
+    },
+    {
+     "kit": "bloom",
+     "x": 0.57,
+     "y": 0.22,
+     "r": 0.3,
+     "color": "#fff0c8",
+     "intensity": 0.4
+    },
+    {
+     "kit": "mist",
+     "count": 10,
+     "color": "#f2e6c8",
+     "alpha": 0.08
+    },
+    {
+     "kit": "dust",
+     "count": 110,
+     "color": "#ffe2a0"
+    }
+   ]
+  },
+  {
+   "id": "day4",
+   "label": "The Fourth Day",
+   "sub": "Genesis 1:14–19",
+   "art": "art/d4-lights.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.18,
+     "fy": 0.62,
+     "z": 1.12
+    },
+    "to": {
+     "fx": 0.84,
+     "fy": 0.32,
+     "z": 1.12
+    }
+   },
+   "captions": [
+    "Gen.1.16",
+    "Gen.1.19"
+   ],
+   "audio": [
+    {
+     "at": 0,
+     "cue": "pad",
+     "chord": [
+      43,
+      50,
+      54,
+      59,
+      62
+     ]
+    },
+    {
+     "at": 2,
+     "cue": "bells"
+    },
+    {
+     "at": 9,
+     "cue": "bells"
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "stars",
+     "count": 260,
+     "u0": 0.3,
+     "u1": 1,
+     "v0": 0,
+     "v1": 0.5
+    },
+    {
+     "kit": "bloom",
+     "x": 0.19,
+     "y": 0.63,
+     "r": 0.3,
+     "color": "#ffc874",
+     "intensity": 0.5,
+     "pulse": 0.05
+    },
+    {
+     "kit": "bloom",
+     "x": 0.84,
+     "y": 0.25,
+     "r": 0.18,
+     "color": "#dfe8ff",
+     "intensity": 0.45,
+     "grow": 4
+    },
+    {
+     "kit": "water",
+     "horizon": 0.72,
+     "color": "#ffd890",
+     "intensity": 0.45
+    }
+   ]
+  },
+  {
+   "id": "day5",
+   "label": "The Fifth Day",
+   "sub": "Genesis 1:20–23",
+   "art": "art/d5-creatures.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.45,
+     "fy": 0.4,
+     "z": 1.02
+    },
+    "to": {
+     "fx": 0.72,
+     "fy": 0.66,
+     "z": 1.26
+    }
+   },
+   "captions": [
+    "Gen.1.20",
+    "Gen.1.23"
+   ],
+   "audio": [
+    {
+     "at": 0,
+     "cue": "pad",
+     "chord": [
+      40,
+      47,
+      55,
+      62,
+      66
+     ]
+    },
+    {
+     "at": 1,
+     "cue": "swell"
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "rays",
+     "x": 0.52,
+     "y": 0.18,
+     "color": "#ffeec8",
+     "intensity": 0.16,
+     "count": 14,
+     "grow": 3
+    },
+    {
+     "kit": "water",
+     "horizon": 0.56,
+     "color": "#fff0d0",
+     "intensity": 0.6,
+     "count": 300
+    },
+    {
+     "kit": "birds",
+     "count": 26,
+     "v0": 0.12,
+     "v1": 0.4
+    },
+    {
+     "kit": "dust",
+     "count": 50,
+     "color": "#fff2dc"
+    }
+   ]
+  },
+  {
+   "id": "day6",
+   "label": "The Sixth Day",
+   "sub": "Genesis 1:24–31",
+   "art": "art/d6-eden.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.45,
+     "fy": 0.55,
+     "z": 1
+    },
+    "to": {
+     "fx": 0.52,
+     "fy": 0.78,
+     "z": 1.38
+    }
+   },
+   "captions": [
+    "Gen.1.24",
+    "Gen.1.27",
+    "Gen.1.31"
+   ],
+   "audio": [
+    {
+     "at": 0,
+     "cue": "pad",
+     "chord": [
+      45,
+      50,
+      57,
+      62,
+      66,
+      69
+     ]
+    },
+    {
+     "at": 6,
+     "cue": "swell"
+    },
+    {
+     "at": 8,
+     "cue": "bells"
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "rays",
+     "x": 0.55,
+     "y": 0.08,
+     "color": "#ffe6b0",
+     "intensity": 0.16,
+     "count": 14,
+     "grow": 3
+    },
+    {
+     "kit": "bloom",
+     "x": 0.51,
+     "y": 0.8,
+     "r": 0.16,
+     "color": "#fff0c8",
+     "intensity": 0.5,
+     "grow": 9
+    },
+    {
+     "kit": "character",
+     "person": "adam",
+     "stage": "eden",
+     "x": 0.495,
+     "y": 0.87,
+     "h": 0.15,
+     "atCap": 1,
+     "phase": 0
+    },
+    {
+     "kit": "character",
+     "person": "eve",
+     "stage": "eden",
+     "x": 0.528,
+     "y": 0.872,
+     "h": 0.15,
+     "atCap": 1,
+     "phase": 1.7
+    },
+    {
+     "kit": "mist",
+     "count": 8,
+     "color": "#fff0d0",
+     "alpha": 0.08
+    },
+    {
+     "kit": "dust",
+     "count": 120,
+     "color": "#ffe2a0"
+    }
+   ]
+  },
+  {
+   "id": "day7",
+   "label": "The Seventh Day",
+   "sub": "Genesis 2:1–3",
+   "art": "art/d7-rest.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.35,
+     "z": 1.25
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.55,
+     "z": 1.02
+    }
+   },
+   "captions": [
+    "Gen.2.1",
+    "Gen.2.3"
+   ],
+   "audio": [
+    {
+     "at": 0,
+     "cue": "pad",
+     "chord": [
+      43,
+      50,
+      57,
+      59,
+      62,
+      74
+     ]
+    },
+    {
+     "at": 3,
+     "cue": "bells"
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "rays",
+     "x": 0.55,
+     "y": 0.15,
+     "color": "#ffe6b0",
+     "intensity": 0.2,
+     "count": 16,
+     "grow": 4
+    },
+    {
+     "kit": "bloom",
+     "x": 0.55,
+     "y": 0.2,
+     "r": 0.4,
+     "color": "#fff0c8",
+     "intensity": 0.45,
+     "pulse": 0.06
+    },
+    {
+     "kit": "water",
+     "horizon": 0.74,
+     "color": "#ffe2a0",
+     "intensity": 0.5
+    },
+    {
+     "kit": "mist",
+     "count": 8,
+     "color": "#f5e2b8",
+     "alpha": 0.07
+    },
+    {
+     "kit": "dust",
+     "count": 70,
+     "color": "#ffe2a0"
+    }
+   ],
+   "dur": 22
+  }
+ ]
+}

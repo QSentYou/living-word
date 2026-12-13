@@ -1,0 +1,735 @@
+{
+ "id": "gen-2-eden",
+ "version": 1,
+ "title": "Eden and the Fall",
+ "ref": "Genesis 2:4 – 3:24",
+ "deepLink": "#/scene/gen-2-eden",
+ "picker": "beats",
+ "end": {
+  "eyebrow": "Genesis 2:4 – 3:24",
+  "title": "East of Eden",
+  "read": "Read Genesis 3"
+ },
+ "shots": [
+  {
+   "id": "b1",
+   "label": "The Dust of the Ground",
+   "sub": "Genesis 2:4–7",
+   "art": "art/eden/e1-dust.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.45,
+     "fy": 0.6,
+     "z": 1.25
+    },
+    "to": {
+     "fx": 0.52,
+     "fy": 0.72,
+     "z": 1.02
+    }
+   },
+   "captions": [
+    "Gen.2.6",
+    "Gen.2.7"
+   ],
+   "capStart": 3.5,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "pad",
+     "chord": [
+      38,
+      45,
+      50,
+      53,
+      57
+     ]
+    },
+    {
+     "at": 0.3,
+     "cue": "swell"
+    },
+    {
+     "at": 9,
+     "cue": "bells"
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "mist",
+     "count": 10,
+     "color": "#e8d2a8",
+     "alpha": 0.12
+    },
+    {
+     "kit": "rays",
+     "x": 0.62,
+     "y": 0.05,
+     "color": "#ffe6b0",
+     "intensity": 0.14,
+     "count": 12,
+     "grow": 3
+    },
+    {
+     "kit": "bloom",
+     "x": 0.5,
+     "y": 0.8,
+     "r": 0.22,
+     "color": "#fff0c8",
+     "intensity": 0.45,
+     "grow": 10,
+     "pulse": 0.1
+    },
+    {
+     "kit": "dust",
+     "count": 80,
+     "color": "#ffe2a0"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "label": "The Garden in Eden",
+   "sub": "Genesis 2:8–14",
+   "art": "art/eden/e2-garden.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.3,
+     "fy": 0.5,
+     "z": 1.15
+    },
+    "to": {
+     "fx": 0.72,
+     "fy": 0.55,
+     "z": 1.05
+    }
+   },
+   "captions": [
+    "Gen.2.8",
+    "Gen.2.10"
+   ],
+   "capStart": 3,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "pad",
+     "chord": [
+      45,
+      52,
+      57,
+      61,
+      64,
+      69
+     ]
+    },
+    {
+     "at": 2.5,
+     "cue": "pluck",
+     "notes": [
+      69,
+      73,
+      76,
+      81,
+      76,
+      73
+     ],
+     "step": 0.6,
+     "n": 20,
+     "vol": 0.045
+    },
+    {
+     "at": 0,
+     "cue": "swell"
+    },
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/birds.mp3",
+     "vol": 0.22
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "rays",
+     "x": 0.72,
+     "y": 0.05,
+     "color": "#ffe6b0",
+     "intensity": 0.16,
+     "count": 14,
+     "grow": 3
+    },
+    {
+     "kit": "water",
+     "horizon": 0.35,
+     "color": "#fff0c8",
+     "intensity": 0.35,
+     "count": 160
+    },
+    {
+     "kit": "mist",
+     "count": 8,
+     "color": "#f5e6c0",
+     "alpha": 0.08
+    },
+    {
+     "kit": "birds",
+     "count": 9,
+     "v0": 0.12,
+     "v1": 0.3
+    },
+    {
+     "kit": "dust",
+     "count": 60,
+     "color": "#ffe2a0"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "label": "The Two Trees and the Command",
+   "sub": "Genesis 2:9, 15–17",
+   "art": "art/eden/e3-p.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.24,
+     "fy": 0.6,
+     "z": 1.1
+    },
+    "to": {
+     "fx": 0.74,
+     "fy": 0.55,
+     "z": 1.2
+    }
+   },
+   "captions": [
+    "Gen.2.9",
+    "Gen.2.15",
+    "Gen.2.17"
+   ],
+   "capStart": 3,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "pad",
+     "chord": [
+      43,
+      50,
+      55,
+      59,
+      62
+     ]
+    },
+    {
+     "at": 2,
+     "cue": "bells"
+    },
+    {
+     "at": 8,
+     "cue": "pluck",
+     "notes": [
+      62,
+      66,
+      69,
+      74
+     ],
+     "step": 0.8,
+     "n": 8,
+     "vol": 0.04
+    },
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/birds.mp3",
+     "vol": 0.18
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "rays",
+     "x": 0.4,
+     "y": 0,
+     "color": "#fff0c8",
+     "intensity": 0.2,
+     "count": 14,
+     "grow": 3
+    },
+    {
+     "kit": "bloom",
+     "x": 0.25,
+     "y": 0.35,
+     "r": 0.2,
+     "color": "#ffe08a",
+     "intensity": 0.5,
+     "pulse": 0.12
+    },
+    {
+     "kit": "mist",
+     "count": 6,
+     "color": "#e8f0d0",
+     "alpha": 0.06
+    },
+    {
+     "kit": "dust",
+     "count": 90,
+     "color": "#ffe9a8"
+    }
+   ],
+   "artFallback": "art/eden/e3-trees.jpg"
+  },
+  {
+   "id": "b4",
+   "label": "The Woman",
+   "sub": "Genesis 2:21–24",
+   "art": "art/eden/e4-p.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.6,
+     "z": 1.1
+    },
+    "to": {
+     "fx": 0.66,
+     "fy": 0.7,
+     "z": 1.2
+    }
+   },
+   "captions": [
+    "Gen.2.21",
+    "Gen.2.22",
+    "Gen.2.23"
+   ],
+   "capStart": 3,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "pad",
+     "chord": [
+      40,
+      47,
+      52,
+      55,
+      59
+     ]
+    },
+    {
+     "at": 2,
+     "cue": "pluck",
+     "notes": [
+      64,
+      67,
+      71,
+      76
+     ],
+     "step": 0.9,
+     "n": 14,
+     "vol": 0.04
+    },
+    {
+     "at": 3,
+     "cue": "swell"
+    },
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/water.mp3",
+     "vol": 0.08
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "stars",
+     "count": 200,
+     "u0": 0,
+     "u1": 1,
+     "v0": 0,
+     "v1": 0.4,
+     "color": "#fff6e0"
+    },
+    {
+     "kit": "bloom",
+     "x": 0.64,
+     "y": 0.56,
+     "r": 0.22,
+     "color": "#ffe6a8",
+     "intensity": 0.5,
+     "grow": 6,
+     "pulse": 0.08
+    },
+    {
+     "kit": "mist",
+     "count": 6,
+     "color": "#b8c8f0",
+     "alpha": 0.08
+    },
+    {
+     "kit": "dust",
+     "count": 90,
+     "color": "#ffe2a0"
+    }
+   ],
+   "artFallback": "art/eden/e4-night.jpg"
+  },
+  {
+   "id": "b5",
+   "label": "The Serpent",
+   "sub": "Genesis 3:1–7",
+   "art": "art/eden/e5-p.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.45,
+     "fy": 0.5,
+     "z": 1
+    },
+    "to": {
+     "fx": 0.6,
+     "fy": 0.5,
+     "z": 1.25
+    }
+   },
+   "captions": [
+    "Gen.3.1",
+    "Gen.3.5",
+    "Gen.3.6"
+   ],
+   "capStart": 3,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "pad",
+     "chord": [
+      38,
+      44,
+      50,
+      53
+     ]
+    },
+    {
+     "at": 4,
+     "cue": "swell"
+    },
+    {
+     "at": 6,
+     "cue": "pluck",
+     "notes": [
+      50,
+      56,
+      62
+     ],
+     "step": 1.4,
+     "n": 6,
+     "vol": 0.035
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "rays",
+     "x": 0.2,
+     "y": 0.1,
+     "color": "#dff0c8",
+     "intensity": 0.12,
+     "count": 10,
+     "grow": 3
+    },
+    {
+     "kit": "bloom",
+     "x": 0.59,
+     "y": 0.74,
+     "r": 0.12,
+     "color": "#ffd870",
+     "intensity": 0.35,
+     "pulse": 0.15
+    },
+    {
+     "kit": "mist",
+     "count": 6,
+     "color": "#d8e8c8",
+     "alpha": 0.06
+    },
+    {
+     "kit": "dust",
+     "count": 60,
+     "color": "#d8f0a0"
+    }
+   ],
+   "artFallback": "art/eden/e5-serpent.jpg"
+  },
+  {
+   "id": "b6",
+   "label": "The Voice in the Garden",
+   "sub": "Genesis 3:8–13",
+   "art": "art/eden/e6-p.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.55,
+     "fy": 0.5,
+     "z": 1
+    },
+    "to": {
+     "fx": 0.36,
+     "fy": 0.55,
+     "z": 1.2
+    }
+   },
+   "captions": [
+    "Gen.3.8",
+    "Gen.3.9",
+    "Gen.3.11"
+   ],
+   "capStart": 3,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "pad",
+     "chord": [
+      41,
+      48,
+      53,
+      57,
+      60
+     ]
+    },
+    {
+     "at": 0.5,
+     "cue": "swell"
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "rays",
+     "x": 0.75,
+     "y": 0.12,
+     "color": "#ffd890",
+     "intensity": 0.24,
+     "count": 16,
+     "grow": 3
+    },
+    {
+     "kit": "bloom",
+     "x": 0.72,
+     "y": 0.45,
+     "r": 0.3,
+     "color": "#ffe2a0",
+     "intensity": 0.4,
+     "grow": 6,
+     "pulse": 0.1
+    },
+    {
+     "kit": "mist",
+     "count": 6,
+     "color": "#f5d9a0",
+     "alpha": 0.07
+    },
+    {
+     "kit": "dust",
+     "count": 70,
+     "color": "#ffd890"
+    }
+   ],
+   "artFallback": "art/eden/e6-evening.jpg"
+  },
+  {
+   "id": "b7",
+   "label": "Thorns and Coats of Skins",
+   "sub": "Genesis 3:14–21",
+   "art": "art/eden/e7-p.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.55,
+     "fy": 0.5,
+     "z": 1
+    },
+    "to": {
+     "fx": 0.45,
+     "fy": 0.6,
+     "z": 1.2
+    }
+   },
+   "captions": [
+    "Gen.3.15",
+    "Gen.3.19",
+    "Gen.3.21"
+   ],
+   "capStart": 3,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "pad",
+     "chord": [
+      38,
+      45,
+      50,
+      53,
+      57
+     ]
+    },
+    {
+     "at": 0,
+     "cue": "boom"
+    },
+    {
+     "at": 3,
+     "cue": "swell"
+    },
+    {
+     "at": 16,
+     "cue": "bells"
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "rays",
+     "x": 0.22,
+     "y": 0.38,
+     "color": "#ffb070",
+     "intensity": 0.18,
+     "count": 12,
+     "grow": 3
+    },
+    {
+     "kit": "bloom",
+     "x": 0.22,
+     "y": 0.38,
+     "r": 0.4,
+     "color": "#ffb070",
+     "intensity": 0.3,
+     "pulse": 0.05
+    },
+    {
+     "kit": "dust",
+     "count": 70,
+     "color": "#ffb070"
+    }
+   ],
+   "artFallback": "art/eden/e7-thorns.jpg"
+  },
+  {
+   "id": "b8",
+   "label": "East of Eden",
+   "sub": "Genesis 3:22–24",
+   "art": "art/eden/e8-p.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.62,
+     "fy": 0.5,
+     "z": 1.1
+    },
+    "to": {
+     "fx": 0.35,
+     "fy": 0.6,
+     "z": 1
+    }
+   },
+   "captions": [
+    "Gen.3.23",
+    "Gen.3.24"
+   ],
+   "capStart": 3,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "pad",
+     "chord": [
+      38,
+      45,
+      52,
+      57,
+      62
+     ]
+    },
+    {
+     "at": 0,
+     "cue": "boom"
+    },
+    {
+     "at": 6,
+     "cue": "bells"
+    },
+    {
+     "at": 12,
+     "cue": "pluck",
+     "notes": [
+      62,
+      66,
+      69,
+      74,
+      78
+     ],
+     "step": 1,
+     "n": 8,
+     "vol": 0.04
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "flame",
+     "x": 0.28,
+     "y": 0.42,
+     "len": 0.2,
+     "color": "#ffae50",
+     "speed": 1.6,
+     "count": 60,
+     "spread": 0.08,
+     "rise": 0.25,
+     "grow": 2
+    },
+    {
+     "kit": "bloom",
+     "x": 0.28,
+     "y": 0.42,
+     "r": 0.25,
+     "color": "#ff9a3c",
+     "intensity": 0.45,
+     "pulse": 0.15
+    },
+    {
+     "kit": "bloom",
+     "x": 0.52,
+     "y": 0.5,
+     "r": 0.25,
+     "color": "#ffe8a0",
+     "intensity": 0.35,
+     "pulse": 0.08
+    },
+    {
+     "kit": "rays",
+     "x": 0.52,
+     "y": 0.45,
+     "color": "#ffe6b0",
+     "intensity": 0.14,
+     "count": 12,
+     "grow": 3
+    },
+    {
+     "kit": "dust",
+     "count": 60,
+     "color": "#ffd890"
+    }
+   ],
+   "artFallback": "art/eden/e8-gate.jpg"
+  }
+ ]
+}
