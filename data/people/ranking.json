@@ -263,7 +263,7 @@
    "name": "Sarah",
    "label": "",
    "mentions": 39,
-   "portraits": false
+   "portraits": true
   },
   {
    "rank": 34,
@@ -271,7 +271,7 @@
    "name": "Ruth",
    "label": "",
    "mentions": 13,
-   "portraits": false
+   "portraits": true
   },
   {
    "rank": 35,
@@ -279,7 +279,7 @@
    "name": "Samson",
    "label": "",
    "mentions": 39,
-   "portraits": false
+   "portraits": true
   },
   {
    "rank": 36,
@@ -287,7 +287,7 @@
    "name": "Gideon",
    "label": "",
    "mentions": 39,
-   "portraits": false
+   "portraits": true
   },
   {
    "rank": 37,
@@ -295,7 +295,7 @@
    "name": "Ezekiel",
    "label": "",
    "mentions": 2,
-   "portraits": false
+   "portraits": true
   },
   {
    "rank": 38,
@@ -303,7 +303,7 @@
    "name": "Eve",
    "label": "",
    "mentions": 43,
-   "portraits": false
+   "portraits": true
   },
   {
    "rank": 39,
@@ -311,7 +311,7 @@
    "name": "Caleb",
    "label": "",
    "mentions": 37,
-   "portraits": false
+   "portraits": true
   },
   {
    "rank": 40,
@@ -319,7 +319,7 @@
    "name": "Elisha",
    "label": "",
    "mentions": 58,
-   "portraits": false
+   "portraits": true
   },
   {
    "rank": 41,
@@ -327,7 +327,7 @@
    "name": "Jonah",
    "label": "",
    "mentions": 19,
-   "portraits": false
+   "portraits": true
   },
   {
    "rank": 42,
@@ -335,7 +335,7 @@
    "name": "Nebuchadnezzar",
    "label": "",
    "mentions": 60,
-   "portraits": false
+   "portraits": true
   },
   {
    "rank": 43,
@@ -343,7 +343,7 @@
    "name": "Pharaoh of the Exodus",
    "label": "",
    "mentions": 90,
-   "portraits": false
+   "portraits": true
   },
   {
    "rank": 44,
@@ -351,7 +351,7 @@
    "name": "Mordecai",
    "label": "",
    "mentions": 60,
-   "portraits": false
+   "portraits": true
   },
   {
    "rank": 45,
@@ -359,7 +359,7 @@
    "name": "Deborah",
    "label": "",
    "mentions": 10,
-   "portraits": false
+   "portraits": true
   },
   {
    "rank": 46,
@@ -367,7 +367,7 @@
    "name": "Stephen",
    "label": "",
    "mentions": 7,
-   "portraits": false
+   "portraits": true
   },
   {
    "rank": 47,
@@ -375,7 +375,7 @@
    "name": "Barnabas",
    "label": "",
    "mentions": 29,
-   "portraits": false
+   "portraits": true
   },
   {
    "rank": 48,
@@ -383,7 +383,7 @@
    "name": "Timothy",
    "label": "",
    "mentions": 9,
-   "portraits": false
+   "portraits": true
   },
   {
    "rank": 49,
@@ -391,7 +391,7 @@
    "name": "Mary Magdalene",
    "label": "",
    "mentions": 54,
-   "portraits": false
+   "portraits": true
   },
   {
    "rank": 50,
