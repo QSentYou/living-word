@@ -1,0 +1,856 @@
+{
+ "id": "gen-6-noah",
+ "version": 1,
+ "title": "Noah and the Flood",
+ "ref": "Genesis 6 – 9",
+ "deepLink": "#/scene/gen-6-noah",
+ "picker": "beats",
+ "end": {
+  "eyebrow": "Genesis 6 – 9",
+  "title": "The Bow in the Cloud",
+  "read": "Read Genesis 9"
+ },
+ "shots": [
+  {
+   "id": "b1",
+   "label": "The Earth Corrupt",
+   "sub": "Genesis 6:5–9",
+   "art": "art/noah/n1-corrupt-p.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.66,
+     "fy": 0.5,
+     "z": 1.04
+    },
+    "to": {
+     "fx": 0.66,
+     "fy": 0.55,
+     "z": 1.12
+    }
+   },
+   "captions": [
+    "Gen.6.5",
+    "Gen.6.8",
+    "Gen.6.9"
+   ],
+   "capStart": 3,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "pad",
+     "chord": [
+      36,
+      43,
+      48,
+      51,
+      55
+     ]
+    },
+    {
+     "at": 0,
+     "cue": "boom"
+    },
+    {
+     "at": 14,
+     "cue": "bells"
+    },
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/wind.mp3",
+     "vol": 0.14
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "bloom",
+     "x": 0.76,
+     "y": 0.6,
+     "r": 0.08,
+     "color": "#ffc070",
+     "intensity": 0.6,
+     "pulse": 0.2
+    },
+    {
+     "kit": "mist",
+     "count": 8,
+     "color": "#704040",
+     "alpha": 0.08
+    },
+    {
+     "kit": "dust",
+     "count": 40,
+     "color": "#c09070"
+    }
+   ],
+   "artFallback": "art/noah/n1-corrupt.jpg",
+   "subject": [
+    38,
+    22,
+    58,
+    74
+   ]
+  },
+  {
+   "id": "b2",
+   "label": "Make Thee an Ark",
+   "sub": "Genesis 6:14–16",
+   "art": "art/noah/n2-build-p.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.04
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.55,
+     "z": 1.12
+    }
+   },
+   "captions": [
+    "Gen.6.14",
+    "Gen.6.15",
+    "Gen.6.16"
+   ],
+   "capStart": 3,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "pad",
+     "chord": [
+      41,
+      48,
+      53,
+      57,
+      60
+     ]
+    },
+    {
+     "at": 3,
+     "cue": "pluck",
+     "notes": [
+      65,
+      69,
+      72,
+      77
+     ],
+     "step": 0.7,
+     "n": 18,
+     "vol": 0.04
+    },
+    {
+     "at": 12,
+     "cue": "swell"
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "bloom",
+     "x": 0.2,
+     "y": 0.2,
+     "r": 0.3,
+     "color": "#ffd890",
+     "intensity": 0.35,
+     "pulse": 0.08
+    },
+    {
+     "kit": "dust",
+     "count": 80,
+     "color": "#ffe2a0"
+    }
+   ],
+   "artFallback": "art/noah/n2-build.jpg",
+   "subject": [
+    28,
+    28,
+    42,
+    68
+   ]
+  },
+  {
+   "id": "b3",
+   "label": "Two and Two",
+   "sub": "Genesis 7:1–9",
+   "art": "art/noah/n3-enter.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.38,
+     "fy": 0.5,
+     "z": 1.05
+    },
+    "to": {
+     "fx": 0.32,
+     "fy": 0.55,
+     "z": 1.15
+    }
+   },
+   "captions": [
+    "Gen.7.1",
+    "Gen.7.2",
+    "Gen.7.9"
+   ],
+   "capStart": 3,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "pad",
+     "chord": [
+      43,
+      50,
+      55,
+      59,
+      62
+     ]
+    },
+    {
+     "at": 2,
+     "cue": "pluck",
+     "notes": [
+      67,
+      71,
+      74,
+      79
+     ],
+     "step": 0.6,
+     "n": 24,
+     "vol": 0.04
+    },
+    {
+     "at": 10,
+     "cue": "swell"
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "birds",
+     "count": 18,
+     "v0": 0.1,
+     "v1": 0.35
+    },
+    {
+     "kit": "mist",
+     "count": 8,
+     "color": "#c0b8a8",
+     "alpha": 0.06
+    }
+   ],
+   "subject": [
+    2,
+    22,
+    96,
+    74
+   ]
+  },
+  {
+   "id": "b4",
+   "label": "The LORD Shut Him In",
+   "sub": "Genesis 7:13–16",
+   "art": "art/noah/n4-door.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.55,
+     "fy": 0.5,
+     "z": 1.05
+    },
+    "to": {
+     "fx": 0.57,
+     "fy": 0.55,
+     "z": 1.25
+    }
+   },
+   "captions": [
+    "Gen.7.13",
+    "Gen.7.16"
+   ],
+   "capStart": 3,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "pad",
+     "chord": [
+      38,
+      45,
+      50,
+      53,
+      57
+     ]
+    },
+    {
+     "at": 8,
+     "cue": "boom"
+    },
+    {
+     "at": 9,
+     "cue": "bells"
+    },
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/rain.mp3",
+     "vol": 0.18
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "rays",
+     "x": 0.56,
+     "y": 0.05,
+     "color": "#ffe6b0",
+     "intensity": 0.3,
+     "count": 14,
+     "grow": 3
+    },
+    {
+     "kit": "bloom",
+     "x": 0.57,
+     "y": 0.55,
+     "r": 0.18,
+     "color": "#ffe0a0",
+     "intensity": 0.45,
+     "pulse": 0.12
+    },
+    {
+     "kit": "mist",
+     "count": 8,
+     "color": "#8090a0",
+     "alpha": 0.08
+    }
+   ],
+   "subject": [
+    30,
+    25,
+    66,
+    72
+   ]
+  },
+  {
+   "id": "b5",
+   "label": "The Fountains of the Deep",
+   "sub": "Genesis 7:11–12",
+   "art": "art/noah/n5-deep.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.4,
+     "fy": 0.5,
+     "z": 1.05
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.2
+    }
+   },
+   "captions": [
+    "Gen.7.11",
+    "Gen.7.12"
+   ],
+   "capStart": 3,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "pad",
+     "chord": [
+      33,
+      40,
+      45,
+      48,
+      52
+     ]
+    },
+    {
+     "at": 0,
+     "cue": "boom"
+    },
+    {
+     "at": 7,
+     "cue": "boom"
+    },
+    {
+     "at": 14,
+     "cue": "swell"
+    },
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/rain.mp3",
+     "vol": 0.3
+    },
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/wind.mp3",
+     "vol": 0.12
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "mist",
+     "count": 12,
+     "color": "#8090a8",
+     "alpha": 0.12
+    },
+    {
+     "kit": "dust",
+     "count": 160,
+     "color": "#c8d4e8"
+    }
+   ],
+   "subject": [
+    22,
+    35,
+    58,
+    40
+   ]
+  },
+  {
+   "id": "b6",
+   "label": "The Waters Prevailed",
+   "sub": "Genesis 7:18–20",
+   "art": "art/noah/n6-waters.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.45,
+     "fy": 0.5,
+     "z": 1.05
+    },
+    "to": {
+     "fx": 0.55,
+     "fy": 0.5,
+     "z": 1.2
+    }
+   },
+   "captions": [
+    "Gen.7.18",
+    "Gen.7.19",
+    "Gen.7.20"
+   ],
+   "capStart": 3,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "pad",
+     "chord": [
+      36,
+      43,
+      48,
+      52,
+      55
+     ]
+    },
+    {
+     "at": 10,
+     "cue": "swell"
+    },
+    {
+     "at": 20,
+     "cue": "bells"
+    },
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/water.mp3",
+     "vol": 0.2
+    },
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/rain.mp3",
+     "vol": 0.08
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "water",
+     "horizon": 0.52,
+     "color": "#b0b8c8",
+     "intensity": 0.3
+    },
+    {
+     "kit": "bloom",
+     "x": 0.6,
+     "y": 0.25,
+     "r": 0.3,
+     "color": "#fff0c8",
+     "intensity": 0.3,
+     "pulse": 0.08
+    },
+    {
+     "kit": "mist",
+     "count": 8,
+     "color": "#a0a8b8",
+     "alpha": 0.08
+    }
+   ],
+   "subject": [
+    25,
+    40,
+    55,
+    38
+   ]
+  },
+  {
+   "id": "b7",
+   "label": "The Raven and the Dove",
+   "sub": "Genesis 8:7–11",
+   "art": "art/noah/n7-dove.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.05
+    },
+    "to": {
+     "fx": 0.56,
+     "fy": 0.45,
+     "z": 1.2
+    }
+   },
+   "captions": [
+    "Gen.8.7",
+    "Gen.8.9",
+    "Gen.8.11"
+   ],
+   "capStart": 3,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "pad",
+     "chord": [
+      43,
+      50,
+      55,
+      59,
+      64
+     ]
+    },
+    {
+     "at": 3,
+     "cue": "pluck",
+     "notes": [
+      71,
+      74,
+      79,
+      83
+     ],
+     "step": 0.9,
+     "n": 14,
+     "vol": 0.035
+    },
+    {
+     "at": 18,
+     "cue": "bells"
+    },
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/water.mp3",
+     "vol": 0.12
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "water",
+     "horizon": 0.6,
+     "color": "#f0c8c0",
+     "intensity": 0.3
+    },
+    {
+     "kit": "bloom",
+     "x": 0.56,
+     "y": 0.22,
+     "r": 0.08,
+     "color": "#ffffff",
+     "intensity": 0.5,
+     "pulse": 0.15
+    },
+    {
+     "kit": "dust",
+     "count": 40,
+     "color": "#ffe0e0"
+    }
+   ],
+   "subject": [
+    20,
+    38,
+    62,
+    45
+   ]
+  },
+  {
+   "id": "b8",
+   "label": "Upon the Mountains of Ararat",
+   "sub": "Genesis 8:1–18",
+   "art": "art/noah/n8-ararat-p.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.4,
+     "fy": 0.5,
+     "z": 1.04
+    },
+    "to": {
+     "fx": 0.4,
+     "fy": 0.55,
+     "z": 1.12
+    }
+   },
+   "captions": [
+    "Gen.8.1",
+    "Gen.8.4",
+    "Gen.8.16"
+   ],
+   "capStart": 3,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "pad",
+     "chord": [
+      40,
+      47,
+      52,
+      56,
+      59
+     ]
+    },
+    {
+     "at": 6,
+     "cue": "swell"
+    },
+    {
+     "at": 16,
+     "cue": "pluck",
+     "notes": [
+      64,
+      68,
+      71,
+      76
+     ],
+     "step": 0.8,
+     "n": 14,
+     "vol": 0.04
+    },
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/wind.mp3",
+     "vol": 0.08
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "bloom",
+     "x": 0.92,
+     "y": 0.4,
+     "r": 0.25,
+     "color": "#ffd080",
+     "intensity": 0.45,
+     "pulse": 0.08
+    },
+    {
+     "kit": "mist",
+     "count": 8,
+     "color": "#e0d8c8",
+     "alpha": 0.08
+    }
+   ],
+   "artFallback": "art/noah/n8-ararat.jpg",
+   "subject": [
+    2,
+    30,
+    55,
+    66
+   ]
+  },
+  {
+   "id": "b9",
+   "label": "The Altar",
+   "sub": "Genesis 8:20–22",
+   "art": "art/noah/n9-altar-p3.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.04
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.55,
+     "z": 1.12
+    }
+   },
+   "captions": [
+    "Gen.8.20",
+    "Gen.8.21"
+   ],
+   "capStart": 3,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "pad",
+     "chord": [
+      43,
+      50,
+      55,
+      59,
+      62
+     ]
+    },
+    {
+     "at": 4,
+     "cue": "bells"
+    },
+    {
+     "at": 10,
+     "cue": "swell"
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "bloom",
+     "x": 0.12,
+     "y": 0.6,
+     "r": 0.15,
+     "color": "#ffb060",
+     "intensity": 0.4,
+     "pulse": 0.2
+    },
+    {
+     "kit": "spirit",
+     "count": 60,
+     "color": "#ffe8c0",
+     "y": 0.55
+    }
+   ],
+   "artFallback": "art/noah/n9-altar.jpg",
+   "subject": [
+    12,
+    25,
+    78,
+    72
+   ]
+  },
+  {
+   "id": "b10",
+   "label": "The Bow in the Cloud",
+   "sub": "Genesis 9:12–16",
+   "art": "art/noah/n10-rainbow-p.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.44,
+     "fy": 0.5,
+     "z": 1.04
+    },
+    "to": {
+     "fx": 0.44,
+     "fy": 0.55,
+     "z": 1.12
+    }
+   },
+   "captions": [
+    "Gen.9.13",
+    "Gen.9.15",
+    "Gen.9.16"
+   ],
+   "capStart": 3,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "pad",
+     "chord": [
+      43,
+      50,
+      55,
+      59,
+      62,
+      67
+     ]
+    },
+    {
+     "at": 2,
+     "cue": "pluck",
+     "notes": [
+      67,
+      71,
+      74,
+      79,
+      83
+     ],
+     "step": 0.8,
+     "n": 20,
+     "vol": 0.045
+    },
+    {
+     "at": 6,
+     "cue": "swell"
+    },
+    {
+     "at": 16,
+     "cue": "bells"
+    },
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/birds.mp3",
+     "vol": 0.14
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "bloom",
+     "x": 0.45,
+     "y": 0.25,
+     "r": 0.4,
+     "color": "#fff0c0",
+     "intensity": 0.3,
+     "pulse": 0.08
+    },
+    {
+     "kit": "rays",
+     "x": 0.3,
+     "y": 0.1,
+     "color": "#ffe6b0",
+     "intensity": 0.18,
+     "count": 14,
+     "grow": 3
+    }
+   ],
+   "artFallback": "art/noah/n10-rainbow.jpg",
+   "subject": [
+    10,
+    15,
+    85,
+    82
+   ]
+  }
+ ]
+}

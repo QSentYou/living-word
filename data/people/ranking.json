@@ -1,0 +1,453 @@
+{
+ "note": "Top recurring Bible figures, ranked by KJV mention frequency together with prominence in the story. Shared names (Judah, Benjamin, Joseph) are counted for the person, not the tribe or place. Only people marked portraits get life-stage portraits; everyone else keeps the gold monogram card.",
+ "people": [
+  {
+   "rank": 1,
+   "id": "jesus",
+   "name": "Jesus",
+   "label": "",
+   "mentions": 936,
+   "portraits": true
+  },
+  {
+   "rank": 2,
+   "id": "david",
+   "name": "David",
+   "label": "",
+   "mentions": 968,
+   "portraits": true
+  },
+  {
+   "rank": 3,
+   "id": "moses",
+   "name": "Moses",
+   "label": "",
+   "mentions": 784,
+   "portraits": true
+  },
+  {
+   "rank": 4,
+   "id": "abraham",
+   "name": "Abraham",
+   "label": "",
+   "mentions": 210,
+   "portraits": true
+  },
+  {
+   "rank": 5,
+   "id": "paul",
+   "name": "Paul",
+   "label": "",
+   "mentions": 185,
+   "portraits": true
+  },
+  {
+   "rank": 6,
+   "id": "peter",
+   "name": "Peter",
+   "label": "",
+   "mentions": 156,
+   "portraits": true
+  },
+  {
+   "rank": 7,
+   "id": "jacob",
+   "name": "Jacob",
+   "label": "",
+   "mentions": 173,
+   "portraits": true
+  },
+  {
+   "rank": 8,
+   "id": "solomon",
+   "name": "Solomon",
+   "label": "",
+   "mentions": 306,
+   "portraits": true
+  },
+  {
+   "rank": 9,
+   "id": "joshua",
+   "name": "Joshua",
+   "label": "",
+   "mentions": 216,
+   "portraits": true
+  },
+  {
+   "rank": 10,
+   "id": "joseph",
+   "name": "Joseph",
+   "label": "Ruler in Egypt, son of Jacob",
+   "mentions": 148,
+   "portraits": true
+  },
+  {
+   "rank": 11,
+   "id": "samuel",
+   "name": "Samuel",
+   "label": "",
+   "mentions": 142,
+   "portraits": true
+  },
+  {
+   "rank": 12,
+   "id": "saul-king",
+   "name": "Saul",
+   "label": "",
+   "mentions": 425,
+   "portraits": true
+  },
+  {
+   "rank": 13,
+   "id": "aaron",
+   "name": "Aaron",
+   "label": "",
+   "mentions": 331,
+   "portraits": false
+  },
+  {
+   "rank": 14,
+   "id": "elijah",
+   "name": "Elijah",
+   "label": "",
+   "mentions": 86,
+   "portraits": false
+  },
+  {
+   "rank": 15,
+   "id": "isaac",
+   "name": "Isaac",
+   "label": "",
+   "mentions": 86,
+   "portraits": false
+  },
+  {
+   "rank": 16,
+   "id": "noah",
+   "name": "Noah",
+   "label": "",
+   "mentions": 46,
+   "portraits": false
+  },
+  {
+   "rank": 17,
+   "id": "jeremiah",
+   "name": "Jeremiah",
+   "label": "",
+   "mentions": 147,
+   "portraits": false
+  },
+  {
+   "rank": 18,
+   "id": "daniel",
+   "name": "Daniel",
+   "label": "",
+   "mentions": 83,
+   "portraits": false
+  },
+  {
+   "rank": 19,
+   "id": "adam",
+   "name": "Adam",
+   "label": "",
+   "mentions": 64,
+   "portraits": false
+  },
+  {
+   "rank": 20,
+   "id": "isaiah",
+   "name": "Isaiah",
+   "label": "",
+   "mentions": 49,
+   "portraits": false
+  },
+  {
+   "rank": 21,
+   "id": "john",
+   "name": "John",
+   "label": "",
+   "mentions": 46,
+   "portraits": false
+  },
+  {
+   "rank": 22,
+   "id": "john-baptist",
+   "name": "John the Baptist",
+   "label": "",
+   "mentions": 133,
+   "portraits": false
+  },
+  {
+   "rank": 23,
+   "id": "hezekiah",
+   "name": "Hezekiah",
+   "label": "",
+   "mentions": 128,
+   "portraits": false
+  },
+  {
+   "rank": 24,
+   "id": "jonathan",
+   "name": "Jonathan",
+   "label": "",
+   "mentions": 121,
+   "portraits": false
+  },
+  {
+   "rank": 25,
+   "id": "absalom",
+   "name": "Absalom",
+   "label": "",
+   "mentions": 109,
+   "portraits": false
+  },
+  {
+   "rank": 26,
+   "id": "mary",
+   "name": "Mary",
+   "label": "Mother of Jesus",
+   "mentions": 26,
+   "portraits": false
+  },
+  {
+   "rank": 27,
+   "id": "esau",
+   "name": "Esau",
+   "label": "",
+   "mentions": 100,
+   "portraits": false
+  },
+  {
+   "rank": 28,
+   "id": "joab",
+   "name": "Joab",
+   "label": "",
+   "mentions": 146,
+   "portraits": false
+  },
+  {
+   "rank": 29,
+   "id": "job",
+   "name": "Job",
+   "label": "",
+   "mentions": 60,
+   "portraits": false
+  },
+  {
+   "rank": 30,
+   "id": "esther",
+   "name": "Esther",
+   "label": "",
+   "mentions": 56,
+   "portraits": false
+  },
+  {
+   "rank": 31,
+   "id": "nehemiah",
+   "name": "Nehemiah",
+   "label": "",
+   "mentions": 8,
+   "portraits": false
+  },
+  {
+   "rank": 32,
+   "id": "ezra",
+   "name": "Ezra",
+   "label": "",
+   "mentions": 26,
+   "portraits": false
+  },
+  {
+   "rank": 33,
+   "id": "sarah",
+   "name": "Sarah",
+   "label": "",
+   "mentions": 39,
+   "portraits": false
+  },
+  {
+   "rank": 34,
+   "id": "ruth",
+   "name": "Ruth",
+   "label": "",
+   "mentions": 13,
+   "portraits": false
+  },
+  {
+   "rank": 35,
+   "id": "samson",
+   "name": "Samson",
+   "label": "",
+   "mentions": 39,
+   "portraits": false
+  },
+  {
+   "rank": 36,
+   "id": "gideon",
+   "name": "Gideon",
+   "label": "",
+   "mentions": 39,
+   "portraits": false
+  },
+  {
+   "rank": 37,
+   "id": "ezekiel",
+   "name": "Ezekiel",
+   "label": "",
+   "mentions": 2,
+   "portraits": false
+  },
+  {
+   "rank": 38,
+   "id": "eve",
+   "name": "Eve",
+   "label": "",
+   "mentions": 43,
+   "portraits": false
+  },
+  {
+   "rank": 39,
+   "id": "caleb",
+   "name": "Caleb",
+   "label": "",
+   "mentions": 37,
+   "portraits": false
+  },
+  {
+   "rank": 40,
+   "id": "elisha",
+   "name": "Elisha",
+   "label": "",
+   "mentions": 58,
+   "portraits": false
+  },
+  {
+   "rank": 41,
+   "id": "jonah",
+   "name": "Jonah",
+   "label": "",
+   "mentions": 19,
+   "portraits": false
+  },
+  {
+   "rank": 42,
+   "id": "nebuchadnezzar",
+   "name": "Nebuchadnezzar",
+   "label": "",
+   "mentions": 60,
+   "portraits": false
+  },
+  {
+   "rank": 43,
+   "id": "pharaoh",
+   "name": "Pharaoh of the Exodus",
+   "label": "",
+   "mentions": 90,
+   "portraits": false
+  },
+  {
+   "rank": 44,
+   "id": "mordecai",
+   "name": "Mordecai",
+   "label": "",
+   "mentions": 60,
+   "portraits": false
+  },
+  {
+   "rank": 45,
+   "id": "deborah",
+   "name": "Deborah",
+   "label": "",
+   "mentions": 10,
+   "portraits": false
+  },
+  {
+   "rank": 46,
+   "id": "stephen",
+   "name": "Stephen",
+   "label": "",
+   "mentions": 7,
+   "portraits": false
+  },
+  {
+   "rank": 47,
+   "id": "barnabas",
+   "name": "Barnabas",
+   "label": "",
+   "mentions": 29,
+   "portraits": false
+  },
+  {
+   "rank": 48,
+   "id": "timothy",
+   "name": "Timothy",
+   "label": "",
+   "mentions": 9,
+   "portraits": false
+  },
+  {
+   "rank": 49,
+   "id": "mary-magdalene",
+   "name": "Mary Magdalene",
+   "label": "",
+   "mentions": 54,
+   "portraits": false
+  },
+  {
+   "rank": 50,
+   "id": "rebekah",
+   "name": "Rebekah",
+   "label": "",
+   "mentions": 30,
+   "portraits": false
+  },
+  {
+   "rank": 51,
+   "id": "rachel",
+   "name": "Rachel",
+   "label": "",
+   "mentions": 47,
+   "portraits": false
+  },
+  {
+   "rank": 52,
+   "id": "hagar",
+   "name": "Hagar",
+   "label": "",
+   "mentions": 12,
+   "portraits": false
+  },
+  {
+   "rank": 53,
+   "id": "balaam",
+   "name": "Balaam",
+   "label": "",
+   "mentions": 63,
+   "portraits": false
+  },
+  {
+   "rank": 54,
+   "id": "goliath",
+   "name": "Goliath",
+   "label": "",
+   "mentions": 6,
+   "portraits": false
+  },
+  {
+   "rank": 55,
+   "id": "bathsheba",
+   "name": "Bathsheba",
+   "label": "",
+   "mentions": 0,
+   "portraits": false
+  },
+  {
+   "rank": 56,
+   "id": "judas",
+   "name": "Judas Iscariot",
+   "label": "",
+   "mentions": 0,
+   "portraits": false
+  }
+ ]
+}
