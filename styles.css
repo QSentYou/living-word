@@ -220,3 +220,8 @@ textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:#000
 .profile.lite{position:relative;padding-top:58px}
 details.dict{border:1px solid #d9b56a33;border-radius:14px;padding:10px 14px;margin:8px 0;background:#ffffff05}details.dict summary{cursor:pointer;color:var(--gold);font-family:var(--sans);font-size:14px}
 .fchip.off{opacity:.6}.vlist.kv{display:flex;flex-wrap:wrap;gap:6px}
+
+/* 0.1.23 */
+.profile{position:relative;padding-top:58px}
+
+.profile>.xclose{position:fixed;top:auto;bottom:18px;right:14px;width:48px;height:48px;z-index:20}

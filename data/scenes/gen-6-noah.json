@@ -86,7 +86,13 @@
      "color": "#c09070"
     }
    ],
-   "artFallback": "art/noah/n1-corrupt.jpg"
+   "artFallback": "art/noah/n1-corrupt.jpg",
+   "subject": [
+    38,
+    22,
+    58,
+    74
+   ]
   },
   {
    "id": "b2",
@@ -160,7 +166,13 @@
      "color": "#ffe2a0"
     }
    ],
-   "artFallback": "art/noah/n2-build.jpg"
+   "artFallback": "art/noah/n2-build.jpg",
+   "subject": [
+    28,
+    28,
+    42,
+    68
+   ]
   },
   {
    "id": "b3",
@@ -231,6 +243,12 @@
      "color": "#c0b8a8",
      "alpha": 0.06
     }
+   ],
+   "subject": [
+    2,
+    22,
+    96,
+    74
    ]
   },
   {
@@ -310,6 +328,12 @@
      "color": "#8090a0",
      "alpha": 0.08
     }
+   ],
+   "subject": [
+    30,
+    25,
+    66,
+    72
    ]
   },
   {
@@ -386,6 +410,12 @@
      "count": 160,
      "color": "#c8d4e8"
     }
+   ],
+   "subject": [
+    22,
+    35,
+    58,
+    40
    ]
   },
   {
@@ -469,6 +499,12 @@
      "color": "#a0a8b8",
      "alpha": 0.08
     }
+   ],
+   "subject": [
+    25,
+    40,
+    55,
+    38
    ]
   },
   {
@@ -554,6 +590,12 @@
      "count": 40,
      "color": "#ffe0e0"
     }
+   ],
+   "subject": [
+    20,
+    38,
+    62,
+    45
    ]
   },
   {
@@ -635,7 +677,13 @@
      "alpha": 0.08
     }
    ],
-   "artFallback": "art/noah/n8-ararat.jpg"
+   "artFallback": "art/noah/n8-ararat.jpg",
+   "subject": [
+    2,
+    30,
+    55,
+    66
+   ]
   },
   {
    "id": "b9",
@@ -700,7 +748,13 @@
      "y": 0.55
     }
    ],
-   "artFallback": "art/noah/n9-altar.jpg"
+   "artFallback": "art/noah/n9-altar.jpg",
+   "subject": [
+    12,
+    25,
+    78,
+    72
+   ]
   },
   {
    "id": "b10",
@@ -790,7 +844,13 @@
      "grow": 3
     }
    ],
-   "artFallback": "art/noah/n10-rainbow.jpg"
+   "artFallback": "art/noah/n10-rainbow.jpg",
+   "subject": [
+    10,
+    15,
+    85,
+    82
+   ]
   }
  ]
 }

@@ -1,4 +1,4 @@
-import {I} from './icons.js?v=0.1.22-5a5e0ac3';import {drawFigure} from './rig.js?v=0.1.22-5a5e0ac3';
+import {I} from './icons.js?v=0.1.23-d0a3db89';import {drawFigure} from './rig.js?v=0.1.23-d0a3db89';
 const ease=t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2, cl=(v,a,b)=>Math.max(a,Math.min(b,v)), lerp=(a,b,t)=>a+(b-a)*t;
 const rnd=s=>()=>(s=(s*16807)%2147483647)/2147483647;
 const hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
@@ -52,8 +52,15 @@ export class ScenePlayer{
   this.el.querySelector('.p-days').innerHTML=this.shots.map((s,i)=>'<button data-p="day" data-i="'+i+'" aria-label="'+s.label+'">'+(this.def.picker==='beats'?i+1:(i?i:'✦'))+'</button>').join('');if(this.o.day!=null&&this.shots[this.o.day]){this.jump(this.o.day);this.el.querySelector('.p-start .eyebrow').textContent=this.shots[this.o.day].sub;this.el.querySelector('.p-start h1').textContent=this.shots[this.o.day].label}}
  jump(i){this.cut=i;this.seek(this.shots[i].start+.01)}
  resize(){const d=Math.min(2,devicePixelRatio||1);this.W=innerWidth;this.H=innerHeight;this.cv.width=this.W*d;this.cv.height=this.H*d;this.ctx.setTransform(d,0,0,d,0,0)}
- cam(s,p){const im=this.img[s.art],iw=im.naturalWidth||1920,ih=im.naturalHeight||1080,e=ease(cl(p,0,1))+Math.max(0,p-1)*.3,f=s.camera.from,t=s.camera.to,base=Math.max(this.W/iw,this.H/ih);let z=lerp(f.z,t.z,e),fx=lerp(f.fx,t.fx,e),fy=lerp(f.fy,t.fy,e);if(s.ground){const gy=gMax(s),bt=bandTop({W:this.W,H:this.H,s})-10,need=(this.H-bt)/((1-gy)*ih*base);z=Math.max(z,Math.min(need,2.6));fy=Math.max(fy,gy-(bt-this.H/2)/(ih*base*z))}const sc=base*z,dw=iw*sc,dh=ih*sc;{const xs=fxs(s);if(xs.length){const hw=this.W/(2*dw),m=44/dw,lo=Math.max(...xs)-hw+m,hi=Math.min(...xs)+hw-m;fx=lo<=hi?cl(fx,lo,hi):(Math.max(...xs)+Math.min(...xs))/2}}let x=this.W/2-fx*dw,y=this.H/2-fy*dh;x=cl(x,this.W-dw,0);y=cl(y,this.H-dh,0);return{x,y,dw,dh,sc}}
- shot(s,lt,a){const c=this.ctx,cam=this.cam(s,lt/s.dur),E={W:this.W,H:this.H,lt,cam,a,pl:this,s,img:this.img[s.art],P:(u,v)=>({x:cam.x+u*cam.dw,y:cam.y+v*cam.dh})};for(const L of s.layers){c.save();c.globalAlpha=a;KITS[L.kit]?.(c,L,E);c.restore()}}
+ cam(s,p){const im=this.img[s.art],iw=im.naturalWidth||1920,ih=im.naturalHeight||1080,e=ease(cl(p,0,1))+Math.max(0,p-1)*.3,f=s.camera.from,t=s.camera.to,base=Math.max(this.W/iw,this.H/ih);let z=lerp(f.z,t.z,e),fx=lerp(f.fx,t.fx,e),fy=lerp(f.fy,t.fy,e);if(s.ground){const gy=gMax(s),bt=bandTop({W:this.W,H:this.H,s})-10,need=(this.H-bt)/((1-gy)*ih*base);z=Math.max(z,Math.min(need,2.6));fy=Math.max(fy,gy-(bt-this.H/2)/(ih*base*z))}const sc=base*z,dw=iw*sc,dh=ih*sc;{const xs=fxs(s);if(xs.length){const hw=this.W/(2*dw),m=44/dw,lo=Math.max(...xs)-hw+m,hi=Math.min(...xs)+hw-m;fx=lo<=hi?cl(fx,lo,hi):(Math.max(...xs)+Math.min(...xs))/2}}let x=this.W/2-fx*dw,y=this.H/2-fy*dh;x=cl(x,this.W-dw,0);y=cl(y,this.H-dh,0);if(s.subject){const[bx,by,bw,bh]=s.subject.map(v=>v/100),sw=bw*iw,sh=bh*ih,W=this.W,H=this.H,narrow=W<=520&&H>W,topR=narrow?H*.34:0,botR=narrow?150:0;const availH=H-topR-botR;let fit=Math.min(W/sw,availH/sh);let S,mode;if(fit>=base){S=base;mode='cover'}else{S=fit*.97;mode='contain'}const DW=iw*S,DH=ih*S,cx=(bx+bw/2)*DW,cy=(by+bh/2)*DH;let X,Y;
+if(DW<=W)X=(W-DW)/2;else{X=cl(W/2-cx,W-DW,0);const l=X+bx*DW,r=X+(bx+bw)*DW;if(l<0)X-=l;else if(r>W)X-=r-W}
+const st=by*DH,sb=(by+bh)*DH;
+if(narrow){if(DH<=H){const space=H-DH;Y=Math.min(space,Math.max(0,topR-st));if(sb+Y>H-botR&&sb-st<=availH)Y=Math.max(0,H-botR-sb)}
+ else{Y=cl(H/2-cy,H-DH,0);if(Y+st<topR)Y=Math.min(0,topR-st);if(Y+sb>H-botR){const y2=H-botR-sb;if(y2+st>=topR)Y=y2}Y=cl(Y,H-DH,0);if(Y+st<0)Y=-st}}
+else{if(DH<=H)Y=(H-DH)/2;else{Y=cl(H/2-cy,H-DH,0);const t=Y+st,b2=Y+sb;if(t<0)Y-=t;else if(b2>H)Y-=b2-H}}
+return{x:X,y:Y,dw:DW,dh:DH,sc:S,mode,box:[X+bx*DW,Y+st,bw*DW,bh*DH]}}
+return{x,y,dw,dh,sc}}
+ shot(s,lt,a){const c=this.ctx,cam=this.cam(s,lt/s.dur);if(cam.mode==='contain'){const im=this.img[s.art];if(im&&im.naturalWidth){c.save();c.globalAlpha=a;c.filter='blur(22px) brightness(.7)';const bs=Math.max(this.W/im.naturalWidth,this.H/im.naturalHeight)*1.12,bw=im.naturalWidth*bs,bh=im.naturalHeight*bs;c.drawImage(im,(this.W-bw)/2,(this.H-bh)/2,bw,bh);c.restore()}}const E={W:this.W,H:this.H,lt,cam,a,pl:this,s,img:this.img[s.art],P:(u,v)=>({x:cam.x+u*cam.dw,y:cam.y+v*cam.dh})};for(const L of s.layers){c.save();c.globalAlpha=a;KITS[L.kit]?.(c,L,E);c.restore()}}
  render(t){const c=this.ctx,W=this.W,H=this.H;c.globalCompositeOperation='source-over';c.globalAlpha=1;c.fillStyle='#000';c.fillRect(0,0,W,H);let i=this.shots.findIndex(s=>t<s.start+s.dur);if(i<0)i=this.shots.length-1;const s=this.shots[i],lt=t-s.start;
   if(i!==this.cut&&this.cut!=null&&lt>XF)this.cut=null;if(i>0&&lt<XF&&this.cut!==i){this.shot(this.shots[i-1],t-this.shots[i-1].start,1);this.shot(s,lt,ease(lt/XF))}else this.shot(s,lt,1);
   if(s.transition==='light'&&lt<2.6){const k=lt<.45?lt/.45:1-(lt-.45)/2.15;c.globalCompositeOperation='lighter';c.fillStyle='rgba(255,238,200,'+(.9*k)+')';c.fillRect(0,0,W,H)}
@@ -61,11 +68,33 @@ export class ScenePlayer{
   c.globalCompositeOperation='overlay';c.fillStyle=c.createPattern(this.grain,'repeat');c.save();c.translate((t*977)%200,(t*613)%200);c.fillRect(-200,-200,W+400,H+400);c.restore();c.globalCompositeOperation='source-over';
   const fi=this.cut===i&&lt<1.4?1-lt/1.4:t<2.5?1-t/2.5:t>this.total-2.5?(t-(this.total-2.5))/2.5:0;if(fi>0){c.fillStyle='rgba(0,0,0,'+fi+')';c.fillRect(0,0,W,H)}
   const cap=s.caps.find(x=>lt>=x.at&&lt<x.at+x.dur);if(cap){const k=Math.min(1,(lt-cap.at)/.8,(cap.at+cap.dur-lt)/.8);if(this.q.textContent!==cap.text){this.q.textContent=cap.text;this.cite.textContent=cap.ref}this.q.parentNode.style.opacity=k;this.q.parentNode.style.transform='translateX(-50%) translateY('+(1-k)*8+'px)'}else this.q.parentNode.style.opacity=0;
-  if(this._skipReq){s._skipAt=lt;this._skipReq=false}if(s._skipAt!=null&&lt<s._skipAt)s._skipAt=null;const tw=(s.label+' '+s.sub).trim().split(/\s+/).length,thold=Math.max(5,2.5+.06*tw);let tk=lt<.4?0:Math.min(1,(lt-.4)/.9,(thold+.6-lt)/1.4);if(s._skipAt!=null)tk=Math.min(tk,1-(lt-s._skipAt)/.5);const th='<small>'+s.sub+'</small><b>'+s.label+'</b>';if(this.ttl.innerHTML!==th)this.ttl.innerHTML=th;this.ttl.style.opacity=Math.max(0,tk);
+  if(this._skipReq){s._skipAt=lt;this._skipReq=false}if(s._skipAt!=null&&lt<s._skipAt)s._skipAt=null;const tw=(s.label+' '+s.sub).trim().split(/\s+/).length,thold=Math.max(5,2.5+.06*tw);let tk=lt<.4?0:Math.min(1,(lt-.4)/.9,(thold+.6-lt)/1.4);if(s._skipAt!=null)tk=Math.min(tk,1-(lt-s._skipAt)/.5);const th='<small>'+s.sub+'</small><b>'+s.label+'</b>';if(this.ttl.innerHTML!==th)this.ttl.innerHTML=th;this.ttl.style.opacity=Math.max(0,tk);this.layout(s,lt);
   this.bar.style.width=(100*t/this.total)+'%';if(this.di!==i){this.di=i;this.el.querySelectorAll('.p-days button').forEach((b,j)=>b.classList.toggle('on',j===i))}}
  play(){this.playing=true;try{this.score.play(this.shots,this.t)}catch(e){}this.icons()}
  pause(){this.playing=false;this.score.stop();this.icons()}
  seek(t){this.t=t;if(this.playing)this.score.play(this.shots,t)}
+
+ layout(s,lt){const cam=this.cam(s,lt/s.dur),W=this.W,H=this.H,T=this.ttl,C=this.el.querySelector('.p-cap'),D=this.el.querySelector('.p-days');
+  if(!cam.box){T.style.top='';T.style.bottom='';C.style.bottom='';C.style.top='';D.style.bottom='';return}
+  const[bx,by,bw,bh]=cam.box,bt=by,bb=by+bh,narrow=W<=520&&H>W,gap=10;
+  const capH=C.offsetHeight||90,dotsTop=H-62-26,dotsBot=H-62;
+  if(narrow){T.style.top='56px';T.style.bottom='auto'}
+  else{T.style.top='';T.style.bottom=''}
+  // caption: default below dots? caption sits above dots. Keep clear of subject box.
+  const defBottom=104, capBottomDefault=H-defBottom, capTopDefault=capBottomDefault-capH;
+  let place='default';
+  if(bb>capTopDefault-gap){
+    if(bt-gap-capH>64 && !(narrow&&false)) place='above';
+    else if(H-bb>capH+70) place='below';
+    else place='above';
+  }
+  if(place==='above'){C.style.top=Math.max(60,bt-gap-capH)+'px';C.style.bottom='auto'}
+  else if(place==='below'){C.style.top=(bb+gap)+'px';C.style.bottom='auto'}
+  else{C.style.top='';C.style.bottom=''}
+  // dots: if subject covers dots, move dots below box if room else above
+  if(bb>dotsTop-6){if(H-bb>40){D.style.bottom=(H-bb-34)+'px'}else{D.style.bottom=(H-(bt-8))+'px'}}
+  else D.style.bottom='';
+ }
  destroy(){this.dead=true;this.score.stop();try{this.score.c&&this.score.c.close()}catch(e){}removeEventListener('resize',this.onR);this.el.remove();document.body.classList.remove('playing')}}
 
 /* Keep figures clear of the caption + picker band at the bottom of the player */

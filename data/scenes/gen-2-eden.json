@@ -88,6 +88,12 @@
      "count": 80,
      "color": "#ffe2a0"
     }
+   ],
+   "subject": [
+    2,
+    45,
+    45,
+    50
    ]
   },
   {
@@ -188,6 +194,12 @@
      "count": 60,
      "color": "#ffe2a0"
     }
+   ],
+   "subject": [
+    30,
+    25,
+    45,
+    70
    ]
   },
   {
@@ -283,7 +295,13 @@
      "color": "#ffe9a8"
     }
    ],
-   "artFallback": "art/eden/e3-trees.jpg"
+   "artFallback": "art/eden/e3-trees.jpg",
+   "subject": [
+    30,
+    15,
+    45,
+    80
+   ]
   },
   {
    "id": "b4",
@@ -379,7 +397,13 @@
      "color": "#ffe2a0"
     }
    ],
-   "artFallback": "art/eden/e4-night.jpg"
+   "artFallback": "art/eden/e4-night.jpg",
+   "subject": [
+    38,
+    35,
+    40,
+    60
+   ]
   },
   {
    "id": "b5",
@@ -466,7 +490,13 @@
      "color": "#d8f0a0"
     }
    ],
-   "artFallback": "art/eden/e5-serpent.jpg"
+   "artFallback": "art/eden/e5-serpent.jpg",
+   "subject": [
+    30,
+    20,
+    45,
+    75
+   ]
   },
   {
    "id": "b6",
@@ -543,7 +573,13 @@
      "color": "#ffd890"
     }
    ],
-   "artFallback": "art/eden/e6-evening.jpg"
+   "artFallback": "art/eden/e6-evening.jpg",
+   "subject": [
+    15,
+    20,
+    70,
+    75
+   ]
   },
   {
    "id": "b7",
@@ -621,7 +657,13 @@
      "color": "#ffb070"
     }
    ],
-   "artFallback": "art/eden/e7-thorns.jpg"
+   "artFallback": "art/eden/e7-thorns.jpg",
+   "subject": [
+    12,
+    15,
+    78,
+    80
+   ]
   },
   {
    "id": "b8",
@@ -729,7 +771,13 @@
      "color": "#ffd890"
     }
    ],
-   "artFallback": "art/eden/e8-gate.jpg"
+   "artFallback": "art/eden/e8-gate.jpg",
+   "subject": [
+    15,
+    20,
+    80,
+    75
+   ]
   }
  ]
 }

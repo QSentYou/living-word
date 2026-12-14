@@ -103,7 +103,13 @@
      "color": "#ffe2a0"
     }
    ],
-   "artFallback": "art/cain/c1-home.jpg"
+   "artFallback": "art/cain/c1-home.jpg",
+   "subject": [
+    22,
+    35,
+    58,
+    60
+   ]
   },
   {
    "id": "b2",
@@ -196,7 +202,13 @@
      "color": "#ffe2a0"
     }
    ],
-   "artFallback": "art/cain/c2-altars.jpg"
+   "artFallback": "art/cain/c2-altars.jpg",
+   "subject": [
+    4,
+    30,
+    92,
+    66
+   ]
   },
   {
    "id": "b3",
@@ -281,7 +293,13 @@
      "color": "#c0b8a0"
     }
    ],
-   "artFallback": "art/cain/c3-door.jpg"
+   "artFallback": "art/cain/c3-door.jpg",
+   "subject": [
+    2,
+    5,
+    50,
+    92
+   ]
   },
   {
    "id": "b4",
@@ -341,6 +359,12 @@
      "count": 40,
      "color": "#c8b890"
     }
+   ],
+   "subject": [
+    20,
+    45,
+    70,
+    50
    ]
   },
   {
@@ -437,7 +461,13 @@
      "color": "#e0b890"
     }
    ],
-   "artFallback": "art/cain/c5-blood.jpg"
+   "artFallback": "art/cain/c5-blood.jpg",
+   "subject": [
+    0,
+    5,
+    50,
+    92
+   ]
   },
   {
    "id": "b6",
@@ -536,7 +566,13 @@
      "color": "#d8c090"
     }
    ],
-   "artFallback": "art/cain/c6-nod.jpg"
+   "artFallback": "art/cain/c6-nod.jpg",
+   "subject": [
+    12,
+    5,
+    55,
+    92
+   ]
   },
   {
    "id": "b7",
@@ -624,7 +660,13 @@
      "color": "#ffe2a0"
     }
    ],
-   "artFallback": "art/cain/c7-dawn.jpg"
+   "artFallback": "art/cain/c7-dawn.jpg",
+   "subject": [
+    8,
+    30,
+    85,
+    65
+   ]
   }
  ]
 }
