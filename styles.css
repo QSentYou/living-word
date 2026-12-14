@@ -158,3 +158,7 @@ textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:#000
 .sw{text-decoration:underline dotted #d9b56a88;text-underline-offset:4px;cursor:pointer}.sw:hover{color:#ffe2a0}.sorig{font-size:26px!important}.sorig span{font-size:30px;margin-right:8px}.sorig i{color:var(--gold)}.sdef{line-height:1.6}.rltog.ws i{border-color:var(--gold)}.rltog.ws.on i{background:var(--gold)}
 .lq{width:100%;box-sizing:border-box;padding:12px 16px;border-radius:999px;border:1px solid #d9b56a66;background:#ffffff0a;color:#fff3d6;font-size:16px;margin:8px 0 10px}.lxl{display:flex;flex-wrap:wrap;gap:6px}.lxl a{padding:8px 12px;border-radius:999px;border:1px solid #d9b56a33;color:#fff3d6;font-family:var(--sans);font-size:13px}.lxp{line-height:1.65}.lxp.nv{margin:6px 0;padding-left:10px;border-left:2px solid #d9b56a33}.xlink{color:var(--gold);text-decoration:underline dotted;text-underline-offset:3px}
 .rltog.cm svg{width:14px;height:14px;stroke:var(--gold);fill:none;stroke-width:1.8}.mho{list-style:none;padding:0;margin:6px 0 10px}.mho li{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-top:1px solid #d9b56a22}.mho small{color:var(--dim);font-family:var(--sans);white-space:nowrap}
+
+/* Devotionals (0.1.17) */
+.ptabs{grid-template-columns:repeat(5,1fr)}.ptabs a{font-size:11.5px;padding:10px 1px}
+.dvb{line-height:1.7;font-size:17px;margin:12px 0}.dvpr{margin:16px 0;padding:10px 14px;border-left:3px solid var(--gold);font-style:italic;color:#fff3d6;line-height:1.6}
