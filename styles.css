@@ -164,3 +164,26 @@ textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:#000
 .dvb{line-height:1.7;font-size:17px;margin:12px 0}.dvpr{margin:16px 0;padding:10px 14px;border-left:3px solid var(--gold);font-style:italic;color:#fff3d6;line-height:1.6}
 
 .lwfail{text-align:center;padding:60px 20px}.lwfail .btn{margin-top:14px}
+
+/* 0.1.19 polish */
+.hht{background:none!important;-webkit-text-fill-color:#fff4d6;color:#fff4d6!important;text-shadow:0 0 2px #000,0 2px 6px #000c,0 0 22px #ffd98a66,0 0 40px #d9b56a33!important;filter:none!important}
+.tools{grid-template-columns:repeat(8,1fr);gap:6px;margin:12px 0 6px}
+.tools a,.tools>span{padding:10px 2px;border-radius:14px;font-size:11px;min-width:0}
+.tools a span,.tools>span span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+@media(max-width:700px){.tools{grid-template-columns:repeat(4,1fr)}}
+.tools.t4{grid-template-columns:repeat(4,1fr)}
+.block{padding:26px 20px}.h2{font-size:24px;margin:0 0 12px}
+.page{max-width:880px;margin:0 auto;padding:8px 16px 30px}
+.scard2{border-radius:16px;padding:14px 16px;background:linear-gradient(180deg,#ffffff0a,#ffffff04)}
+.scard2 b{font-size:18px}.scard2 small{line-height:1.4}
+.plc.pic{display:grid;grid-template-columns:92px 1fr;gap:12px;align-items:center;padding:8px}
+.plc.pic img{width:92px;height:70px;object-fit:cover;border-radius:11px;display:block}
+.plct{display:block;min-width:0}.plct small{display:block}
+.advhero{min-height:168px;display:flex;align-items:flex-end}
+.advimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 40%}
+.advhero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#05070dcc 0%,#05070d66 55%,transparent 100%),linear-gradient(0deg,#05070db3,transparent 60%)}
+.adt{z-index:1}
+.fchip{padding:9px 15px}
+.btn{border-radius:999px}
+@media(min-width:700px){.plc.pic{grid-template-columns:120px 1fr}.plc.pic img{width:120px;height:80px}}
+.hht{color:#fffaf0!important;-webkit-text-fill-color:#fffaf0;text-shadow:0 1px 2px #000,0 0 10px #000b,0 0 26px #ffe2a070!important}
