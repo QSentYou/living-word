@@ -103,7 +103,7 @@
    "name": "Aaron",
    "label": "",
    "mentions": 331,
-   "portraits": false
+   "portraits": true
   },
   {
    "rank": 14,
@@ -111,7 +111,7 @@
    "name": "Elijah",
    "label": "",
    "mentions": 86,
-   "portraits": false
+   "portraits": true
   },
   {
    "rank": 15,
@@ -119,7 +119,7 @@
    "name": "Isaac",
    "label": "",
    "mentions": 86,
-   "portraits": false
+   "portraits": true
   },
   {
    "rank": 16,
@@ -127,7 +127,7 @@
    "name": "Noah",
    "label": "",
    "mentions": 46,
-   "portraits": false
+   "portraits": true
   },
   {
    "rank": 17,
@@ -135,7 +135,7 @@
    "name": "Jeremiah",
    "label": "",
    "mentions": 147,
-   "portraits": false
+   "portraits": true
   },
   {
    "rank": 18,
@@ -143,7 +143,7 @@
    "name": "Daniel",
    "label": "",
    "mentions": 83,
-   "portraits": false
+   "portraits": true
   },
   {
    "rank": 19,
@@ -151,7 +151,7 @@
    "name": "Adam",
    "label": "",
    "mentions": 64,
-   "portraits": false
+   "portraits": true
   },
   {
    "rank": 20,
@@ -159,7 +159,7 @@
    "name": "Isaiah",
    "label": "",
    "mentions": 49,
-   "portraits": false
+   "portraits": true
   },
   {
    "rank": 21,
@@ -167,7 +167,7 @@
    "name": "John",
    "label": "",
    "mentions": 46,
-   "portraits": false
+   "portraits": true
   },
   {
    "rank": 22,
@@ -175,7 +175,7 @@
    "name": "John the Baptist",
    "label": "",
    "mentions": 133,
-   "portraits": false
+   "portraits": true
   },
   {
    "rank": 23,
