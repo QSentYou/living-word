@@ -208,3 +208,15 @@ textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:#000
 
 /* 0.1.21 */
 .wscene{display:inline-flex;align-items:center;gap:5px;margin:6px 0 0 2px;padding:4px 11px;border-radius:999px;border:1px solid #d9b56a88;background:#d9b56a1a;color:#ffe2a0;font-family:var(--sans);font-size:11.5px;letter-spacing:.04em;vertical-align:middle}.wscene svg{width:11px;height:11px;fill:currentColor}
+
+/* Characters expansion (0.1.22) */
+.pinit.mono,.ptxt.mono{background:radial-gradient(circle at 50% 35%,#3b2f1c,#14100a 70%);position:relative}
+.pinit.mono i,.ptxt.mono i{font-style:normal;font-family:var(--serif);font-size:46px;letter-spacing:.06em;color:#f6e3b0;text-shadow:0 1px 0 #000,0 0 18px #d9b56a55;border:1px solid #d9b56a66;border-radius:50%;width:84px;height:84px;display:grid;place-items:center;background:radial-gradient(circle,#d9b56a1f,transparent 70%)}
+.ptxt.mono i{width:120px;height:120px;font-size:60px}
+.pfil{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:4px 0 8px}.pfil .seg{grid-column:1/-1;display:flex}.pfil .seg button{flex:1}
+.pfil select{width:100%;padding:9px 10px;border-radius:12px;border:1px solid #d9b56a55;background:#14110c;color:#fff3d6;font-family:var(--sans);font-size:13px}
+.az{display:flex;flex-wrap:wrap;gap:3px;margin:4px 0 8px}.az button{min-width:28px;height:28px;padding:0 4px;border-radius:8px;border:1px solid #d9b56a33;background:none;color:#e9dfc8;font-family:var(--sans);font-size:12px;cursor:pointer}.az button.on{background:#d9b56a;color:#1a1308}.az button[disabled]{opacity:.3;cursor:default}
+.erameta{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}.erameta span{font-family:var(--sans);font-size:11px;letter-spacing:.06em;padding:3px 10px;border-radius:999px;border:1px solid #d9b56a55;color:#ffe2a0}
+.profile.lite{position:relative;padding-top:58px}
+details.dict{border:1px solid #d9b56a33;border-radius:14px;padding:10px 14px;margin:8px 0;background:#ffffff05}details.dict summary{cursor:pointer;color:var(--gold);font-family:var(--sans);font-size:14px}
+.fchip.off{opacity:.6}.vlist.kv{display:flex;flex-wrap:wrap;gap:6px}
