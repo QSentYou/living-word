@@ -186,7 +186,18 @@
   "stage.bathsheba.young": true,
   "stage.bathsheba.queen": true,
   "stage.judas.disciple": true,
-  "stage.judas.betrayer": true
+  "stage.judas.betrayer": true,
+  "stage.noahs-wife.ark": true,
+  "stage.shem.son": true,
+  "stage.ham.son": true,
+  "stage.japheth.son": true,
+  "stage.shems-wife.ark": true,
+  "stage.hams-wife.ark": true,
+  "stage.japheths-wife.ark": true,
+  "stage.enos.infant": true,
+  "stage.enos.man": true,
+  "stage.miriam.girl": true,
+  "stage.miriam.prophetess": true
  },
  "captions": {
   "angel.cherubim": "A painted interpretation of Ezekiel 1:5–11 and 10:14: four faces (a man, a lion, an ox and an eagle), four wings, the hands of a man under the wings, straight legs and feet like a calf’s, gleaming like burnished brass, amid fire and burning coals. The faces are drawn together so all four can be seen; the text sets them on the four sides.",
