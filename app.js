@@ -1,5 +1,5 @@
-const LWV='0.1.25-334cb08c';{const _f=window.fetch.bind(window);window.fetch=(u,o)=>_f(typeof u==='string'&&!/^(https?:)?\/\//.test(u)&&!/[?&]v=/.test(u)?u+(u.includes('?')?'&':'?')+'v='+LWV:u,o)}
-import {ScenePlayer} from './scene.js?v=0.1.25-334cb08c';import {I} from './icons.js?v=0.1.25-334cb08c';import {drawFigure} from './rig.js?v=0.1.25-334cb08c';
+const LWV='0.1.26-83d527f0';{const _f=window.fetch.bind(window);window.fetch=(u,o)=>_f(typeof u==='string'&&!/^(https?:)?\/\//.test(u)&&!/[?&]v=/.test(u)?u+(u.includes('?')?'&':'?')+'v='+LWV:u,o)}
+import {ScenePlayer} from './scene.js?v=0.1.26-83d527f0';import {I} from './icons.js?v=0.1.26-83d527f0';import {drawFigure} from './rig.js?v=0.1.26-83d527f0';
 const $=s=>document.querySelector(s),view=$('#view'),modal=$('#modal'),sheet=$('#sheet'),toastEl=$('#toast');
 const cache={};const j=async u=>{const r=await fetch(u);if(!r.ok)throw new Error('Could not load '+u);return r.json()};
 const memo=(k,f)=>cache[k]??=f().catch(e=>{delete cache[k];throw e});

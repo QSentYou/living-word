@@ -183,7 +183,7 @@
    "name": "Hezekiah",
    "label": "",
    "mentions": 128,
-   "portraits": false
+   "portraits": true
   },
   {
    "rank": 24,
@@ -191,7 +191,7 @@
    "name": "Jonathan",
    "label": "",
    "mentions": 121,
-   "portraits": false
+   "portraits": true
   },
   {
    "rank": 25,
@@ -199,7 +199,7 @@
    "name": "Absalom",
    "label": "",
    "mentions": 109,
-   "portraits": false
+   "portraits": true
   },
   {
    "rank": 26,
@@ -207,7 +207,7 @@
    "name": "Mary",
    "label": "Mother of Jesus",
    "mentions": 26,
-   "portraits": false
+   "portraits": true
   },
   {
    "rank": 27,
@@ -215,7 +215,7 @@
    "name": "Esau",
    "label": "",
    "mentions": 100,
-   "portraits": false
+   "portraits": true
   },
   {
    "rank": 28,
@@ -223,7 +223,7 @@
    "name": "Joab",
    "label": "",
    "mentions": 146,
-   "portraits": false
+   "portraits": true
   },
   {
    "rank": 29,
@@ -231,7 +231,7 @@
    "name": "Job",
    "label": "",
    "mentions": 60,
-   "portraits": false
+   "portraits": true
   },
   {
    "rank": 30,
@@ -239,7 +239,7 @@
    "name": "Esther",
    "label": "",
    "mentions": 56,
-   "portraits": false
+   "portraits": true
   },
   {
    "rank": 31,
@@ -247,7 +247,7 @@
    "name": "Nehemiah",
    "label": "",
    "mentions": 8,
-   "portraits": false
+   "portraits": true
   },
   {
    "rank": 32,
@@ -255,7 +255,7 @@
    "name": "Ezra",
    "label": "",
    "mentions": 26,
-   "portraits": false
+   "portraits": true
   },
   {
    "rank": 33,
