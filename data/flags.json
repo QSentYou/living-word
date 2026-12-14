@@ -172,7 +172,21 @@
   "stage.timothy.young": true,
   "stage.timothy.elder": true,
   "stage.mary-magdalene.follower": true,
-  "stage.mary-magdalene.tomb": true
+  "stage.mary-magdalene.tomb": true,
+  "stage.sarah.elder": true,
+  "stage.rebekah.young": true,
+  "stage.rebekah.elder": true,
+  "stage.rachel.young": true,
+  "stage.rachel.mother": true,
+  "stage.hagar.servant": true,
+  "stage.hagar.wilderness": true,
+  "stage.balaam.prophet": true,
+  "stage.balaam.elder": true,
+  "stage.goliath.champion": true,
+  "stage.bathsheba.young": true,
+  "stage.bathsheba.queen": true,
+  "stage.judas.disciple": true,
+  "stage.judas.betrayer": true
  },
  "captions": {
   "angel.cherubim": "A painted interpretation of Ezekiel 1:5–11 and 10:14: four faces (a man, a lion, an ox and an eagle), four wings, the hands of a man under the wings, straight legs and feet like a calf’s, gleaming like burnished brass, amid fire and burning coals. The faces are drawn together so all four can be seen; the text sets them on the four sides.",

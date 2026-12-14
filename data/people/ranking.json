@@ -399,7 +399,7 @@
    "name": "Rebekah",
    "label": "",
    "mentions": 30,
-   "portraits": false
+   "portraits": true
   },
   {
    "rank": 51,
@@ -407,7 +407,7 @@
    "name": "Rachel",
    "label": "",
    "mentions": 47,
-   "portraits": false
+   "portraits": true
   },
   {
    "rank": 52,
@@ -415,7 +415,7 @@
    "name": "Hagar",
    "label": "",
    "mentions": 12,
-   "portraits": false
+   "portraits": true
   },
   {
    "rank": 53,
@@ -423,7 +423,7 @@
    "name": "Balaam",
    "label": "",
    "mentions": 63,
-   "portraits": false
+   "portraits": true
   },
   {
    "rank": 54,
@@ -431,7 +431,7 @@
    "name": "Goliath",
    "label": "",
    "mentions": 6,
-   "portraits": false
+   "portraits": true
   },
   {
    "rank": 55,
@@ -439,7 +439,7 @@
    "name": "Bathsheba",
    "label": "",
    "mentions": 0,
-   "portraits": false
+   "portraits": true
   },
   {
    "rank": 56,
@@ -447,7 +447,7 @@
    "name": "Judas Iscariot",
    "label": "",
    "mentions": 0,
-   "portraits": false
+   "portraits": true
   }
  ]
 }
