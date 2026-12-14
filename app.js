@@ -1,4 +1,5 @@
-import {ScenePlayer} from './scene.js';import {I} from './icons.js';import {drawFigure} from './rig.js';
+const LWV='0.1.18-099838a2';{const _f=window.fetch.bind(window);window.fetch=(u,o)=>_f(typeof u==='string'&&!/^(https?:)?\/\//.test(u)&&!/[?&]v=/.test(u)?u+(u.includes('?')?'&':'?')+'v='+LWV:u,o)}
+import {ScenePlayer} from './scene.js?v=0.1.18-099838a2';import {I} from './icons.js?v=0.1.18-099838a2';import {drawFigure} from './rig.js?v=0.1.18-099838a2';
 const $=s=>document.querySelector(s),view=$('#view'),modal=$('#modal'),sheet=$('#sheet'),toastEl=$('#toast');
 const cache={};const j=async u=>{const r=await fetch(u);if(!r.ok)throw new Error('Could not load '+u);return r.json()};
 const memo=(k,f)=>cache[k]??=f().catch(e=>{delete cache[k];throw e});
@@ -179,6 +180,7 @@ document.addEventListener('click',e=>{const t=e.target.closest('[data-tr]');if(t
  if(!view.contains(e.target)||e.target.closest('a'))return;const swe=e.target.closest('.sw');if(swe){openStrong(swe.dataset.s,swe.textContent);return}const vn=e.target.closest('[data-vn]'),v=e.target.closest('.v');if(!v||v.classList.contains('empty'))return;
  if(!vn&&v.classList.contains('sc')){location.hash='#/scene/'+(v.dataset.scene||'gen-1-creation');return}openVerse(cur.b,cur.c,+v.dataset.v)});
 view.addEventListener('submit',e=>{e.preventDefault();const q=view.querySelector('#sq').value.trim();if(!q)return;const h='#/search/'+encodeURIComponent(q);if(location.hash===h){last=null;route().then(()=>toast('Results refreshed'))}else location.hash=h});
+const lwFail=e=>{console.error(e);document.getElementById('view').innerHTML='<section class="block lwfail"><h1 class="display sm">Living Word could not start</h1><p class="dim">Something did not load. Check your connection and try again.</p><button class="btn gold" onclick="location.reload()">Try again</button></section>'};
 (async()=>{[SCENES,META]=await Promise.all([j('data/scenes/index.json'),j('data/books.json')]);const idx=await j('data/people/index.json');PEOPLE=await Promise.all(idx.map(p=>j('data/people/'+p.id+'.json')));PEOPLE.forEach(p=>p._nv=new Set(p.nameVerses));const ai=await j('data/angels/index.json');ANGELS=await Promise.all(ai.map(x=>j('data/angels/'+x.id+'.json')));FL=await j('data/flags.json').catch(()=>FL);PEOPLE.forEach(p=>{if(!p.portrait&&FL.on['portrait.'+p.id])p.portrait='art/people/'+p.id+'.jpg'});ANGELS.forEach(x=>{if(FL.on['angel.'+x.id])x.art='art/angels/'+x.id+'.jpg'});
  const target=location.hash||'#/';routeHash=target;history.replaceState({lw:'base'},'','#/');history.pushState({lw:'app'},'','#/');if(target!=='#/'&&target!=='#')history.pushState({lw:'app'},'',target);
  const openPanels=()=>(sheet.hidden?0:1)+(modal.hidden?0:1)+(document.getElementById('cpv')?1:0);
@@ -186,7 +188,7 @@ addEventListener('popstate',e=>{const hh=location.hash||'#/';if(hh===routeHash){
  if(openPanels()>((e.state&&e.state.panel)?1:0)){const cv=document.getElementById('cpv');if(cv&&sheet.hidden&&modal.hidden)cv.remove();else if(!sheet.hidden){sheet.hidden=true;sheet.innerHTML=''}else{modal.hidden=true;modalCb=null}}return}
  routeHash=hh;const hasPanel=!!(history.state&&history.state.panel);if(e.state&&e.state.lw==='base'){if(player){player.destroy();player=null}history.pushState({lw:'app'},'','#/');if(!hasPanel){ask('Leave Living Word?',[['stay','Stay'],['leave','Leave']],m=>{if(m==='leave'){history.go(-2);setTimeout(()=>window.close(),300)}})}last=null;return route()}
  const n=hasPanel?0:openPanels();route()});
-addEventListener('hashchange',()=>{if((location.hash||'#/')===routeHash)return;routeHash=location.hash;const n=openPanels();route()});route()})();
+addEventListener('hashchange',()=>{if((location.hash||'#/')===routeHash)return;routeHash=location.hash;const n=openPanels();route()});route()})().catch(lwFail);
 /* Scene map: one inline preview at a time, below the tapped chapter's book row; Back or red X closes it */
 document.addEventListener('click',e=>{const x=e.target.closest('[data-cpvx]');if(x){const v=document.getElementById('cpv');if(v)v.remove();dropPanel();return}
  const c=e.target.closest('a.cc[data-cv]');if(!c||!view.contains(c))return;e.preventDefault();const b=c.dataset.b,n=+c.dataset.c,old=document.getElementById('cpv');if(old)old.remove();
@@ -194,3 +196,5 @@ document.addEventListener('click',e=>{const x=e.target.closest('[data-cpvx]');if
  const v=document.createElement('div');v.id='cpv';v.className='cpv';v.setAttribute('role','dialog');
  v.innerHTML='<button class="x" data-cpvx aria-label="Close preview">'+I.x+'</button><p class="eyebrow">'+esc(refLabel(b,n))+'</p>'+sc.map(s=>'<div class="cpr"><h3>'+esc(s.title)+'</h3><p class="dim">'+(s.status==='ready'?'Scene ready':'Coming soon')+'</p><div class="row">'+(s.status==='ready'?'<a class="btn gold" href="#/scene/'+s.id+'">Watch</a>':'')+'<a class="btn" href="#/read/'+b+'/'+n+'">Read chapter</a></div></div>').join('');
  c.closest('.cbook').appendChild(v);pushPanel();v.scrollIntoView({block:'nearest',behavior:'smooth'})});
+
+(()=>{const chk=()=>fetch('version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(v=>{if(!v||!v.build||v.build===LWV)return;const K='lw.reload.'+v.build;if(sessionStorage.getItem(K))return;sessionStorage.setItem(K,'1');const u=new URL(location.href);u.searchParams.set('v',v.build);location.replace(u.href)}).catch(()=>{});chk();document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')chk()})})();

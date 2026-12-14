@@ -162,3 +162,5 @@ textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:#000
 /* Devotionals (0.1.17) */
 .ptabs{grid-template-columns:repeat(5,1fr)}.ptabs a{font-size:11.5px;padding:10px 1px}
 .dvb{line-height:1.7;font-size:17px;margin:12px 0}.dvpr{margin:16px 0;padding:10px 14px;border-left:3px solid var(--gold);font-style:italic;color:#fff3d6;line-height:1.6}
+
+.lwfail{text-align:center;padding:60px 20px}.lwfail .btn{margin-top:14px}
