@@ -1,8 +1,18 @@
 
-import {qrSvg} from './qr.js?v=0.1.35-ef4a90f4';
+import {qrSvg} from './qr.js?v=0.1.36-c1a8492d';
 let C=null;
-export const teachOn=()=>C.st.get('teach',false)===true;
-const outs=()=>C.st.get('outlines',[]);
+let ED={edition:'standard',salt:'',codeHash:''};
+export async function loadEdition(){try{const d=await (await fetch('data/edition.json',{cache:'no-store'})).json();if(d&&typeof d==='object'&&(d.edition==='standard'||d.edition==='teaching'))ED={edition:d.edition,salt:typeof d.salt==='string'?d.salt.slice(0,128):'',codeHash:typeof d.codeHash==='string'?d.codeHash.toLowerCase():''}}catch(e){}}
+export const teachOn=()=>ED.edition==='teaching'||C.st.get('teachUnlock',false)===true;
+const hex=b=>[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('');
+async function checkCode(code){if(!ED.codeHash||!crypto.subtle)return false;const h=hex(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(ED.salt+code)));let d=h.length^ED.codeHash.length;for(let i=0;i<h.length;i++)d|=h.charCodeAt(i)^(ED.codeHash.charCodeAt(i)||0);return d===0}
+function codeEntry(msg){C.view.innerHTML='<section class="page pset">'+XC('#/settings')+C.top()+'<p class="eyebrow">Settings</p><h1 class="display sm">Enter code</h1><p class="dim">Enter the teaching-tools code to unlock Study Builder, Present, split view and the follow-along QR on this device.</p>'
+ +'<form class="sform codeform" id="codef" autocomplete="off"><input id="codein" class="otin" type="text" maxlength="64" placeholder="Code" aria-label="Teaching-tools code" autocapitalize="off" spellcheck="false"><button class="btn gold" type="submit">Unlock</button></form><p class="dim codeerr" id="codeerr" role="alert"></p></section>';
+ const err=C.view.querySelector('#codeerr');err.textContent=msg||'';
+ C.view.querySelector('#codef').onsubmit=async e=>{e.preventDefault();const v=C.view.querySelector('#codein').value.trim().slice(0,64);if(!v){err.textContent='Please enter a code.';return}
+  let ok=false;try{ok=await checkCode(v)}catch(x){}
+  if(ok){C.st.set('teachUnlock',true);C.toast('Teaching tools unlocked');location.hash='#/settings'}else{err.textContent='That code was not recognised. Please check it and try again.'}}}
+const outs=()=>{const O=C.st.get('outlines',[]);if(!Array.isArray(O))return [];return O.filter(o=>o&&typeof o==='object'&&typeof o.id==='string'&&/^[a-z0-9]{1,20}$/.test(o.id)).slice(0,500).map(o=>({id:o.id,t:typeof o.t==='string'?o.t.slice(0,300):'',p:(Array.isArray(o.p)?o.p:[]).filter(x=>x&&typeof x==='object').slice(0,200).map(x=>({h:typeof x.h==='string'?x.h.slice(0,1000):'',r:(Array.isArray(x.r)?x.r:[]).filter(y=>typeof y==='string'&&REF.test(y)).slice(0,100)}))}))};
 const saveOuts=o=>C.st.set('outlines',o);
 const E=s=>C.esc(s);
 const XC=back=>'<a class="xclose" href="'+back+'" aria-label="Close">'+C.I.x+'</a>';
@@ -23,7 +33,18 @@ async function pipe(bytes,stream){const s=new Blob([bytes]).stream().pipeThrough
 async function encodeOutline(o){const raw=new TextEncoder().encode(JSON.stringify({t:o.t,p:o.p.map(x=>[x.h,x.r])}));
  if(window.CompressionStream){try{return 'z'+b64u(await pipe(raw,new CompressionStream('deflate-raw')))}catch(e){}}
  return 'j'+b64u(raw)}
-async function decodeOutline(s){const body=unb64u(s.slice(1));const raw=s[0]==='z'?await pipe(body,new DecompressionStream('deflate-raw')):body;const d=JSON.parse(new TextDecoder().decode(raw));return {t:String(d.t||'Outline'),p:(d.p||[]).map(x=>({h:String(x[0]||''),r:(x[1]||[]).map(String)}))}}
+const MAXH=8192,REF=/^[1-3]?[A-Za-z]{2,6}\.\d{1,3}\.\d{1,3}(-(\d{1,3}\.)?\d{1,3})?$/;
+async function inflateLimited(body){const rd=new Blob([body]).stream().pipeThrough(new DecompressionStream('deflate-raw')).getReader();const parts=[];let n=0;for(;;){const {done,value}=await rd.read();if(done)break;n+=value.length;if(n>MAXH){rd.cancel();throw new Error('big')}parts.push(value)}const out=new Uint8Array(n);let o=0;for(const x of parts){out.set(x,o);o+=x.length}return out}
+async function decodeOutline(s){s=String(s||'');if(!s||s.length>MAXH||!/^[zj][A-Za-z0-9_-]+$/.test(s))throw new Error('bad');
+ const body=unb64u(s.slice(1));if(body.length>MAXH)throw new Error('big');
+ const raw=s[0]==='z'?await inflateLimited(body):body;if(raw.length>MAXH)throw new Error('big');
+ const d=JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(raw));
+ if(!d||typeof d!=='object'||Array.isArray(d))throw new Error('schema');
+ if(d.t!=null&&typeof d.t!=='string')throw new Error('schema');
+ if(!Array.isArray(d.p)||d.p.length>60)throw new Error('schema');
+ const pts=d.p.map(x=>{if(!Array.isArray(x)||x.length<1||x.length>2)throw new Error('schema');const h=x[0]==null?'':x[0];if(typeof h!=='string'||h.length>300)throw new Error('schema');const r=x[1]==null?[]:x[1];if(!Array.isArray(r)||r.length>40)throw new Error('schema');
+  return {h,r:r.map(y=>{if(typeof y!=='string'||!REF.test(y)||!C.bm(y.split('.')[0]))throw new Error('ref');return y})}});
+ return {t:(d.t||'Outline').slice(0,200),p:pts}}
 const PUBLIC_BASE='https://qsentyou.github.io/living-word/';
 const baseUrl=()=>{try{const l=location;if(!/^https?:$/.test(l.protocol))return PUBLIC_BASE;const h=l.hostname.toLowerCase();if(!h||h==='localhost'||h.endsWith('.localhost')||h==='[::1]'||h==='::1'||/^127\./.test(h)||/^0\.0\.0\.0$/.test(h)||/^10\./.test(h)||/^192\.168\./.test(h)||/^172\.(1[6-9]|2\d|3[01])\./.test(h)||/^169\.254\./.test(h)||h==='appassets.androidplatform.net'||h.endsWith('.local'))return PUBLIC_BASE;return l.origin+l.pathname.replace(/[^\/]*$/,'')}catch(e){return PUBLIC_BASE}};
 const followUrl=async o=>baseUrl()+'#/follow/'+await encodeOutline(o);
@@ -46,10 +67,10 @@ function hookPreview(){document.addEventListener('click',e=>{
   e.preventDefault();e.stopPropagation();preview(a.getAttribute('href'))},true)}
 
 /* ---- settings ---- */
-function settings(){const on=teachOn();C.view.innerHTML='<section class="page pset">'+XC('#/')+C.top()+'<p class="eyebrow">Settings</p><h1 class="display sm">Settings</h1>'
- +'<div class="setrow"><div><b>Teaching tools</b><p class="dim">Split view, Study Builder, Present and follow-along QR codes. Off by default. Saved on this device.</p></div><button class="rltog'+(on?' on':'')+'" data-tt="toggle" aria-pressed="'+on+'" aria-label="Teaching tools"><i></i>'+(on?'On':'Off')+'</button></div>'
- +(on?'<div class="row ttlinks"><a class="btn gold" href="#/split">Split view</a><a class="btn gold" href="#/outlines">Study Builder</a></div>':'')
- +'<p class="dim tiny">Verse previews: tap any verse reference to see its text.</p></section>'}
+async function settings(){await loadEdition();const on=teachOn(),ed=ED.edition==='teaching';C.view.innerHTML='<section class="page pset">'+XC('#/')+C.top()+'<p class="eyebrow">Settings</p><h1 class="display sm">Settings</h1>'
+ +'<div class="setrow"><div><b>Teaching tools</b><p class="dim">'+(on?(ed?'Study Builder, Present, split view and follow-along QR codes are included in this edition.':'Study Builder, Present, split view and follow-along QR codes are unlocked on this device.'):'Study Builder, Present, split view and follow-along QR codes. Locked until a code is entered.')+'</p></div><span class="ttstate'+(on?' on':'')+'">'+(on?'Unlocked':'Locked')+'</span></div>'
+ +(on?'<div class="row ttlinks"><a class="btn gold" href="#/split">Split view</a><a class="btn gold" href="#/outlines">Study Builder</a>'+(ed?'':'<button class="btn" data-tt="lock">Lock again</button>')+'</div>':'<div class="row ttlinks"><a class="btn gold" href="#/settings/code">Enter code</a></div>')
+ +'<p class="dim tiny">Verse previews: tap any verse reference to see its text. Follow-along links open for everyone.</p></section>'}
 
 /* ---- split view ---- */
 function pickSide(k,b,c){const B=C.bm(b)||C.bm('Gen');return '<div class="sppick"><select data-sp="b" data-k="'+k+'" aria-label="Book">'+C.META.books.map(x=>'<option value="'+x.id+'"'+(x.id===B.id?' selected':'')+'>'+E(x.name)+'</option>').join('')+'</select><select data-sp="c" data-k="'+k+'" aria-label="Chapter">'+Array.from({length:B.chapters},(_,i)=>'<option'+(i+1===c?' selected':'')+'>'+(i+1)+'</option>').join('')+'</select></div>'}
@@ -60,7 +81,7 @@ async function split(p){if(!teachOn())return off();const a=[p[1]||'Gen',+p[2]||1
  C.view.querySelectorAll('[data-sp]').forEach(s=>s.onchange=()=>{const g=k=>{const bb=C.view.querySelector('[data-sp=b][data-k='+k+']').value;const cs=C.view.querySelector('[data-sp=c][data-k='+k+']');return [bb,s.dataset.k===k&&s.dataset.sp==='b'?1:+cs.value]};const A=g('a'),Bs=g('b');const h='#/split/'+A[0]+'/'+A[1]+'/'+Bs[0]+'/'+Bs[1];if(location.hash===h){split(h.slice(2).split('/'))}else location.hash=h})}
 
 /* ---- study builder ---- */
-function off(){C.view.innerHTML='<section class="page pset">'+XC('#/')+C.top()+'<p class="eyebrow">Teaching tools</p><h1 class="display sm">Teaching tools are off</h1><p class="dim">Turn on Teaching tools in Settings to use this.</p><a class="btn gold" href="#/settings">Open Settings</a></section>'}
+function off(){C.view.innerHTML='<section class="page pset">'+XC('#/')+C.top()+'<p class="eyebrow">Teaching tools</p><h1 class="display sm">Teaching tools are off</h1><p class="dim">Enter the teaching-tools code in Settings to use this.</p><a class="btn gold" href="#/settings/code">Enter code</a></section>'}
 function outlines(){if(!teachOn())return off();const O=outs();C.view.innerHTML='<section class="page pset">'+XC('#/settings')+C.top()+'<p class="eyebrow">Teaching tools</p><h1 class="display sm">Study Builder</h1><p class="dim">Outlines with points and verses. Saved only on this device.</p><div class="row"><button class="btn gold" data-tt="new">New outline</button></div>'
  +(O.length?O.map(o=>'<div class="sitem"><a class="xr" href="#/outline/'+o.id+'"><b>'+E(o.t||'Untitled outline')+'</b><span>'+o.p.length+' point'+(o.p.length===1?'':'s')+'</span></a><button class="btn sm" data-tt="del" data-id="'+o.id+'">Delete</button></div>').join(''):'<p class="dim">No outlines yet.</p>')+'</section>'}
 function outline(id){if(!teachOn())return off();const o=outs().find(x=>x.id===id);if(!o){outlines();return}
@@ -87,14 +108,14 @@ async function present(o,back){const S=await slides(o);let i=0;if(pres)pres.remo
  pres.onclick=e=>{const b=e.target.closest('[data-pr]');if(b){const a=b.dataset.pr;if(a==='close')return close();go(a==='next'?1:-1);return}if(!e.target.closest('button')&&e.clientX>innerWidth/3)go(1)};
  addEventListener('keydown',key);draw()}
 function presentRoute(id){if(!teachOn())return off();const o=outs().find(x=>x.id===id);if(!o)return outlines();present(o,'#/outline/'+id)}
-async function follow(code){let o;try{o=await decodeOutline(code)}catch(e){C.view.innerHTML='<section class="page pset">'+XC('#/')+C.top()+'<p class="dim">This follow-along link could not be read.</p></section>';return}
+async function follow(code){let o;try{o=await decodeOutline(code)}catch(e){C.view.innerHTML='<section class="page pset followbad">'+XC('#/')+C.top()+'<p class="eyebrow">Follow along</p><h1 class="display sm">This link could not be opened</h1><p class="dim">The follow-along link looks incomplete or damaged. Ask the person who shared it to send it again.</p><a class="btn gold" href="#/">Go to Home</a></section>';return}
  const tr=trOf();let h='';for(let i=0;i<o.p.length;i++){const pt=o.p[i];h+='<div class="opt"><div class="opth"><b>'+(i+1)+'.</b><span class="fpth">'+E(pt.h)+'</span></div>';for(const r of pt.r){const vs=await textR(r,tr);h+='<div class="fref"><a class="pref" href="#/read/'+refHref(r)+'">'+E(labelR(r))+'</a><p>'+vs.map(v=>'<sup>'+v.v+'</sup>'+E(v.t)+' ').join('')+'</p></div>'}h+='</div>'}
  C.view.innerHTML='<section class="page pset followp">'+XC('#/')+C.top()+'<p class="eyebrow">Follow along</p><h1 class="display sm">'+E(o.t)+'</h1>'+h+'<div class="row"><button class="btn gold" data-tt="fpres">Present</button></div></section>';
  C.view.querySelector('[data-tt=fpres]').onclick=()=>present(o,null)}
 
 /* ---- actions ---- */
 async function act(b){const a=b.dataset.tt,id=b.dataset.id;let O=outs();
- if(a==='toggle'){C.st.set('teach',!teachOn());return settings()}
+ if(a==='lock'){C.st.set('teachUnlock',false);C.toast('Teaching tools locked');return settings()}
  if(a==='new'){const o={id:Date.now().toString(36),t:'',p:[{h:'',r:[]}]};O.push(o);saveOuts(O);location.hash='#/outline/'+o.id;return}
  if(a==='del'){saveOuts(O.filter(x=>x.id!==id));return outlines()}
  const o=O.find(x=>x.id===id);if(!o)return;
@@ -109,9 +130,9 @@ async function act(b){const a=b.dataset.tt,id=b.dataset.id;let O=outs();
  if(a==='addr'){const inp=C.view.querySelector('[data-rin="'+i+'"]');const r=normRef(inp.value);if(!r){C.toast('Could not read that reference');return}o.p[i].r.push(r)}
  saveOuts(O);outline(id)}
 
-export function initTeach(ctx){C=ctx;hookPreview();
+export function initTeach(ctx){C=ctx;hookPreview();loadEdition();
  document.addEventListener('click',e=>{const b=e.target.closest('[data-tt]');if(b){e.preventDefault();act(b)}});
  addEventListener('hashchange',()=>{if(pres&&!location.hash.startsWith('#/present/')){}}) }
-export async function teachRoute(p){switch(p[0]){case 'settings':settings();return true;case 'split':await split(p);return true;case 'outlines':outlines();return true;case 'outline':outline(p[1]);return true;case 'present':presentRoute(p[1]);return true;case 'follow':await follow(p[1]||'');return true}return false}
+export async function teachRoute(p){switch(p[0]){case 'settings':if(p[1]==='code'){await loadEdition();if(teachOn()){settings();return true}codeEntry();return true}await settings();return true;case 'split':await split(p);return true;case 'outlines':outlines();return true;case 'outline':outline(p[1]);return true;case 'present':presentRoute(p[1]);return true;case 'follow':await follow(p[1]||'');return true}return false}
 export function settingsLink(){return '<a class="setlink" href="#/settings" aria-label="Settings">Settings</a>'}
 export function teachLinks(){return teachOn()?'<a href="#/split"><span>Split view</span></a><a href="#/outlines"><span>Study Builder</span></a>':''}

@@ -1,0 +1,6 @@
+{
+  "edition": "standard",
+  "salt": "72feac97207f4219577fd6dc018c6161",
+  "codeHash": "b85693f09e2cfb75f83bab3888ec1dcdfb565f7e189856166bdbc50684181ed5",
+  "_note": "codeHash = SHA-256 of salt + code (UTF-8). Placeholder code in use until SIC sends the real hash."
+}
