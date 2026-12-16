@@ -1,5 +1,5 @@
 
-import {qrSvg} from './qr.js?v=0.1.36-c1a8492d';
+import {qrSvg} from './qr.js?v=0.1.37-8210421f';
 let C=null;
 let ED={edition:'standard',salt:'',codeHash:''};
 export async function loadEdition(){try{const d=await (await fetch('data/edition.json',{cache:'no-store'})).json();if(d&&typeof d==='object'&&(d.edition==='standard'||d.edition==='teaching'))ED={edition:d.edition,salt:typeof d.salt==='string'?d.salt.slice(0,128):'',codeHash:typeof d.codeHash==='string'?d.codeHash.toLowerCase():''}}catch(e){}}
@@ -7,9 +7,9 @@ export const teachOn=()=>ED.edition==='teaching'||C.st.get('teachUnlock',false)=
 const hex=b=>[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('');
 async function checkCode(code){if(!ED.codeHash||!crypto.subtle)return false;const h=hex(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(ED.salt+code)));let d=h.length^ED.codeHash.length;for(let i=0;i<h.length;i++)d|=h.charCodeAt(i)^(ED.codeHash.charCodeAt(i)||0);return d===0}
 function codeEntry(msg){C.view.innerHTML='<section class="page pset">'+XC('#/settings')+C.top()+'<p class="eyebrow">Settings</p><h1 class="display sm">Enter code</h1><p class="dim">Enter the teaching-tools code to unlock Study Builder, Present, split view and the follow-along QR on this device.</p>'
- +'<form class="sform codeform" id="codef" autocomplete="off"><input id="codein" class="otin" type="text" maxlength="64" placeholder="Code" aria-label="Teaching-tools code" autocapitalize="off" spellcheck="false"><button class="btn gold" type="submit">Unlock</button></form><p class="dim codeerr" id="codeerr" role="alert"></p></section>';
+ +'<form class="sform codeform" id="codef" autocomplete="off"><input id="codein" class="otin" type="text" inputmode="numeric" maxlength="64" placeholder="Code" aria-label="Teaching-tools code" autocapitalize="off" spellcheck="false"><button class="btn gold" type="submit">Unlock</button></form><p class="dim codeerr" id="codeerr" role="alert"></p></section>';
  const err=C.view.querySelector('#codeerr');err.textContent=msg||'';
- C.view.querySelector('#codef').onsubmit=async e=>{e.preventDefault();const v=C.view.querySelector('#codein').value.trim().slice(0,64);if(!v){err.textContent='Please enter a code.';return}
+ C.view.querySelector('#codef').onsubmit=async e=>{e.preventDefault();const v=C.view.querySelector('#codein').value.trim().replace(/[\s\-.()]/g,'').slice(0,64);if(!v){err.textContent='Please enter a code.';return}
   let ok=false;try{ok=await checkCode(v)}catch(x){}
   if(ok){C.st.set('teachUnlock',true);C.toast('Teaching tools unlocked');location.hash='#/settings'}else{err.textContent='That code was not recognised. Please check it and try again.'}}}
 const outs=()=>{const O=C.st.get('outlines',[]);if(!Array.isArray(O))return [];return O.filter(o=>o&&typeof o==='object'&&typeof o.id==='string'&&/^[a-z0-9]{1,20}$/.test(o.id)).slice(0,500).map(o=>({id:o.id,t:typeof o.t==='string'?o.t.slice(0,300):'',p:(Array.isArray(o.p)?o.p:[]).filter(x=>x&&typeof x==='object').slice(0,200).map(x=>({h:typeof x.h==='string'?x.h.slice(0,1000):'',r:(Array.isArray(x.r)?x.r:[]).filter(y=>typeof y==='string'&&REF.test(y)).slice(0,100)}))}))};
@@ -40,9 +40,9 @@ async function decodeOutline(s){s=String(s||'');if(!s||s.length>MAXH||!/^[zj][A-
  const raw=s[0]==='z'?await inflateLimited(body):body;if(raw.length>MAXH)throw new Error('big');
  const d=JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(raw));
  if(!d||typeof d!=='object'||Array.isArray(d))throw new Error('schema');
- if(d.t!=null&&typeof d.t!=='string')throw new Error('schema');
+ if(d.t!=null&&(typeof d.t!=='string'||/[<>]/.test(d.t)))throw new Error('schema');
  if(!Array.isArray(d.p)||d.p.length>60)throw new Error('schema');
- const pts=d.p.map(x=>{if(!Array.isArray(x)||x.length<1||x.length>2)throw new Error('schema');const h=x[0]==null?'':x[0];if(typeof h!=='string'||h.length>300)throw new Error('schema');const r=x[1]==null?[]:x[1];if(!Array.isArray(r)||r.length>40)throw new Error('schema');
+ const pts=d.p.map(x=>{if(!Array.isArray(x)||x.length<1||x.length>2)throw new Error('schema');const h=x[0]==null?'':x[0];if(typeof h!=='string'||h.length>300||/[<>]/.test(h))throw new Error('schema');const r=x[1]==null?[]:x[1];if(!Array.isArray(r)||r.length>40)throw new Error('schema');
   return {h,r:r.map(y=>{if(typeof y!=='string'||!REF.test(y)||!C.bm(y.split('.')[0]))throw new Error('ref');return y})}});
  return {t:(d.t||'Outline').slice(0,200),p:pts}}
 const PUBLIC_BASE='https://qsentyou.github.io/living-word/';

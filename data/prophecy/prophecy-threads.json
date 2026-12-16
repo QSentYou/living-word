@@ -1,0 +1,2817 @@
+{
+ "id": "prophecy-threads",
+ "title": "Prophecy threads",
+ "version": 1,
+ "refFormat": "Book.chapter.verse (book ids from site/data/books.json; ranges Book.chapter.start-end within one chapter)",
+ "note": "Old Testament prophecy paired with New Testament or later fulfillment. All text is original to Living Word. Verses are cited, not quoted; display text comes from site/data/kjv or site/data/bsb.",
+ "confidenceLegend": {
+  "explicit": "The fulfillment text itself cites or applies the prophecy (for example 'that it might be fulfilled', or 'according to the word of the LORD' in later OT history).",
+  "traditional": "The link rests on traditional or typological Christian interpretation; the fulfillment text does not cite the prophecy."
+ },
+ "categories": [
+  {
+   "id": "promises-lineage",
+   "name": "Promises and lineage",
+   "summary": "Early promises and the Messiah's descent from Abraham, Judah and David.",
+   "threadIds": [
+    "seed-of-the-woman",
+    "seed-of-abraham",
+    "sceptre-of-judah",
+    "star-out-of-jacob",
+    "prophet-like-moses",
+    "son-of-david",
+    "root-of-jesse",
+    "child-born-mighty-god"
+   ]
+  },
+  {
+   "id": "birth-childhood",
+   "name": "Birth and childhood",
+   "summary": "The birth, birthplace and early life of Jesus.",
+   "threadIds": [
+    "born-of-a-virgin",
+    "born-in-bethlehem",
+    "out-of-egypt",
+    "rachel-weeping",
+    "called-a-nazarene"
+   ]
+  },
+  {
+   "id": "forerunner",
+   "name": "The forerunner",
+   "summary": "The messenger who prepares the way.",
+   "threadIds": [
+    "voice-in-the-wilderness",
+    "messenger-before-me",
+    "elijah-to-come"
+   ]
+  },
+  {
+   "id": "ministry",
+   "name": "Ministry",
+   "summary": "Jesus' public ministry, teaching and works.",
+   "threadIds": [
+    "light-in-galilee",
+    "anointed-to-preach",
+    "servant-to-the-nations",
+    "bore-our-sicknesses",
+    "healing-signs",
+    "teaching-in-parables",
+    "zeal-for-your-house",
+    "unbelief",
+    "ears-dull-of-hearing",
+    "triumphal-entry"
+   ]
+  },
+  {
+   "id": "passion",
+   "name": "Betrayal, suffering and death",
+   "summary": "The betrayal, trial, crucifixion and burial.",
+   "threadIds": [
+    "betrayed-by-a-friend",
+    "hated-without-cause",
+    "thirty-pieces-of-silver",
+    "judas-office-taken",
+    "smitten-shepherd",
+    "smitten-and-spat-upon",
+    "silent-before-accusers",
+    "mocked-trusted-in-god",
+    "pierced-hands-and-feet",
+    "numbered-with-transgressors",
+    "garments-divided-lots",
+    "gall-and-vinegar",
+    "forsaken-cry",
+    "no-bone-broken",
+    "pierced-side",
+    "wounded-for-our-transgressions",
+    "buried-with-the-rich"
+   ]
+  },
+  {
+   "id": "resurrection-exaltation",
+   "name": "Resurrection and exaltation",
+   "summary": "Rising from the dead, ascension, and reign at God's right hand.",
+   "threadIds": [
+    "not-see-corruption",
+    "raised-the-third-day",
+    "rejected-cornerstone",
+    "ascended-on-high",
+    "son-this-day",
+    "sit-at-my-right-hand",
+    "priest-of-melchizedek"
+   ]
+  },
+  {
+   "id": "new-covenant-nations",
+   "name": "New covenant, Spirit and nations",
+   "summary": "The new covenant, the outpoured Spirit, and the gospel going to the nations.",
+   "threadIds": [
+    "new-covenant",
+    "spirit-poured-out",
+    "light-to-the-gentiles",
+    "stumbling-stone",
+    "deliverer-from-zion"
+   ]
+  },
+  {
+   "id": "historical",
+   "name": "Historical fulfillments",
+   "summary": "Prophecies fulfilled in later Old Testament or recorded history.",
+   "threadIds": [
+    "josiah-named",
+    "jericho-rebuilt",
+    "babylon-seventy-years",
+    "cyrus-named",
+    "fall-of-babylon",
+    "tyre-destroyed",
+    "seventy-weeks"
+   ]
+  }
+ ],
+ "threads": [
+  {
+   "id": "seed-of-the-woman",
+   "category": "promises-lineage",
+   "title": "The seed of the woman",
+   "prophecy": [
+    "Gen.3.15"
+   ],
+   "fulfillment": [
+    "Gal.4.4",
+    "Rom.16.20"
+   ],
+   "summary": "God promises that the woman's seed will crush the serpent; Christians commonly see this fulfilled in Christ, born of a woman.",
+   "confidence": "traditional",
+   "disputed": true,
+   "disputeNote": "Read by many Christians as the first Messianic promise; others read it as enmity between humanity and the serpent, and the link to Gal 4:4 is not stated by the NT."
+  },
+  {
+   "id": "seed-of-abraham",
+   "category": "promises-lineage",
+   "title": "Blessing to all nations through Abraham's seed",
+   "prophecy": [
+    "Gen.12.3",
+    "Gen.22.18"
+   ],
+   "fulfillment": [
+    "Gal.3.8",
+    "Gal.3.16"
+   ],
+   "summary": "God promises Abraham that all nations will be blessed through him and his seed; Paul applies the promise and the seed to Christ.",
+   "confidence": "explicit",
+   "disputed": false
+  },
+  {
+   "id": "sceptre-of-judah",
+   "category": "promises-lineage",
+   "title": "The sceptre from Judah",
+   "prophecy": [
+    "Gen.49.10"
+   ],
+   "fulfillment": [
+    "Heb.7.14",
+    "Rev.5.5"
+   ],
+   "summary": "Jacob foretells that rule will remain with Judah; Jesus is identified as the Lion of the tribe of Judah.",
+   "confidence": "traditional",
+   "disputed": true,
+   "disputeNote": "The meaning of 'Shiloh' in Gen 49:10 is debated, and the NT names Jesus' tribe (Heb 7:14) without quoting this verse."
+  },
+  {
+   "id": "star-out-of-jacob",
+   "category": "promises-lineage",
+   "title": "A star out of Jacob",
+   "prophecy": [
+    "Num.24.17"
+   ],
+   "fulfillment": [
+    "Matt.2.2",
+    "Rev.22.16"
+   ],
+   "summary": "Balaam foresees a star and sceptre rising from Israel; the star at Jesus' birth and his title 'bright and morning star' are traditionally linked to it.",
+   "confidence": "traditional",
+   "disputed": true,
+   "disputeNote": "Matthew does not quote Num 24:17 for the star the wise men saw, so the link is traditional."
+  },
+  {
+   "id": "prophet-like-moses",
+   "category": "promises-lineage",
+   "title": "A prophet like Moses",
+   "prophecy": [
+    "Deut.18.15",
+    "Deut.18.18"
+   ],
+   "fulfillment": [
+    "Acts.3.22-23",
+    "Acts.7.37"
+   ],
+   "summary": "Moses foretells a prophet like himself whom the people must hear; Peter and Stephen apply this to Jesus.",
+   "confidence": "explicit",
+   "disputed": false
+  },
+  {
+   "id": "son-of-david",
+   "category": "promises-lineage",
+   "title": "David's throne established forever",
+   "prophecy": [
+    "2Sam.7.12-13",
+    "2Sam.7.16"
+   ],
+   "fulfillment": [
+    "Luke.1.32-33",
+    "Acts.2.30",
+    "Heb.1.5"
+   ],
+   "summary": "God promises David an everlasting throne for his offspring; Gabriel tells Mary her son will receive David's throne, and Hebrews applies 'I will be to him a Father' to the Son.",
+   "confidence": "explicit",
+   "disputed": false
+  },
+  {
+   "id": "root-of-jesse",
+   "category": "promises-lineage",
+   "title": "A Branch from Jesse's roots",
+   "prophecy": [
+    "Isa.11.1",
+    "Isa.11.10"
+   ],
+   "fulfillment": [
+    "Rom.15.12"
+   ],
+   "summary": "Isaiah foretells a shoot from Jesse's stump to whom the nations will seek; Paul quotes this of Christ.",
+   "confidence": "explicit",
+   "disputed": false
+  },
+  {
+   "id": "child-born-mighty-god",
+   "category": "promises-lineage",
+   "title": "A child born, called Mighty God",
+   "prophecy": [
+    "Isa.9.6-7"
+   ],
+   "fulfillment": [
+    "Luke.1.32-33"
+   ],
+   "summary": "Isaiah promises a royal child whose government and peace will have no end; Christians traditionally see this in Jesus.",
+   "confidence": "traditional",
+   "disputed": true,
+   "disputeNote": "Luke echoes the promise of David's throne but does not quote Isa 9:6, and interpreters differ on how the titles apply."
+  },
+  {
+   "id": "born-of-a-virgin",
+   "category": "birth-childhood",
+   "title": "Born of a virgin, called Immanuel",
+   "prophecy": [
+    "Isa.7.14"
+   ],
+   "fulfillment": [
+    "Matt.1.22-23"
+   ],
+   "summary": "Isaiah gives a sign that a virgin will bear a son called Immanuel; Matthew says this was fulfilled in Jesus' birth.",
+   "confidence": "explicit",
+   "disputed": true,
+   "disputeNote": "The Hebrew 'almah' in Isa 7:14 can mean 'young woman', and some read the sign as belonging first to Isaiah's own time."
+  },
+  {
+   "id": "born-in-bethlehem",
+   "category": "birth-childhood",
+   "title": "Born in Bethlehem",
+   "prophecy": [
+    "Mic.5.2"
+   ],
+   "fulfillment": [
+    "Matt.2.5-6",
+    "John.7.42"
+   ],
+   "summary": "Micah foretells a ruler coming from Bethlehem; the chief priests quote it to Herod, and John 7:42 recalls it.",
+   "confidence": "explicit",
+   "disputed": false
+  },
+  {
+   "id": "out-of-egypt",
+   "category": "birth-childhood",
+   "title": "Called out of Egypt",
+   "prophecy": [
+    "Hos.11.1"
+   ],
+   "fulfillment": [
+    "Matt.2.15"
+   ],
+   "summary": "Hosea recalls God calling his son Israel out of Egypt; Matthew says this was fulfilled when Jesus returned from Egypt.",
+   "confidence": "explicit",
+   "disputed": false
+  },
+  {
+   "id": "rachel-weeping",
+   "category": "birth-childhood",
+   "title": "Rachel weeping for her children",
+   "prophecy": [
+    "Jer.31.15"
+   ],
+   "fulfillment": [
+    "Matt.2.17-18"
+   ],
+   "summary": "Jeremiah pictures Rachel weeping for her children; Matthew says this was fulfilled in Herod's killing of the children of Bethlehem.",
+   "confidence": "explicit",
+   "disputed": false
+  },
+  {
+   "id": "called-a-nazarene",
+   "category": "birth-childhood",
+   "title": "Called a Nazarene",
+   "prophecy": [
+    "Isa.11.1"
+   ],
+   "fulfillment": [
+    "Matt.2.23"
+   ],
+   "summary": "Matthew says Jesus' home in Nazareth fulfilled the prophets' word that he would be called a Nazarene; the source text is not named.",
+   "confidence": "explicit",
+   "disputed": true,
+   "disputeNote": "Matt 2:23 cites 'the prophets' without naming a passage; the link to the 'Branch' (Hebrew netser) of Isa 11:1 is traditional, and other proposed sources exist."
+  },
+  {
+   "id": "voice-in-the-wilderness",
+   "category": "forerunner",
+   "title": "A voice crying in the wilderness",
+   "prophecy": [
+    "Isa.40.3"
+   ],
+   "fulfillment": [
+    "Matt.3.3",
+    "Mark.1.3",
+    "Luke.3.4"
+   ],
+   "summary": "Isaiah hears a voice calling to prepare the way of the LORD; the Gospels identify this voice as John the Baptist.",
+   "confidence": "explicit",
+   "disputed": false
+  },
+  {
+   "id": "messenger-before-me",
+   "category": "forerunner",
+   "title": "My messenger who prepares the way",
+   "prophecy": [
+    "Mal.3.1"
+   ],
+   "fulfillment": [
+    "Matt.11.10",
+    "Mark.1.2"
+   ],
+   "summary": "Malachi foretells a messenger who prepares the way before the Lord; Jesus says this was written of John.",
+   "confidence": "explicit",
+   "disputed": false
+  },
+  {
+   "id": "elijah-to-come",
+   "category": "forerunner",
+   "title": "Elijah sent before the day of the LORD",
+   "prophecy": [
+    "Mal.4.5"
+   ],
+   "fulfillment": [
+    "Matt.11.14",
+    "Matt.17.12"
+   ],
+   "summary": "Malachi promises Elijah before the day of the LORD; Jesus says John is the Elijah who was to come.",
+   "confidence": "explicit",
+   "disputed": false
+  },
+  {
+   "id": "light-in-galilee",
+   "category": "ministry",
+   "title": "Light in Galilee of the nations",
+   "prophecy": [
+    "Isa.9.1-2"
+   ],
+   "fulfillment": [
+    "Matt.4.14-16"
+   ],
+   "summary": "Isaiah promises light to the lands of Zebulun and Naphtali; Matthew says this was fulfilled when Jesus began his ministry in Galilee.",
+   "confidence": "explicit",
+   "disputed": false
+  },
+  {
+   "id": "anointed-to-preach",
+   "category": "ministry",
+   "title": "Anointed to preach good news",
+   "prophecy": [
+    "Isa.61.1-2"
+   ],
+   "fulfillment": [
+    "Luke.4.18-21"
+   ],
+   "summary": "Isaiah's servant says the Spirit of the Lord is upon him to preach good tidings; Jesus reads this in Nazareth and says it is fulfilled.",
+   "confidence": "explicit",
+   "disputed": false
+  },
+  {
+   "id": "servant-to-the-nations",
+   "category": "ministry",
+   "title": "The gentle servant",
+   "prophecy": [
+    "Isa.42.1-4"
+   ],
+   "fulfillment": [
+    "Matt.12.17-21"
+   ],
+   "summary": "Isaiah describes God's chosen servant who will not cry out in the streets; Matthew says this was fulfilled in Jesus.",
+   "confidence": "explicit",
+   "disputed": false
+  },
+  {
+   "id": "bore-our-sicknesses",
+   "category": "ministry",
+   "title": "He bore our sicknesses",
+   "prophecy": [
+    "Isa.53.4"
+   ],
+   "fulfillment": [
+    "Matt.8.17"
+   ],
+   "summary": "Isaiah says the servant bore our griefs and sorrows; Matthew applies this to Jesus' healings.",
+   "confidence": "explicit",
+   "disputed": false
+  },
+  {
+   "id": "healing-signs",
+   "category": "ministry",
+   "title": "The blind see and the deaf hear",
+   "prophecy": [
+    "Isa.35.5-6"
+   ],
+   "fulfillment": [
+    "Matt.11.5"
+   ],
+   "summary": "Isaiah foretells the eyes of the blind opened and the ears of the deaf unstopped; Jesus points to such works when answering John.",
+   "confidence": "traditional",
+   "disputed": true,
+   "disputeNote": "Jesus describes his works in words close to Isa 35:5-6 but does not say the prophecy is fulfilled."
+  },
+  {
+   "id": "teaching-in-parables",
+   "category": "ministry",
+   "title": "Speaking in parables",
+   "prophecy": [
+    "Ps.78.2"
+   ],
+   "fulfillment": [
+    "Matt.13.35"
+   ],
+   "summary": "The psalmist opens his mouth in a parable; Matthew says Jesus' teaching in parables fulfilled this.",
+   "confidence": "explicit",
+   "disputed": false
+  },
+  {
+   "id": "zeal-for-your-house",
+   "category": "ministry",
+   "title": "Zeal for God's house",
+   "prophecy": [
+    "Ps.69.9"
+   ],
+   "fulfillment": [
+    "John.2.17"
+   ],
+   "summary": "The psalmist says zeal for God's house consumes him; John says the disciples remembered this when Jesus cleared the temple.",
+   "confidence": "explicit",
+   "disputed": false
+  },
+  {
+   "id": "unbelief",
+   "category": "ministry",
+   "title": "Who has believed our report?",
+   "prophecy": [
+    "Isa.53.1"
+   ],
+   "fulfillment": [
+    "John.12.38",
+    "Rom.10.16"
+   ],
+   "summary": "Isaiah asks who has believed the message; John says this was fulfilled in the unbelief Jesus met, and Paul quotes it.",
+   "confidence": "explicit",
+   "disputed": false
+  },
+  {
+   "id": "ears-dull-of-hearing",
+   "category": "ministry",
+   "title": "Hearing but not understanding",
+   "prophecy": [
+    "Isa.6.9-10"
+   ],
+   "fulfillment": [
+    "Matt.13.14-15",
+    "John.12.40"
+   ],
+   "summary": "Isaiah is told the people will hear but not understand; Matthew says this prophecy was fulfilled in them.",
+   "confidence": "explicit",
+   "disputed": false
+  },
+  {
+   "id": "triumphal-entry",
+   "category": "ministry",
+   "title": "The king comes riding on a donkey",
+   "prophecy": [
+    "Zech.9.9"
+   ],
+   "fulfillment": [
+    "Matt.21.4-5",
+    "John.12.14-15"
+   ],
+   "summary": "Zechariah foretells Zion's king coming lowly, riding on a donkey; Matthew and John say this was fulfilled when Jesus entered Jerusalem.",
+   "confidence": "explicit",
+   "disputed": false
+  },
+  {
+   "id": "betrayed-by-a-friend",
+   "category": "passion",
+   "title": "Betrayed by a trusted friend",
+   "prophecy": [
+    "Ps.41.9"
+   ],
+   "fulfillment": [
+    "John.13.18"
+   ],
+   "summary": "The psalmist's close friend lifts his heel against him; Jesus says this scripture would be fulfilled in his betrayal.",
+   "confidence": "explicit",
+   "disputed": false
+  },
+  {
+   "id": "hated-without-cause",
+   "category": "passion",
+   "title": "Hated without a cause",
+   "prophecy": [
+    "Ps.69.4"
+   ],
+   "fulfillment": [
+    "John.15.25"
+   ],
+   "summary": "The psalmist is hated without cause; Jesus says this fulfilled the word written in their law.",
+   "confidence": "explicit",
+   "disputed": false
+  },
+  {
+   "id": "thirty-pieces-of-silver",
+   "category": "passion",
+   "title": "Thirty pieces of silver and the potter",
+   "prophecy": [
+    "Zech.11.12-13"
+   ],
+   "fulfillment": [
+    "Matt.26.15",
+    "Matt.27.9-10"
+   ],
+   "summary": "Zechariah is paid thirty pieces of silver, cast to the potter; Matthew says this was fulfilled when Judas was paid and the money bought the potter's field.",
+   "confidence": "explicit",
+   "disputed": true,
+   "disputeNote": "Matt 27:9 attributes the words to Jeremiah, though they closely match Zech 11:12-13; why is debated."
+  },
+  {
+   "id": "judas-office-taken",
+   "category": "passion",
+   "title": "Another takes his office",
+   "prophecy": [
+    "Ps.69.25",
+    "Ps.109.8"
+   ],
+   "fulfillment": [
+    "Acts.1.16",
+    "Acts.1.20"
+   ],
+   "summary": "The psalms speak of a desolated dwelling and an office taken by another; Peter says scripture about Judas had to be fulfilled.",
+   "confidence": "explicit",
+   "disputed": false
+  },
+  {
+   "id": "smitten-shepherd",
+   "category": "passion",
+   "title": "Strike the shepherd, the sheep scatter",
+   "prophecy": [
+    "Zech.13.7"
+   ],
+   "fulfillment": [
+    "Matt.26.31",
+    "Mark.14.27"
+   ],
+   "summary": "Zechariah says the shepherd will be struck and the sheep scattered; Jesus says this was written of the disciples leaving him.",
+   "confidence": "explicit",
+   "disputed": false
+  },
+  {
+   "id": "smitten-and-spat-upon",
+   "category": "passion",
+   "title": "Back to the smiters, face to spitting",
+   "prophecy": [
+    "Isa.50.6"
+   ],
+   "fulfillment": [
+    "Matt.26.67"
+   ],
+   "summary": "Isaiah's servant gives his back to those who strike and his face to spitting; the Gospels record this happening to Jesus without quoting the verse.",
+   "confidence": "traditional",
+   "disputed": false
+  },
+  {
+   "id": "silent-before-accusers",
+   "category": "passion",
+   "title": "Silent as a lamb led to slaughter",
+   "prophecy": [
+    "Isa.53.7"
+   ],
+   "fulfillment": [
+    "Acts.8.32-35"
+   ],
+   "summary": "Isaiah's servant is silent like a lamb led to slaughter; Philip explains to the Ethiopian that this passage is about Jesus.",
+   "confidence": "explicit",
+   "disputed": false
+  },
+  {
+   "id": "mocked-trusted-in-god",
+   "category": "passion",
+   "title": "Mocked: he trusted in God",
+   "prophecy": [
+    "Ps.22.7-8"
+   ],
+   "fulfillment": [
+    "Matt.27.43"
+   ],
+   "summary": "Psalm 22 describes mockers saying the sufferer trusted in the LORD to deliver him; Matthew records the same taunt at the cross without quoting the psalm.",
+   "confidence": "traditional",
+   "disputed": false
+  },
+  {
+   "id": "pierced-hands-and-feet",
+   "category": "passion",
+   "title": "Pierced hands and feet",
+   "prophecy": [
+    "Ps.22.16"
+   ],
+   "fulfillment": [
+    "John.20.25"
+   ],
+   "summary": "Psalm 22 speaks of the sufferer's hands and feet being pierced; Christians traditionally link this to the crucifixion and the nail marks.",
+   "confidence": "traditional",
+   "disputed": true,
+   "disputeNote": "The Hebrew of Ps 22:16 is disputed ('pierced' vs 'like a lion'), and John does not quote the psalm."
+  },
+  {
+   "id": "numbered-with-transgressors",
+   "category": "passion",
+   "title": "Numbered with the transgressors",
+   "prophecy": [
+    "Isa.53.12"
+   ],
+   "fulfillment": [
+    "Luke.22.37"
+   ],
+   "summary": "Isaiah says the servant was numbered with the transgressors; Jesus says this scripture must be accomplished in him.",
+   "confidence": "explicit",
+   "disputed": false
+  },
+  {
+   "id": "garments-divided-lots",
+   "category": "passion",
+   "title": "Garments divided, lots cast",
+   "prophecy": [
+    "Ps.22.18"
+   ],
+   "fulfillment": [
+    "John.19.24",
+    "Matt.27.35"
+   ],
+   "summary": "Psalm 22 says they divided the sufferer's garments and cast lots; John says this fulfilled scripture when the soldiers cast lots for Jesus' clothing.",
+   "confidence": "explicit",
+   "disputed": true,
+   "disputeNote": "The KJV of Matt 27:35 includes the fulfillment clause, but the BSB omits it as not found in the earliest manuscripts; John 19:24 states the fulfillment in both."
+  },
+  {
+   "id": "gall-and-vinegar",
+   "category": "passion",
+   "title": "Gall for food, vinegar for thirst",
+   "prophecy": [
+    "Ps.69.21"
+   ],
+   "fulfillment": [
+    "Matt.27.34",
+    "John.19.28-29"
+   ],
+   "summary": "Psalm 69 says they gave the sufferer gall and vinegar; John says Jesus said 'I thirst' so that scripture would be fulfilled.",
+   "confidence": "explicit",
+   "disputed": false
+  },
+  {
+   "id": "forsaken-cry",
+   "category": "passion",
+   "title": "My God, why have you forsaken me?",
+   "prophecy": [
+    "Ps.22.1"
+   ],
+   "fulfillment": [
+    "Matt.27.46",
+    "Mark.15.34"
+   ],
+   "summary": "Psalm 22 opens with the cry of forsakenness; Jesus cries out these words on the cross.",
+   "confidence": "explicit",
+   "disputed": false
+  },
+  {
+   "id": "no-bone-broken",
+   "category": "passion",
+   "title": "Not one bone broken",
+   "prophecy": [
+    "Exod.12.46",
+    "Num.9.12",
+    "Ps.34.20"
+   ],
+   "fulfillment": [
+    "John.19.36"
+   ],
+   "summary": "The Passover lamb's bones were not to be broken, and the psalm says God keeps the righteous one's bones; John says scripture was fulfilled when Jesus' legs were not broken.",
+   "confidence": "explicit",
+   "disputed": true,
+   "disputeNote": "John does not name which scripture he quotes; both the Passover lamb command and Ps 34:20 are proposed."
+  },
+  {
+   "id": "pierced-side",
+   "category": "passion",
+   "title": "They will look on the one they pierced",
+   "prophecy": [
+    "Zech.12.10"
+   ],
+   "fulfillment": [
+    "John.19.37"
+   ],
+   "summary": "Zechariah says they will look on the one they pierced; John says this scripture was fulfilled when a soldier pierced Jesus' side.",
+   "confidence": "explicit",
+   "disputed": false
+  },
+  {
+   "id": "wounded-for-our-transgressions",
+   "category": "passion",
+   "title": "Wounded for our transgressions",
+   "prophecy": [
+    "Isa.53.5-6"
+   ],
+   "fulfillment": [
+    "1Pet.2.24"
+   ],
+   "summary": "Isaiah says the servant was wounded for our transgressions and bore our iniquities; Peter applies this to Christ bearing our sins.",
+   "confidence": "explicit",
+   "disputed": false
+  },
+  {
+   "id": "buried-with-the-rich",
+   "category": "passion",
+   "title": "With the rich in his death",
+   "prophecy": [
+    "Isa.53.9"
+   ],
+   "fulfillment": [
+    "Matt.27.57-60"
+   ],
+   "summary": "Isaiah says the servant's grave was with the rich; Jesus was buried in the tomb of Joseph of Arimathea, a rich man, though Matthew does not quote the verse.",
+   "confidence": "traditional",
+   "disputed": false
+  },
+  {
+   "id": "not-see-corruption",
+   "category": "resurrection-exaltation",
+   "title": "The Holy One not left to see decay",
+   "prophecy": [
+    "Ps.16.10"
+   ],
+   "fulfillment": [
+    "Acts.2.27-31",
+    "Acts.13.35-37"
+   ],
+   "summary": "The psalm says God will not let his Holy One see corruption; Peter and Paul say David spoke of Christ's resurrection.",
+   "confidence": "explicit",
+   "disputed": false
+  },
+  {
+   "id": "raised-the-third-day",
+   "category": "resurrection-exaltation",
+   "title": "Raised on the third day",
+   "prophecy": [
+    "Hos.6.2"
+   ],
+   "fulfillment": [
+    "Luke.24.46",
+    "1Cor.15.4"
+   ],
+   "summary": "Hosea speaks of being raised up on the third day; the NT says Christ's resurrection on the third day was according to the scriptures.",
+   "confidence": "traditional",
+   "disputed": true,
+   "disputeNote": "The NT says Christ rose on the third day 'according to the scriptures' without naming a passage; Hos 6:2 is a proposed source, and it speaks first of Israel."
+  },
+  {
+   "id": "rejected-cornerstone",
+   "category": "resurrection-exaltation",
+   "title": "The rejected stone becomes the cornerstone",
+   "prophecy": [
+    "Ps.118.22"
+   ],
+   "fulfillment": [
+    "Matt.21.42",
+    "Acts.4.11",
+    "1Pet.2.7"
+   ],
+   "summary": "The psalm says the stone the builders rejected became the cornerstone; Jesus, Peter and 1 Peter apply this to Jesus.",
+   "confidence": "explicit",
+   "disputed": false
+  },
+  {
+   "id": "ascended-on-high",
+   "category": "resurrection-exaltation",
+   "title": "Ascended on high, giving gifts",
+   "prophecy": [
+    "Ps.68.18"
+   ],
+   "fulfillment": [
+    "Eph.4.8"
+   ],
+   "summary": "The psalm says the LORD ascended on high; Paul quotes it of Christ's ascension and gifts to the church.",
+   "confidence": "explicit",
+   "disputed": false
+  },
+  {
+   "id": "son-this-day",
+   "category": "resurrection-exaltation",
+   "title": "You are my Son",
+   "prophecy": [
+    "Ps.2.7"
+   ],
+   "fulfillment": [
+    "Acts.13.33",
+    "Heb.1.5",
+    "Heb.5.5"
+   ],
+   "summary": "The LORD says to his anointed, 'You are my Son'; Paul applies this to Jesus being raised, and Hebrews to the Son.",
+   "confidence": "explicit",
+   "disputed": false
+  },
+  {
+   "id": "sit-at-my-right-hand",
+   "category": "resurrection-exaltation",
+   "title": "Sit at my right hand",
+   "prophecy": [
+    "Ps.110.1"
+   ],
+   "fulfillment": [
+    "Matt.22.44",
+    "Acts.2.34-35",
+    "Heb.1.13"
+   ],
+   "summary": "The LORD tells David's Lord to sit at his right hand; Jesus, Peter and Hebrews apply this to Christ.",
+   "confidence": "explicit",
+   "disputed": false
+  },
+  {
+   "id": "priest-of-melchizedek",
+   "category": "resurrection-exaltation",
+   "title": "A priest forever after Melchizedek's order",
+   "prophecy": [
+    "Ps.110.4"
+   ],
+   "fulfillment": [
+    "Heb.5.6",
+    "Heb.7.17"
+   ],
+   "summary": "The LORD swears his anointed is a priest forever after the order of Melchizedek; Hebrews applies this to Christ.",
+   "confidence": "explicit",
+   "disputed": false
+  },
+  {
+   "id": "new-covenant",
+   "category": "new-covenant-nations",
+   "title": "A new covenant",
+   "prophecy": [
+    "Jer.31.31-34"
+   ],
+   "fulfillment": [
+    "Heb.8.8-12"
+   ],
+   "summary": "Jeremiah promises a new covenant with sins remembered no more; Hebrews quotes the passage at length about Christ's covenant.",
+   "confidence": "explicit",
+   "disputed": false
+  },
+  {
+   "id": "spirit-poured-out",
+   "category": "new-covenant-nations",
+   "title": "The Spirit poured out on all flesh",
+   "prophecy": [
+    "Joel.2.28-32"
+   ],
+   "fulfillment": [
+    "Acts.2.16-21"
+   ],
+   "summary": "Joel promises God will pour out his Spirit on all flesh; Peter says this happened at Pentecost.",
+   "confidence": "explicit",
+   "disputed": true,
+   "disputeNote": "Peter says Pentecost is 'that which was spoken' by Joel, but many Christians hold the prophecy also looks to the last days."
+  },
+  {
+   "id": "light-to-the-gentiles",
+   "category": "new-covenant-nations",
+   "title": "A light to the Gentiles",
+   "prophecy": [
+    "Isa.49.6"
+   ],
+   "fulfillment": [
+    "Acts.13.47"
+   ],
+   "summary": "God makes his servant a light to the Gentiles; Paul and Barnabas say the Lord commanded them with these words.",
+   "confidence": "explicit",
+   "disputed": false
+  },
+  {
+   "id": "stumbling-stone",
+   "category": "new-covenant-nations",
+   "title": "A cornerstone and a stone of stumbling",
+   "prophecy": [
+    "Isa.28.16",
+    "Isa.8.14"
+   ],
+   "fulfillment": [
+    "Rom.9.33",
+    "1Pet.2.6-8"
+   ],
+   "summary": "Isaiah speaks of a precious cornerstone in Zion and a stone of stumbling; Paul and Peter apply both to Christ.",
+   "confidence": "explicit",
+   "disputed": false
+  },
+  {
+   "id": "deliverer-from-zion",
+   "category": "new-covenant-nations",
+   "title": "The Deliverer out of Zion",
+   "prophecy": [
+    "Isa.59.20-21"
+   ],
+   "fulfillment": [
+    "Rom.11.26-27"
+   ],
+   "summary": "Isaiah promises a Redeemer coming to Zion; Paul quotes this about Israel's future salvation.",
+   "confidence": "explicit",
+   "disputed": true,
+   "disputeNote": "How and when 'all Israel shall be saved' is understood differently across Christian traditions."
+  },
+  {
+   "id": "josiah-named",
+   "category": "historical",
+   "title": "Josiah named before his birth",
+   "prophecy": [
+    "1Kgs.13.2"
+   ],
+   "fulfillment": [
+    "2Kgs.23.15-16"
+   ],
+   "summary": "A man of God names Josiah as the one who will defile Jeroboam's altar at Bethel; 2 Kings records Josiah doing so, 'according to the word of the LORD'.",
+   "confidence": "explicit",
+   "disputed": false
+  },
+  {
+   "id": "jericho-rebuilt",
+   "category": "historical",
+   "title": "The curse on rebuilding Jericho",
+   "prophecy": [
+    "Josh.6.26"
+   ],
+   "fulfillment": [
+    "1Kgs.16.34"
+   ],
+   "summary": "Joshua curses whoever rebuilds Jericho, at the cost of his firstborn and youngest son; Hiel does so, 'according to the word of the LORD'.",
+   "confidence": "explicit",
+   "disputed": false
+  },
+  {
+   "id": "babylon-seventy-years",
+   "category": "historical",
+   "title": "Seventy years of Babylonian exile",
+   "prophecy": [
+    "Jer.25.11-12",
+    "Jer.29.10"
+   ],
+   "fulfillment": [
+    "2Chr.36.21",
+    "Dan.9.2",
+    "Ezra.1.1"
+   ],
+   "summary": "Jeremiah foretells seventy years of serving Babylon; Chronicles says the exile fulfilled this until the land enjoyed its sabbaths, and Daniel studied it.",
+   "confidence": "explicit",
+   "disputed": true,
+   "disputeNote": "How the seventy years are counted (start and end dates) is reckoned differently."
+  },
+  {
+   "id": "cyrus-named",
+   "category": "historical",
+   "title": "Cyrus named to rebuild Jerusalem",
+   "prophecy": [
+    "Isa.44.28",
+    "Isa.45.1"
+   ],
+   "fulfillment": [
+    "Ezra.1.1-3",
+    "2Chr.36.22-23"
+   ],
+   "summary": "Isaiah names Cyrus as the one who will order Jerusalem and the temple rebuilt; Cyrus's decree recorded in Ezra allows the return.",
+   "confidence": "traditional",
+   "disputed": true,
+   "disputeNote": "Ezra and Chronicles name Cyrus but say his decree fulfilled the word spoken by Jeremiah, not Isaiah; Isaiah's authorship is also questioned by critical scholars."
+  },
+  {
+   "id": "fall-of-babylon",
+   "category": "historical",
+   "title": "Babylon falls to the Medes",
+   "prophecy": [
+    "Isa.13.17-19",
+    "Jer.51.11",
+    "Jer.51.28"
+   ],
+   "fulfillment": [
+    "Dan.5.28-31"
+   ],
+   "summary": "Isaiah and Jeremiah foretell the Medes coming against Babylon; Daniel records Babylon's king slain and the kingdom given to the Medes and Persians.",
+   "confidence": "traditional",
+   "disputed": true,
+   "disputeNote": "Babylon was taken by Cyrus's forces in 539 BC, and the identity of 'Darius the Median' in Daniel 5 is debated."
+  },
+  {
+   "id": "tyre-destroyed",
+   "category": "historical",
+   "title": "Tyre made bare like a rock",
+   "prophecy": [
+    "Ezek.26.4-5",
+    "Ezek.26.14"
+   ],
+   "fulfillment": [
+    "Ezek.29.18-20"
+   ],
+   "summary": "Ezekiel foretells Tyre's walls broken down and the city scraped bare; Scripture itself later notes Nebuchadnezzar's long siege of Tyre.",
+   "confidence": "traditional",
+   "disputed": true,
+   "disputeNote": "Ezekiel 29:18 says Nebuchadnezzar's siege brought him no payment, and whether 'never rebuilt' was fully met is debated; later history (Alexander) is outside Scripture."
+  },
+  {
+   "id": "seventy-weeks",
+   "category": "historical",
+   "title": "Daniel's seventy weeks",
+   "prophecy": [
+    "Dan.9.24-27"
+   ],
+   "fulfillment": [],
+   "summary": "Daniel is told of seventy weeks until everlasting righteousness and the cutting off of the Messiah; Christians differ on the dating and extent of fulfillment.",
+   "confidence": "traditional",
+   "disputed": true,
+   "disputeNote": "Christians disagree on the start date, how the weeks are counted, and whether the seventieth week ends with Christ's death, the destruction of Jerusalem in AD 70, or a future time; no NT verse states a fulfillment.",
+   "fulfillmentStatus": "unsettled"
+  }
+ ],
+ "byRef": {
+  "Gen.3.15": [
+   {
+    "id": "seed-of-the-woman",
+    "role": "prophecy",
+    "ref": "Gen.3.15"
+   }
+  ],
+  "Gen.12.3": [
+   {
+    "id": "seed-of-abraham",
+    "role": "prophecy",
+    "ref": "Gen.12.3"
+   }
+  ],
+  "Gen.22.18": [
+   {
+    "id": "seed-of-abraham",
+    "role": "prophecy",
+    "ref": "Gen.22.18"
+   }
+  ],
+  "Gen.49.10": [
+   {
+    "id": "sceptre-of-judah",
+    "role": "prophecy",
+    "ref": "Gen.49.10"
+   }
+  ],
+  "Exod.12.46": [
+   {
+    "id": "no-bone-broken",
+    "role": "prophecy",
+    "ref": "Exod.12.46"
+   }
+  ],
+  "Num.9.12": [
+   {
+    "id": "no-bone-broken",
+    "role": "prophecy",
+    "ref": "Num.9.12"
+   }
+  ],
+  "Num.24.17": [
+   {
+    "id": "star-out-of-jacob",
+    "role": "prophecy",
+    "ref": "Num.24.17"
+   }
+  ],
+  "Deut.18.15": [
+   {
+    "id": "prophet-like-moses",
+    "role": "prophecy",
+    "ref": "Deut.18.15"
+   }
+  ],
+  "Deut.18.18": [
+   {
+    "id": "prophet-like-moses",
+    "role": "prophecy",
+    "ref": "Deut.18.18"
+   }
+  ],
+  "Josh.6.26": [
+   {
+    "id": "jericho-rebuilt",
+    "role": "prophecy",
+    "ref": "Josh.6.26"
+   }
+  ],
+  "2Sam.7.12": [
+   {
+    "id": "son-of-david",
+    "role": "prophecy",
+    "ref": "2Sam.7.12-13"
+   }
+  ],
+  "2Sam.7.13": [
+   {
+    "id": "son-of-david",
+    "role": "prophecy",
+    "ref": "2Sam.7.12-13"
+   }
+  ],
+  "2Sam.7.16": [
+   {
+    "id": "son-of-david",
+    "role": "prophecy",
+    "ref": "2Sam.7.16"
+   }
+  ],
+  "1Kgs.13.2": [
+   {
+    "id": "josiah-named",
+    "role": "prophecy",
+    "ref": "1Kgs.13.2"
+   }
+  ],
+  "1Kgs.16.34": [
+   {
+    "id": "jericho-rebuilt",
+    "role": "fulfillment",
+    "ref": "1Kgs.16.34"
+   }
+  ],
+  "2Kgs.23.15": [
+   {
+    "id": "josiah-named",
+    "role": "fulfillment",
+    "ref": "2Kgs.23.15-16"
+   }
+  ],
+  "2Kgs.23.16": [
+   {
+    "id": "josiah-named",
+    "role": "fulfillment",
+    "ref": "2Kgs.23.15-16"
+   }
+  ],
+  "2Chr.36.21": [
+   {
+    "id": "babylon-seventy-years",
+    "role": "fulfillment",
+    "ref": "2Chr.36.21"
+   }
+  ],
+  "2Chr.36.22": [
+   {
+    "id": "cyrus-named",
+    "role": "fulfillment",
+    "ref": "2Chr.36.22-23"
+   }
+  ],
+  "2Chr.36.23": [
+   {
+    "id": "cyrus-named",
+    "role": "fulfillment",
+    "ref": "2Chr.36.22-23"
+   }
+  ],
+  "Ezra.1.1": [
+   {
+    "id": "babylon-seventy-years",
+    "role": "fulfillment",
+    "ref": "Ezra.1.1"
+   },
+   {
+    "id": "cyrus-named",
+    "role": "fulfillment",
+    "ref": "Ezra.1.1-3"
+   }
+  ],
+  "Ezra.1.2": [
+   {
+    "id": "cyrus-named",
+    "role": "fulfillment",
+    "ref": "Ezra.1.1-3"
+   }
+  ],
+  "Ezra.1.3": [
+   {
+    "id": "cyrus-named",
+    "role": "fulfillment",
+    "ref": "Ezra.1.1-3"
+   }
+  ],
+  "Ps.2.7": [
+   {
+    "id": "son-this-day",
+    "role": "prophecy",
+    "ref": "Ps.2.7"
+   }
+  ],
+  "Ps.16.10": [
+   {
+    "id": "not-see-corruption",
+    "role": "prophecy",
+    "ref": "Ps.16.10"
+   }
+  ],
+  "Ps.22.1": [
+   {
+    "id": "forsaken-cry",
+    "role": "prophecy",
+    "ref": "Ps.22.1"
+   }
+  ],
+  "Ps.22.7": [
+   {
+    "id": "mocked-trusted-in-god",
+    "role": "prophecy",
+    "ref": "Ps.22.7-8"
+   }
+  ],
+  "Ps.22.8": [
+   {
+    "id": "mocked-trusted-in-god",
+    "role": "prophecy",
+    "ref": "Ps.22.7-8"
+   }
+  ],
+  "Ps.22.16": [
+   {
+    "id": "pierced-hands-and-feet",
+    "role": "prophecy",
+    "ref": "Ps.22.16"
+   }
+  ],
+  "Ps.22.18": [
+   {
+    "id": "garments-divided-lots",
+    "role": "prophecy",
+    "ref": "Ps.22.18"
+   }
+  ],
+  "Ps.34.20": [
+   {
+    "id": "no-bone-broken",
+    "role": "prophecy",
+    "ref": "Ps.34.20"
+   }
+  ],
+  "Ps.41.9": [
+   {
+    "id": "betrayed-by-a-friend",
+    "role": "prophecy",
+    "ref": "Ps.41.9"
+   }
+  ],
+  "Ps.68.18": [
+   {
+    "id": "ascended-on-high",
+    "role": "prophecy",
+    "ref": "Ps.68.18"
+   }
+  ],
+  "Ps.69.4": [
+   {
+    "id": "hated-without-cause",
+    "role": "prophecy",
+    "ref": "Ps.69.4"
+   }
+  ],
+  "Ps.69.9": [
+   {
+    "id": "zeal-for-your-house",
+    "role": "prophecy",
+    "ref": "Ps.69.9"
+   }
+  ],
+  "Ps.69.21": [
+   {
+    "id": "gall-and-vinegar",
+    "role": "prophecy",
+    "ref": "Ps.69.21"
+   }
+  ],
+  "Ps.69.25": [
+   {
+    "id": "judas-office-taken",
+    "role": "prophecy",
+    "ref": "Ps.69.25"
+   }
+  ],
+  "Ps.78.2": [
+   {
+    "id": "teaching-in-parables",
+    "role": "prophecy",
+    "ref": "Ps.78.2"
+   }
+  ],
+  "Ps.109.8": [
+   {
+    "id": "judas-office-taken",
+    "role": "prophecy",
+    "ref": "Ps.109.8"
+   }
+  ],
+  "Ps.110.1": [
+   {
+    "id": "sit-at-my-right-hand",
+    "role": "prophecy",
+    "ref": "Ps.110.1"
+   }
+  ],
+  "Ps.110.4": [
+   {
+    "id": "priest-of-melchizedek",
+    "role": "prophecy",
+    "ref": "Ps.110.4"
+   }
+  ],
+  "Ps.118.22": [
+   {
+    "id": "rejected-cornerstone",
+    "role": "prophecy",
+    "ref": "Ps.118.22"
+   }
+  ],
+  "Isa.6.9": [
+   {
+    "id": "ears-dull-of-hearing",
+    "role": "prophecy",
+    "ref": "Isa.6.9-10"
+   }
+  ],
+  "Isa.6.10": [
+   {
+    "id": "ears-dull-of-hearing",
+    "role": "prophecy",
+    "ref": "Isa.6.9-10"
+   }
+  ],
+  "Isa.7.14": [
+   {
+    "id": "born-of-a-virgin",
+    "role": "prophecy",
+    "ref": "Isa.7.14"
+   }
+  ],
+  "Isa.8.14": [
+   {
+    "id": "stumbling-stone",
+    "role": "prophecy",
+    "ref": "Isa.8.14"
+   }
+  ],
+  "Isa.9.1": [
+   {
+    "id": "light-in-galilee",
+    "role": "prophecy",
+    "ref": "Isa.9.1-2"
+   }
+  ],
+  "Isa.9.2": [
+   {
+    "id": "light-in-galilee",
+    "role": "prophecy",
+    "ref": "Isa.9.1-2"
+   }
+  ],
+  "Isa.9.6": [
+   {
+    "id": "child-born-mighty-god",
+    "role": "prophecy",
+    "ref": "Isa.9.6-7"
+   }
+  ],
+  "Isa.9.7": [
+   {
+    "id": "child-born-mighty-god",
+    "role": "prophecy",
+    "ref": "Isa.9.6-7"
+   }
+  ],
+  "Isa.11.1": [
+   {
+    "id": "root-of-jesse",
+    "role": "prophecy",
+    "ref": "Isa.11.1"
+   },
+   {
+    "id": "called-a-nazarene",
+    "role": "prophecy",
+    "ref": "Isa.11.1"
+   }
+  ],
+  "Isa.11.10": [
+   {
+    "id": "root-of-jesse",
+    "role": "prophecy",
+    "ref": "Isa.11.10"
+   }
+  ],
+  "Isa.13.17": [
+   {
+    "id": "fall-of-babylon",
+    "role": "prophecy",
+    "ref": "Isa.13.17-19"
+   }
+  ],
+  "Isa.13.18": [
+   {
+    "id": "fall-of-babylon",
+    "role": "prophecy",
+    "ref": "Isa.13.17-19"
+   }
+  ],
+  "Isa.13.19": [
+   {
+    "id": "fall-of-babylon",
+    "role": "prophecy",
+    "ref": "Isa.13.17-19"
+   }
+  ],
+  "Isa.28.16": [
+   {
+    "id": "stumbling-stone",
+    "role": "prophecy",
+    "ref": "Isa.28.16"
+   }
+  ],
+  "Isa.35.5": [
+   {
+    "id": "healing-signs",
+    "role": "prophecy",
+    "ref": "Isa.35.5-6"
+   }
+  ],
+  "Isa.35.6": [
+   {
+    "id": "healing-signs",
+    "role": "prophecy",
+    "ref": "Isa.35.5-6"
+   }
+  ],
+  "Isa.40.3": [
+   {
+    "id": "voice-in-the-wilderness",
+    "role": "prophecy",
+    "ref": "Isa.40.3"
+   }
+  ],
+  "Isa.42.1": [
+   {
+    "id": "servant-to-the-nations",
+    "role": "prophecy",
+    "ref": "Isa.42.1-4"
+   }
+  ],
+  "Isa.42.2": [
+   {
+    "id": "servant-to-the-nations",
+    "role": "prophecy",
+    "ref": "Isa.42.1-4"
+   }
+  ],
+  "Isa.42.3": [
+   {
+    "id": "servant-to-the-nations",
+    "role": "prophecy",
+    "ref": "Isa.42.1-4"
+   }
+  ],
+  "Isa.42.4": [
+   {
+    "id": "servant-to-the-nations",
+    "role": "prophecy",
+    "ref": "Isa.42.1-4"
+   }
+  ],
+  "Isa.44.28": [
+   {
+    "id": "cyrus-named",
+    "role": "prophecy",
+    "ref": "Isa.44.28"
+   }
+  ],
+  "Isa.45.1": [
+   {
+    "id": "cyrus-named",
+    "role": "prophecy",
+    "ref": "Isa.45.1"
+   }
+  ],
+  "Isa.49.6": [
+   {
+    "id": "light-to-the-gentiles",
+    "role": "prophecy",
+    "ref": "Isa.49.6"
+   }
+  ],
+  "Isa.50.6": [
+   {
+    "id": "smitten-and-spat-upon",
+    "role": "prophecy",
+    "ref": "Isa.50.6"
+   }
+  ],
+  "Isa.53.1": [
+   {
+    "id": "unbelief",
+    "role": "prophecy",
+    "ref": "Isa.53.1"
+   }
+  ],
+  "Isa.53.4": [
+   {
+    "id": "bore-our-sicknesses",
+    "role": "prophecy",
+    "ref": "Isa.53.4"
+   }
+  ],
+  "Isa.53.5": [
+   {
+    "id": "wounded-for-our-transgressions",
+    "role": "prophecy",
+    "ref": "Isa.53.5-6"
+   }
+  ],
+  "Isa.53.6": [
+   {
+    "id": "wounded-for-our-transgressions",
+    "role": "prophecy",
+    "ref": "Isa.53.5-6"
+   }
+  ],
+  "Isa.53.7": [
+   {
+    "id": "silent-before-accusers",
+    "role": "prophecy",
+    "ref": "Isa.53.7"
+   }
+  ],
+  "Isa.53.9": [
+   {
+    "id": "buried-with-the-rich",
+    "role": "prophecy",
+    "ref": "Isa.53.9"
+   }
+  ],
+  "Isa.53.12": [
+   {
+    "id": "numbered-with-transgressors",
+    "role": "prophecy",
+    "ref": "Isa.53.12"
+   }
+  ],
+  "Isa.59.20": [
+   {
+    "id": "deliverer-from-zion",
+    "role": "prophecy",
+    "ref": "Isa.59.20-21"
+   }
+  ],
+  "Isa.59.21": [
+   {
+    "id": "deliverer-from-zion",
+    "role": "prophecy",
+    "ref": "Isa.59.20-21"
+   }
+  ],
+  "Isa.61.1": [
+   {
+    "id": "anointed-to-preach",
+    "role": "prophecy",
+    "ref": "Isa.61.1-2"
+   }
+  ],
+  "Isa.61.2": [
+   {
+    "id": "anointed-to-preach",
+    "role": "prophecy",
+    "ref": "Isa.61.1-2"
+   }
+  ],
+  "Jer.25.11": [
+   {
+    "id": "babylon-seventy-years",
+    "role": "prophecy",
+    "ref": "Jer.25.11-12"
+   }
+  ],
+  "Jer.25.12": [
+   {
+    "id": "babylon-seventy-years",
+    "role": "prophecy",
+    "ref": "Jer.25.11-12"
+   }
+  ],
+  "Jer.29.10": [
+   {
+    "id": "babylon-seventy-years",
+    "role": "prophecy",
+    "ref": "Jer.29.10"
+   }
+  ],
+  "Jer.31.15": [
+   {
+    "id": "rachel-weeping",
+    "role": "prophecy",
+    "ref": "Jer.31.15"
+   }
+  ],
+  "Jer.31.31": [
+   {
+    "id": "new-covenant",
+    "role": "prophecy",
+    "ref": "Jer.31.31-34"
+   }
+  ],
+  "Jer.31.32": [
+   {
+    "id": "new-covenant",
+    "role": "prophecy",
+    "ref": "Jer.31.31-34"
+   }
+  ],
+  "Jer.31.33": [
+   {
+    "id": "new-covenant",
+    "role": "prophecy",
+    "ref": "Jer.31.31-34"
+   }
+  ],
+  "Jer.31.34": [
+   {
+    "id": "new-covenant",
+    "role": "prophecy",
+    "ref": "Jer.31.31-34"
+   }
+  ],
+  "Jer.51.11": [
+   {
+    "id": "fall-of-babylon",
+    "role": "prophecy",
+    "ref": "Jer.51.11"
+   }
+  ],
+  "Jer.51.28": [
+   {
+    "id": "fall-of-babylon",
+    "role": "prophecy",
+    "ref": "Jer.51.28"
+   }
+  ],
+  "Ezek.26.4": [
+   {
+    "id": "tyre-destroyed",
+    "role": "prophecy",
+    "ref": "Ezek.26.4-5"
+   }
+  ],
+  "Ezek.26.5": [
+   {
+    "id": "tyre-destroyed",
+    "role": "prophecy",
+    "ref": "Ezek.26.4-5"
+   }
+  ],
+  "Ezek.26.14": [
+   {
+    "id": "tyre-destroyed",
+    "role": "prophecy",
+    "ref": "Ezek.26.14"
+   }
+  ],
+  "Ezek.29.18": [
+   {
+    "id": "tyre-destroyed",
+    "role": "fulfillment",
+    "ref": "Ezek.29.18-20"
+   }
+  ],
+  "Ezek.29.19": [
+   {
+    "id": "tyre-destroyed",
+    "role": "fulfillment",
+    "ref": "Ezek.29.18-20"
+   }
+  ],
+  "Ezek.29.20": [
+   {
+    "id": "tyre-destroyed",
+    "role": "fulfillment",
+    "ref": "Ezek.29.18-20"
+   }
+  ],
+  "Dan.5.28": [
+   {
+    "id": "fall-of-babylon",
+    "role": "fulfillment",
+    "ref": "Dan.5.28-31"
+   }
+  ],
+  "Dan.5.29": [
+   {
+    "id": "fall-of-babylon",
+    "role": "fulfillment",
+    "ref": "Dan.5.28-31"
+   }
+  ],
+  "Dan.5.30": [
+   {
+    "id": "fall-of-babylon",
+    "role": "fulfillment",
+    "ref": "Dan.5.28-31"
+   }
+  ],
+  "Dan.5.31": [
+   {
+    "id": "fall-of-babylon",
+    "role": "fulfillment",
+    "ref": "Dan.5.28-31"
+   }
+  ],
+  "Dan.9.2": [
+   {
+    "id": "babylon-seventy-years",
+    "role": "fulfillment",
+    "ref": "Dan.9.2"
+   }
+  ],
+  "Dan.9.24": [
+   {
+    "id": "seventy-weeks",
+    "role": "prophecy",
+    "ref": "Dan.9.24-27"
+   }
+  ],
+  "Dan.9.25": [
+   {
+    "id": "seventy-weeks",
+    "role": "prophecy",
+    "ref": "Dan.9.24-27"
+   }
+  ],
+  "Dan.9.26": [
+   {
+    "id": "seventy-weeks",
+    "role": "prophecy",
+    "ref": "Dan.9.24-27"
+   }
+  ],
+  "Dan.9.27": [
+   {
+    "id": "seventy-weeks",
+    "role": "prophecy",
+    "ref": "Dan.9.24-27"
+   }
+  ],
+  "Hos.6.2": [
+   {
+    "id": "raised-the-third-day",
+    "role": "prophecy",
+    "ref": "Hos.6.2"
+   }
+  ],
+  "Hos.11.1": [
+   {
+    "id": "out-of-egypt",
+    "role": "prophecy",
+    "ref": "Hos.11.1"
+   }
+  ],
+  "Joel.2.28": [
+   {
+    "id": "spirit-poured-out",
+    "role": "prophecy",
+    "ref": "Joel.2.28-32"
+   }
+  ],
+  "Joel.2.29": [
+   {
+    "id": "spirit-poured-out",
+    "role": "prophecy",
+    "ref": "Joel.2.28-32"
+   }
+  ],
+  "Joel.2.30": [
+   {
+    "id": "spirit-poured-out",
+    "role": "prophecy",
+    "ref": "Joel.2.28-32"
+   }
+  ],
+  "Joel.2.31": [
+   {
+    "id": "spirit-poured-out",
+    "role": "prophecy",
+    "ref": "Joel.2.28-32"
+   }
+  ],
+  "Joel.2.32": [
+   {
+    "id": "spirit-poured-out",
+    "role": "prophecy",
+    "ref": "Joel.2.28-32"
+   }
+  ],
+  "Mic.5.2": [
+   {
+    "id": "born-in-bethlehem",
+    "role": "prophecy",
+    "ref": "Mic.5.2"
+   }
+  ],
+  "Zech.9.9": [
+   {
+    "id": "triumphal-entry",
+    "role": "prophecy",
+    "ref": "Zech.9.9"
+   }
+  ],
+  "Zech.11.12": [
+   {
+    "id": "thirty-pieces-of-silver",
+    "role": "prophecy",
+    "ref": "Zech.11.12-13"
+   }
+  ],
+  "Zech.11.13": [
+   {
+    "id": "thirty-pieces-of-silver",
+    "role": "prophecy",
+    "ref": "Zech.11.12-13"
+   }
+  ],
+  "Zech.12.10": [
+   {
+    "id": "pierced-side",
+    "role": "prophecy",
+    "ref": "Zech.12.10"
+   }
+  ],
+  "Zech.13.7": [
+   {
+    "id": "smitten-shepherd",
+    "role": "prophecy",
+    "ref": "Zech.13.7"
+   }
+  ],
+  "Mal.3.1": [
+   {
+    "id": "messenger-before-me",
+    "role": "prophecy",
+    "ref": "Mal.3.1"
+   }
+  ],
+  "Mal.4.5": [
+   {
+    "id": "elijah-to-come",
+    "role": "prophecy",
+    "ref": "Mal.4.5"
+   }
+  ],
+  "Matt.1.22": [
+   {
+    "id": "born-of-a-virgin",
+    "role": "fulfillment",
+    "ref": "Matt.1.22-23"
+   }
+  ],
+  "Matt.1.23": [
+   {
+    "id": "born-of-a-virgin",
+    "role": "fulfillment",
+    "ref": "Matt.1.22-23"
+   }
+  ],
+  "Matt.2.2": [
+   {
+    "id": "star-out-of-jacob",
+    "role": "fulfillment",
+    "ref": "Matt.2.2"
+   }
+  ],
+  "Matt.2.5": [
+   {
+    "id": "born-in-bethlehem",
+    "role": "fulfillment",
+    "ref": "Matt.2.5-6"
+   }
+  ],
+  "Matt.2.6": [
+   {
+    "id": "born-in-bethlehem",
+    "role": "fulfillment",
+    "ref": "Matt.2.5-6"
+   }
+  ],
+  "Matt.2.15": [
+   {
+    "id": "out-of-egypt",
+    "role": "fulfillment",
+    "ref": "Matt.2.15"
+   }
+  ],
+  "Matt.2.17": [
+   {
+    "id": "rachel-weeping",
+    "role": "fulfillment",
+    "ref": "Matt.2.17-18"
+   }
+  ],
+  "Matt.2.18": [
+   {
+    "id": "rachel-weeping",
+    "role": "fulfillment",
+    "ref": "Matt.2.17-18"
+   }
+  ],
+  "Matt.2.23": [
+   {
+    "id": "called-a-nazarene",
+    "role": "fulfillment",
+    "ref": "Matt.2.23"
+   }
+  ],
+  "Matt.3.3": [
+   {
+    "id": "voice-in-the-wilderness",
+    "role": "fulfillment",
+    "ref": "Matt.3.3"
+   }
+  ],
+  "Matt.4.14": [
+   {
+    "id": "light-in-galilee",
+    "role": "fulfillment",
+    "ref": "Matt.4.14-16"
+   }
+  ],
+  "Matt.4.15": [
+   {
+    "id": "light-in-galilee",
+    "role": "fulfillment",
+    "ref": "Matt.4.14-16"
+   }
+  ],
+  "Matt.4.16": [
+   {
+    "id": "light-in-galilee",
+    "role": "fulfillment",
+    "ref": "Matt.4.14-16"
+   }
+  ],
+  "Matt.8.17": [
+   {
+    "id": "bore-our-sicknesses",
+    "role": "fulfillment",
+    "ref": "Matt.8.17"
+   }
+  ],
+  "Matt.11.5": [
+   {
+    "id": "healing-signs",
+    "role": "fulfillment",
+    "ref": "Matt.11.5"
+   }
+  ],
+  "Matt.11.10": [
+   {
+    "id": "messenger-before-me",
+    "role": "fulfillment",
+    "ref": "Matt.11.10"
+   }
+  ],
+  "Matt.11.14": [
+   {
+    "id": "elijah-to-come",
+    "role": "fulfillment",
+    "ref": "Matt.11.14"
+   }
+  ],
+  "Matt.12.17": [
+   {
+    "id": "servant-to-the-nations",
+    "role": "fulfillment",
+    "ref": "Matt.12.17-21"
+   }
+  ],
+  "Matt.12.18": [
+   {
+    "id": "servant-to-the-nations",
+    "role": "fulfillment",
+    "ref": "Matt.12.17-21"
+   }
+  ],
+  "Matt.12.19": [
+   {
+    "id": "servant-to-the-nations",
+    "role": "fulfillment",
+    "ref": "Matt.12.17-21"
+   }
+  ],
+  "Matt.12.20": [
+   {
+    "id": "servant-to-the-nations",
+    "role": "fulfillment",
+    "ref": "Matt.12.17-21"
+   }
+  ],
+  "Matt.12.21": [
+   {
+    "id": "servant-to-the-nations",
+    "role": "fulfillment",
+    "ref": "Matt.12.17-21"
+   }
+  ],
+  "Matt.13.14": [
+   {
+    "id": "ears-dull-of-hearing",
+    "role": "fulfillment",
+    "ref": "Matt.13.14-15"
+   }
+  ],
+  "Matt.13.15": [
+   {
+    "id": "ears-dull-of-hearing",
+    "role": "fulfillment",
+    "ref": "Matt.13.14-15"
+   }
+  ],
+  "Matt.13.35": [
+   {
+    "id": "teaching-in-parables",
+    "role": "fulfillment",
+    "ref": "Matt.13.35"
+   }
+  ],
+  "Matt.17.12": [
+   {
+    "id": "elijah-to-come",
+    "role": "fulfillment",
+    "ref": "Matt.17.12"
+   }
+  ],
+  "Matt.21.4": [
+   {
+    "id": "triumphal-entry",
+    "role": "fulfillment",
+    "ref": "Matt.21.4-5"
+   }
+  ],
+  "Matt.21.5": [
+   {
+    "id": "triumphal-entry",
+    "role": "fulfillment",
+    "ref": "Matt.21.4-5"
+   }
+  ],
+  "Matt.21.42": [
+   {
+    "id": "rejected-cornerstone",
+    "role": "fulfillment",
+    "ref": "Matt.21.42"
+   }
+  ],
+  "Matt.22.44": [
+   {
+    "id": "sit-at-my-right-hand",
+    "role": "fulfillment",
+    "ref": "Matt.22.44"
+   }
+  ],
+  "Matt.26.15": [
+   {
+    "id": "thirty-pieces-of-silver",
+    "role": "fulfillment",
+    "ref": "Matt.26.15"
+   }
+  ],
+  "Matt.26.31": [
+   {
+    "id": "smitten-shepherd",
+    "role": "fulfillment",
+    "ref": "Matt.26.31"
+   }
+  ],
+  "Matt.26.67": [
+   {
+    "id": "smitten-and-spat-upon",
+    "role": "fulfillment",
+    "ref": "Matt.26.67"
+   }
+  ],
+  "Matt.27.9": [
+   {
+    "id": "thirty-pieces-of-silver",
+    "role": "fulfillment",
+    "ref": "Matt.27.9-10"
+   }
+  ],
+  "Matt.27.10": [
+   {
+    "id": "thirty-pieces-of-silver",
+    "role": "fulfillment",
+    "ref": "Matt.27.9-10"
+   }
+  ],
+  "Matt.27.34": [
+   {
+    "id": "gall-and-vinegar",
+    "role": "fulfillment",
+    "ref": "Matt.27.34"
+   }
+  ],
+  "Matt.27.35": [
+   {
+    "id": "garments-divided-lots",
+    "role": "fulfillment",
+    "ref": "Matt.27.35"
+   }
+  ],
+  "Matt.27.43": [
+   {
+    "id": "mocked-trusted-in-god",
+    "role": "fulfillment",
+    "ref": "Matt.27.43"
+   }
+  ],
+  "Matt.27.46": [
+   {
+    "id": "forsaken-cry",
+    "role": "fulfillment",
+    "ref": "Matt.27.46"
+   }
+  ],
+  "Matt.27.57": [
+   {
+    "id": "buried-with-the-rich",
+    "role": "fulfillment",
+    "ref": "Matt.27.57-60"
+   }
+  ],
+  "Matt.27.58": [
+   {
+    "id": "buried-with-the-rich",
+    "role": "fulfillment",
+    "ref": "Matt.27.57-60"
+   }
+  ],
+  "Matt.27.59": [
+   {
+    "id": "buried-with-the-rich",
+    "role": "fulfillment",
+    "ref": "Matt.27.57-60"
+   }
+  ],
+  "Matt.27.60": [
+   {
+    "id": "buried-with-the-rich",
+    "role": "fulfillment",
+    "ref": "Matt.27.57-60"
+   }
+  ],
+  "Mark.1.2": [
+   {
+    "id": "messenger-before-me",
+    "role": "fulfillment",
+    "ref": "Mark.1.2"
+   }
+  ],
+  "Mark.1.3": [
+   {
+    "id": "voice-in-the-wilderness",
+    "role": "fulfillment",
+    "ref": "Mark.1.3"
+   }
+  ],
+  "Mark.14.27": [
+   {
+    "id": "smitten-shepherd",
+    "role": "fulfillment",
+    "ref": "Mark.14.27"
+   }
+  ],
+  "Mark.15.34": [
+   {
+    "id": "forsaken-cry",
+    "role": "fulfillment",
+    "ref": "Mark.15.34"
+   }
+  ],
+  "Luke.1.32": [
+   {
+    "id": "son-of-david",
+    "role": "fulfillment",
+    "ref": "Luke.1.32-33"
+   },
+   {
+    "id": "child-born-mighty-god",
+    "role": "fulfillment",
+    "ref": "Luke.1.32-33"
+   }
+  ],
+  "Luke.1.33": [
+   {
+    "id": "son-of-david",
+    "role": "fulfillment",
+    "ref": "Luke.1.32-33"
+   },
+   {
+    "id": "child-born-mighty-god",
+    "role": "fulfillment",
+    "ref": "Luke.1.32-33"
+   }
+  ],
+  "Luke.3.4": [
+   {
+    "id": "voice-in-the-wilderness",
+    "role": "fulfillment",
+    "ref": "Luke.3.4"
+   }
+  ],
+  "Luke.4.18": [
+   {
+    "id": "anointed-to-preach",
+    "role": "fulfillment",
+    "ref": "Luke.4.18-21"
+   }
+  ],
+  "Luke.4.19": [
+   {
+    "id": "anointed-to-preach",
+    "role": "fulfillment",
+    "ref": "Luke.4.18-21"
+   }
+  ],
+  "Luke.4.20": [
+   {
+    "id": "anointed-to-preach",
+    "role": "fulfillment",
+    "ref": "Luke.4.18-21"
+   }
+  ],
+  "Luke.4.21": [
+   {
+    "id": "anointed-to-preach",
+    "role": "fulfillment",
+    "ref": "Luke.4.18-21"
+   }
+  ],
+  "Luke.22.37": [
+   {
+    "id": "numbered-with-transgressors",
+    "role": "fulfillment",
+    "ref": "Luke.22.37"
+   }
+  ],
+  "Luke.24.46": [
+   {
+    "id": "raised-the-third-day",
+    "role": "fulfillment",
+    "ref": "Luke.24.46"
+   }
+  ],
+  "John.2.17": [
+   {
+    "id": "zeal-for-your-house",
+    "role": "fulfillment",
+    "ref": "John.2.17"
+   }
+  ],
+  "John.7.42": [
+   {
+    "id": "born-in-bethlehem",
+    "role": "fulfillment",
+    "ref": "John.7.42"
+   }
+  ],
+  "John.12.14": [
+   {
+    "id": "triumphal-entry",
+    "role": "fulfillment",
+    "ref": "John.12.14-15"
+   }
+  ],
+  "John.12.15": [
+   {
+    "id": "triumphal-entry",
+    "role": "fulfillment",
+    "ref": "John.12.14-15"
+   }
+  ],
+  "John.12.38": [
+   {
+    "id": "unbelief",
+    "role": "fulfillment",
+    "ref": "John.12.38"
+   }
+  ],
+  "John.12.40": [
+   {
+    "id": "ears-dull-of-hearing",
+    "role": "fulfillment",
+    "ref": "John.12.40"
+   }
+  ],
+  "John.13.18": [
+   {
+    "id": "betrayed-by-a-friend",
+    "role": "fulfillment",
+    "ref": "John.13.18"
+   }
+  ],
+  "John.15.25": [
+   {
+    "id": "hated-without-cause",
+    "role": "fulfillment",
+    "ref": "John.15.25"
+   }
+  ],
+  "John.19.24": [
+   {
+    "id": "garments-divided-lots",
+    "role": "fulfillment",
+    "ref": "John.19.24"
+   }
+  ],
+  "John.19.28": [
+   {
+    "id": "gall-and-vinegar",
+    "role": "fulfillment",
+    "ref": "John.19.28-29"
+   }
+  ],
+  "John.19.29": [
+   {
+    "id": "gall-and-vinegar",
+    "role": "fulfillment",
+    "ref": "John.19.28-29"
+   }
+  ],
+  "John.19.36": [
+   {
+    "id": "no-bone-broken",
+    "role": "fulfillment",
+    "ref": "John.19.36"
+   }
+  ],
+  "John.19.37": [
+   {
+    "id": "pierced-side",
+    "role": "fulfillment",
+    "ref": "John.19.37"
+   }
+  ],
+  "John.20.25": [
+   {
+    "id": "pierced-hands-and-feet",
+    "role": "fulfillment",
+    "ref": "John.20.25"
+   }
+  ],
+  "Acts.1.16": [
+   {
+    "id": "judas-office-taken",
+    "role": "fulfillment",
+    "ref": "Acts.1.16"
+   }
+  ],
+  "Acts.1.20": [
+   {
+    "id": "judas-office-taken",
+    "role": "fulfillment",
+    "ref": "Acts.1.20"
+   }
+  ],
+  "Acts.2.16": [
+   {
+    "id": "spirit-poured-out",
+    "role": "fulfillment",
+    "ref": "Acts.2.16-21"
+   }
+  ],
+  "Acts.2.17": [
+   {
+    "id": "spirit-poured-out",
+    "role": "fulfillment",
+    "ref": "Acts.2.16-21"
+   }
+  ],
+  "Acts.2.18": [
+   {
+    "id": "spirit-poured-out",
+    "role": "fulfillment",
+    "ref": "Acts.2.16-21"
+   }
+  ],
+  "Acts.2.19": [
+   {
+    "id": "spirit-poured-out",
+    "role": "fulfillment",
+    "ref": "Acts.2.16-21"
+   }
+  ],
+  "Acts.2.20": [
+   {
+    "id": "spirit-poured-out",
+    "role": "fulfillment",
+    "ref": "Acts.2.16-21"
+   }
+  ],
+  "Acts.2.21": [
+   {
+    "id": "spirit-poured-out",
+    "role": "fulfillment",
+    "ref": "Acts.2.16-21"
+   }
+  ],
+  "Acts.2.27": [
+   {
+    "id": "not-see-corruption",
+    "role": "fulfillment",
+    "ref": "Acts.2.27-31"
+   }
+  ],
+  "Acts.2.28": [
+   {
+    "id": "not-see-corruption",
+    "role": "fulfillment",
+    "ref": "Acts.2.27-31"
+   }
+  ],
+  "Acts.2.29": [
+   {
+    "id": "not-see-corruption",
+    "role": "fulfillment",
+    "ref": "Acts.2.27-31"
+   }
+  ],
+  "Acts.2.30": [
+   {
+    "id": "son-of-david",
+    "role": "fulfillment",
+    "ref": "Acts.2.30"
+   },
+   {
+    "id": "not-see-corruption",
+    "role": "fulfillment",
+    "ref": "Acts.2.27-31"
+   }
+  ],
+  "Acts.2.31": [
+   {
+    "id": "not-see-corruption",
+    "role": "fulfillment",
+    "ref": "Acts.2.27-31"
+   }
+  ],
+  "Acts.2.34": [
+   {
+    "id": "sit-at-my-right-hand",
+    "role": "fulfillment",
+    "ref": "Acts.2.34-35"
+   }
+  ],
+  "Acts.2.35": [
+   {
+    "id": "sit-at-my-right-hand",
+    "role": "fulfillment",
+    "ref": "Acts.2.34-35"
+   }
+  ],
+  "Acts.3.22": [
+   {
+    "id": "prophet-like-moses",
+    "role": "fulfillment",
+    "ref": "Acts.3.22-23"
+   }
+  ],
+  "Acts.3.23": [
+   {
+    "id": "prophet-like-moses",
+    "role": "fulfillment",
+    "ref": "Acts.3.22-23"
+   }
+  ],
+  "Acts.4.11": [
+   {
+    "id": "rejected-cornerstone",
+    "role": "fulfillment",
+    "ref": "Acts.4.11"
+   }
+  ],
+  "Acts.7.37": [
+   {
+    "id": "prophet-like-moses",
+    "role": "fulfillment",
+    "ref": "Acts.7.37"
+   }
+  ],
+  "Acts.8.32": [
+   {
+    "id": "silent-before-accusers",
+    "role": "fulfillment",
+    "ref": "Acts.8.32-35"
+   }
+  ],
+  "Acts.8.33": [
+   {
+    "id": "silent-before-accusers",
+    "role": "fulfillment",
+    "ref": "Acts.8.32-35"
+   }
+  ],
+  "Acts.8.34": [
+   {
+    "id": "silent-before-accusers",
+    "role": "fulfillment",
+    "ref": "Acts.8.32-35"
+   }
+  ],
+  "Acts.8.35": [
+   {
+    "id": "silent-before-accusers",
+    "role": "fulfillment",
+    "ref": "Acts.8.32-35"
+   }
+  ],
+  "Acts.13.33": [
+   {
+    "id": "son-this-day",
+    "role": "fulfillment",
+    "ref": "Acts.13.33"
+   }
+  ],
+  "Acts.13.35": [
+   {
+    "id": "not-see-corruption",
+    "role": "fulfillment",
+    "ref": "Acts.13.35-37"
+   }
+  ],
+  "Acts.13.36": [
+   {
+    "id": "not-see-corruption",
+    "role": "fulfillment",
+    "ref": "Acts.13.35-37"
+   }
+  ],
+  "Acts.13.37": [
+   {
+    "id": "not-see-corruption",
+    "role": "fulfillment",
+    "ref": "Acts.13.35-37"
+   }
+  ],
+  "Acts.13.47": [
+   {
+    "id": "light-to-the-gentiles",
+    "role": "fulfillment",
+    "ref": "Acts.13.47"
+   }
+  ],
+  "Rom.9.33": [
+   {
+    "id": "stumbling-stone",
+    "role": "fulfillment",
+    "ref": "Rom.9.33"
+   }
+  ],
+  "Rom.10.16": [
+   {
+    "id": "unbelief",
+    "role": "fulfillment",
+    "ref": "Rom.10.16"
+   }
+  ],
+  "Rom.11.26": [
+   {
+    "id": "deliverer-from-zion",
+    "role": "fulfillment",
+    "ref": "Rom.11.26-27"
+   }
+  ],
+  "Rom.11.27": [
+   {
+    "id": "deliverer-from-zion",
+    "role": "fulfillment",
+    "ref": "Rom.11.26-27"
+   }
+  ],
+  "Rom.15.12": [
+   {
+    "id": "root-of-jesse",
+    "role": "fulfillment",
+    "ref": "Rom.15.12"
+   }
+  ],
+  "Rom.16.20": [
+   {
+    "id": "seed-of-the-woman",
+    "role": "fulfillment",
+    "ref": "Rom.16.20"
+   }
+  ],
+  "1Cor.15.4": [
+   {
+    "id": "raised-the-third-day",
+    "role": "fulfillment",
+    "ref": "1Cor.15.4"
+   }
+  ],
+  "Gal.3.8": [
+   {
+    "id": "seed-of-abraham",
+    "role": "fulfillment",
+    "ref": "Gal.3.8"
+   }
+  ],
+  "Gal.3.16": [
+   {
+    "id": "seed-of-abraham",
+    "role": "fulfillment",
+    "ref": "Gal.3.16"
+   }
+  ],
+  "Gal.4.4": [
+   {
+    "id": "seed-of-the-woman",
+    "role": "fulfillment",
+    "ref": "Gal.4.4"
+   }
+  ],
+  "Eph.4.8": [
+   {
+    "id": "ascended-on-high",
+    "role": "fulfillment",
+    "ref": "Eph.4.8"
+   }
+  ],
+  "Heb.1.5": [
+   {
+    "id": "son-of-david",
+    "role": "fulfillment",
+    "ref": "Heb.1.5"
+   },
+   {
+    "id": "son-this-day",
+    "role": "fulfillment",
+    "ref": "Heb.1.5"
+   }
+  ],
+  "Heb.1.13": [
+   {
+    "id": "sit-at-my-right-hand",
+    "role": "fulfillment",
+    "ref": "Heb.1.13"
+   }
+  ],
+  "Heb.5.5": [
+   {
+    "id": "son-this-day",
+    "role": "fulfillment",
+    "ref": "Heb.5.5"
+   }
+  ],
+  "Heb.5.6": [
+   {
+    "id": "priest-of-melchizedek",
+    "role": "fulfillment",
+    "ref": "Heb.5.6"
+   }
+  ],
+  "Heb.7.14": [
+   {
+    "id": "sceptre-of-judah",
+    "role": "fulfillment",
+    "ref": "Heb.7.14"
+   }
+  ],
+  "Heb.7.17": [
+   {
+    "id": "priest-of-melchizedek",
+    "role": "fulfillment",
+    "ref": "Heb.7.17"
+   }
+  ],
+  "Heb.8.8": [
+   {
+    "id": "new-covenant",
+    "role": "fulfillment",
+    "ref": "Heb.8.8-12"
+   }
+  ],
+  "Heb.8.9": [
+   {
+    "id": "new-covenant",
+    "role": "fulfillment",
+    "ref": "Heb.8.8-12"
+   }
+  ],
+  "Heb.8.10": [
+   {
+    "id": "new-covenant",
+    "role": "fulfillment",
+    "ref": "Heb.8.8-12"
+   }
+  ],
+  "Heb.8.11": [
+   {
+    "id": "new-covenant",
+    "role": "fulfillment",
+    "ref": "Heb.8.8-12"
+   }
+  ],
+  "Heb.8.12": [
+   {
+    "id": "new-covenant",
+    "role": "fulfillment",
+    "ref": "Heb.8.8-12"
+   }
+  ],
+  "1Pet.2.6": [
+   {
+    "id": "stumbling-stone",
+    "role": "fulfillment",
+    "ref": "1Pet.2.6-8"
+   }
+  ],
+  "1Pet.2.7": [
+   {
+    "id": "rejected-cornerstone",
+    "role": "fulfillment",
+    "ref": "1Pet.2.7"
+   },
+   {
+    "id": "stumbling-stone",
+    "role": "fulfillment",
+    "ref": "1Pet.2.6-8"
+   }
+  ],
+  "1Pet.2.8": [
+   {
+    "id": "stumbling-stone",
+    "role": "fulfillment",
+    "ref": "1Pet.2.6-8"
+   }
+  ],
+  "1Pet.2.24": [
+   {
+    "id": "wounded-for-our-transgressions",
+    "role": "fulfillment",
+    "ref": "1Pet.2.24"
+   }
+  ],
+  "Rev.5.5": [
+   {
+    "id": "sceptre-of-judah",
+    "role": "fulfillment",
+    "ref": "Rev.5.5"
+   }
+  ],
+  "Rev.22.16": [
+   {
+    "id": "star-out-of-jacob",
+    "role": "fulfillment",
+    "ref": "Rev.22.16"
+   }
+  ]
+ },
+ "counts": {
+  "threads": 62,
+  "explicit": 48,
+  "traditional": 14,
+  "disputed": 19
+ }
+}

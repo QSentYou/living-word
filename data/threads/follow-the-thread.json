@@ -1,0 +1,3624 @@
+{
+ "id": "follow-the-thread",
+ "title": "Follow the thread",
+ "version": 1,
+ "refFormat": "Book.chapter.verse (book ids from site/data/books.json; ranges Book.chapter.start-end within one chapter)",
+ "ordering": "canonical",
+ "orderingNote": "Stops in each chain are sorted by canonical Bible order (books.json order, then chapter, then start verse). The build script sorts them, so the order stays consistent.",
+ "note": "Symbol and theme chains across the Bible. All text is original to Living Word. Verses are cited, not quoted.",
+ "chains": [
+  {
+   "id": "lamb",
+   "title": "The lamb",
+   "summary": "From Abel's offering and the Passover to the Lamb who takes away sin and reigns in the new creation.",
+   "stops": [
+    {
+     "ref": "Gen.4.4",
+     "note": "Abel offers the firstlings of his flock, and the LORD accepts his offering.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Gen.22.8",
+     "note": "Abraham tells Isaac that God will provide himself a lamb for the burnt offering.",
+     "typological": true,
+     "disputed": false
+    },
+    {
+     "ref": "Exod.12.3",
+     "note": "Each household takes a lamb for the Passover meal.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Exod.12.13",
+     "note": "The lamb's blood on the doorposts marks the houses the LORD will pass over.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Exod.29.38-39",
+     "note": "Two lambs are offered daily, morning and evening, on the altar.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Isa.53.7",
+     "note": "The servant is led as a lamb to the slaughter and does not open his mouth.",
+     "typological": true,
+     "disputed": false
+    },
+    {
+     "ref": "John.1.29",
+     "note": "John the Baptist calls Jesus the Lamb of God who takes away the sin of the world.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Acts.8.32",
+     "note": "Philip explains that the lamb-like servant of Isaiah 53 is about Jesus.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "1Cor.5.7",
+     "note": "Paul calls Christ our Passover, sacrificed for us.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "1Pet.1.19",
+     "note": "Believers are redeemed by the precious blood of Christ, a lamb without blemish.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Rev.5.6",
+     "note": "In heaven's throne room stands a Lamb as though slain, worthy to open the scroll.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Rev.7.14",
+     "note": "Those who come out of great tribulation have washed their robes in the blood of the Lamb.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Rev.19.7",
+     "note": "Heaven rejoices because the marriage of the Lamb has come and his bride is ready.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Rev.21.22",
+     "note": "In the new Jerusalem God Almighty and the Lamb themselves serve as the city's temple.",
+     "typological": false,
+     "disputed": false
+    }
+   ]
+  },
+  {
+   "id": "blood",
+   "title": "Blood",
+   "summary": "Blood marks life, covenant and atonement, from Abel's blood to the blood of Jesus that cleanses.",
+   "stops": [
+    {
+     "ref": "Gen.4.10",
+     "note": "Abel's blood cries out to God from the ground.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Gen.9.4",
+     "note": "After the flood, Noah is told not to eat flesh with its life, which is its blood.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Exod.12.7",
+     "note": "Passover blood is struck on the doorposts as a sign of protection.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Exod.24.8",
+     "note": "Moses sprinkles the people with the blood of the covenant made at Sinai.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Lev.17.11",
+     "note": "The law places the creature's life in its blood and assigns that blood for atonement on the altar.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Zech.9.11",
+     "note": "By the blood of the covenant, prisoners are sent out of the waterless pit.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Matt.26.28",
+     "note": "At the supper Jesus identifies the cup with his covenant blood, poured out so that many may be forgiven.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Rom.3.25",
+     "note": "God set forth Christ as a propitiation through faith in his blood.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Eph.1.7",
+     "note": "Paul says believers are bought back and forgiven in Christ through his shed blood.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Heb.9.22",
+     "note": "Without shedding of blood there is no remission, as almost all things under the law were purged with blood.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Heb.12.24",
+     "note": "The sprinkled blood of Jesus speaks better things than the blood of Abel.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "1John.1.7",
+     "note": "The blood of Jesus Christ cleanses from all sin those who walk in the light.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Rev.1.5",
+     "note": "John praises Christ, whose love frees believers from sin by his own blood.",
+     "typological": false,
+     "disputed": false
+    }
+   ]
+  },
+  {
+   "id": "water",
+   "title": "Water",
+   "summary": "Water brings both judgment and life, from the deep at creation to the river of the water of life.",
+   "stops": [
+    {
+     "ref": "Gen.1.2",
+     "note": "The Spirit of God moves on the face of the waters at the start of creation.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Gen.7.17",
+     "note": "The flood waters rise for forty days and lift up the ark.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Exod.14.21-22",
+     "note": "The sea is divided and Israel crosses on dry ground.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Exod.17.6",
+     "note": "Water comes from the rock at Horeb for the thirsty people.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Josh.3.16",
+     "note": "The Jordan stops flowing as the priests carrying the ark enter it.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "2Kgs.5.14",
+     "note": "Naaman dips seven times in the Jordan and is cleansed of leprosy.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Ps.23.2",
+     "note": "The shepherd leads his sheep beside still waters.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Isa.55.1",
+     "note": "Everyone who thirsts is invited to come to the waters.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Ezek.36.25",
+     "note": "God promises to sprinkle clean water and cleanse his people from idols.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Ezek.47.1",
+     "note": "Water flows from under the threshold of the temple and brings life.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "John.4.14",
+     "note": "Jesus offers living water that becomes a well springing up to everlasting life.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "John.7.38",
+     "note": "Jesus says rivers of living water will flow from the one who believes in him.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "John.19.34",
+     "note": "Blood and water come from Jesus' pierced side.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "1Pet.3.20-21",
+     "note": "Peter links the water that saved Noah's family in the ark with baptism.",
+     "typological": false,
+     "disputed": true,
+     "disputeNote": "Peter says baptism is not the removal of dirt but the answer of a good conscience; Christians differ on how baptism relates to salvation here."
+    },
+    {
+     "ref": "Rev.22.1",
+     "note": "From God's throne and the Lamb's flows a crystal-clear river that gives life.",
+     "typological": false,
+     "disputed": false
+    }
+   ]
+  },
+  {
+   "id": "forty",
+   "title": "Forty",
+   "summary": "Forty days and forty years mark testing, judgment and preparation, from the flood to the risen Christ's forty days.",
+   "stops": [
+    {
+     "ref": "Gen.7.12",
+     "note": "Rain falls on the earth forty days and forty nights in the flood.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Exod.24.18",
+     "note": "Moses stays on the mountain with the LORD forty days and forty nights.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Num.13.25",
+     "note": "The spies return after searching the land for forty days.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Num.14.33-34",
+     "note": "Israel wanders forty years in the wilderness, a year for each day of spying.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "1Kgs.19.8",
+     "note": "Elijah travels forty days and nights in the strength of the angel's food to Horeb.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Jonah.3.4",
+     "note": "Jonah warns that Nineveh will be overthrown in forty days.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Matt.4.2",
+     "note": "Jesus fasts forty days and forty nights in the wilderness before being tempted.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Acts.1.3",
+     "note": "The risen Jesus appears to his apostles over forty days before his ascension.",
+     "typological": false,
+     "disputed": false
+    }
+   ]
+  },
+  {
+   "id": "bronze-serpent",
+   "title": "The bronze serpent",
+   "summary": "The serpent in Eden, the bronze serpent lifted up in the wilderness, and Jesus lifted up on the cross.",
+   "stops": [
+    {
+     "ref": "Gen.3.1",
+     "note": "The serpent deceives the woman in the garden.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Num.21.6",
+     "note": "Fiery serpents bite the complaining people and many die.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Num.21.8-9",
+     "note": "A bronze serpent is lifted on a pole, and anyone bitten who looks at it lives.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "2Kgs.18.4",
+     "note": "Hezekiah breaks the bronze serpent because Israel had been burning incense to it.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "John.3.14-15",
+     "note": "Jesus says that as Moses lifted up the serpent, the Son of man must be lifted up, so believers have eternal life.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Rev.12.9",
+     "note": "Revelation names the dragon as the ancient serpent, the devil, who deceives the world.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Rev.20.2",
+     "note": "The old serpent, the Devil, is bound for a thousand years.",
+     "typological": false,
+     "disputed": false
+    }
+   ]
+  },
+  {
+   "id": "rock",
+   "title": "The rock",
+   "summary": "Rock and stone picture God's strength and foundation, from the wilderness rock to Christ the living stone.",
+   "stops": [
+    {
+     "ref": "Gen.28.18",
+     "note": "Jacob sets up his stone pillow as a pillar and pours oil on it.",
+     "typological": true,
+     "disputed": false
+    },
+    {
+     "ref": "Exod.17.6",
+     "note": "The LORD stands on the rock at Horeb, and water flows when Moses strikes it.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Num.20.11",
+     "note": "At Meribah Moses strikes the rock twice and water comes out abundantly.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Deut.32.4",
+     "note": "Moses calls God the Rock, whose work is perfect.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "2Sam.22.2-3",
+     "note": "David calls the LORD his rock, fortress and deliverer.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Ps.118.22",
+     "note": "The stone the builders refused becomes the head stone of the corner.",
+     "typological": true,
+     "disputed": false
+    },
+    {
+     "ref": "Isa.28.16",
+     "note": "God lays in Zion a tried, precious cornerstone as a sure foundation.",
+     "typological": true,
+     "disputed": false
+    },
+    {
+     "ref": "Dan.2.34-35",
+     "note": "A stone cut without hands strikes the statue and becomes a mountain filling the earth.",
+     "typological": true,
+     "disputed": true,
+     "disputeNote": "Christians traditionally read the stone as God's kingdom; some see it chiefly as Christ himself."
+    },
+    {
+     "ref": "Matt.7.24",
+     "note": "Jesus likens the one who hears and does his words to a wise man who built on rock.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Matt.16.18",
+     "note": "Jesus says he will build his church on this rock.",
+     "typological": false,
+     "disputed": true,
+     "disputeNote": "Christians differ on whether 'this rock' means Peter, Peter's confession, or Christ himself."
+    },
+    {
+     "ref": "1Cor.10.4",
+     "note": "Paul reads the wilderness rock as a spiritual source that accompanied Israel, and identifies it with Christ.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "1Pet.2.4-8",
+     "note": "Peter calls Christ the living stone, rejected by men, and believers living stones built into a spiritual house.",
+     "typological": false,
+     "disputed": false
+    }
+   ]
+  },
+  {
+   "id": "bread",
+   "title": "Bread",
+   "summary": "Bread runs from daily toil and manna to Jesus, the bread of life, and the broken bread of the Lord's table.",
+   "stops": [
+    {
+     "ref": "Gen.3.19",
+     "note": "After the fall, Adam will eat bread by the sweat of his face.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Gen.14.18",
+     "note": "Melchizedek, priest of the most high God, brings out bread and wine.",
+     "typological": true,
+     "disputed": false
+    },
+    {
+     "ref": "Exod.12.8",
+     "note": "The Passover is eaten with unleavened bread and bitter herbs.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Exod.16.15",
+     "note": "The LORD gives manna, the bread from heaven, in the wilderness.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Exod.25.30",
+     "note": "The showbread is set before the LORD on the table continually.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Deut.8.3",
+     "note": "God fed Israel with manna to teach that man does not live by bread alone.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Matt.4.4",
+     "note": "Jesus answers the tempter by quoting that man lives by every word from God's mouth.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Matt.14.19",
+     "note": "Jesus blesses and breaks five loaves and feeds the multitude.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Matt.26.26",
+     "note": "At the supper Jesus breaks bread and says, 'Take, eat; this is my body.'",
+     "typological": false,
+     "disputed": true,
+     "disputeNote": "Christians differ on how Christ's presence relates to the bread in the Lord's Supper."
+    },
+    {
+     "ref": "Luke.24.35",
+     "note": "The Emmaus disciples tell how Jesus was known to them in the breaking of bread.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "John.6.35",
+     "note": "Jesus declares himself the bread of life; whoever comes to him will never hunger.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "John.6.51",
+     "note": "Jesus says the bread he gives is his flesh, given for the life of the world.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "1Cor.10.16-17",
+     "note": "Paul calls the broken bread a sharing in the body of Christ; many are one bread.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Rev.2.17",
+     "note": "The one who overcomes is promised hidden manna.",
+     "typological": false,
+     "disputed": false
+    }
+   ]
+  },
+  {
+   "id": "vine",
+   "title": "The vine",
+   "summary": "Israel as God's vine and vineyard, and Jesus as the true vine in whom the branches bear fruit.",
+   "stops": [
+    {
+     "ref": "Gen.49.11",
+     "note": "Jacob's blessing of Judah pictures abundance with a foal tied to the vine.",
+     "typological": true,
+     "disputed": false
+    },
+    {
+     "ref": "Num.13.23",
+     "note": "The spies carry back a single cluster of grapes from Eshcol on a staff.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Ps.80.8-9",
+     "note": "God brought a vine out of Egypt, cleared the nations and planted it.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Isa.5.7",
+     "note": "Isaiah explains the vineyard song: Israel is the LORD's vineyard, but it produced bad fruit instead of justice.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Jer.2.21",
+     "note": "God planted Israel a noble vine, but it turned into a degenerate, foreign vine.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Hos.10.1",
+     "note": "Israel is an empty vine that brings forth fruit for itself.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Matt.21.33",
+     "note": "Jesus tells of a householder who planted a vineyard and leased it to tenants.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Matt.26.29",
+     "note": "Jesus says he will not drink of the fruit of the vine until he drinks it new in his Father's kingdom.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "John.15.1",
+     "note": "Jesus calls himself the genuine vine and his Father the gardener who tends it.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "John.15.5",
+     "note": "The branches bear fruit only as they abide in the vine.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Rev.14.18-19",
+     "note": "The vine of the earth is gathered and thrown into the great winepress of God's wrath.",
+     "typological": false,
+     "disputed": true,
+     "disputeNote": "The vine of the earth is often read as the wicked ripe for judgment, but its exact identification is debated."
+    }
+   ]
+  },
+  {
+   "id": "temple",
+   "title": "The temple",
+   "summary": "God dwelling with his people, from the tabernacle and Solomon's temple to Christ, the church, and God himself as temple.",
+   "stops": [
+    {
+     "ref": "Gen.28.17",
+     "note": "Jacob calls Bethel the house of God and the gate of heaven.",
+     "typological": true,
+     "disputed": false
+    },
+    {
+     "ref": "Exod.25.8",
+     "note": "God tells Israel to make a sanctuary so that he may dwell among them.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Exod.40.34",
+     "note": "The glory of the LORD fills the finished tabernacle.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "1Kgs.8.10-11",
+     "note": "The cloud fills Solomon's temple so the priests cannot stand to minister.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "2Chr.36.19",
+     "note": "The Babylonians burn the house of God and break down Jerusalem's wall.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Ezra.6.15",
+     "note": "The rebuilt temple is finished in the sixth year of Darius.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Ezek.10.18",
+     "note": "The glory of the LORD departs from the threshold of the temple.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Hag.2.9",
+     "note": "God promises that the glory of the latter house will be greater than the former.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Matt.12.6",
+     "note": "Jesus says that one greater than the temple is present.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "John.2.19-21",
+     "note": "Jesus speaks of raising the temple in three days; John explains he meant his body.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "1Cor.3.16",
+     "note": "Paul tells the church that they are God's temple and God's Spirit dwells in them.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Eph.2.20-21",
+     "note": "Believers are built together into a holy temple, with Christ as the chief cornerstone.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Heb.9.24",
+     "note": "Christ entered heaven itself, not holy places made with hands, which are copies of the true.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Rev.21.22",
+     "note": "The new Jerusalem has no temple, because God and the Lamb are its temple.",
+     "typological": false,
+     "disputed": false
+    }
+   ]
+  },
+  {
+   "id": "shepherd",
+   "title": "The shepherd",
+   "summary": "God as shepherd of his people, from Jacob's blessing to the good shepherd and the Lamb who shepherds in glory.",
+   "stops": [
+    {
+     "ref": "Gen.49.24",
+     "note": "Jacob's blessing names the mighty God of Jacob as the shepherd, the stone of Israel.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Num.27.17",
+     "note": "Moses asks for a leader so the congregation will not be like sheep without a shepherd.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "2Sam.5.2",
+     "note": "The LORD tells David he will shepherd his people Israel.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Ps.23.1",
+     "note": "David describes the LORD as his shepherd, so he lacks nothing.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Isa.40.11",
+     "note": "The LORD feeds his flock like a shepherd and carries the lambs in his arms.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Ezek.34.23",
+     "note": "God promises to set up one shepherd over them, his servant David.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Mic.5.4",
+     "note": "The ruler from Bethlehem will stand and shepherd his flock in the strength of the LORD.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Zech.13.7",
+     "note": "The shepherd is struck and the sheep are scattered.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Matt.9.36",
+     "note": "Jesus has compassion on the crowds, who are like sheep without a shepherd.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Matt.26.31",
+     "note": "Jesus applies Zechariah's smitten shepherd to himself and the scattered disciples.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Luke.15.4",
+     "note": "A shepherd leaves ninety-nine sheep to search for the one that is lost.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "John.10.11",
+     "note": "Jesus calls himself the good shepherd who lays down his own life for the flock.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Heb.13.20",
+     "note": "Jesus is called that great shepherd of the sheep, brought again from the dead.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "1Pet.5.4",
+     "note": "When the chief Shepherd appears, faithful elders receive an unfading crown of glory.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Rev.7.17",
+     "note": "The Lamb at the center of the throne shepherds his people and leads them to living fountains of waters.",
+     "typological": false,
+     "disputed": false
+    }
+   ]
+  },
+  {
+   "id": "ark",
+   "title": "The ark",
+   "summary": "The ark that carries through the waters, the covenant ark of God's presence, and the ark seen in heaven.",
+   "stops": [
+    {
+     "ref": "Gen.6.14",
+     "note": "Noah is told to build an ark of gopher wood.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Gen.7.1",
+     "note": "Noah and his household enter the ark, kept safe through the flood.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Exod.2.3",
+     "note": "Moses' mother puts him in an ark of bulrushes among the reeds.",
+     "typological": false,
+     "disputed": true,
+     "disputeNote": "Noah's ark and Moses' basket share the Hebrew word tebah; whether this links the two rescues is an interpretive question."
+    },
+    {
+     "ref": "Exod.25.10",
+     "note": "Israel is told to make the ark of the covenant from acacia wood, overlaid with gold.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Exod.25.21-22",
+     "note": "God promises to meet with Moses from above the mercy seat on the ark.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Josh.3.13",
+     "note": "The Jordan stops when the priests carrying the ark step into the water.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "1Sam.4.11",
+     "note": "The ark of God is captured by the Philistines.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "1Kgs.8.6-9",
+     "note": "The ark is brought into the most holy place of Solomon's temple.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Jer.3.16",
+     "note": "God says a day will come when the ark of the covenant is remembered no more.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Heb.9.4",
+     "note": "Hebrews recalls the ark overlaid with gold, holding the manna, Aaron's rod and the covenant tablets.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "1Pet.3.20",
+     "note": "Peter recalls the ark in which eight people were saved through water.",
+     "typological": true,
+     "disputed": false
+    },
+    {
+     "ref": "Rev.11.19",
+     "note": "The temple in heaven opens and the ark of God's covenant is seen there.",
+     "typological": false,
+     "disputed": false
+    }
+   ]
+  },
+  {
+   "id": "cup",
+   "title": "The cup",
+   "summary": "The cup of blessing and the cup of wrath, ending in the cup Jesus drinks and the cup of the new covenant.",
+   "stops": [
+    {
+     "ref": "Gen.40.11",
+     "note": "The cupbearer presses grapes into Pharaoh's cup in his dream.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Ps.16.5",
+     "note": "The LORD is the portion of the psalmist's inheritance and of his cup.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Ps.23.5",
+     "note": "The shepherd-host fills the table and the cup runs over.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Ps.75.8",
+     "note": "A cup of mixed wine is in the LORD's hand, and the wicked drink its dregs.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Ps.116.13",
+     "note": "The psalmist takes the cup of salvation and calls on the name of the LORD.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Isa.51.17",
+     "note": "Jerusalem has drunk the cup of the LORD's fury, then God takes it from her hand.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Jer.25.15",
+     "note": "Jeremiah is told to make the nations drink the wine cup of God's fury.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Matt.20.22",
+     "note": "Jesus asks James and John if they can drink the cup he is about to drink.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Matt.26.27",
+     "note": "Jesus gives the cup to his disciples and tells them all to drink from it.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Matt.26.39",
+     "note": "In Gethsemane Jesus prays that the cup might pass, yet yields to the Father's will.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "John.18.11",
+     "note": "Jesus tells Peter he will drink the cup the Father has given him.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "1Cor.10.16",
+     "note": "The cup of blessing is a sharing in the blood of Christ.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "1Cor.11.25",
+     "note": "The cup is the new covenant in Jesus' blood, drunk in remembrance of him.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Rev.14.10",
+     "note": "Those who worship the beast drink the wine of God's wrath from the cup of his indignation.",
+     "typological": false,
+     "disputed": false
+    }
+   ]
+  },
+  {
+   "id": "light",
+   "title": "Light",
+   "summary": "Light from the first day of creation to the glory of God lighting the new Jerusalem.",
+   "stops": [
+    {
+     "ref": "Gen.1.3",
+     "note": "God says, 'Let there be light,' and there is light.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Exod.13.21",
+     "note": "The LORD leads Israel by a pillar of fire that gives light at night.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Ps.27.1",
+     "note": "David calls the LORD his light and his salvation.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Ps.119.105",
+     "note": "God's word is a lamp to the feet and a light to the path.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Isa.9.2",
+     "note": "People walking in darkness see a great light.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Isa.42.6",
+     "note": "God's servant is given as a covenant for the people and a light to the Gentiles.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Isa.60.1",
+     "note": "Zion is told to arise and shine, for her light has come.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Mal.4.2",
+     "note": "The Sun of righteousness rises with healing in his wings for those who fear God's name.",
+     "typological": true,
+     "disputed": false
+    },
+    {
+     "ref": "Matt.4.16",
+     "note": "Matthew says Isaiah's light shining in darkness was fulfilled as Jesus began his ministry in Galilee.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Matt.5.14",
+     "note": "Jesus tells his disciples, 'Ye are the light of the world.'",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "John.1.9",
+     "note": "The Word is the true Light that lights every person coming into the world.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "John.8.12",
+     "note": "Jesus says, 'I am the light of the world.'",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "2Cor.4.6",
+     "note": "Paul compares God's work in believers' hearts with the light God spoke into existence at creation.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "1John.1.5",
+     "note": "God is light, and in him there is no darkness at all.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Rev.21.23",
+     "note": "The new Jerusalem needs no sun or moon, for God's glory lights it and the Lamb is its lamp.",
+     "typological": false,
+     "disputed": false
+    }
+   ]
+  },
+  {
+   "id": "oil-and-anointing",
+   "title": "Oil and anointing",
+   "summary": "Oil sets apart priests, kings and prophets, and points to the Spirit's anointing of Christ and believers.",
+   "stops": [
+    {
+     "ref": "Gen.28.18",
+     "note": "Jacob pours oil on the stone pillar at Bethel.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Exod.30.25",
+     "note": "The holy anointing oil is made for consecrating the tabernacle and its priests.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Lev.8.12",
+     "note": "Moses pours anointing oil on Aaron's head to sanctify him.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "1Sam.10.1",
+     "note": "Samuel anoints Saul as captain over the LORD's inheritance.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "1Sam.16.13",
+     "note": "Samuel anoints David, and the Spirit of the LORD comes upon him.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Ps.23.5",
+     "note": "The host anoints the guest's head with oil.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Isa.61.1",
+     "note": "The servant says the Spirit of the Lord is upon him because the LORD has anointed him.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Zech.4.6",
+     "note": "The oil-fed lampstand comes with God's word that his work is accomplished by his Spirit, not by human strength.",
+     "typological": true,
+     "disputed": false
+    },
+    {
+     "ref": "Mark.6.13",
+     "note": "The twelve anoint many sick people with oil and heal them.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Luke.4.18",
+     "note": "Jesus reads Isaiah 61 in Nazareth and applies the anointing to himself.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Acts.10.38",
+     "note": "Peter tells Cornelius's household that God anointed Jesus with the Holy Spirit and power for his ministry of healing.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "2Cor.1.21",
+     "note": "God establishes believers in Christ and has anointed them.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Jas.5.14",
+     "note": "James tells sick believers to call the church elders, who pray and apply oil in the Lord's name.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "1John.2.20",
+     "note": "Believers have an anointing from the Holy One.",
+     "typological": false,
+     "disputed": false
+    }
+   ]
+  },
+  {
+   "id": "seed",
+   "title": "The seed",
+   "summary": "Seed as offspring and as the word, from the promised seed of the woman to Christ, the seed of Abraham.",
+   "stops": [
+    {
+     "ref": "Gen.1.11",
+     "note": "Plants and trees yield seed after their kind.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Gen.3.15",
+     "note": "God promises enmity between the serpent's seed and the woman's seed.",
+     "typological": true,
+     "disputed": true,
+     "disputeNote": "Many Christians read the woman's seed as pointing to Christ; others read it as humanity in conflict with the serpent."
+    },
+    {
+     "ref": "Gen.12.7",
+     "note": "God promises Abram's seed the land.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Gen.22.17-18",
+     "note": "Abraham's seed will be multiplied, and in his seed all nations will be blessed.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "2Sam.7.12",
+     "note": "God promises to raise up David's seed and establish his kingdom.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Ps.126.6",
+     "note": "The one who sows in tears will return with joy carrying sheaves.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Isa.55.10-11",
+     "note": "God's word, like rain that makes seed grow, will accomplish what he intends.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Matt.13.23",
+     "note": "The seed on good ground is the one who hears and understands the word and bears fruit.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Luke.8.11",
+     "note": "Jesus explains that the seed in the parable is the word of God.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "John.12.24",
+     "note": "Unless a grain of wheat falls into the ground and dies, it remains alone; if it dies, it bears much fruit.",
+     "typological": true,
+     "disputed": false
+    },
+    {
+     "ref": "1Cor.15.36-38",
+     "note": "Paul compares the sown body that dies with the resurrection body God gives.",
+     "typological": true,
+     "disputed": false
+    },
+    {
+     "ref": "Gal.3.16",
+     "note": "Paul says the promises to Abraham's seed point to one seed, which is Christ.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "1Pet.1.23",
+     "note": "Believers are born again of incorruptible seed, through the living word of God.",
+     "typological": false,
+     "disputed": false
+    }
+   ]
+  },
+  {
+   "id": "veil",
+   "title": "The veil",
+   "summary": "The veil that separated the most holy place, torn at Jesus' death, and the new way opened through it.",
+   "stops": [
+    {
+     "ref": "Exod.26.31-33",
+     "note": "The veil separates the holy place from the most holy place in the tabernacle.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Exod.34.33",
+     "note": "Moses puts a veil on his face after speaking with the people.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Lev.16.2",
+     "note": "Aaron may not come at all times inside the veil before the mercy seat.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "2Chr.3.14",
+     "note": "Solomon makes the veil for the temple, worked with cherubim.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Matt.27.51",
+     "note": "At Jesus' death the temple veil is torn in two from top to bottom.",
+     "typological": true,
+     "disputed": false
+    },
+    {
+     "ref": "2Cor.3.14-16",
+     "note": "Paul says a veil remains over minds reading the old covenant, and it is taken away in Christ.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Heb.6.19",
+     "note": "Hope is an anchor of the soul that enters within the veil.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Heb.9.3",
+     "note": "Behind the second veil was the tabernacle called the Holiest of all.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Heb.10.19-20",
+     "note": "Believers have boldness to enter the holiest by Jesus' blood, through the veil, that is, his flesh.",
+     "typological": false,
+     "disputed": false
+    }
+   ]
+  },
+  {
+   "id": "cornerstone",
+   "title": "The cornerstone",
+   "summary": "The rejected stone that becomes the cornerstone, from the Psalms and Isaiah to Christ.",
+   "stops": [
+    {
+     "ref": "Job.38.6",
+     "note": "God asks Job who laid the earth's cornerstone.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Ps.118.22",
+     "note": "The stone the builders refused becomes the head stone of the corner.",
+     "typological": true,
+     "disputed": false
+    },
+    {
+     "ref": "Isa.28.16",
+     "note": "God lays in Zion a precious cornerstone, a sure foundation.",
+     "typological": true,
+     "disputed": false
+    },
+    {
+     "ref": "Zech.10.4",
+     "note": "Out of Judah will come the cornerstone, the tent peg and the battle bow.",
+     "typological": true,
+     "disputed": false
+    },
+    {
+     "ref": "Matt.21.42",
+     "note": "Jesus applies Psalm 118:22 to himself as the rejected stone made the cornerstone.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Acts.4.11",
+     "note": "Peter tells the rulers that Jesus is the stone they rejected, now the cornerstone.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Eph.2.20",
+     "note": "The church is built on the apostles and prophets, with Christ Jesus as the chief cornerstone.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "1Pet.2.6-7",
+     "note": "Peter applies Isaiah 28:16 to Christ, precious to believers and rejected by others.",
+     "typological": false,
+     "disputed": false
+    }
+   ]
+  },
+  {
+   "id": "firstfruits",
+   "title": "Firstfruits",
+   "summary": "The first portion offered to God, and Christ as the firstfruits of the resurrection.",
+   "stops": [
+    {
+     "ref": "Exod.23.19",
+     "note": "The first of the firstfruits of the land is brought into the house of the LORD.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Lev.23.10-11",
+     "note": "The first sheaf of the harvest is waved before the LORD.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Deut.26.2",
+     "note": "Israelites bring the earliest produce of the land in a basket and present it at God's chosen place.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Prov.3.9",
+     "note": "Honour the LORD with your substance and the firstfruits of all your increase.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Jer.2.3",
+     "note": "Israel was holy to the LORD, the firstfruits of his increase.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Rom.8.23",
+     "note": "Believers who have the firstfruits of the Spirit groan while waiting for adoption.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Rom.11.16",
+     "note": "If the firstfruit is holy, the lump is also holy.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "1Cor.15.20",
+     "note": "Christ is risen from the dead and has become the firstfruits of those who have fallen asleep.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "1Cor.15.23",
+     "note": "Each in his own order: Christ the firstfruits, then those who are Christ's at his coming.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Jas.1.18",
+     "note": "James says God willed to give believers new birth through the message of truth, making them a kind of first portion of his creation.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Rev.14.4",
+     "note": "The redeemed are described as firstfruits to God and to the Lamb.",
+     "typological": false,
+     "disputed": true,
+     "disputeNote": "The identity of the 144,000 called firstfruits is interpreted differently among Christians."
+    }
+   ]
+  },
+  {
+   "id": "trumpet",
+   "title": "The trumpet",
+   "summary": "Trumpets call, warn and announce, from Sinai to the last trumpet at Christ's return.",
+   "stops": [
+    {
+     "ref": "Exod.19.16",
+     "note": "A very loud trumpet sounds as the LORD comes down on Mount Sinai.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Lev.23.24",
+     "note": "The first day of the seventh month is a memorial of blowing trumpets.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Num.10.2",
+     "note": "Two silver trumpets are made to call the assembly and signal the journey.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Josh.6.4-5",
+     "note": "Priests blow rams' horn trumpets, and Jericho's wall falls.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Ps.47.5",
+     "note": "The psalm pictures God ascending amid shouts and trumpet blasts.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Isa.27.13",
+     "note": "A great trumpet is blown, and the scattered exiles come to worship in Jerusalem.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Ezek.33.3",
+     "note": "The watchman blows the trumpet to warn the people.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Joel.2.1",
+     "note": "The trumpet is blown in Zion because the day of the LORD is coming.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Matt.24.31",
+     "note": "The Son of man sends his angels with a great trumpet sound to gather his elect.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "1Cor.15.52",
+     "note": "At the last trumpet the dead are raised incorruptible and believers are changed.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "1Thess.4.16",
+     "note": "The Lord descends with the trumpet of God, and the dead in Christ rise first.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Rev.8.2",
+     "note": "Seven angels before God are given seven trumpets.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Rev.11.15",
+     "note": "At the seventh trumpet heaven announces that the kingdom of the world has become the kingdom of the Lord and his Christ.",
+     "typological": false,
+     "disputed": false
+    }
+   ]
+  },
+  {
+   "id": "bride",
+   "title": "The bride",
+   "summary": "God's covenant love pictured as marriage, from the prophets to the marriage of the Lamb.",
+   "stops": [
+    {
+     "ref": "Gen.2.24",
+     "note": "A man leaves his parents and is joined to his wife, and they become one flesh.",
+     "typological": true,
+     "disputed": false
+    },
+    {
+     "ref": "Ps.45.10-11",
+     "note": "The royal bride is addressed, and the king desires her beauty.",
+     "typological": true,
+     "disputed": true,
+     "disputeNote": "Christians traditionally read Psalm 45 as a picture of Christ and his people; others read it as a royal wedding song."
+    },
+    {
+     "ref": "Isa.54.5",
+     "note": "Israel's Maker is called her husband.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Isa.62.5",
+     "note": "As the bridegroom rejoices over the bride, so God rejoices over his people.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Jer.2.2",
+     "note": "God remembers the love of Jerusalem's betrothal, when she followed him in the wilderness.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Hos.2.19-20",
+     "note": "God promises to betroth his people to himself forever in righteousness and faithfulness.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Matt.9.15",
+     "note": "Jesus calls himself the bridegroom, with whom the wedding guests cannot mourn.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Matt.25.1",
+     "note": "Ten virgins take their lamps and go out to meet the bridegroom.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "John.3.29",
+     "note": "John the Baptist calls himself the friend of the bridegroom who rejoices at his voice.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "2Cor.11.2",
+     "note": "Paul says he betrothed the Corinthians to one husband, to present them as a pure virgin to Christ.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Eph.5.31-32",
+     "note": "Paul quotes Genesis 2:24 and says it speaks of Christ and the church.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Rev.19.7-8",
+     "note": "The marriage of the Lamb has come, and his wife has made herself ready in fine linen.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Rev.21.2",
+     "note": "John sees the holy city descending from God, made ready like a bride dressed for her wedding.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Rev.22.17",
+     "note": "The Spirit and the bride say, 'Come.'",
+     "typological": false,
+     "disputed": false
+    }
+   ]
+  },
+  {
+   "id": "tree-of-life",
+   "title": "The tree of life",
+   "summary": "The tree of life in Eden, lost at the fall, and restored to those who overcome.",
+   "stops": [
+    {
+     "ref": "Gen.2.9",
+     "note": "The tree of life stands in the middle of the garden.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Gen.3.22",
+     "note": "God acts so that man will not eat from the tree of life and live forever.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Gen.3.24",
+     "note": "Cherubim and a flaming sword guard the way to the tree of life.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Prov.3.18",
+     "note": "Wisdom is a tree of life to those who take hold of her.",
+     "typological": true,
+     "disputed": false
+    },
+    {
+     "ref": "Prov.11.30",
+     "note": "Proverbs compares what a righteous person produces to a tree that gives life.",
+     "typological": true,
+     "disputed": false
+    },
+    {
+     "ref": "Ezek.47.12",
+     "note": "Trees for food grow on both banks of the river from the temple; their leaves are for healing.",
+     "typological": true,
+     "disputed": false
+    },
+    {
+     "ref": "Rev.2.7",
+     "note": "The one who overcomes is promised to eat from the tree of life in the paradise of God.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Rev.22.2",
+     "note": "The tree of life bears twelve kinds of fruit, and its leaves are for the healing of the nations.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Rev.22.14",
+     "note": "Those who do his commandments have the right to the tree of life.",
+     "typological": false,
+     "disputed": true,
+     "disputeNote": "Some manuscripts read 'wash their robes' instead of 'do his commandments' here."
+    }
+   ]
+  },
+  {
+   "id": "fire",
+   "title": "Fire",
+   "summary": "Fire shows God's presence, acceptance and judgment, from Eden's flaming sword to the lake of fire.",
+   "stops": [
+    {
+     "ref": "Gen.3.24",
+     "note": "A flaming sword guards the way to the tree of life.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Gen.15.17",
+     "note": "A smoking furnace and a burning lamp pass between the pieces of Abram's covenant sacrifice.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Exod.3.2",
+     "note": "The angel of the LORD appears to Moses in a flame of fire from a bush that is not consumed.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Exod.13.21",
+     "note": "The LORD goes before Israel in a pillar of fire by night.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Exod.19.18",
+     "note": "The LORD descends on Mount Sinai in fire.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Lev.9.24",
+     "note": "Fire comes from before the LORD and consumes the offering, and the people shout.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "1Kgs.18.38",
+     "note": "The fire of the LORD falls on Elijah's sacrifice on Mount Carmel.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Isa.6.6-7",
+     "note": "A live coal from the altar touches Isaiah's lips, and his sin is purged.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Mal.3.2",
+     "note": "The coming Lord is like a refiner's fire.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Matt.3.11",
+     "note": "John says the one coming after him will baptize with the Holy Ghost and with fire.",
+     "typological": false,
+     "disputed": true,
+     "disputeNote": "Christians differ on whether the fire here means the Spirit's purifying work or coming judgment."
+    },
+    {
+     "ref": "Acts.2.3",
+     "note": "Tongues like fire rest on each of the disciples at Pentecost.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Heb.12.29",
+     "note": "Our God is a consuming fire.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "1Pet.1.7",
+     "note": "Faith is tested by fire, like gold, so that it may result in praise.",
+     "typological": false,
+     "disputed": false
+    },
+    {
+     "ref": "Rev.20.14",
+     "note": "Death and Hades are thrown into the lake of fire, which is the second death.",
+     "typological": false,
+     "disputed": false
+    }
+   ]
+  }
+ ],
+ "byRef": {
+  "Gen.1.2": [
+   {
+    "id": "water",
+    "stop": 0
+   }
+  ],
+  "Gen.1.3": [
+   {
+    "id": "light",
+    "stop": 0
+   }
+  ],
+  "Gen.1.11": [
+   {
+    "id": "seed",
+    "stop": 0
+   }
+  ],
+  "Gen.2.9": [
+   {
+    "id": "tree-of-life",
+    "stop": 0
+   }
+  ],
+  "Gen.2.24": [
+   {
+    "id": "bride",
+    "stop": 0
+   }
+  ],
+  "Gen.3.1": [
+   {
+    "id": "bronze-serpent",
+    "stop": 0
+   }
+  ],
+  "Gen.3.15": [
+   {
+    "id": "seed",
+    "stop": 1
+   }
+  ],
+  "Gen.3.19": [
+   {
+    "id": "bread",
+    "stop": 0
+   }
+  ],
+  "Gen.3.22": [
+   {
+    "id": "tree-of-life",
+    "stop": 1
+   }
+  ],
+  "Gen.3.24": [
+   {
+    "id": "tree-of-life",
+    "stop": 2
+   },
+   {
+    "id": "fire",
+    "stop": 0
+   }
+  ],
+  "Gen.4.4": [
+   {
+    "id": "lamb",
+    "stop": 0
+   }
+  ],
+  "Gen.4.10": [
+   {
+    "id": "blood",
+    "stop": 0
+   }
+  ],
+  "Gen.6.14": [
+   {
+    "id": "ark",
+    "stop": 0
+   }
+  ],
+  "Gen.7.1": [
+   {
+    "id": "ark",
+    "stop": 1
+   }
+  ],
+  "Gen.7.12": [
+   {
+    "id": "forty",
+    "stop": 0
+   }
+  ],
+  "Gen.7.17": [
+   {
+    "id": "water",
+    "stop": 1
+   }
+  ],
+  "Gen.9.4": [
+   {
+    "id": "blood",
+    "stop": 1
+   }
+  ],
+  "Gen.12.7": [
+   {
+    "id": "seed",
+    "stop": 2
+   }
+  ],
+  "Gen.14.18": [
+   {
+    "id": "bread",
+    "stop": 1
+   }
+  ],
+  "Gen.15.17": [
+   {
+    "id": "fire",
+    "stop": 1
+   }
+  ],
+  "Gen.22.8": [
+   {
+    "id": "lamb",
+    "stop": 1
+   }
+  ],
+  "Gen.22.17": [
+   {
+    "id": "seed",
+    "stop": 3
+   }
+  ],
+  "Gen.22.18": [
+   {
+    "id": "seed",
+    "stop": 3
+   }
+  ],
+  "Gen.28.17": [
+   {
+    "id": "temple",
+    "stop": 0
+   }
+  ],
+  "Gen.28.18": [
+   {
+    "id": "rock",
+    "stop": 0
+   },
+   {
+    "id": "oil-and-anointing",
+    "stop": 0
+   }
+  ],
+  "Gen.40.11": [
+   {
+    "id": "cup",
+    "stop": 0
+   }
+  ],
+  "Gen.49.11": [
+   {
+    "id": "vine",
+    "stop": 0
+   }
+  ],
+  "Gen.49.24": [
+   {
+    "id": "shepherd",
+    "stop": 0
+   }
+  ],
+  "Exod.2.3": [
+   {
+    "id": "ark",
+    "stop": 2
+   }
+  ],
+  "Exod.3.2": [
+   {
+    "id": "fire",
+    "stop": 2
+   }
+  ],
+  "Exod.12.3": [
+   {
+    "id": "lamb",
+    "stop": 2
+   }
+  ],
+  "Exod.12.7": [
+   {
+    "id": "blood",
+    "stop": 2
+   }
+  ],
+  "Exod.12.8": [
+   {
+    "id": "bread",
+    "stop": 2
+   }
+  ],
+  "Exod.12.13": [
+   {
+    "id": "lamb",
+    "stop": 3
+   }
+  ],
+  "Exod.13.21": [
+   {
+    "id": "light",
+    "stop": 1
+   },
+   {
+    "id": "fire",
+    "stop": 3
+   }
+  ],
+  "Exod.14.21": [
+   {
+    "id": "water",
+    "stop": 2
+   }
+  ],
+  "Exod.14.22": [
+   {
+    "id": "water",
+    "stop": 2
+   }
+  ],
+  "Exod.16.15": [
+   {
+    "id": "bread",
+    "stop": 3
+   }
+  ],
+  "Exod.17.6": [
+   {
+    "id": "water",
+    "stop": 3
+   },
+   {
+    "id": "rock",
+    "stop": 1
+   }
+  ],
+  "Exod.19.16": [
+   {
+    "id": "trumpet",
+    "stop": 0
+   }
+  ],
+  "Exod.19.18": [
+   {
+    "id": "fire",
+    "stop": 4
+   }
+  ],
+  "Exod.23.19": [
+   {
+    "id": "firstfruits",
+    "stop": 0
+   }
+  ],
+  "Exod.24.8": [
+   {
+    "id": "blood",
+    "stop": 3
+   }
+  ],
+  "Exod.24.18": [
+   {
+    "id": "forty",
+    "stop": 1
+   }
+  ],
+  "Exod.25.8": [
+   {
+    "id": "temple",
+    "stop": 1
+   }
+  ],
+  "Exod.25.10": [
+   {
+    "id": "ark",
+    "stop": 3
+   }
+  ],
+  "Exod.25.21": [
+   {
+    "id": "ark",
+    "stop": 4
+   }
+  ],
+  "Exod.25.22": [
+   {
+    "id": "ark",
+    "stop": 4
+   }
+  ],
+  "Exod.25.30": [
+   {
+    "id": "bread",
+    "stop": 4
+   }
+  ],
+  "Exod.26.31": [
+   {
+    "id": "veil",
+    "stop": 0
+   }
+  ],
+  "Exod.26.32": [
+   {
+    "id": "veil",
+    "stop": 0
+   }
+  ],
+  "Exod.26.33": [
+   {
+    "id": "veil",
+    "stop": 0
+   }
+  ],
+  "Exod.29.38": [
+   {
+    "id": "lamb",
+    "stop": 4
+   }
+  ],
+  "Exod.29.39": [
+   {
+    "id": "lamb",
+    "stop": 4
+   }
+  ],
+  "Exod.30.25": [
+   {
+    "id": "oil-and-anointing",
+    "stop": 1
+   }
+  ],
+  "Exod.34.33": [
+   {
+    "id": "veil",
+    "stop": 1
+   }
+  ],
+  "Exod.40.34": [
+   {
+    "id": "temple",
+    "stop": 2
+   }
+  ],
+  "Lev.8.12": [
+   {
+    "id": "oil-and-anointing",
+    "stop": 2
+   }
+  ],
+  "Lev.9.24": [
+   {
+    "id": "fire",
+    "stop": 5
+   }
+  ],
+  "Lev.16.2": [
+   {
+    "id": "veil",
+    "stop": 2
+   }
+  ],
+  "Lev.17.11": [
+   {
+    "id": "blood",
+    "stop": 4
+   }
+  ],
+  "Lev.23.10": [
+   {
+    "id": "firstfruits",
+    "stop": 1
+   }
+  ],
+  "Lev.23.11": [
+   {
+    "id": "firstfruits",
+    "stop": 1
+   }
+  ],
+  "Lev.23.24": [
+   {
+    "id": "trumpet",
+    "stop": 1
+   }
+  ],
+  "Num.10.2": [
+   {
+    "id": "trumpet",
+    "stop": 2
+   }
+  ],
+  "Num.13.23": [
+   {
+    "id": "vine",
+    "stop": 1
+   }
+  ],
+  "Num.13.25": [
+   {
+    "id": "forty",
+    "stop": 2
+   }
+  ],
+  "Num.14.33": [
+   {
+    "id": "forty",
+    "stop": 3
+   }
+  ],
+  "Num.14.34": [
+   {
+    "id": "forty",
+    "stop": 3
+   }
+  ],
+  "Num.20.11": [
+   {
+    "id": "rock",
+    "stop": 2
+   }
+  ],
+  "Num.21.6": [
+   {
+    "id": "bronze-serpent",
+    "stop": 1
+   }
+  ],
+  "Num.21.8": [
+   {
+    "id": "bronze-serpent",
+    "stop": 2
+   }
+  ],
+  "Num.21.9": [
+   {
+    "id": "bronze-serpent",
+    "stop": 2
+   }
+  ],
+  "Num.27.17": [
+   {
+    "id": "shepherd",
+    "stop": 1
+   }
+  ],
+  "Deut.8.3": [
+   {
+    "id": "bread",
+    "stop": 5
+   }
+  ],
+  "Deut.26.2": [
+   {
+    "id": "firstfruits",
+    "stop": 2
+   }
+  ],
+  "Deut.32.4": [
+   {
+    "id": "rock",
+    "stop": 3
+   }
+  ],
+  "Josh.3.13": [
+   {
+    "id": "ark",
+    "stop": 5
+   }
+  ],
+  "Josh.3.16": [
+   {
+    "id": "water",
+    "stop": 4
+   }
+  ],
+  "Josh.6.4": [
+   {
+    "id": "trumpet",
+    "stop": 3
+   }
+  ],
+  "Josh.6.5": [
+   {
+    "id": "trumpet",
+    "stop": 3
+   }
+  ],
+  "1Sam.4.11": [
+   {
+    "id": "ark",
+    "stop": 6
+   }
+  ],
+  "1Sam.10.1": [
+   {
+    "id": "oil-and-anointing",
+    "stop": 3
+   }
+  ],
+  "1Sam.16.13": [
+   {
+    "id": "oil-and-anointing",
+    "stop": 4
+   }
+  ],
+  "2Sam.5.2": [
+   {
+    "id": "shepherd",
+    "stop": 2
+   }
+  ],
+  "2Sam.7.12": [
+   {
+    "id": "seed",
+    "stop": 4
+   }
+  ],
+  "2Sam.22.2": [
+   {
+    "id": "rock",
+    "stop": 4
+   }
+  ],
+  "2Sam.22.3": [
+   {
+    "id": "rock",
+    "stop": 4
+   }
+  ],
+  "1Kgs.8.6": [
+   {
+    "id": "ark",
+    "stop": 7
+   }
+  ],
+  "1Kgs.8.7": [
+   {
+    "id": "ark",
+    "stop": 7
+   }
+  ],
+  "1Kgs.8.8": [
+   {
+    "id": "ark",
+    "stop": 7
+   }
+  ],
+  "1Kgs.8.9": [
+   {
+    "id": "ark",
+    "stop": 7
+   }
+  ],
+  "1Kgs.8.10": [
+   {
+    "id": "temple",
+    "stop": 3
+   }
+  ],
+  "1Kgs.8.11": [
+   {
+    "id": "temple",
+    "stop": 3
+   }
+  ],
+  "1Kgs.18.38": [
+   {
+    "id": "fire",
+    "stop": 6
+   }
+  ],
+  "1Kgs.19.8": [
+   {
+    "id": "forty",
+    "stop": 4
+   }
+  ],
+  "2Kgs.5.14": [
+   {
+    "id": "water",
+    "stop": 5
+   }
+  ],
+  "2Kgs.18.4": [
+   {
+    "id": "bronze-serpent",
+    "stop": 3
+   }
+  ],
+  "2Chr.3.14": [
+   {
+    "id": "veil",
+    "stop": 3
+   }
+  ],
+  "2Chr.36.19": [
+   {
+    "id": "temple",
+    "stop": 4
+   }
+  ],
+  "Ezra.6.15": [
+   {
+    "id": "temple",
+    "stop": 5
+   }
+  ],
+  "Job.38.6": [
+   {
+    "id": "cornerstone",
+    "stop": 0
+   }
+  ],
+  "Ps.16.5": [
+   {
+    "id": "cup",
+    "stop": 1
+   }
+  ],
+  "Ps.23.1": [
+   {
+    "id": "shepherd",
+    "stop": 3
+   }
+  ],
+  "Ps.23.2": [
+   {
+    "id": "water",
+    "stop": 6
+   }
+  ],
+  "Ps.23.5": [
+   {
+    "id": "cup",
+    "stop": 2
+   },
+   {
+    "id": "oil-and-anointing",
+    "stop": 5
+   }
+  ],
+  "Ps.27.1": [
+   {
+    "id": "light",
+    "stop": 2
+   }
+  ],
+  "Ps.45.10": [
+   {
+    "id": "bride",
+    "stop": 1
+   }
+  ],
+  "Ps.45.11": [
+   {
+    "id": "bride",
+    "stop": 1
+   }
+  ],
+  "Ps.47.5": [
+   {
+    "id": "trumpet",
+    "stop": 4
+   }
+  ],
+  "Ps.75.8": [
+   {
+    "id": "cup",
+    "stop": 3
+   }
+  ],
+  "Ps.80.8": [
+   {
+    "id": "vine",
+    "stop": 2
+   }
+  ],
+  "Ps.80.9": [
+   {
+    "id": "vine",
+    "stop": 2
+   }
+  ],
+  "Ps.116.13": [
+   {
+    "id": "cup",
+    "stop": 4
+   }
+  ],
+  "Ps.118.22": [
+   {
+    "id": "rock",
+    "stop": 5
+   },
+   {
+    "id": "cornerstone",
+    "stop": 1
+   }
+  ],
+  "Ps.119.105": [
+   {
+    "id": "light",
+    "stop": 3
+   }
+  ],
+  "Ps.126.6": [
+   {
+    "id": "seed",
+    "stop": 5
+   }
+  ],
+  "Prov.3.9": [
+   {
+    "id": "firstfruits",
+    "stop": 3
+   }
+  ],
+  "Prov.3.18": [
+   {
+    "id": "tree-of-life",
+    "stop": 3
+   }
+  ],
+  "Prov.11.30": [
+   {
+    "id": "tree-of-life",
+    "stop": 4
+   }
+  ],
+  "Isa.5.7": [
+   {
+    "id": "vine",
+    "stop": 3
+   }
+  ],
+  "Isa.6.6": [
+   {
+    "id": "fire",
+    "stop": 7
+   }
+  ],
+  "Isa.6.7": [
+   {
+    "id": "fire",
+    "stop": 7
+   }
+  ],
+  "Isa.9.2": [
+   {
+    "id": "light",
+    "stop": 4
+   }
+  ],
+  "Isa.27.13": [
+   {
+    "id": "trumpet",
+    "stop": 5
+   }
+  ],
+  "Isa.28.16": [
+   {
+    "id": "rock",
+    "stop": 6
+   },
+   {
+    "id": "cornerstone",
+    "stop": 2
+   }
+  ],
+  "Isa.40.11": [
+   {
+    "id": "shepherd",
+    "stop": 4
+   }
+  ],
+  "Isa.42.6": [
+   {
+    "id": "light",
+    "stop": 5
+   }
+  ],
+  "Isa.51.17": [
+   {
+    "id": "cup",
+    "stop": 5
+   }
+  ],
+  "Isa.53.7": [
+   {
+    "id": "lamb",
+    "stop": 5
+   }
+  ],
+  "Isa.54.5": [
+   {
+    "id": "bride",
+    "stop": 2
+   }
+  ],
+  "Isa.55.1": [
+   {
+    "id": "water",
+    "stop": 7
+   }
+  ],
+  "Isa.55.10": [
+   {
+    "id": "seed",
+    "stop": 6
+   }
+  ],
+  "Isa.55.11": [
+   {
+    "id": "seed",
+    "stop": 6
+   }
+  ],
+  "Isa.60.1": [
+   {
+    "id": "light",
+    "stop": 6
+   }
+  ],
+  "Isa.61.1": [
+   {
+    "id": "oil-and-anointing",
+    "stop": 6
+   }
+  ],
+  "Isa.62.5": [
+   {
+    "id": "bride",
+    "stop": 3
+   }
+  ],
+  "Jer.2.2": [
+   {
+    "id": "bride",
+    "stop": 4
+   }
+  ],
+  "Jer.2.3": [
+   {
+    "id": "firstfruits",
+    "stop": 4
+   }
+  ],
+  "Jer.2.21": [
+   {
+    "id": "vine",
+    "stop": 4
+   }
+  ],
+  "Jer.3.16": [
+   {
+    "id": "ark",
+    "stop": 8
+   }
+  ],
+  "Jer.25.15": [
+   {
+    "id": "cup",
+    "stop": 6
+   }
+  ],
+  "Ezek.10.18": [
+   {
+    "id": "temple",
+    "stop": 6
+   }
+  ],
+  "Ezek.33.3": [
+   {
+    "id": "trumpet",
+    "stop": 6
+   }
+  ],
+  "Ezek.34.23": [
+   {
+    "id": "shepherd",
+    "stop": 5
+   }
+  ],
+  "Ezek.36.25": [
+   {
+    "id": "water",
+    "stop": 8
+   }
+  ],
+  "Ezek.47.1": [
+   {
+    "id": "water",
+    "stop": 9
+   }
+  ],
+  "Ezek.47.12": [
+   {
+    "id": "tree-of-life",
+    "stop": 5
+   }
+  ],
+  "Dan.2.34": [
+   {
+    "id": "rock",
+    "stop": 7
+   }
+  ],
+  "Dan.2.35": [
+   {
+    "id": "rock",
+    "stop": 7
+   }
+  ],
+  "Hos.2.19": [
+   {
+    "id": "bride",
+    "stop": 5
+   }
+  ],
+  "Hos.2.20": [
+   {
+    "id": "bride",
+    "stop": 5
+   }
+  ],
+  "Hos.10.1": [
+   {
+    "id": "vine",
+    "stop": 5
+   }
+  ],
+  "Joel.2.1": [
+   {
+    "id": "trumpet",
+    "stop": 7
+   }
+  ],
+  "Jonah.3.4": [
+   {
+    "id": "forty",
+    "stop": 5
+   }
+  ],
+  "Mic.5.4": [
+   {
+    "id": "shepherd",
+    "stop": 6
+   }
+  ],
+  "Hag.2.9": [
+   {
+    "id": "temple",
+    "stop": 7
+   }
+  ],
+  "Zech.4.6": [
+   {
+    "id": "oil-and-anointing",
+    "stop": 7
+   }
+  ],
+  "Zech.9.11": [
+   {
+    "id": "blood",
+    "stop": 5
+   }
+  ],
+  "Zech.10.4": [
+   {
+    "id": "cornerstone",
+    "stop": 3
+   }
+  ],
+  "Zech.13.7": [
+   {
+    "id": "shepherd",
+    "stop": 7
+   }
+  ],
+  "Mal.3.2": [
+   {
+    "id": "fire",
+    "stop": 8
+   }
+  ],
+  "Mal.4.2": [
+   {
+    "id": "light",
+    "stop": 7
+   }
+  ],
+  "Matt.3.11": [
+   {
+    "id": "fire",
+    "stop": 9
+   }
+  ],
+  "Matt.4.2": [
+   {
+    "id": "forty",
+    "stop": 6
+   }
+  ],
+  "Matt.4.4": [
+   {
+    "id": "bread",
+    "stop": 6
+   }
+  ],
+  "Matt.4.16": [
+   {
+    "id": "light",
+    "stop": 8
+   }
+  ],
+  "Matt.5.14": [
+   {
+    "id": "light",
+    "stop": 9
+   }
+  ],
+  "Matt.7.24": [
+   {
+    "id": "rock",
+    "stop": 8
+   }
+  ],
+  "Matt.9.15": [
+   {
+    "id": "bride",
+    "stop": 6
+   }
+  ],
+  "Matt.9.36": [
+   {
+    "id": "shepherd",
+    "stop": 8
+   }
+  ],
+  "Matt.12.6": [
+   {
+    "id": "temple",
+    "stop": 8
+   }
+  ],
+  "Matt.13.23": [
+   {
+    "id": "seed",
+    "stop": 7
+   }
+  ],
+  "Matt.14.19": [
+   {
+    "id": "bread",
+    "stop": 7
+   }
+  ],
+  "Matt.16.18": [
+   {
+    "id": "rock",
+    "stop": 9
+   }
+  ],
+  "Matt.20.22": [
+   {
+    "id": "cup",
+    "stop": 7
+   }
+  ],
+  "Matt.21.33": [
+   {
+    "id": "vine",
+    "stop": 6
+   }
+  ],
+  "Matt.21.42": [
+   {
+    "id": "cornerstone",
+    "stop": 4
+   }
+  ],
+  "Matt.24.31": [
+   {
+    "id": "trumpet",
+    "stop": 8
+   }
+  ],
+  "Matt.25.1": [
+   {
+    "id": "bride",
+    "stop": 7
+   }
+  ],
+  "Matt.26.26": [
+   {
+    "id": "bread",
+    "stop": 8
+   }
+  ],
+  "Matt.26.27": [
+   {
+    "id": "cup",
+    "stop": 8
+   }
+  ],
+  "Matt.26.28": [
+   {
+    "id": "blood",
+    "stop": 6
+   }
+  ],
+  "Matt.26.29": [
+   {
+    "id": "vine",
+    "stop": 7
+   }
+  ],
+  "Matt.26.31": [
+   {
+    "id": "shepherd",
+    "stop": 9
+   }
+  ],
+  "Matt.26.39": [
+   {
+    "id": "cup",
+    "stop": 9
+   }
+  ],
+  "Matt.27.51": [
+   {
+    "id": "veil",
+    "stop": 4
+   }
+  ],
+  "Mark.6.13": [
+   {
+    "id": "oil-and-anointing",
+    "stop": 8
+   }
+  ],
+  "Luke.4.18": [
+   {
+    "id": "oil-and-anointing",
+    "stop": 9
+   }
+  ],
+  "Luke.8.11": [
+   {
+    "id": "seed",
+    "stop": 8
+   }
+  ],
+  "Luke.15.4": [
+   {
+    "id": "shepherd",
+    "stop": 10
+   }
+  ],
+  "Luke.24.35": [
+   {
+    "id": "bread",
+    "stop": 9
+   }
+  ],
+  "John.1.9": [
+   {
+    "id": "light",
+    "stop": 10
+   }
+  ],
+  "John.1.29": [
+   {
+    "id": "lamb",
+    "stop": 6
+   }
+  ],
+  "John.2.19": [
+   {
+    "id": "temple",
+    "stop": 9
+   }
+  ],
+  "John.2.20": [
+   {
+    "id": "temple",
+    "stop": 9
+   }
+  ],
+  "John.2.21": [
+   {
+    "id": "temple",
+    "stop": 9
+   }
+  ],
+  "John.3.14": [
+   {
+    "id": "bronze-serpent",
+    "stop": 4
+   }
+  ],
+  "John.3.15": [
+   {
+    "id": "bronze-serpent",
+    "stop": 4
+   }
+  ],
+  "John.3.29": [
+   {
+    "id": "bride",
+    "stop": 8
+   }
+  ],
+  "John.4.14": [
+   {
+    "id": "water",
+    "stop": 10
+   }
+  ],
+  "John.6.35": [
+   {
+    "id": "bread",
+    "stop": 10
+   }
+  ],
+  "John.6.51": [
+   {
+    "id": "bread",
+    "stop": 11
+   }
+  ],
+  "John.7.38": [
+   {
+    "id": "water",
+    "stop": 11
+   }
+  ],
+  "John.8.12": [
+   {
+    "id": "light",
+    "stop": 11
+   }
+  ],
+  "John.10.11": [
+   {
+    "id": "shepherd",
+    "stop": 11
+   }
+  ],
+  "John.12.24": [
+   {
+    "id": "seed",
+    "stop": 9
+   }
+  ],
+  "John.15.1": [
+   {
+    "id": "vine",
+    "stop": 8
+   }
+  ],
+  "John.15.5": [
+   {
+    "id": "vine",
+    "stop": 9
+   }
+  ],
+  "John.18.11": [
+   {
+    "id": "cup",
+    "stop": 10
+   }
+  ],
+  "John.19.34": [
+   {
+    "id": "water",
+    "stop": 12
+   }
+  ],
+  "Acts.1.3": [
+   {
+    "id": "forty",
+    "stop": 7
+   }
+  ],
+  "Acts.2.3": [
+   {
+    "id": "fire",
+    "stop": 10
+   }
+  ],
+  "Acts.4.11": [
+   {
+    "id": "cornerstone",
+    "stop": 5
+   }
+  ],
+  "Acts.8.32": [
+   {
+    "id": "lamb",
+    "stop": 7
+   }
+  ],
+  "Acts.10.38": [
+   {
+    "id": "oil-and-anointing",
+    "stop": 10
+   }
+  ],
+  "Rom.3.25": [
+   {
+    "id": "blood",
+    "stop": 7
+   }
+  ],
+  "Rom.8.23": [
+   {
+    "id": "firstfruits",
+    "stop": 5
+   }
+  ],
+  "Rom.11.16": [
+   {
+    "id": "firstfruits",
+    "stop": 6
+   }
+  ],
+  "1Cor.3.16": [
+   {
+    "id": "temple",
+    "stop": 10
+   }
+  ],
+  "1Cor.5.7": [
+   {
+    "id": "lamb",
+    "stop": 8
+   }
+  ],
+  "1Cor.10.4": [
+   {
+    "id": "rock",
+    "stop": 10
+   }
+  ],
+  "1Cor.10.16": [
+   {
+    "id": "bread",
+    "stop": 12
+   },
+   {
+    "id": "cup",
+    "stop": 11
+   }
+  ],
+  "1Cor.10.17": [
+   {
+    "id": "bread",
+    "stop": 12
+   }
+  ],
+  "1Cor.11.25": [
+   {
+    "id": "cup",
+    "stop": 12
+   }
+  ],
+  "1Cor.15.20": [
+   {
+    "id": "firstfruits",
+    "stop": 7
+   }
+  ],
+  "1Cor.15.23": [
+   {
+    "id": "firstfruits",
+    "stop": 8
+   }
+  ],
+  "1Cor.15.36": [
+   {
+    "id": "seed",
+    "stop": 10
+   }
+  ],
+  "1Cor.15.37": [
+   {
+    "id": "seed",
+    "stop": 10
+   }
+  ],
+  "1Cor.15.38": [
+   {
+    "id": "seed",
+    "stop": 10
+   }
+  ],
+  "1Cor.15.52": [
+   {
+    "id": "trumpet",
+    "stop": 9
+   }
+  ],
+  "2Cor.1.21": [
+   {
+    "id": "oil-and-anointing",
+    "stop": 11
+   }
+  ],
+  "2Cor.3.14": [
+   {
+    "id": "veil",
+    "stop": 5
+   }
+  ],
+  "2Cor.3.15": [
+   {
+    "id": "veil",
+    "stop": 5
+   }
+  ],
+  "2Cor.3.16": [
+   {
+    "id": "veil",
+    "stop": 5
+   }
+  ],
+  "2Cor.4.6": [
+   {
+    "id": "light",
+    "stop": 12
+   }
+  ],
+  "2Cor.11.2": [
+   {
+    "id": "bride",
+    "stop": 9
+   }
+  ],
+  "Gal.3.16": [
+   {
+    "id": "seed",
+    "stop": 11
+   }
+  ],
+  "Eph.1.7": [
+   {
+    "id": "blood",
+    "stop": 8
+   }
+  ],
+  "Eph.2.20": [
+   {
+    "id": "temple",
+    "stop": 11
+   },
+   {
+    "id": "cornerstone",
+    "stop": 6
+   }
+  ],
+  "Eph.2.21": [
+   {
+    "id": "temple",
+    "stop": 11
+   }
+  ],
+  "Eph.5.31": [
+   {
+    "id": "bride",
+    "stop": 10
+   }
+  ],
+  "Eph.5.32": [
+   {
+    "id": "bride",
+    "stop": 10
+   }
+  ],
+  "1Thess.4.16": [
+   {
+    "id": "trumpet",
+    "stop": 10
+   }
+  ],
+  "Heb.6.19": [
+   {
+    "id": "veil",
+    "stop": 6
+   }
+  ],
+  "Heb.9.3": [
+   {
+    "id": "veil",
+    "stop": 7
+   }
+  ],
+  "Heb.9.4": [
+   {
+    "id": "ark",
+    "stop": 9
+   }
+  ],
+  "Heb.9.22": [
+   {
+    "id": "blood",
+    "stop": 9
+   }
+  ],
+  "Heb.9.24": [
+   {
+    "id": "temple",
+    "stop": 12
+   }
+  ],
+  "Heb.10.19": [
+   {
+    "id": "veil",
+    "stop": 8
+   }
+  ],
+  "Heb.10.20": [
+   {
+    "id": "veil",
+    "stop": 8
+   }
+  ],
+  "Heb.12.24": [
+   {
+    "id": "blood",
+    "stop": 10
+   }
+  ],
+  "Heb.12.29": [
+   {
+    "id": "fire",
+    "stop": 11
+   }
+  ],
+  "Heb.13.20": [
+   {
+    "id": "shepherd",
+    "stop": 12
+   }
+  ],
+  "Jas.1.18": [
+   {
+    "id": "firstfruits",
+    "stop": 9
+   }
+  ],
+  "Jas.5.14": [
+   {
+    "id": "oil-and-anointing",
+    "stop": 12
+   }
+  ],
+  "1Pet.1.7": [
+   {
+    "id": "fire",
+    "stop": 12
+   }
+  ],
+  "1Pet.1.19": [
+   {
+    "id": "lamb",
+    "stop": 9
+   }
+  ],
+  "1Pet.1.23": [
+   {
+    "id": "seed",
+    "stop": 12
+   }
+  ],
+  "1Pet.2.4": [
+   {
+    "id": "rock",
+    "stop": 11
+   }
+  ],
+  "1Pet.2.5": [
+   {
+    "id": "rock",
+    "stop": 11
+   }
+  ],
+  "1Pet.2.6": [
+   {
+    "id": "rock",
+    "stop": 11
+   },
+   {
+    "id": "cornerstone",
+    "stop": 7
+   }
+  ],
+  "1Pet.2.7": [
+   {
+    "id": "rock",
+    "stop": 11
+   },
+   {
+    "id": "cornerstone",
+    "stop": 7
+   }
+  ],
+  "1Pet.2.8": [
+   {
+    "id": "rock",
+    "stop": 11
+   }
+  ],
+  "1Pet.3.20": [
+   {
+    "id": "water",
+    "stop": 13
+   },
+   {
+    "id": "ark",
+    "stop": 10
+   }
+  ],
+  "1Pet.3.21": [
+   {
+    "id": "water",
+    "stop": 13
+   }
+  ],
+  "1Pet.5.4": [
+   {
+    "id": "shepherd",
+    "stop": 13
+   }
+  ],
+  "1John.1.5": [
+   {
+    "id": "light",
+    "stop": 13
+   }
+  ],
+  "1John.1.7": [
+   {
+    "id": "blood",
+    "stop": 11
+   }
+  ],
+  "1John.2.20": [
+   {
+    "id": "oil-and-anointing",
+    "stop": 13
+   }
+  ],
+  "Rev.1.5": [
+   {
+    "id": "blood",
+    "stop": 12
+   }
+  ],
+  "Rev.2.7": [
+   {
+    "id": "tree-of-life",
+    "stop": 6
+   }
+  ],
+  "Rev.2.17": [
+   {
+    "id": "bread",
+    "stop": 13
+   }
+  ],
+  "Rev.5.6": [
+   {
+    "id": "lamb",
+    "stop": 10
+   }
+  ],
+  "Rev.7.14": [
+   {
+    "id": "lamb",
+    "stop": 11
+   }
+  ],
+  "Rev.7.17": [
+   {
+    "id": "shepherd",
+    "stop": 14
+   }
+  ],
+  "Rev.8.2": [
+   {
+    "id": "trumpet",
+    "stop": 11
+   }
+  ],
+  "Rev.11.15": [
+   {
+    "id": "trumpet",
+    "stop": 12
+   }
+  ],
+  "Rev.11.19": [
+   {
+    "id": "ark",
+    "stop": 11
+   }
+  ],
+  "Rev.12.9": [
+   {
+    "id": "bronze-serpent",
+    "stop": 5
+   }
+  ],
+  "Rev.14.4": [
+   {
+    "id": "firstfruits",
+    "stop": 10
+   }
+  ],
+  "Rev.14.10": [
+   {
+    "id": "cup",
+    "stop": 13
+   }
+  ],
+  "Rev.14.18": [
+   {
+    "id": "vine",
+    "stop": 10
+   }
+  ],
+  "Rev.14.19": [
+   {
+    "id": "vine",
+    "stop": 10
+   }
+  ],
+  "Rev.19.7": [
+   {
+    "id": "lamb",
+    "stop": 12
+   },
+   {
+    "id": "bride",
+    "stop": 11
+   }
+  ],
+  "Rev.19.8": [
+   {
+    "id": "bride",
+    "stop": 11
+   }
+  ],
+  "Rev.20.2": [
+   {
+    "id": "bronze-serpent",
+    "stop": 6
+   }
+  ],
+  "Rev.20.14": [
+   {
+    "id": "fire",
+    "stop": 13
+   }
+  ],
+  "Rev.21.2": [
+   {
+    "id": "bride",
+    "stop": 12
+   }
+  ],
+  "Rev.21.22": [
+   {
+    "id": "lamb",
+    "stop": 13
+   },
+   {
+    "id": "temple",
+    "stop": 13
+   }
+  ],
+  "Rev.21.23": [
+   {
+    "id": "light",
+    "stop": 14
+   }
+  ],
+  "Rev.22.1": [
+   {
+    "id": "water",
+    "stop": 14
+   }
+  ],
+  "Rev.22.2": [
+   {
+    "id": "tree-of-life",
+    "stop": 7
+   }
+  ],
+  "Rev.22.14": [
+   {
+    "id": "tree-of-life",
+    "stop": 8
+   }
+  ],
+  "Rev.22.17": [
+   {
+    "id": "bride",
+    "stop": 13
+   }
+  ]
+ },
+ "counts": {
+  "chains": 22,
+  "stops": 269,
+  "typologicalStops": 24,
+  "disputedStops": 11
+ }
+}
