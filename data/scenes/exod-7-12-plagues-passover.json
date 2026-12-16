@@ -1,0 +1,652 @@
+{
+ "id": "exod-7-12-plagues-passover",
+ "version": 1,
+ "title": "Plagues and Passover",
+ "ref": "Exodus 7:1 – 12:51",
+ "deepLink": "#/scene/exod-7-12-plagues-passover",
+ "picker": "beats",
+ "end": {
+  "eyebrow": "Exodus 7:1 – 12:51",
+  "title": "When I see the blood, I will pass over you",
+  "read": "Read Exodus 12"
+ },
+ "book": "Exod",
+ "bookName": "Exodus",
+ "shots": [
+  {
+   "id": "b1",
+   "label": "I Have Made Thee a God to Pharaoh",
+   "sub": "Exodus 7:1–7",
+   "art": "art/plagues/pp1-audience.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.04
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.55,
+     "z": 1.12
+    }
+   },
+   "captions": [
+    "Exod.7.1",
+    "Exod.7.2",
+    "Exod.7.7"
+   ],
+   "capStart": 5.5,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/pp-b1.mp3",
+     "vol": 0.42
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "bloom",
+     "x": 0.52,
+     "y": 0.4,
+     "r": 0.16,
+     "color": "#ffa040",
+     "intensity": 0.3,
+     "pulse": 0.2
+    },
+    {
+     "kit": "dust",
+     "count": 2,
+     "color": "#f0d8b0"
+    }
+   ],
+   "subject": [
+    2,
+    4,
+    86,
+    92
+   ],
+   "fitWidth": true
+  },
+  {
+   "id": "b2",
+   "label": "Aaron’s Rod Swallowed Up Their Rods",
+   "sub": "Exodus 7:8–13",
+   "art": "art/plagues/pp2-serpents.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.04
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.55,
+     "z": 1.12
+    }
+   },
+   "captions": [
+    "Exod.7.10",
+    "Exod.7.11",
+    "Exod.7.12"
+   ],
+   "capStart": 5.5,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/pp-b2.mp3",
+     "vol": 0.42
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "bloom",
+     "x": 0.5,
+     "y": 0.3,
+     "r": 0.16,
+     "color": "#ffa040",
+     "intensity": 0.25,
+     "pulse": 0.2
+    }
+   ],
+   "subject": [
+    4,
+    2,
+    94,
+    94
+   ],
+   "fitWidth": true
+  },
+  {
+   "id": "b3",
+   "label": "All the Waters Were Turned to Blood",
+   "sub": "Exodus 7:14–25",
+   "art": "art/plagues/pp3-blood-g.jpg",
+   "artFallback": "art/plagues/pp3-blood.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.04
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.55,
+     "z": 1.12
+    }
+   },
+   "captions": [
+    "Exod.7.17",
+    "Exod.7.20",
+    "Exod.7.21",
+    "Exod.7.24"
+   ],
+   "capStart": 5.5,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/pp-b3.mp3",
+     "vol": 0.42
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "bloom",
+     "x": 0.6,
+     "y": 0.1,
+     "r": 0.22,
+     "color": "#ffe0b0",
+     "intensity": 0.18,
+     "pulse": 0.06
+    }
+   ],
+   "subject": [
+    33,
+    4,
+    26,
+    92
+   ],
+   "fitWidth": true,
+   "keepFitWidth": true
+  },
+  {
+   "id": "b4",
+   "label": "Frogs Covered the Land of Egypt",
+   "sub": "Exodus 8:1–15",
+   "art": "art/plagues/pp4-frogs.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.04
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.55,
+     "z": 1.12
+    }
+   },
+   "captions": [
+    "Exod.8.5",
+    "Exod.8.6",
+    "Exod.8.8"
+   ],
+   "capStart": 5.5,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/pp-b4.mp3",
+     "vol": 0.42
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    8,
+    94,
+    88
+   ],
+   "fitWidth": true
+  },
+  {
+   "id": "b5",
+   "label": "This Is the Finger of God",
+   "sub": "Exodus 8:16–32",
+   "art": "art/plagues/pp5-finger.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.04
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.55,
+     "z": 1.12
+    }
+   },
+   "captions": [
+    "Exod.8.17",
+    "Exod.8.19",
+    "Exod.8.22",
+    "Exod.8.24"
+   ],
+   "capStart": 5.5,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/pp-b5.mp3",
+     "vol": 0.42
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    2,
+    4,
+    96,
+    90
+   ],
+   "fitWidth": true
+  },
+  {
+   "id": "b6",
+   "label": "A Very Grievous Murrain",
+   "sub": "Exodus 9:1–12",
+   "art": "art/plagues/pp6-murrain.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.04
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.55,
+     "z": 1.12
+    }
+   },
+   "captions": [
+    "Exod.9.3",
+    "Exod.9.6",
+    "Exod.9.10",
+    "Exod.9.11"
+   ],
+   "capStart": 5.5,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/pp-b6.mp3",
+     "vol": 0.42
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "dust",
+     "count": 3,
+     "color": "#b8b0a8"
+    }
+   ],
+   "subject": [
+    4,
+    4,
+    94,
+    92
+   ],
+   "fitWidth": true
+  },
+  {
+   "id": "b7",
+   "label": "Hail, and Fire Mingled with the Hail",
+   "sub": "Exodus 9:13–35",
+   "art": "art/plagues/pp7-hail.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.04
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.55,
+     "z": 1.12
+    }
+   },
+   "captions": [
+    "Exod.9.23",
+    "Exod.9.24",
+    "Exod.9.26"
+   ],
+   "capStart": 5.5,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/pp-b7.mp3",
+     "vol": 0.42
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "bloom",
+     "x": 0.86,
+     "y": 0.45,
+     "r": 0.18,
+     "color": "#ffd890",
+     "intensity": 0.25,
+     "pulse": 0.08
+    }
+   ],
+   "subject": [
+    16,
+    0,
+    40,
+    96
+   ],
+   "fitWidth": true
+  },
+  {
+   "id": "b8",
+   "label": "There Remained Not Any Green Thing",
+   "sub": "Exodus 10:1–20",
+   "art": "art/plagues/pp8-locusts.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.04
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.55,
+     "z": 1.12
+    }
+   },
+   "captions": [
+    "Exod.10.13",
+    "Exod.10.14",
+    "Exod.10.15"
+   ],
+   "capStart": 5.5,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/pp-b8.mp3",
+     "vol": 0.42
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    10,
+    6,
+    60,
+    88
+   ],
+   "fitWidth": true
+  },
+  {
+   "id": "b9",
+   "label": "Darkness Which May Be Felt",
+   "sub": "Exodus 10:21–29",
+   "art": "art/plagues/pp9-darkness.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.04
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.55,
+     "z": 1.12
+    }
+   },
+   "captions": [
+    "Exod.10.21",
+    "Exod.10.22",
+    "Exod.10.23",
+    "Exod.10.28"
+   ],
+   "capStart": 5.5,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/pp-b9.mp3",
+     "vol": 0.42
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "bloom",
+     "x": 0.8,
+     "y": 0.55,
+     "r": 0.18,
+     "color": "#ffb050",
+     "intensity": 0.3,
+     "pulse": 0.15
+    }
+   ],
+   "subject": [
+    4,
+    10,
+    46,
+    88
+   ],
+   "fitWidth": true
+  },
+  {
+   "id": "b10",
+   "label": "Strike the Lintel and the Two Side Posts",
+   "sub": "Exodus 12:7, 21–23",
+   "art": "art/plagues/pp10-doorposts.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.04
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.55,
+     "z": 1.12
+    }
+   },
+   "captions": [
+    "Exod.12.3",
+    "Exod.12.6",
+    "Exod.12.7",
+    "Exod.12.22"
+   ],
+   "capStart": 5.5,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/pp-b10.mp3",
+     "vol": 0.42
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "bloom",
+     "x": 0.82,
+     "y": 0.5,
+     "r": 0.14,
+     "color": "#ffb050",
+     "intensity": 0.25,
+     "pulse": 0.15
+    }
+   ],
+   "subject": [
+    4,
+    4,
+    92,
+    96
+   ],
+   "fitWidth": true
+  },
+  {
+   "id": "b11",
+   "label": "Eat It in Haste: It Is the LORD’s Passover",
+   "sub": "Exodus 12:8–14, 29–30",
+   "art": "art/plagues/pp11-midnight-g.jpg",
+   "artFallback": "art/plagues/pp11-midnight.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.04
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.55,
+     "z": 1.12
+    }
+   },
+   "captions": [
+    "Exod.12.8",
+    "Exod.12.11",
+    "Exod.12.29",
+    "Exod.12.30"
+   ],
+   "capStart": 5.5,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/pp-b11.mp3",
+     "vol": 0.42
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "bloom",
+     "x": 0.04,
+     "y": 0.46,
+     "r": 0.08,
+     "color": "#ffb050",
+     "intensity": 0.3,
+     "pulse": 0.2
+    },
+    {
+     "kit": "bloom",
+     "x": 0.92,
+     "y": 0.42,
+     "r": 0.08,
+     "color": "#ffb050",
+     "intensity": 0.3,
+     "pulse": 0.2
+    }
+   ],
+   "subject": [
+    36,
+    8,
+    44,
+    88
+   ],
+   "fitWidth": true,
+   "keepFitWidth": true
+  },
+  {
+   "id": "b12",
+   "label": "Out of the Land of Egypt",
+   "sub": "Exodus 12:31–42",
+   "art": "art/plagues/pp12-departure.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.04
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.55,
+     "z": 1.12
+    }
+   },
+   "captions": [
+    "Exod.12.31",
+    "Exod.12.33",
+    "Exod.12.35",
+    "Exod.12.37"
+   ],
+   "capStart": 5.5,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/pp-b12.mp3",
+     "vol": 0.42
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "bloom",
+     "x": 0.07,
+     "y": 0.2,
+     "r": 0.2,
+     "color": "#ffe0a0",
+     "intensity": 0.3,
+     "pulse": 0.06
+    },
+    {
+     "kit": "dust",
+     "count": 6,
+     "color": "#f0d8b0"
+    }
+   ],
+   "subject": [
+    2,
+    10,
+    96,
+    88
+   ],
+   "fitWidth": true
+  }
+ ]
+}

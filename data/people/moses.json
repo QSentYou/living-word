@@ -2,7 +2,9 @@
  "stub": true,
  "scenes": [
   "exod-14-red-sea",
-  "exod-3-burning-bush"
+  "exod-3-burning-bush",
+  "exod-7-12-plagues-passover",
+  "exod-19-32-sinai-golden-calf"
  ],
  "notes": "Stub record. Appearance details will be expanded with each new scene. Grounded in Late Bronze Age Egyptian and Semitic dress.",
  "id": "moses",
@@ -126,7 +128,8 @@
     "hairColor": "#ece6da",
     "garmentColor": "#8f7a5c"
    },
-   "portrait": "art/stages/moses-main.webp"
+   "portrait": "art/stages/moses-main.webp",
+   "marks": "At Sinai (age about 80, Exod 7:7; Deut 34:7) scenes show him elderly but vigorous: long white hair and beard as in his portrait, cream head covering, dark-brown and tan striped mantle; he carries the two tables of stone, written on both sides (Exod 32:15). No shining face until Exod 34:29."
   }
  ],
  "timeline": [
@@ -149,7 +152,8 @@
   {
    "label": "The plagues on Egypt",
    "ref": "Exod.7.20",
-   "stage": "leader"
+   "stage": "leader",
+   "scene": "exod-7-12-plagues-passover"
   },
   {
    "label": "The Red Sea parted",
@@ -160,12 +164,19 @@
   {
    "label": "The Law given at Sinai",
    "ref": "Exod.20.1",
-   "stage": "leader"
+   "stage": "leader",
+   "scene": "exod-19-32-sinai-golden-calf"
   },
   {
    "label": "Dies on Mount Nebo at 120",
    "ref": "Deut.34.7",
    "stage": "leader"
+  },
+  {
+   "label": "Breaks the tables at the golden calf",
+   "ref": "Exod.32.19",
+   "stage": "leader",
+   "scene": "exod-19-32-sinai-golden-calf"
   }
  ],
  "related": [

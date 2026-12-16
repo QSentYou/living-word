@@ -1,0 +1,640 @@
+{
+  "id": "exod-19-32-sinai-golden-calf",
+  "version": 1,
+  "title": "Sinai and the Golden Calf",
+  "ref": "Exodus 19:1 – 32:35",
+  "deepLink": "#/scene/exod-19-32-sinai-golden-calf",
+  "picker": "beats",
+  "end": {
+    "eyebrow": "Exodus 19:1 – 32:35",
+    "title": "Blot me, I pray thee, out of thy book",
+    "read": "Read Exodus 32"
+  },
+  "book": "Exod",
+  "bookName": "Exodus",
+  "shots": [
+    {
+      "id": "b1",
+      "label": "A Kingdom of Priests",
+      "sub": "Exodus 19:1–8",
+      "art": "art/sinai/sg1-priests.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Exod.19.2",
+        "Exod.19.4",
+        "Exod.19.6",
+        "Exod.19.8"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/sg-b1.mp3",
+          "vol": 0.42
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        },
+        {
+          "kit": "bloom",
+          "x": 0.62,
+          "y": 0.1,
+          "r": 0.18,
+          "color": "#ffe0b0",
+          "intensity": 0.18,
+          "pulse": 0.05
+        }
+      ],
+      "subject": [
+        4,
+        4,
+        94,
+        90
+      ],
+      "fitWidth": true
+    },
+    {
+      "id": "b2",
+      "label": "Bounds about the Mount",
+      "sub": "Exodus 19:9–15",
+      "art": "art/sinai/sg2-bounds.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Exod.19.10",
+        "Exod.19.12",
+        "Exod.19.14"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/sg-b2.mp3",
+          "vol": 0.42
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        },
+        {
+          "kit": "dust",
+          "count": 3,
+          "color": "#f0d8b0"
+        }
+      ],
+      "subject": [
+        4,
+        4,
+        94,
+        92
+      ],
+      "fitWidth": true
+    },
+    {
+      "id": "b3",
+      "label": "The Mount Was Altogether on a Smoke",
+      "sub": "Exodus 19:16–19",
+      "art": "art/sinai/sg3-smoke.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Exod.19.16",
+        "Exod.19.17",
+        "Exod.19.18"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/sg-b3.mp3",
+          "vol": 0.42
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        },
+        {
+          "kit": "bloom",
+          "x": 0.6,
+          "y": 0.12,
+          "r": 0.2,
+          "color": "#ff8030",
+          "intensity": 0.35,
+          "pulse": 0.25
+        }
+      ],
+      "subject": [
+        8,
+        6,
+        88,
+        90
+      ],
+      "fitWidth": true
+    },
+    {
+      "id": "b4",
+      "label": "God Spake All These Words",
+      "sub": "Exodus 20:1–21",
+      "art": "art/sinai/sg4-words.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Exod.20.1",
+        "Exod.20.2",
+        "Exod.20.3",
+        "Exod.20.18",
+        "Exod.20.19"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/sg-b4.mp3",
+          "vol": 0.42
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        },
+        {
+          "kit": "bloom",
+          "x": 0.68,
+          "y": 0.12,
+          "r": 0.14,
+          "color": "#ff8030",
+          "intensity": 0.3,
+          "pulse": 0.2
+        }
+      ],
+      "subject": [
+        4,
+        20,
+        92,
+        78
+      ],
+      "fitWidth": true
+    },
+    {
+      "id": "b5",
+      "label": "Moses Went into the Midst of the Cloud",
+      "sub": "Exodus 24:12–18",
+      "art": "art/sinai/sg5-cloud.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Exod.24.13",
+        "Exod.24.14",
+        "Exod.24.17",
+        "Exod.24.18"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/sg-b5.mp3",
+          "vol": 0.42
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        },
+        {
+          "kit": "bloom",
+          "x": 0.64,
+          "y": 0.1,
+          "r": 0.2,
+          "color": "#ff9030",
+          "intensity": 0.4,
+          "pulse": 0.25
+        }
+      ],
+      "subject": [
+        4,
+        8,
+        92,
+        90
+      ],
+      "fitWidth": true
+    },
+    {
+      "id": "b6",
+      "label": "Written with the Finger of God",
+      "sub": "Exodus 31:18; 32:15–16",
+      "art": "art/sinai/sg6-tables.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Exod.31.18",
+        "Exod.32.15",
+        "Exod.32.16"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/sg-b6.mp3",
+          "vol": 0.42
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        },
+        {
+          "kit": "bloom",
+          "x": 0.62,
+          "y": 0.18,
+          "r": 0.2,
+          "color": "#ffe8c0",
+          "intensity": 0.25,
+          "pulse": 0.06
+        }
+      ],
+      "subject": [
+        24,
+        4,
+        54,
+        94
+      ],
+      "fitWidth": true
+    },
+    {
+      "id": "b7",
+      "label": "Make Us Gods",
+      "sub": "Exodus 32:1–4",
+      "art": "art/sinai/sg7-makegods.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Exod.32.1",
+        "Exod.32.2",
+        "Exod.32.4"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/sg-b7.mp3",
+          "vol": 0.42
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        },
+        {
+          "kit": "bloom",
+          "x": 0.29,
+          "y": 0.84,
+          "r": 0.06,
+          "color": "#ff9030",
+          "intensity": 0.3,
+          "pulse": 0.2
+        }
+      ],
+      "subject": [
+        4,
+        4,
+        92,
+        92
+      ],
+      "fitWidth": true
+    },
+    {
+      "id": "b8",
+      "label": "They Rose Up to Play",
+      "sub": "Exodus 32:5–6",
+      "art": "art/sinai/sg8-feast.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Exod.32.5",
+        "Exod.32.6"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/sg-b8.mp3",
+          "vol": 0.42
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        },
+        {
+          "kit": "dust",
+          "count": 3,
+          "color": "#f0d8b0"
+        }
+      ],
+      "subject": [
+        4,
+        4,
+        92,
+        92
+      ],
+      "fitWidth": true
+    },
+    {
+      "id": "b9",
+      "label": "Moses Besought the LORD",
+      "sub": "Exodus 32:7–14",
+      "art": "art/sinai/sg9-intercede.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Exod.32.7",
+        "Exod.32.11",
+        "Exod.32.13",
+        "Exod.32.14"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/sg-b9.mp3",
+          "vol": 0.42
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        },
+        {
+          "kit": "bloom",
+          "x": 0.58,
+          "y": 0.22,
+          "r": 0.2,
+          "color": "#ffe8c0",
+          "intensity": 0.25,
+          "pulse": 0.06
+        }
+      ],
+      "subject": [
+        14,
+        4,
+        70,
+        92
+      ],
+      "fitWidth": true
+    },
+    {
+      "id": "b10",
+      "label": "The Noise of Them That Sing",
+      "sub": "Exodus 32:15–18",
+      "art": "art/sinai/sg10-descend.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Exod.32.15",
+        "Exod.32.16",
+        "Exod.32.17",
+        "Exod.32.18"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/sg-b10.mp3",
+          "vol": 0.42
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        }
+      ],
+      "subject": [
+        12,
+        4,
+        56,
+        94
+      ],
+      "fitWidth": true
+    },
+    {
+      "id": "b11",
+      "label": "He Cast the Tables out of His Hands",
+      "sub": "Exodus 32:19–20",
+      "art": "art/sinai/sg11-broken.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Exod.32.19",
+        "Exod.32.20"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/sg-b11.mp3",
+          "vol": 0.42
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        },
+        {
+          "kit": "dust",
+          "count": 4,
+          "color": "#d8c8b0"
+        }
+      ],
+      "subject": [
+        0,
+        8,
+        74,
+        92
+      ],
+      "fitWidth": true
+    },
+    {
+      "id": "b12",
+      "label": "Who Is on the LORD’s Side?",
+      "sub": "Exodus 32:20–35",
+      "art": "art/sinai/sg12-gate-g.jpg",
+      "artFallback": "art/sinai/sg12-gate.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Exod.32.20",
+        "Exod.32.26",
+        "Exod.32.27",
+        "Exod.32.28",
+        "Exod.32.32"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/sg-b12.mp3",
+          "vol": 0.42
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        },
+        {
+          "kit": "bloom",
+          "x": 0.79,
+          "y": 0.88,
+          "r": 0.07,
+          "color": "#ff9030",
+          "intensity": 0.35,
+          "pulse": 0.25
+        }
+      ],
+      "subject": [
+        8,
+        6,
+        86,
+        92
+      ],
+      "fitWidth": true,
+      "keepFitWidth": true
+    }
+  ]
+}

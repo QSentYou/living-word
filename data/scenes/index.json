@@ -96,6 +96,22 @@
   "deepLink": "#/scene/exod-3-burning-bush"
  },
  {
+  "id": "exod-7-12-plagues-passover",
+  "title": "Plagues and Passover",
+  "status": "ready",
+  "file": "data/scenes/exod-7-12-plagues-passover.json",
+  "ranges": [
+   [
+    "Exod",
+    7,
+    1,
+    12,
+    51
+   ]
+  ],
+  "deepLink": "#/scene/exod-7-12-plagues-passover"
+ },
+ {
   "id": "exod-14-red-sea",
   "title": "The Red Sea Crossing",
   "status": "ready",
@@ -110,6 +126,43 @@
   ],
   "deepLink": "#/scene/exod-14-red-sea",
   "file": "data/scenes/exod-14-red-sea.json"
+ },
+ {
+  "id": "exod-19-32-sinai-golden-calf",
+  "title": "Sinai and the Golden Calf",
+  "status": "ready",
+  "file": "data/scenes/exod-19-32-sinai-golden-calf.json",
+  "ranges": [
+   [
+    "Exod",
+    19,
+    1,
+    20,
+    21
+   ],
+   [
+    "Exod",
+    24,
+    12,
+    24,
+    18
+   ],
+   [
+    "Exod",
+    31,
+    18,
+    31,
+    18
+   ],
+   [
+    "Exod",
+    32,
+    1,
+    32,
+    35
+   ]
+  ],
+  "deepLink": "#/scene/exod-19-32-sinai-golden-calf"
  },
  {
   "id": "gen-22-abraham-isaac",

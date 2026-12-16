@@ -628,7 +628,7 @@ body.hasbnav #toast{bottom:calc(76px + env(safe-area-inset-bottom))}
 .tlev circle:not(.hit){fill:#0f0e0a;stroke:#d9b56a;stroke-width:2}.tlev.sc circle:not(.hit){fill:#d9b56a;filter:drop-shadow(0 0 4px #d9b56a)}
 .tlev text{fill:#f3e2b4;font:600 12px Georgia,serif;paint-order:stroke;stroke:#0d0c09;stroke-width:3px}
 .tlev{cursor:pointer}.tlev:hover circle:not(.hit),.tlev:focus circle:not(.hit){stroke-width:3;filter:drop-shadow(0 0 6px #ffd98a)}
-.tllane span{left:6px;color:var(--lc,#d9b56a);border:1px solid #d9b56a44;font-family:Georgia,serif;z-index:3;text-shadow:0 0 6px #000}
+.tllane span{left:6px;color:var(--lc,#d9b56a);border:1px solid #d9b56a44;font-family:Georgia,serif;z-index:3;text-shadow:0 0 6px #000;background:#0f0e0a}/* 0.1.49: opaque, so lane labels such as Exile keep AA contrast over bars */
 .tlbar{background:linear-gradient(180deg,color-mix(in srgb,var(--bc) 100%,#fff 18%),var(--bc) 55%,color-mix(in srgb,var(--bc) 70%,#000));border:1px solid #fff2;transition:box-shadow .15s,transform .15s}
 .tlbar:hover,.tlbar:focus,.tlbar:active{box-shadow:0 0 0 1px #ffe6a8,0 0 14px var(--bc);transform:translateY(-1px)}
 .tlbar.nolink{opacity:.75}
@@ -760,4 +760,4 @@ html,body{overflow-x:clip}
 .p-cap{background:radial-gradient(closest-side,#000000e0 0%,#000000d0 45%,#000000a0 70%,#00000040 88%,transparent 100%)!important}
 
 /* 0.1.46 Burning Bush: on wide screens the title card sits at the top of the frame, clear of Moses's head (b1, b3, b5) */
-@media(min-width:700px){.player[data-scene="exod-3-burning-bush"] .p-title{top:calc(10px + env(safe-area-inset-top))}}
+@media(min-width:700px){.player[data-scene="exod-3-burning-bush"] .p-title,.player[data-scene="exod-19-32-sinai-golden-calf"] .p-title,.player[data-scene="exod-7-12-plagues-passover"] .p-title{top:calc(10px + env(safe-area-inset-top))}}
