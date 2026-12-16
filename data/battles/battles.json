@@ -1,0 +1,4265 @@
+{
+ "id": "battles",
+ "title": "Battles of the Bible",
+ "version": 1,
+ "refFormat": "Book.chapter.verse (book ids from site/data/books.json; ranges Book.chapter.start-end within one chapter)",
+ "ordering": "canonical",
+ "orderingNote": "Battles are ordered by their first main ref in canonical Bible order.",
+ "note": "All text is original to Living Word. Forces are given only as the text states them; parallel accounts that differ are listed separately and flagged as variants, not reconciled.",
+ "outcomeLegend": {
+  "win": "Israel, or the side led by Israel's or Judah's leaders, prevailed.",
+  "loss": "That side was defeated."
+ },
+ "battles": [
+  {
+   "id": "abram-rescues-lot",
+   "title": "Abram rescues Lot",
+   "summary": "After four eastern kings defeat five kings of the plain and carry off Lot, Abram pursues them by night with his trained servants and brings back the captives.",
+   "refs": [
+    "Gen.14.1-16"
+   ],
+   "sides": [
+    {
+     "name": "Abram and his allies",
+     "people": [
+      "abraham"
+     ],
+     "forces": [
+      {
+       "text": "318 trained servants born in his house",
+       "ref": "Gen.14.14",
+       "stated": true
+      }
+     ]
+    },
+    {
+     "name": "Chedorlaomer and three allied kings",
+     "people": [],
+     "forces": [
+      {
+       "text": "not stated",
+       "stated": false
+      }
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "refs": [
+      "Gen.14.1-3"
+     ],
+     "note": "Four kings from the east make war on five kings of the cities of the plain."
+    },
+    {
+     "n": 2,
+     "refs": [
+      "Gen.14.8-11"
+     ],
+     "note": "The four kings defeat the five in the vale of Siddim and plunder Sodom and Gomorrah."
+    },
+    {
+     "n": 3,
+     "refs": [
+      "Gen.14.12"
+     ],
+     "note": "Lot, Abram's nephew, is taken captive with his goods."
+    },
+    {
+     "n": 4,
+     "refs": [
+      "Gen.14.13-14"
+     ],
+     "note": "A survivor tells Abram, who arms 318 trained servants and pursues as far as Dan."
+    },
+    {
+     "n": 5,
+     "refs": [
+      "Gen.14.15"
+     ],
+     "note": "Abram divides his men, attacks by night and pursues the kings to Hobah, north of Damascus."
+    },
+    {
+     "n": 6,
+     "refs": [
+      "Gen.14.16"
+     ],
+     "note": "Abram brings back Lot, the goods and the captives."
+    }
+   ],
+   "places": [
+    "sodom",
+    "damascus"
+   ],
+   "people": [
+    "abraham",
+    "lot",
+    "melchizedek"
+   ],
+   "scene": null,
+   "outcome": {
+    "result": "win",
+    "text": "Abram defeats the kings and recovers Lot, the goods and the people.",
+    "refs": [
+     "Gen.14.15-16"
+    ]
+   },
+   "disputed": false,
+   "unmatched": {
+    "places": [
+     "Hebron (plain of Mamre)",
+     "Dan"
+    ]
+   }
+  },
+  {
+   "id": "amalek-at-rephidim",
+   "title": "Amalek at Rephidim",
+   "summary": "Amalek attacks Israel at Rephidim; Joshua leads the fighting while Moses holds up the rod of God on the hill.",
+   "refs": [
+    "Exod.17.8-16"
+   ],
+   "sides": [
+    {
+     "name": "Israel",
+     "people": [
+      "moses",
+      "joshua",
+      "aaron",
+      "hur"
+     ],
+     "forces": [
+      {
+       "text": "not stated",
+       "stated": false
+      }
+     ]
+    },
+    {
+     "name": "Amalek",
+     "people": [],
+     "forces": [
+      {
+       "text": "not stated",
+       "stated": false
+      }
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "refs": [
+      "Exod.17.8"
+     ],
+     "note": "The Amalekites come and fight Israel at Rephidim."
+    },
+    {
+     "n": 2,
+     "refs": [
+      "Exod.17.9"
+     ],
+     "note": "Moses tells Joshua to choose men and fight, while he stands on the hill with the rod of God."
+    },
+    {
+     "n": 3,
+     "refs": [
+      "Exod.17.10"
+     ],
+     "note": "Joshua fights Amalek; Moses, Aaron and Hur go up the hill."
+    },
+    {
+     "n": 4,
+     "refs": [
+      "Exod.17.11-12"
+     ],
+     "note": "Israel prevails while Moses' hand is raised; Aaron and Hur hold up his heavy hands until sunset."
+    },
+    {
+     "n": 5,
+     "refs": [
+      "Exod.17.13"
+     ],
+     "note": "Joshua defeats Amalek and his people with the sword."
+    },
+    {
+     "n": 6,
+     "refs": [
+      "Exod.17.14-15"
+     ],
+     "note": "Moses is told to record it as a memorial and builds an altar, Jehovah-nissi."
+    }
+   ],
+   "places": [],
+   "people": [
+    "moses",
+    "joshua",
+    "aaron",
+    "hur"
+   ],
+   "scene": null,
+   "outcome": {
+    "result": "win",
+    "text": "Joshua defeats Amalek.",
+    "refs": [
+     "Exod.17.13"
+    ]
+   },
+   "disputed": true,
+   "disputeNote": "The location of Rephidim is uncertain.",
+   "unmatched": {
+    "places": [
+     "Rephidim"
+    ]
+   }
+  },
+  {
+   "id": "jericho",
+   "title": "The fall of Jericho",
+   "summary": "Israel marches around Jericho for seven days, and the walls fall when the people shout; Rahab and her family are spared.",
+   "refs": [
+    "Josh.6.1-27"
+   ],
+   "sides": [
+    {
+     "name": "Israel",
+     "people": [
+      "joshua"
+     ],
+     "forces": [
+      {
+       "text": "seven priests with trumpets",
+       "ref": "Josh.6.4",
+       "stated": true
+      }
+     ]
+    },
+    {
+     "name": "Jericho",
+     "people": [],
+     "forces": [
+      {
+       "text": "not stated",
+       "stated": false
+      }
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "refs": [
+      "Josh.6.1-2"
+     ],
+     "note": "Jericho is shut up, and the LORD tells Joshua he has given the city into his hand."
+    },
+    {
+     "n": 2,
+     "refs": [
+      "Josh.6.3-5"
+     ],
+     "note": "The LORD sets the plan: march around the city daily, seven times on the seventh day, then shout."
+    },
+    {
+     "n": 3,
+     "refs": [
+      "Josh.6.6-14"
+     ],
+     "note": "Armed men, priests with trumpets and the ark circle the city once a day for six days."
+    },
+    {
+     "n": 4,
+     "refs": [
+      "Josh.6.15"
+     ],
+     "note": "On the seventh day they circle the city seven times."
+    },
+    {
+     "n": 5,
+     "refs": [
+      "Josh.6.16-20"
+     ],
+     "note": "The people shout and the wall falls flat; Israel goes up and takes the city."
+    },
+    {
+     "n": 6,
+     "refs": [
+      "Josh.6.21-25"
+     ],
+     "note": "The city is destroyed, but Rahab and her family are rescued."
+    },
+    {
+     "n": 7,
+     "refs": [
+      "Josh.6.26"
+     ],
+     "note": "Joshua curses anyone who rebuilds Jericho."
+    }
+   ],
+   "places": [
+    "jericho"
+   ],
+   "people": [
+    "joshua",
+    "rahab"
+   ],
+   "scene": null,
+   "outcome": {
+    "result": "win",
+    "text": "The walls fall and Israel takes Jericho.",
+    "refs": [
+     "Josh.6.20"
+    ]
+   },
+   "disputed": true,
+   "disputeNote": "Archaeologists disagree on whether the site shows a Late Bronze Age destruction matching the conquest; proposed dates for the conquest also differ."
+  },
+  {
+   "id": "ai-defeat",
+   "title": "Israel's defeat at Ai",
+   "summary": "After Achan takes devoted goods from Jericho, a small force sent against Ai is routed and thirty-six Israelites are killed.",
+   "refs": [
+    "Josh.7.2-5"
+   ],
+   "sides": [
+    {
+     "name": "Israel",
+     "people": [
+      "joshua"
+     ],
+     "forces": [
+      {
+       "text": "about three thousand men",
+       "ref": "Josh.7.4",
+       "stated": true
+      }
+     ]
+    },
+    {
+     "name": "Ai",
+     "people": [],
+     "forces": [
+      {
+       "text": "not stated",
+       "stated": false
+      }
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "refs": [
+      "Josh.7.1"
+     ],
+     "note": "Achan takes devoted goods from Jericho, and the LORD's anger is kindled against Israel."
+    },
+    {
+     "n": 2,
+     "refs": [
+      "Josh.7.2-3"
+     ],
+     "note": "Spies view Ai and advise sending only two or three thousand men."
+    },
+    {
+     "n": 3,
+     "refs": [
+      "Josh.7.4"
+     ],
+     "note": "About three thousand go up but flee before the men of Ai."
+    },
+    {
+     "n": 4,
+     "refs": [
+      "Josh.7.5"
+     ],
+     "note": "The men of Ai kill about thirty-six and chase Israel from the gate to Shebarim."
+    },
+    {
+     "n": 5,
+     "refs": [
+      "Josh.7.6-12"
+     ],
+     "note": "Joshua mourns before the ark, and the LORD says Israel cannot stand because of the devoted things taken."
+    }
+   ],
+   "places": [
+    "bethel",
+    "jericho"
+   ],
+   "people": [
+    "joshua",
+    "achan"
+   ],
+   "scene": null,
+   "outcome": {
+    "result": "loss",
+    "text": "Israel is routed and about thirty-six men are killed.",
+    "refs": [
+     "Josh.7.4-5"
+    ]
+   },
+   "disputed": true,
+   "disputeNote": "The site of Ai is disputed (et-Tell is the usual candidate, but its occupation history is debated). Achan's sin (Josh 7:1) is the reason the text gives for the defeat.",
+   "unmatched": {
+    "places": [
+     "Ai"
+    ]
+   }
+  },
+  {
+   "id": "ai-victory",
+   "title": "Israel's victory at Ai",
+   "summary": "After Achan is judged, the LORD gives Joshua an ambush plan, and Ai is drawn out, trapped and taken.",
+   "refs": [
+    "Josh.8.1-29"
+   ],
+   "sides": [
+    {
+     "name": "Israel",
+     "people": [
+      "joshua"
+     ],
+     "forces": [
+      {
+       "text": "thirty thousand mighty men sent as ambush",
+       "ref": "Josh.8.3",
+       "stated": true,
+       "variant": true,
+       "variantNote": "Josh 8:12 says about five thousand men were set in ambush; the two numbers are not reconciled here"
+      }
+     ]
+    },
+    {
+     "name": "Ai (with men of Bethel)",
+     "people": [],
+     "forces": [
+      {
+       "text": "twelve thousand men and women of Ai fell",
+       "ref": "Josh.8.25",
+       "stated": true
+      }
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "refs": [
+      "Josh.7.16-26"
+     ],
+     "note": "Achan is identified and judged in the valley of Achor, and the LORD turns from his anger."
+    },
+    {
+     "n": 2,
+     "refs": [
+      "Josh.8.1-2"
+     ],
+     "note": "The LORD tells Joshua to take all the fighting men and set an ambush behind Ai."
+    },
+    {
+     "n": 3,
+     "refs": [
+      "Josh.8.3-9"
+     ],
+     "note": "Joshua sends an ambush by night to wait behind the city."
+    },
+    {
+     "n": 4,
+     "refs": [
+      "Josh.8.10-13"
+     ],
+     "note": "Joshua camps north of Ai with a valley between, and sets men in ambush on the west."
+    },
+    {
+     "n": 5,
+     "refs": [
+      "Josh.8.14-17"
+     ],
+     "note": "The king of Ai leads his men out, and Israel feigns retreat; no man is left in Ai or Bethel."
+    },
+    {
+     "n": 6,
+     "refs": [
+      "Josh.8.18-19"
+     ],
+     "note": "At the LORD's word Joshua stretches out his spear, and the ambush takes and burns the city."
+    },
+    {
+     "n": 7,
+     "refs": [
+      "Josh.8.20-23"
+     ],
+     "note": "The men of Ai are caught between the two Israelite forces, and their king is captured."
+    },
+    {
+     "n": 8,
+     "refs": [
+      "Josh.8.24-29"
+     ],
+     "note": "Ai is destroyed and burned; its king is hanged and buried under a heap of stones at the gate."
+    }
+   ],
+   "places": [
+    "bethel"
+   ],
+   "people": [
+    "joshua",
+    "achan"
+   ],
+   "scene": null,
+   "outcome": {
+    "result": "win",
+    "text": "Ai is taken and destroyed.",
+    "refs": [
+     "Josh.8.22-28"
+    ]
+   },
+   "disputed": true,
+   "disputeNote": "The site of Ai is disputed. The ambush numbers also differ within the chapter: thirty thousand (Josh 8:3) and about five thousand (Josh 8:12).",
+   "unmatched": {
+    "places": [
+     "Ai"
+    ]
+   }
+  },
+  {
+   "id": "deborah-and-barak",
+   "title": "Deborah and Barak defeat Sisera",
+   "summary": "Deborah calls Barak to gather troops at Mount Tabor; the LORD routs Sisera's chariots at the Kishon, and Jael kills Sisera.",
+   "refs": [
+    "Judg.4.1-24"
+   ],
+   "sides": [
+    {
+     "name": "Israel (Naphtali and Zebulun)",
+     "people": [
+      "deborah",
+      "barak"
+     ],
+     "forces": [
+      {
+       "text": "ten thousand men",
+       "ref": "Judg.4.6",
+       "stated": true
+      }
+     ]
+    },
+    {
+     "name": "Jabin of Hazor and Sisera",
+     "people": [
+      "sisera",
+      "jabin"
+     ],
+     "forces": [
+      {
+       "text": "nine hundred chariots of iron",
+       "ref": "Judg.4.3",
+       "stated": true
+      }
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "refs": [
+      "Judg.4.1-3"
+     ],
+     "note": "Jabin of Hazor oppresses Israel for twenty years with nine hundred iron chariots."
+    },
+    {
+     "n": 2,
+     "refs": [
+      "Judg.4.4-7"
+     ],
+     "note": "Deborah summons Barak and tells him to gather ten thousand men at Mount Tabor."
+    },
+    {
+     "n": 3,
+     "refs": [
+      "Judg.4.8-10"
+     ],
+     "note": "Barak agrees only if Deborah goes with him; they gather the troops at Kedesh."
+    },
+    {
+     "n": 4,
+     "refs": [
+      "Judg.4.12-13"
+     ],
+     "note": "Sisera gathers his chariots and army at the river Kishon."
+    },
+    {
+     "n": 5,
+     "refs": [
+      "Judg.4.14-15"
+     ],
+     "note": "Deborah gives the signal, and the LORD routs Sisera's chariots and army before Barak."
+    },
+    {
+     "n": 6,
+     "refs": [
+      "Judg.4.16"
+     ],
+     "note": "Barak pursues to Harosheth, and Sisera's whole army falls."
+    },
+    {
+     "n": 7,
+     "refs": [
+      "Judg.4.17-22"
+     ],
+     "note": "Sisera flees to Jael's tent, and Jael kills him as he sleeps."
+    }
+   ],
+   "places": [
+    "tabor"
+   ],
+   "people": [
+    "deborah",
+    "barak",
+    "jael",
+    "sisera",
+    "jabin"
+   ],
+   "scene": null,
+   "outcome": {
+    "result": "win",
+    "text": "Sisera's army is destroyed and Jabin is subdued.",
+    "refs": [
+     "Judg.4.15-16",
+     "Judg.4.23"
+    ]
+   },
+   "disputed": false,
+   "unmatched": {
+    "places": [
+     "Hazor",
+     "River Kishon"
+    ]
+   }
+  },
+  {
+   "id": "gideon-300",
+   "title": "Gideon's 300",
+   "summary": "The LORD reduces Gideon's army to three hundred men, who rout the Midianite camp at night with trumpets, pitchers and torches.",
+   "refs": [
+    "Judg.7.1-25"
+   ],
+   "sides": [
+    {
+     "name": "Israel under Gideon",
+     "people": [
+      "gideon"
+     ],
+     "forces": [
+      {
+       "text": "thirty-two thousand gathered",
+       "ref": "Judg.7.3",
+       "stated": true
+      },
+      {
+       "text": "twenty-two thousand returned home",
+       "ref": "Judg.7.3",
+       "stated": true
+      },
+      {
+       "text": "ten thousand remained",
+       "ref": "Judg.7.3",
+       "stated": true
+      },
+      {
+       "text": "three hundred men",
+       "ref": "Judg.7.6",
+       "stated": true
+      }
+     ]
+    },
+    {
+     "name": "Midianites, Amalekites and the people of the east",
+     "people": [],
+     "forces": [
+      {
+       "text": "like grasshoppers for multitude, number not stated",
+       "ref": "Judg.7.12",
+       "stated": true
+      },
+      {
+       "text": "about fifteen thousand left, with a hundred and twenty thousand swordsmen fallen",
+       "ref": "Judg.8.10",
+       "stated": true
+      }
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "refs": [
+      "Judg.7.1"
+     ],
+     "note": "Gideon camps by the well of Harod, with Midian to the north in the valley."
+    },
+    {
+     "n": 2,
+     "refs": [
+      "Judg.7.2-3"
+     ],
+     "note": "The LORD says the army is too large; twenty-two thousand fearful men go home."
+    },
+    {
+     "n": 3,
+     "refs": [
+      "Judg.7.4-8"
+     ],
+     "note": "A water test leaves three hundred men, and the rest are sent away."
+    },
+    {
+     "n": 4,
+     "refs": [
+      "Judg.7.9-14"
+     ],
+     "note": "Gideon goes down to the camp and hears a Midianite's dream of defeat interpreted."
+    },
+    {
+     "n": 5,
+     "refs": [
+      "Judg.7.16-18"
+     ],
+     "note": "He divides the three hundred into three companies with trumpets, pitchers and torches."
+    },
+    {
+     "n": 6,
+     "refs": [
+      "Judg.7.19-21"
+     ],
+     "note": "At the middle watch they blow trumpets, break pitchers and shout, standing around the camp."
+    },
+    {
+     "n": 7,
+     "refs": [
+      "Judg.7.22"
+     ],
+     "note": "The LORD turns every man's sword against his fellow, and the camp flees."
+    },
+    {
+     "n": 8,
+     "refs": [
+      "Judg.7.23-25"
+     ],
+     "note": "Other tribes join the pursuit, and Ephraim captures the princes Oreb and Zeeb."
+    }
+   ],
+   "places": [],
+   "people": [
+    "gideon"
+   ],
+   "scene": null,
+   "outcome": {
+    "result": "win",
+    "text": "The Midianite host is routed and pursued.",
+    "refs": [
+     "Judg.7.22-23"
+    ]
+   },
+   "disputed": false,
+   "unmatched": {
+    "places": [
+     "Well of Harod",
+     "Hill of Moreh"
+    ]
+   }
+  },
+  {
+   "id": "samson-at-lehi",
+   "title": "Samson at Lehi",
+   "summary": "Bound and handed to the Philistines at Lehi, Samson breaks free and strikes down a thousand men with a donkey's jawbone.",
+   "refs": [
+    "Judg.15.9-19"
+   ],
+   "sides": [
+    {
+     "name": "Samson",
+     "people": [
+      "samson"
+     ],
+     "forces": [
+      {
+       "text": "one man",
+       "ref": "Judg.15.15",
+       "stated": true
+      }
+     ]
+    },
+    {
+     "name": "Philistines",
+     "people": [],
+     "forces": [
+      {
+       "text": "a thousand men slain",
+       "ref": "Judg.15.15",
+       "stated": true
+      }
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "refs": [
+      "Judg.15.9"
+     ],
+     "note": "The Philistines camp in Judah and spread out at Lehi."
+    },
+    {
+     "n": 2,
+     "refs": [
+      "Judg.15.10-13"
+     ],
+     "note": "Three thousand men of Judah bind Samson with new cords to hand him over."
+    },
+    {
+     "n": 3,
+     "refs": [
+      "Judg.15.14"
+     ],
+     "note": "At Lehi the Spirit of the LORD comes on Samson, and the cords fall from his arms."
+    },
+    {
+     "n": 4,
+     "refs": [
+      "Judg.15.15"
+     ],
+     "note": "He picks up a fresh jawbone of a donkey and strikes down a thousand men."
+    },
+    {
+     "n": 5,
+     "refs": [
+      "Judg.15.17"
+     ],
+     "note": "He names the place Ramath-lehi."
+    },
+    {
+     "n": 6,
+     "refs": [
+      "Judg.15.18-19"
+     ],
+     "note": "Thirsty, he calls on the LORD, who opens a hollow place that gives water."
+    }
+   ],
+   "places": [],
+   "people": [
+    "samson"
+   ],
+   "scene": null,
+   "outcome": {
+    "result": "win",
+    "text": "Samson strikes down a thousand Philistines.",
+    "refs": [
+     "Judg.15.15"
+    ]
+   },
+   "disputed": true,
+   "disputeNote": "The location of Lehi is uncertain.",
+   "unmatched": {
+    "places": [
+     "Lehi"
+    ]
+   }
+  },
+  {
+   "id": "michmash-jonathan",
+   "title": "Saul and Jonathan against the Philistines at Michmash",
+   "summary": "Jonathan and his armor-bearer strike a Philistine garrison near Michmash, a panic spreads, and the LORD saves Israel.",
+   "refs": [
+    "1Sam.13.1-23",
+    "1Sam.14.1-23"
+   ],
+   "sides": [
+    {
+     "name": "Israel under Saul and Jonathan",
+     "people": [
+      "saul-king",
+      "jonathan"
+     ],
+     "forces": [
+      {
+       "text": "three thousand chosen men",
+       "ref": "1Sam.13.2",
+       "stated": true
+      },
+      {
+       "text": "about six hundred men with Saul",
+       "ref": "1Sam.13.15",
+       "stated": true
+      }
+     ]
+    },
+    {
+     "name": "Philistines",
+     "people": [],
+     "forces": [
+      {
+       "text": "thirty thousand chariots and six thousand horsemen",
+       "ref": "1Sam.13.5",
+       "stated": true,
+       "variant": true,
+       "variantNote": "KJV reads thirty thousand chariots; BSB reads three thousand chariots"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "refs": [
+      "1Sam.13.2-3"
+     ],
+     "note": "Saul keeps three thousand men, and Jonathan strikes the Philistine garrison at Geba."
+    },
+    {
+     "n": 2,
+     "refs": [
+      "1Sam.13.5"
+     ],
+     "note": "The Philistines gather with chariots, horsemen and a vast army and camp at Michmash."
+    },
+    {
+     "n": 3,
+     "refs": [
+      "1Sam.13.6-7"
+     ],
+     "note": "Israelites hide in caves and thickets or cross the Jordan."
+    },
+    {
+     "n": 4,
+     "refs": [
+      "1Sam.13.8-14"
+     ],
+     "note": "Saul offers the burnt offering himself, and Samuel says his kingdom will not continue."
+    },
+    {
+     "n": 5,
+     "refs": [
+      "1Sam.13.15-16"
+     ],
+     "note": "Saul has about six hundred men at Gibeah, while the Philistines hold Michmash."
+    },
+    {
+     "n": 6,
+     "refs": [
+      "1Sam.13.19-22"
+     ],
+     "note": "Israel has no smiths, so only Saul and Jonathan have swords."
+    },
+    {
+     "n": 7,
+     "refs": [
+      "1Sam.14.1-10"
+     ],
+     "note": "Jonathan and his armor-bearer slip away to the garrison, confident the LORD can deliver through a few as easily as through many."
+    },
+    {
+     "n": 8,
+     "refs": [
+      "1Sam.14.11-14"
+     ],
+     "note": "The two climb up, and about twenty men fall in the first attack."
+    },
+    {
+     "n": 9,
+     "refs": [
+      "1Sam.14.15-16"
+     ],
+     "note": "Panic spreads through the Philistine camp, and they strike one another."
+    },
+    {
+     "n": 10,
+     "refs": [
+      "1Sam.14.20-23"
+     ],
+     "note": "Saul's men join the battle, and the LORD saves Israel that day."
+    }
+   ],
+   "places": [],
+   "people": [
+    "saul-king",
+    "jonathan",
+    "samuel"
+   ],
+   "scene": null,
+   "outcome": {
+    "result": "win",
+    "text": "The Philistines are routed, and the LORD saves Israel.",
+    "refs": [
+     "1Sam.14.23"
+    ]
+   },
+   "disputed": true,
+   "disputeNote": "The number of Philistine chariots differs by translation (KJV 30,000, BSB 3,000), reflecting a textual difference.",
+   "unmatched": {
+    "places": [
+     "Michmash",
+     "Gibeah",
+     "Gilgal"
+    ]
+   }
+  },
+  {
+   "id": "david-and-goliath",
+   "title": "David and Goliath",
+   "summary": "In the valley of Elah the shepherd David kills the Philistine champion Goliath with a sling, and the Philistines flee.",
+   "refs": [
+    "1Sam.17.1-54"
+   ],
+   "sides": [
+    {
+     "name": "Israel",
+     "people": [
+      "saul-king",
+      "david"
+     ],
+     "forces": [
+      {
+       "text": "not stated",
+       "stated": false
+      }
+     ]
+    },
+    {
+     "name": "Philistines",
+     "people": [
+      "goliath"
+     ],
+     "forces": [
+      {
+       "text": "not stated",
+       "stated": false
+      }
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "refs": [
+      "1Sam.17.1-3"
+     ],
+     "note": "The Philistines camp between Shochoh and Azekah, and Israel camps by the valley of Elah."
+    },
+    {
+     "n": 2,
+     "refs": [
+      "1Sam.17.4-11"
+     ],
+     "note": "Goliath of Gath challenges Israel to send a man to fight him, and Israel is afraid."
+    },
+    {
+     "n": 3,
+     "refs": [
+      "1Sam.17.16"
+     ],
+     "note": "Goliath presents himself morning and evening for forty days."
+    },
+    {
+     "n": 4,
+     "refs": [
+      "1Sam.17.17-23"
+     ],
+     "note": "Jesse sends David with food for his brothers, and David hears the challenge."
+    },
+    {
+     "n": 5,
+     "refs": [
+      "1Sam.17.32-37"
+     ],
+     "note": "David tells Saul he will fight, recalling how he killed a lion and a bear."
+    },
+    {
+     "n": 6,
+     "refs": [
+      "1Sam.17.38-40"
+     ],
+     "note": "David refuses Saul's armor and takes his staff, sling and five smooth stones."
+    },
+    {
+     "n": 7,
+     "refs": [
+      "1Sam.17.45-47"
+     ],
+     "note": "David tells the champion he comes in the LORD's name, and that the LORD, not weapons, decides the battle."
+    },
+    {
+     "n": 8,
+     "refs": [
+      "1Sam.17.48-51"
+     ],
+     "note": "David slings a stone into Goliath's forehead and kills him with Goliath's own sword."
+    },
+    {
+     "n": 9,
+     "refs": [
+      "1Sam.17.52-53"
+     ],
+     "note": "The Philistines flee and are pursued to Gath and Ekron."
+    }
+   ],
+   "places": [
+    "elah",
+    "bethlehem"
+   ],
+   "people": [
+    "david",
+    "goliath",
+    "saul-king",
+    "jesse",
+    "eliab"
+   ],
+   "scene": {
+    "id": "1sam-17-david-goliath",
+    "status": "coming"
+   },
+   "outcome": {
+    "result": "win",
+    "text": "David kills Goliath and the Philistines flee.",
+    "refs": [
+     "1Sam.17.50-52"
+    ]
+   },
+   "disputed": true,
+   "disputeNote": "Goliath's height differs between the Hebrew text and the Greek Septuagint and a Dead Sea Scrolls manuscript; the app's KJV and BSB both follow the Hebrew."
+  },
+  {
+   "id": "ziklag",
+   "title": "David recovers Ziklag",
+   "summary": "After Amalekite raiders burn Ziklag and carry off the families, David asks the LORD, pursues the raiders and recovers everything.",
+   "refs": [
+    "1Sam.30.1-20"
+   ],
+   "sides": [
+    {
+     "name": "David and his men",
+     "people": [
+      "david"
+     ],
+     "forces": [
+      {
+       "text": "six hundred men",
+       "ref": "1Sam.30.9",
+       "stated": true
+      },
+      {
+       "text": "four hundred men pursued",
+       "ref": "1Sam.30.10",
+       "stated": true
+      },
+      {
+       "text": "two hundred stayed at the brook Besor",
+       "ref": "1Sam.30.10",
+       "stated": true
+      }
+     ]
+    },
+    {
+     "name": "Amalekites",
+     "people": [],
+     "forces": [
+      {
+       "text": "four hundred young men escaped on camels",
+       "ref": "1Sam.30.17",
+       "stated": true
+      }
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "refs": [
+      "1Sam.30.1-3"
+     ],
+     "note": "David returns to find Ziklag burned and the women and children taken captive."
+    },
+    {
+     "n": 2,
+     "refs": [
+      "1Sam.30.4-6"
+     ],
+     "note": "The people weep, some speak of stoning David, and David finds strength in the LORD."
+    },
+    {
+     "n": 3,
+     "refs": [
+      "1Sam.30.7-8"
+     ],
+     "note": "David asks the LORD through Abiathar and is told to pursue and recover all."
+    },
+    {
+     "n": 4,
+     "refs": [
+      "1Sam.30.9-10"
+     ],
+     "note": "Six hundred set out; two hundred stay at the brook Besor, and four hundred go on."
+    },
+    {
+     "n": 5,
+     "refs": [
+      "1Sam.30.11-15"
+     ],
+     "note": "An abandoned Egyptian servant agrees to lead David to the raiders."
+    },
+    {
+     "n": 6,
+     "refs": [
+      "1Sam.30.16-17"
+     ],
+     "note": "David attacks the feasting raiders from twilight to the next evening; four hundred escape on camels."
+    },
+    {
+     "n": 7,
+     "refs": [
+      "1Sam.30.18-20"
+     ],
+     "note": "David recovers all that was taken, including his two wives."
+    },
+    {
+     "n": 8,
+     "refs": [
+      "1Sam.30.21-25"
+     ],
+     "note": "David rules that those who stayed with the supplies share the spoil equally."
+    }
+   ],
+   "places": [],
+   "people": [
+    "david",
+    "abigail",
+    "ahinoam"
+   ],
+   "scene": null,
+   "outcome": {
+    "result": "win",
+    "text": "David recovers all the captives and spoil.",
+    "refs": [
+     "1Sam.30.18-19"
+    ]
+   },
+   "disputed": true,
+   "disputeNote": "The location of Ziklag is uncertain.",
+   "unmatched": {
+    "places": [
+     "Ziklag",
+     "Brook Besor"
+    ]
+   }
+  },
+  {
+   "id": "gilboa",
+   "title": "Saul's defeat at Mount Gilboa",
+   "summary": "The Philistines defeat Israel on Mount Gilboa; Saul's sons are killed and Saul takes his own life.",
+   "refs": [
+    "1Sam.31.1-13"
+   ],
+   "sides": [
+    {
+     "name": "Israel under Saul",
+     "people": [
+      "saul-king",
+      "jonathan"
+     ],
+     "forces": [
+      {
+       "text": "not stated",
+       "stated": false
+      }
+     ]
+    },
+    {
+     "name": "Philistines",
+     "people": [],
+     "forces": [
+      {
+       "text": "not stated",
+       "stated": false
+      }
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "refs": [
+      "1Sam.31.1"
+     ],
+     "note": "Israel flees before the Philistines and falls slain on Mount Gilboa."
+    },
+    {
+     "n": 2,
+     "refs": [
+      "1Sam.31.2"
+     ],
+     "note": "The Philistines kill Saul's sons Jonathan, Abinadab and Malchi-shua."
+    },
+    {
+     "n": 3,
+     "refs": [
+      "1Sam.31.3"
+     ],
+     "note": "Saul is badly wounded by the archers."
+    },
+    {
+     "n": 4,
+     "refs": [
+      "1Sam.31.4-6"
+     ],
+     "note": "Saul falls on his sword, his armor-bearer does the same, and Saul's men die that day."
+    },
+    {
+     "n": 5,
+     "refs": [
+      "1Sam.31.7"
+     ],
+     "note": "Israelites abandon their cities, and the Philistines occupy them."
+    },
+    {
+     "n": 6,
+     "refs": [
+      "1Sam.31.8-10"
+     ],
+     "note": "The next day the Philistines strip Saul's body, hang it on the wall of Beth-shan, and place his armor in a temple of their gods."
+    },
+    {
+     "n": 7,
+     "refs": [
+      "1Sam.31.11-13"
+     ],
+     "note": "Men of Jabesh-gilead recover the bodies by night and bury the bones at Jabesh."
+    }
+   ],
+   "places": [
+    "gilboa"
+   ],
+   "people": [
+    "saul-king",
+    "jonathan"
+   ],
+   "scene": null,
+   "outcome": {
+    "result": "loss",
+    "text": "Israel is defeated, and Saul and his sons die.",
+    "refs": [
+     "1Sam.31.6"
+    ]
+   },
+   "disputed": true,
+   "disputeNote": "1 Sam 31:4 says Saul fell on his sword; an Amalekite later claims to have killed Saul (2 Sam 1:6-10)."
+  },
+  {
+   "id": "valley-of-salt",
+   "title": "The Valley of Salt",
+   "summary": "David's forces defeat Edom in the Valley of Salt, in accounts that differ on who led and how many fell.",
+   "refs": [
+    "2Sam.8.13",
+    "1Chr.18.12",
+    "Ps.60.1"
+   ],
+   "sides": [
+    {
+     "name": "Israel under David",
+     "people": [
+      "david",
+      "abishai",
+      "joab"
+     ],
+     "forces": [
+      {
+       "text": "not stated",
+       "stated": false
+      }
+     ]
+    },
+    {
+     "name": "Edom",
+     "people": [],
+     "forces": [
+      {
+       "text": "eighteen thousand slain",
+       "ref": "2Sam.8.13",
+       "stated": true,
+       "variant": true,
+       "variantNote": "1Chr 18:12 also gives eighteen thousand; the heading of Psalm 60 gives twelve thousand"
+      },
+      {
+       "text": "eighteen thousand slain",
+       "ref": "1Chr.18.12",
+       "stated": true,
+       "variant": true,
+       "variantNote": "Parallel to 2Sam 8:13"
+      },
+      {
+       "text": "twelve thousand slain",
+       "ref": "Ps.60.1",
+       "stated": true,
+       "variant": true,
+       "variantNote": "Psalm 60 heading; differs from the eighteen thousand in 2Sam 8:13 and 1Chr 18:12"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "refs": [
+      "2Sam.8.13"
+     ],
+     "note": "David wins renown on returning from striking down the enemy in the Valley of Salt."
+    },
+    {
+     "n": 2,
+     "refs": [
+      "1Chr.18.12"
+     ],
+     "note": "Chronicles credits Abishai with striking down the Edomites in the Valley of Salt."
+    },
+    {
+     "n": 3,
+     "refs": [
+      "Ps.60.1"
+     ],
+     "note": "The heading of Psalm 60 says Joab struck down Edomites in the Valley of Salt."
+    }
+   ],
+   "places": [],
+   "people": [
+    "david",
+    "abishai",
+    "joab"
+   ],
+   "scene": null,
+   "outcome": {
+    "result": "win",
+    "text": "Edom is defeated in the Valley of Salt.",
+    "refs": [
+     "2Sam.8.13"
+    ]
+   },
+   "disputed": true,
+   "disputeNote": "The parallel accounts differ: 2 Sam 8:13 names David (KJV 'Syrians', BSB 'Edomites'), 1 Chr 18:12 names Abishai, and the Psalm 60 heading names Joab; the casualties are 18,000 in Samuel and Chronicles but 12,000 in the Psalm heading. These are listed, not reconciled.",
+   "unmatched": {
+    "places": [
+     "Valley of Salt"
+    ]
+   }
+  },
+  {
+   "id": "ahab-at-aphek",
+   "title": "Ahab defeats Ben-hadad at Samaria and Aphek",
+   "summary": "Israel under Ahab defeats Ben-hadad's coalition twice, first at Samaria and then in the plain at Aphek.",
+   "refs": [
+    "1Kgs.20.1-30"
+   ],
+   "sides": [
+    {
+     "name": "Israel under Ahab",
+     "people": [
+      "ahab"
+     ],
+     "forces": [
+      {
+       "text": "two hundred thirty-two young men of the provincial commanders",
+       "ref": "1Kgs.20.15",
+       "stated": true
+      },
+      {
+       "text": "seven thousand",
+       "ref": "1Kgs.20.15",
+       "stated": true
+      }
+     ]
+    },
+    {
+     "name": "Syria under Ben-hadad",
+     "people": [
+      "benhadad"
+     ],
+     "forces": [
+      {
+       "text": "thirty-two kings with him",
+       "ref": "1Kgs.20.1",
+       "stated": true
+      },
+      {
+       "text": "one hundred thousand footmen slain in one day",
+       "ref": "1Kgs.20.29",
+       "stated": true
+      },
+      {
+       "text": "twenty-seven thousand killed by a falling wall",
+       "ref": "1Kgs.20.30",
+       "stated": true
+      }
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "refs": [
+      "1Kgs.20.1"
+     ],
+     "note": "Ben-hadad and thirty-two kings besiege Samaria."
+    },
+    {
+     "n": 2,
+     "refs": [
+      "1Kgs.20.2-11"
+     ],
+     "note": "Ben-hadad makes escalating demands, and Ahab refuses the second."
+    },
+    {
+     "n": 3,
+     "refs": [
+      "1Kgs.20.13-15"
+     ],
+     "note": "A prophet promises victory through the young officers; Ahab counts 232 of them and 7,000 men."
+    },
+    {
+     "n": 4,
+     "refs": [
+      "1Kgs.20.16-21"
+     ],
+     "note": "Israel attacks at noon while Ben-hadad is drinking, and the Syrians flee."
+    },
+    {
+     "n": 5,
+     "refs": [
+      "1Kgs.20.22-26"
+     ],
+     "note": "Warned that Syria will return, Ahab faces Ben-hadad at Aphek the next year."
+    },
+    {
+     "n": 6,
+     "refs": [
+      "1Kgs.20.27"
+     ],
+     "note": "Israel camps like two small flocks of goats while the Syrians fill the land."
+    },
+    {
+     "n": 7,
+     "refs": [
+      "1Kgs.20.28"
+     ],
+     "note": "A man of God says the LORD will defeat Syria because they called him a god of the hills only."
+    },
+    {
+     "n": 8,
+     "refs": [
+      "1Kgs.20.29-30"
+     ],
+     "note": "On the seventh day Israel strikes down 100,000, and a wall at Aphek falls on 27,000 more."
+    }
+   ],
+   "places": [
+    "samaria"
+   ],
+   "people": [
+    "ahab",
+    "benhadad"
+   ],
+   "scene": null,
+   "outcome": {
+    "result": "win",
+    "text": "Israel defeats Syria at Samaria and at Aphek.",
+    "refs": [
+     "1Kgs.20.21",
+     "1Kgs.20.29-30"
+    ]
+   },
+   "disputed": false,
+   "unmatched": {
+    "places": [
+     "Aphek"
+    ]
+   }
+  },
+  {
+   "id": "elisha-blinded-arameans",
+   "title": "Elisha and the blinded Arameans at Dothan",
+   "summary": "An Aramean force surrounds Dothan to seize Elisha; he asks God to blind them and leads them into Samaria, where they are fed and sent home.",
+   "refs": [
+    "2Kgs.6.8-23"
+   ],
+   "sides": [
+    {
+     "name": "Elisha and Israel",
+     "people": [
+      "elisha"
+     ],
+     "forces": [
+      {
+       "text": "not stated",
+       "stated": false
+      }
+     ]
+    },
+    {
+     "name": "Arameans (Syria)",
+     "people": [],
+     "forces": [
+      {
+       "text": "horses, chariots and a great host, numbers not stated",
+       "ref": "2Kgs.6.14",
+       "stated": true
+      }
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "refs": [
+      "2Kgs.6.8-10"
+     ],
+     "note": "Elisha warns Israel's king of Aramean ambushes more than once."
+    },
+    {
+     "n": 2,
+     "refs": [
+      "2Kgs.6.11-13"
+     ],
+     "note": "The king of Syria learns Elisha is the source and is told he is in Dothan."
+    },
+    {
+     "n": 3,
+     "refs": [
+      "2Kgs.6.14-15"
+     ],
+     "note": "A force surrounds Dothan by night, and Elisha's servant is afraid."
+    },
+    {
+     "n": 4,
+     "refs": [
+      "2Kgs.6.16-17"
+     ],
+     "note": "Elisha prays, and the servant sees the hills full of horses and chariots of fire."
+    },
+    {
+     "n": 5,
+     "refs": [
+      "2Kgs.6.18"
+     ],
+     "note": "Elisha prays, and the LORD strikes the Arameans with blindness."
+    },
+    {
+     "n": 6,
+     "refs": [
+      "2Kgs.6.19-20"
+     ],
+     "note": "Elisha leads them to Samaria, where their eyes are opened."
+    },
+    {
+     "n": 7,
+     "refs": [
+      "2Kgs.6.21-23"
+     ],
+     "note": "Elisha forbids killing them; they are fed and sent home, and the raids stop."
+    }
+   ],
+   "places": [
+    "dothan",
+    "samaria"
+   ],
+   "people": [
+    "elisha"
+   ],
+   "scene": null,
+   "outcome": {
+    "result": "win",
+    "text": "The Aramean force is captured without bloodshed and released.",
+    "refs": [
+     "2Kgs.6.22-23"
+    ]
+   },
+   "disputed": false
+  },
+  {
+   "id": "siege-of-samaria",
+   "title": "The siege of Samaria lifted",
+   "summary": "Ben-hadad besieges Samaria until famine is severe; the LORD makes the Arameans hear the sound of an army, and they flee, leaving their camp.",
+   "refs": [
+    "2Kgs.6.24-33",
+    "2Kgs.7.1-20"
+   ],
+   "sides": [
+    {
+     "name": "Israel in Samaria",
+     "people": [
+      "elisha"
+     ],
+     "forces": [
+      {
+       "text": "not stated",
+       "stated": false
+      }
+     ]
+    },
+    {
+     "name": "Arameans under Ben-hadad",
+     "people": [
+      "benhadad"
+     ],
+     "forces": [
+      {
+       "text": "not stated",
+       "stated": false
+      }
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "refs": [
+      "2Kgs.6.24-25"
+     ],
+     "note": "Ben-hadad besieges Samaria, and famine becomes severe."
+    },
+    {
+     "n": 2,
+     "refs": [
+      "2Kgs.6.30-31"
+     ],
+     "note": "The king tears his clothes and vows to kill Elisha."
+    },
+    {
+     "n": 3,
+     "refs": [
+      "2Kgs.7.1-2"
+     ],
+     "note": "Elisha announces that food will be cheap by the next day; an officer doubts it."
+    },
+    {
+     "n": 4,
+     "refs": [
+      "2Kgs.7.3-5"
+     ],
+     "note": "Four men with leprosy go to the Aramean camp and find it empty."
+    },
+    {
+     "n": 5,
+     "refs": [
+      "2Kgs.7.6-7"
+     ],
+     "note": "The LORD had made the Arameans hear the sound of a great army, and they fled at twilight."
+    },
+    {
+     "n": 6,
+     "refs": [
+      "2Kgs.7.8-11"
+     ],
+     "note": "The four men report the news to the city gatekeepers."
+    },
+    {
+     "n": 7,
+     "refs": [
+      "2Kgs.7.12-15"
+     ],
+     "note": "Scouts confirm the flight and find the road strewn with abandoned goods."
+    },
+    {
+     "n": 8,
+     "refs": [
+      "2Kgs.7.16-20"
+     ],
+     "note": "The people plunder the camp, prices fall as foretold, and the doubting officer dies at the gate."
+    }
+   ],
+   "places": [
+    "samaria",
+    "jordan"
+   ],
+   "people": [
+    "elisha",
+    "benhadad"
+   ],
+   "scene": null,
+   "outcome": {
+    "result": "win",
+    "text": "The siege ends when the Arameans flee.",
+    "refs": [
+     "2Kgs.7.6-7"
+    ]
+   },
+   "disputed": false
+  },
+  {
+   "id": "hezekiah-sennacherib",
+   "title": "Hezekiah and Sennacherib",
+   "summary": "Sennacherib of Assyria takes Judah's fortified cities and threatens Jerusalem; Hezekiah prays, and the Assyrian army is struck in the night.",
+   "refs": [
+    "2Kgs.18.13-37",
+    "2Kgs.19.1-37",
+    "Isa.36.1-22",
+    "Isa.37.1-38",
+    "2Chr.32.1-22"
+   ],
+   "sides": [
+    {
+     "name": "Judah under Hezekiah",
+     "people": [
+      "hezekiah",
+      "isaiah"
+     ],
+     "forces": [
+      {
+       "text": "not stated",
+       "stated": false
+      }
+     ]
+    },
+    {
+     "name": "Assyria under Sennacherib",
+     "people": [
+      "sennacherib"
+     ],
+     "forces": [
+      {
+       "text": "a hundred and eighty-five thousand struck down",
+       "ref": "2Kgs.19.35",
+       "stated": true
+      },
+      {
+       "text": "a hundred and eighty-five thousand struck down",
+       "ref": "Isa.37.36",
+       "stated": true
+      },
+      {
+       "text": "mighty men, leaders and captains cut off, number not stated",
+       "ref": "2Chr.32.21",
+       "stated": true,
+       "variant": true,
+       "variantNote": "Chronicles gives no number, while Kings and Isaiah give 185,000"
+      }
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "refs": [
+      "2Kgs.18.13"
+     ],
+     "note": "In Hezekiah's fourteenth year Sennacherib captures Judah's fortified cities."
+    },
+    {
+     "n": 2,
+     "refs": [
+      "2Kgs.18.14-16"
+     ],
+     "note": "Hezekiah pays tribute of silver and gold to Assyria."
+    },
+    {
+     "n": 3,
+     "refs": [
+      "2Chr.32.2-8"
+     ],
+     "note": "Hezekiah stops the springs outside Jerusalem, repairs the walls and encourages the people."
+    },
+    {
+     "n": 4,
+     "refs": [
+      "2Kgs.18.17-18"
+     ],
+     "note": "Assyrian officials come from Lachish with a large army to Jerusalem."
+    },
+    {
+     "n": 5,
+     "refs": [
+      "2Kgs.18.19-35"
+     ],
+     "note": "The Rabshakeh mocks Judah's trust in the LORD and calls on the city to surrender."
+    },
+    {
+     "n": 6,
+     "refs": [
+      "2Kgs.19.1-7"
+     ],
+     "note": "Hezekiah seeks Isaiah, who says the king of Assyria will hear a report and return home."
+    },
+    {
+     "n": 7,
+     "refs": [
+      "2Kgs.19.9-14"
+     ],
+     "note": "Sennacherib sends a threatening letter, and Hezekiah spreads it before the LORD."
+    },
+    {
+     "n": 8,
+     "refs": [
+      "2Kgs.19.15-19"
+     ],
+     "note": "Hezekiah prays for deliverance so all kingdoms will know the LORD alone is God."
+    },
+    {
+     "n": 9,
+     "refs": [
+      "2Kgs.19.32-34"
+     ],
+     "note": "Isaiah announces that the king of Assyria will not enter the city."
+    },
+    {
+     "n": 10,
+     "refs": [
+      "2Kgs.19.35"
+     ],
+     "note": "That night the angel of the LORD strikes 185,000 in the Assyrian camp."
+    },
+    {
+     "n": 11,
+     "refs": [
+      "2Kgs.19.36-37"
+     ],
+     "note": "Sennacherib returns to Nineveh and is later killed by his sons."
+    }
+   ],
+   "places": [
+    "jerusalem",
+    "lachish",
+    "nineveh"
+   ],
+   "people": [
+    "hezekiah",
+    "isaiah",
+    "sennacherib"
+   ],
+   "scene": null,
+   "outcome": {
+    "result": "win",
+    "text": "Jerusalem is delivered and Sennacherib withdraws.",
+    "refs": [
+     "2Kgs.19.35-36"
+    ]
+   },
+   "disputed": true,
+   "disputeNote": "Scholars debate how the campaign relates to Assyrian records and whether there were one or two Assyrian campaigns against Hezekiah. Chronicles gives no casualty number."
+  },
+  {
+   "id": "jerusalem-falls-586",
+   "title": "The fall of Jerusalem",
+   "summary": "Nebuchadnezzar besieges Jerusalem; the city is breached, Zedekiah is captured, and the temple and walls are destroyed.",
+   "refs": [
+    "2Kgs.25.1-12",
+    "Jer.52.4-14",
+    "2Chr.36.17-20"
+   ],
+   "sides": [
+    {
+     "name": "Judah under Zedekiah",
+     "people": [
+      "zedekiah"
+     ],
+     "forces": [
+      {
+       "text": "not stated",
+       "stated": false
+      }
+     ]
+    },
+    {
+     "name": "Babylon under Nebuchadnezzar",
+     "people": [
+      "nebuchadnezzar"
+     ],
+     "forces": [
+      {
+       "text": "not stated",
+       "stated": false
+      }
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "refs": [
+      "2Kgs.25.1"
+     ],
+     "note": "In Zedekiah's ninth year Nebuchadnezzar besieges Jerusalem and builds siege works."
+    },
+    {
+     "n": 2,
+     "refs": [
+      "2Kgs.25.2-3"
+     ],
+     "note": "The siege lasts to the eleventh year, and famine grips the city."
+    },
+    {
+     "n": 3,
+     "refs": [
+      "2Kgs.25.4"
+     ],
+     "note": "The wall is broken, and the soldiers flee by night."
+    },
+    {
+     "n": 4,
+     "refs": [
+      "2Kgs.25.5-7"
+     ],
+     "note": "Zedekiah is captured near Jericho, his sons are killed, he is blinded and taken to Babylon."
+    },
+    {
+     "n": 5,
+     "refs": [
+      "2Kgs.25.8-10"
+     ],
+     "note": "Nebuzaradan burns the temple, the palace and the houses, and breaks down the walls."
+    },
+    {
+     "n": 6,
+     "refs": [
+      "2Kgs.25.11-12"
+     ],
+     "note": "The remaining people are carried away, and the poor are left to farm."
+    }
+   ],
+   "places": [
+    "jerusalem",
+    "jericho",
+    "babylon"
+   ],
+   "people": [
+    "zedekiah",
+    "nebuchadnezzar",
+    "jeremiah"
+   ],
+   "scene": null,
+   "outcome": {
+    "result": "loss",
+    "text": "Jerusalem falls, and the temple is burned.",
+    "refs": [
+     "2Kgs.25.9-10"
+    ]
+   },
+   "disputed": true,
+   "disputeNote": "The fall is dated to 587 or 586 BC. The accounts also differ on the day the temple was burned: the seventh day of the fifth month (2 Kgs 25:8) or the tenth (Jer 52:12)."
+  },
+  {
+   "id": "jehoshaphat-choir",
+   "title": "Jehoshaphat's choir",
+   "summary": "Facing a huge coalition from Moab, Ammon and Mount Seir, Judah sends singers ahead of the army, and the invaders destroy one another.",
+   "refs": [
+    "2Chr.20.1-30"
+   ],
+   "sides": [
+    {
+     "name": "Judah under Jehoshaphat",
+     "people": [
+      "jehoshaphat"
+     ],
+     "forces": [
+      {
+       "text": "not stated",
+       "stated": false
+      }
+     ]
+    },
+    {
+     "name": "Moab, Ammon and Mount Seir",
+     "people": [],
+     "forces": [
+      {
+       "text": "a great multitude, number not stated",
+       "ref": "2Chr.20.2",
+       "stated": true
+      }
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "refs": [
+      "2Chr.20.1-2"
+     ],
+     "note": "Moab, Ammon and others advance, and Jehoshaphat learns they are at Hazazon-tamar (En Gedi)."
+    },
+    {
+     "n": 2,
+     "refs": [
+      "2Chr.20.3-4"
+     ],
+     "note": "Jehoshaphat proclaims a fast, and Judah gathers to seek the LORD."
+    },
+    {
+     "n": 3,
+     "refs": [
+      "2Chr.20.5-12"
+     ],
+     "note": "Jehoshaphat prays that Judah has no power against the great army and looks to God."
+    },
+    {
+     "n": 4,
+     "refs": [
+      "2Chr.20.14-17"
+     ],
+     "note": "Jahaziel prophesies that the battle is God's and Judah will not need to fight."
+    },
+    {
+     "n": 5,
+     "refs": [
+      "2Chr.20.20-21"
+     ],
+     "note": "Jehoshaphat appoints singers to go ahead of the army praising the LORD."
+    },
+    {
+     "n": 6,
+     "refs": [
+      "2Chr.20.22-23"
+     ],
+     "note": "As they sing, the LORD sets ambushes, and the invaders destroy one another."
+    },
+    {
+     "n": 7,
+     "refs": [
+      "2Chr.20.24-25"
+     ],
+     "note": "Judah finds only dead bodies and gathers spoil for three days."
+    },
+    {
+     "n": 8,
+     "refs": [
+      "2Chr.20.26-30"
+     ],
+     "note": "They bless the LORD in the valley of Berachah and return to Jerusalem with joy."
+    }
+   ],
+   "places": [
+    "engedi",
+    "jerusalem"
+   ],
+   "people": [
+    "jehoshaphat"
+   ],
+   "scene": null,
+   "outcome": {
+    "result": "win",
+    "text": "The invading armies destroy one another without Judah fighting.",
+    "refs": [
+     "2Chr.20.22-24"
+    ]
+   },
+   "disputed": false,
+   "unmatched": {
+    "places": [
+     "Tekoa"
+    ]
+   }
+  },
+  {
+   "id": "esther-thirteenth-of-adar",
+   "title": "The thirteenth of Adar",
+   "summary": "On the day set for their destruction, the Jews of Persia are allowed to defend themselves and defeat those who sought to harm them.",
+   "refs": [
+    "Esth.9.1-17"
+   ],
+   "sides": [
+    {
+     "name": "The Jews",
+     "people": [
+      "esther",
+      "mordecai"
+     ],
+     "forces": [
+      {
+       "text": "not stated",
+       "stated": false
+      }
+     ]
+    },
+    {
+     "name": "Enemies of the Jews",
+     "people": [],
+     "forces": [
+      {
+       "text": "five hundred slain in Susa",
+       "ref": "Esth.9.6",
+       "stated": true
+      },
+      {
+       "text": "three hundred slain in Susa on the fourteenth",
+       "ref": "Esth.9.15",
+       "stated": true
+      },
+      {
+       "text": "seventy-five thousand slain in the provinces",
+       "ref": "Esth.9.16",
+       "stated": true
+      }
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "refs": [
+      "Esth.9.1"
+     ],
+     "note": "On the thirteenth of Adar the day planned for the Jews' destruction turns in their favor."
+    },
+    {
+     "n": 2,
+     "refs": [
+      "Esth.9.2-4"
+     ],
+     "note": "The Jews gather in their cities, and officials help them because of Mordecai."
+    },
+    {
+     "n": 3,
+     "refs": [
+      "Esth.9.5-10"
+     ],
+     "note": "The Jews strike their enemies; in Susa 500 are killed, including Haman's ten sons, and no plunder is taken."
+    },
+    {
+     "n": 4,
+     "refs": [
+      "Esth.9.11-14"
+     ],
+     "note": "At Esther's request the Jews in Susa may act again the next day, and Haman's sons are hanged."
+    },
+    {
+     "n": 5,
+     "refs": [
+      "Esth.9.15"
+     ],
+     "note": "On the fourteenth the Jews in Susa kill 300, again taking no plunder."
+    },
+    {
+     "n": 6,
+     "refs": [
+      "Esth.9.16-17"
+     ],
+     "note": "In the provinces the Jews kill 75,000 on the thirteenth and rest on the fourteenth."
+    }
+   ],
+   "places": [
+    "susa"
+   ],
+   "people": [
+    "esther",
+    "mordecai",
+    "haman"
+   ],
+   "scene": null,
+   "outcome": {
+    "result": "win",
+    "text": "The Jews overcome those who sought their harm.",
+    "refs": [
+     "Esth.9.1-2"
+    ]
+   },
+   "disputed": false
+  }
+ ],
+ "byRef": {
+  "Gen.14.1": [
+   "abram-rescues-lot"
+  ],
+  "Gen.14.2": [
+   "abram-rescues-lot"
+  ],
+  "Gen.14.3": [
+   "abram-rescues-lot"
+  ],
+  "Gen.14.4": [
+   "abram-rescues-lot"
+  ],
+  "Gen.14.5": [
+   "abram-rescues-lot"
+  ],
+  "Gen.14.6": [
+   "abram-rescues-lot"
+  ],
+  "Gen.14.7": [
+   "abram-rescues-lot"
+  ],
+  "Gen.14.8": [
+   "abram-rescues-lot"
+  ],
+  "Gen.14.9": [
+   "abram-rescues-lot"
+  ],
+  "Gen.14.10": [
+   "abram-rescues-lot"
+  ],
+  "Gen.14.11": [
+   "abram-rescues-lot"
+  ],
+  "Gen.14.12": [
+   "abram-rescues-lot"
+  ],
+  "Gen.14.13": [
+   "abram-rescues-lot"
+  ],
+  "Gen.14.14": [
+   "abram-rescues-lot"
+  ],
+  "Gen.14.15": [
+   "abram-rescues-lot"
+  ],
+  "Gen.14.16": [
+   "abram-rescues-lot"
+  ],
+  "Exod.17.8": [
+   "amalek-at-rephidim"
+  ],
+  "Exod.17.9": [
+   "amalek-at-rephidim"
+  ],
+  "Exod.17.10": [
+   "amalek-at-rephidim"
+  ],
+  "Exod.17.11": [
+   "amalek-at-rephidim"
+  ],
+  "Exod.17.12": [
+   "amalek-at-rephidim"
+  ],
+  "Exod.17.13": [
+   "amalek-at-rephidim"
+  ],
+  "Exod.17.14": [
+   "amalek-at-rephidim"
+  ],
+  "Exod.17.15": [
+   "amalek-at-rephidim"
+  ],
+  "Exod.17.16": [
+   "amalek-at-rephidim"
+  ],
+  "Josh.6.1": [
+   "jericho"
+  ],
+  "Josh.6.2": [
+   "jericho"
+  ],
+  "Josh.6.3": [
+   "jericho"
+  ],
+  "Josh.6.4": [
+   "jericho"
+  ],
+  "Josh.6.5": [
+   "jericho"
+  ],
+  "Josh.6.6": [
+   "jericho"
+  ],
+  "Josh.6.7": [
+   "jericho"
+  ],
+  "Josh.6.8": [
+   "jericho"
+  ],
+  "Josh.6.9": [
+   "jericho"
+  ],
+  "Josh.6.10": [
+   "jericho"
+  ],
+  "Josh.6.11": [
+   "jericho"
+  ],
+  "Josh.6.12": [
+   "jericho"
+  ],
+  "Josh.6.13": [
+   "jericho"
+  ],
+  "Josh.6.14": [
+   "jericho"
+  ],
+  "Josh.6.15": [
+   "jericho"
+  ],
+  "Josh.6.16": [
+   "jericho"
+  ],
+  "Josh.6.17": [
+   "jericho"
+  ],
+  "Josh.6.18": [
+   "jericho"
+  ],
+  "Josh.6.19": [
+   "jericho"
+  ],
+  "Josh.6.20": [
+   "jericho"
+  ],
+  "Josh.6.21": [
+   "jericho"
+  ],
+  "Josh.6.22": [
+   "jericho"
+  ],
+  "Josh.6.23": [
+   "jericho"
+  ],
+  "Josh.6.24": [
+   "jericho"
+  ],
+  "Josh.6.25": [
+   "jericho"
+  ],
+  "Josh.6.26": [
+   "jericho"
+  ],
+  "Josh.6.27": [
+   "jericho"
+  ],
+  "Josh.7.1": [
+   "ai-defeat"
+  ],
+  "Josh.7.2": [
+   "ai-defeat"
+  ],
+  "Josh.7.3": [
+   "ai-defeat"
+  ],
+  "Josh.7.4": [
+   "ai-defeat"
+  ],
+  "Josh.7.5": [
+   "ai-defeat"
+  ],
+  "Josh.7.6": [
+   "ai-defeat"
+  ],
+  "Josh.7.7": [
+   "ai-defeat"
+  ],
+  "Josh.7.8": [
+   "ai-defeat"
+  ],
+  "Josh.7.9": [
+   "ai-defeat"
+  ],
+  "Josh.7.10": [
+   "ai-defeat"
+  ],
+  "Josh.7.11": [
+   "ai-defeat"
+  ],
+  "Josh.7.12": [
+   "ai-defeat"
+  ],
+  "Josh.7.16": [
+   "ai-victory"
+  ],
+  "Josh.7.17": [
+   "ai-victory"
+  ],
+  "Josh.7.18": [
+   "ai-victory"
+  ],
+  "Josh.7.19": [
+   "ai-victory"
+  ],
+  "Josh.7.20": [
+   "ai-victory"
+  ],
+  "Josh.7.21": [
+   "ai-victory"
+  ],
+  "Josh.7.22": [
+   "ai-victory"
+  ],
+  "Josh.7.23": [
+   "ai-victory"
+  ],
+  "Josh.7.24": [
+   "ai-victory"
+  ],
+  "Josh.7.25": [
+   "ai-victory"
+  ],
+  "Josh.7.26": [
+   "ai-victory"
+  ],
+  "Josh.8.1": [
+   "ai-victory"
+  ],
+  "Josh.8.2": [
+   "ai-victory"
+  ],
+  "Josh.8.3": [
+   "ai-victory"
+  ],
+  "Josh.8.4": [
+   "ai-victory"
+  ],
+  "Josh.8.5": [
+   "ai-victory"
+  ],
+  "Josh.8.6": [
+   "ai-victory"
+  ],
+  "Josh.8.7": [
+   "ai-victory"
+  ],
+  "Josh.8.8": [
+   "ai-victory"
+  ],
+  "Josh.8.9": [
+   "ai-victory"
+  ],
+  "Josh.8.10": [
+   "ai-victory"
+  ],
+  "Josh.8.11": [
+   "ai-victory"
+  ],
+  "Josh.8.12": [
+   "ai-victory"
+  ],
+  "Josh.8.13": [
+   "ai-victory"
+  ],
+  "Josh.8.14": [
+   "ai-victory"
+  ],
+  "Josh.8.15": [
+   "ai-victory"
+  ],
+  "Josh.8.16": [
+   "ai-victory"
+  ],
+  "Josh.8.17": [
+   "ai-victory"
+  ],
+  "Josh.8.18": [
+   "ai-victory"
+  ],
+  "Josh.8.19": [
+   "ai-victory"
+  ],
+  "Josh.8.20": [
+   "ai-victory"
+  ],
+  "Josh.8.21": [
+   "ai-victory"
+  ],
+  "Josh.8.22": [
+   "ai-victory"
+  ],
+  "Josh.8.23": [
+   "ai-victory"
+  ],
+  "Josh.8.24": [
+   "ai-victory"
+  ],
+  "Josh.8.25": [
+   "ai-victory"
+  ],
+  "Josh.8.26": [
+   "ai-victory"
+  ],
+  "Josh.8.27": [
+   "ai-victory"
+  ],
+  "Josh.8.28": [
+   "ai-victory"
+  ],
+  "Josh.8.29": [
+   "ai-victory"
+  ],
+  "Judg.4.1": [
+   "deborah-and-barak"
+  ],
+  "Judg.4.2": [
+   "deborah-and-barak"
+  ],
+  "Judg.4.3": [
+   "deborah-and-barak"
+  ],
+  "Judg.4.4": [
+   "deborah-and-barak"
+  ],
+  "Judg.4.5": [
+   "deborah-and-barak"
+  ],
+  "Judg.4.6": [
+   "deborah-and-barak"
+  ],
+  "Judg.4.7": [
+   "deborah-and-barak"
+  ],
+  "Judg.4.8": [
+   "deborah-and-barak"
+  ],
+  "Judg.4.9": [
+   "deborah-and-barak"
+  ],
+  "Judg.4.10": [
+   "deborah-and-barak"
+  ],
+  "Judg.4.11": [
+   "deborah-and-barak"
+  ],
+  "Judg.4.12": [
+   "deborah-and-barak"
+  ],
+  "Judg.4.13": [
+   "deborah-and-barak"
+  ],
+  "Judg.4.14": [
+   "deborah-and-barak"
+  ],
+  "Judg.4.15": [
+   "deborah-and-barak"
+  ],
+  "Judg.4.16": [
+   "deborah-and-barak"
+  ],
+  "Judg.4.17": [
+   "deborah-and-barak"
+  ],
+  "Judg.4.18": [
+   "deborah-and-barak"
+  ],
+  "Judg.4.19": [
+   "deborah-and-barak"
+  ],
+  "Judg.4.20": [
+   "deborah-and-barak"
+  ],
+  "Judg.4.21": [
+   "deborah-and-barak"
+  ],
+  "Judg.4.22": [
+   "deborah-and-barak"
+  ],
+  "Judg.4.23": [
+   "deborah-and-barak"
+  ],
+  "Judg.4.24": [
+   "deborah-and-barak"
+  ],
+  "Judg.7.1": [
+   "gideon-300"
+  ],
+  "Judg.7.2": [
+   "gideon-300"
+  ],
+  "Judg.7.3": [
+   "gideon-300"
+  ],
+  "Judg.7.4": [
+   "gideon-300"
+  ],
+  "Judg.7.5": [
+   "gideon-300"
+  ],
+  "Judg.7.6": [
+   "gideon-300"
+  ],
+  "Judg.7.7": [
+   "gideon-300"
+  ],
+  "Judg.7.8": [
+   "gideon-300"
+  ],
+  "Judg.7.9": [
+   "gideon-300"
+  ],
+  "Judg.7.10": [
+   "gideon-300"
+  ],
+  "Judg.7.11": [
+   "gideon-300"
+  ],
+  "Judg.7.12": [
+   "gideon-300"
+  ],
+  "Judg.7.13": [
+   "gideon-300"
+  ],
+  "Judg.7.14": [
+   "gideon-300"
+  ],
+  "Judg.7.15": [
+   "gideon-300"
+  ],
+  "Judg.7.16": [
+   "gideon-300"
+  ],
+  "Judg.7.17": [
+   "gideon-300"
+  ],
+  "Judg.7.18": [
+   "gideon-300"
+  ],
+  "Judg.7.19": [
+   "gideon-300"
+  ],
+  "Judg.7.20": [
+   "gideon-300"
+  ],
+  "Judg.7.21": [
+   "gideon-300"
+  ],
+  "Judg.7.22": [
+   "gideon-300"
+  ],
+  "Judg.7.23": [
+   "gideon-300"
+  ],
+  "Judg.7.24": [
+   "gideon-300"
+  ],
+  "Judg.7.25": [
+   "gideon-300"
+  ],
+  "Judg.8.10": [
+   "gideon-300"
+  ],
+  "Judg.15.9": [
+   "samson-at-lehi"
+  ],
+  "Judg.15.10": [
+   "samson-at-lehi"
+  ],
+  "Judg.15.11": [
+   "samson-at-lehi"
+  ],
+  "Judg.15.12": [
+   "samson-at-lehi"
+  ],
+  "Judg.15.13": [
+   "samson-at-lehi"
+  ],
+  "Judg.15.14": [
+   "samson-at-lehi"
+  ],
+  "Judg.15.15": [
+   "samson-at-lehi"
+  ],
+  "Judg.15.16": [
+   "samson-at-lehi"
+  ],
+  "Judg.15.17": [
+   "samson-at-lehi"
+  ],
+  "Judg.15.18": [
+   "samson-at-lehi"
+  ],
+  "Judg.15.19": [
+   "samson-at-lehi"
+  ],
+  "1Sam.13.1": [
+   "michmash-jonathan"
+  ],
+  "1Sam.13.2": [
+   "michmash-jonathan"
+  ],
+  "1Sam.13.3": [
+   "michmash-jonathan"
+  ],
+  "1Sam.13.4": [
+   "michmash-jonathan"
+  ],
+  "1Sam.13.5": [
+   "michmash-jonathan"
+  ],
+  "1Sam.13.6": [
+   "michmash-jonathan"
+  ],
+  "1Sam.13.7": [
+   "michmash-jonathan"
+  ],
+  "1Sam.13.8": [
+   "michmash-jonathan"
+  ],
+  "1Sam.13.9": [
+   "michmash-jonathan"
+  ],
+  "1Sam.13.10": [
+   "michmash-jonathan"
+  ],
+  "1Sam.13.11": [
+   "michmash-jonathan"
+  ],
+  "1Sam.13.12": [
+   "michmash-jonathan"
+  ],
+  "1Sam.13.13": [
+   "michmash-jonathan"
+  ],
+  "1Sam.13.14": [
+   "michmash-jonathan"
+  ],
+  "1Sam.13.15": [
+   "michmash-jonathan"
+  ],
+  "1Sam.13.16": [
+   "michmash-jonathan"
+  ],
+  "1Sam.13.17": [
+   "michmash-jonathan"
+  ],
+  "1Sam.13.18": [
+   "michmash-jonathan"
+  ],
+  "1Sam.13.19": [
+   "michmash-jonathan"
+  ],
+  "1Sam.13.20": [
+   "michmash-jonathan"
+  ],
+  "1Sam.13.21": [
+   "michmash-jonathan"
+  ],
+  "1Sam.13.22": [
+   "michmash-jonathan"
+  ],
+  "1Sam.13.23": [
+   "michmash-jonathan"
+  ],
+  "1Sam.14.1": [
+   "michmash-jonathan"
+  ],
+  "1Sam.14.2": [
+   "michmash-jonathan"
+  ],
+  "1Sam.14.3": [
+   "michmash-jonathan"
+  ],
+  "1Sam.14.4": [
+   "michmash-jonathan"
+  ],
+  "1Sam.14.5": [
+   "michmash-jonathan"
+  ],
+  "1Sam.14.6": [
+   "michmash-jonathan"
+  ],
+  "1Sam.14.7": [
+   "michmash-jonathan"
+  ],
+  "1Sam.14.8": [
+   "michmash-jonathan"
+  ],
+  "1Sam.14.9": [
+   "michmash-jonathan"
+  ],
+  "1Sam.14.10": [
+   "michmash-jonathan"
+  ],
+  "1Sam.14.11": [
+   "michmash-jonathan"
+  ],
+  "1Sam.14.12": [
+   "michmash-jonathan"
+  ],
+  "1Sam.14.13": [
+   "michmash-jonathan"
+  ],
+  "1Sam.14.14": [
+   "michmash-jonathan"
+  ],
+  "1Sam.14.15": [
+   "michmash-jonathan"
+  ],
+  "1Sam.14.16": [
+   "michmash-jonathan"
+  ],
+  "1Sam.14.17": [
+   "michmash-jonathan"
+  ],
+  "1Sam.14.18": [
+   "michmash-jonathan"
+  ],
+  "1Sam.14.19": [
+   "michmash-jonathan"
+  ],
+  "1Sam.14.20": [
+   "michmash-jonathan"
+  ],
+  "1Sam.14.21": [
+   "michmash-jonathan"
+  ],
+  "1Sam.14.22": [
+   "michmash-jonathan"
+  ],
+  "1Sam.14.23": [
+   "michmash-jonathan"
+  ],
+  "1Sam.17.1": [
+   "david-and-goliath"
+  ],
+  "1Sam.17.2": [
+   "david-and-goliath"
+  ],
+  "1Sam.17.3": [
+   "david-and-goliath"
+  ],
+  "1Sam.17.4": [
+   "david-and-goliath"
+  ],
+  "1Sam.17.5": [
+   "david-and-goliath"
+  ],
+  "1Sam.17.6": [
+   "david-and-goliath"
+  ],
+  "1Sam.17.7": [
+   "david-and-goliath"
+  ],
+  "1Sam.17.8": [
+   "david-and-goliath"
+  ],
+  "1Sam.17.9": [
+   "david-and-goliath"
+  ],
+  "1Sam.17.10": [
+   "david-and-goliath"
+  ],
+  "1Sam.17.11": [
+   "david-and-goliath"
+  ],
+  "1Sam.17.12": [
+   "david-and-goliath"
+  ],
+  "1Sam.17.13": [
+   "david-and-goliath"
+  ],
+  "1Sam.17.14": [
+   "david-and-goliath"
+  ],
+  "1Sam.17.15": [
+   "david-and-goliath"
+  ],
+  "1Sam.17.16": [
+   "david-and-goliath"
+  ],
+  "1Sam.17.17": [
+   "david-and-goliath"
+  ],
+  "1Sam.17.18": [
+   "david-and-goliath"
+  ],
+  "1Sam.17.19": [
+   "david-and-goliath"
+  ],
+  "1Sam.17.20": [
+   "david-and-goliath"
+  ],
+  "1Sam.17.21": [
+   "david-and-goliath"
+  ],
+  "1Sam.17.22": [
+   "david-and-goliath"
+  ],
+  "1Sam.17.23": [
+   "david-and-goliath"
+  ],
+  "1Sam.17.24": [
+   "david-and-goliath"
+  ],
+  "1Sam.17.25": [
+   "david-and-goliath"
+  ],
+  "1Sam.17.26": [
+   "david-and-goliath"
+  ],
+  "1Sam.17.27": [
+   "david-and-goliath"
+  ],
+  "1Sam.17.28": [
+   "david-and-goliath"
+  ],
+  "1Sam.17.29": [
+   "david-and-goliath"
+  ],
+  "1Sam.17.30": [
+   "david-and-goliath"
+  ],
+  "1Sam.17.31": [
+   "david-and-goliath"
+  ],
+  "1Sam.17.32": [
+   "david-and-goliath"
+  ],
+  "1Sam.17.33": [
+   "david-and-goliath"
+  ],
+  "1Sam.17.34": [
+   "david-and-goliath"
+  ],
+  "1Sam.17.35": [
+   "david-and-goliath"
+  ],
+  "1Sam.17.36": [
+   "david-and-goliath"
+  ],
+  "1Sam.17.37": [
+   "david-and-goliath"
+  ],
+  "1Sam.17.38": [
+   "david-and-goliath"
+  ],
+  "1Sam.17.39": [
+   "david-and-goliath"
+  ],
+  "1Sam.17.40": [
+   "david-and-goliath"
+  ],
+  "1Sam.17.41": [
+   "david-and-goliath"
+  ],
+  "1Sam.17.42": [
+   "david-and-goliath"
+  ],
+  "1Sam.17.43": [
+   "david-and-goliath"
+  ],
+  "1Sam.17.44": [
+   "david-and-goliath"
+  ],
+  "1Sam.17.45": [
+   "david-and-goliath"
+  ],
+  "1Sam.17.46": [
+   "david-and-goliath"
+  ],
+  "1Sam.17.47": [
+   "david-and-goliath"
+  ],
+  "1Sam.17.48": [
+   "david-and-goliath"
+  ],
+  "1Sam.17.49": [
+   "david-and-goliath"
+  ],
+  "1Sam.17.50": [
+   "david-and-goliath"
+  ],
+  "1Sam.17.51": [
+   "david-and-goliath"
+  ],
+  "1Sam.17.52": [
+   "david-and-goliath"
+  ],
+  "1Sam.17.53": [
+   "david-and-goliath"
+  ],
+  "1Sam.17.54": [
+   "david-and-goliath"
+  ],
+  "1Sam.30.1": [
+   "ziklag"
+  ],
+  "1Sam.30.2": [
+   "ziklag"
+  ],
+  "1Sam.30.3": [
+   "ziklag"
+  ],
+  "1Sam.30.4": [
+   "ziklag"
+  ],
+  "1Sam.30.5": [
+   "ziklag"
+  ],
+  "1Sam.30.6": [
+   "ziklag"
+  ],
+  "1Sam.30.7": [
+   "ziklag"
+  ],
+  "1Sam.30.8": [
+   "ziklag"
+  ],
+  "1Sam.30.9": [
+   "ziklag"
+  ],
+  "1Sam.30.10": [
+   "ziklag"
+  ],
+  "1Sam.30.11": [
+   "ziklag"
+  ],
+  "1Sam.30.12": [
+   "ziklag"
+  ],
+  "1Sam.30.13": [
+   "ziklag"
+  ],
+  "1Sam.30.14": [
+   "ziklag"
+  ],
+  "1Sam.30.15": [
+   "ziklag"
+  ],
+  "1Sam.30.16": [
+   "ziklag"
+  ],
+  "1Sam.30.17": [
+   "ziklag"
+  ],
+  "1Sam.30.18": [
+   "ziklag"
+  ],
+  "1Sam.30.19": [
+   "ziklag"
+  ],
+  "1Sam.30.20": [
+   "ziklag"
+  ],
+  "1Sam.30.21": [
+   "ziklag"
+  ],
+  "1Sam.30.22": [
+   "ziklag"
+  ],
+  "1Sam.30.23": [
+   "ziklag"
+  ],
+  "1Sam.30.24": [
+   "ziklag"
+  ],
+  "1Sam.30.25": [
+   "ziklag"
+  ],
+  "1Sam.31.1": [
+   "gilboa"
+  ],
+  "1Sam.31.2": [
+   "gilboa"
+  ],
+  "1Sam.31.3": [
+   "gilboa"
+  ],
+  "1Sam.31.4": [
+   "gilboa"
+  ],
+  "1Sam.31.5": [
+   "gilboa"
+  ],
+  "1Sam.31.6": [
+   "gilboa"
+  ],
+  "1Sam.31.7": [
+   "gilboa"
+  ],
+  "1Sam.31.8": [
+   "gilboa"
+  ],
+  "1Sam.31.9": [
+   "gilboa"
+  ],
+  "1Sam.31.10": [
+   "gilboa"
+  ],
+  "1Sam.31.11": [
+   "gilboa"
+  ],
+  "1Sam.31.12": [
+   "gilboa"
+  ],
+  "1Sam.31.13": [
+   "gilboa"
+  ],
+  "2Sam.8.13": [
+   "valley-of-salt"
+  ],
+  "1Kgs.20.1": [
+   "ahab-at-aphek"
+  ],
+  "1Kgs.20.2": [
+   "ahab-at-aphek"
+  ],
+  "1Kgs.20.3": [
+   "ahab-at-aphek"
+  ],
+  "1Kgs.20.4": [
+   "ahab-at-aphek"
+  ],
+  "1Kgs.20.5": [
+   "ahab-at-aphek"
+  ],
+  "1Kgs.20.6": [
+   "ahab-at-aphek"
+  ],
+  "1Kgs.20.7": [
+   "ahab-at-aphek"
+  ],
+  "1Kgs.20.8": [
+   "ahab-at-aphek"
+  ],
+  "1Kgs.20.9": [
+   "ahab-at-aphek"
+  ],
+  "1Kgs.20.10": [
+   "ahab-at-aphek"
+  ],
+  "1Kgs.20.11": [
+   "ahab-at-aphek"
+  ],
+  "1Kgs.20.12": [
+   "ahab-at-aphek"
+  ],
+  "1Kgs.20.13": [
+   "ahab-at-aphek"
+  ],
+  "1Kgs.20.14": [
+   "ahab-at-aphek"
+  ],
+  "1Kgs.20.15": [
+   "ahab-at-aphek"
+  ],
+  "1Kgs.20.16": [
+   "ahab-at-aphek"
+  ],
+  "1Kgs.20.17": [
+   "ahab-at-aphek"
+  ],
+  "1Kgs.20.18": [
+   "ahab-at-aphek"
+  ],
+  "1Kgs.20.19": [
+   "ahab-at-aphek"
+  ],
+  "1Kgs.20.20": [
+   "ahab-at-aphek"
+  ],
+  "1Kgs.20.21": [
+   "ahab-at-aphek"
+  ],
+  "1Kgs.20.22": [
+   "ahab-at-aphek"
+  ],
+  "1Kgs.20.23": [
+   "ahab-at-aphek"
+  ],
+  "1Kgs.20.24": [
+   "ahab-at-aphek"
+  ],
+  "1Kgs.20.25": [
+   "ahab-at-aphek"
+  ],
+  "1Kgs.20.26": [
+   "ahab-at-aphek"
+  ],
+  "1Kgs.20.27": [
+   "ahab-at-aphek"
+  ],
+  "1Kgs.20.28": [
+   "ahab-at-aphek"
+  ],
+  "1Kgs.20.29": [
+   "ahab-at-aphek"
+  ],
+  "1Kgs.20.30": [
+   "ahab-at-aphek"
+  ],
+  "2Kgs.6.8": [
+   "elisha-blinded-arameans"
+  ],
+  "2Kgs.6.9": [
+   "elisha-blinded-arameans"
+  ],
+  "2Kgs.6.10": [
+   "elisha-blinded-arameans"
+  ],
+  "2Kgs.6.11": [
+   "elisha-blinded-arameans"
+  ],
+  "2Kgs.6.12": [
+   "elisha-blinded-arameans"
+  ],
+  "2Kgs.6.13": [
+   "elisha-blinded-arameans"
+  ],
+  "2Kgs.6.14": [
+   "elisha-blinded-arameans"
+  ],
+  "2Kgs.6.15": [
+   "elisha-blinded-arameans"
+  ],
+  "2Kgs.6.16": [
+   "elisha-blinded-arameans"
+  ],
+  "2Kgs.6.17": [
+   "elisha-blinded-arameans"
+  ],
+  "2Kgs.6.18": [
+   "elisha-blinded-arameans"
+  ],
+  "2Kgs.6.19": [
+   "elisha-blinded-arameans"
+  ],
+  "2Kgs.6.20": [
+   "elisha-blinded-arameans"
+  ],
+  "2Kgs.6.21": [
+   "elisha-blinded-arameans"
+  ],
+  "2Kgs.6.22": [
+   "elisha-blinded-arameans"
+  ],
+  "2Kgs.6.23": [
+   "elisha-blinded-arameans"
+  ],
+  "2Kgs.6.24": [
+   "siege-of-samaria"
+  ],
+  "2Kgs.6.25": [
+   "siege-of-samaria"
+  ],
+  "2Kgs.6.26": [
+   "siege-of-samaria"
+  ],
+  "2Kgs.6.27": [
+   "siege-of-samaria"
+  ],
+  "2Kgs.6.28": [
+   "siege-of-samaria"
+  ],
+  "2Kgs.6.29": [
+   "siege-of-samaria"
+  ],
+  "2Kgs.6.30": [
+   "siege-of-samaria"
+  ],
+  "2Kgs.6.31": [
+   "siege-of-samaria"
+  ],
+  "2Kgs.6.32": [
+   "siege-of-samaria"
+  ],
+  "2Kgs.6.33": [
+   "siege-of-samaria"
+  ],
+  "2Kgs.7.1": [
+   "siege-of-samaria"
+  ],
+  "2Kgs.7.2": [
+   "siege-of-samaria"
+  ],
+  "2Kgs.7.3": [
+   "siege-of-samaria"
+  ],
+  "2Kgs.7.4": [
+   "siege-of-samaria"
+  ],
+  "2Kgs.7.5": [
+   "siege-of-samaria"
+  ],
+  "2Kgs.7.6": [
+   "siege-of-samaria"
+  ],
+  "2Kgs.7.7": [
+   "siege-of-samaria"
+  ],
+  "2Kgs.7.8": [
+   "siege-of-samaria"
+  ],
+  "2Kgs.7.9": [
+   "siege-of-samaria"
+  ],
+  "2Kgs.7.10": [
+   "siege-of-samaria"
+  ],
+  "2Kgs.7.11": [
+   "siege-of-samaria"
+  ],
+  "2Kgs.7.12": [
+   "siege-of-samaria"
+  ],
+  "2Kgs.7.13": [
+   "siege-of-samaria"
+  ],
+  "2Kgs.7.14": [
+   "siege-of-samaria"
+  ],
+  "2Kgs.7.15": [
+   "siege-of-samaria"
+  ],
+  "2Kgs.7.16": [
+   "siege-of-samaria"
+  ],
+  "2Kgs.7.17": [
+   "siege-of-samaria"
+  ],
+  "2Kgs.7.18": [
+   "siege-of-samaria"
+  ],
+  "2Kgs.7.19": [
+   "siege-of-samaria"
+  ],
+  "2Kgs.7.20": [
+   "siege-of-samaria"
+  ],
+  "2Kgs.18.13": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.18.14": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.18.15": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.18.16": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.18.17": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.18.18": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.18.19": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.18.20": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.18.21": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.18.22": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.18.23": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.18.24": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.18.25": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.18.26": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.18.27": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.18.28": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.18.29": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.18.30": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.18.31": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.18.32": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.18.33": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.18.34": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.18.35": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.18.36": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.18.37": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.19.1": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.19.2": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.19.3": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.19.4": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.19.5": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.19.6": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.19.7": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.19.8": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.19.9": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.19.10": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.19.11": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.19.12": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.19.13": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.19.14": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.19.15": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.19.16": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.19.17": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.19.18": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.19.19": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.19.20": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.19.21": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.19.22": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.19.23": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.19.24": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.19.25": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.19.26": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.19.27": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.19.28": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.19.29": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.19.30": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.19.31": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.19.32": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.19.33": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.19.34": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.19.35": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.19.36": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.19.37": [
+   "hezekiah-sennacherib"
+  ],
+  "2Kgs.25.1": [
+   "jerusalem-falls-586"
+  ],
+  "2Kgs.25.2": [
+   "jerusalem-falls-586"
+  ],
+  "2Kgs.25.3": [
+   "jerusalem-falls-586"
+  ],
+  "2Kgs.25.4": [
+   "jerusalem-falls-586"
+  ],
+  "2Kgs.25.5": [
+   "jerusalem-falls-586"
+  ],
+  "2Kgs.25.6": [
+   "jerusalem-falls-586"
+  ],
+  "2Kgs.25.7": [
+   "jerusalem-falls-586"
+  ],
+  "2Kgs.25.8": [
+   "jerusalem-falls-586"
+  ],
+  "2Kgs.25.9": [
+   "jerusalem-falls-586"
+  ],
+  "2Kgs.25.10": [
+   "jerusalem-falls-586"
+  ],
+  "2Kgs.25.11": [
+   "jerusalem-falls-586"
+  ],
+  "2Kgs.25.12": [
+   "jerusalem-falls-586"
+  ],
+  "1Chr.18.12": [
+   "valley-of-salt"
+  ],
+  "2Chr.20.1": [
+   "jehoshaphat-choir"
+  ],
+  "2Chr.20.2": [
+   "jehoshaphat-choir"
+  ],
+  "2Chr.20.3": [
+   "jehoshaphat-choir"
+  ],
+  "2Chr.20.4": [
+   "jehoshaphat-choir"
+  ],
+  "2Chr.20.5": [
+   "jehoshaphat-choir"
+  ],
+  "2Chr.20.6": [
+   "jehoshaphat-choir"
+  ],
+  "2Chr.20.7": [
+   "jehoshaphat-choir"
+  ],
+  "2Chr.20.8": [
+   "jehoshaphat-choir"
+  ],
+  "2Chr.20.9": [
+   "jehoshaphat-choir"
+  ],
+  "2Chr.20.10": [
+   "jehoshaphat-choir"
+  ],
+  "2Chr.20.11": [
+   "jehoshaphat-choir"
+  ],
+  "2Chr.20.12": [
+   "jehoshaphat-choir"
+  ],
+  "2Chr.20.13": [
+   "jehoshaphat-choir"
+  ],
+  "2Chr.20.14": [
+   "jehoshaphat-choir"
+  ],
+  "2Chr.20.15": [
+   "jehoshaphat-choir"
+  ],
+  "2Chr.20.16": [
+   "jehoshaphat-choir"
+  ],
+  "2Chr.20.17": [
+   "jehoshaphat-choir"
+  ],
+  "2Chr.20.18": [
+   "jehoshaphat-choir"
+  ],
+  "2Chr.20.19": [
+   "jehoshaphat-choir"
+  ],
+  "2Chr.20.20": [
+   "jehoshaphat-choir"
+  ],
+  "2Chr.20.21": [
+   "jehoshaphat-choir"
+  ],
+  "2Chr.20.22": [
+   "jehoshaphat-choir"
+  ],
+  "2Chr.20.23": [
+   "jehoshaphat-choir"
+  ],
+  "2Chr.20.24": [
+   "jehoshaphat-choir"
+  ],
+  "2Chr.20.25": [
+   "jehoshaphat-choir"
+  ],
+  "2Chr.20.26": [
+   "jehoshaphat-choir"
+  ],
+  "2Chr.20.27": [
+   "jehoshaphat-choir"
+  ],
+  "2Chr.20.28": [
+   "jehoshaphat-choir"
+  ],
+  "2Chr.20.29": [
+   "jehoshaphat-choir"
+  ],
+  "2Chr.20.30": [
+   "jehoshaphat-choir"
+  ],
+  "2Chr.32.1": [
+   "hezekiah-sennacherib"
+  ],
+  "2Chr.32.2": [
+   "hezekiah-sennacherib"
+  ],
+  "2Chr.32.3": [
+   "hezekiah-sennacherib"
+  ],
+  "2Chr.32.4": [
+   "hezekiah-sennacherib"
+  ],
+  "2Chr.32.5": [
+   "hezekiah-sennacherib"
+  ],
+  "2Chr.32.6": [
+   "hezekiah-sennacherib"
+  ],
+  "2Chr.32.7": [
+   "hezekiah-sennacherib"
+  ],
+  "2Chr.32.8": [
+   "hezekiah-sennacherib"
+  ],
+  "2Chr.32.9": [
+   "hezekiah-sennacherib"
+  ],
+  "2Chr.32.10": [
+   "hezekiah-sennacherib"
+  ],
+  "2Chr.32.11": [
+   "hezekiah-sennacherib"
+  ],
+  "2Chr.32.12": [
+   "hezekiah-sennacherib"
+  ],
+  "2Chr.32.13": [
+   "hezekiah-sennacherib"
+  ],
+  "2Chr.32.14": [
+   "hezekiah-sennacherib"
+  ],
+  "2Chr.32.15": [
+   "hezekiah-sennacherib"
+  ],
+  "2Chr.32.16": [
+   "hezekiah-sennacherib"
+  ],
+  "2Chr.32.17": [
+   "hezekiah-sennacherib"
+  ],
+  "2Chr.32.18": [
+   "hezekiah-sennacherib"
+  ],
+  "2Chr.32.19": [
+   "hezekiah-sennacherib"
+  ],
+  "2Chr.32.20": [
+   "hezekiah-sennacherib"
+  ],
+  "2Chr.32.21": [
+   "hezekiah-sennacherib"
+  ],
+  "2Chr.32.22": [
+   "hezekiah-sennacherib"
+  ],
+  "2Chr.36.17": [
+   "jerusalem-falls-586"
+  ],
+  "2Chr.36.18": [
+   "jerusalem-falls-586"
+  ],
+  "2Chr.36.19": [
+   "jerusalem-falls-586"
+  ],
+  "2Chr.36.20": [
+   "jerusalem-falls-586"
+  ],
+  "Esth.9.1": [
+   "esther-thirteenth-of-adar"
+  ],
+  "Esth.9.2": [
+   "esther-thirteenth-of-adar"
+  ],
+  "Esth.9.3": [
+   "esther-thirteenth-of-adar"
+  ],
+  "Esth.9.4": [
+   "esther-thirteenth-of-adar"
+  ],
+  "Esth.9.5": [
+   "esther-thirteenth-of-adar"
+  ],
+  "Esth.9.6": [
+   "esther-thirteenth-of-adar"
+  ],
+  "Esth.9.7": [
+   "esther-thirteenth-of-adar"
+  ],
+  "Esth.9.8": [
+   "esther-thirteenth-of-adar"
+  ],
+  "Esth.9.9": [
+   "esther-thirteenth-of-adar"
+  ],
+  "Esth.9.10": [
+   "esther-thirteenth-of-adar"
+  ],
+  "Esth.9.11": [
+   "esther-thirteenth-of-adar"
+  ],
+  "Esth.9.12": [
+   "esther-thirteenth-of-adar"
+  ],
+  "Esth.9.13": [
+   "esther-thirteenth-of-adar"
+  ],
+  "Esth.9.14": [
+   "esther-thirteenth-of-adar"
+  ],
+  "Esth.9.15": [
+   "esther-thirteenth-of-adar"
+  ],
+  "Esth.9.16": [
+   "esther-thirteenth-of-adar"
+  ],
+  "Esth.9.17": [
+   "esther-thirteenth-of-adar"
+  ],
+  "Ps.60.1": [
+   "valley-of-salt"
+  ],
+  "Isa.36.1": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.36.2": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.36.3": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.36.4": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.36.5": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.36.6": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.36.7": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.36.8": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.36.9": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.36.10": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.36.11": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.36.12": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.36.13": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.36.14": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.36.15": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.36.16": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.36.17": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.36.18": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.36.19": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.36.20": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.36.21": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.36.22": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.37.1": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.37.2": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.37.3": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.37.4": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.37.5": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.37.6": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.37.7": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.37.8": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.37.9": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.37.10": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.37.11": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.37.12": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.37.13": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.37.14": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.37.15": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.37.16": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.37.17": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.37.18": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.37.19": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.37.20": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.37.21": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.37.22": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.37.23": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.37.24": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.37.25": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.37.26": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.37.27": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.37.28": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.37.29": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.37.30": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.37.31": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.37.32": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.37.33": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.37.34": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.37.35": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.37.36": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.37.37": [
+   "hezekiah-sennacherib"
+  ],
+  "Isa.37.38": [
+   "hezekiah-sennacherib"
+  ],
+  "Jer.52.4": [
+   "jerusalem-falls-586"
+  ],
+  "Jer.52.5": [
+   "jerusalem-falls-586"
+  ],
+  "Jer.52.6": [
+   "jerusalem-falls-586"
+  ],
+  "Jer.52.7": [
+   "jerusalem-falls-586"
+  ],
+  "Jer.52.8": [
+   "jerusalem-falls-586"
+  ],
+  "Jer.52.9": [
+   "jerusalem-falls-586"
+  ],
+  "Jer.52.10": [
+   "jerusalem-falls-586"
+  ],
+  "Jer.52.11": [
+   "jerusalem-falls-586"
+  ],
+  "Jer.52.12": [
+   "jerusalem-falls-586"
+  ],
+  "Jer.52.13": [
+   "jerusalem-falls-586"
+  ],
+  "Jer.52.14": [
+   "jerusalem-falls-586"
+  ]
+ },
+ "byPerson": {
+  "aaron": [
+   "amalek-at-rephidim"
+  ],
+  "abigail": [
+   "ziklag"
+  ],
+  "abishai": [
+   "valley-of-salt"
+  ],
+  "abraham": [
+   "abram-rescues-lot"
+  ],
+  "achan": [
+   "ai-defeat",
+   "ai-victory"
+  ],
+  "ahab": [
+   "ahab-at-aphek"
+  ],
+  "ahinoam": [
+   "ziklag"
+  ],
+  "barak": [
+   "deborah-and-barak"
+  ],
+  "benhadad": [
+   "ahab-at-aphek",
+   "siege-of-samaria"
+  ],
+  "david": [
+   "david-and-goliath",
+   "ziklag",
+   "valley-of-salt"
+  ],
+  "deborah": [
+   "deborah-and-barak"
+  ],
+  "eliab": [
+   "david-and-goliath"
+  ],
+  "elisha": [
+   "elisha-blinded-arameans",
+   "siege-of-samaria"
+  ],
+  "esther": [
+   "esther-thirteenth-of-adar"
+  ],
+  "gideon": [
+   "gideon-300"
+  ],
+  "goliath": [
+   "david-and-goliath"
+  ],
+  "haman": [
+   "esther-thirteenth-of-adar"
+  ],
+  "hezekiah": [
+   "hezekiah-sennacherib"
+  ],
+  "hur": [
+   "amalek-at-rephidim"
+  ],
+  "isaiah": [
+   "hezekiah-sennacherib"
+  ],
+  "jabin": [
+   "deborah-and-barak"
+  ],
+  "jael": [
+   "deborah-and-barak"
+  ],
+  "jehoshaphat": [
+   "jehoshaphat-choir"
+  ],
+  "jeremiah": [
+   "jerusalem-falls-586"
+  ],
+  "jesse": [
+   "david-and-goliath"
+  ],
+  "joab": [
+   "valley-of-salt"
+  ],
+  "jonathan": [
+   "michmash-jonathan",
+   "gilboa"
+  ],
+  "joshua": [
+   "amalek-at-rephidim",
+   "jericho",
+   "ai-defeat",
+   "ai-victory"
+  ],
+  "lot": [
+   "abram-rescues-lot"
+  ],
+  "melchizedek": [
+   "abram-rescues-lot"
+  ],
+  "mordecai": [
+   "esther-thirteenth-of-adar"
+  ],
+  "moses": [
+   "amalek-at-rephidim"
+  ],
+  "nebuchadnezzar": [
+   "jerusalem-falls-586"
+  ],
+  "rahab": [
+   "jericho"
+  ],
+  "samson": [
+   "samson-at-lehi"
+  ],
+  "samuel": [
+   "michmash-jonathan"
+  ],
+  "saul-king": [
+   "michmash-jonathan",
+   "david-and-goliath",
+   "gilboa"
+  ],
+  "sennacherib": [
+   "hezekiah-sennacherib"
+  ],
+  "sisera": [
+   "deborah-and-barak"
+  ],
+  "zedekiah": [
+   "jerusalem-falls-586"
+  ]
+ },
+ "byPlace": {
+  "babylon": [
+   "jerusalem-falls-586"
+  ],
+  "bethel": [
+   "ai-defeat",
+   "ai-victory"
+  ],
+  "bethlehem": [
+   "david-and-goliath"
+  ],
+  "damascus": [
+   "abram-rescues-lot"
+  ],
+  "dothan": [
+   "elisha-blinded-arameans"
+  ],
+  "elah": [
+   "david-and-goliath"
+  ],
+  "engedi": [
+   "jehoshaphat-choir"
+  ],
+  "gilboa": [
+   "gilboa"
+  ],
+  "jericho": [
+   "jericho",
+   "ai-defeat",
+   "jerusalem-falls-586"
+  ],
+  "jerusalem": [
+   "hezekiah-sennacherib",
+   "jerusalem-falls-586",
+   "jehoshaphat-choir"
+  ],
+  "jordan": [
+   "siege-of-samaria"
+  ],
+  "lachish": [
+   "hezekiah-sennacherib"
+  ],
+  "nineveh": [
+   "hezekiah-sennacherib"
+  ],
+  "samaria": [
+   "ahab-at-aphek",
+   "elisha-blinded-arameans",
+   "siege-of-samaria"
+  ],
+  "sodom": [
+   "abram-rescues-lot"
+  ],
+  "susa": [
+   "esther-thirteenth-of-adar"
+  ],
+  "tabor": [
+   "deborah-and-barak"
+  ]
+ },
+ "counts": {
+  "battles": 20,
+  "steps": 144,
+  "forces": 56,
+  "variantForces": 6,
+  "disputed": 12
+ }
+}

@@ -385,3 +385,45 @@ body.presenting{overflow:hidden}
 .thsitem{padding:10px 0;border-top:1px solid #2e2819}
 .thsl{display:inline-block;font-size:18px;font-weight:700;color:#f3dfaa;text-decoration:underline;text-underline-offset:3px;padding:2px 0}
 .thcard .x{width:44px;height:44px;border-radius:50%;background:#b3261e;border:2px solid #fff3}.thcard .x svg{stroke:#fff}
+.tools.t4 a span{white-space:normal;overflow:visible;text-overflow:clip;text-align:center;line-height:1.2;overflow-wrap:anywhere}
+/* 0.1.38 Battles and Dug up */
+.hlinks{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.hchip{padding:6px 11px;border:1px solid #6b5a33;border-radius:999px;color:#f1e6c8;text-decoration:none;font-size:14px;background:#1a160e}
+.hchip.place{border-color:#5a6b4a}
+.hchip.plain{color:#a89c7e;border-style:dashed}
+.hscene{display:inline-block;margin:6px 0}
+.hcoming{display:inline-block;margin:6px 0;padding:6px 12px;border:1px dashed #6b5a33;border-radius:999px;color:#c9b27a;font-size:14px}
+.thtag.win{background:#3f5a2e;border-color:#6f8f4e;color:#e8f3d8}
+.thtag.loss{background:#5a2e2e;border-color:#8f4e4e;color:#f3d8d8}
+.hsides{display:grid;gap:10px;grid-template-columns:1fr;margin-bottom:14px}
+@media (min-width:700px){.hsides{grid-template-columns:1fr 1fr}}
+.hside{padding:12px 14px;border:1px solid #3a3222;border-radius:12px;background:#12100b}
+.hsideh{margin:0 0 6px;font-size:16px;color:#f3dfaa}
+.hforce{margin:4px 0;font-size:16px;line-height:1.45;color:#f1e6c8}
+.hforce.nostate{color:#a89c7e;font-style:italic}
+.hvar{display:grid;gap:8px;grid-template-columns:1fr 1fr}
+.hvarc{padding:8px 10px;border:1px solid #3a3222;border-radius:10px}
+.hrefl .thrl{font-size:15px}
+.duglog{padding:12px 14px;border:1px solid #5a4d2c;border-radius:12px;background:#12100b;margin:12px 0;display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center}
+.duglog b{color:#f3dfaa}.duglog span{color:#cbbd99;font-size:14px}
+.duglog .thprog{flex-basis:100%;margin:2px 0}
+.duggrid{display:grid;gap:10px;grid-template-columns:1fr 1fr}
+@media (min-width:700px){.duggrid{grid-template-columns:repeat(3,1fr)}}
+@media (min-width:860px){.duggrid{grid-template-columns:repeat(4,1fr)}}
+.dugcard{display:flex;flex-direction:column;border:1px solid #3a3222;border-radius:12px;background:#12100b;color:#f1e6c8;text-decoration:none;overflow:hidden}
+.dugcard.seen{border-color:#6f8f4e}
+.dugt{display:flex;flex-direction:column;gap:3px;padding:8px 10px 10px}
+.dugt b{font-size:15px;color:#f3dfaa;line-height:1.25}
+.dugnum{font-size:12px;color:#c9b27a}
+.dugimg{margin:0;aspect-ratio:4/3;background:#0b0a07;display:grid;place-items:center;overflow:hidden}
+.dugimg img{width:100%;height:100%;object-fit:cover;display:block}
+.dugimg.big{aspect-ratio:auto;border-radius:12px;border:1px solid #3a3222;margin:10px 0;padding:0}
+.dugimg.big img{height:auto;max-height:70vh;object-fit:contain}
+.dugcap{font-size:12px;color:#a89c7e;padding:6px 10px;text-align:center}
+.dugcap.note{padding-top:0;font-style:italic}
+.dugemb{aspect-ratio:4/3;display:grid;place-items:center;background:radial-gradient(circle at 50% 40%,#2a2212,#0b0a07)}
+.dugimg.big + .dugemb{}
+.dugembm{width:74px;height:74px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f3dc95,#c9a24a 55%,#8a6a24);box-shadow:0 0 0 3px #0b0a07,0 0 0 5px #c9a24a,0 4px 14px #000a;position:relative}
+.dugembm:after{content:"";position:absolute;inset:22px;border-radius:50%;border:2px solid #6b4f17aa}
+.dugdl{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;margin:12px 0}
+.dugdl dt{color:#c9b27a;font-size:14px}.dugdl dd{margin:0;color:#f1e6c8;font-size:16px;line-height:1.4}

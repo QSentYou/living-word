@@ -1,0 +1,1118 @@
+{
+ "id": "dug-up",
+ "title": "Dug up: archaeology and the Bible",
+ "version": 1,
+ "refFormat": "Book.chapter.verse (book ids from site/data/books.json; ranges Book.chapter.start-end within one chapter)",
+ "ordering": "canonical",
+ "orderingNote": "Finds are ordered by their first verse ref in canonical Bible order.",
+ "note": "All text is original to Living Word. Images are included only when the Wikimedia Commons file page states a public-domain or CC0 license.",
+ "finds": [
+  {
+   "id": "gezer-calendar",
+   "name": "Gezer Calendar",
+   "description": "A small limestone tablet from Gezer inscribed with a list of agricultural seasons and tasks, such as harvest, planting and pruning. Its purpose is uncertain; suggestions include a school exercise or the words of a folk song.",
+   "period": "Commonly dated to the 10th century BC, but uncertain",
+   "discovered": "1908, Gezer",
+   "currentLocation": "Museum of the Ancient Orient, Istanbul Archaeology Museums",
+   "refs": [
+    "Exod.23.16",
+    "Exod.34.22"
+   ],
+   "people": [],
+   "places": [],
+   "shows": "One of the earliest known Hebrew or Canaanite inscriptions, listing the farming year.",
+   "disputed": true,
+   "image": {
+    "filePage": "https://commons.wikimedia.org/wiki/File:Gezer_calendar_in_Istanbul.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Gezer_calendar_in_Istanbul.jpg",
+    "license": "CC0",
+    "author": "oncenawhile",
+    "checkedOn": "2026-12-15",
+    "source": "Wikimedia Commons"
+   },
+   "disputeNote": "Its date is uncertain because the excavation was not stratified, and scholars differ on whether its language is Hebrew or Phoenician."
+  },
+  {
+   "id": "ketef-hinnom-scrolls",
+   "name": "Ketef Hinnom Silver Scrolls",
+   "description": "Two tiny silver scrolls found rolled up in a burial cave at Ketef Hinnom, southwest of Jerusalem's Old City. When unrolled, they were found to carry a version of the priestly blessing.",
+   "period": "Late 7th or early 6th century BC",
+   "discovered": "1979, Ketef Hinnom, Jerusalem",
+   "currentLocation": "Israel Museum, Jerusalem",
+   "refs": [
+    "Num.6.24-26"
+   ],
+   "people": [],
+   "places": [
+    "jerusalem"
+   ],
+   "shows": "The oldest known surviving text from the Hebrew Bible.",
+   "disputed": true,
+   "image": {
+    "filePage": "https://commons.wikimedia.org/wiki/File:Ketef_Hinnom_KH2_Scroll.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Ketef_Hinnom_KH2_Scroll.jpg",
+    "license": "Public domain",
+    "author": "not stated (Commons credits the scrolls themselves)",
+    "checkedOn": "2026-12-15",
+    "source": "Wikimedia Commons",
+    "authorRaw": "Ketef Hinnom Silver Scrolls"
+   },
+   "disputeNote": "The date has been debated, with some scholars proposing a later, Hellenistic date."
+  },
+  {
+   "id": "merneptah-stele",
+   "name": "Merneptah Stele",
+   "description": "A large granite stele of the Egyptian pharaoh Merneptah, mostly describing a victory over Libyans. Its closing lines list victories in Canaan and include the earliest known mention of Israel outside the Bible.",
+   "period": "Late 13th century BC, 5th year of Merneptah",
+   "discovered": "1896, Thebes (Luxor), Egypt",
+   "currentLocation": "Egyptian Museum, Cairo",
+   "refs": [
+    "Judg.5.7",
+    "Deut.33.28"
+   ],
+   "people": [],
+   "places": [],
+   "shows": "The earliest known mention of a people called Israel, from Egypt around 1200 BC.",
+   "disputed": true,
+   "image": {
+    "filePage": "https://commons.wikimedia.org/wiki/File:Israel_segment.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Israel_segment.jpg",
+    "license": "Public domain",
+    "author": "king Merenptah's scribe",
+    "checkedOn": "2026-12-15",
+    "source": "Wikimedia Commons"
+   },
+   "disputeNote": "Most scholars read the hieroglyphs as 'Israel', but the reading and whether it refers to a people, a region or a group have been discussed."
+  },
+  {
+   "id": "tel-dan-stele",
+   "name": "Tel Dan Stele",
+   "description": "Three fragments of a basalt victory monument inscribed in Old Aramaic, probably set up by an Aramean king in the late 9th century BC. The text boasts of victories over the king of Israel and a king of the 'House of David'.",
+   "period": "Late 9th century BC (generally dated)",
+   "discovered": "1993 (fragment A) and 1994 (fragments B1, B2), Tel Dan, northern Israel",
+   "currentLocation": "Israel Museum, Jerusalem",
+   "refs": [
+    "2Sam.7.16",
+    "2Kgs.8.28-29",
+    "2Kgs.9.24-27"
+   ],
+   "people": [
+    "david",
+    "ahab"
+   ],
+   "places": [],
+   "shows": "The earliest known reference outside the Bible to the 'House of David', the dynasty of Judah.",
+   "disputed": true,
+   "image": {
+    "filePage": "https://commons.wikimedia.org/wiki/File:Aramaic_Inscription_on_Basalt_Monument,_Dan,_9th_Century_BC_(43167226572).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Aramaic_Inscription_on_Basalt_Monument%2C_Dan%2C_9th_Century_BC_%2843167226572%29.jpg",
+    "license": "CC0",
+    "author": "Gary Todd from Xinzheng, China",
+    "checkedOn": "2026-12-15",
+    "source": "Wikimedia Commons"
+   },
+   "disputeNote": "Some scholars read 'bytdwd' as something other than 'House of David', and the date and the identity of the king who set up the stele are debated.",
+   "unmatched": {
+    "places": [
+     "Dan (Tel Dan)"
+    ]
+   }
+  },
+  {
+   "id": "mesha-stele",
+   "name": "Mesha Stele (Moabite Stone)",
+   "description": "A basalt stele inscribed in Moabite by King Mesha of Moab, describing Moab's subjection to Israel, its revolt, and Mesha's building works. It was broken into pieces after its discovery and later reassembled from the fragments and an earlier impression.",
+   "period": "About 840 BC",
+   "discovered": "1868, Dhiban (ancient Dibon), Jordan",
+   "currentLocation": "Louvre, Paris",
+   "refs": [
+    "2Kgs.3.4-7",
+    "2Kgs.1.1"
+   ],
+   "people": [
+    "omri",
+    "ahab"
+   ],
+   "places": [],
+   "shows": "Moab's own account of its conflict with Israel, naming Omri and Israel.",
+   "disputed": true,
+   "image": {
+    "filePage": "https://commons.wikimedia.org/wiki/File:Mesha_stele.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/Mesha_stele.jpg",
+    "license": "Public domain",
+    "author": "not stated",
+    "checkedOn": "2026-12-15",
+    "source": "Wikimedia Commons"
+   },
+   "disputeNote": "A 2022 study proposed that line 31 refers to the 'House of David', but this reading is not widely accepted.",
+   "unmatched": {
+    "people": [
+     "Mesha"
+    ]
+   }
+  },
+  {
+   "id": "black-obelisk",
+   "name": "Black Obelisk of Shalmaneser III",
+   "description": "A black limestone obelisk with relief panels and cuneiform inscriptions recording the campaigns and tribute received by the Assyrian king Shalmaneser III. One panel shows a king bowing before Shalmaneser, with a caption naming 'Jehu son of Omri'.",
+   "period": "About 825 BC",
+   "discovered": "1846, Nimrud (ancient Kalhu), Iraq",
+   "currentLocation": "British Museum, London",
+   "refs": [
+    "2Kgs.9.1-3",
+    "2Kgs.10.30"
+   ],
+   "people": [
+    "jehu",
+    "omri"
+   ],
+   "places": [],
+   "shows": "The earliest known depiction of an Israelite king, captioned as Jehu of the house of Omri.",
+   "disputed": true,
+   "image": {
+    "filePage": "https://commons.wikimedia.org/wiki/File:Black_Obelisk,_four_faces.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/31/Black_Obelisk%2C_four_faces.jpg",
+    "license": "Public domain",
+    "author": "Friedrich Delitzsch; Joseph McCormack; William Herbert Carruth; Lydia Gillingham Robinson",
+    "checkedOn": "2026-12-15",
+    "source": "Wikimedia Commons"
+   },
+   "disputeNote": "The traditional identification with Jehu has been questioned by some scholars, who proposed Jehoram of Israel."
+  },
+  {
+   "id": "hezekiah-bulla",
+   "name": "Hezekiah Bulla",
+   "description": "A small clay seal impression found in an excavation beside the Temple Mount in Jerusalem. It reads 'Belonging to Hezekiah [son of] Ahaz king of Judah' and shows a winged sun flanked by two ankh symbols.",
+   "period": "Late 8th century BC",
+   "discovered": "2009-2010 (published 2015), Ophel, Jerusalem",
+   "currentLocation": null,
+   "refs": [
+    "2Kgs.18.1",
+    "2Kgs.16.20"
+   ],
+   "people": [
+    "hezekiah",
+    "ahaz"
+   ],
+   "places": [
+    "jerusalem"
+   ],
+   "shows": "The first seal impression of a king of Israel or Judah found in a scientific excavation.",
+   "disputed": false,
+   "image": null
+  },
+  {
+   "id": "taylor-prism",
+   "name": "Taylor Prism (Sennacherib's Annals)",
+   "description": "A six-sided clay prism inscribed with the annals of the Assyrian king Sennacherib. It describes his campaign in the west, including the siege of Judah, tribute from Hezekiah, and shutting Hezekiah up in Jerusalem 'like a bird in a cage'.",
+   "period": "About 691 BC",
+   "discovered": "About 1830, Nineveh, Iraq (attributed to Colonel Robert Taylor)",
+   "currentLocation": "British Museum, London",
+   "refs": [
+    "2Kgs.18.13-16",
+    "2Kgs.19.35-36",
+    "Isa.36.1-2",
+    "2Chr.32.1"
+   ],
+   "people": [
+    "sennacherib",
+    "hezekiah"
+   ],
+   "places": [
+    "jerusalem",
+    "lachish",
+    "nineveh"
+   ],
+   "shows": "The Assyrian account of Sennacherib's campaign against Judah and Hezekiah in 701 BC.",
+   "disputed": false,
+   "image": {
+    "filePage": "https://commons.wikimedia.org/wiki/File:Taylor_Prism-1.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/de/Taylor_Prism-1.jpg",
+    "license": "Public domain",
+    "author": "David Castor",
+    "checkedOn": "2026-12-15",
+    "source": "Wikimedia Commons",
+    "authorRaw": "This image was produced by me, David Castor (user:dcastor). The pictures I submit to the Wikipedia Project are released to the public domain. This gives you the right to use them in any way you like, without any kind of notification. This said, I would still appreciate to be mentioned as the originator whenever you think it complies well with your use of the picture. A message to me about how it has been used would also be welcome. You are obviously not required to respond to these wishes of mine, just in a friendly manner encouraged to. (All my photos are placed in Category:Images by David Castor or a subcategory thereof.)"
+   }
+  },
+  {
+   "id": "lachish-reliefs",
+   "name": "Lachish Reliefs",
+   "description": "Carved stone panels from a room in Sennacherib's palace at Nineveh, showing the Assyrian siege and capture of Lachish. The scenes include siege ramps, battering rams, defenders and lines of captives, and a caption names Sennacherib.",
+   "period": "Carved about 700-681 BC, depicting the siege of 701 BC",
+   "discovered": "1845-1847, Nineveh, Iraq",
+   "currentLocation": "British Museum, London",
+   "refs": [
+    "2Kgs.18.13-17",
+    "2Chr.32.9",
+    "Isa.36.1-2"
+   ],
+   "people": [
+    "sennacherib",
+    "hezekiah"
+   ],
+   "places": [
+    "lachish",
+    "nineveh"
+   ],
+   "shows": "The Assyrian picture of the siege of Lachish in Hezekiah's time.",
+   "disputed": false,
+   "image": {
+    "filePage": "https://commons.wikimedia.org/wiki/File:Lachishsiege1.PNG",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/df/Lachishsiege1.PNG",
+    "license": "Public domain",
+    "author": "Unknown author",
+    "checkedOn": "2026-12-15",
+    "source": "Wikimedia Commons",
+    "authorRaw": "Unknown authorUnknown author"
+   }
+  },
+  {
+   "id": "hezekiahs-tunnel-siloam-inscription",
+   "name": "Hezekiah's Tunnel and the Siloam Inscription",
+   "description": "A rock-cut water tunnel of about 533 metres under the City of David that carried water from the Gihon Spring to the Pool of Siloam. Near its southern end, a Hebrew inscription describes two teams of workers cutting toward each other until they met.",
+   "period": "Late 8th century BC by the usual dating; an earlier date has also been proposed",
+   "discovered": "Tunnel explored by Robinson in 1838; inscription found in 1880, Jerusalem",
+   "currentLocation": "Tunnel in situ, Jerusalem; inscription in the Istanbul Archaeology Museums (Museum of the Ancient Orient)",
+   "refs": [
+    "2Kgs.20.20",
+    "2Chr.32.30",
+    "Isa.8.6"
+   ],
+   "people": [
+    "hezekiah"
+   ],
+   "places": [
+    "jerusalem"
+   ],
+   "shows": "An ancient water tunnel under Jerusalem with a Hebrew inscription recording how it was dug.",
+   "disputed": true,
+   "image": {
+    "filePage": "https://commons.wikimedia.org/wiki/File:Siloam_inscription.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Siloam_inscription.jpg",
+    "license": "CC0",
+    "author": "oncenawhile",
+    "checkedOn": "2026-12-15",
+    "source": "Wikimedia Commons"
+   },
+   "disputeNote": "Most scholars link the tunnel to Hezekiah's waterworks, but 2011 excavations argued for an earlier origin in the late 9th or early 8th century BC."
+  },
+  {
+   "id": "babylonian-chronicle-597",
+   "name": "Babylonian Chronicle (Jerusalem, 597 BC)",
+   "description": "A clay tablet, one of the Babylonian Chronicles, recording the first eleven years of Nebuchadnezzar II. It reports that in his seventh year he captured the city of Judah, took its king, appointed a king of his choosing, and carried heavy tribute to Babylon.",
+   "period": "Early 6th century BC (recording 605-594 BC)",
+   "discovered": "Acquired by the British Museum in 1896 from a dealer; findspot unknown",
+   "currentLocation": "British Museum, London",
+   "refs": [
+    "2Kgs.24.10-17",
+    "2Chr.36.9-10"
+   ],
+   "people": [
+    "nebuchadnezzar",
+    "jehoiachin"
+   ],
+   "places": [
+    "jerusalem",
+    "babylon"
+   ],
+   "shows": "A Babylonian record of the capture of Jerusalem in 597 BC, dated to the second day of the month Adar.",
+   "disputed": false,
+   "image": null
+  },
+  {
+   "id": "cyrus-cylinder",
+   "name": "Cyrus Cylinder",
+   "description": "A clay cylinder written in Akkadian cuneiform in the name of Cyrus the Great after the Persian conquest of Babylon in 539 BC. It presents Cyrus as chosen by the god Marduk and describes the return of divine statues and peoples to their sanctuaries.",
+   "period": "Shortly after 539 BC",
+   "discovered": "1879, Babylon, Iraq",
+   "currentLocation": "British Museum, London",
+   "refs": [
+    "Ezra.1.1-3",
+    "2Chr.36.22-23",
+    "Isa.44.28",
+    "Isa.45.1"
+   ],
+   "people": [
+    "cyrus"
+   ],
+   "places": [
+    "babylon"
+   ],
+   "shows": "Cyrus's own royal inscription about his rule over Babylon and his policy of restoring temples and peoples.",
+   "disputed": true,
+   "image": {
+    "filePage": "https://commons.wikimedia.org/wiki/File:Cyrus_Cylinder,_Babylon,_Iraq,_mid_500s_BC,_cuneiform_on_clay_-_British_Museum_-_DSC01316.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/76/Cyrus_Cylinder%2C_Babylon%2C_Iraq%2C_mid_500s_BC%2C_cuneiform_on_clay_-_British_Museum_-_DSC01316.jpg",
+    "license": "CC0",
+    "author": "Daderot",
+    "checkedOn": "2026-12-15",
+    "source": "Wikimedia Commons"
+   },
+   "disputeNote": "The cylinder does not mention the Jews or Jerusalem; its relevance to the biblical decree allowing the return is a matter of interpretation."
+  },
+  {
+   "id": "isaiah-bulla",
+   "name": "Isaiah Bulla",
+   "description": "A clay seal impression found in the debris of excavations in the Ophel area of Jerusalem, close to where the Hezekiah bulla was found. It reads 'Belonging to Isaiah' followed by the letters 'nby'.",
+   "period": "Late 8th or early 7th century BC",
+   "discovered": "2009 (identified during wet-sieving; published 2018), Ophel, Jerusalem",
+   "currentLocation": null,
+   "refs": [
+    "Isa.1.1",
+    "2Kgs.19.2"
+   ],
+   "people": [
+    "isaiah",
+    "hezekiah"
+   ],
+   "places": [
+    "jerusalem"
+   ],
+   "shows": "A seal impression bearing the name Isaiah from the time of Hezekiah.",
+   "disputed": true,
+   "image": null,
+   "disputeNote": "The excavator read 'nby' as 'prophet', but the end of the bulla is damaged and other scholars read it differently; the identification with the prophet Isaiah is contested."
+  },
+  {
+   "id": "sargon-ii-inscriptions",
+   "name": "Sargon II Inscriptions",
+   "description": "Inscriptions and reliefs of the Assyrian king Sargon II, including texts from his palace at Dur-Sharrukin (Khorsabad). Sargon claims the conquest of Samaria and says he deported 27,280 Israelites.",
+   "period": "Late 8th century BC",
+   "discovered": "1843 onwards, Khorsabad (Dur-Sharrukin), Iraq",
+   "currentLocation": null,
+   "refs": [
+    "Isa.20.1",
+    "2Kgs.17.6",
+    "2Kgs.18.9-11"
+   ],
+   "people": [],
+   "places": [
+    "samaria",
+    "ashdod"
+   ],
+   "shows": "Assyrian records of the conquest of Samaria and the deportation of Israelites; Sargon is named in Isaiah 20:1.",
+   "disputed": true,
+   "image": {
+    "filePage": "https://commons.wikimedia.org/wiki/File:9-sided_prism_commemorating_King_Sargon_II%27s_founding_of_Dur-Sharrukin_-_Oriental_Institute_Museum,_University_of_Chicago_-_DSC07164.JPG",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/9-sided_prism_commemorating_King_Sargon_II%27s_founding_of_Dur-Sharrukin_-_Oriental_Institute_Museum%2C_University_of_Chicago_-_DSC07164.JPG",
+    "license": "CC0",
+    "author": "Daderot",
+    "checkedOn": "2026-12-15",
+    "source": "Wikimedia Commons"
+   },
+   "disputeNote": "Sargon claims the conquest of Samaria, but the Babylonian Chronicles and 2 Kings point to Shalmaneser V; some suggest Samaria was taken again later."
+  },
+  {
+   "id": "lachish-letters",
+   "name": "Lachish Letters",
+   "description": "Pottery fragments (ostraca) written in ink in ancient Hebrew, found at the gate of Lachish. Most are letters to Ya'osh, apparently the commander at Lachish, from Hoshaiah, an officer nearby.",
+   "period": "Early 6th century BC, shortly before 586 BC",
+   "discovered": "1935, Tel Lachish (Tell ed-Duweir)",
+   "currentLocation": "Mostly British Museum, London; some in the Rockefeller Museum, Jerusalem",
+   "refs": [
+    "Jer.34.7",
+    "2Kgs.25.22-25"
+   ],
+   "people": [],
+   "places": [
+    "lachish"
+   ],
+   "shows": "Hebrew military correspondence from Judah's last years before the Babylonian conquest.",
+   "disputed": false,
+   "image": {
+    "filePage": "https://commons.wikimedia.org/wiki/File:Lachish_letter_No._3_LOC_matpc.00257.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Lachish_letter_No._3_LOC_matpc.00257.jpg",
+    "license": "Public domain",
+    "author": "Matson Collection",
+    "checkedOn": "2026-12-15",
+    "source": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "ishtar-gate",
+   "name": "Ishtar Gate",
+   "description": "The eighth gate of the inner city of Babylon, built of blue glazed bricks decorated with rows of bulls and dragons in relief. It stood at the start of a processional way.",
+   "period": "About 575 BC",
+   "discovered": "Excavated 1902-1914 (Koldewey from 1904), Babylon, Iraq",
+   "currentLocation": "Pergamon Museum, Berlin (reconstructed); pieces in other museums",
+   "refs": [
+    "Dan.4.30",
+    "Dan.1.1-2"
+   ],
+   "people": [
+    "nebuchadnezzar"
+   ],
+   "places": [
+    "babylon"
+   ],
+   "shows": "A monumental gate of Nebuchadnezzar II's Babylon.",
+   "disputed": false,
+   "image": {
+    "filePage": "https://commons.wikimedia.org/wiki/File:Ishtar_Gate_of_Nebuchadnezzar_II_of_Babylon,_reconstructed_with_original_bricks_at_the_Pergamon_Museum_in_Berlin,_575_BC_(28088193113).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Ishtar_Gate_of_Nebuchadnezzar_II_of_Babylon%2C_reconstructed_with_original_bricks_at_the_Pergamon_Museum_in_Berlin%2C_575_BC_%2828088193113%29.jpg",
+    "license": "CC0",
+    "author": "Gary Todd from Xinzheng, China",
+    "checkedOn": "2026-12-15",
+    "source": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "nabonidus-cylinders",
+   "name": "Nabonidus Cylinders (Belshazzar)",
+   "description": "Clay cylinders with building inscriptions of Nabonidus, the last king of Babylon. The four cylinders from Ur include a prayer for Nabonidus's eldest son Belshazzar.",
+   "period": "Mid-6th century BC",
+   "discovered": "1854, Ur, Iraq (the Ur cylinders)",
+   "currentLocation": "British Museum, London",
+   "refs": [
+    "Dan.5.1-2",
+    "Dan.5.30-31"
+   ],
+   "people": [
+    "belshazzar",
+    "daniel"
+   ],
+   "places": [
+    "babylon",
+    "ur"
+   ],
+   "shows": "Contemporary evidence that Belshazzar was the son of Nabonidus and held authority in Babylon.",
+   "disputed": true,
+   "image": {
+    "filePage": "https://commons.wikimedia.org/wiki/File:Clay_Cylinder_with_Cuneiform_Script_of_King_Nabonidus.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/50/Clay_Cylinder_with_Cuneiform_Script_of_King_Nabonidus.jpg",
+    "license": "CC0",
+    "author": "Gary Todd",
+    "checkedOn": "2026-12-15",
+    "source": "Wikimedia Commons"
+   },
+   "disputeNote": "Daniel 5 calls Belshazzar king and son of Nebuchadnezzar; scholars differ on how to read 'son' and 'king' there.",
+   "unmatched": {
+    "people": [
+     "Nabonidus"
+    ]
+   }
+  },
+  {
+   "id": "caiaphas-ossuary",
+   "name": "Caiaphas Ossuary",
+   "description": "An ornately carved limestone bone box from a family tomb in Jerusalem, inscribed 'Joseph son of Caiaphas'. It held the bones of a man about 60 years old.",
+   "period": "1st century AD, before AD 70",
+   "discovered": "1990, Peace Forest, southern Jerusalem",
+   "currentLocation": "Israel Museum, Jerusalem",
+   "refs": [
+    "Matt.26.3",
+    "Matt.26.57",
+    "John.18.13-14"
+   ],
+   "people": [
+    "caiaphas",
+    "annas",
+    "jesus"
+   ],
+   "places": [
+    "jerusalem"
+   ],
+   "shows": "A burial box bearing the name of Caiaphas, the high priest named in the Gospels.",
+   "disputed": true,
+   "image": {
+    "filePage": "https://commons.wikimedia.org/wiki/File:Kayafa%27s_Ossuary_3.JPG",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Kayafa%27s_Ossuary_3.JPG",
+    "license": "CC0",
+    "author": "BRBurton",
+    "checkedOn": "2026-12-15",
+    "source": "Wikimedia Commons"
+   },
+   "disputeNote": "Most scholars accept that it belonged to the high priest Caiaphas, but the reading of the inscription and the identification have been questioned by some."
+  },
+  {
+   "id": "pilate-stone",
+   "name": "Pilate Stone",
+   "description": "A damaged limestone block with a Latin dedicatory inscription naming '[Pon]tius Pilatus' and, by the usual reading, his title 'prefect of Judaea'. It was reused as a step in a later building beside the Roman theatre at Caesarea.",
+   "period": "1st century AD, during Pilate's governorship (AD 26-36)",
+   "discovered": "1961, Caesarea Maritima",
+   "currentLocation": "Israel Museum, Jerusalem",
+   "refs": [
+    "Luke.3.1",
+    "Matt.27.2",
+    "Acts.4.27"
+   ],
+   "people": [
+    "pilate"
+   ],
+   "places": [
+    "caesarea"
+   ],
+   "shows": "The only known contemporary inscription naming Pontius Pilate, and evidence of his title.",
+   "disputed": false,
+   "image": {
+    "filePage": "https://commons.wikimedia.org/wiki/File:Pontius_Pilate_Inscription.JPG",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/Pontius_Pilate_Inscription.JPG",
+    "license": "CC0",
+    "author": "BRBurton",
+    "checkedOn": "2026-12-15",
+    "source": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pool-of-bethesda",
+   "name": "Pool of Bethesda",
+   "description": "The remains of a large double pool near the Church of St Anne in Jerusalem's Old City, divided by a central dam. In Roman times the site was used by a healing cult.",
+   "period": "Second Temple and Roman periods",
+   "discovered": "Identified and excavated in the late 19th century, Jerusalem",
+   "currentLocation": "In situ, near the Church of St Anne, Jerusalem",
+   "refs": [
+    "John.5.2"
+   ],
+   "people": [
+    "jesus"
+   ],
+   "places": [
+    "jerusalem"
+   ],
+   "shows": "A double pool in Jerusalem at the site traditionally identified as Bethesda.",
+   "disputed": false,
+   "image": {
+    "filePage": "https://commons.wikimedia.org/wiki/File:Jerusalem_Bethesda_BW_1.JPG",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/Jerusalem_Bethesda_BW_1.JPG",
+    "license": "Public domain",
+    "author": "Berthold Werner",
+    "checkedOn": "2026-12-15",
+    "source": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pool-of-siloam",
+   "name": "Pool of Siloam",
+   "description": "A large stepped pool from the Second Temple period at the southern end of the City of David, fed by the waters of the Gihon Spring. Its stone steps were found during work on a sewer.",
+   "period": "Second Temple period (1st century BC to 1st century AD)",
+   "discovered": "2004, announced 2005, City of David, Jerusalem",
+   "currentLocation": "In situ, City of David, Jerusalem",
+   "refs": [
+    "John.9.7",
+    "Luke.13.4",
+    "Neh.3.15",
+    "Isa.8.6"
+   ],
+   "people": [
+    "jesus"
+   ],
+   "places": [
+    "jerusalem"
+   ],
+   "shows": "A stepped pool in Jerusalem from the time of Jesus, at the site named Siloam in the Gospels.",
+   "disputed": false,
+   "image": null
+  },
+  {
+   "id": "sergius-paulus-inscriptions",
+   "name": "Sergius Paulus Inscriptions",
+   "description": "Inscriptions naming a Sergius Paulus or a proconsul Paulus. A boundary stone of Claudius found at Rome lists L. Sergius Paulus among the curators of the Tiber in AD 47, and an inscription from Soli in Cyprus mentions a proconsul Paulus.",
+   "period": "1st century AD",
+   "discovered": "1887, Rome and Soli, Cyprus",
+   "currentLocation": null,
+   "refs": [
+    "Acts.13.7-12"
+   ],
+   "people": [
+    "paul",
+    "barnabas"
+   ],
+   "places": [],
+   "shows": "Inscriptions naming a Sergius Paulus, possibly the proconsul of Cyprus in Acts.",
+   "disputed": true,
+   "image": null,
+   "disputeNote": "Whether the Soli inscription refers to the proconsul in Acts is debated, and it may be considerably later.",
+   "unmatched": {
+    "people": [
+     "Sergius Paulus"
+    ]
+   }
+  },
+  {
+   "id": "gallio-inscription",
+   "name": "Gallio Inscription (Delphi)",
+   "description": "Nine fragments of a letter from the emperor Claudius found at Delphi, addressed to the city. It refers to 'Lucius Junius Gallio, my friend and proconsul'.",
+   "period": "About AD 52",
+   "discovered": "Early 20th century, Delphi, Greece",
+   "currentLocation": null,
+   "refs": [
+    "Acts.18.12-17"
+   ],
+   "people": [
+    "gallio",
+    "paul"
+   ],
+   "places": [
+    "corinth"
+   ],
+   "shows": "Evidence that Gallio was proconsul of Achaia around AD 51-52, a fixed point for dating Paul's time in Corinth.",
+   "disputed": false,
+   "image": null
+  },
+  {
+   "id": "erastus-inscription",
+   "name": "Erastus Inscription",
+   "description": "A Latin pavement inscription found near the theatre of Corinth. It records that Erastus paved the area at his own expense in return for his aedileship.",
+   "period": "Roman period; mid-1st century AD by one dating, disputed",
+   "discovered": "1928-1929 and 1947, Corinth, Greece",
+   "currentLocation": null,
+   "refs": [
+    "Rom.16.23",
+    "Acts.19.22",
+    "2Tim.4.20"
+   ],
+   "people": [
+    "paul"
+   ],
+   "places": [
+    "corinth"
+   ],
+   "shows": "A Corinthian official named Erastus, possibly the Erastus whom Paul calls the city treasurer.",
+   "disputed": true,
+   "image": null,
+   "disputeNote": "Scholars disagree on whether this Erastus is the one named in Romans 16:23, and on the date of the inscription.",
+   "unmatched": {
+    "people": [
+     "Erastus"
+    ]
+   }
+  }
+ ],
+ "byRef": {
+  "Exod.23.16": [
+   "gezer-calendar"
+  ],
+  "Exod.34.22": [
+   "gezer-calendar"
+  ],
+  "Num.6.24": [
+   "ketef-hinnom-scrolls"
+  ],
+  "Num.6.25": [
+   "ketef-hinnom-scrolls"
+  ],
+  "Num.6.26": [
+   "ketef-hinnom-scrolls"
+  ],
+  "Deut.33.28": [
+   "merneptah-stele"
+  ],
+  "Judg.5.7": [
+   "merneptah-stele"
+  ],
+  "2Sam.7.16": [
+   "tel-dan-stele"
+  ],
+  "2Kgs.1.1": [
+   "mesha-stele"
+  ],
+  "2Kgs.3.4": [
+   "mesha-stele"
+  ],
+  "2Kgs.3.5": [
+   "mesha-stele"
+  ],
+  "2Kgs.3.6": [
+   "mesha-stele"
+  ],
+  "2Kgs.3.7": [
+   "mesha-stele"
+  ],
+  "2Kgs.8.28": [
+   "tel-dan-stele"
+  ],
+  "2Kgs.8.29": [
+   "tel-dan-stele"
+  ],
+  "2Kgs.9.1": [
+   "black-obelisk"
+  ],
+  "2Kgs.9.2": [
+   "black-obelisk"
+  ],
+  "2Kgs.9.3": [
+   "black-obelisk"
+  ],
+  "2Kgs.9.24": [
+   "tel-dan-stele"
+  ],
+  "2Kgs.9.25": [
+   "tel-dan-stele"
+  ],
+  "2Kgs.9.26": [
+   "tel-dan-stele"
+  ],
+  "2Kgs.9.27": [
+   "tel-dan-stele"
+  ],
+  "2Kgs.10.30": [
+   "black-obelisk"
+  ],
+  "2Kgs.16.20": [
+   "hezekiah-bulla"
+  ],
+  "2Kgs.17.6": [
+   "sargon-ii-inscriptions"
+  ],
+  "2Kgs.18.1": [
+   "hezekiah-bulla"
+  ],
+  "2Kgs.18.9": [
+   "sargon-ii-inscriptions"
+  ],
+  "2Kgs.18.10": [
+   "sargon-ii-inscriptions"
+  ],
+  "2Kgs.18.11": [
+   "sargon-ii-inscriptions"
+  ],
+  "2Kgs.18.13": [
+   "taylor-prism",
+   "lachish-reliefs"
+  ],
+  "2Kgs.18.14": [
+   "taylor-prism",
+   "lachish-reliefs"
+  ],
+  "2Kgs.18.15": [
+   "taylor-prism",
+   "lachish-reliefs"
+  ],
+  "2Kgs.18.16": [
+   "taylor-prism",
+   "lachish-reliefs"
+  ],
+  "2Kgs.18.17": [
+   "lachish-reliefs"
+  ],
+  "2Kgs.19.2": [
+   "isaiah-bulla"
+  ],
+  "2Kgs.19.35": [
+   "taylor-prism"
+  ],
+  "2Kgs.19.36": [
+   "taylor-prism"
+  ],
+  "2Kgs.20.20": [
+   "hezekiahs-tunnel-siloam-inscription"
+  ],
+  "2Kgs.24.10": [
+   "babylonian-chronicle-597"
+  ],
+  "2Kgs.24.11": [
+   "babylonian-chronicle-597"
+  ],
+  "2Kgs.24.12": [
+   "babylonian-chronicle-597"
+  ],
+  "2Kgs.24.13": [
+   "babylonian-chronicle-597"
+  ],
+  "2Kgs.24.14": [
+   "babylonian-chronicle-597"
+  ],
+  "2Kgs.24.15": [
+   "babylonian-chronicle-597"
+  ],
+  "2Kgs.24.16": [
+   "babylonian-chronicle-597"
+  ],
+  "2Kgs.24.17": [
+   "babylonian-chronicle-597"
+  ],
+  "2Kgs.25.22": [
+   "lachish-letters"
+  ],
+  "2Kgs.25.23": [
+   "lachish-letters"
+  ],
+  "2Kgs.25.24": [
+   "lachish-letters"
+  ],
+  "2Kgs.25.25": [
+   "lachish-letters"
+  ],
+  "2Chr.32.1": [
+   "taylor-prism"
+  ],
+  "2Chr.32.9": [
+   "lachish-reliefs"
+  ],
+  "2Chr.32.30": [
+   "hezekiahs-tunnel-siloam-inscription"
+  ],
+  "2Chr.36.9": [
+   "babylonian-chronicle-597"
+  ],
+  "2Chr.36.10": [
+   "babylonian-chronicle-597"
+  ],
+  "2Chr.36.22": [
+   "cyrus-cylinder"
+  ],
+  "2Chr.36.23": [
+   "cyrus-cylinder"
+  ],
+  "Ezra.1.1": [
+   "cyrus-cylinder"
+  ],
+  "Ezra.1.2": [
+   "cyrus-cylinder"
+  ],
+  "Ezra.1.3": [
+   "cyrus-cylinder"
+  ],
+  "Neh.3.15": [
+   "pool-of-siloam"
+  ],
+  "Isa.1.1": [
+   "isaiah-bulla"
+  ],
+  "Isa.8.6": [
+   "hezekiahs-tunnel-siloam-inscription",
+   "pool-of-siloam"
+  ],
+  "Isa.20.1": [
+   "sargon-ii-inscriptions"
+  ],
+  "Isa.36.1": [
+   "taylor-prism",
+   "lachish-reliefs"
+  ],
+  "Isa.36.2": [
+   "taylor-prism",
+   "lachish-reliefs"
+  ],
+  "Isa.44.28": [
+   "cyrus-cylinder"
+  ],
+  "Isa.45.1": [
+   "cyrus-cylinder"
+  ],
+  "Jer.34.7": [
+   "lachish-letters"
+  ],
+  "Dan.1.1": [
+   "ishtar-gate"
+  ],
+  "Dan.1.2": [
+   "ishtar-gate"
+  ],
+  "Dan.4.30": [
+   "ishtar-gate"
+  ],
+  "Dan.5.1": [
+   "nabonidus-cylinders"
+  ],
+  "Dan.5.2": [
+   "nabonidus-cylinders"
+  ],
+  "Dan.5.30": [
+   "nabonidus-cylinders"
+  ],
+  "Dan.5.31": [
+   "nabonidus-cylinders"
+  ],
+  "Matt.26.3": [
+   "caiaphas-ossuary"
+  ],
+  "Matt.26.57": [
+   "caiaphas-ossuary"
+  ],
+  "Matt.27.2": [
+   "pilate-stone"
+  ],
+  "Luke.3.1": [
+   "pilate-stone"
+  ],
+  "Luke.13.4": [
+   "pool-of-siloam"
+  ],
+  "John.5.2": [
+   "pool-of-bethesda"
+  ],
+  "John.9.7": [
+   "pool-of-siloam"
+  ],
+  "John.18.13": [
+   "caiaphas-ossuary"
+  ],
+  "John.18.14": [
+   "caiaphas-ossuary"
+  ],
+  "Acts.4.27": [
+   "pilate-stone"
+  ],
+  "Acts.13.7": [
+   "sergius-paulus-inscriptions"
+  ],
+  "Acts.13.8": [
+   "sergius-paulus-inscriptions"
+  ],
+  "Acts.13.9": [
+   "sergius-paulus-inscriptions"
+  ],
+  "Acts.13.10": [
+   "sergius-paulus-inscriptions"
+  ],
+  "Acts.13.11": [
+   "sergius-paulus-inscriptions"
+  ],
+  "Acts.13.12": [
+   "sergius-paulus-inscriptions"
+  ],
+  "Acts.18.12": [
+   "gallio-inscription"
+  ],
+  "Acts.18.13": [
+   "gallio-inscription"
+  ],
+  "Acts.18.14": [
+   "gallio-inscription"
+  ],
+  "Acts.18.15": [
+   "gallio-inscription"
+  ],
+  "Acts.18.16": [
+   "gallio-inscription"
+  ],
+  "Acts.18.17": [
+   "gallio-inscription"
+  ],
+  "Acts.19.22": [
+   "erastus-inscription"
+  ],
+  "Rom.16.23": [
+   "erastus-inscription"
+  ],
+  "2Tim.4.20": [
+   "erastus-inscription"
+  ]
+ },
+ "byPerson": {
+  "ahab": [
+   "tel-dan-stele",
+   "mesha-stele"
+  ],
+  "ahaz": [
+   "hezekiah-bulla"
+  ],
+  "annas": [
+   "caiaphas-ossuary"
+  ],
+  "barnabas": [
+   "sergius-paulus-inscriptions"
+  ],
+  "belshazzar": [
+   "nabonidus-cylinders"
+  ],
+  "caiaphas": [
+   "caiaphas-ossuary"
+  ],
+  "cyrus": [
+   "cyrus-cylinder"
+  ],
+  "daniel": [
+   "nabonidus-cylinders"
+  ],
+  "david": [
+   "tel-dan-stele"
+  ],
+  "gallio": [
+   "gallio-inscription"
+  ],
+  "hezekiah": [
+   "hezekiah-bulla",
+   "taylor-prism",
+   "lachish-reliefs",
+   "hezekiahs-tunnel-siloam-inscription",
+   "isaiah-bulla"
+  ],
+  "isaiah": [
+   "isaiah-bulla"
+  ],
+  "jehoiachin": [
+   "babylonian-chronicle-597"
+  ],
+  "jehu": [
+   "black-obelisk"
+  ],
+  "jesus": [
+   "caiaphas-ossuary",
+   "pool-of-bethesda",
+   "pool-of-siloam"
+  ],
+  "nebuchadnezzar": [
+   "babylonian-chronicle-597",
+   "ishtar-gate"
+  ],
+  "omri": [
+   "mesha-stele",
+   "black-obelisk"
+  ],
+  "paul": [
+   "sergius-paulus-inscriptions",
+   "gallio-inscription",
+   "erastus-inscription"
+  ],
+  "pilate": [
+   "pilate-stone"
+  ],
+  "sennacherib": [
+   "taylor-prism",
+   "lachish-reliefs"
+  ]
+ },
+ "byPlace": {
+  "ashdod": [
+   "sargon-ii-inscriptions"
+  ],
+  "babylon": [
+   "babylonian-chronicle-597",
+   "cyrus-cylinder",
+   "ishtar-gate",
+   "nabonidus-cylinders"
+  ],
+  "caesarea": [
+   "pilate-stone"
+  ],
+  "corinth": [
+   "gallio-inscription",
+   "erastus-inscription"
+  ],
+  "jerusalem": [
+   "ketef-hinnom-scrolls",
+   "hezekiah-bulla",
+   "taylor-prism",
+   "hezekiahs-tunnel-siloam-inscription",
+   "babylonian-chronicle-597",
+   "isaiah-bulla",
+   "caiaphas-ossuary",
+   "pool-of-bethesda",
+   "pool-of-siloam"
+  ],
+  "lachish": [
+   "taylor-prism",
+   "lachish-reliefs",
+   "lachish-letters"
+  ],
+  "nineveh": [
+   "taylor-prism",
+   "lachish-reliefs"
+  ],
+  "samaria": [
+   "sargon-ii-inscriptions"
+  ],
+  "ur": [
+   "nabonidus-cylinders"
+  ]
+ },
+ "counts": {
+  "finds": 24,
+  "withImage": 17,
+  "imageNull": 7,
+  "disputed": 14
+ }
+}

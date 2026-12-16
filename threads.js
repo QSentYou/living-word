@@ -5,6 +5,8 @@ export async function loadThreads(){let f={};try{f=(await (await fetch('data/fla
  FL.prophecy=f['feature.prophecyThreads']!==false;FL.follow=f['feature.followTheThread']!==false;
  try{if(FL.prophecy)PT=await (await fetch('data/prophecy/prophecy-threads.json')).json()}catch(e){PT=null}
  try{if(FL.follow)FT=await (await fetch('data/threads/follow-the-thread.json')).json()}catch(e){FT=null}}
+const MS=[];export function addMarkerSource(src){MS.push(src)}
+const extraHas=k=>MS.some(m=>{const r=m.refs(k);return r&&r.length});
 export const threadsOn=()=>({prophecy:!!PT,follow:!!FT});
 const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e};
 const add=(p,...k)=>{k.forEach(x=>x&&p.appendChild(x));return p};
@@ -65,11 +67,11 @@ async function followChain(id,n){const c=chainOf(id);if(!c)return followList();c
  C.view.replaceChildren(s)}
 
 /* ---------- reader markers ---------- */
-export function markReader(root,b,c){if(!PT&&!FT)return;root.querySelectorAll('.v[data-v]').forEach(v=>{const key=b+'.'+c+'.'+v.dataset.v;const P=PT&&PT.byRef[key],F=FT&&FT.byRef[key];if(!P&&!F)return;
+export function markReader(root,b,c){if(!PT&&!FT&&!MS.length)return;root.querySelectorAll('.v[data-v]').forEach(v=>{const key=b+'.'+c+'.'+v.dataset.v;const P=PT&&PT.byRef[key],F=FT&&FT.byRef[key];if(!P&&!F&&!extraHas(key))return;
   const btn=el('button','thmark');btn.type='button';btn.dataset.thref=key;btn.setAttribute('aria-label','Threads for this verse');btn.title='Threads for this verse';v.appendChild(btn)})}
 let sheetEl=null;
 function closeSheet(){if(sheetEl){sheetEl.remove();sheetEl=null;C.dropPanel()}}
-async function openMarker(key){const P=(PT&&PT.byRef[key])||[],F=(FT&&FT.byRef[key])||[];if(!P.length&&!F.length)return;
+async function openMarker(key){const P=(PT&&PT.byRef[key])||[],F=(FT&&FT.byRef[key])||[];if(!P.length&&!F.length&&!extraHas(key))return;
  if(sheetEl)sheetEl.remove();else C.pushPanel();
  sheetEl=el('div','thsheet');const sc=el('div','scrim');sc.dataset.thclose='1';const card=el('div','thcard');card.setAttribute('role','dialog');
  const x=el('button','x');x.dataset.thclose='1';x.setAttribute('aria-label','Close');x.innerHTML=C.I.x;card.appendChild(x);
@@ -82,6 +84,7 @@ async function openMarker(key){const P=(PT&&PT.byRef[key])||[],F=(FT&&FT.byRef[k
  const seenF=new Set();
  for(const e of F){if(seenF.has(e.id))continue;seenF.add(e.id);const ch=chainOf(e.id);if(!ch)continue;const d=el('div','thsitem');d.appendChild(el('p','eyebrow','Follow the thread'));
   const a=el('a','thsl',ch.title);a.href='#/follow-thread/'+ch.id+'/'+(e.stop+1);d.appendChild(a);d.appendChild(el('p','thmeta','Stop '+(e.stop+1)+' of '+ch.stops.length+'  ·  '+labelR(ch.stops[e.stop].ref)));card.appendChild(d)}
+ MS.forEach(m=>m.fill(card,key));
  sheetEl.appendChild(sc);sheetEl.appendChild(card);document.body.appendChild(sheetEl)}
 document.addEventListener('click',e=>{const m=e.target.closest('.thmark');if(m){e.preventDefault();e.stopPropagation();openMarker(m.dataset.thref);return}
  if(sheetEl){if(e.target.closest('[data-thclose]')){closeSheet();return}if(e.target.closest('.thsheet a')){sheetEl.remove();sheetEl=null;if(history.state&&history.state.panel)history.replaceState({lw:'app'},'')}}},true);
