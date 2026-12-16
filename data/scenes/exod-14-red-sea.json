@@ -1,0 +1,516 @@
+{
+ "id": "exod-14-red-sea",
+ "version": 1,
+ "title": "The Red Sea Crossing",
+ "ref": "Exodus 13:17 – 15:21",
+ "deepLink": "#/scene/exod-14-red-sea",
+ "picker": "beats",
+ "end": {
+  "eyebrow": "Exodus 13:17 – 15:21",
+  "title": "The LORD Hath Triumphed Gloriously",
+  "read": "Read Exodus 15"
+ },
+ "book": "Exod",
+ "bookName": "Exodus",
+ "shots": [
+  {
+   "id": "b1",
+   "label": "Let My People Go",
+   "sub": "Exodus 13:17–22",
+   "art": "art/redsea/r1-depart.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.04
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.55,
+     "z": 1.12
+    }
+   },
+   "captions": [
+    "Exod.13.17",
+    "Exod.13.21",
+    "Exod.13.22"
+   ],
+   "capStart": 5.5,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/rs-depart.mp3",
+     "vol": 0.4
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "bloom",
+     "x": 0.22,
+     "y": 0.18,
+     "r": 0.2,
+     "color": "#ffd890",
+     "intensity": 0.35,
+     "pulse": 0.15
+    }
+   ],
+   "subject": [
+    22,
+    18,
+    74,
+    78
+   ]
+  },
+  {
+   "id": "b2",
+   "label": "Hemmed In at Pi-hahiroth",
+   "sub": "Exodus 14:2–10",
+   "art": "art/redsea/r2-hemmed.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.04
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.55,
+     "z": 1.12
+    }
+   },
+   "captions": [
+    "Exod.14.2",
+    "Exod.14.9",
+    "Exod.14.10"
+   ],
+   "capStart": 5.5,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/rs-dread.mp3",
+     "vol": 0.4
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "dust",
+     "count": 50,
+     "color": "#e0c090"
+    }
+   ],
+   "subject": [
+    10,
+    30,
+    80,
+    64
+   ]
+  },
+  {
+   "id": "b3",
+   "label": "Fear Ye Not, Stand Still",
+   "sub": "Exodus 14:13–14",
+   "art": "art/redsea/r3-standstill.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.04
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.55,
+     "z": 1.12
+    }
+   },
+   "captions": [
+    "Exod.14.13",
+    "Exod.14.14"
+   ],
+   "capStart": 5.5,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/rs-still.mp3",
+     "vol": 0.4
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "dust",
+     "count": 30,
+     "color": "#ffe0a0"
+    }
+   ],
+   "subject": [
+    4,
+    14,
+    92,
+    82
+   ]
+  },
+  {
+   "id": "b4",
+   "label": "The Pillar Moves Behind",
+   "sub": "Exodus 14:19–20",
+   "art": "art/redsea/r4-pillar.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.04
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.55,
+     "z": 1.12
+    }
+   },
+   "captions": [
+    "Exod.14.19",
+    "Exod.14.20"
+   ],
+   "capStart": 5.5,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/rs-pillar.mp3",
+     "vol": 0.4
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "bloom",
+     "x": 0.72,
+     "y": 0.32,
+     "r": 0.22,
+     "color": "#ff9040",
+     "intensity": 0.5,
+     "pulse": 0.25
+    }
+   ],
+   "subject": [
+    30,
+    10,
+    40,
+    84
+   ]
+  },
+  {
+   "id": "b5",
+   "label": "A Strong East Wind",
+   "sub": "Exodus 14:21",
+   "art": "art/redsea/r5-wind.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.04
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.55,
+     "z": 1.12
+    }
+   },
+   "captions": [
+    "Exod.14.21"
+   ],
+   "capStart": 5.5,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/rs-wind.mp3",
+     "vol": 0.5
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "mist",
+     "count": 10,
+     "color": "#a0b0c0",
+     "alpha": 0.08
+    }
+   ],
+   "subject": [
+    30,
+    22,
+    40,
+    74
+   ]
+  },
+  {
+   "id": "b6",
+   "label": "A Wall on Their Right Hand, and on Their Left",
+   "sub": "Exodus 14:22, 29",
+   "art": "art/redsea/r6-walls.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.52,
+     "z": 1.02
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.14
+    }
+   },
+   "captions": [
+    "Exod.14.22",
+    "Exod.14.29"
+   ],
+   "capStart": 5.5,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/rs-walls.mp3",
+     "vol": 0.45
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "rays",
+     "x": 0.5,
+     "y": 0.05,
+     "color": "#fff0c0",
+     "intensity": 0.18,
+     "count": 14,
+     "grow": 3
+    }
+   ],
+   "subject": [
+    22,
+    4,
+    56,
+    92
+   ],
+   "artPortrait": "art/redsea/r6-walls-v.jpg"
+  },
+  {
+   "id": "b7",
+   "label": "Their Chariot Wheels",
+   "sub": "Exodus 14:23–25",
+   "art": "art/redsea/r7-chariots-g.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.04
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.55,
+     "z": 1.12
+    }
+   },
+   "captions": [
+    "Exod.14.23",
+    "Exod.14.25"
+   ],
+   "capStart": 5.5,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/rs-chariots.mp3",
+     "vol": 0.4
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "dust",
+     "count": 60,
+     "color": "#d8c090"
+    }
+   ],
+   "subject": [
+    2,
+    18,
+    96,
+    78
+   ],
+   "artFallback": "art/redsea/r7-chariots.jpg"
+  },
+  {
+   "id": "b8",
+   "label": "The Waters Returned",
+   "sub": "Exodus 14:26–28",
+   "art": "art/redsea/r8-return-g.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.04
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.55,
+     "z": 1.12
+    }
+   },
+   "captions": [
+    "Exod.14.26",
+    "Exod.14.27",
+    "Exod.14.28"
+   ],
+   "capStart": 5.5,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/rs-crash.mp3",
+     "vol": 0.5
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "mist",
+     "count": 10,
+     "color": "#d0d8e0",
+     "alpha": 0.08
+    }
+   ],
+   "subject": [
+    2,
+    20,
+    96,
+    74
+   ],
+   "artFallback": "art/redsea/r8-return.jpg",
+   "artPortrait": "art/redsea/r8-return-g-v.jpg"
+  },
+  {
+   "id": "b9",
+   "label": "Safe on the Far Shore",
+   "sub": "Exodus 14:30–31",
+   "art": "art/redsea/r9-shore.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.04
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.55,
+     "z": 1.12
+    }
+   },
+   "captions": [
+    "Exod.14.30",
+    "Exod.14.31"
+   ],
+   "capStart": 5.5,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/rs-shore.mp3",
+     "vol": 0.4
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "bloom",
+     "x": 0.84,
+     "y": 0.25,
+     "r": 0.25,
+     "color": "#ffe0a0",
+     "intensity": 0.3,
+     "pulse": 0.08
+    }
+   ],
+   "subject": [
+    4,
+    22,
+    92,
+    74
+   ]
+  },
+  {
+   "id": "b10",
+   "label": "The Song of Moses and Miriam",
+   "sub": "Exodus 15:1–21",
+   "art": "art/redsea/r10-song.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.04
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.55,
+     "z": 1.12
+    }
+   },
+   "captions": [
+    "Exod.15.1",
+    "Exod.15.20",
+    "Exod.15.21"
+   ],
+   "capStart": 5.5,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/rs-song.mp3",
+     "vol": 0.4
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "rays",
+     "x": 0.5,
+     "y": 0.1,
+     "color": "#ffe6b0",
+     "intensity": 0.18,
+     "count": 14,
+     "grow": 3
+    }
+   ],
+   "subject": [
+    2,
+    14,
+    96,
+    84
+   ]
+  }
+ ]
+}

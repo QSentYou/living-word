@@ -48,21 +48,6 @@
   "file": "data/scenes/gen-4-cain-abel.json"
  },
  {
-  "id": "exod-14-red-sea",
-  "title": "The Red Sea",
-  "status": "coming",
-  "ranges": [
-   [
-    "Exod",
-    14,
-    1,
-    14,
-    999
-   ]
-  ],
-  "deepLink": "#/scene/exod-14-red-sea"
- },
- {
   "id": "gen-6-noah",
   "title": "Noah and the Flood",
   "status": "ready",
@@ -93,6 +78,22 @@
   ],
   "deepLink": "#/scene/gen-11-babel",
   "file": "data/scenes/gen-11-babel.json"
+ },
+ {
+  "id": "exod-14-red-sea",
+  "title": "The Red Sea Crossing",
+  "status": "ready",
+  "ranges": [
+   [
+    "Exod",
+    13,
+    17,
+    15,
+    21
+   ]
+  ],
+  "deepLink": "#/scene/exod-14-red-sea",
+  "file": "data/scenes/exod-14-red-sea.json"
  },
  {
   "id": "gen-22-abraham-isaac",

@@ -36,37 +36,9 @@
    "audio": [
     {
      "at": 0,
-     "cue": "pad",
-     "chord": [
-      43,
-      50,
-      55,
-      59,
-      62
-     ]
-    },
-    {
-     "at": 2,
-     "cue": "pluck",
-     "notes": [
-      67,
-      71,
-      74,
-      79
-     ],
-     "step": 0.9,
-     "n": 14,
-     "vol": 0.04
-    },
-    {
-     "at": 3,
-     "cue": "swell"
-    },
-    {
-     "at": 0,
      "cue": "sfx",
-     "src": "audio/birds.mp3",
-     "vol": 0.12
+     "src": "audio/ca-b1.mp3",
+     "vol": 0.42
     }
    ],
    "layers": [
@@ -137,35 +109,9 @@
    "audio": [
     {
      "at": 0,
-     "cue": "pad",
-     "chord": [
-      45,
-      52,
-      57,
-      60,
-      64
-     ]
-    },
-    {
-     "at": 3,
-     "cue": "pluck",
-     "notes": [
-      69,
-      72,
-      76,
-      81
-     ],
-     "step": 1,
-     "n": 10,
-     "vol": 0.04
-    },
-    {
-     "at": 9,
-     "cue": "swell"
-    },
-    {
-     "at": 20,
-     "cue": "boom"
+     "cue": "sfx",
+     "src": "audio/ca-b2.mp3",
+     "vol": 0.42
     }
    ],
    "layers": [
@@ -235,37 +181,9 @@
    "audio": [
     {
      "at": 0,
-     "cue": "pad",
-     "chord": [
-      38,
-      45,
-      50,
-      53,
-      57
-     ]
-    },
-    {
-     "at": 0,
-     "cue": "boom"
-    },
-    {
-     "at": 5,
-     "cue": "pluck",
-     "notes": [
-      62,
-      65,
-      69,
-      72
-     ],
-     "step": 1.2,
-     "n": 8,
-     "vol": 0.035
-    },
-    {
-     "at": 0,
      "cue": "sfx",
-     "src": "audio/wind.mp3",
-     "vol": 0.14
+     "src": "audio/ca-b3.mp3",
+     "vol": 0.42
     }
    ],
    "layers": [
@@ -295,17 +213,17 @@
    ],
    "artFallback": "art/cain/c3-door.jpg",
    "subject": [
-    2,
-    5,
-    50,
-    92
+    28,
+    8,
+    28,
+    90
    ]
   },
   {
    "id": "b4",
    "label": "In the Field",
    "sub": "Genesis 4:8",
-   "art": "art/cain/c4-field.jpg",
+   "art": "art/cain/c4-g.jpg",
    "camera": {
     "from": {
      "fx": 0.55,
@@ -325,17 +243,9 @@
    "audio": [
     {
      "at": 0,
-     "cue": "pad",
-     "chord": [
-      38,
-      45,
-      48,
-      53
-     ]
-    },
-    {
-     "at": 6,
-     "cue": "boom"
+     "cue": "sfx",
+     "src": "audio/ca-b4.mp3",
+     "vol": 0.42
     }
    ],
    "layers": [
@@ -361,17 +271,18 @@
     }
    ],
    "subject": [
-    20,
-    45,
-    70,
-    50
-   ]
+    14,
+    3,
+    80,
+    92
+   ],
+   "artFallback": "art/cain/c4-field.jpg"
   },
   {
    "id": "b5",
    "label": "The Voice of Thy Brother’s Blood",
    "sub": "Genesis 4:9–12",
-   "art": "art/cain/c5-p.jpg",
+   "art": "art/cain/c5-g.jpg",
    "camera": {
     "from": {
      "fx": 0.47,
@@ -393,32 +304,9 @@
    "audio": [
     {
      "at": 0,
-     "cue": "pad",
-     "chord": [
-      36,
-      43,
-      48,
-      51,
-      55
-     ]
-    },
-    {
-     "at": 2,
-     "cue": "swell"
-    },
-    {
-     "at": 14,
-     "cue": "bells"
-    },
-    {
-     "at": 26,
-     "cue": "boom"
-    },
-    {
-     "at": 0,
      "cue": "sfx",
-     "src": "audio/wind.mp3",
-     "vol": 0.12
+     "src": "audio/ca-b5.mp3",
+     "vol": 0.42
     }
    ],
    "layers": [
@@ -461,12 +349,12 @@
      "color": "#e0b890"
     }
    ],
-   "artFallback": "art/cain/c5-blood.jpg",
+   "artFallback": "art/cain/c5-p.jpg",
    "subject": [
-    0,
-    5,
-    50,
-    92
+    15,
+    20,
+    70,
+    65
    ]
   },
   {
@@ -495,41 +383,9 @@
    "audio": [
     {
      "at": 0,
-     "cue": "pad",
-     "chord": [
-      40,
-      47,
-      52,
-      55,
-      59
-     ]
-    },
-    {
-     "at": 8,
-     "cue": "bells"
-    },
-    {
-     "at": 10,
-     "cue": "pluck",
-     "notes": [
-      64,
-      67,
-      71,
-      76
-     ],
-     "step": 1.1,
-     "n": 10,
-     "vol": 0.035
-    },
-    {
-     "at": 24,
-     "cue": "swell"
-    },
-    {
-     "at": 0,
      "cue": "sfx",
-     "src": "audio/wind.mp3",
-     "vol": 0.16
+     "src": "audio/ca-b6.mp3",
+     "vol": 0.42
     }
    ],
    "layers": [
@@ -568,10 +424,10 @@
    ],
    "artFallback": "art/cain/c6-nod.jpg",
    "subject": [
-    12,
-    5,
-    55,
-    92
+    30,
+    18,
+    22,
+    78
    ]
   },
   {
@@ -599,37 +455,9 @@
    "audio": [
     {
      "at": 0,
-     "cue": "pad",
-     "chord": [
-      43,
-      50,
-      55,
-      59,
-      62,
-      67
-     ]
-    },
-    {
-     "at": 2,
-     "cue": "pluck",
-     "notes": [
-      67,
-      71,
-      74,
-      79,
-      83
-     ],
-     "step": 0.8,
-     "n": 16,
-     "vol": 0.045
-    },
-    {
-     "at": 6,
-     "cue": "swell"
-    },
-    {
-     "at": 14,
-     "cue": "bells"
+     "cue": "sfx",
+     "src": "audio/ca-b7.mp3",
+     "vol": 0.42
     }
    ],
    "layers": [
@@ -662,10 +490,10 @@
    ],
    "artFallback": "art/cain/c7-dawn.jpg",
    "subject": [
-    8,
     30,
-    85,
-    65
+    15,
+    42,
+    80
    ]
   }
  ]

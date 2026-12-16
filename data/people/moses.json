@@ -1,6 +1,8 @@
 {
  "stub": true,
- "scenes": [],
+ "scenes": [
+  "exod-14-red-sea"
+ ],
  "notes": "Stub record. Appearance details will be expanded with each new scene. Grounded in Late Bronze Age Egyptian and Semitic dress.",
  "id": "moses",
  "name": "Moses",

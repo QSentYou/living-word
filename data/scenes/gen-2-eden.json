@@ -36,22 +36,9 @@
    "audio": [
     {
      "at": 0,
-     "cue": "pad",
-     "chord": [
-      38,
-      45,
-      50,
-      53,
-      57
-     ]
-    },
-    {
-     "at": 0.3,
-     "cue": "swell"
-    },
-    {
-     "at": 9,
-     "cue": "bells"
+     "cue": "sfx",
+     "src": "audio/ed-b1.mp3",
+     "vol": 0.42
     }
    ],
    "layers": [
@@ -90,10 +77,10 @@
     }
    ],
    "subject": [
-    2,
+    0,
+    48,
     45,
-    45,
-    50
+    35
    ]
   },
   {
@@ -121,40 +108,9 @@
    "audio": [
     {
      "at": 0,
-     "cue": "pad",
-     "chord": [
-      45,
-      52,
-      57,
-      61,
-      64,
-      69
-     ]
-    },
-    {
-     "at": 2.5,
-     "cue": "pluck",
-     "notes": [
-      69,
-      73,
-      76,
-      81,
-      76,
-      73
-     ],
-     "step": 0.6,
-     "n": 20,
-     "vol": 0.045
-    },
-    {
-     "at": 0,
-     "cue": "swell"
-    },
-    {
-     "at": 0,
      "cue": "sfx",
-     "src": "audio/birds.mp3",
-     "vol": 0.22
+     "src": "audio/ed-b2.mp3",
+     "vol": 0.42
     }
    ],
    "layers": [
@@ -196,17 +152,17 @@
     }
    ],
    "subject": [
-    30,
-    25,
-    45,
-    70
+    32,
+    28,
+    40,
+    60
    ]
   },
   {
    "id": "b3",
    "label": "The Two Trees and the Command",
    "sub": "Genesis 2:9, 15–17",
-   "art": "art/eden/e3-p.jpg",
+   "art": "art/eden/e3-r33.jpg",
    "camera": {
     "from": {
      "fx": 0.24,
@@ -228,37 +184,9 @@
    "audio": [
     {
      "at": 0,
-     "cue": "pad",
-     "chord": [
-      43,
-      50,
-      55,
-      59,
-      62
-     ]
-    },
-    {
-     "at": 2,
-     "cue": "bells"
-    },
-    {
-     "at": 8,
-     "cue": "pluck",
-     "notes": [
-      62,
-      66,
-      69,
-      74
-     ],
-     "step": 0.8,
-     "n": 8,
-     "vol": 0.04
-    },
-    {
-     "at": 0,
      "cue": "sfx",
-     "src": "audio/birds.mp3",
-     "vol": 0.18
+     "src": "audio/ed-b3.mp3",
+     "vol": 0.42
     }
    ],
    "layers": [
@@ -295,19 +223,19 @@
      "color": "#ffe9a8"
     }
    ],
-   "artFallback": "art/eden/e3-trees.jpg",
+   "artFallback": "art/eden/e3-r32.jpg",
    "subject": [
     30,
-    15,
-    45,
-    80
+    22,
+    28,
+    50
    ]
   },
   {
    "id": "b4",
    "label": "The Woman",
    "sub": "Genesis 2:21–24",
-   "art": "art/eden/e4-p.jpg",
+   "art": "art/eden/e4-r33.jpg",
    "camera": {
     "from": {
      "fx": 0.5,
@@ -329,37 +257,9 @@
    "audio": [
     {
      "at": 0,
-     "cue": "pad",
-     "chord": [
-      40,
-      47,
-      52,
-      55,
-      59
-     ]
-    },
-    {
-     "at": 2,
-     "cue": "pluck",
-     "notes": [
-      64,
-      67,
-      71,
-      76
-     ],
-     "step": 0.9,
-     "n": 14,
-     "vol": 0.04
-    },
-    {
-     "at": 3,
-     "cue": "swell"
-    },
-    {
-     "at": 0,
      "cue": "sfx",
-     "src": "audio/water.mp3",
-     "vol": 0.08
+     "src": "audio/ed-b4.mp3",
+     "vol": 0.42
     }
    ],
    "layers": [
@@ -397,29 +297,29 @@
      "color": "#ffe2a0"
     }
    ],
-   "artFallback": "art/eden/e4-night.jpg",
+   "artFallback": "art/eden/e4-r32.jpg",
    "subject": [
-    38,
-    35,
-    40,
-    60
+    20,
+    12,
+    56,
+    62
    ]
   },
   {
    "id": "b5",
    "label": "The Serpent",
    "sub": "Genesis 3:1–7",
-   "art": "art/eden/e5-p.jpg",
+   "art": "art/eden/e5-r34.jpg",
    "camera": {
     "from": {
-     "fx": 0.45,
+     "fx": 0.47,
      "fy": 0.5,
      "z": 1
     },
     "to": {
-     "fx": 0.6,
+     "fx": 0.47,
      "fy": 0.5,
-     "z": 1.25
+     "z": 1.06
     }
    },
    "captions": [
@@ -431,29 +331,9 @@
    "audio": [
     {
      "at": 0,
-     "cue": "pad",
-     "chord": [
-      38,
-      44,
-      50,
-      53
-     ]
-    },
-    {
-     "at": 4,
-     "cue": "swell"
-    },
-    {
-     "at": 6,
-     "cue": "pluck",
-     "notes": [
-      50,
-      56,
-      62
-     ],
-     "step": 1.4,
-     "n": 6,
-     "vol": 0.035
+     "cue": "sfx",
+     "src": "audio/ed-b5.mp3",
+     "vol": 0.42
     }
    ],
    "layers": [
@@ -490,19 +370,20 @@
      "color": "#d8f0a0"
     }
    ],
-   "artFallback": "art/eden/e5-serpent.jpg",
+   "artFallback": "art/eden/e5-r33.jpg",
    "subject": [
-    30,
-    20,
+    14,
+    8,
     45,
-    75
-   ]
+    72
+   ],
+   "fitWidth": true
   },
   {
    "id": "b6",
    "label": "The Voice in the Garden",
    "sub": "Genesis 3:8–13",
-   "art": "art/eden/e6-p.jpg",
+   "art": "art/eden/e6-r35.jpg",
    "camera": {
     "from": {
      "fx": 0.55,
@@ -524,18 +405,9 @@
    "audio": [
     {
      "at": 0,
-     "cue": "pad",
-     "chord": [
-      41,
-      48,
-      53,
-      57,
-      60
-     ]
-    },
-    {
-     "at": 0.5,
-     "cue": "swell"
+     "cue": "sfx",
+     "src": "audio/ed-b6.mp3",
+     "vol": 0.42
     }
    ],
    "layers": [
@@ -573,19 +445,20 @@
      "color": "#ffd890"
     }
    ],
-   "artFallback": "art/eden/e6-evening.jpg",
+   "artFallback": "art/eden/e6-r33.jpg",
    "subject": [
-    15,
-    20,
-    70,
-    75
-   ]
+    14,
+    8,
+    52,
+    82
+   ],
+   "fitWidth": true
   },
   {
    "id": "b7",
    "label": "Thorns and Coats of Skins",
    "sub": "Genesis 3:14–21",
-   "art": "art/eden/e7-p.jpg",
+   "art": "art/eden/e7-r35c.jpg",
    "camera": {
     "from": {
      "fx": 0.55,
@@ -607,26 +480,9 @@
    "audio": [
     {
      "at": 0,
-     "cue": "pad",
-     "chord": [
-      38,
-      45,
-      50,
-      53,
-      57
-     ]
-    },
-    {
-     "at": 0,
-     "cue": "boom"
-    },
-    {
-     "at": 3,
-     "cue": "swell"
-    },
-    {
-     "at": 16,
-     "cue": "bells"
+     "cue": "sfx",
+     "src": "audio/ed-b7.mp3",
+     "vol": 0.42
     }
    ],
    "layers": [
@@ -657,13 +513,14 @@
      "color": "#ffb070"
     }
    ],
-   "artFallback": "art/eden/e7-thorns.jpg",
+   "artFallback": "art/eden/e7-r35b.jpg",
    "subject": [
-    12,
-    15,
-    78,
-    80
-   ]
+    27,
+    8,
+    40,
+    88
+   ],
+   "fitWidth": true
   },
   {
    "id": "b8",
@@ -690,36 +547,9 @@
    "audio": [
     {
      "at": 0,
-     "cue": "pad",
-     "chord": [
-      38,
-      45,
-      52,
-      57,
-      62
-     ]
-    },
-    {
-     "at": 0,
-     "cue": "boom"
-    },
-    {
-     "at": 6,
-     "cue": "bells"
-    },
-    {
-     "at": 12,
-     "cue": "pluck",
-     "notes": [
-      62,
-      66,
-      69,
-      74,
-      78
-     ],
-     "step": 1,
-     "n": 8,
-     "vol": 0.04
+     "cue": "sfx",
+     "src": "audio/ed-b8.mp3",
+     "vol": 0.42
     }
    ],
    "layers": [
@@ -774,9 +604,9 @@
    "artFallback": "art/eden/e8-gate.jpg",
    "subject": [
     15,
-    20,
-    80,
-    75
+    18,
+    78,
+    72
    ]
   }
  ]
