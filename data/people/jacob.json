@@ -59,7 +59,7 @@
     "Staff"
    ],
    "palette": "Cream, dark blue, brown",
-   "marks": "Limps on his thigh after the wrestling (Gen 32:25, 31)",
+   "marks": "Limps on his thigh after the wrestling (Gen 32:25, 31); at Joseph’s loss tore his clothes and put sackcloth on his loins (Gen 37:34)",
    "portrait": "art/stages/jacob-main.webp"
   },
   {
@@ -99,7 +99,8 @@
   {
    "label": "Joseph is sold; Jacob mourns",
    "ref": "Gen.37.34",
-   "stage": "israel"
+   "stage": "israel",
+   "scene": "gen-37-45-joseph"
   },
   {
    "label": "Goes down to Egypt",
@@ -124,6 +125,18 @@
   {
    "id": "joseph",
    "rel": "Son"
+  },
+  {
+   "id": "reuben",
+   "rel": "Son (firstborn, by Leah)"
+  },
+  {
+   "id": "judah",
+   "rel": "Son (by Leah)"
+  },
+  {
+   "id": "benjamin",
+   "rel": "Son (youngest, by Rachel)"
   }
  ],
  "verses": [
@@ -475,5 +488,8 @@
   "Heb.11.9",
   "Heb.11.20",
   "Heb.11.21"
+ ],
+ "scenes": [
+  "gen-37-45-joseph"
  ]
 }

@@ -4,7 +4,7 @@
   function fail(){var v=document.getElementById('view');if(!v)return;v.textContent='';
     var s=document.createElement('section');s.className='block lwfail';
     var h=document.createElement('h1');h.className='display sm';h.textContent='Living Word could not start';
-    var p=document.createElement('p');p.className='dim';p.textContent='Something did not load. Check your connection and try again.';
+    var p=document.createElement('p');p.className='dim';p.textContent='Something went wrong loading Living Word. Restart the app.';
     var b=document.createElement('button');b.className='btn gold';b.textContent='Try again';b.addEventListener('click',function(){location.reload()});
     s.appendChild(h);s.appendChild(p);s.appendChild(b);v.appendChild(s)}
   window.LW_FAIL=fail;

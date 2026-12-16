@@ -102,7 +102,7 @@
     },
     {
      "kit": "dust",
-     "count": 50,
+     "count": 10,
      "color": "#e0c090"
     }
    ],
@@ -149,7 +149,7 @@
     },
     {
      "kit": "dust",
-     "count": 30,
+     "count": 6,
      "color": "#ffe0a0"
     }
    ],
@@ -346,7 +346,7 @@
     },
     {
      "kit": "dust",
-     "count": 60,
+     "count": 12,
      "color": "#d8c090"
     }
    ],

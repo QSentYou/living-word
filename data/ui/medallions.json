@@ -1,0 +1,122 @@
+[
+ {
+  "id": "adam",
+  "treeNode": "adam",
+  "people": "adam",
+  "ageShown": "Created a grown man; shown after Eden, clothed in skins (Gen 3:21)",
+  "origin": "existing site portrait",
+  "source": "living-word/site/art/people/adam.jpg"
+ },
+ {
+  "id": "noah",
+  "treeNode": "noah",
+  "people": "noah",
+  "ageShown": "About 500-600, builder of the ark",
+  "origin": "existing site portrait",
+  "source": "living-word/site/art/people/noah.jpg"
+ },
+ {
+  "id": "abraham",
+  "treeNode": "abraham",
+  "people": "abraham",
+  "ageShown": "Old, about 99-120 (Gen 17-22)",
+  "origin": "existing site portrait",
+  "source": "living-word/site/art/people/abraham.jpg"
+ },
+ {
+  "id": "isaac",
+  "treeNode": "isaac",
+  "people": "isaac",
+  "ageShown": "About 40, mature patriarch with short dark beard; same man as the Gen 22 scene youth, aged (Fred: scene look canonical)",
+  "origin": "new render v2 (scene-match fix)",
+  "source": "scene-packs/ui-assets/work/renders/isaac-v2-a2.jpg"
+ },
+ {
+  "id": "jacob",
+  "treeNode": "jacob",
+  "people": "jacob",
+  "ageShown": "Mature, Israel at Peniel stage (about 97)",
+  "origin": "existing site portrait",
+  "source": "living-word/site/art/people/jacob.jpg"
+ },
+ {
+  "id": "judah",
+  "treeNode": "judah",
+  "people": "judah",
+  "ageShown": "About 45, weathered herdsman (Gen 44 plea for Benjamin)",
+  "origin": "new render v2 (Inspector fix); canonical Judah reference for the Joseph scene",
+  "source": "scene-packs/ui-assets/work/renders/judah-v2-a1.jpg"
+ },
+ {
+  "id": "boaz",
+  "treeNode": "boaz",
+  "people": "boaz",
+  "ageShown": "Fifties, older landowner (Ruth 3:10)",
+  "origin": "new render",
+  "source": "scene-packs/ui-assets/work/renders/boaz.jpg"
+ },
+ {
+  "id": "ruth",
+  "treeNode": "ruth",
+  "people": "ruth",
+  "ageShown": "Mid-twenties, young widow gleaning (Ruth 2)",
+  "origin": "new render",
+  "source": "scene-packs/ui-assets/work/renders/ruth.jpg"
+ },
+ {
+  "id": "jesse",
+  "treeNode": "jesse",
+  "people": "jesse",
+  "ageShown": "About 75, \"an old man in the days of Saul\" (1 Sam 17:12)",
+  "origin": "new render",
+  "source": "scene-packs/ui-assets/work/renders/jesse.jpg"
+ },
+ {
+  "id": "david",
+  "treeNode": "david",
+  "people": "david",
+  "ageShown": "About 30-35, king of Israel, short beard, gold headband; same man as the D&G scene youth (Fred: scene look canonical)",
+  "origin": "new render v2 (scene-match fix)",
+  "source": "scene-packs/ui-assets/work/renders/david-v2-a1.jpg"
+ },
+ {
+  "id": "solomon",
+  "treeNode": "solomon",
+  "people": "solomon",
+  "ageShown": "About 30, young king (early reign, Temple built 4th year, 1 Kgs 6:1)",
+  "origin": "new render v2 (Inspector fix)",
+  "source": "scene-packs/ui-assets/work/renders/solomon-v2-a2.jpg"
+ },
+ {
+  "id": "hezekiah",
+  "treeNode": "hezekiah",
+  "people": "hezekiah",
+  "ageShown": "About 50, older king (after the 15 added years, 2 Kgs 20:6)",
+  "origin": "new render v2 (Inspector fix)",
+  "source": "scene-packs/ui-assets/work/renders/hezekiah-v2-a2.jpg"
+ },
+ {
+  "id": "josiah",
+  "treeNode": "josiah",
+  "people": "josiah",
+  "ageShown": "About 26, young king when the Book of the Law was found (2 Kgs 22:1-3)",
+  "origin": "new render",
+  "source": "scene-packs/ui-assets/work/renders/josiah.jpg"
+ },
+ {
+  "id": "mary",
+  "treeNode": "mary",
+  "people": "mary",
+  "ageShown": "Young woman of Nazareth (Luke 1:27)",
+  "origin": "existing site portrait",
+  "source": "living-word/site/art/people/mary.jpg"
+ },
+ {
+  "id": "joseph-husband",
+  "treeNode": "joseph-m",
+  "people": "joseph-husband",
+  "ageShown": "About 30, working craftsman (Matt 13:55)",
+  "origin": "new render",
+  "source": "scene-packs/ui-assets/work/renders/joseph-husband.jpg"
+ }
+]

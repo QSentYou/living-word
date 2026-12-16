@@ -1,0 +1,615 @@
+{
+  "id": "gen-22-abraham-isaac",
+  "version": 1,
+  "title": "Abraham and Isaac",
+  "ref": "Genesis 22:1–19",
+  "deepLink": "#/scene/gen-22-abraham-isaac",
+  "picker": "beats",
+  "end": {
+    "eyebrow": "Genesis 22:1–19",
+    "title": "The LORD Will Provide",
+    "read": "Read Genesis 22"
+  },
+  "book": "Gen",
+  "bookName": "Genesis",
+  "shots": [
+    {
+      "id": "b1",
+      "label": "Here Am I",
+      "sub": "Genesis 22:1–2",
+      "art": "art/isaac/ai1-call.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Gen.22.1",
+        "Gen.22.2"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/ai-b1.mp3",
+          "vol": 0.4
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        },
+        {
+          "kit": "rays",
+          "x": 0.64,
+          "y": 0,
+          "color": "#fff2c8",
+          "intensity": 0.2,
+          "count": 10,
+          "grow": 3
+        },
+        {
+          "kit": "stars",
+          "count": 40,
+          "u0": 0,
+          "u1": 1,
+          "v0": 0,
+          "v1": 0.4,
+          "color": "#fff6e0",
+          "seed": 22
+        }
+      ],
+      "subject": [
+        52,
+        6,
+        27,
+        93
+      ]
+    },
+    {
+      "id": "b2",
+      "label": "Rose Up Early",
+      "sub": "Genesis 22:3",
+      "art": "art/isaac/ai2-early.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Gen.22.3"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/ai-b2.mp3",
+          "vol": 0.4
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        },
+        {
+          "kit": "bloom",
+          "x": 0.55,
+          "y": 0.2,
+          "r": 0.25,
+          "color": "#ffc8a0",
+          "intensity": 0.25,
+          "pulse": 0.1
+        },
+        {
+          "kit": "dust",
+          "count": 6,
+          "color": "#f0d8b0"
+        }
+      ],
+      "subject": [
+        6,
+        8,
+        92,
+        90
+      ],
+      "fitWidth": true
+    },
+    {
+      "id": "b3",
+      "label": "The Place Afar Off",
+      "sub": "Genesis 22:4–5",
+      "art": "art/isaac/ai3-afar.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Gen.22.4",
+        "Gen.22.5"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/ai-b3.mp3",
+          "vol": 0.4
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        },
+        {
+          "kit": "bloom",
+          "x": 0.8,
+          "y": 0.12,
+          "r": 0.22,
+          "color": "#fff0c0",
+          "intensity": 0.3,
+          "pulse": 0.1
+        },
+        {
+          "kit": "mist",
+          "count": 6,
+          "color": "#e8dcc0",
+          "alpha": 0.05
+        },
+        {
+          "kit": "birds",
+          "count": 4,
+          "v0": 0.08,
+          "v1": 0.25
+        }
+      ],
+      "subject": [
+        5,
+        12,
+        60,
+        86
+      ],
+      "fitWidth": true
+    },
+    {
+      "id": "b4",
+      "label": "God Will Provide Himself a Lamb",
+      "sub": "Genesis 22:6–8",
+      "art": "art/isaac/ai4-lamb.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Gen.22.6",
+        "Gen.22.7",
+        "Gen.22.8"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/ai-b4.mp3",
+          "vol": 0.42
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        },
+        {
+          "kit": "bloom",
+          "x": 0.53,
+          "y": 0.7,
+          "r": 0.06,
+          "color": "#ff9a40",
+          "intensity": 0.35,
+          "pulse": 0.3
+        },
+        {
+          "kit": "dust",
+          "count": 8,
+          "color": "#f0d8a0"
+        }
+      ],
+      "subject": [
+        15,
+        3,
+        57,
+        95
+      ],
+      "fitWidth": true
+    },
+    {
+      "id": "b5",
+      "label": "Bound upon the Altar",
+      "sub": "Genesis 22:9–10",
+      "art": "art/isaac/ai5-bound-g.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Gen.22.9",
+        "Gen.22.10"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/ai-b5.mp3",
+          "vol": 0.42
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        },
+        {
+          "kit": "bloom",
+          "x": 0.51,
+          "y": 0.9,
+          "r": 0.06,
+          "color": "#ff8a30",
+          "intensity": 0.3,
+          "pulse": 0.35
+        },
+        {
+          "kit": "mist",
+          "count": 6,
+          "color": "#d8d0c0",
+          "alpha": 0.05
+        }
+      ],
+      "subject": [
+        22,
+        2,
+        67,
+        93
+      ],
+      "artFallback": "art/isaac/ai5-bound.jpg",
+      "fitWidth": true
+    },
+    {
+      "id": "b6",
+      "label": "Lay Not Thine Hand upon the Lad",
+      "sub": "Genesis 22:11–12",
+      "art": "art/isaac/ai6-lay-not.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Gen.22.11",
+        "Gen.22.12"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/ai-b6.mp3",
+          "vol": 0.45
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        },
+        {
+          "kit": "rays",
+          "x": 0.52,
+          "y": 0,
+          "color": "#fff4d0",
+          "intensity": 0.28,
+          "count": 12,
+          "grow": 4
+        },
+        {
+          "kit": "bloom",
+          "x": 0.52,
+          "y": 0.05,
+          "r": 0.28,
+          "color": "#fff2c8",
+          "intensity": 0.4,
+          "pulse": 0.15
+        }
+      ],
+      "subject": [
+        7,
+        15,
+        84,
+        82
+      ],
+      "fitWidth": true
+    },
+    {
+      "id": "b7",
+      "label": "A Ram Caught in a Thicket",
+      "sub": "Genesis 22:13",
+      "art": "art/isaac/ai7-ram.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Gen.22.13"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/ai-b7.mp3",
+          "vol": 0.42
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        },
+        {
+          "kit": "bloom",
+          "x": 0.3,
+          "y": 0.08,
+          "r": 0.2,
+          "color": "#fff0c0",
+          "intensity": 0.25,
+          "pulse": 0.1
+        },
+        {
+          "kit": "dust",
+          "count": 6,
+          "color": "#f0d8a0"
+        }
+      ],
+      "subject": [
+        12,
+        5,
+        82,
+        88
+      ],
+      "fitWidth": true
+    },
+    {
+      "id": "b8",
+      "label": "Jehovah-jireh",
+      "sub": "Genesis 22:14",
+      "art": "art/isaac/ai8-jireh.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Gen.22.14"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/ai-b8.mp3",
+          "vol": 0.42
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        },
+        {
+          "kit": "bloom",
+          "x": 0.67,
+          "y": 0.45,
+          "r": 0.16,
+          "color": "#ffa040",
+          "intensity": 0.4,
+          "pulse": 0.35
+        },
+        {
+          "kit": "mist",
+          "count": 6,
+          "color": "#c8b8a0",
+          "alpha": 0.05
+        }
+      ],
+      "subject": [
+        18,
+        8,
+        72,
+        90
+      ],
+      "fitWidth": true
+    },
+    {
+      "id": "b9",
+      "label": "As the Stars of the Heaven",
+      "sub": "Genesis 22:15–18",
+      "art": "art/isaac/ai9-stars.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Gen.22.15",
+        "Gen.22.16",
+        "Gen.22.17",
+        "Gen.22.18"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/ai-b9.mp3",
+          "vol": 0.42
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        },
+        {
+          "kit": "stars",
+          "count": 60,
+          "u0": 0,
+          "u1": 1,
+          "v0": 0,
+          "v1": 0.55,
+          "color": "#fff6e0",
+          "seed": 17
+        },
+        {
+          "kit": "bloom",
+          "x": 0.42,
+          "y": 0.6,
+          "r": 0.04,
+          "color": "#ff9040",
+          "intensity": 0.25,
+          "pulse": 0.3
+        }
+      ],
+      "subject": [
+        38,
+        10,
+        45,
+        90
+      ],
+      "fitWidth": true
+    },
+    {
+      "id": "b10",
+      "label": "They Went Together to Beer-sheba",
+      "sub": "Genesis 22:19",
+      "art": "art/isaac/ai10-home.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Gen.22.19"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/ai-b10.mp3",
+          "vol": 0.4
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        },
+        {
+          "kit": "bloom",
+          "x": 0.85,
+          "y": 0.12,
+          "r": 0.22,
+          "color": "#ffd890",
+          "intensity": 0.3,
+          "pulse": 0.1
+        },
+        {
+          "kit": "dust",
+          "count": 6,
+          "color": "#f0d8a0"
+        },
+        {
+          "kit": "birds",
+          "count": 5,
+          "v0": 0.06,
+          "v1": 0.22
+        }
+      ],
+      "subject": [
+        7,
+        4,
+        69,
+        94
+      ],
+      "fitWidth": true
+    }
+  ]
+}

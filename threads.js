@@ -19,7 +19,7 @@ async function verses(r){const p=parseR(r),out=[];try{const bk=await C.loadBook(
 async function refBlock(r,cls){const d=el('div','thref'+(cls?' '+cls:''));const a=el('a','thrl',labelR(r));a.href=hrefR(r);d.appendChild(a);
  const p=el('p','thrt');for(const [v,t] of await verses(r)){p.appendChild(el('sup','',String(v)));p.appendChild(document.createTextNode(t+' '))}d.appendChild(p);return d}
 function page(back){const s=el('section','page pset thpage');const x=el('a','xclose');x.href=back;x.setAttribute('aria-label','Close');x.innerHTML=C.I.x;s.appendChild(x);const t=document.createElement('div');t.innerHTML=C.top();while(t.firstChild)s.appendChild(t.firstChild);return s}
-const tag=(text,cls)=>el('span','thtag'+(cls?' '+cls:''),text);
+const tag=(text,cls,note)=>{const b=el('button','thtag'+(cls?' '+cls:''),text);b.type='button';b.dataset.tag=(cls==='disp'?'disputed':text.toLowerCase());if(note)b.dataset.note=note;b.setAttribute('aria-label',text+': what this tag means');return b};
 const subtle=text=>el('p','thsub',text);
 
 /* ---------- Prophecy Threads ---------- */
@@ -30,15 +30,15 @@ function prophecyList(cat){const s=page('#/');add(s,el('p','eyebrow','Study'),el
  PT.categories.forEach(c=>{const a=el('a','thcat'+(cat===c.id?' on':''),c.name);a.href='#/prophecy/'+c.id;nav.appendChild(a)});s.appendChild(nav);
  const cats=cat?PT.categories.filter(c=>c.id===cat):PT.categories;
  for(const c of cats){add(s,el('h2','h2',c.name),el('p','dim thcs',c.summary));const L=el('div','thlist');
-  for(const id of c.threadIds){const t=thrOf(id);if(!t)continue;const a=el('a','thitem');a.href='#/prophecy/t/'+t.id;add(a,el('b','',t.title));
+  for(const id of c.threadIds){const t=thrOf(id);if(!t)continue;const a=el('div','thitem');const tl=el('a','thtitle',t.title);tl.href='#/prophecy/t/'+t.id;a.appendChild(tl);
    const m=el('span','thmeta');m.appendChild(document.createTextNode(t.prophecy.map(labelR).join(', ')+'  ·  '+(t.fulfillment.length?t.fulfillment.map(labelR).join(', '):(t.fulfillmentStatus==='unsettled'?'Unsettled':''))));a.appendChild(m);
-   const tg=el('span','thtags');tg.appendChild(tag(t.confidence==='explicit'?'Explicit':'Traditional',t.confidence));if(t.disputed)tg.appendChild(tag('Disputed','disp'));a.appendChild(tg);L.appendChild(a)}
+   const tg=el('span','thtags');tg.appendChild(tag(t.confidence==='explicit'?'Explicit':'Traditional',t.confidence));if(t.disputed)tg.appendChild(tag('Disputed','disp',t.disputeNote));a.appendChild(tg);L.appendChild(a)}
   s.appendChild(L)}
  const lg=PT.confidenceLegend||{};if(lg.explicit||lg.traditional){const d=el('div','thlegend');if(lg.explicit)d.appendChild(subtle('Explicit: '+lg.explicit));if(lg.traditional)d.appendChild(subtle('Traditional: '+lg.traditional));s.appendChild(d)}
  C.view.replaceChildren(s)}
 async function prophecyThread(id){const t=thrOf(id);if(!t)return prophecyList();const c=catOf(t.category);const s=page('#/prophecy/'+t.category);
  add(s,el('p','eyebrow',c?c.name:'Prophecy Threads'),el('h1','display sm',t.title));
- const tg=el('div','thtags');tg.appendChild(tag(t.confidence==='explicit'?'Explicit':'Traditional',t.confidence));if(t.disputed)tg.appendChild(tag('Disputed','disp'));s.appendChild(tg);
+ const tg=el('div','thtags');tg.appendChild(tag(t.confidence==='explicit'?'Explicit':'Traditional',t.confidence));if(t.disputed)tg.appendChild(tag('Disputed','disp',t.disputeNote));s.appendChild(tg);
  s.appendChild(el('p','thsum',t.summary));
  const A=el('div','thcol');A.appendChild(el('h2','h2','Prophecy'));for(const r of t.prophecy)A.appendChild(await refBlock(r));
  const B=el('div','thcol');B.appendChild(el('h2','h2','Fulfillment'));
@@ -57,7 +57,7 @@ async function followChain(id,n){const c=chainOf(id);if(!c)return followList();c
  const prog=el('div','thprog');const bar=el('i');bar.style.width=Math.round(n/N*100)+'%';prog.appendChild(bar);s.appendChild(prog);
  s.appendChild(el('p','thstep','Stop '+n+' of '+N));
  const card=el('div','thstop');card.appendChild(await refBlock(st.ref));card.appendChild(el('p','thnote',st.note));
- const tg=el('div','thtags');if(st.typological)tg.appendChild(tag('Typological','trad'));if(st.disputed)tg.appendChild(tag('Disputed','disp'));if(tg.children.length)card.appendChild(tg);
+ const tg=el('div','thtags');if(st.typological)tg.appendChild(tag('Typological','trad'));if(st.disputed)tg.appendChild(tag('Disputed','disp',st.disputeNote));if(tg.children.length)card.appendChild(tg);
  if(st.disputed&&st.disputeNote)card.appendChild(subtle('Note: '+st.disputeNote));s.appendChild(card);
  const nav=el('div','thnav');
  const mk=(txt,to,dis,gold)=>{if(dis){const b=el('span','btn'+(gold?' gold':'')+' off',txt);b.setAttribute('aria-disabled','true');return b}const a=el('a','btn'+(gold?' gold':''),txt);a.href='#/follow-thread/'+c.id+'/'+to;return a};
@@ -67,30 +67,53 @@ async function followChain(id,n){const c=chainOf(id);if(!c)return followList();c
  C.view.replaceChildren(s)}
 
 /* ---------- reader markers ---------- */
-export function markReader(root,b,c){if(!PT&&!FT&&!MS.length)return;root.querySelectorAll('.v[data-v]').forEach(v=>{const key=b+'.'+c+'.'+v.dataset.v;const P=PT&&PT.byRef[key],F=FT&&FT.byRef[key];if(!P&&!F&&!extraHas(key))return;
-  const btn=el('button','thmark');btn.type='button';btn.dataset.thref=key;btn.setAttribute('aria-label','Threads for this verse');btn.title='Threads for this verse';v.appendChild(btn)})}
+let PMENU={},PNAME=x=>x;
+export function markReader(root,b,c,pm,pn){PMENU=pm||{};if(pn)PNAME=pn;root.querySelectorAll('.v[data-v]').forEach(v=>{const key=b+'.'+c+'.'+v.dataset.v;const P=PT&&PT.byRef[key],F=FT&&FT.byRef[key];if(!P&&!F&&!extraHas(key)&&!PMENU[key])return;
+  const btn=el('button','thmark');btn.type='button';btn.dataset.thref=key;btn.setAttribute('aria-label','More for this verse');btn.title='More for this verse';v.appendChild(btn)})}
 let sheetEl=null;
 function closeSheet(){if(sheetEl){sheetEl.remove();sheetEl=null;C.dropPanel()}}
-async function openMarker(key){const P=(PT&&PT.byRef[key])||[],F=(FT&&FT.byRef[key])||[];if(!P.length&&!F.length&&!extraHas(key))return;
+async function openMarker(key){const P=(PT&&PT.byRef[key])||[],F=(FT&&FT.byRef[key])||[];if(!P.length&&!F.length&&!extraHas(key)&&!PMENU[key])return;
  if(sheetEl)sheetEl.remove();else C.pushPanel();
  sheetEl=el('div','thsheet');const sc=el('div','scrim');sc.dataset.thclose='1';const card=el('div','thcard');card.setAttribute('role','dialog');
  const x=el('button','x');x.dataset.thclose='1';x.setAttribute('aria-label','Close');x.innerHTML=C.I.x;card.appendChild(x);
- add(card,el('p','eyebrow','Threads'),el('h2','h2',labelR(key)));
+ add(card,el('p','eyebrow','This verse'),el('h2','h2',labelR(key)));
+ if(PMENU[key]){const d=el('div','thsitem');d.appendChild(el('p','eyebrow','Places in this verse'));const w=el('div','hlinks');for(const id of PMENU[key]){const a=el('a','hchip place',PNAME(id));a.href='#/map/'+id;w.appendChild(a)}d.appendChild(w);card.appendChild(d)}
  const seen=new Set();
  for(const e of P){if(seen.has(e.id))continue;seen.add(e.id);const t=thrOf(e.id);if(!t)continue;const d=el('div','thsitem');d.appendChild(el('p','eyebrow','Prophecy thread'));
   const a=el('a','thsl',t.title);a.href='#/prophecy/t/'+t.id;d.appendChild(a);
   const m=el('p','thmeta');m.textContent='Prophecy: '+t.prophecy.map(labelR).join(', ')+'  ·  Fulfillment: '+(t.fulfillment.length?t.fulfillment.map(labelR).join(', '):(t.fulfillmentStatus==='unsettled'?'Unsettled':''));d.appendChild(m);
-  const tg=el('div','thtags');tg.appendChild(tag(t.confidence==='explicit'?'Explicit':'Traditional',t.confidence));if(t.disputed)tg.appendChild(tag('Disputed','disp'));d.appendChild(tg);card.appendChild(d)}
+  const tg=el('div','thtags');tg.appendChild(tag(t.confidence==='explicit'?'Explicit':'Traditional',t.confidence));if(t.disputed)tg.appendChild(tag('Disputed','disp',t.disputeNote));d.appendChild(tg);card.appendChild(d)}
  const seenF=new Set();
  for(const e of F){if(seenF.has(e.id))continue;seenF.add(e.id);const ch=chainOf(e.id);if(!ch)continue;const d=el('div','thsitem');d.appendChild(el('p','eyebrow','Follow the thread'));
   const a=el('a','thsl',ch.title);a.href='#/follow-thread/'+ch.id+'/'+(e.stop+1);d.appendChild(a);d.appendChild(el('p','thmeta','Stop '+(e.stop+1)+' of '+ch.stops.length+'  ·  '+labelR(ch.stops[e.stop].ref)));card.appendChild(d)}
  MS.forEach(m=>m.fill(card,key));
  sheetEl.appendChild(sc);sheetEl.appendChild(card);document.body.appendChild(sheetEl)}
 document.addEventListener('click',e=>{const m=e.target.closest('.thmark');if(m){e.preventDefault();e.stopPropagation();openMarker(m.dataset.thref);return}
- if(sheetEl){if(e.target.closest('[data-thclose]')){closeSheet();return}if(e.target.closest('.thsheet a')){sheetEl.remove();sheetEl=null;if(history.state&&history.state.panel)history.replaceState({lw:'app'},'')}}},true);
+ if(sheetEl){if(e.target.closest('[data-thclose]')){closeSheet();return}{const la=e.target.closest('.thsheet a[href^="#"]');if(la){e.preventDefault();sheetEl.remove();sheetEl=null;if(history.state&&history.state.panel&&window.lwPanelNav)window.lwPanelNav(la.getAttribute('href'));else location.hash=la.getAttribute('href')}}}},true);
 addEventListener('hashchange',()=>{if(sheetEl){sheetEl.remove();sheetEl=null}});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&sheetEl)closeSheet()});
 document.addEventListener('lw-closethreads',()=>{if(sheetEl){sheetEl.remove();sheetEl=null}});
 
 export async function threadsRoute(p){if(p[0]==='prophecy'){if(!PT)return false;if(p[1]==='t')await prophecyThread(p[2]);else prophecyList(p[1]&&catOf(p[1])?p[1]:null);return true}
  if(p[0]==='follow-thread'){if(!FT)return false;if(p[1])await followChain(p[1],p[2]);else followList();return true}return false}
+
+/* ---- tag cards (0.1.40) ---- */
+const TAGDEF={
+ explicit:()=>['Explicit',(PT&&PT.confidenceLegend&&PT.confidenceLegend.explicit)||''],
+ traditional:()=>['Traditional',(PT&&PT.confidenceLegend&&PT.confidenceLegend.traditional)||''],
+ typological:()=>['Typological',"A picture or pattern that points forward to a later person or event, read that way by interpretation rather than stated in the text."],
+ disputed:()=>['Disputed','Christians read this passage in different ways.']};
+function openTagCard(b){const k=b.dataset.tag,d=TAGDEF[k];if(!d)return;const [title,def]=d();
+ const old=document.querySelector('.tagcard');if(old)old.remove();else C.pushPanel();
+ const w=el('div','tagcard');w.setAttribute('role','dialog');w.setAttribute('aria-label',title);
+ const sc=el('div','scrim');sc.dataset.tagclose='1';const card=el('div','tagcardin');
+ const x=el('button','x');x.type='button';x.dataset.tagclose='1';x.setAttribute('aria-label','Close');x.innerHTML=C.I.x;card.appendChild(x);
+ card.appendChild(el('p','eyebrow','Tag'));card.appendChild(el('h2','h2',title));if(def)card.appendChild(el('p','tagdef',def));
+ if(k==='disputed'&&b.dataset.note){card.appendChild(el('p','eyebrow','About this one'));card.appendChild(el('p','tagnote',b.dataset.note))}
+ w.appendChild(sc);w.appendChild(card);document.body.appendChild(w)}
+function closeTagCard(back){const w=document.querySelector('.tagcard');if(!w)return;w.remove();if(back)C.dropPanel()}
+document.addEventListener('click',e=>{const t=e.target;if(!t.closest)return;
+ if(t.closest('[data-tagclose]')){e.preventDefault();e.stopPropagation();closeTagCard(true);return}
+ const b=t.closest('button.thtag[data-tag]');if(b){e.preventDefault();e.stopPropagation();openTagCard(b)}},true);
+addEventListener('lw-closethreads',()=>{});
+addEventListener('popstate',()=>{const w=document.querySelector('.tagcard');if(w&&!(history.state&&history.state.panel))w.remove()});

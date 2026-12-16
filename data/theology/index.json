@@ -1,0 +1,36 @@
+{
+ "_note": "Theology packs from Apollos (data-packs/theology), shipped unchanged. Tiers per Apollos tier-manifest v2: glossary Base; study-paths \"Start here\" Base, the other paths Theology; walkthroughs, book intros and word studies Theology. No lock UI yet.",
+ "packs": [
+  {
+   "id": "glossary",
+   "file": "data/theology/glossary.json",
+   "tier": "Base"
+  },
+  {
+   "id": "walkthroughs",
+   "file": "data/theology/walkthroughs.json",
+   "tier": "Theology"
+  },
+  {
+   "id": "study-paths",
+   "file": "data/theology/study-paths.json",
+   "tier": "Theology",
+   "pathTiers": {
+    "start-here": "Base",
+    "exegesis-paper": "Theology",
+    "word-study-basics": "Theology",
+    "map-of-theology": "Theology"
+   }
+  },
+  {
+   "id": "book-intros",
+   "file": "data/theology/book-intros.json",
+   "tier": "Theology"
+  },
+  {
+   "id": "word-study",
+   "file": "data/theology/word-study.json",
+   "tier": "Theology"
+  }
+ ]
+}

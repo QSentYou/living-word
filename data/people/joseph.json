@@ -34,7 +34,7 @@
    "hair": "Dark, curled",
    "beard": "None",
    "skin": "Warm olive-brown, Near Eastern",
-   "clothing": "Long-sleeved coat of many colours (Gen 37:3)",
+   "clothing": "Long-sleeved coat of many colours over a cream linen undertunic (Gen 37:3); stripped to the undertunic at the pit (Gen 37:23)",
    "props": [],
    "palette": "Rich reds, blue and ochre stripes",
    "marks": "The coat his father made",
@@ -43,7 +43,7 @@
   {
    "id": "vizier",
    "label": "Ruler of Egypt",
-   "age": "30 (Gen 41:46)",
+   "age": "30 at his investiture (Gen 41:46); about 39 when he makes himself known (Gen 41:46, 53; 45:6)",
    "build": "Tall, upright, “well favoured”",
    "heightCm": 178,
    "hair": "Dark, short in Egyptian style",
@@ -78,12 +78,14 @@
   {
    "label": "The coat and the dreams",
    "ref": "Gen.37.3",
-   "stage": "youth"
+   "stage": "youth",
+   "scene": "gen-37-45-joseph"
   },
   {
    "label": "Sold to the Ishmaelites",
    "ref": "Gen.37.28",
-   "stage": "youth"
+   "stage": "youth",
+   "scene": "gen-37-45-joseph"
   },
   {
    "label": "Interprets Pharaoh’s dreams",
@@ -93,12 +95,14 @@
   {
    "label": "Made ruler over Egypt",
    "ref": "Gen.41.41",
-   "stage": "vizier"
+   "stage": "vizier",
+   "scene": "gen-37-45-joseph"
   },
   {
    "label": "Makes himself known to his brothers",
    "ref": "Gen.45.3",
-   "stage": "vizier"
+   "stage": "vizier",
+   "scene": "gen-37-45-joseph"
   },
   {
    "label": "“God meant it unto good”",
@@ -114,6 +118,18 @@
   {
    "id": "pharaoh",
    "rel": "Served a Pharaoh of his day (a different king from the Exodus)"
+  },
+  {
+   "id": "judah",
+   "rel": "Brother (son of Leah)"
+  },
+  {
+   "id": "reuben",
+   "rel": "Eldest brother (son of Leah)"
+  },
+  {
+   "id": "benjamin",
+   "rel": "Full brother, son of Rachel"
   }
  ],
  "verses": [
@@ -415,5 +431,8 @@
   "Acts.7.18",
   "Heb.11.21",
   "Heb.11.22"
+ ],
+ "scenes": [
+  "gen-37-45-joseph"
  ]
 }

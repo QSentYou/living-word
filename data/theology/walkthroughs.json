@@ -1,0 +1,1393 @@
+{
+ "id": "theology-walkthroughs",
+ "title": "How to study a passage",
+ "version": 1,
+ "audience": "First-year students. 'do' and 'prompts' are always shown; 'facts' are the simple layer; 'deeper' shows in Advanced mode or on Go deeper.",
+ "refFormat": "Book.chapter.verse (book ids from site/data/books.json; ranges Book.chapter.start-end within one chapter)",
+ "note": "Instructions and questions are original. Every fact carries citations. Where careful readers differ, the fact is DISPUTED and lists the views without ruling.",
+ "citationFormat": "{src, ref|key|loc, check?, inRef?}; inRef = the Strong's number is tagged at that verse in the app's KJV data.",
+ "stepTypes": [
+  {
+   "id": "read",
+   "label": "Read"
+  },
+  {
+   "id": "observe",
+   "label": "Observe"
+  },
+  {
+   "id": "context",
+   "label": "Context"
+  },
+  {
+   "id": "words",
+   "label": "Key words"
+  },
+  {
+   "id": "crossrefs",
+   "label": "Cross-references"
+  },
+  {
+   "id": "interpret",
+   "label": "Interpret"
+  },
+  {
+   "id": "compare",
+   "label": "Check your work"
+  },
+  {
+   "id": "apply",
+   "label": "Respond"
+  }
+ ],
+ "walkthroughs": [
+  {
+   "id": "romans-3-21-26",
+   "title": "Romans 3:21–26: God's righteousness through faith",
+   "passage": "Rom.3.21-26",
+   "summary": "Eight steps through one of the most studied paragraphs in Paul, from first reading to your own summary.",
+   "steps": [
+    {
+     "id": "read",
+     "type": "read",
+     "title": "Read it twice",
+     "do": "Read Romans 3:21–26 straight through in the KJV, then again in the BSB. Do not look anything up yet.",
+     "prompts": [
+      "In one sentence, what has God done in these verses?",
+      "Which words did you not understand on the first reading?"
+     ],
+     "facts": [
+      {
+       "text": "Verse 21 opens with 'But now', marking a turn from what came before.",
+       "cites": [
+        {
+         "src": "kjv",
+         "ref": "Rom.3.21",
+         "check": "But now"
+        },
+        {
+         "src": "bsb",
+         "ref": "Rom.3.21",
+         "check": "But now"
+        }
+       ],
+       "disputed": false
+      }
+     ],
+     "refs": [
+      "Rom.3.21-26"
+     ],
+     "glossary": [],
+     "links": [
+      {
+       "label": "Open Romans 3:21",
+       "href": "#/read/Rom/3/21"
+      },
+      {
+       "label": "Read KJV and BSB side by side",
+       "href": "#/split"
+      }
+     ]
+    },
+    {
+     "id": "observe",
+     "type": "observe",
+     "title": "Observe before you interpret",
+     "do": "List what the passage says without explaining it yet: repeated words, who acts, who receives, and joining words like 'for', 'that' and 'being'.",
+     "prompts": [
+      "Who does the acting in verses 24 and 25, and who receives?",
+      "What do verses 25 and 26 say God wanted to show?"
+     ],
+     "facts": [
+      {
+       "text": "Seminary exegesis guides put observation first: observe before interpreting.",
+       "cites": [
+        {
+         "src": "covenant-seminary",
+         "loc": "Elements of Exegesis",
+         "check": "Observe before interpreting"
+        }
+       ],
+       "disputed": false
+      },
+      {
+       "text": "In the KJV, 'righteousness' appears in verses 21, 22, 25 and 26.",
+       "cites": [
+        {
+         "src": "kjv",
+         "ref": "Rom.3.21",
+         "check": "righteousness"
+        },
+        {
+         "src": "kjv",
+         "ref": "Rom.3.22",
+         "check": "righteousness"
+        },
+        {
+         "src": "kjv",
+         "ref": "Rom.3.25",
+         "check": "righteousness"
+        },
+        {
+         "src": "kjv",
+         "ref": "Rom.3.26",
+         "check": "righteousness"
+        }
+       ],
+       "disputed": false
+      },
+      {
+       "text": "'All' comes twice in verse 22 ('unto all and upon all') and again in verse 23 ('all have sinned').",
+       "cites": [
+        {
+         "src": "kjv",
+         "ref": "Rom.3.22",
+         "check": "unto all and upon all"
+        },
+        {
+         "src": "kjv",
+         "ref": "Rom.3.23",
+         "check": "For all have sinned"
+        }
+       ],
+       "disputed": false
+      }
+     ],
+     "refs": [
+      "Rom.3.21-26"
+     ],
+     "glossary": [
+      "observation",
+      "righteousness"
+     ],
+     "links": []
+    },
+    {
+     "id": "context",
+     "type": "context",
+     "title": "Read the verses around it",
+     "do": "Read Romans 3:9–20 before the passage and 3:27–4:3 after it. Note how the paragraph answers what comes before and leads into what follows.",
+     "prompts": [
+      "What problem does verse 20 state that verse 21 answers?",
+      "What conclusion do verses 27 and 28 draw?"
+     ],
+     "facts": [
+      {
+       "text": "Just before, Romans 3:20 says no flesh is justified by the deeds of the law.",
+       "cites": [
+        {
+         "src": "kjv",
+         "ref": "Rom.3.20",
+         "check": "by the deeds of the law there shall no flesh be justified"
+        }
+       ],
+       "disputed": false
+      },
+      {
+       "text": "Right after, verse 27 says boasting is excluded, and verse 28 concludes that a man is justified by faith without the deeds of the law.",
+       "cites": [
+        {
+         "src": "kjv",
+         "ref": "Rom.3.27",
+         "check": "It is excluded"
+        },
+        {
+         "src": "kjv",
+         "ref": "Rom.3.28",
+         "check": "justified by faith without the deeds of the law"
+        }
+       ],
+       "disputed": false
+      },
+      {
+       "text": "Romans 4 then turns to Abraham, who 'believed God'.",
+       "cites": [
+        {
+         "src": "kjv",
+         "ref": "Rom.4.3",
+         "check": "Abraham believed God"
+        }
+       ],
+       "disputed": false
+      }
+     ],
+     "refs": [
+      "Rom.3.20",
+      "Rom.3.27-28",
+      "Rom.4.3"
+     ],
+     "glossary": [
+      "context"
+     ],
+     "links": [
+      {
+       "label": "Open Romans 3:9",
+       "href": "#/read/Rom/3/9"
+      },
+      {
+       "label": "Open Romans 4",
+       "href": "#/read/Rom/4"
+      }
+     ]
+    },
+    {
+     "id": "words",
+     "type": "words",
+     "title": "Look up the key words",
+     "do": "Pick the words the paragraph turns on and look each one up by its Strong's number: tap the word in the reader, or search the number.",
+     "prompts": [
+      "Which of these words did you already know, and which surprised you?",
+      "How does knowing 'justified' and 'righteousness' are related words change how you read verse 24?"
+     ],
+     "facts": [
+      {
+       "text": "'Righteousness' (vv. 21–22) is Greek dikaiosune, Strong's G1343.",
+       "cites": [
+        {
+         "src": "strongs",
+         "loc": "G1343",
+         "check": "dikaiosune"
+        }
+       ],
+       "disputed": false
+      },
+      {
+       "text": "'Justified' (v. 24) is dikaioo, G1344; Strong notes both words come from the same root word, G1342.",
+       "cites": [
+        {
+         "src": "strongs",
+         "loc": "G1344",
+         "check": "dikaioo"
+        },
+        {
+         "src": "strongs",
+         "loc": "G1344",
+         "check": "from 1342"
+        },
+        {
+         "src": "strongs",
+         "loc": "G1343",
+         "check": "from 1342"
+        }
+       ],
+       "disputed": false
+      },
+      {
+       "text": "'Grace' (v. 24) is charis, G5485, and 'redemption' (v. 24) is apolutrosis, G629.",
+       "cites": [
+        {
+         "src": "strongs",
+         "loc": "G5485",
+         "check": "charis",
+         "inRef": "Rom.3.24"
+        },
+        {
+         "src": "strongs",
+         "loc": "G629",
+         "check": "apolutrosis",
+         "inRef": "Rom.3.24"
+        }
+       ],
+       "disputed": false
+      },
+      {
+       "text": "'Propitiation' (v. 25) is hilasterion, G2435. Strong includes 'the lid of the Ark' among its senses, and Hebrews 9:5 uses the same word for the mercy seat.",
+       "cites": [
+        {
+         "src": "strongs",
+         "loc": "G2435",
+         "check": "hilasterion",
+         "inRef": "Rom.3.25"
+        },
+        {
+         "src": "strongs",
+         "loc": "G2435",
+         "check": "the lid of the Ark",
+         "inRef": "Heb.9.5"
+        },
+        {
+         "src": "kjv",
+         "ref": "Heb.9.5",
+         "check": "mercyseat"
+        }
+       ],
+       "disputed": false
+      }
+     ],
+     "deeper": {
+      "text": "Do not build an argument on a word's root alone. D. A. Carson lists the 'root fallacy' among common word-study errors; let the sentence decide the meaning.",
+      "cites": [
+       {
+        "src": "wls-carson",
+        "loc": "Word Study Fallacies",
+        "check": "root fallacy"
+       }
+      ]
+     },
+     "refs": [
+      "Rom.3.24",
+      "Rom.3.25"
+     ],
+     "glossary": [
+      "word-study",
+      "strongs-number",
+      "justification",
+      "redemption",
+      "propitiation",
+      "grace"
+     ],
+     "links": [
+      {
+       "label": "Search G1343 (righteousness)",
+       "href": "#/search/G1343"
+      },
+      {
+       "label": "Search G2435 (hilasterion)",
+       "href": "#/search/G2435"
+      }
+     ]
+    },
+    {
+     "id": "crossrefs",
+     "type": "crossrefs",
+     "title": "Follow the cross-references",
+     "do": "Open the cross-references on verses 21 and 25. Keep the ones that explain a word or idea in this paragraph; skip the rest.",
+     "prompts": [
+      "Which cross-reference helped you most, and why?"
+     ],
+     "facts": [
+      {
+       "text": "Verse 21 says the law and the prophets witness to this righteousness; in Romans 4:3 Paul quotes Genesis 15:6 on Abraham's faith.",
+       "cites": [
+        {
+         "src": "kjv",
+         "ref": "Rom.3.21",
+         "check": "witnessed by the law and the prophets"
+        },
+        {
+         "src": "kjv",
+         "ref": "Rom.4.3",
+         "check": "Abraham believed God"
+        },
+        {
+         "src": "kjv",
+         "ref": "Gen.15.6",
+         "check": "he believed in the LORD"
+        }
+       ],
+       "disputed": false
+      },
+      {
+       "text": "Leviticus 16:14 describes blood sprinkled upon the mercy seat on the Day of Atonement.",
+       "cites": [
+        {
+         "src": "kjv",
+         "ref": "Lev.16.14",
+         "check": "upon the mercy seat"
+        }
+       ],
+       "disputed": false
+      },
+      {
+       "text": "1 John 2:2 also calls Christ 'the propitiation for our sins'.",
+       "cites": [
+        {
+         "src": "kjv",
+         "ref": "1John.2.2",
+         "check": "the propitiation for our sins"
+        }
+       ],
+       "disputed": false
+      }
+     ],
+     "refs": [
+      "Rom.4.3",
+      "Gen.15.6",
+      "Lev.16.14",
+      "1John.2.2"
+     ],
+     "glossary": [
+      "cross-reference",
+      "mercy-seat",
+      "day-of-atonement"
+     ],
+     "links": [
+      {
+       "label": "Open Leviticus 16:14",
+       "href": "#/read/Lev/16/14"
+      },
+      {
+       "label": "Open Genesis 15:6",
+       "href": "#/read/Gen/15/6"
+      }
+     ]
+    },
+    {
+     "id": "interpret",
+     "type": "interpret",
+     "title": "Say what it means",
+     "do": "Write two or three sentences on what the paragraph means. Then test your reading against the places where careful readers differ. Note the views; you do not have to settle them today.",
+     "prompts": [
+      "Does your summary explain how God can be both 'just' and 'the justifier' (v. 26)?",
+      "Which reading of verse 22 fits better with 'unto all and upon all them that believe', and why?"
+     ],
+     "facts": [
+      {
+       "text": "Verse 22 reads 'faith of Jesus Christ' in the KJV and 'faith in Jesus Christ' in the BSB; the Greek phrase can be taken either way.",
+       "cites": [
+        {
+         "src": "kjv",
+         "ref": "Rom.3.22",
+         "check": "by faith of Jesus Christ"
+        },
+        {
+         "src": "bsb",
+         "ref": "Rom.3.22",
+         "check": "through faith in Jesus Christ"
+        },
+        {
+         "src": "mounce-genitive",
+         "loc": "article",
+         "check": "either subjective or objective"
+        }
+       ],
+       "disputed": true,
+       "disputeNote": "Translators and scholars differ on whether the phrase means trust in Christ or Christ's own faithfulness.",
+       "views": [
+        {
+         "label": "Faith in Christ",
+         "summary": "Christ is the one believed in (an 'objective genitive'). Most translations take it this way.",
+         "cites": [
+          {
+           "src": "mounce-genitive",
+           "loc": "article",
+           "check": "Most translations believe it is the latter"
+          }
+         ]
+        },
+        {
+         "label": "Faithfulness of Christ",
+         "summary": "The phrase speaks of Christ's own faith or faithfulness (a 'subjective genitive'), as the KJV's 'faith of' and the NET's 'faithfulness of' allow.",
+         "cites": [
+          {
+           "src": "mounce-genitive",
+           "loc": "article",
+           "check": "it refers to the faith produced by Jesus, his own faith"
+          },
+          {
+           "src": "mounce-genitive",
+           "loc": "article",
+           "check": "the faithfulness of Jesus Christ"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "text": "Verse 25 renders hilasterion as 'propitiation' (KJV) and 'atoning sacrifice' (BSB).",
+       "cites": [
+        {
+         "src": "kjv",
+         "ref": "Rom.3.25",
+         "check": "propitiation"
+        },
+        {
+         "src": "bsb",
+         "ref": "Rom.3.25",
+         "check": "atoning sacrifice"
+        }
+       ],
+       "disputed": true,
+       "disputeNote": "Scholars debate whether the word here stresses turning away God's wrath (propitiation) or removing sin (expiation).",
+       "views": [
+        {
+         "label": "Propitiation",
+         "summary": "The sacrifice turns away God's just wrath against sin. Leon Morris argued this from the weight Romans puts on God's wrath (see Romans 1:18).",
+         "cites": [
+          {
+           "src": "wiki-propitiation",
+           "loc": "Reformation theology",
+           "check": "challenged by Leon Morris"
+          },
+          {
+           "src": "wiki-propitiation",
+           "loc": "Reformation theology",
+           "check": "focus in the book of Romans on God's wrath"
+          },
+          {
+           "src": "kjv",
+           "ref": "Rom.1.18",
+           "check": "the wrath of God is revealed"
+          }
+         ]
+        },
+        {
+         "label": "Expiation",
+         "summary": "The sacrifice cleanses or removes sin. C. H. Dodd argued this in 1935 from how the Greek Old Testament uses the word group.",
+         "cites": [
+          {
+           "src": "wiki-propitiation",
+           "loc": "Reformation theology",
+           "check": "put forward by British scholar C. H. Dodd in 1935"
+          },
+          {
+           "src": "wiki-propitiation",
+           "loc": "Reformation theology",
+           "check": "translated with words that mean"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "text": "What 'justified' (v. 24) includes is a point where Protestant and Roman Catholic teaching differ; the glossary entry sets out both views.",
+       "cites": [
+        {
+         "src": "wcf",
+         "loc": "11.1",
+         "check": "not by infusing righteousness into them"
+        },
+        {
+         "src": "trent",
+         "loc": "6",
+         "check": "not remission of sins merely"
+        }
+       ],
+       "disputed": false
+      }
+     ],
+     "refs": [
+      "Rom.3.22",
+      "Rom.3.25",
+      "Rom.3.26",
+      "Rom.1.18"
+     ],
+     "glossary": [
+      "interpretation",
+      "justification",
+      "propitiation",
+      "faith"
+     ],
+     "links": []
+    },
+    {
+     "id": "compare",
+     "type": "compare",
+     "title": "Check your work",
+     "do": "Only now read Matthew Henry on Romans 3 and Easton's article on justification. Mark where they agree with your notes and what they saw that you missed.",
+     "prompts": [
+      "What is one thing you would now change in your summary?"
+     ],
+     "facts": [
+      {
+       "text": "Exegesis guides advise reading commentaries after your own study, then correcting, refining and confirming your reading.",
+       "cites": [
+        {
+         "src": "covenant-seminary",
+         "loc": "Elements of Exegesis",
+         "check": "secondary sources (e.g., commentaries"
+        },
+        {
+         "src": "covenant-seminary",
+         "loc": "Elements of Exegesis",
+         "check": "Correct, refine, and confirm your exegesis based upon your research"
+        }
+       ],
+       "disputed": false
+      },
+      {
+       "text": "The app's Library includes Matthew Henry's Concise Commentary and Easton's Bible Dictionary, both public domain.",
+       "cites": [
+        {
+         "src": "app-credits",
+         "check": "Matthew Henry's Concise Commentary"
+        },
+        {
+         "src": "app-credits",
+         "check": "Easton"
+        }
+       ],
+       "disputed": false
+      }
+     ],
+     "refs": [],
+     "glossary": [
+      "commentary"
+     ],
+     "links": [
+      {
+       "label": "Matthew Henry on Romans 3",
+       "href": "#/library/mhcc/Rom/3"
+      },
+      {
+       "label": "Easton: Justification",
+       "href": "#/library/easton/Justification"
+      },
+      {
+       "label": "Doctrine: Salvation",
+       "href": "#/library/doctrine/salvation"
+      }
+     ]
+    },
+    {
+     "id": "respond",
+     "type": "apply",
+     "title": "Respond",
+     "do": "Write one line of response: praise, confession, trust, or a question to bring to your pastor or professor. Save it as a note on verse 24.",
+     "prompts": [
+      "What do verses 22–24 say about who can be made right with God?",
+      "What question would you bring to class?"
+     ],
+     "facts": [],
+     "refs": [
+      "Rom.3.22-24"
+     ],
+     "glossary": [],
+     "links": [
+      {
+       "label": "Your notes",
+       "href": "#/study"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "psalm-136",
+   "title": "Psalm 136: His mercy endures for ever",
+   "passage": "Ps.136.1-26",
+   "summary": "Six steps through a psalm built on one refrain, with a first Hebrew word study on H2617.",
+   "steps": [
+    {
+     "id": "read",
+     "type": "read",
+     "title": "Read it aloud",
+     "do": "Read Psalm 136 aloud. If you can, read it with someone: one reads the first half of each verse, the other answers with the refrain.",
+     "prompts": [
+      "What feeling does the repeated line leave you with?"
+     ],
+     "facts": [],
+     "refs": [
+      "Ps.136.1-26"
+     ],
+     "glossary": [],
+     "links": [
+      {
+       "label": "Open Psalm 136",
+       "href": "#/read/Ps/136"
+      }
+     ]
+    },
+    {
+     "id": "observe",
+     "type": "observe",
+     "title": "Notice the pattern",
+     "do": "Write down what repeats and what changes from verse to verse.",
+     "prompts": [
+      "What three titles for God appear in verses 1–3?",
+      "Which verse surprised you most, and why?"
+     ],
+     "facts": [
+      {
+       "text": "Every verse ends with the same refrain: in the KJV 'for his mercy endureth for ever', in the BSB 'His loving devotion endures forever'.",
+       "cites": [
+        {
+         "src": "kjv",
+         "ref": "Ps.136.1-26",
+         "check": "for his mercy endureth for ever"
+        },
+        {
+         "src": "bsb",
+         "ref": "Ps.136.1-26",
+         "check": "His loving devotion endures forever"
+        }
+       ],
+       "disputed": false
+      },
+      {
+       "text": "Verses 1–3 call the reader to give thanks to the LORD, the God of gods and the Lord of lords.",
+       "cites": [
+        {
+         "src": "kjv",
+         "ref": "Ps.136.1",
+         "check": "O give thanks unto the LORD"
+        },
+        {
+         "src": "kjv",
+         "ref": "Ps.136.2",
+         "check": "God of gods"
+        },
+        {
+         "src": "kjv",
+         "ref": "Ps.136.3",
+         "check": "Lord of lords"
+        }
+       ],
+       "disputed": false
+      }
+     ],
+     "refs": [],
+     "glossary": [
+      "observation"
+     ],
+     "links": []
+    },
+    {
+     "id": "context",
+     "type": "context",
+     "title": "Trace the story",
+     "do": "Mark the verses in groups by what God does in them. Give each group a short heading of your own.",
+     "prompts": [
+      "Why might a psalm of thanks retell Israel's history?"
+     ],
+     "facts": [
+      {
+       "text": "The psalm moves from creation (the heavens, sun, moon and stars) to the exodus from Egypt and the crossing of the Red Sea.",
+       "cites": [
+        {
+         "src": "kjv",
+         "ref": "Ps.136.5",
+         "check": "made the heavens"
+        },
+        {
+         "src": "kjv",
+         "ref": "Ps.136.9",
+         "check": "The moon and stars to rule by night"
+        },
+        {
+         "src": "kjv",
+         "ref": "Ps.136.10",
+         "check": "smote Egypt"
+        },
+        {
+         "src": "kjv",
+         "ref": "Ps.136.13",
+         "check": "divided the Red sea"
+        }
+       ],
+       "disputed": false
+      },
+      {
+       "text": "It goes on to the wilderness and the gift of the land, then to God remembering His people and giving food to all flesh.",
+       "cites": [
+        {
+         "src": "kjv",
+         "ref": "Ps.136.16",
+         "check": "led his people through the wilderness"
+        },
+        {
+         "src": "kjv",
+         "ref": "Ps.136.21",
+         "check": "gave their land for an heritage"
+        },
+        {
+         "src": "kjv",
+         "ref": "Ps.136.23",
+         "check": "remembered us in our low estate"
+        },
+        {
+         "src": "kjv",
+         "ref": "Ps.136.25",
+         "check": "giveth food to all flesh"
+        }
+       ],
+       "disputed": false
+      }
+     ],
+     "refs": [
+      "Ps.136.4-9",
+      "Ps.136.10-15",
+      "Ps.136.16-22",
+      "Ps.136.23-25"
+     ],
+     "glossary": [
+      "context"
+     ],
+     "links": []
+    },
+    {
+     "id": "words",
+     "type": "words",
+     "title": "Your first Hebrew word study",
+     "do": "Tap 'mercy' in the refrain, or search H2617. Read the short definition, then scan other verses that use the same number.",
+     "prompts": [
+      "Which English word best fits the refrain to you: mercy, kindness or loving devotion? Why?"
+     ],
+     "facts": [
+      {
+       "text": "The word behind 'mercy' in the refrain is Hebrew H2617; Strong spells it checed. The app's KJV tags it in all 26 verses.",
+       "cites": [
+        {
+         "src": "strongs",
+         "loc": "H2617",
+         "check": "checed",
+         "inRef": "Ps.136.1-26"
+        }
+       ],
+       "disputed": false
+      },
+      {
+       "text": "Strong defines it as kindness and lists KJV renderings that include mercy, kindness and lovingkindness.",
+       "cites": [
+        {
+         "src": "strongs",
+         "loc": "H2617",
+         "check": "kindness"
+        },
+        {
+         "src": "strongs",
+         "loc": "H2617",
+         "check": "(loving-)kindness, merciful (kindness), mercy"
+        }
+       ],
+       "disputed": false
+      },
+      {
+       "text": "The KJV renders it 'mercy' in this psalm; the BSB renders it 'loving devotion'.",
+       "cites": [
+        {
+         "src": "kjv",
+         "ref": "Ps.136.1",
+         "check": "mercy"
+        },
+        {
+         "src": "bsb",
+         "ref": "Ps.136.1",
+         "check": "loving devotion"
+        }
+       ],
+       "disputed": false
+      }
+     ],
+     "deeper": {
+      "text": "Hebrew and Greek numbers overlap (G2617 is a different, Greek word), so always search with the H. A definition gives the range of meaning; each verse's context shows which part of that range is in view.",
+      "cites": [
+       {
+        "src": "strongs",
+        "loc": "G2617"
+       },
+       {
+        "src": "strongs",
+        "loc": "H2617"
+       },
+       {
+        "src": "wls-carson",
+        "loc": "Word Study Fallacies",
+        "check": "Word Study Fallacies"
+       }
+      ]
+     },
+     "refs": [],
+     "glossary": [
+      "mercy",
+      "strongs-number",
+      "transliteration",
+      "word-study",
+      "lexicon"
+     ],
+     "links": [
+      {
+       "label": "Search H2617",
+       "href": "#/search/H2617"
+      }
+     ]
+    },
+    {
+     "id": "crossrefs",
+     "type": "crossrefs",
+     "title": "Hear the refrain elsewhere",
+     "do": "Read the verses below and note who is speaking and what is happening when the refrain is used.",
+     "prompts": [
+      "What do these settings have in common?"
+     ],
+     "facts": [
+      {
+       "text": "The same refrain appears in Psalm 118:1 and 2 Chronicles 7:3.",
+       "cites": [
+        {
+         "src": "kjv",
+         "ref": "Ps.118.1",
+         "check": "his mercy endureth for ever"
+        },
+        {
+         "src": "kjv",
+         "ref": "2Chr.7.3",
+         "check": "his mercy endureth for ever"
+        }
+       ],
+       "disputed": false
+      },
+      {
+       "text": "Lamentations 3:22 uses the same Hebrew word in 'It is of the LORD'S mercies that we are not consumed'.",
+       "cites": [
+        {
+         "src": "strongs",
+         "loc": "H2617",
+         "inRef": "Lam.3.22"
+        },
+        {
+         "src": "kjv",
+         "ref": "Lam.3.22",
+         "check": "mercies that we are not consumed"
+        }
+       ],
+       "disputed": false
+      }
+     ],
+     "refs": [
+      "Ps.118.1",
+      "2Chr.7.3",
+      "Lam.3.22"
+     ],
+     "glossary": [
+      "cross-reference"
+     ],
+     "links": [
+      {
+       "label": "Open 2 Chronicles 7:3",
+       "href": "#/read/2Chr/7/3"
+      },
+      {
+       "label": "Open Lamentations 3:22",
+       "href": "#/read/Lam/3/22"
+      }
+     ]
+    },
+    {
+     "id": "respond",
+     "type": "apply",
+     "title": "Write your own verse",
+     "do": "Write one verse about something God has done in your life, and answer it with the refrain.",
+     "prompts": [
+      "Which verse of the psalm would you like to remember this week?"
+     ],
+     "facts": [],
+     "refs": [],
+     "glossary": [],
+     "links": [
+      {
+       "label": "Your notes",
+       "href": "#/study"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "1-john-4-7-12",
+   "title": "1 John 4:7–12: God is love",
+   "passage": "1John.4.7-12",
+   "summary": "Six steps through a short, dense paragraph, with a Greek word study on agape and agapao and a warning about over-reading words.",
+   "steps": [
+    {
+     "id": "read",
+     "type": "read",
+     "title": "Read it slowly",
+     "do": "Read 1 John 4:7–12 twice. The second time, pause at the end of every verse.",
+     "prompts": [
+      "What reason for loving one another does the passage give?"
+     ],
+     "facts": [],
+     "refs": [
+      "1John.4.7-12"
+     ],
+     "glossary": [],
+     "links": [
+      {
+       "label": "Open 1 John 4:7",
+       "href": "#/read/1John/4/7"
+      }
+     ]
+    },
+    {
+     "id": "observe",
+     "type": "observe",
+     "title": "Observe the statements about God",
+     "do": "List every statement the paragraph makes about God, then every statement about 'us'.",
+     "prompts": [
+      "How do verses 9 and 10 define love?",
+      "What does verse 11 ask in response?"
+     ],
+     "facts": [
+      {
+       "text": "The paragraph says 'love is of God' (v. 7) and 'God is love' (v. 8).",
+       "cites": [
+        {
+         "src": "kjv",
+         "ref": "1John.4.7",
+         "check": "love is of God"
+        },
+        {
+         "src": "kjv",
+         "ref": "1John.4.8",
+         "check": "God is love"
+        }
+       ],
+       "disputed": false
+      },
+      {
+       "text": "It says God sent His only begotten Son (v. 9) to be the propitiation for our sins (v. 10).",
+       "cites": [
+        {
+         "src": "kjv",
+         "ref": "1John.4.9",
+         "check": "sent his only begotten Son"
+        },
+        {
+         "src": "kjv",
+         "ref": "1John.4.10",
+         "check": "the propitiation for our sins"
+        }
+       ],
+       "disputed": false
+      },
+      {
+       "text": "It ends: no man has seen God at any time, but if we love one another, God dwells in us (v. 12).",
+       "cites": [
+        {
+         "src": "kjv",
+         "ref": "1John.4.12",
+         "check": "No man hath seen God at any time"
+        },
+        {
+         "src": "kjv",
+         "ref": "1John.4.12",
+         "check": "God dwelleth in us"
+        }
+       ],
+       "disputed": false
+      }
+     ],
+     "refs": [],
+     "glossary": [
+      "observation",
+      "love"
+     ],
+     "links": []
+    },
+    {
+     "id": "context",
+     "type": "context",
+     "title": "Read the chapter around it",
+     "do": "Read all of 1 John 4. Note what comes before the paragraph and what follows it.",
+     "prompts": [
+      "How does verse 20 put verses 7–12 into practice?"
+     ],
+     "facts": [
+      {
+       "text": "The chapter opens by telling readers to try (test) the spirits.",
+       "cites": [
+        {
+         "src": "kjv",
+         "ref": "1John.4.1",
+         "check": "try the spirits"
+        }
+       ],
+       "disputed": false
+      },
+      {
+       "text": "It closes by saying that a man who claims to love God but hates his brother is a liar.",
+       "cites": [
+        {
+         "src": "kjv",
+         "ref": "1John.4.20",
+         "check": "he is a liar"
+        }
+       ],
+       "disputed": false
+      }
+     ],
+     "refs": [
+      "1John.4.1",
+      "1John.4.20"
+     ],
+     "glossary": [
+      "context"
+     ],
+     "links": [
+      {
+       "label": "Open 1 John 4",
+       "href": "#/read/1John/4"
+      }
+     ]
+    },
+    {
+     "id": "words",
+     "type": "words",
+     "title": "Agape and agapao",
+     "do": "Tap 'love' in verse 7 and look at the Strong's number. Then search G25 and scan how widely the verb is used.",
+     "prompts": [
+      "Do any uses of G25 surprise you?"
+     ],
+     "facts": [
+      {
+       "text": "In verse 7 the app's KJV tags both agapao (G25, the verb 'to love') and agape (G26, the noun 'love').",
+       "cites": [
+        {
+         "src": "strongs",
+         "loc": "G25",
+         "check": "agapao",
+         "inRef": "1John.4.7"
+        },
+        {
+         "src": "strongs",
+         "loc": "G26",
+         "check": "agape",
+         "inRef": "1John.4.7"
+        }
+       ],
+       "disputed": false
+      },
+      {
+       "text": "Strong defines agape as 'love, i.e. affection or benevolence'.",
+       "cites": [
+        {
+         "src": "strongs",
+         "loc": "G26",
+         "check": "love, i.e. affection or benevolence"
+        }
+       ],
+       "disputed": false
+      },
+      {
+       "text": "The same verb also describes wrong loves: men 'loved darkness' (John 3:19), and Demas 'loved this present world' (2 Timothy 4:10). The word by itself does not make a love holy.",
+       "cites": [
+        {
+         "src": "strongs",
+         "loc": "G25",
+         "inRef": "John.3.19"
+        },
+        {
+         "src": "strongs",
+         "loc": "G25",
+         "inRef": "2Tim.4.10"
+        },
+        {
+         "src": "kjv",
+         "ref": "John.3.19",
+         "check": "loved darkness"
+        },
+        {
+         "src": "kjv",
+         "ref": "2Tim.4.10",
+         "check": "loved this present world"
+        }
+       ],
+       "disputed": false
+      }
+     ],
+     "deeper": {
+      "text": "A common mistake is to say agape always means a special, divine kind of love. D. A. Carson lists word-study errors like this; the verses above show context, not the word alone, sets the meaning. Strong (1890) compares agapao with phileo (G5368).",
+      "cites": [
+       {
+        "src": "wls-carson",
+        "loc": "Word Study Fallacies",
+        "check": "Word Study Fallacies"
+       },
+       {
+        "src": "strongs",
+        "loc": "G25",
+        "check": "Compare 5368"
+       },
+       {
+        "src": "strongs",
+        "loc": "G5368",
+        "check": "while 25 is wider"
+       }
+      ]
+     },
+     "refs": [
+      "John.3.19",
+      "2Tim.4.10"
+     ],
+     "glossary": [
+      "love",
+      "word-study",
+      "strongs-number"
+     ],
+     "links": [
+      {
+       "label": "Search G26 (agape)",
+       "href": "#/search/G26"
+      },
+      {
+       "label": "Search G25 (agapao)",
+       "href": "#/search/G25"
+      }
+     ]
+    },
+    {
+     "id": "crossrefs",
+     "type": "crossrefs",
+     "title": "Compare John's Gospel",
+     "do": "Read John 3:16 and John 1:18 next to this paragraph.",
+     "prompts": [
+      "What does each Gospel verse add to 1 John 4:9 and 4:12?"
+     ],
+     "facts": [
+      {
+       "text": "John 3:16 also speaks of God giving His only begotten Son because He loved the world.",
+       "cites": [
+        {
+         "src": "kjv",
+         "ref": "John.3.16",
+         "check": "God so loved the world"
+        },
+        {
+         "src": "kjv",
+         "ref": "John.3.16",
+         "check": "only begotten Son"
+        }
+       ],
+       "disputed": false
+      },
+      {
+       "text": "In the KJV, 'No man hath seen God at any time' appears in both 1 John 4:12 and John 1:18.",
+       "cites": [
+        {
+         "src": "kjv",
+         "ref": "1John.4.12",
+         "check": "No man hath seen God at any time"
+        },
+        {
+         "src": "kjv",
+         "ref": "John.1.18",
+         "check": "No man hath seen God at any time"
+        }
+       ],
+       "disputed": false
+      },
+      {
+       "text": "Verse 10 repeats 'the propitiation for our sins' from 1 John 2:2.",
+       "cites": [
+        {
+         "src": "kjv",
+         "ref": "1John.4.10",
+         "check": "the propitiation for our sins"
+        },
+        {
+         "src": "kjv",
+         "ref": "1John.2.2",
+         "check": "the propitiation for our sins"
+        }
+       ],
+       "disputed": false
+      }
+     ],
+     "refs": [
+      "John.3.16",
+      "John.1.18",
+      "1John.2.2"
+     ],
+     "glossary": [
+      "cross-reference",
+      "propitiation"
+     ],
+     "links": [
+      {
+       "label": "Open John 3:16",
+       "href": "#/read/John/3/16"
+      },
+      {
+       "label": "Open John 1:18",
+       "href": "#/read/John/1/18"
+      }
+     ]
+    },
+    {
+     "id": "respond",
+     "type": "apply",
+     "title": "Interpret and respond",
+     "do": "Write two sentences: what the paragraph says love is, and one way to show it this week.",
+     "prompts": [
+      "If no one has seen God (v. 12), how does this paragraph say He is made known?"
+     ],
+     "facts": [],
+     "refs": [
+      "1John.4.12"
+     ],
+     "glossary": [
+      "interpretation"
+     ],
+     "links": [
+      {
+       "label": "Your notes",
+       "href": "#/study"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "counts": {
+  "walkthroughs": 3,
+  "steps": 20,
+  "facts": 39,
+  "disputedFacts": 2
+ },
+ "sources": {
+  "app-credits": {
+   "title": "Living Word CREDITS.md (data provenance of the app's own files)",
+   "kind": "credits",
+   "license": "App documentation"
+  },
+  "bsb": {
+   "title": "Berean Standard Bible, as shipped in site/data/bsb",
+   "kind": "scripture",
+   "license": "Public domain (dedicated by the Berean Bible translation committee, 2023)",
+   "url": "https://berean.bible/terms.htm"
+  },
+  "covenant-seminary": {
+   "title": "Covenant Theological Seminary library, \"Writing Exegetical Papers\"",
+   "kind": "cached",
+   "cache": "covenant_exegetical.md",
+   "license": "Copyright its owner; cited only",
+   "url": "https://covenantseminary.libguides.com/exegetical-papers"
+  },
+  "kjv": {
+   "title": "King James Version (1769 text), as shipped in site/data/kjv",
+   "kind": "scripture",
+   "license": "Public domain"
+  },
+  "mounce-genitive": {
+   "title": "Bill Mounce, \"How can the genitive mean 'in' (Gal 2:16)?\" (blog, accessed 2026-12-15)",
+   "kind": "cached",
+   "cache": "mounce_genitive.md",
+   "license": "Copyright its owner; cited only",
+   "url": "https://billmounce.com/blog/mwm/how-can-the-genitive-mean-gal-2-16"
+  },
+  "strongs": {
+   "title": "James Strong, Exhaustive Concordance Hebrew and Greek dictionaries (1890), as shipped in site/data/strongs",
+   "kind": "strongs",
+   "license": "Public domain (CrossWire SWORD modules)"
+  },
+  "trent": {
+   "title": "Canons and Decrees of the Council of Trent, tr. J. Waterworth (1848)",
+   "kind": "cached",
+   "cachePattern": "trent{loc}.md",
+   "license": "Public domain translation",
+   "url": "https://www.papalencyclicals.net/councils/trent/"
+  },
+  "wcf": {
+   "title": "Westminster Confession of Faith (1646), text as published by the Orthodox Presbyterian Church",
+   "kind": "cached",
+   "cache": "wcf_opc.md",
+   "license": "Confession text public domain; cited by chapter.section",
+   "url": "https://www.opc.org/wcf.html"
+  },
+  "wiki-propitiation": {
+   "title": "Wikipedia, \"Propitiation\" (accessed 2026-12-15)",
+   "kind": "cached",
+   "cache": "wiki_propitiation.md",
+   "license": "CC BY-SA 4.0; cited only",
+   "url": "https://en.wikipedia.org/wiki/Propitiation"
+  },
+  "wls-carson": {
+   "title": "Wisconsin Lutheran Seminary, review of D. A. Carson, Exegetical Fallacies (1996)",
+   "kind": "cached",
+   "cache": "wls_carson.md",
+   "license": "Copyright its owner; cited only",
+   "url": "https://www.wls.edu/review-exegetical-fallacies/"
+  }
+ }
+}

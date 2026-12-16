@@ -1,0 +1,2190 @@
+{
+ "id": "routes",
+ "version": "0.1.0",
+ "certaintyLegend": "Per stop: the identification of the place (certain, probable, traditional, uncertain, unknown). Unknown stops have no coordinates; do not draw a line through them.",
+ "appPlaceIdentification": {
+  "red-sea": "uncertain",
+  "sinai": "traditional",
+  "kadesh": "probable",
+  "eden": "unknown",
+  "ararat": "uncertain",
+  "goshen": "probable",
+  "midian": "probable",
+  "nebo": "traditional",
+  "sodom": "unknown",
+  "ur": "certain",
+  "haran": "certain"
+ },
+ "routes": [
+  {
+   "id": "abraham",
+   "title": "Abraham's journeys",
+   "summary": "From Ur to Haran and into Canaan, down to Egypt and back, and through the southern hill country, in the order Genesis gives.",
+   "refs": [
+    "Gen.11.31",
+    "Gen.12.1-10",
+    "Gen.13.1-18",
+    "Gen.14.14-15",
+    "Gen.20.1",
+    "Gen.22.2",
+    "Gen.22.19",
+    "Gen.25.9"
+   ],
+   "disputed": false,
+   "drawLine": true,
+   "stops": [
+    {
+     "n": 1,
+     "placeId": "ur",
+     "ref": "Gen.11.31",
+     "certainty": "certain",
+     "note": "Leaves Ur with Terah."
+    },
+    {
+     "n": 2,
+     "placeId": "haran",
+     "ref": "Gen.11.31",
+     "certainty": "certain",
+     "note": "The family settles in Haran."
+    },
+    {
+     "n": 3,
+     "placeId": "shechem",
+     "ref": "Gen.12.6",
+     "certainty": "certain",
+     "note": "The oak of Moreh at Shechem."
+    },
+    {
+     "n": 4,
+     "placeId": "bethel",
+     "ref": "Gen.12.8",
+     "certainty": "certain",
+     "note": "Altar between Bethel and Ai."
+    },
+    {
+     "n": 5,
+     "placeId": "ai",
+     "ref": "Gen.12.8",
+     "certainty": "uncertain"
+    },
+    {
+     "n": 6,
+     "placeId": "negev",
+     "ref": "Gen.12.9",
+     "certainty": "certain",
+     "note": "Moves on toward the south (Negev)."
+    },
+    {
+     "n": 7,
+     "placeId": "egypt",
+     "ref": "Gen.12.10",
+     "certainty": "certain",
+     "note": "Goes down in a famine."
+    },
+    {
+     "n": 8,
+     "placeId": "negev",
+     "ref": "Gen.13.1",
+     "certainty": "certain",
+     "note": "Returns into the south."
+    },
+    {
+     "n": 9,
+     "placeId": "bethel",
+     "ref": "Gen.13.3",
+     "certainty": "certain",
+     "note": "Back to the altar near Bethel."
+    },
+    {
+     "n": 10,
+     "placeId": "mamre",
+     "ref": "Gen.13.18",
+     "certainty": "traditional",
+     "note": "Settles by the oaks of Mamre."
+    },
+    {
+     "n": 11,
+     "placeId": "dan",
+     "ref": "Gen.14.14",
+     "certainty": "certain",
+     "note": "Pursues the eastern kings."
+    },
+    {
+     "n": 12,
+     "placeId": "hobah",
+     "ref": "Gen.14.15",
+     "certainty": "unknown",
+     "note": "Chases them past Damascus."
+    },
+    {
+     "n": 13,
+     "placeId": "gerar",
+     "ref": "Gen.20.1",
+     "certainty": "probable",
+     "note": "Sojourns in Gerar."
+    },
+    {
+     "n": 14,
+     "placeId": "beersheba",
+     "ref": "Gen.21.31",
+     "certainty": "certain"
+    },
+    {
+     "n": 15,
+     "placeId": "moriah",
+     "ref": "Gen.22.2",
+     "certainty": "traditional",
+     "note": "The testing of Abraham."
+    },
+    {
+     "n": 16,
+     "placeId": "beersheba",
+     "ref": "Gen.22.19",
+     "certainty": "certain",
+     "note": "Dwells at Beersheba."
+    },
+    {
+     "n": 17,
+     "placeId": "hebron",
+     "ref": "Gen.23.2",
+     "certainty": "certain",
+     "note": "Sarah dies at Hebron."
+    },
+    {
+     "n": 18,
+     "placeId": "machpelah",
+     "ref": "Gen.25.9",
+     "certainty": "traditional",
+     "note": "Buried in the cave of Machpelah."
+    }
+   ]
+  },
+  {
+   "id": "exodus",
+   "title": "The Exodus stations (Numbers 33)",
+   "summary": "The camps of Israel from Rameses to the plains of Moab, in the order of Numbers 33. Most stations cannot be located, so this is a list of stops, not a drawn line.",
+   "refs": [
+    "Num.33.1-49"
+   ],
+   "disputed": true,
+   "disputeNote": "The route of the Exodus is heavily disputed (northern, central and southern routes; the location of Mount Sinai itself is debated). Stations whose locations are unknown have no coordinates and must not be joined by a line on a map.",
+   "drawLine": false,
+   "stops": [
+    {
+     "n": 1,
+     "placeId": "goshen",
+     "ref": "Num.33.3",
+     "certainty": "probable",
+     "note": "Rameses."
+    },
+    {
+     "n": 2,
+     "placeId": "succoth-egypt",
+     "ref": "Num.33.5",
+     "certainty": "uncertain"
+    },
+    {
+     "n": 3,
+     "placeId": "etham",
+     "ref": "Num.33.6",
+     "certainty": "unknown"
+    },
+    {
+     "n": 4,
+     "placeId": "pi-hahiroth",
+     "ref": "Num.33.7",
+     "certainty": "unknown"
+    },
+    {
+     "n": 5,
+     "placeId": "baal-zephon",
+     "ref": "Num.33.7",
+     "certainty": "unknown",
+     "note": "Landmark, not a camp."
+    },
+    {
+     "n": 6,
+     "placeId": "migdol-exodus",
+     "ref": "Num.33.7",
+     "certainty": "unknown",
+     "note": "Landmark, not a camp."
+    },
+    {
+     "n": 7,
+     "placeId": "red-sea",
+     "ref": "Num.33.8",
+     "certainty": "uncertain",
+     "note": "Pass through the midst of the sea."
+    },
+    {
+     "n": 8,
+     "placeId": "marah",
+     "ref": "Num.33.8",
+     "certainty": "unknown"
+    },
+    {
+     "n": 9,
+     "placeId": "elim",
+     "ref": "Num.33.9",
+     "certainty": "unknown"
+    },
+    {
+     "n": 10,
+     "placeId": "camp-by-red-sea",
+     "ref": "Num.33.10",
+     "certainty": "unknown"
+    },
+    {
+     "n": 11,
+     "placeId": "wilderness-of-sin",
+     "ref": "Num.33.11",
+     "certainty": "unknown"
+    },
+    {
+     "n": 12,
+     "placeId": "dophkah",
+     "ref": "Num.33.12",
+     "certainty": "unknown"
+    },
+    {
+     "n": 13,
+     "placeId": "alush",
+     "ref": "Num.33.13",
+     "certainty": "unknown"
+    },
+    {
+     "n": 14,
+     "placeId": "rephidim",
+     "ref": "Num.33.14",
+     "certainty": "unknown",
+     "note": "No water for the people."
+    },
+    {
+     "n": 15,
+     "placeId": "sinai",
+     "ref": "Num.33.15",
+     "certainty": "traditional",
+     "note": "Wilderness of Sinai."
+    },
+    {
+     "n": 16,
+     "placeId": "kibroth-hattaavah",
+     "ref": "Num.33.16",
+     "certainty": "unknown"
+    },
+    {
+     "n": 17,
+     "placeId": "hazeroth",
+     "ref": "Num.33.17",
+     "certainty": "unknown"
+    },
+    {
+     "n": 18,
+     "placeId": "rithmah",
+     "ref": "Num.33.18",
+     "certainty": "unknown"
+    },
+    {
+     "n": 19,
+     "placeId": "rimmon-perez",
+     "ref": "Num.33.19",
+     "certainty": "unknown"
+    },
+    {
+     "n": 20,
+     "placeId": "libnah-station",
+     "ref": "Num.33.20",
+     "certainty": "unknown"
+    },
+    {
+     "n": 21,
+     "placeId": "rissah",
+     "ref": "Num.33.21",
+     "certainty": "unknown"
+    },
+    {
+     "n": 22,
+     "placeId": "kehelathah",
+     "ref": "Num.33.22",
+     "certainty": "unknown"
+    },
+    {
+     "n": 23,
+     "placeId": "mount-shepher",
+     "ref": "Num.33.23",
+     "certainty": "unknown"
+    },
+    {
+     "n": 24,
+     "placeId": "haradah",
+     "ref": "Num.33.24",
+     "certainty": "unknown"
+    },
+    {
+     "n": 25,
+     "placeId": "makheloth",
+     "ref": "Num.33.25",
+     "certainty": "unknown"
+    },
+    {
+     "n": 26,
+     "placeId": "tahath-station",
+     "ref": "Num.33.26",
+     "certainty": "unknown"
+    },
+    {
+     "n": 27,
+     "placeId": "tarah",
+     "ref": "Num.33.27",
+     "certainty": "unknown"
+    },
+    {
+     "n": 28,
+     "placeId": "mithcah",
+     "ref": "Num.33.28",
+     "certainty": "unknown"
+    },
+    {
+     "n": 29,
+     "placeId": "hashmonah",
+     "ref": "Num.33.29",
+     "certainty": "unknown"
+    },
+    {
+     "n": 30,
+     "placeId": "moseroth",
+     "ref": "Num.33.30",
+     "certainty": "unknown"
+    },
+    {
+     "n": 31,
+     "placeId": "bene-jaakan",
+     "ref": "Num.33.31",
+     "certainty": "unknown"
+    },
+    {
+     "n": 32,
+     "placeId": "hor-haggidgad",
+     "ref": "Num.33.32",
+     "certainty": "unknown"
+    },
+    {
+     "n": 33,
+     "placeId": "jotbathah",
+     "ref": "Num.33.33",
+     "certainty": "unknown"
+    },
+    {
+     "n": 34,
+     "placeId": "ebronah",
+     "ref": "Num.33.34",
+     "certainty": "unknown"
+    },
+    {
+     "n": 35,
+     "placeId": "ezion-geber",
+     "ref": "Num.33.35",
+     "certainty": "uncertain"
+    },
+    {
+     "n": 36,
+     "placeId": "kadesh",
+     "ref": "Num.33.36",
+     "certainty": "probable",
+     "note": "Wilderness of Zin, which is Kadesh."
+    },
+    {
+     "n": 37,
+     "placeId": "mount-hor",
+     "ref": "Num.33.37",
+     "certainty": "traditional",
+     "note": "Aaron dies here (33:38)."
+    },
+    {
+     "n": 38,
+     "placeId": "zalmonah",
+     "ref": "Num.33.41",
+     "certainty": "unknown"
+    },
+    {
+     "n": 39,
+     "placeId": "punon",
+     "ref": "Num.33.42",
+     "certainty": "probable"
+    },
+    {
+     "n": 40,
+     "placeId": "oboth",
+     "ref": "Num.33.43",
+     "certainty": "unknown"
+    },
+    {
+     "n": 41,
+     "placeId": "iye-abarim",
+     "ref": "Num.33.44",
+     "certainty": "unknown"
+    },
+    {
+     "n": 42,
+     "placeId": "dibon",
+     "ref": "Num.33.45",
+     "certainty": "certain",
+     "note": "Dibon-gad."
+    },
+    {
+     "n": 43,
+     "placeId": "almon-diblathaim",
+     "ref": "Num.33.46",
+     "certainty": "unknown"
+    },
+    {
+     "n": 44,
+     "placeId": "abarim",
+     "ref": "Num.33.47",
+     "certainty": "probable",
+     "note": "Before Nebo."
+    },
+    {
+     "n": 45,
+     "placeId": "plains-of-moab",
+     "ref": "Num.33.48",
+     "certainty": "probable",
+     "note": "By the Jordan near Jericho."
+    },
+    {
+     "n": 46,
+     "placeId": "beth-jeshimoth",
+     "ref": "Num.33.49",
+     "certainty": "uncertain"
+    },
+    {
+     "n": 47,
+     "placeId": "shittim",
+     "ref": "Num.33.49",
+     "certainty": "uncertain",
+     "note": "Abel-shittim."
+    }
+   ]
+  },
+  {
+   "id": "paul-journey-1",
+   "title": "Paul's first journey",
+   "summary": "With Barnabas from Syrian Antioch through Cyprus and southern Asia Minor and back.",
+   "refs": [
+    "Acts.13.1-52",
+    "Acts.14.1-28"
+   ],
+   "disputed": false,
+   "drawLine": true,
+   "stops": [
+    {
+     "n": 1,
+     "placeId": "antioch",
+     "ref": "Acts.13.1",
+     "certainty": "certain"
+    },
+    {
+     "n": 2,
+     "placeId": "seleucia",
+     "ref": "Acts.13.4",
+     "certainty": "certain"
+    },
+    {
+     "n": 3,
+     "placeId": "cyprus",
+     "ref": "Acts.13.4",
+     "certainty": "certain"
+    },
+    {
+     "n": 4,
+     "placeId": "salamis",
+     "ref": "Acts.13.5",
+     "certainty": "certain"
+    },
+    {
+     "n": 5,
+     "placeId": "paphos",
+     "ref": "Acts.13.6",
+     "certainty": "certain"
+    },
+    {
+     "n": 6,
+     "placeId": "perga",
+     "ref": "Acts.13.13",
+     "certainty": "certain"
+    },
+    {
+     "n": 7,
+     "placeId": "antioch-pisidia",
+     "ref": "Acts.13.14",
+     "certainty": "certain"
+    },
+    {
+     "n": 8,
+     "placeId": "iconium",
+     "ref": "Acts.13.51",
+     "certainty": "certain"
+    },
+    {
+     "n": 9,
+     "placeId": "lystra",
+     "ref": "Acts.14.6",
+     "certainty": "certain"
+    },
+    {
+     "n": 10,
+     "placeId": "derbe",
+     "ref": "Acts.14.20",
+     "certainty": "probable"
+    },
+    {
+     "n": 11,
+     "placeId": "lystra",
+     "ref": "Acts.14.21",
+     "certainty": "certain",
+     "note": "Return leg."
+    },
+    {
+     "n": 12,
+     "placeId": "iconium",
+     "ref": "Acts.14.21",
+     "certainty": "certain"
+    },
+    {
+     "n": 13,
+     "placeId": "antioch-pisidia",
+     "ref": "Acts.14.21",
+     "certainty": "certain"
+    },
+    {
+     "n": 14,
+     "placeId": "pisidia",
+     "ref": "Acts.14.24",
+     "certainty": "certain"
+    },
+    {
+     "n": 15,
+     "placeId": "pamphylia",
+     "ref": "Acts.14.24",
+     "certainty": "certain"
+    },
+    {
+     "n": 16,
+     "placeId": "perga",
+     "ref": "Acts.14.25",
+     "certainty": "certain"
+    },
+    {
+     "n": 17,
+     "placeId": "attalia",
+     "ref": "Acts.14.25",
+     "certainty": "certain"
+    },
+    {
+     "n": 18,
+     "placeId": "antioch",
+     "ref": "Acts.14.26",
+     "certainty": "certain"
+    }
+   ]
+  },
+  {
+   "id": "paul-journey-2",
+   "title": "Paul's second journey",
+   "summary": "With Silas through Syria and Cilicia, across to Macedonia and Achaia, and home by Ephesus and Caesarea.",
+   "refs": [
+    "Acts.15.36-41",
+    "Acts.16.1-40",
+    "Acts.17.1-34",
+    "Acts.18.1-22"
+   ],
+   "disputed": false,
+   "drawLine": true,
+   "stops": [
+    {
+     "n": 1,
+     "placeId": "antioch",
+     "ref": "Acts.15.35",
+     "certainty": "certain"
+    },
+    {
+     "n": 2,
+     "placeId": "syria",
+     "ref": "Acts.15.41",
+     "certainty": "certain"
+    },
+    {
+     "n": 3,
+     "placeId": "cilicia",
+     "ref": "Acts.15.41",
+     "certainty": "certain"
+    },
+    {
+     "n": 4,
+     "placeId": "derbe",
+     "ref": "Acts.16.1",
+     "certainty": "probable"
+    },
+    {
+     "n": 5,
+     "placeId": "lystra",
+     "ref": "Acts.16.1",
+     "certainty": "certain"
+    },
+    {
+     "n": 6,
+     "placeId": "phrygia",
+     "ref": "Acts.16.6",
+     "certainty": "certain"
+    },
+    {
+     "n": 7,
+     "placeId": "galatia",
+     "ref": "Acts.16.6",
+     "certainty": "certain"
+    },
+    {
+     "n": 8,
+     "placeId": "mysia",
+     "ref": "Acts.16.7",
+     "certainty": "certain"
+    },
+    {
+     "n": 9,
+     "placeId": "troas",
+     "ref": "Acts.16.8",
+     "certainty": "certain"
+    },
+    {
+     "n": 10,
+     "placeId": "samothrace",
+     "ref": "Acts.16.11",
+     "certainty": "certain"
+    },
+    {
+     "n": 11,
+     "placeId": "neapolis",
+     "ref": "Acts.16.11",
+     "certainty": "certain"
+    },
+    {
+     "n": 12,
+     "placeId": "philippi",
+     "ref": "Acts.16.12",
+     "certainty": "certain"
+    },
+    {
+     "n": 13,
+     "placeId": "amphipolis",
+     "ref": "Acts.17.1",
+     "certainty": "certain"
+    },
+    {
+     "n": 14,
+     "placeId": "apollonia",
+     "ref": "Acts.17.1",
+     "certainty": "probable"
+    },
+    {
+     "n": 15,
+     "placeId": "thessalonica",
+     "ref": "Acts.17.1",
+     "certainty": "certain"
+    },
+    {
+     "n": 16,
+     "placeId": "berea",
+     "ref": "Acts.17.10",
+     "certainty": "certain"
+    },
+    {
+     "n": 17,
+     "placeId": "athens",
+     "ref": "Acts.17.15",
+     "certainty": "certain"
+    },
+    {
+     "n": 18,
+     "placeId": "corinth",
+     "ref": "Acts.18.1",
+     "certainty": "certain"
+    },
+    {
+     "n": 19,
+     "placeId": "cenchreae",
+     "ref": "Acts.18.18",
+     "certainty": "certain"
+    },
+    {
+     "n": 20,
+     "placeId": "ephesus",
+     "ref": "Acts.18.19",
+     "certainty": "certain"
+    },
+    {
+     "n": 21,
+     "placeId": "caesarea",
+     "ref": "Acts.18.22",
+     "certainty": "certain",
+     "note": "\"gone up, and saluted the church\": Jerusalem is implied, not named, so it is not listed."
+    },
+    {
+     "n": 22,
+     "placeId": "antioch",
+     "ref": "Acts.18.22",
+     "certainty": "certain"
+    }
+   ]
+  },
+  {
+   "id": "paul-journey-3",
+   "title": "Paul's third journey",
+   "summary": "Through Galatia and Phrygia to a long stay at Ephesus, through Macedonia and Greece, then by sea to Jerusalem.",
+   "refs": [
+    "Acts.18.23",
+    "Acts.19.1",
+    "Acts.20.1-38",
+    "Acts.21.1-17"
+   ],
+   "disputed": false,
+   "drawLine": true,
+   "stops": [
+    {
+     "n": 1,
+     "placeId": "antioch",
+     "ref": "Acts.18.22-23",
+     "certainty": "certain"
+    },
+    {
+     "n": 2,
+     "placeId": "galatia",
+     "ref": "Acts.18.23",
+     "certainty": "certain"
+    },
+    {
+     "n": 3,
+     "placeId": "phrygia",
+     "ref": "Acts.18.23",
+     "certainty": "certain"
+    },
+    {
+     "n": 4,
+     "placeId": "ephesus",
+     "ref": "Acts.19.1",
+     "certainty": "certain"
+    },
+    {
+     "n": 5,
+     "placeId": "macedonia",
+     "ref": "Acts.20.1",
+     "certainty": "certain"
+    },
+    {
+     "n": 6,
+     "placeId": "greece",
+     "ref": "Acts.20.2",
+     "certainty": "certain"
+    },
+    {
+     "n": 7,
+     "placeId": "macedonia",
+     "ref": "Acts.20.3",
+     "certainty": "certain"
+    },
+    {
+     "n": 8,
+     "placeId": "philippi",
+     "ref": "Acts.20.6",
+     "certainty": "certain"
+    },
+    {
+     "n": 9,
+     "placeId": "troas",
+     "ref": "Acts.20.6",
+     "certainty": "certain"
+    },
+    {
+     "n": 10,
+     "placeId": "assos",
+     "ref": "Acts.20.13",
+     "certainty": "certain"
+    },
+    {
+     "n": 11,
+     "placeId": "mitylene",
+     "ref": "Acts.20.14",
+     "certainty": "certain"
+    },
+    {
+     "n": 12,
+     "placeId": "chios",
+     "ref": "Acts.20.15",
+     "certainty": "certain"
+    },
+    {
+     "n": 13,
+     "placeId": "samos",
+     "ref": "Acts.20.15",
+     "certainty": "certain"
+    },
+    {
+     "n": 14,
+     "placeId": "trogyllium",
+     "ref": "Acts.20.15",
+     "certainty": "probable",
+     "note": "KJV only; BSB omits Trogyllium."
+    },
+    {
+     "n": 15,
+     "placeId": "miletus",
+     "ref": "Acts.20.15",
+     "certainty": "certain"
+    },
+    {
+     "n": 16,
+     "placeId": "cos",
+     "ref": "Acts.21.1",
+     "certainty": "certain"
+    },
+    {
+     "n": 17,
+     "placeId": "rhodes",
+     "ref": "Acts.21.1",
+     "certainty": "certain"
+    },
+    {
+     "n": 18,
+     "placeId": "patara",
+     "ref": "Acts.21.1",
+     "certainty": "certain"
+    },
+    {
+     "n": 19,
+     "placeId": "tyre",
+     "ref": "Acts.21.3",
+     "certainty": "certain"
+    },
+    {
+     "n": 20,
+     "placeId": "ptolemais",
+     "ref": "Acts.21.7",
+     "certainty": "certain"
+    },
+    {
+     "n": 21,
+     "placeId": "caesarea",
+     "ref": "Acts.21.8",
+     "certainty": "certain"
+    },
+    {
+     "n": 22,
+     "placeId": "jerusalem",
+     "ref": "Acts.21.15-17",
+     "certainty": "certain"
+    }
+   ]
+  },
+  {
+   "id": "paul-voyage-rome",
+   "title": "Paul's voyage to Rome",
+   "summary": "As a prisoner from Caesarea by Sidon, Myra and Crete, shipwreck on Malta, and on to Rome.",
+   "refs": [
+    "Acts.27.1-44",
+    "Acts.28.1-16"
+   ],
+   "disputed": false,
+   "drawLine": true,
+   "stops": [
+    {
+     "n": 1,
+     "placeId": "caesarea",
+     "ref": "Acts.25.13",
+     "certainty": "certain",
+     "note": "Paul is held at Caesarea before sailing (27:1 does not name the port)."
+    },
+    {
+     "n": 2,
+     "placeId": "sidon",
+     "ref": "Acts.27.3",
+     "certainty": "certain"
+    },
+    {
+     "n": 3,
+     "placeId": "cyprus",
+     "ref": "Acts.27.4",
+     "certainty": "certain",
+     "note": "Sailed under its lee."
+    },
+    {
+     "n": 4,
+     "placeId": "cilicia",
+     "ref": "Acts.27.5",
+     "certainty": "certain",
+     "note": "The sea off Cilicia."
+    },
+    {
+     "n": 5,
+     "placeId": "pamphylia",
+     "ref": "Acts.27.5",
+     "certainty": "certain",
+     "note": "The sea off Pamphylia."
+    },
+    {
+     "n": 6,
+     "placeId": "myra",
+     "ref": "Acts.27.5",
+     "certainty": "certain"
+    },
+    {
+     "n": 7,
+     "placeId": "cnidus",
+     "ref": "Acts.27.7",
+     "certainty": "certain"
+    },
+    {
+     "n": 8,
+     "placeId": "crete",
+     "ref": "Acts.27.7",
+     "certainty": "certain"
+    },
+    {
+     "n": 9,
+     "placeId": "salmone",
+     "ref": "Acts.27.7",
+     "certainty": "probable"
+    },
+    {
+     "n": 10,
+     "placeId": "fair-havens",
+     "ref": "Acts.27.8",
+     "certainty": "probable"
+    },
+    {
+     "n": 11,
+     "placeId": "lasea",
+     "ref": "Acts.27.8",
+     "certainty": "probable",
+     "note": "Nearby city, not a stop."
+    },
+    {
+     "n": 12,
+     "placeId": "cauda",
+     "ref": "Acts.27.16",
+     "certainty": "certain",
+     "note": "Phoenix (27:12) was the goal but was never reached."
+    },
+    {
+     "n": 13,
+     "placeId": "malta",
+     "ref": "Acts.28.1",
+     "certainty": "probable",
+     "note": "Shipwreck."
+    },
+    {
+     "n": 14,
+     "placeId": "syracuse",
+     "ref": "Acts.28.12",
+     "certainty": "certain"
+    },
+    {
+     "n": 15,
+     "placeId": "rhegium",
+     "ref": "Acts.28.13",
+     "certainty": "certain"
+    },
+    {
+     "n": 16,
+     "placeId": "puteoli",
+     "ref": "Acts.28.13",
+     "certainty": "certain"
+    },
+    {
+     "n": 17,
+     "placeId": "forum-of-appius",
+     "ref": "Acts.28.15",
+     "certainty": "certain"
+    },
+    {
+     "n": 18,
+     "placeId": "three-taverns",
+     "ref": "Acts.28.15",
+     "certainty": "probable"
+    },
+    {
+     "n": 19,
+     "placeId": "rome",
+     "ref": "Acts.28.16",
+     "certainty": "certain"
+    }
+   ]
+  }
+ ],
+ "byRef": {
+  "Gen.11.31": [
+   "abraham"
+  ],
+  "Gen.12.1": [
+   "abraham"
+  ],
+  "Gen.12.2": [
+   "abraham"
+  ],
+  "Gen.12.3": [
+   "abraham"
+  ],
+  "Gen.12.4": [
+   "abraham"
+  ],
+  "Gen.12.5": [
+   "abraham"
+  ],
+  "Gen.12.6": [
+   "abraham"
+  ],
+  "Gen.12.7": [
+   "abraham"
+  ],
+  "Gen.12.8": [
+   "abraham"
+  ],
+  "Gen.12.9": [
+   "abraham"
+  ],
+  "Gen.12.10": [
+   "abraham"
+  ],
+  "Gen.13.1": [
+   "abraham"
+  ],
+  "Gen.13.2": [
+   "abraham"
+  ],
+  "Gen.13.3": [
+   "abraham"
+  ],
+  "Gen.13.4": [
+   "abraham"
+  ],
+  "Gen.13.5": [
+   "abraham"
+  ],
+  "Gen.13.6": [
+   "abraham"
+  ],
+  "Gen.13.7": [
+   "abraham"
+  ],
+  "Gen.13.8": [
+   "abraham"
+  ],
+  "Gen.13.9": [
+   "abraham"
+  ],
+  "Gen.13.10": [
+   "abraham"
+  ],
+  "Gen.13.11": [
+   "abraham"
+  ],
+  "Gen.13.12": [
+   "abraham"
+  ],
+  "Gen.13.13": [
+   "abraham"
+  ],
+  "Gen.13.14": [
+   "abraham"
+  ],
+  "Gen.13.15": [
+   "abraham"
+  ],
+  "Gen.13.16": [
+   "abraham"
+  ],
+  "Gen.13.17": [
+   "abraham"
+  ],
+  "Gen.13.18": [
+   "abraham"
+  ],
+  "Gen.14.14": [
+   "abraham"
+  ],
+  "Gen.14.15": [
+   "abraham"
+  ],
+  "Gen.20.1": [
+   "abraham"
+  ],
+  "Gen.21.31": [
+   "abraham"
+  ],
+  "Gen.22.2": [
+   "abraham"
+  ],
+  "Gen.22.19": [
+   "abraham"
+  ],
+  "Gen.23.2": [
+   "abraham"
+  ],
+  "Gen.25.9": [
+   "abraham"
+  ],
+  "Num.33.1": [
+   "exodus"
+  ],
+  "Num.33.2": [
+   "exodus"
+  ],
+  "Num.33.3": [
+   "exodus"
+  ],
+  "Num.33.4": [
+   "exodus"
+  ],
+  "Num.33.5": [
+   "exodus"
+  ],
+  "Num.33.6": [
+   "exodus"
+  ],
+  "Num.33.7": [
+   "exodus"
+  ],
+  "Num.33.8": [
+   "exodus"
+  ],
+  "Num.33.9": [
+   "exodus"
+  ],
+  "Num.33.10": [
+   "exodus"
+  ],
+  "Num.33.11": [
+   "exodus"
+  ],
+  "Num.33.12": [
+   "exodus"
+  ],
+  "Num.33.13": [
+   "exodus"
+  ],
+  "Num.33.14": [
+   "exodus"
+  ],
+  "Num.33.15": [
+   "exodus"
+  ],
+  "Num.33.16": [
+   "exodus"
+  ],
+  "Num.33.17": [
+   "exodus"
+  ],
+  "Num.33.18": [
+   "exodus"
+  ],
+  "Num.33.19": [
+   "exodus"
+  ],
+  "Num.33.20": [
+   "exodus"
+  ],
+  "Num.33.21": [
+   "exodus"
+  ],
+  "Num.33.22": [
+   "exodus"
+  ],
+  "Num.33.23": [
+   "exodus"
+  ],
+  "Num.33.24": [
+   "exodus"
+  ],
+  "Num.33.25": [
+   "exodus"
+  ],
+  "Num.33.26": [
+   "exodus"
+  ],
+  "Num.33.27": [
+   "exodus"
+  ],
+  "Num.33.28": [
+   "exodus"
+  ],
+  "Num.33.29": [
+   "exodus"
+  ],
+  "Num.33.30": [
+   "exodus"
+  ],
+  "Num.33.31": [
+   "exodus"
+  ],
+  "Num.33.32": [
+   "exodus"
+  ],
+  "Num.33.33": [
+   "exodus"
+  ],
+  "Num.33.34": [
+   "exodus"
+  ],
+  "Num.33.35": [
+   "exodus"
+  ],
+  "Num.33.36": [
+   "exodus"
+  ],
+  "Num.33.37": [
+   "exodus"
+  ],
+  "Num.33.38": [
+   "exodus"
+  ],
+  "Num.33.39": [
+   "exodus"
+  ],
+  "Num.33.40": [
+   "exodus"
+  ],
+  "Num.33.41": [
+   "exodus"
+  ],
+  "Num.33.42": [
+   "exodus"
+  ],
+  "Num.33.43": [
+   "exodus"
+  ],
+  "Num.33.44": [
+   "exodus"
+  ],
+  "Num.33.45": [
+   "exodus"
+  ],
+  "Num.33.46": [
+   "exodus"
+  ],
+  "Num.33.47": [
+   "exodus"
+  ],
+  "Num.33.48": [
+   "exodus"
+  ],
+  "Num.33.49": [
+   "exodus"
+  ],
+  "Acts.13.1": [
+   "paul-journey-1"
+  ],
+  "Acts.13.2": [
+   "paul-journey-1"
+  ],
+  "Acts.13.3": [
+   "paul-journey-1"
+  ],
+  "Acts.13.4": [
+   "paul-journey-1"
+  ],
+  "Acts.13.5": [
+   "paul-journey-1"
+  ],
+  "Acts.13.6": [
+   "paul-journey-1"
+  ],
+  "Acts.13.7": [
+   "paul-journey-1"
+  ],
+  "Acts.13.8": [
+   "paul-journey-1"
+  ],
+  "Acts.13.9": [
+   "paul-journey-1"
+  ],
+  "Acts.13.10": [
+   "paul-journey-1"
+  ],
+  "Acts.13.11": [
+   "paul-journey-1"
+  ],
+  "Acts.13.12": [
+   "paul-journey-1"
+  ],
+  "Acts.13.13": [
+   "paul-journey-1"
+  ],
+  "Acts.13.14": [
+   "paul-journey-1"
+  ],
+  "Acts.13.15": [
+   "paul-journey-1"
+  ],
+  "Acts.13.16": [
+   "paul-journey-1"
+  ],
+  "Acts.13.17": [
+   "paul-journey-1"
+  ],
+  "Acts.13.18": [
+   "paul-journey-1"
+  ],
+  "Acts.13.19": [
+   "paul-journey-1"
+  ],
+  "Acts.13.20": [
+   "paul-journey-1"
+  ],
+  "Acts.13.21": [
+   "paul-journey-1"
+  ],
+  "Acts.13.22": [
+   "paul-journey-1"
+  ],
+  "Acts.13.23": [
+   "paul-journey-1"
+  ],
+  "Acts.13.24": [
+   "paul-journey-1"
+  ],
+  "Acts.13.25": [
+   "paul-journey-1"
+  ],
+  "Acts.13.26": [
+   "paul-journey-1"
+  ],
+  "Acts.13.27": [
+   "paul-journey-1"
+  ],
+  "Acts.13.28": [
+   "paul-journey-1"
+  ],
+  "Acts.13.29": [
+   "paul-journey-1"
+  ],
+  "Acts.13.30": [
+   "paul-journey-1"
+  ],
+  "Acts.13.31": [
+   "paul-journey-1"
+  ],
+  "Acts.13.32": [
+   "paul-journey-1"
+  ],
+  "Acts.13.33": [
+   "paul-journey-1"
+  ],
+  "Acts.13.34": [
+   "paul-journey-1"
+  ],
+  "Acts.13.35": [
+   "paul-journey-1"
+  ],
+  "Acts.13.36": [
+   "paul-journey-1"
+  ],
+  "Acts.13.37": [
+   "paul-journey-1"
+  ],
+  "Acts.13.38": [
+   "paul-journey-1"
+  ],
+  "Acts.13.39": [
+   "paul-journey-1"
+  ],
+  "Acts.13.40": [
+   "paul-journey-1"
+  ],
+  "Acts.13.41": [
+   "paul-journey-1"
+  ],
+  "Acts.13.42": [
+   "paul-journey-1"
+  ],
+  "Acts.13.43": [
+   "paul-journey-1"
+  ],
+  "Acts.13.44": [
+   "paul-journey-1"
+  ],
+  "Acts.13.45": [
+   "paul-journey-1"
+  ],
+  "Acts.13.46": [
+   "paul-journey-1"
+  ],
+  "Acts.13.47": [
+   "paul-journey-1"
+  ],
+  "Acts.13.48": [
+   "paul-journey-1"
+  ],
+  "Acts.13.49": [
+   "paul-journey-1"
+  ],
+  "Acts.13.50": [
+   "paul-journey-1"
+  ],
+  "Acts.13.51": [
+   "paul-journey-1"
+  ],
+  "Acts.13.52": [
+   "paul-journey-1"
+  ],
+  "Acts.14.1": [
+   "paul-journey-1"
+  ],
+  "Acts.14.2": [
+   "paul-journey-1"
+  ],
+  "Acts.14.3": [
+   "paul-journey-1"
+  ],
+  "Acts.14.4": [
+   "paul-journey-1"
+  ],
+  "Acts.14.5": [
+   "paul-journey-1"
+  ],
+  "Acts.14.6": [
+   "paul-journey-1"
+  ],
+  "Acts.14.7": [
+   "paul-journey-1"
+  ],
+  "Acts.14.8": [
+   "paul-journey-1"
+  ],
+  "Acts.14.9": [
+   "paul-journey-1"
+  ],
+  "Acts.14.10": [
+   "paul-journey-1"
+  ],
+  "Acts.14.11": [
+   "paul-journey-1"
+  ],
+  "Acts.14.12": [
+   "paul-journey-1"
+  ],
+  "Acts.14.13": [
+   "paul-journey-1"
+  ],
+  "Acts.14.14": [
+   "paul-journey-1"
+  ],
+  "Acts.14.15": [
+   "paul-journey-1"
+  ],
+  "Acts.14.16": [
+   "paul-journey-1"
+  ],
+  "Acts.14.17": [
+   "paul-journey-1"
+  ],
+  "Acts.14.18": [
+   "paul-journey-1"
+  ],
+  "Acts.14.19": [
+   "paul-journey-1"
+  ],
+  "Acts.14.20": [
+   "paul-journey-1"
+  ],
+  "Acts.14.21": [
+   "paul-journey-1"
+  ],
+  "Acts.14.22": [
+   "paul-journey-1"
+  ],
+  "Acts.14.23": [
+   "paul-journey-1"
+  ],
+  "Acts.14.24": [
+   "paul-journey-1"
+  ],
+  "Acts.14.25": [
+   "paul-journey-1"
+  ],
+  "Acts.14.26": [
+   "paul-journey-1"
+  ],
+  "Acts.14.27": [
+   "paul-journey-1"
+  ],
+  "Acts.14.28": [
+   "paul-journey-1"
+  ],
+  "Acts.15.35": [
+   "paul-journey-2"
+  ],
+  "Acts.15.36": [
+   "paul-journey-2"
+  ],
+  "Acts.15.37": [
+   "paul-journey-2"
+  ],
+  "Acts.15.38": [
+   "paul-journey-2"
+  ],
+  "Acts.15.39": [
+   "paul-journey-2"
+  ],
+  "Acts.15.40": [
+   "paul-journey-2"
+  ],
+  "Acts.15.41": [
+   "paul-journey-2"
+  ],
+  "Acts.16.1": [
+   "paul-journey-2"
+  ],
+  "Acts.16.2": [
+   "paul-journey-2"
+  ],
+  "Acts.16.3": [
+   "paul-journey-2"
+  ],
+  "Acts.16.4": [
+   "paul-journey-2"
+  ],
+  "Acts.16.5": [
+   "paul-journey-2"
+  ],
+  "Acts.16.6": [
+   "paul-journey-2"
+  ],
+  "Acts.16.7": [
+   "paul-journey-2"
+  ],
+  "Acts.16.8": [
+   "paul-journey-2"
+  ],
+  "Acts.16.9": [
+   "paul-journey-2"
+  ],
+  "Acts.16.10": [
+   "paul-journey-2"
+  ],
+  "Acts.16.11": [
+   "paul-journey-2"
+  ],
+  "Acts.16.12": [
+   "paul-journey-2"
+  ],
+  "Acts.16.13": [
+   "paul-journey-2"
+  ],
+  "Acts.16.14": [
+   "paul-journey-2"
+  ],
+  "Acts.16.15": [
+   "paul-journey-2"
+  ],
+  "Acts.16.16": [
+   "paul-journey-2"
+  ],
+  "Acts.16.17": [
+   "paul-journey-2"
+  ],
+  "Acts.16.18": [
+   "paul-journey-2"
+  ],
+  "Acts.16.19": [
+   "paul-journey-2"
+  ],
+  "Acts.16.20": [
+   "paul-journey-2"
+  ],
+  "Acts.16.21": [
+   "paul-journey-2"
+  ],
+  "Acts.16.22": [
+   "paul-journey-2"
+  ],
+  "Acts.16.23": [
+   "paul-journey-2"
+  ],
+  "Acts.16.24": [
+   "paul-journey-2"
+  ],
+  "Acts.16.25": [
+   "paul-journey-2"
+  ],
+  "Acts.16.26": [
+   "paul-journey-2"
+  ],
+  "Acts.16.27": [
+   "paul-journey-2"
+  ],
+  "Acts.16.28": [
+   "paul-journey-2"
+  ],
+  "Acts.16.29": [
+   "paul-journey-2"
+  ],
+  "Acts.16.30": [
+   "paul-journey-2"
+  ],
+  "Acts.16.31": [
+   "paul-journey-2"
+  ],
+  "Acts.16.32": [
+   "paul-journey-2"
+  ],
+  "Acts.16.33": [
+   "paul-journey-2"
+  ],
+  "Acts.16.34": [
+   "paul-journey-2"
+  ],
+  "Acts.16.35": [
+   "paul-journey-2"
+  ],
+  "Acts.16.36": [
+   "paul-journey-2"
+  ],
+  "Acts.16.37": [
+   "paul-journey-2"
+  ],
+  "Acts.16.38": [
+   "paul-journey-2"
+  ],
+  "Acts.16.39": [
+   "paul-journey-2"
+  ],
+  "Acts.16.40": [
+   "paul-journey-2"
+  ],
+  "Acts.17.1": [
+   "paul-journey-2"
+  ],
+  "Acts.17.2": [
+   "paul-journey-2"
+  ],
+  "Acts.17.3": [
+   "paul-journey-2"
+  ],
+  "Acts.17.4": [
+   "paul-journey-2"
+  ],
+  "Acts.17.5": [
+   "paul-journey-2"
+  ],
+  "Acts.17.6": [
+   "paul-journey-2"
+  ],
+  "Acts.17.7": [
+   "paul-journey-2"
+  ],
+  "Acts.17.8": [
+   "paul-journey-2"
+  ],
+  "Acts.17.9": [
+   "paul-journey-2"
+  ],
+  "Acts.17.10": [
+   "paul-journey-2"
+  ],
+  "Acts.17.11": [
+   "paul-journey-2"
+  ],
+  "Acts.17.12": [
+   "paul-journey-2"
+  ],
+  "Acts.17.13": [
+   "paul-journey-2"
+  ],
+  "Acts.17.14": [
+   "paul-journey-2"
+  ],
+  "Acts.17.15": [
+   "paul-journey-2"
+  ],
+  "Acts.17.16": [
+   "paul-journey-2"
+  ],
+  "Acts.17.17": [
+   "paul-journey-2"
+  ],
+  "Acts.17.18": [
+   "paul-journey-2"
+  ],
+  "Acts.17.19": [
+   "paul-journey-2"
+  ],
+  "Acts.17.20": [
+   "paul-journey-2"
+  ],
+  "Acts.17.21": [
+   "paul-journey-2"
+  ],
+  "Acts.17.22": [
+   "paul-journey-2"
+  ],
+  "Acts.17.23": [
+   "paul-journey-2"
+  ],
+  "Acts.17.24": [
+   "paul-journey-2"
+  ],
+  "Acts.17.25": [
+   "paul-journey-2"
+  ],
+  "Acts.17.26": [
+   "paul-journey-2"
+  ],
+  "Acts.17.27": [
+   "paul-journey-2"
+  ],
+  "Acts.17.28": [
+   "paul-journey-2"
+  ],
+  "Acts.17.29": [
+   "paul-journey-2"
+  ],
+  "Acts.17.30": [
+   "paul-journey-2"
+  ],
+  "Acts.17.31": [
+   "paul-journey-2"
+  ],
+  "Acts.17.32": [
+   "paul-journey-2"
+  ],
+  "Acts.17.33": [
+   "paul-journey-2"
+  ],
+  "Acts.17.34": [
+   "paul-journey-2"
+  ],
+  "Acts.18.1": [
+   "paul-journey-2"
+  ],
+  "Acts.18.2": [
+   "paul-journey-2"
+  ],
+  "Acts.18.3": [
+   "paul-journey-2"
+  ],
+  "Acts.18.4": [
+   "paul-journey-2"
+  ],
+  "Acts.18.5": [
+   "paul-journey-2"
+  ],
+  "Acts.18.6": [
+   "paul-journey-2"
+  ],
+  "Acts.18.7": [
+   "paul-journey-2"
+  ],
+  "Acts.18.8": [
+   "paul-journey-2"
+  ],
+  "Acts.18.9": [
+   "paul-journey-2"
+  ],
+  "Acts.18.10": [
+   "paul-journey-2"
+  ],
+  "Acts.18.11": [
+   "paul-journey-2"
+  ],
+  "Acts.18.12": [
+   "paul-journey-2"
+  ],
+  "Acts.18.13": [
+   "paul-journey-2"
+  ],
+  "Acts.18.14": [
+   "paul-journey-2"
+  ],
+  "Acts.18.15": [
+   "paul-journey-2"
+  ],
+  "Acts.18.16": [
+   "paul-journey-2"
+  ],
+  "Acts.18.17": [
+   "paul-journey-2"
+  ],
+  "Acts.18.18": [
+   "paul-journey-2"
+  ],
+  "Acts.18.19": [
+   "paul-journey-2"
+  ],
+  "Acts.18.20": [
+   "paul-journey-2"
+  ],
+  "Acts.18.21": [
+   "paul-journey-2"
+  ],
+  "Acts.18.22": [
+   "paul-journey-2",
+   "paul-journey-3"
+  ],
+  "Acts.18.23": [
+   "paul-journey-3"
+  ],
+  "Acts.19.1": [
+   "paul-journey-3"
+  ],
+  "Acts.20.1": [
+   "paul-journey-3"
+  ],
+  "Acts.20.2": [
+   "paul-journey-3"
+  ],
+  "Acts.20.3": [
+   "paul-journey-3"
+  ],
+  "Acts.20.4": [
+   "paul-journey-3"
+  ],
+  "Acts.20.5": [
+   "paul-journey-3"
+  ],
+  "Acts.20.6": [
+   "paul-journey-3"
+  ],
+  "Acts.20.7": [
+   "paul-journey-3"
+  ],
+  "Acts.20.8": [
+   "paul-journey-3"
+  ],
+  "Acts.20.9": [
+   "paul-journey-3"
+  ],
+  "Acts.20.10": [
+   "paul-journey-3"
+  ],
+  "Acts.20.11": [
+   "paul-journey-3"
+  ],
+  "Acts.20.12": [
+   "paul-journey-3"
+  ],
+  "Acts.20.13": [
+   "paul-journey-3"
+  ],
+  "Acts.20.14": [
+   "paul-journey-3"
+  ],
+  "Acts.20.15": [
+   "paul-journey-3"
+  ],
+  "Acts.20.16": [
+   "paul-journey-3"
+  ],
+  "Acts.20.17": [
+   "paul-journey-3"
+  ],
+  "Acts.20.18": [
+   "paul-journey-3"
+  ],
+  "Acts.20.19": [
+   "paul-journey-3"
+  ],
+  "Acts.20.20": [
+   "paul-journey-3"
+  ],
+  "Acts.20.21": [
+   "paul-journey-3"
+  ],
+  "Acts.20.22": [
+   "paul-journey-3"
+  ],
+  "Acts.20.23": [
+   "paul-journey-3"
+  ],
+  "Acts.20.24": [
+   "paul-journey-3"
+  ],
+  "Acts.20.25": [
+   "paul-journey-3"
+  ],
+  "Acts.20.26": [
+   "paul-journey-3"
+  ],
+  "Acts.20.27": [
+   "paul-journey-3"
+  ],
+  "Acts.20.28": [
+   "paul-journey-3"
+  ],
+  "Acts.20.29": [
+   "paul-journey-3"
+  ],
+  "Acts.20.30": [
+   "paul-journey-3"
+  ],
+  "Acts.20.31": [
+   "paul-journey-3"
+  ],
+  "Acts.20.32": [
+   "paul-journey-3"
+  ],
+  "Acts.20.33": [
+   "paul-journey-3"
+  ],
+  "Acts.20.34": [
+   "paul-journey-3"
+  ],
+  "Acts.20.35": [
+   "paul-journey-3"
+  ],
+  "Acts.20.36": [
+   "paul-journey-3"
+  ],
+  "Acts.20.37": [
+   "paul-journey-3"
+  ],
+  "Acts.20.38": [
+   "paul-journey-3"
+  ],
+  "Acts.21.1": [
+   "paul-journey-3"
+  ],
+  "Acts.21.2": [
+   "paul-journey-3"
+  ],
+  "Acts.21.3": [
+   "paul-journey-3"
+  ],
+  "Acts.21.4": [
+   "paul-journey-3"
+  ],
+  "Acts.21.5": [
+   "paul-journey-3"
+  ],
+  "Acts.21.6": [
+   "paul-journey-3"
+  ],
+  "Acts.21.7": [
+   "paul-journey-3"
+  ],
+  "Acts.21.8": [
+   "paul-journey-3"
+  ],
+  "Acts.21.9": [
+   "paul-journey-3"
+  ],
+  "Acts.21.10": [
+   "paul-journey-3"
+  ],
+  "Acts.21.11": [
+   "paul-journey-3"
+  ],
+  "Acts.21.12": [
+   "paul-journey-3"
+  ],
+  "Acts.21.13": [
+   "paul-journey-3"
+  ],
+  "Acts.21.14": [
+   "paul-journey-3"
+  ],
+  "Acts.21.15": [
+   "paul-journey-3"
+  ],
+  "Acts.21.16": [
+   "paul-journey-3"
+  ],
+  "Acts.21.17": [
+   "paul-journey-3"
+  ],
+  "Acts.25.13": [
+   "paul-voyage-rome"
+  ],
+  "Acts.27.1": [
+   "paul-voyage-rome"
+  ],
+  "Acts.27.2": [
+   "paul-voyage-rome"
+  ],
+  "Acts.27.3": [
+   "paul-voyage-rome"
+  ],
+  "Acts.27.4": [
+   "paul-voyage-rome"
+  ],
+  "Acts.27.5": [
+   "paul-voyage-rome"
+  ],
+  "Acts.27.6": [
+   "paul-voyage-rome"
+  ],
+  "Acts.27.7": [
+   "paul-voyage-rome"
+  ],
+  "Acts.27.8": [
+   "paul-voyage-rome"
+  ],
+  "Acts.27.9": [
+   "paul-voyage-rome"
+  ],
+  "Acts.27.10": [
+   "paul-voyage-rome"
+  ],
+  "Acts.27.11": [
+   "paul-voyage-rome"
+  ],
+  "Acts.27.12": [
+   "paul-voyage-rome"
+  ],
+  "Acts.27.13": [
+   "paul-voyage-rome"
+  ],
+  "Acts.27.14": [
+   "paul-voyage-rome"
+  ],
+  "Acts.27.15": [
+   "paul-voyage-rome"
+  ],
+  "Acts.27.16": [
+   "paul-voyage-rome"
+  ],
+  "Acts.27.17": [
+   "paul-voyage-rome"
+  ],
+  "Acts.27.18": [
+   "paul-voyage-rome"
+  ],
+  "Acts.27.19": [
+   "paul-voyage-rome"
+  ],
+  "Acts.27.20": [
+   "paul-voyage-rome"
+  ],
+  "Acts.27.21": [
+   "paul-voyage-rome"
+  ],
+  "Acts.27.22": [
+   "paul-voyage-rome"
+  ],
+  "Acts.27.23": [
+   "paul-voyage-rome"
+  ],
+  "Acts.27.24": [
+   "paul-voyage-rome"
+  ],
+  "Acts.27.25": [
+   "paul-voyage-rome"
+  ],
+  "Acts.27.26": [
+   "paul-voyage-rome"
+  ],
+  "Acts.27.27": [
+   "paul-voyage-rome"
+  ],
+  "Acts.27.28": [
+   "paul-voyage-rome"
+  ],
+  "Acts.27.29": [
+   "paul-voyage-rome"
+  ],
+  "Acts.27.30": [
+   "paul-voyage-rome"
+  ],
+  "Acts.27.31": [
+   "paul-voyage-rome"
+  ],
+  "Acts.27.32": [
+   "paul-voyage-rome"
+  ],
+  "Acts.27.33": [
+   "paul-voyage-rome"
+  ],
+  "Acts.27.34": [
+   "paul-voyage-rome"
+  ],
+  "Acts.27.35": [
+   "paul-voyage-rome"
+  ],
+  "Acts.27.36": [
+   "paul-voyage-rome"
+  ],
+  "Acts.27.37": [
+   "paul-voyage-rome"
+  ],
+  "Acts.27.38": [
+   "paul-voyage-rome"
+  ],
+  "Acts.27.39": [
+   "paul-voyage-rome"
+  ],
+  "Acts.27.40": [
+   "paul-voyage-rome"
+  ],
+  "Acts.27.41": [
+   "paul-voyage-rome"
+  ],
+  "Acts.27.42": [
+   "paul-voyage-rome"
+  ],
+  "Acts.27.43": [
+   "paul-voyage-rome"
+  ],
+  "Acts.27.44": [
+   "paul-voyage-rome"
+  ],
+  "Acts.28.1": [
+   "paul-voyage-rome"
+  ],
+  "Acts.28.2": [
+   "paul-voyage-rome"
+  ],
+  "Acts.28.3": [
+   "paul-voyage-rome"
+  ],
+  "Acts.28.4": [
+   "paul-voyage-rome"
+  ],
+  "Acts.28.5": [
+   "paul-voyage-rome"
+  ],
+  "Acts.28.6": [
+   "paul-voyage-rome"
+  ],
+  "Acts.28.7": [
+   "paul-voyage-rome"
+  ],
+  "Acts.28.8": [
+   "paul-voyage-rome"
+  ],
+  "Acts.28.9": [
+   "paul-voyage-rome"
+  ],
+  "Acts.28.10": [
+   "paul-voyage-rome"
+  ],
+  "Acts.28.11": [
+   "paul-voyage-rome"
+  ],
+  "Acts.28.12": [
+   "paul-voyage-rome"
+  ],
+  "Acts.28.13": [
+   "paul-voyage-rome"
+  ],
+  "Acts.28.14": [
+   "paul-voyage-rome"
+  ],
+  "Acts.28.15": [
+   "paul-voyage-rome"
+  ],
+  "Acts.28.16": [
+   "paul-voyage-rome"
+  ]
+ },
+ "counts": {
+  "routes": 6,
+  "stops": 146
+ }
+}

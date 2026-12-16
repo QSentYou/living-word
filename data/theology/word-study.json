@@ -1,0 +1,1636 @@
+{
+ "id": "theology-word-study",
+ "title": "Word-study helpers",
+ "version": 1,
+ "audience": "First-year students. 'simple' quotes Strong (public domain); 'deeper' shows in Advanced mode.",
+ "countNote": "occurrences.verses = verses in that testament whose KJV Strong's tagging in the app includes the number. It is a verse count, not a count of words or of English renderings (the app's tagging arrays are not word-aligned in every verse).",
+ "aliasRule": "aliases = Strong's transliteration and (Hebrew) the Open Scriptures transliteration, lower-cased with accents, apostrophes and other marks removed; plus sourced common spellings listed in aliasCites.",
+ "cautions": [
+  {
+   "text": "Do not read a word's root or origin into every verse (the root fallacy), and do not read later meanings back into an older text (semantic anachronism).",
+   "cites": [
+    {
+     "src": "wls-carson",
+     "loc": "Word Study Fallacies",
+     "check": "root fallacy"
+    },
+    {
+     "src": "wls-carson",
+     "loc": "Word Study Fallacies",
+     "check": "semantic anachronism"
+    }
+   ]
+  },
+  {
+   "text": "One English word can translate several Hebrew or Greek words, so check the number behind each verse.",
+   "cites": [
+    {
+     "src": "pts-word-study",
+     "loc": "Step 2",
+     "check": "there isn't just one Hebrew or Greek term used"
+    }
+   ]
+  },
+  {
+   "text": "Hebrew and Greek numbers overlap (H26 is Abigail, G26 is agape), so always keep the H or G.",
+   "cites": [
+    {
+     "src": "strongs",
+     "loc": "H26",
+     "check": "Abigail"
+    },
+    {
+     "src": "strongs",
+     "loc": "G26",
+     "check": "love"
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "id": "h2617",
+   "strongs": "H2617",
+   "english": "mercy, lovingkindness",
+   "testament": "OT",
+   "lemma": "חֶסֶד",
+   "translit": "checed",
+   "xlit": "cheçed",
+   "aliases": [
+    "checed",
+    "chesed",
+    "hesed"
+   ],
+   "aliasCites": [
+    {
+     "src": "wiki-chesed",
+     "loc": "lead",
+     "check": "Chesed (Hebrew"
+    },
+    {
+     "src": "wiki-chesed",
+     "loc": "lead",
+     "check": "Romanized"
+    }
+   ],
+   "simple": {
+    "text": "Strong's H2617 (checed): “kindness; by implication (towards God) piety: rarely (by opposition) reproof, or (subject.) beauty”. KJV renderings: favour, good deed(-liness, -ness), kindly, (loving-)kindness, merciful (kindness), mercy, pity, reproach, wicked thing.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "H2617",
+      "check": "mercy"
+     },
+     {
+      "src": "osb-hebrewstrong",
+      "loc": "HebrewStrong.xml H2617",
+      "check": "Creative Commons Attribution 4.0"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "English Bibles traditionally render it 'loving kindness' in the Psalms; the root can carry both a good sense (kindness) and, rarely, a bad one (reproach).",
+    "cites": [
+     {
+      "src": "wiki-chesed",
+      "loc": "lead",
+      "check": "traditionally translated as \"loving kindness\""
+     },
+     {
+      "src": "strongs",
+      "loc": "H2617",
+      "check": "rarely (by opposition) reproof"
+     }
+    ]
+   },
+   "derivedFrom": [
+    "H2616"
+   ],
+   "occurrences": {
+    "verses": 241,
+    "scope": "OT"
+   },
+   "sampleRefs": [
+    "Gen.19.19",
+    "Ps.88.11",
+    "Zech.7.9"
+   ],
+   "glossary": [
+    "mercy",
+    "love"
+   ],
+   "search": "#/search/H2617"
+  },
+  {
+   "id": "h157",
+   "strongs": "H157",
+   "english": "love (verb)",
+   "testament": "OT",
+   "lemma": "אָהַב",
+   "translit": "'ahab",
+   "xlit": "ʼâhab",
+   "aliases": [
+    "ahab"
+   ],
+   "simple": {
+    "text": "Strong's H157 ('ahab): “to have affection for (sexually or otherwise)”. KJV renderings: (be-)love(-d, -ly, -r), like, friend.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "H157",
+      "check": "(be-)love"
+     },
+     {
+      "src": "osb-hebrewstrong",
+      "loc": "HebrewStrong.xml H157",
+      "check": "Creative Commons Attribution 4.0"
+     }
+    ]
+   },
+   "derivedFrom": [],
+   "occurrences": {
+    "verses": 195,
+    "scope": "OT"
+   },
+   "sampleRefs": [
+    "Gen.22.2",
+    "Ps.116.1",
+    "Mal.2.11"
+   ],
+   "glossary": [
+    "love"
+   ],
+   "search": "#/search/H157"
+  },
+  {
+   "id": "h160",
+   "strongs": "H160",
+   "english": "love (noun)",
+   "testament": "OT",
+   "lemma": "אַהֲבָה",
+   "translit": "'ahabah",
+   "xlit": "ʼahăbâh",
+   "aliases": [
+    "ahabah"
+   ],
+   "simple": {
+    "text": "Strong's H160 ('ahabah): “feminine of 158 and meaning the same”. KJV renderings: love.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "H160",
+      "check": "love"
+     },
+     {
+      "src": "osb-hebrewstrong",
+      "loc": "HebrewStrong.xml H160",
+      "check": "Creative Commons Attribution 4.0"
+     }
+    ]
+   },
+   "derivedFrom": [
+    "H158"
+   ],
+   "occurrences": {
+    "verses": 37,
+    "scope": "OT"
+   },
+   "sampleRefs": [
+    "Gen.29.20",
+    "Song.2.4",
+    "Zeph.3.17"
+   ],
+   "glossary": [
+    "love"
+   ],
+   "search": "#/search/H160"
+  },
+  {
+   "id": "h6666",
+   "strongs": "H6666",
+   "english": "righteousness",
+   "testament": "OT",
+   "lemma": "צְדָקָה",
+   "translit": "tsdaqah",
+   "xlit": "tsᵉdâqâh",
+   "aliases": [
+    "tsdaqah"
+   ],
+   "simple": {
+    "text": "Strong's H6666 (tsdaqah): “rightness (abstractly), subjectively (rectitude), objectively (justice), morally (virtue) or figuratively (prosperity)”. KJV renderings: justice, moderately, right(-eous) (act, -ly, -ness).",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "H6666",
+      "check": "right(-eous)"
+     },
+     {
+      "src": "osb-hebrewstrong",
+      "loc": "HebrewStrong.xml H6666",
+      "check": "Creative Commons Attribution 4.0"
+     }
+    ]
+   },
+   "derivedFrom": [
+    "H6663"
+   ],
+   "occurrences": {
+    "verses": 150,
+    "scope": "OT"
+   },
+   "sampleRefs": [
+    "Gen.15.6",
+    "Prov.16.31",
+    "Mal.4.2"
+   ],
+   "glossary": [
+    "righteousness"
+   ],
+   "search": "#/search/H6666"
+  },
+  {
+   "id": "h6662",
+   "strongs": "H6662",
+   "english": "righteous",
+   "testament": "OT",
+   "lemma": "צַדִּיק",
+   "translit": "tsaddiyq",
+   "xlit": "tsaddîyq",
+   "aliases": [
+    "tsaddiyq"
+   ],
+   "simple": {
+    "text": "Strong's H6662 (tsaddiyq): “just”. KJV renderings: just, lawful, righteous (man).",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "H6662",
+      "check": "righteous (man)"
+     },
+     {
+      "src": "osb-hebrewstrong",
+      "loc": "HebrewStrong.xml H6662",
+      "check": "Creative Commons Attribution 4.0"
+     }
+    ]
+   },
+   "derivedFrom": [
+    "H6663"
+   ],
+   "occurrences": {
+    "verses": 197,
+    "scope": "OT"
+   },
+   "sampleRefs": [
+    "Gen.6.9",
+    "Prov.10.31",
+    "Mal.3.18"
+   ],
+   "glossary": [
+    "righteousness"
+   ],
+   "search": "#/search/H6662"
+  },
+  {
+   "id": "h3722",
+   "strongs": "H3722",
+   "english": "make atonement",
+   "testament": "OT",
+   "lemma": "כָּפַר",
+   "translit": "kaphar",
+   "xlit": "kâphar",
+   "aliases": [
+    "kaphar"
+   ],
+   "simple": {
+    "text": "Strong's H3722 (kaphar): “to cover (specifically with bitumen); figuratively, to expiate or condone, to placate or cancel”. KJV renderings: appease, make (an atonement, cleanse, disannul, forgive, be merciful, pacify, pardon, purge (away), put off, (make) reconcile(-liation).",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "H3722",
+      "check": "make (an atonement"
+     },
+     {
+      "src": "osb-hebrewstrong",
+      "loc": "HebrewStrong.xml H3722",
+      "check": "Creative Commons Attribution 4.0"
+     }
+    ]
+   },
+   "derivedFrom": [],
+   "occurrences": {
+    "verses": 94,
+    "scope": "OT"
+   },
+   "sampleRefs": [
+    "Gen.6.14",
+    "Lev.16.32",
+    "Dan.9.24"
+   ],
+   "glossary": [
+    "atonement"
+   ],
+   "search": "#/search/H3722"
+  },
+  {
+   "id": "h1285",
+   "strongs": "H1285",
+   "english": "covenant",
+   "testament": "OT",
+   "lemma": "בְּרִית",
+   "translit": "briyth",
+   "xlit": "bᵉrîyth",
+   "aliases": [
+    "briyth"
+   ],
+   "simple": {
+    "text": "Strong's H1285 (briyth): “a compact (because made by passing between pieces of flesh)”. KJV renderings: confederacy, (con-)feder(-ate), covenant, league.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "H1285",
+      "check": "covenant"
+     },
+     {
+      "src": "osb-hebrewstrong",
+      "loc": "HebrewStrong.xml H1285",
+      "check": "Creative Commons Attribution 4.0"
+     }
+    ]
+   },
+   "derivedFrom": [
+    "H1262"
+   ],
+   "occurrences": {
+    "verses": 263,
+    "scope": "OT"
+   },
+   "sampleRefs": [
+    "Gen.6.18",
+    "2Kgs.18.12",
+    "Mal.3.1"
+   ],
+   "glossary": [
+    "covenant"
+   ],
+   "search": "#/search/H1285"
+  },
+  {
+   "id": "h530",
+   "strongs": "H530",
+   "english": "faithfulness",
+   "testament": "OT",
+   "lemma": "אֱמוּנָה",
+   "translit": "'emuwnah",
+   "xlit": "ʼĕmûwnâh",
+   "aliases": [
+    "emuwnah"
+   ],
+   "simple": {
+    "text": "Strong's H530 ('emuwnah): “literally firmness; figuratively security; morally fidelity”. KJV renderings: faith(-ful, -ly, -ness, (man)), set office, stability, steady, truly, truth, verily.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "H530",
+      "check": "faith(-ful"
+     },
+     {
+      "src": "osb-hebrewstrong",
+      "loc": "HebrewStrong.xml H530",
+      "check": "Creative Commons Attribution 4.0"
+     }
+    ]
+   },
+   "derivedFrom": [
+    "H529"
+   ],
+   "occurrences": {
+    "verses": 49,
+    "scope": "OT"
+   },
+   "sampleRefs": [
+    "Exod.17.12",
+    "Ps.89.49",
+    "Hab.2.4"
+   ],
+   "glossary": [
+    "faith"
+   ],
+   "search": "#/search/H530"
+  },
+  {
+   "id": "h539",
+   "strongs": "H539",
+   "english": "believe",
+   "testament": "OT",
+   "lemma": "אָמַן",
+   "translit": "'aman",
+   "xlit": "ʼâman",
+   "aliases": [
+    "aman"
+   ],
+   "simple": {
+    "text": "Strong's H539 ('aman): “properly, to build up or support; to foster as a parent or nurse; figuratively to render (or be) firm or faithful, to trust or believe, to be permanent or quiet; morally to be true or certain; once (Isa. 30:21; interchangeable with 541) to go to the right hand”. KJV renderings: hence, assurance, believe, bring up, establish, + fail, be faithful (of long continuance, stedfast, sure, surely, trusty, verified), nurse, (-ing father), (put), trust, turn to the right.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "H539",
+      "check": "believe"
+     },
+     {
+      "src": "osb-hebrewstrong",
+      "loc": "HebrewStrong.xml H539",
+      "check": "Creative Commons Attribution 4.0"
+     }
+    ]
+   },
+   "derivedFrom": [],
+   "occurrences": {
+    "verses": 102,
+    "scope": "OT"
+   },
+   "sampleRefs": [
+    "Gen.15.6",
+    "Job.24.22",
+    "Hab.1.5"
+   ],
+   "glossary": [
+    "faith"
+   ],
+   "search": "#/search/H539"
+  },
+  {
+   "id": "h7965",
+   "strongs": "H7965",
+   "english": "peace",
+   "testament": "OT",
+   "lemma": "שָׁלוֹם",
+   "translit": "shalowm",
+   "xlit": "shâlôwm",
+   "aliases": [
+    "shalowm"
+   ],
+   "simple": {
+    "text": "Strong's H7965 (shalowm): “safe, i.e. (figuratively) well, happy, friendly; also (abstractly) welfare, i.e. health, prosperity, peace”. KJV renderings: X do, familiar, X fare, favour, + friend, X great, (good) health, (X perfect, such as be at) peace(-able, -ably), prosper(-ity, -ous), rest, safe(-ty), salute, welfare, (X all is, be) well, X wholly.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "H7965",
+      "check": "peace"
+     },
+     {
+      "src": "osb-hebrewstrong",
+      "loc": "HebrewStrong.xml H7965",
+      "check": "Creative Commons Attribution 4.0"
+     }
+    ]
+   },
+   "derivedFrom": [
+    "H7999"
+   ],
+   "occurrences": {
+    "verses": 201,
+    "scope": "OT"
+   },
+   "sampleRefs": [
+    "Gen.15.15",
+    "Job.25.2",
+    "Mal.2.6"
+   ],
+   "glossary": [],
+   "search": "#/search/H7965"
+  },
+  {
+   "id": "h6944",
+   "strongs": "H6944",
+   "english": "holiness",
+   "testament": "OT",
+   "lemma": "קֹדֶשׁ",
+   "translit": "qodesh",
+   "xlit": "qôdesh",
+   "aliases": [
+    "qodesh"
+   ],
+   "simple": {
+    "text": "Strong's H6944 (qodesh): “a sacred place or thing; rarely abstract, sanctity”. KJV renderings: consecrated (thing), dedicated (thing), hallowed (thing), holiness, (X most) holy (X day, portion, thing), saint, sanctuary.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "H6944",
+      "check": "holiness"
+     },
+     {
+      "src": "osb-hebrewstrong",
+      "loc": "HebrewStrong.xml H6944",
+      "check": "Creative Commons Attribution 4.0"
+     }
+    ]
+   },
+   "derivedFrom": [
+    "H6942"
+   ],
+   "occurrences": {
+    "verses": 382,
+    "scope": "OT"
+   },
+   "sampleRefs": [
+    "Exod.3.5",
+    "1Chr.9.29",
+    "Mal.2.11"
+   ],
+   "glossary": [
+    "holiness"
+   ],
+   "search": "#/search/H6944"
+  },
+  {
+   "id": "h3519",
+   "strongs": "H3519",
+   "english": "glory",
+   "testament": "OT",
+   "lemma": "כָּבוֹד",
+   "translit": "kabowd",
+   "xlit": "kâbôwd",
+   "aliases": [
+    "kabowd"
+   ],
+   "simple": {
+    "text": "Strong's H3519 (kabowd): “rarely kabod {kaw-bode'}; from 3513; properly, weight, but only figuratively in a good sense, splendor or copiousness”. KJV renderings: glorious(-ly), glory, honour(-able).",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "H3519",
+      "check": "glory"
+     },
+     {
+      "src": "osb-hebrewstrong",
+      "loc": "HebrewStrong.xml H3519",
+      "check": "Creative Commons Attribution 4.0"
+     }
+    ]
+   },
+   "derivedFrom": [
+    "H3513"
+   ],
+   "occurrences": {
+    "verses": 189,
+    "scope": "OT"
+   },
+   "sampleRefs": [
+    "Gen.31.1",
+    "Ps.113.4",
+    "Mal.2.2"
+   ],
+   "glossary": [],
+   "search": "#/search/H3519"
+  },
+  {
+   "id": "h8451",
+   "strongs": "H8451",
+   "english": "law",
+   "testament": "OT",
+   "lemma": "תּוֹרָה",
+   "translit": "towrah",
+   "xlit": "tôwrâh",
+   "aliases": [
+    "towrah"
+   ],
+   "simple": {
+    "text": "Strong's H8451 (towrah): “a precept or statute, especially the Decalogue or Pentateuch”. KJV renderings: law.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "H8451",
+      "check": "law"
+     },
+     {
+      "src": "osb-hebrewstrong",
+      "loc": "HebrewStrong.xml H8451",
+      "check": "Creative Commons Attribution 4.0"
+     }
+    ]
+   },
+   "derivedFrom": [
+    "H3384"
+   ],
+   "occurrences": {
+    "verses": 213,
+    "scope": "OT"
+   },
+   "sampleRefs": [
+    "Gen.26.5",
+    "Neh.9.3",
+    "Mal.4.4"
+   ],
+   "glossary": [
+    "law",
+    "pentateuch"
+   ],
+   "search": "#/search/H8451"
+  },
+  {
+   "id": "h7307",
+   "strongs": "H7307",
+   "english": "spirit, wind, breath",
+   "testament": "OT",
+   "lemma": "רוּחַ",
+   "translit": "ruwach",
+   "xlit": "rûwach",
+   "aliases": [
+    "ruwach"
+   ],
+   "simple": {
+    "text": "Strong's H7307 (ruwach): “wind; by resemblance breath, i.e. a sensible (or even violent) exhalation; figuratively, life, anger, unsubstantiality; by extension, a region of the sky; by resemblance spirit, but only of a rational being (including its expression and functions)”. KJV renderings: air, anger, blast, breath, X cool, courage, mind, X quarter, X side, spirit((-ual)), tempest, X vain, ((whirl-))wind(-y).",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "H7307",
+      "check": "spirit"
+     },
+     {
+      "src": "osb-hebrewstrong",
+      "loc": "HebrewStrong.xml H7307",
+      "check": "Creative Commons Attribution 4.0"
+     }
+    ]
+   },
+   "derivedFrom": [
+    "H7306"
+   ],
+   "occurrences": {
+    "verses": 347,
+    "scope": "OT"
+   },
+   "sampleRefs": [
+    "Gen.1.2",
+    "Prov.16.19",
+    "Mal.2.16"
+   ],
+   "glossary": [],
+   "search": "#/search/H7307"
+  },
+  {
+   "id": "h5315",
+   "strongs": "H5315",
+   "english": "soul, life",
+   "testament": "OT",
+   "lemma": "נֶפֶשׁ",
+   "translit": "nephesh",
+   "xlit": "nephesh",
+   "aliases": [
+    "nephesh"
+   ],
+   "simple": {
+    "text": "Strong's H5315 (nephesh): “properly, a breathing creature, i.e. animal of (abstractly) vitality; used very widely in a literal, accommodated or figurative sense (bodily or mental)”. KJV renderings: any, appetite, beast, body, breath, creature, X dead(-ly), desire, X (dis-)contented, X fish, ghost, + greedy, he, heart(-y), (hath, X jeopardy of) life (X in jeopardy), lust, man, me, mind, mortally, one, own, person, pleasure, (her-, him-, my-, thy-)self, them (your)-selves, + slay, soul, + tablet, they, thing, (X she) will, X would have it.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "H5315",
+      "check": "soul"
+     },
+     {
+      "src": "osb-hebrewstrong",
+      "loc": "HebrewStrong.xml H5315",
+      "check": "Creative Commons Attribution 4.0"
+     }
+    ]
+   },
+   "derivedFrom": [
+    "H5314"
+   ],
+   "occurrences": {
+    "verses": 670,
+    "scope": "OT"
+   },
+   "sampleRefs": [
+    "Gen.2.7",
+    "Deut.6.5",
+    "Ps.23.3"
+   ],
+   "glossary": [],
+   "search": "#/search/H5315"
+  },
+  {
+   "id": "h2580",
+   "strongs": "H2580",
+   "english": "grace, favour",
+   "testament": "OT",
+   "lemma": "חֵן",
+   "translit": "chen",
+   "xlit": "chên",
+   "aliases": [
+    "chen"
+   ],
+   "simple": {
+    "text": "Strong's H2580 (chen): “graciousness, i.e. subjective (kindness, favor) or objective (beauty)”. KJV renderings: favour, grace(-ious), pleasant, precious, (well-)favoured.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "H2580",
+      "check": "grace(-ious)"
+     },
+     {
+      "src": "osb-hebrewstrong",
+      "loc": "HebrewStrong.xml H2580",
+      "check": "Creative Commons Attribution 4.0"
+     }
+    ]
+   },
+   "derivedFrom": [
+    "H2603"
+   ],
+   "occurrences": {
+    "verses": 66,
+    "scope": "OT"
+   },
+   "sampleRefs": [
+    "Gen.6.8",
+    "1Sam.20.29",
+    "Zech.12.10"
+   ],
+   "glossary": [
+    "grace"
+   ],
+   "search": "#/search/H2580"
+  },
+  {
+   "id": "h7355",
+   "strongs": "H7355",
+   "english": "have compassion, mercy",
+   "testament": "OT",
+   "lemma": "רָחַם",
+   "translit": "racham",
+   "xlit": "râcham",
+   "aliases": [
+    "racham"
+   ],
+   "simple": {
+    "text": "Strong's H7355 (racham): “to fondle; by implication, to love, especially to compassionate”. KJV renderings: have compassion (on, upon), love, (find, have, obtain, shew) mercy(-iful, on, upon), (have) pity, Ruhamah, X surely.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "H7355",
+      "check": "have compassion"
+     },
+     {
+      "src": "osb-hebrewstrong",
+      "loc": "HebrewStrong.xml H7355",
+      "check": "Creative Commons Attribution 4.0"
+     }
+    ]
+   },
+   "derivedFrom": [],
+   "occurrences": {
+    "verses": 43,
+    "scope": "OT"
+   },
+   "sampleRefs": [
+    "Exod.33.19",
+    "Isa.60.10",
+    "Zech.10.6"
+   ],
+   "glossary": [
+    "mercy"
+   ],
+   "search": "#/search/H7355"
+  },
+  {
+   "id": "h1350",
+   "strongs": "H1350",
+   "english": "redeem",
+   "testament": "OT",
+   "lemma": "גָּאַל",
+   "translit": "ga'al",
+   "xlit": "gâʼal",
+   "aliases": [
+    "gaal"
+   ],
+   "simple": {
+    "text": "Strong's H1350 (ga'al): “a primitive root, to redeem (according to the Oriental law of kinship), i.e. to be the next of kin (and as such to buy back a relative's property, marry his widow, etc.)”. KJV renderings: X in any wise, X at all, avenger, deliver, (do, perform the part of near, next) kinsfolk(-man), purchase, ransom, redeem(-er), revenger.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "H1350",
+      "check": "to redeem"
+     },
+     {
+      "src": "osb-hebrewstrong",
+      "loc": "HebrewStrong.xml H1350",
+      "check": "Creative Commons Attribution 4.0"
+     }
+    ]
+   },
+   "derivedFrom": [],
+   "occurrences": {
+    "verses": 84,
+    "scope": "OT"
+   },
+   "sampleRefs": [
+    "Ruth.4.4",
+    "Job.19.25",
+    "Isa.43.1"
+   ],
+   "glossary": [
+    "redemption"
+   ],
+   "search": "#/search/H1350"
+  },
+  {
+   "id": "g26",
+   "strongs": "G26",
+   "english": "love (noun)",
+   "testament": "NT",
+   "lemma": "ἀγάπη",
+   "translit": "agape",
+   "aliases": [
+    "agape"
+   ],
+   "simple": {
+    "text": "Strong's G26 (agape): “love, i.e. affection or benevolence; specially (plural) a love-feast”. KJV renderings: (feast of) charity(-ably), dear, love.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "G26",
+      "check": "love"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "Do not assume agape always means a special divine love; the related verb is used of men who 'loved darkness' (John 3:19). Context decides.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "G25",
+      "inRef": "John.3.19"
+     },
+     {
+      "src": "kjv",
+      "ref": "John.3.19",
+      "check": "loved darkness"
+     },
+     {
+      "src": "wls-carson",
+      "loc": "Word Study Fallacies",
+      "check": "Word Study Fallacies"
+     }
+    ]
+   },
+   "derivedFrom": [
+    "G25"
+   ],
+   "occurrences": {
+    "verses": 106,
+    "scope": "NT"
+   },
+   "sampleRefs": [
+    "Matt.24.12",
+    "Col.1.4",
+    "Rev.2.19"
+   ],
+   "glossary": [
+    "love"
+   ],
+   "search": "#/search/G26"
+  },
+  {
+   "id": "g25",
+   "strongs": "G25",
+   "english": "love (verb)",
+   "testament": "NT",
+   "lemma": "ἀγαπάω",
+   "translit": "agapao",
+   "aliases": [
+    "agapao"
+   ],
+   "simple": {
+    "text": "Strong's G25 (agapao): “to love (in a social or moral sense)”. KJV renderings: (be-)love(-ed). Compare 5368.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "G25",
+      "check": "(be-)love"
+     }
+    ]
+   },
+   "derivedFrom": [],
+   "occurrences": {
+    "verses": 109,
+    "scope": "NT"
+   },
+   "sampleRefs": [
+    "Matt.5.43",
+    "1Cor.8.3",
+    "Rev.20.9"
+   ],
+   "glossary": [
+    "love"
+   ],
+   "search": "#/search/G25"
+  },
+  {
+   "id": "g5368",
+   "strongs": "G5368",
+   "english": "love, be fond of",
+   "testament": "NT",
+   "lemma": "φιλέω",
+   "translit": "phileo",
+   "aliases": [
+    "phileo"
+   ],
+   "simple": {
+    "text": "Strong's G5368 (phileo): “to be a friend to (fond of (an individual or an object)), i.e. have affection for (denoting personal attachment, as a matter of sentiment or feeling; while 25 is wider, embracing especially the judgment and the deliberate assent of the will as a matter of principle, duty and propriety: the two thus stand related very much as 2309 and 1014, or as 2372 and 3563 respectively; the former being chiefly of the heart and the latter of the head); specially, to kiss (as a mark of tenderness)”. KJV renderings: kiss, love.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "G5368",
+      "check": "love"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "Strong contrasts phileo, personal attachment, with agapao (G25), which he calls wider; many readers see both used in John 21:15–17.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "G5368",
+      "check": "while 25 is wider"
+     },
+     {
+      "src": "strongs",
+      "loc": "G5368",
+      "inRef": "John.21.17"
+     },
+     {
+      "src": "strongs",
+      "loc": "G25",
+      "inRef": "John.21.15"
+     }
+    ]
+   },
+   "derivedFrom": [
+    "G5384"
+   ],
+   "occurrences": {
+    "verses": 21,
+    "scope": "NT"
+   },
+   "sampleRefs": [
+    "Matt.6.5",
+    "John.12.25",
+    "Rev.22.15"
+   ],
+   "glossary": [
+    "love"
+   ],
+   "search": "#/search/G5368"
+  },
+  {
+   "id": "g1343",
+   "strongs": "G1343",
+   "english": "righteousness",
+   "testament": "NT",
+   "lemma": "δικαιοσύνη",
+   "translit": "dikaiosune",
+   "aliases": [
+    "dikaiosune"
+   ],
+   "simple": {
+    "text": "Strong's G1343 (dikaiosune): “equity (of character or act); specially (Christian) justification”. KJV renderings: righteousness.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "G1343",
+      "check": "righteousness"
+     }
+    ]
+   },
+   "derivedFrom": [
+    "G1342"
+   ],
+   "occurrences": {
+    "verses": 85,
+    "scope": "NT"
+   },
+   "sampleRefs": [
+    "Matt.3.15",
+    "Rom.14.17",
+    "Rev.19.11"
+   ],
+   "glossary": [
+    "righteousness",
+    "justification"
+   ],
+   "search": "#/search/G1343"
+  },
+  {
+   "id": "g1344",
+   "strongs": "G1344",
+   "english": "justify",
+   "testament": "NT",
+   "lemma": "δικαιόω",
+   "translit": "dikaioo",
+   "aliases": [
+    "dikaioo"
+   ],
+   "simple": {
+    "text": "Strong's G1344 (dikaioo): “to render (i.e. show or regard as) just or innocent”. KJV renderings: free, justify(-ier), be righteous.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "G1344",
+      "check": "justify"
+     }
+    ]
+   },
+   "derivedFrom": [
+    "G1342"
+   ],
+   "occurrences": {
+    "verses": 36,
+    "scope": "NT"
+   },
+   "sampleRefs": [
+    "Matt.11.19",
+    "Rom.5.9",
+    "Rev.22.11"
+   ],
+   "glossary": [
+    "justification"
+   ],
+   "search": "#/search/G1344"
+  },
+  {
+   "id": "g4102",
+   "strongs": "G4102",
+   "english": "faith",
+   "testament": "NT",
+   "lemma": "πίστις",
+   "translit": "pistis",
+   "aliases": [
+    "pistis"
+   ],
+   "simple": {
+    "text": "Strong's G4102 (pistis): “persuasion, i.e. credence; moral conviction (of religious truth, or the truthfulness of God or a religious teacher), especially reliance upon Christ for salvation; abstractly, constancy in such profession; by extension, the system of religious (Gospel) truth itself”. KJV renderings: assurance, belief, believe, faith, fidelity.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "G4102",
+      "check": "faith"
+     }
+    ]
+   },
+   "derivedFrom": [
+    "G3982"
+   ],
+   "occurrences": {
+    "verses": 228,
+    "scope": "NT"
+   },
+   "sampleRefs": [
+    "Matt.8.10",
+    "Eph.6.23",
+    "Rev.14.12"
+   ],
+   "glossary": [
+    "faith"
+   ],
+   "search": "#/search/G4102"
+  },
+  {
+   "id": "g4100",
+   "strongs": "G4100",
+   "english": "believe",
+   "testament": "NT",
+   "lemma": "πιστεύω",
+   "translit": "pisteuo",
+   "aliases": [
+    "pisteuo"
+   ],
+   "simple": {
+    "text": "Strong's G4100 (pisteuo): “to have faith (in, upon, or with respect to, a person or thing), i.e. credit; by implication, to entrust (especially one's spiritual well-being to Christ)”. KJV renderings: believe(-r), commit (to trust), put in trust with.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "G4100",
+      "check": "believe"
+     }
+    ]
+   },
+   "derivedFrom": [
+    "G4102"
+   ],
+   "occurrences": {
+    "verses": 220,
+    "scope": "NT"
+   },
+   "sampleRefs": [
+    "Matt.8.13",
+    "John.17.8",
+    "Jude.1.5"
+   ],
+   "glossary": [
+    "faith"
+   ],
+   "search": "#/search/G4100"
+  },
+  {
+   "id": "g5485",
+   "strongs": "G5485",
+   "english": "grace",
+   "testament": "NT",
+   "lemma": "χάρις",
+   "translit": "charis",
+   "aliases": [
+    "charis"
+   ],
+   "simple": {
+    "text": "Strong's G5485 (charis): “graciousness (as gratifying), of manner or act (abstract or concrete; literal, figurative or spiritual; especially the divine influence upon the heart, and its reflection in the life; including gratitude)”. KJV renderings: acceptable, benefit, favour, gift, grace(- ious), joy, liberality, pleasure, thank(-s, -worthy).",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "G5485",
+      "check": "grace"
+     }
+    ]
+   },
+   "derivedFrom": [
+    "G5463"
+   ],
+   "occurrences": {
+    "verses": 145,
+    "scope": "NT"
+   },
+   "sampleRefs": [
+    "Luke.1.30",
+    "2Cor.13.14",
+    "Rev.22.21"
+   ],
+   "glossary": [
+    "grace"
+   ],
+   "search": "#/search/G5485"
+  },
+  {
+   "id": "g2435",
+   "strongs": "G2435",
+   "english": "propitiation, mercy seat",
+   "testament": "NT",
+   "lemma": "ἱλαστήριον",
+   "translit": "hilasterion",
+   "aliases": [
+    "hilasterion"
+   ],
+   "simple": {
+    "text": "Strong's G2435 (hilasterion): “an expiatory (place or thing), i.e. (concretely) an atoning victim, or (specially) the lid of the Ark (in the Temple)”. KJV renderings: mercyseat, propitiation.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "G2435",
+      "check": "propitiation"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "Scholars debate whether hilasterion in Romans 3:25 stresses turning away wrath (propitiation) or removing sin (expiation); see the Romans 3 walkthrough.",
+    "cites": [
+     {
+      "src": "wiki-propitiation",
+      "loc": "Reformation theology",
+      "check": "The case for translating hilasterion as \"expiation\" instead of \"propitiation\""
+     }
+    ]
+   },
+   "derivedFrom": [
+    "G2433"
+   ],
+   "occurrences": {
+    "verses": 2,
+    "scope": "NT"
+   },
+   "sampleRefs": [
+    "Rom.3.25",
+    "Heb.9.5"
+   ],
+   "glossary": [
+    "propitiation",
+    "mercy-seat"
+   ],
+   "search": "#/search/G2435"
+  },
+  {
+   "id": "g629",
+   "strongs": "G629",
+   "english": "redemption",
+   "testament": "NT",
+   "lemma": "ἀπολύτρωσις",
+   "translit": "apolutrosis",
+   "aliases": [
+    "apolutrosis"
+   ],
+   "simple": {
+    "text": "Strong's G629 (apolutrosis): “(the act) ransom in full, i.e. (figuratively) riddance, or (specially) Christian salvation”. KJV renderings: deliverance, redemption.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "G629",
+      "check": "redemption"
+     }
+    ]
+   },
+   "derivedFrom": [
+    "G575",
+    "G3083"
+   ],
+   "occurrences": {
+    "verses": 10,
+    "scope": "NT"
+   },
+   "sampleRefs": [
+    "Luke.21.28",
+    "Eph.1.14",
+    "Heb.11.35"
+   ],
+   "glossary": [
+    "redemption"
+   ],
+   "search": "#/search/G629"
+  },
+  {
+   "id": "g3056",
+   "strongs": "G3056",
+   "english": "word",
+   "testament": "NT",
+   "lemma": "λόγος",
+   "translit": "logos",
+   "aliases": [
+    "logos"
+   ],
+   "simple": {
+    "text": "Strong's G3056 (logos): “something said (including the thought); by implication, a topic (subject of discourse), also reasoning (the mental faculty) or motive; by extension, a computation; specially, (with the article in John) the Divine Expression (i.e. Christ)”. KJV renderings: account, cause, communication, X concerning, doctrine, fame, X have to do, intent, matter, mouth, preaching, question, reason, + reckon, remove, say(-ing), shew, X speaker, speech, talk, thing, + none of these things move me, tidings, treatise, utterance, word, work.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "G3056",
+      "check": "word"
+     }
+    ]
+   },
+   "derivedFrom": [
+    "G3004"
+   ],
+   "occurrences": {
+    "verses": 313,
+    "scope": "NT"
+   },
+   "sampleRefs": [
+    "John.1.1",
+    "John.1.14",
+    "Heb.4.12"
+   ],
+   "glossary": [
+    "logos"
+   ],
+   "search": "#/search/G3056"
+  },
+  {
+   "id": "g4151",
+   "strongs": "G4151",
+   "english": "spirit",
+   "testament": "NT",
+   "lemma": "πνεῦμα",
+   "translit": "pneuma",
+   "aliases": [
+    "pneuma"
+   ],
+   "simple": {
+    "text": "Strong's G4151 (pneuma): “a current of air, i.e. breath (blast) or a breeze; by analogy or figuratively, a spirit, i.e. (human) the rational soul, (by implication) vital principle, mental disposition, etc., or (superhuman) an angel, demon, or (divine) God, Christ's spirit, the Holy Spirit”. KJV renderings: ghost, life, spirit(-ual, -ually), mind. Compare 5590.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "G4151",
+      "check": "spirit"
+     }
+    ]
+   },
+   "derivedFrom": [
+    "G4154"
+   ],
+   "occurrences": {
+    "verses": 350,
+    "scope": "NT"
+   },
+   "sampleRefs": [
+    "Matt.1.18",
+    "Rom.8.10",
+    "Rev.22.17"
+   ],
+   "glossary": [],
+   "search": "#/search/G4151"
+  },
+  {
+   "id": "g1515",
+   "strongs": "G1515",
+   "english": "peace",
+   "testament": "NT",
+   "lemma": "εἰρήνη",
+   "translit": "eirene",
+   "aliases": [
+    "eirene"
+   ],
+   "simple": {
+    "text": "Strong's G1515 (eirene): “peace (literally or figuratively); by implication, prosperity”. KJV renderings: one, peace, quietness, rest, + set at one again.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "G1515",
+      "check": "peace"
+     }
+    ]
+   },
+   "derivedFrom": [],
+   "occurrences": {
+    "verses": 86,
+    "scope": "NT"
+   },
+   "sampleRefs": [
+    "Matt.10.13",
+    "2Cor.1.2",
+    "Rev.6.4"
+   ],
+   "glossary": [],
+   "search": "#/search/G1515"
+  },
+  {
+   "id": "g1680",
+   "strongs": "G1680",
+   "english": "hope",
+   "testament": "NT",
+   "lemma": "ἐλπίς",
+   "translit": "elpis",
+   "aliases": [
+    "elpis"
+   ],
+   "simple": {
+    "text": "Strong's G1680 (elpis): “expectation (abstractly or concretely) or confidence”. KJV renderings: faith, hope.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "G1680",
+      "check": "hope"
+     }
+    ]
+   },
+   "derivedFrom": [],
+   "occurrences": {
+    "verses": 47,
+    "scope": "NT"
+   },
+   "sampleRefs": [
+    "Acts.2.26",
+    "Eph.2.12",
+    "1John.3.3"
+   ],
+   "glossary": [
+    "hope"
+   ],
+   "search": "#/search/G1680"
+  },
+  {
+   "id": "g3341",
+   "strongs": "G3341",
+   "english": "repentance",
+   "testament": "NT",
+   "lemma": "μετάνοια",
+   "translit": "metanoia",
+   "aliases": [
+    "metanoia"
+   ],
+   "simple": {
+    "text": "Strong's G3341 (metanoia): “(subjectively) compunction (for guilt, including reformation); by implication, reversal (of (another's) decision)”. KJV renderings: repentance.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "G3341",
+      "check": "repentance"
+     }
+    ]
+   },
+   "derivedFrom": [
+    "G3340"
+   ],
+   "occurrences": {
+    "verses": 24,
+    "scope": "NT"
+   },
+   "sampleRefs": [
+    "Matt.3.8",
+    "Acts.13.24",
+    "2Pet.3.9"
+   ],
+   "glossary": [
+    "repentance"
+   ],
+   "search": "#/search/G3341"
+  },
+  {
+   "id": "g2098",
+   "strongs": "G2098",
+   "english": "gospel",
+   "testament": "NT",
+   "lemma": "εὐαγγέλιον",
+   "translit": "euaggelion",
+   "aliases": [
+    "euaggelion"
+   ],
+   "simple": {
+    "text": "Strong's G2098 (euaggelion): “a good message, i.e. the gospel”. KJV renderings: gospel.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "G2098",
+      "check": "gospel"
+     }
+    ]
+   },
+   "derivedFrom": [
+    "G2097"
+   ],
+   "occurrences": {
+    "verses": 74,
+    "scope": "NT"
+   },
+   "sampleRefs": [
+    "Matt.4.23",
+    "2Cor.11.7",
+    "Rev.14.6"
+   ],
+   "glossary": [
+    "gospel"
+   ],
+   "search": "#/search/G2098"
+  },
+  {
+   "id": "g1577",
+   "strongs": "G1577",
+   "english": "church, assembly",
+   "testament": "NT",
+   "lemma": "ἐκκλησία",
+   "translit": "ekklesia",
+   "aliases": [
+    "ekklesia"
+   ],
+   "simple": {
+    "text": "Strong's G1577 (ekklesia): “a calling out, i.e. (concretely) a popular meeting, especially a religious congregation (Jewish synagogue, or Christian community of members on earth or saints in heaven or both)”. KJV renderings: assembly, church.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "G1577",
+      "check": "church"
+     }
+    ]
+   },
+   "derivedFrom": [
+    "G1537",
+    "G2564"
+   ],
+   "occurrences": {
+    "verses": 112,
+    "scope": "NT"
+   },
+   "sampleRefs": [
+    "Matt.16.18",
+    "2Cor.8.23",
+    "Rev.22.16"
+   ],
+   "glossary": [
+    "church"
+   ],
+   "search": "#/search/G1577"
+  },
+  {
+   "id": "g40",
+   "strongs": "G40",
+   "english": "holy, saint",
+   "testament": "NT",
+   "lemma": "ἅγιος",
+   "translit": "hagios",
+   "aliases": [
+    "hagios"
+   ],
+   "simple": {
+    "text": "Strong's G40 (hagios): “sacred (physically, pure, morally blameless or religious, ceremonially, consecrated)”. KJV renderings: (most) holy (one, thing), saint.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "G40",
+      "check": "holy"
+     }
+    ]
+   },
+   "derivedFrom": [],
+   "occurrences": {
+    "verses": 219,
+    "scope": "NT"
+   },
+   "sampleRefs": [
+    "Matt.1.18",
+    "Rom.16.2",
+    "Rev.22.19"
+   ],
+   "glossary": [
+    "holiness"
+   ],
+   "search": "#/search/G40"
+  },
+  {
+   "id": "g1653",
+   "strongs": "G1653",
+   "english": "have mercy",
+   "testament": "NT",
+   "lemma": "ἐλεάω ἐλεέω",
+   "translit": "eleeo",
+   "aliases": [
+    "eleeo"
+   ],
+   "simple": {
+    "text": "Strong's G1653 (eleeo): “to compassionate (by word or deed, specially, by divine grace)”. KJV renderings: have compassion (pity on), have (obtain, receive, shew) mercy (on).",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "G1653",
+      "check": "mercy"
+     }
+    ]
+   },
+   "derivedFrom": [
+    "G1656"
+   ],
+   "occurrences": {
+    "verses": 28,
+    "scope": "NT"
+   },
+   "sampleRefs": [
+    "Matt.5.7",
+    "Rom.9.15",
+    "Jude.1.22"
+   ],
+   "glossary": [
+    "mercy"
+   ],
+   "search": "#/search/G1653"
+  }
+ ],
+ "counts": {
+  "words": 37,
+  "hebrew": 18,
+  "greek": 19,
+  "withDeeper": 4
+ },
+ "sources": {
+  "kjv": {
+   "title": "King James Version (1769 text), as shipped in site/data/kjv",
+   "kind": "scripture",
+   "license": "Public domain"
+  },
+  "osb-hebrewstrong": {
+   "title": "Open Scriptures Hebrew Bible Project, HebrewLexicon: HebrewStrong.xml",
+   "kind": "cached",
+   "cache": "osb_hebrewlexicon_readme.md",
+   "license": "CC BY 4.0 (files); the Strong's dictionary text itself is public domain",
+   "url": "https://github.com/openscriptures/HebrewLexicon"
+  },
+  "pts-word-study": {
+   "title": "Pittsburgh Theological Seminary library, \"How To Do A Word Study Without Knowing Hebrew Or Greek\"",
+   "kind": "cached",
+   "cache": "pts_wordstudy.md",
+   "license": "Copyright its owner; cited only",
+   "url": "https://guides.pts.edu/biblestudytools/howtodoawordstudy"
+  },
+  "strongs": {
+   "title": "James Strong, Exhaustive Concordance Hebrew and Greek dictionaries (1890), as shipped in site/data/strongs",
+   "kind": "strongs",
+   "license": "Public domain (CrossWire SWORD modules)"
+  },
+  "wiki-chesed": {
+   "title": "Wikipedia, \"Chesed\" (accessed 2026-12-15)",
+   "kind": "cached",
+   "cache": "wiki_chesed.md",
+   "license": "CC BY-SA 4.0; cited only",
+   "url": "https://en.wikipedia.org/wiki/Chesed"
+  },
+  "wiki-propitiation": {
+   "title": "Wikipedia, \"Propitiation\" (accessed 2026-12-15)",
+   "kind": "cached",
+   "cache": "wiki_propitiation.md",
+   "license": "CC BY-SA 4.0; cited only",
+   "url": "https://en.wikipedia.org/wiki/Propitiation"
+  },
+  "wls-carson": {
+   "title": "Wisconsin Lutheran Seminary, review of D. A. Carson, Exegetical Fallacies (1996)",
+   "kind": "cached",
+   "cache": "wls_carson.md",
+   "license": "Copyright its owner; cited only",
+   "url": "https://www.wls.edu/review-exegetical-fallacies/"
+  }
+ }
+}

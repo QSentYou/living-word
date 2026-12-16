@@ -1,0 +1,4537 @@
+{
+ "id": "map-routes",
+ "version": 1,
+ "source": "people-places/routes.json (same stops and refs), extended with coordinates, per-map positions and drawable legs",
+ "routes": [
+  {
+   "id": "abraham",
+   "title": "Abraham's journeys",
+   "summary": "From Ur to Haran and into Canaan, down to Egypt and back, and through the southern hill country, in the order Genesis gives.",
+   "refs": [
+    "Gen.11.31",
+    "Gen.12.1-10",
+    "Gen.13.1-18",
+    "Gen.14.14-15",
+    "Gen.20.1",
+    "Gen.22.2",
+    "Gen.22.19",
+    "Gen.25.9"
+   ],
+   "disputed": false,
+   "drawLine": true,
+   "stops": [
+    {
+     "n": 1,
+     "placeId": "ur",
+     "ref": "Gen.11.31",
+     "certainty": "certain",
+     "note": "Leaves Ur with Terah.",
+     "coordinates": {
+      "lat": 30.96,
+      "lon": 46.1
+     },
+     "coordinateStatus": "app-hand-placed",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        81.56,
+        61.33
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 2,
+     "placeId": "haran",
+     "ref": "Gen.11.31",
+     "certainty": "certain",
+     "note": "The family settles in Haran.",
+     "coordinates": {
+      "lat": 36.86,
+      "lon": 39.03
+     },
+     "coordinateStatus": "app-hand-placed",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        59.47,
+        28.56
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 3,
+     "placeId": "shechem",
+     "ref": "Gen.12.6",
+     "certainty": "certain",
+     "note": "The oak of Moreh at Shechem.",
+     "coordinates": {
+      "lat": 32.21,
+      "lon": 35.28
+     },
+     "coordinateStatus": "app-hand-placed",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        47.75,
+        54.39
+       ]
+      },
+      "holy": {
+       "offMap": false,
+       "pct": [
+        55.65,
+        51.48
+       ]
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 4,
+     "placeId": "bethel",
+     "ref": "Gen.12.8",
+     "certainty": "certain",
+     "note": "Altar between Bethel and Ai.",
+     "coordinates": {
+      "lat": 31.93,
+      "lon": 35.22
+     },
+     "coordinateStatus": "app-hand-placed",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        47.56,
+        55.94
+       ]
+      },
+      "holy": {
+       "offMap": false,
+       "pct": [
+        53.04,
+        61.85
+       ]
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 5,
+     "placeId": "ai",
+     "ref": "Gen.12.8",
+     "certainty": "uncertain",
+     "coordinates": {
+      "lat": 31.9167,
+      "lon": 35.2883
+     },
+     "coordinateStatus": "proposed-site",
+     "identification": "uncertain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        47.78,
+        56.02
+       ]
+      },
+      "holy": {
+       "offMap": false,
+       "pct": [
+        56.01,
+        62.34
+       ]
+      }
+     },
+     "flag": "site uncertain"
+    },
+    {
+     "n": 6,
+     "placeId": "negev",
+     "ref": "Gen.12.9",
+     "certainty": "certain",
+     "note": "Moves on toward the south (Negev).",
+     "coordinates": {
+      "lat": 30.5,
+      "lon": 34.9167
+     },
+     "coordinateStatus": "label-point",
+     "identification": "certain",
+     "regionStop": true,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        46.61,
+        63.89
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 7,
+     "placeId": "egypt",
+     "ref": "Gen.12.10",
+     "certainty": "certain",
+     "note": "Goes down in a famine.",
+     "coordinates": {
+      "lat": 29.8,
+      "lon": 31.3
+     },
+     "coordinateStatus": "label-point",
+     "identification": "certain",
+     "regionStop": true,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        35.31,
+        67.78
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 8,
+     "placeId": "negev",
+     "ref": "Gen.13.1",
+     "certainty": "certain",
+     "note": "Returns into the south.",
+     "coordinates": {
+      "lat": 30.5,
+      "lon": 34.9167
+     },
+     "coordinateStatus": "label-point",
+     "identification": "certain",
+     "regionStop": true,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        46.61,
+        63.89
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 9,
+     "placeId": "bethel",
+     "ref": "Gen.13.3",
+     "certainty": "certain",
+     "note": "Back to the altar near Bethel.",
+     "coordinates": {
+      "lat": 31.93,
+      "lon": 35.22
+     },
+     "coordinateStatus": "app-hand-placed",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        47.56,
+        55.94
+       ]
+      },
+      "holy": {
+       "offMap": false,
+       "pct": [
+        53.04,
+        61.85
+       ]
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 10,
+     "placeId": "mamre",
+     "ref": "Gen.13.18",
+     "certainty": "traditional",
+     "note": "Settles by the oaks of Mamre.",
+     "coordinates": {
+      "lat": 31.5565,
+      "lon": 35.1053
+     },
+     "coordinateStatus": "traditional-site",
+     "identification": "traditional",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        47.2,
+        58.02
+       ]
+      },
+      "holy": {
+       "offMap": false,
+       "pct": [
+        48.06,
+        75.69
+       ]
+      }
+     },
+     "flag": "site traditional"
+    },
+    {
+     "n": 11,
+     "placeId": "dan",
+     "ref": "Gen.14.14",
+     "certainty": "certain",
+     "note": "Pursues the eastern kings.",
+     "coordinates": {
+      "lat": 33.249,
+      "lon": 35.652
+     },
+     "coordinateStatus": "identified-site",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        48.91,
+        48.62
+       ]
+      },
+      "holy": {
+       "offMap": false,
+       "pct": [
+        71.83,
+        13.0
+       ]
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 12,
+     "placeId": "hobah",
+     "ref": "Gen.14.15",
+     "certainty": "unknown",
+     "note": "Chases them past Damascus.",
+     "coordinates": null,
+     "coordinateStatus": null,
+     "identification": "unknown",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": null,
+       "pct": null
+      },
+      "holy": {
+       "offMap": null,
+       "pct": null
+      }
+     },
+     "flag": "no coordinates: site unknown"
+    },
+    {
+     "n": 13,
+     "placeId": "gerar",
+     "ref": "Gen.20.1",
+     "certainty": "probable",
+     "note": "Sojourns in Gerar.",
+     "coordinates": {
+      "lat": 31.3821,
+      "lon": 34.6065
+     },
+     "coordinateStatus": "identified-site",
+     "identification": "probable",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        45.65,
+        58.99
+       ]
+      },
+      "holy": {
+       "offMap": false,
+       "pct": [
+        26.37,
+        82.14
+       ]
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 14,
+     "placeId": "beersheba",
+     "ref": "Gen.21.31",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 31.25,
+      "lon": 34.79
+     },
+     "coordinateStatus": "app-hand-placed",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        46.22,
+        59.72
+       ]
+      },
+      "holy": {
+       "offMap": false,
+       "pct": [
+        34.35,
+        87.04
+       ]
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 15,
+     "placeId": "moriah",
+     "ref": "Gen.22.2",
+     "certainty": "traditional",
+     "note": "The testing of Abraham.",
+     "coordinates": null,
+     "coordinateStatus": null,
+     "identification": "traditional",
+     "regionStop": true,
+     "maps": {
+      "ane": {
+       "offMap": null,
+       "pct": null
+      },
+      "holy": {
+       "offMap": null,
+       "pct": null
+      }
+     },
+     "flag": "no coordinates: site unknown"
+    },
+    {
+     "n": 16,
+     "placeId": "beersheba",
+     "ref": "Gen.22.19",
+     "certainty": "certain",
+     "note": "Dwells at Beersheba.",
+     "coordinates": {
+      "lat": 31.25,
+      "lon": 34.79
+     },
+     "coordinateStatus": "app-hand-placed",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        46.22,
+        59.72
+       ]
+      },
+      "holy": {
+       "offMap": false,
+       "pct": [
+        34.35,
+        87.04
+       ]
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 17,
+     "placeId": "hebron",
+     "ref": "Gen.23.2",
+     "certainty": "certain",
+     "note": "Sarah dies at Hebron.",
+     "coordinates": {
+      "lat": 31.53,
+      "lon": 35.1
+     },
+     "coordinateStatus": "app-hand-placed",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        47.19,
+        58.17
+       ]
+      },
+      "holy": {
+       "offMap": false,
+       "pct": [
+        47.83,
+        76.67
+       ]
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 18,
+     "placeId": "machpelah",
+     "ref": "Gen.25.9",
+     "certainty": "traditional",
+     "note": "Buried in the cave of Machpelah.",
+     "coordinates": {
+      "lat": 31.5247,
+      "lon": 35.1108
+     },
+     "coordinateStatus": "traditional-site",
+     "identification": "traditional",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        47.22,
+        58.2
+       ]
+      },
+      "holy": {
+       "offMap": false,
+       "pct": [
+        48.3,
+        76.86
+       ]
+      }
+     },
+     "flag": "site traditional"
+    }
+   ],
+   "legs": [
+    {
+     "from": 1,
+     "to": 2,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Gen.11.31",
+      "Gen.11.31"
+     ]
+    },
+    {
+     "from": 2,
+     "to": 3,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Gen.11.31",
+      "Gen.12.6"
+     ]
+    },
+    {
+     "from": 3,
+     "to": 4,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Gen.12.6",
+      "Gen.12.8"
+     ]
+    },
+    {
+     "from": 4,
+     "to": 5,
+     "draw": false,
+     "reason": "an end is not a certain or probable site with coordinates",
+     "refs": [
+      "Gen.12.8",
+      "Gen.12.8"
+     ]
+    },
+    {
+     "from": 5,
+     "to": 9,
+     "draw": false,
+     "reason": "an end is not a certain or probable site with coordinates",
+     "refs": [
+      "Gen.12.8",
+      "Gen.13.3"
+     ]
+    },
+    {
+     "from": 9,
+     "to": 10,
+     "draw": false,
+     "reason": "an end is not a certain or probable site with coordinates",
+     "refs": [
+      "Gen.13.3",
+      "Gen.13.18"
+     ]
+    },
+    {
+     "from": 10,
+     "to": 11,
+     "draw": false,
+     "reason": "an end is not a certain or probable site with coordinates",
+     "refs": [
+      "Gen.13.18",
+      "Gen.14.14"
+     ]
+    },
+    {
+     "from": 11,
+     "to": 12,
+     "draw": false,
+     "reason": "an end is not a certain or probable site with coordinates",
+     "refs": [
+      "Gen.14.14",
+      "Gen.14.15"
+     ]
+    },
+    {
+     "from": 12,
+     "to": 13,
+     "draw": false,
+     "reason": "an end is not a certain or probable site with coordinates",
+     "refs": [
+      "Gen.14.15",
+      "Gen.20.1"
+     ]
+    },
+    {
+     "from": 13,
+     "to": 14,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Gen.20.1",
+      "Gen.21.31"
+     ]
+    },
+    {
+     "from": 14,
+     "to": 16,
+     "draw": false,
+     "reason": "same place",
+     "refs": [
+      "Gen.21.31",
+      "Gen.22.19"
+     ]
+    },
+    {
+     "from": 16,
+     "to": 17,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Gen.22.19",
+      "Gen.23.2"
+     ]
+    },
+    {
+     "from": 17,
+     "to": 18,
+     "draw": false,
+     "reason": "an end is not a certain or probable site with coordinates",
+     "refs": [
+      "Gen.23.2",
+      "Gen.25.9"
+     ]
+    }
+   ],
+   "lineRule": "legs only, in verse order, between point stops; region stops show as stations but are not line ends"
+  },
+  {
+   "id": "exodus",
+   "title": "The Exodus stations (Numbers 33)",
+   "summary": "The camps of Israel from Rameses to the plains of Moab, in the order of Numbers 33. Most stations cannot be located, so this is a list of stops, not a drawn line.",
+   "refs": [
+    "Num.33.1-49"
+   ],
+   "disputed": true,
+   "disputeNote": "The route of the Exodus is heavily disputed (northern, central and southern routes; the location of Mount Sinai itself is debated). Stations whose locations are unknown have no coordinates and must not be joined by a line on a map.",
+   "drawLine": false,
+   "stops": [
+    {
+     "n": 1,
+     "placeId": "goshen",
+     "ref": "Num.33.3",
+     "certainty": "probable",
+     "note": "Rameses.",
+     "coordinates": {
+      "lat": 30.8,
+      "lon": 31.8
+     },
+     "coordinateStatus": "app-hand-placed",
+     "identification": "probable",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        36.88,
+        62.22
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 2,
+     "placeId": "succoth-egypt",
+     "ref": "Num.33.5",
+     "certainty": "uncertain",
+     "coordinates": null,
+     "coordinateStatus": null,
+     "identification": "uncertain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": null,
+       "pct": null
+      },
+      "holy": {
+       "offMap": null,
+       "pct": null
+      }
+     },
+     "flag": "no coordinates: site unknown"
+    },
+    {
+     "n": 3,
+     "placeId": "etham",
+     "ref": "Num.33.6",
+     "certainty": "unknown",
+     "coordinates": null,
+     "coordinateStatus": null,
+     "identification": "unknown",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": null,
+       "pct": null
+      },
+      "holy": {
+       "offMap": null,
+       "pct": null
+      }
+     },
+     "flag": "no coordinates: site unknown"
+    },
+    {
+     "n": 4,
+     "placeId": "pi-hahiroth",
+     "ref": "Num.33.7",
+     "certainty": "unknown",
+     "coordinates": null,
+     "coordinateStatus": null,
+     "identification": "unknown",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": null,
+       "pct": null
+      },
+      "holy": {
+       "offMap": null,
+       "pct": null
+      }
+     },
+     "flag": "no coordinates: site unknown"
+    },
+    {
+     "n": 5,
+     "placeId": "baal-zephon",
+     "ref": "Num.33.7",
+     "certainty": "unknown",
+     "note": "Landmark, not a camp.",
+     "coordinates": null,
+     "coordinateStatus": null,
+     "identification": "unknown",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": null,
+       "pct": null
+      },
+      "holy": {
+       "offMap": null,
+       "pct": null
+      }
+     },
+     "flag": "no coordinates: site unknown"
+    },
+    {
+     "n": 6,
+     "placeId": "migdol-exodus",
+     "ref": "Num.33.7",
+     "certainty": "unknown",
+     "note": "Landmark, not a camp.",
+     "coordinates": null,
+     "coordinateStatus": null,
+     "identification": "unknown",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": null,
+       "pct": null
+      },
+      "holy": {
+       "offMap": null,
+       "pct": null
+      }
+     },
+     "flag": "no coordinates: site unknown"
+    },
+    {
+     "n": 7,
+     "placeId": "red-sea",
+     "ref": "Num.33.8",
+     "certainty": "uncertain",
+     "note": "Pass through the midst of the sea.",
+     "coordinates": {
+      "lat": 29.95,
+      "lon": 32.55
+     },
+     "coordinateStatus": "app-hand-placed",
+     "identification": "uncertain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        39.22,
+        66.94
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": "site uncertain"
+    },
+    {
+     "n": 8,
+     "placeId": "marah",
+     "ref": "Num.33.8",
+     "certainty": "unknown",
+     "coordinates": null,
+     "coordinateStatus": null,
+     "identification": "unknown",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": null,
+       "pct": null
+      },
+      "holy": {
+       "offMap": null,
+       "pct": null
+      }
+     },
+     "flag": "no coordinates: site unknown"
+    },
+    {
+     "n": 9,
+     "placeId": "elim",
+     "ref": "Num.33.9",
+     "certainty": "unknown",
+     "coordinates": null,
+     "coordinateStatus": null,
+     "identification": "unknown",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": null,
+       "pct": null
+      },
+      "holy": {
+       "offMap": null,
+       "pct": null
+      }
+     },
+     "flag": "no coordinates: site unknown"
+    },
+    {
+     "n": 10,
+     "placeId": "camp-by-red-sea",
+     "ref": "Num.33.10",
+     "certainty": "unknown",
+     "coordinates": null,
+     "coordinateStatus": null,
+     "identification": "unknown",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": null,
+       "pct": null
+      },
+      "holy": {
+       "offMap": null,
+       "pct": null
+      }
+     },
+     "flag": "no coordinates: site unknown"
+    },
+    {
+     "n": 11,
+     "placeId": "wilderness-of-sin",
+     "ref": "Num.33.11",
+     "certainty": "unknown",
+     "coordinates": null,
+     "coordinateStatus": null,
+     "identification": "unknown",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": null,
+       "pct": null
+      },
+      "holy": {
+       "offMap": null,
+       "pct": null
+      }
+     },
+     "flag": "no coordinates: site unknown"
+    },
+    {
+     "n": 12,
+     "placeId": "dophkah",
+     "ref": "Num.33.12",
+     "certainty": "unknown",
+     "coordinates": null,
+     "coordinateStatus": null,
+     "identification": "unknown",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": null,
+       "pct": null
+      },
+      "holy": {
+       "offMap": null,
+       "pct": null
+      }
+     },
+     "flag": "no coordinates: site unknown"
+    },
+    {
+     "n": 13,
+     "placeId": "alush",
+     "ref": "Num.33.13",
+     "certainty": "unknown",
+     "coordinates": null,
+     "coordinateStatus": null,
+     "identification": "unknown",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": null,
+       "pct": null
+      },
+      "holy": {
+       "offMap": null,
+       "pct": null
+      }
+     },
+     "flag": "no coordinates: site unknown"
+    },
+    {
+     "n": 14,
+     "placeId": "rephidim",
+     "ref": "Num.33.14",
+     "certainty": "unknown",
+     "note": "No water for the people.",
+     "coordinates": null,
+     "coordinateStatus": null,
+     "identification": "unknown",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": null,
+       "pct": null
+      },
+      "holy": {
+       "offMap": null,
+       "pct": null
+      }
+     },
+     "flag": "no coordinates: site unknown"
+    },
+    {
+     "n": 15,
+     "placeId": "sinai",
+     "ref": "Num.33.15",
+     "certainty": "traditional",
+     "note": "Wilderness of Sinai.",
+     "coordinates": {
+      "lat": 28.54,
+      "lon": 33.97
+     },
+     "coordinateStatus": "app-hand-placed",
+     "identification": "traditional",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        43.66,
+        74.78
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": "site traditional"
+    },
+    {
+     "n": 16,
+     "placeId": "kibroth-hattaavah",
+     "ref": "Num.33.16",
+     "certainty": "unknown",
+     "coordinates": null,
+     "coordinateStatus": null,
+     "identification": "unknown",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": null,
+       "pct": null
+      },
+      "holy": {
+       "offMap": null,
+       "pct": null
+      }
+     },
+     "flag": "no coordinates: site unknown"
+    },
+    {
+     "n": 17,
+     "placeId": "hazeroth",
+     "ref": "Num.33.17",
+     "certainty": "unknown",
+     "coordinates": null,
+     "coordinateStatus": null,
+     "identification": "unknown",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": null,
+       "pct": null
+      },
+      "holy": {
+       "offMap": null,
+       "pct": null
+      }
+     },
+     "flag": "no coordinates: site unknown"
+    },
+    {
+     "n": 18,
+     "placeId": "rithmah",
+     "ref": "Num.33.18",
+     "certainty": "unknown",
+     "coordinates": null,
+     "coordinateStatus": null,
+     "identification": "unknown",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": null,
+       "pct": null
+      },
+      "holy": {
+       "offMap": null,
+       "pct": null
+      }
+     },
+     "flag": "no coordinates: site unknown"
+    },
+    {
+     "n": 19,
+     "placeId": "rimmon-perez",
+     "ref": "Num.33.19",
+     "certainty": "unknown",
+     "coordinates": null,
+     "coordinateStatus": null,
+     "identification": "unknown",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": null,
+       "pct": null
+      },
+      "holy": {
+       "offMap": null,
+       "pct": null
+      }
+     },
+     "flag": "no coordinates: site unknown"
+    },
+    {
+     "n": 20,
+     "placeId": "libnah-station",
+     "ref": "Num.33.20",
+     "certainty": "unknown",
+     "coordinates": null,
+     "coordinateStatus": null,
+     "identification": "unknown",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": null,
+       "pct": null
+      },
+      "holy": {
+       "offMap": null,
+       "pct": null
+      }
+     },
+     "flag": "no coordinates: site unknown"
+    },
+    {
+     "n": 21,
+     "placeId": "rissah",
+     "ref": "Num.33.21",
+     "certainty": "unknown",
+     "coordinates": null,
+     "coordinateStatus": null,
+     "identification": "unknown",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": null,
+       "pct": null
+      },
+      "holy": {
+       "offMap": null,
+       "pct": null
+      }
+     },
+     "flag": "no coordinates: site unknown"
+    },
+    {
+     "n": 22,
+     "placeId": "kehelathah",
+     "ref": "Num.33.22",
+     "certainty": "unknown",
+     "coordinates": null,
+     "coordinateStatus": null,
+     "identification": "unknown",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": null,
+       "pct": null
+      },
+      "holy": {
+       "offMap": null,
+       "pct": null
+      }
+     },
+     "flag": "no coordinates: site unknown"
+    },
+    {
+     "n": 23,
+     "placeId": "mount-shepher",
+     "ref": "Num.33.23",
+     "certainty": "unknown",
+     "coordinates": null,
+     "coordinateStatus": null,
+     "identification": "unknown",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": null,
+       "pct": null
+      },
+      "holy": {
+       "offMap": null,
+       "pct": null
+      }
+     },
+     "flag": "no coordinates: site unknown"
+    },
+    {
+     "n": 24,
+     "placeId": "haradah",
+     "ref": "Num.33.24",
+     "certainty": "unknown",
+     "coordinates": null,
+     "coordinateStatus": null,
+     "identification": "unknown",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": null,
+       "pct": null
+      },
+      "holy": {
+       "offMap": null,
+       "pct": null
+      }
+     },
+     "flag": "no coordinates: site unknown"
+    },
+    {
+     "n": 25,
+     "placeId": "makheloth",
+     "ref": "Num.33.25",
+     "certainty": "unknown",
+     "coordinates": null,
+     "coordinateStatus": null,
+     "identification": "unknown",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": null,
+       "pct": null
+      },
+      "holy": {
+       "offMap": null,
+       "pct": null
+      }
+     },
+     "flag": "no coordinates: site unknown"
+    },
+    {
+     "n": 26,
+     "placeId": "tahath-station",
+     "ref": "Num.33.26",
+     "certainty": "unknown",
+     "coordinates": null,
+     "coordinateStatus": null,
+     "identification": "unknown",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": null,
+       "pct": null
+      },
+      "holy": {
+       "offMap": null,
+       "pct": null
+      }
+     },
+     "flag": "no coordinates: site unknown"
+    },
+    {
+     "n": 27,
+     "placeId": "tarah",
+     "ref": "Num.33.27",
+     "certainty": "unknown",
+     "coordinates": null,
+     "coordinateStatus": null,
+     "identification": "unknown",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": null,
+       "pct": null
+      },
+      "holy": {
+       "offMap": null,
+       "pct": null
+      }
+     },
+     "flag": "no coordinates: site unknown"
+    },
+    {
+     "n": 28,
+     "placeId": "mithcah",
+     "ref": "Num.33.28",
+     "certainty": "unknown",
+     "coordinates": null,
+     "coordinateStatus": null,
+     "identification": "unknown",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": null,
+       "pct": null
+      },
+      "holy": {
+       "offMap": null,
+       "pct": null
+      }
+     },
+     "flag": "no coordinates: site unknown"
+    },
+    {
+     "n": 29,
+     "placeId": "hashmonah",
+     "ref": "Num.33.29",
+     "certainty": "unknown",
+     "coordinates": null,
+     "coordinateStatus": null,
+     "identification": "unknown",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": null,
+       "pct": null
+      },
+      "holy": {
+       "offMap": null,
+       "pct": null
+      }
+     },
+     "flag": "no coordinates: site unknown"
+    },
+    {
+     "n": 30,
+     "placeId": "moseroth",
+     "ref": "Num.33.30",
+     "certainty": "unknown",
+     "coordinates": null,
+     "coordinateStatus": null,
+     "identification": "unknown",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": null,
+       "pct": null
+      },
+      "holy": {
+       "offMap": null,
+       "pct": null
+      }
+     },
+     "flag": "no coordinates: site unknown"
+    },
+    {
+     "n": 31,
+     "placeId": "bene-jaakan",
+     "ref": "Num.33.31",
+     "certainty": "unknown",
+     "coordinates": null,
+     "coordinateStatus": null,
+     "identification": "unknown",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": null,
+       "pct": null
+      },
+      "holy": {
+       "offMap": null,
+       "pct": null
+      }
+     },
+     "flag": "no coordinates: site unknown"
+    },
+    {
+     "n": 32,
+     "placeId": "hor-haggidgad",
+     "ref": "Num.33.32",
+     "certainty": "unknown",
+     "coordinates": null,
+     "coordinateStatus": null,
+     "identification": "unknown",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": null,
+       "pct": null
+      },
+      "holy": {
+       "offMap": null,
+       "pct": null
+      }
+     },
+     "flag": "no coordinates: site unknown"
+    },
+    {
+     "n": 33,
+     "placeId": "jotbathah",
+     "ref": "Num.33.33",
+     "certainty": "unknown",
+     "coordinates": null,
+     "coordinateStatus": null,
+     "identification": "unknown",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": null,
+       "pct": null
+      },
+      "holy": {
+       "offMap": null,
+       "pct": null
+      }
+     },
+     "flag": "no coordinates: site unknown"
+    },
+    {
+     "n": 34,
+     "placeId": "ebronah",
+     "ref": "Num.33.34",
+     "certainty": "unknown",
+     "coordinates": null,
+     "coordinateStatus": null,
+     "identification": "unknown",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": null,
+       "pct": null
+      },
+      "holy": {
+       "offMap": null,
+       "pct": null
+      }
+     },
+     "flag": "no coordinates: site unknown"
+    },
+    {
+     "n": 35,
+     "placeId": "ezion-geber",
+     "ref": "Num.33.35",
+     "certainty": "uncertain",
+     "coordinates": {
+      "lat": 29.5472,
+      "lon": 34.9803
+     },
+     "coordinateStatus": "proposed-site",
+     "identification": "uncertain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        46.81,
+        69.18
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": "site uncertain"
+    },
+    {
+     "n": 36,
+     "placeId": "kadesh",
+     "ref": "Num.33.36",
+     "certainty": "probable",
+     "note": "Wilderness of Zin, which is Kadesh.",
+     "coordinates": {
+      "lat": 30.67,
+      "lon": 34.42
+     },
+     "coordinateStatus": "app-hand-placed",
+     "identification": "probable",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        45.06,
+        62.94
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 37,
+     "placeId": "mount-hor",
+     "ref": "Num.33.37",
+     "certainty": "traditional",
+     "note": "Aaron dies here (33:38).",
+     "coordinates": {
+      "lat": 30.317,
+      "lon": 35.407
+     },
+     "coordinateStatus": "traditional-site",
+     "identification": "traditional",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        48.15,
+        64.91
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": "site traditional"
+    },
+    {
+     "n": 38,
+     "placeId": "zalmonah",
+     "ref": "Num.33.41",
+     "certainty": "unknown",
+     "coordinates": null,
+     "coordinateStatus": null,
+     "identification": "unknown",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": null,
+       "pct": null
+      },
+      "holy": {
+       "offMap": null,
+       "pct": null
+      }
+     },
+     "flag": "no coordinates: site unknown"
+    },
+    {
+     "n": 39,
+     "placeId": "punon",
+     "ref": "Num.33.42",
+     "certainty": "probable",
+     "coordinates": {
+      "lat": 30.6228,
+      "lon": 35.4477
+     },
+     "coordinateStatus": "identified-site",
+     "identification": "probable",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        48.27,
+        63.21
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 40,
+     "placeId": "oboth",
+     "ref": "Num.33.43",
+     "certainty": "unknown",
+     "coordinates": null,
+     "coordinateStatus": null,
+     "identification": "unknown",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": null,
+       "pct": null
+      },
+      "holy": {
+       "offMap": null,
+       "pct": null
+      }
+     },
+     "flag": "no coordinates: site unknown"
+    },
+    {
+     "n": 41,
+     "placeId": "iye-abarim",
+     "ref": "Num.33.44",
+     "certainty": "unknown",
+     "coordinates": null,
+     "coordinateStatus": null,
+     "identification": "unknown",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": null,
+       "pct": null
+      },
+      "holy": {
+       "offMap": null,
+       "pct": null
+      }
+     },
+     "flag": "no coordinates: site unknown"
+    },
+    {
+     "n": 42,
+     "placeId": "dibon",
+     "ref": "Num.33.45",
+     "certainty": "certain",
+     "note": "Dibon-gad.",
+     "coordinates": {
+      "lat": 31.5,
+      "lon": 35.7833
+     },
+     "coordinateStatus": "identified-site",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        49.32,
+        58.33
+       ]
+      },
+      "holy": {
+       "offMap": false,
+       "pct": [
+        77.53,
+        77.78
+       ]
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 43,
+     "placeId": "almon-diblathaim",
+     "ref": "Num.33.46",
+     "certainty": "unknown",
+     "coordinates": null,
+     "coordinateStatus": null,
+     "identification": "unknown",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": null,
+       "pct": null
+      },
+      "holy": {
+       "offMap": null,
+       "pct": null
+      }
+     },
+     "flag": "no coordinates: site unknown"
+    },
+    {
+     "n": 44,
+     "placeId": "abarim",
+     "ref": "Num.33.47",
+     "certainty": "probable",
+     "note": "Before Nebo.",
+     "coordinates": {
+      "lat": 31.7539,
+      "lon": 35.7152
+     },
+     "coordinateStatus": "label-point",
+     "identification": "probable",
+     "regionStop": true,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        49.11,
+        56.92
+       ]
+      },
+      "holy": {
+       "offMap": false,
+       "pct": [
+        74.57,
+        68.37
+       ]
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 45,
+     "placeId": "plains-of-moab",
+     "ref": "Num.33.48",
+     "certainty": "probable",
+     "note": "By the Jordan near Jericho.",
+     "coordinates": null,
+     "coordinateStatus": null,
+     "identification": "probable",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": null,
+       "pct": null
+      },
+      "holy": {
+       "offMap": null,
+       "pct": null
+      }
+     },
+     "flag": "no coordinates: site unknown"
+    },
+    {
+     "n": 46,
+     "placeId": "beth-jeshimoth",
+     "ref": "Num.33.49",
+     "certainty": "uncertain",
+     "coordinates": null,
+     "coordinateStatus": null,
+     "identification": "uncertain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": null,
+       "pct": null
+      },
+      "holy": {
+       "offMap": null,
+       "pct": null
+      }
+     },
+     "flag": "no coordinates: site unknown"
+    },
+    {
+     "n": 47,
+     "placeId": "shittim",
+     "ref": "Num.33.49",
+     "certainty": "uncertain",
+     "note": "Abel-shittim.",
+     "coordinates": {
+      "lat": 31.8402,
+      "lon": 35.6737
+     },
+     "coordinateStatus": "proposed-site",
+     "identification": "uncertain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        48.98,
+        56.44
+       ]
+      },
+      "holy": {
+       "offMap": false,
+       "pct": [
+        72.77,
+        65.18
+       ]
+      }
+     },
+     "flag": "site uncertain"
+    }
+   ],
+   "legs": [],
+   "lineRule": "never draw a line: verse-attested stations only"
+  },
+  {
+   "id": "paul-journey-1",
+   "title": "Paul's first journey",
+   "summary": "With Barnabas from Syrian Antioch through Cyprus and southern Asia Minor and back.",
+   "refs": [
+    "Acts.13.1-52",
+    "Acts.14.1-28"
+   ],
+   "disputed": false,
+   "drawLine": true,
+   "stops": [
+    {
+     "n": 1,
+     "placeId": "antioch",
+     "ref": "Acts.13.1",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 36.2,
+      "lon": 36.16
+     },
+     "coordinateStatus": "app-hand-placed",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        50.5,
+        32.22
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 2,
+     "placeId": "seleucia",
+     "ref": "Acts.13.4",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 36.124,
+      "lon": 35.922
+     },
+     "coordinateStatus": "identified-site",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        49.76,
+        32.64
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 3,
+     "placeId": "cyprus",
+     "ref": "Acts.13.4",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 35,
+      "lon": 33
+     },
+     "coordinateStatus": "label-point",
+     "identification": "certain",
+     "regionStop": true,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        40.62,
+        38.89
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 4,
+     "placeId": "salamis",
+     "ref": "Acts.13.5",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 35.1833,
+      "lon": 33.9
+     },
+     "coordinateStatus": "identified-site",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        43.44,
+        37.87
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 5,
+     "placeId": "paphos",
+     "ref": "Acts.13.6",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 34.76,
+      "lon": 32.42
+     },
+     "coordinateStatus": "app-hand-placed",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        38.81,
+        40.22
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 6,
+     "placeId": "perga",
+     "ref": "Acts.13.13",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 36.9604,
+      "lon": 30.8537
+     },
+     "coordinateStatus": "identified-site",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        33.92,
+        28.0
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 7,
+     "placeId": "antioch-pisidia",
+     "ref": "Acts.13.14",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 38.3061,
+      "lon": 31.1892
+     },
+     "coordinateStatus": "identified-site",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        34.97,
+        20.52
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 8,
+     "placeId": "iconium",
+     "ref": "Acts.13.51",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 37.8728,
+      "lon": 32.4921
+     },
+     "coordinateStatus": "identified-site",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        39.04,
+        22.93
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 9,
+     "placeId": "lystra",
+     "ref": "Acts.14.6",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 37.58,
+      "lon": 32.33
+     },
+     "coordinateStatus": "app-hand-placed",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        38.53,
+        24.56
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 10,
+     "placeId": "derbe",
+     "ref": "Acts.14.20",
+     "certainty": "probable",
+     "coordinates": {
+      "lat": 37.3486,
+      "lon": 33.3615
+     },
+     "coordinateStatus": "identified-site",
+     "identification": "probable",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        41.75,
+        25.84
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 11,
+     "placeId": "lystra",
+     "ref": "Acts.14.21",
+     "certainty": "certain",
+     "note": "Return leg.",
+     "coordinates": {
+      "lat": 37.58,
+      "lon": 32.33
+     },
+     "coordinateStatus": "app-hand-placed",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        38.53,
+        24.56
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 12,
+     "placeId": "iconium",
+     "ref": "Acts.14.21",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 37.8728,
+      "lon": 32.4921
+     },
+     "coordinateStatus": "identified-site",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        39.04,
+        22.93
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 13,
+     "placeId": "antioch-pisidia",
+     "ref": "Acts.14.21",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 38.3061,
+      "lon": 31.1892
+     },
+     "coordinateStatus": "identified-site",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        34.97,
+        20.52
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 14,
+     "placeId": "pisidia",
+     "ref": "Acts.14.24",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 38.3,
+      "lon": 31.0167
+     },
+     "coordinateStatus": "label-point",
+     "identification": "certain",
+     "regionStop": true,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        34.43,
+        20.56
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 15,
+     "placeId": "pamphylia",
+     "ref": "Acts.14.24",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 37,
+      "lon": 31
+     },
+     "coordinateStatus": "label-point",
+     "identification": "certain",
+     "regionStop": true,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        34.38,
+        27.78
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 16,
+     "placeId": "perga",
+     "ref": "Acts.14.25",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 36.9604,
+      "lon": 30.8537
+     },
+     "coordinateStatus": "identified-site",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        33.92,
+        28.0
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 17,
+     "placeId": "attalia",
+     "ref": "Acts.14.25",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 36.9081,
+      "lon": 30.6956
+     },
+     "coordinateStatus": "identified-site",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        33.42,
+        28.29
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 18,
+     "placeId": "antioch",
+     "ref": "Acts.14.26",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 36.2,
+      "lon": 36.16
+     },
+     "coordinateStatus": "app-hand-placed",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        50.5,
+        32.22
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    }
+   ],
+   "legs": [
+    {
+     "from": 1,
+     "to": 2,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Acts.13.1",
+      "Acts.13.4"
+     ]
+    },
+    {
+     "from": 2,
+     "to": 4,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Acts.13.4",
+      "Acts.13.5"
+     ]
+    },
+    {
+     "from": 4,
+     "to": 5,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Acts.13.5",
+      "Acts.13.6"
+     ]
+    },
+    {
+     "from": 5,
+     "to": 6,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Acts.13.6",
+      "Acts.13.13"
+     ]
+    },
+    {
+     "from": 6,
+     "to": 7,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Acts.13.13",
+      "Acts.13.14"
+     ]
+    },
+    {
+     "from": 7,
+     "to": 8,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Acts.13.14",
+      "Acts.13.51"
+     ]
+    },
+    {
+     "from": 8,
+     "to": 9,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Acts.13.51",
+      "Acts.14.6"
+     ]
+    },
+    {
+     "from": 9,
+     "to": 10,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Acts.14.6",
+      "Acts.14.20"
+     ]
+    },
+    {
+     "from": 10,
+     "to": 11,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Acts.14.20",
+      "Acts.14.21"
+     ]
+    },
+    {
+     "from": 11,
+     "to": 12,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Acts.14.21",
+      "Acts.14.21"
+     ]
+    },
+    {
+     "from": 12,
+     "to": 13,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Acts.14.21",
+      "Acts.14.21"
+     ]
+    },
+    {
+     "from": 13,
+     "to": 16,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Acts.14.21",
+      "Acts.14.25"
+     ]
+    },
+    {
+     "from": 16,
+     "to": 17,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Acts.14.25",
+      "Acts.14.25"
+     ]
+    },
+    {
+     "from": 17,
+     "to": 18,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Acts.14.25",
+      "Acts.14.26"
+     ]
+    }
+   ],
+   "lineRule": "legs only, in verse order, between point stops; region stops show as stations but are not line ends"
+  },
+  {
+   "id": "paul-journey-2",
+   "title": "Paul's second journey",
+   "summary": "With Silas through Syria and Cilicia, across to Macedonia and Achaia, and home by Ephesus and Caesarea.",
+   "refs": [
+    "Acts.15.36-41",
+    "Acts.16.1-40",
+    "Acts.17.1-34",
+    "Acts.18.1-22"
+   ],
+   "disputed": false,
+   "drawLine": true,
+   "stops": [
+    {
+     "n": 1,
+     "placeId": "antioch",
+     "ref": "Acts.15.35",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 36.2,
+      "lon": 36.16
+     },
+     "coordinateStatus": "app-hand-placed",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        50.5,
+        32.22
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 2,
+     "placeId": "syria",
+     "ref": "Acts.15.41",
+     "certainty": "certain",
+     "coordinates": null,
+     "coordinateStatus": null,
+     "identification": "certain",
+     "regionStop": true,
+     "maps": {
+      "ane": {
+       "offMap": null,
+       "pct": null
+      },
+      "holy": {
+       "offMap": null,
+       "pct": null
+      }
+     },
+     "flag": "no coordinates: site unknown"
+    },
+    {
+     "n": 3,
+     "placeId": "cilicia",
+     "ref": "Acts.15.41",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 36.985,
+      "lon": 35.12
+     },
+     "coordinateStatus": "label-point",
+     "identification": "certain",
+     "regionStop": true,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        47.25,
+        27.86
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 4,
+     "placeId": "derbe",
+     "ref": "Acts.16.1",
+     "certainty": "probable",
+     "coordinates": {
+      "lat": 37.3486,
+      "lon": 33.3615
+     },
+     "coordinateStatus": "identified-site",
+     "identification": "probable",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        41.75,
+        25.84
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 5,
+     "placeId": "lystra",
+     "ref": "Acts.16.1",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 37.58,
+      "lon": 32.33
+     },
+     "coordinateStatus": "app-hand-placed",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        38.53,
+        24.56
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 6,
+     "placeId": "phrygia",
+     "ref": "Acts.16.6",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 39,
+      "lon": 31
+     },
+     "coordinateStatus": "label-point",
+     "identification": "certain",
+     "regionStop": true,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        34.38,
+        16.67
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 7,
+     "placeId": "galatia",
+     "ref": "Acts.16.6",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 39.2667,
+      "lon": 32.9833
+     },
+     "coordinateStatus": "label-point",
+     "identification": "certain",
+     "regionStop": true,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        40.57,
+        15.18
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 8,
+     "placeId": "mysia",
+     "ref": "Acts.16.7",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 40,
+      "lon": 28.5
+     },
+     "coordinateStatus": "label-point",
+     "identification": "certain",
+     "regionStop": true,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        26.56,
+        11.11
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 9,
+     "placeId": "troas",
+     "ref": "Acts.16.8",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 39.76,
+      "lon": 26.17
+     },
+     "coordinateStatus": "app-hand-placed",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        19.28,
+        12.44
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 10,
+     "placeId": "samothrace",
+     "ref": "Acts.16.11",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 40.45,
+      "lon": 25.5875
+     },
+     "coordinateStatus": "label-point",
+     "identification": "certain",
+     "regionStop": true,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        17.46,
+        8.61
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 11,
+     "placeId": "neapolis",
+     "ref": "Acts.16.11",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 40.9396,
+      "lon": 24.4069
+     },
+     "coordinateStatus": "identified-site",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        13.77,
+        5.89
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 12,
+     "placeId": "philippi",
+     "ref": "Acts.16.12",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 41.01,
+      "lon": 24.29
+     },
+     "coordinateStatus": "app-hand-placed",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        13.41,
+        5.5
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 13,
+     "placeId": "amphipolis",
+     "ref": "Acts.17.1",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 40.8238,
+      "lon": 23.8478
+     },
+     "coordinateStatus": "identified-site",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        12.02,
+        6.53
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 14,
+     "placeId": "apollonia",
+     "ref": "Acts.17.1",
+     "certainty": "probable",
+     "coordinates": {
+      "lat": 40.6222,
+      "lon": 23.4677
+     },
+     "coordinateStatus": "identified-site",
+     "identification": "probable",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        10.84,
+        7.65
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 15,
+     "placeId": "thessalonica",
+     "ref": "Acts.17.1",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 40.64,
+      "lon": 22.94
+     },
+     "coordinateStatus": "app-hand-placed",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        9.19,
+        7.56
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 16,
+     "placeId": "berea",
+     "ref": "Acts.17.10",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 40.5203,
+      "lon": 22.2019
+     },
+     "coordinateStatus": "identified-site",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        6.88,
+        8.22
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 17,
+     "placeId": "athens",
+     "ref": "Acts.17.15",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 37.97,
+      "lon": 23.73
+     },
+     "coordinateStatus": "app-hand-placed",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        11.66,
+        22.39
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 18,
+     "placeId": "corinth",
+     "ref": "Acts.18.1",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 37.91,
+      "lon": 22.88
+     },
+     "coordinateStatus": "app-hand-placed",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        9.0,
+        22.72
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 19,
+     "placeId": "cenchreae",
+     "ref": "Acts.18.18",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 37.8833,
+      "lon": 22.9886
+     },
+     "coordinateStatus": "identified-site",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        9.34,
+        22.87
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 20,
+     "placeId": "ephesus",
+     "ref": "Acts.18.19",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 37.94,
+      "lon": 27.34
+     },
+     "coordinateStatus": "app-hand-placed",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        22.94,
+        22.56
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 21,
+     "placeId": "caesarea",
+     "ref": "Acts.18.22",
+     "certainty": "certain",
+     "note": "\"gone up, and saluted the church\": Jerusalem is implied, not named, so it is not listed.",
+     "coordinates": {
+      "lat": 32.5,
+      "lon": 34.89
+     },
+     "coordinateStatus": "app-hand-placed",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        46.53,
+        52.78
+       ]
+      },
+      "holy": {
+       "offMap": false,
+       "pct": [
+        38.7,
+        40.74
+       ]
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 22,
+     "placeId": "antioch",
+     "ref": "Acts.18.22",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 36.2,
+      "lon": 36.16
+     },
+     "coordinateStatus": "app-hand-placed",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        50.5,
+        32.22
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    }
+   ],
+   "legs": [
+    {
+     "from": 1,
+     "to": 4,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Acts.15.35",
+      "Acts.16.1"
+     ]
+    },
+    {
+     "from": 4,
+     "to": 5,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Acts.16.1",
+      "Acts.16.1"
+     ]
+    },
+    {
+     "from": 5,
+     "to": 9,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Acts.16.1",
+      "Acts.16.8"
+     ]
+    },
+    {
+     "from": 9,
+     "to": 11,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Acts.16.8",
+      "Acts.16.11"
+     ]
+    },
+    {
+     "from": 11,
+     "to": 12,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Acts.16.11",
+      "Acts.16.12"
+     ]
+    },
+    {
+     "from": 12,
+     "to": 13,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Acts.16.12",
+      "Acts.17.1"
+     ]
+    },
+    {
+     "from": 13,
+     "to": 14,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Acts.17.1",
+      "Acts.17.1"
+     ]
+    },
+    {
+     "from": 14,
+     "to": 15,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Acts.17.1",
+      "Acts.17.1"
+     ]
+    },
+    {
+     "from": 15,
+     "to": 16,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Acts.17.1",
+      "Acts.17.10"
+     ]
+    },
+    {
+     "from": 16,
+     "to": 17,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Acts.17.10",
+      "Acts.17.15"
+     ]
+    },
+    {
+     "from": 17,
+     "to": 18,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Acts.17.15",
+      "Acts.18.1"
+     ]
+    },
+    {
+     "from": 18,
+     "to": 19,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Acts.18.1",
+      "Acts.18.18"
+     ]
+    },
+    {
+     "from": 19,
+     "to": 20,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Acts.18.18",
+      "Acts.18.19"
+     ]
+    },
+    {
+     "from": 20,
+     "to": 21,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Acts.18.19",
+      "Acts.18.22"
+     ]
+    },
+    {
+     "from": 21,
+     "to": 22,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Acts.18.22",
+      "Acts.18.22"
+     ]
+    }
+   ],
+   "lineRule": "legs only, in verse order, between point stops; region stops show as stations but are not line ends"
+  },
+  {
+   "id": "paul-journey-3",
+   "title": "Paul's third journey",
+   "summary": "Through Galatia and Phrygia to a long stay at Ephesus, through Macedonia and Greece, then by sea to Jerusalem.",
+   "refs": [
+    "Acts.18.23",
+    "Acts.19.1",
+    "Acts.20.1-38",
+    "Acts.21.1-17"
+   ],
+   "disputed": false,
+   "drawLine": true,
+   "stops": [
+    {
+     "n": 1,
+     "placeId": "antioch",
+     "ref": "Acts.18.22-23",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 36.2,
+      "lon": 36.16
+     },
+     "coordinateStatus": "app-hand-placed",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        50.5,
+        32.22
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 2,
+     "placeId": "galatia",
+     "ref": "Acts.18.23",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 39.2667,
+      "lon": 32.9833
+     },
+     "coordinateStatus": "label-point",
+     "identification": "certain",
+     "regionStop": true,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        40.57,
+        15.18
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 3,
+     "placeId": "phrygia",
+     "ref": "Acts.18.23",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 39,
+      "lon": 31
+     },
+     "coordinateStatus": "label-point",
+     "identification": "certain",
+     "regionStop": true,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        34.38,
+        16.67
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 4,
+     "placeId": "ephesus",
+     "ref": "Acts.19.1",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 37.94,
+      "lon": 27.34
+     },
+     "coordinateStatus": "app-hand-placed",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        22.94,
+        22.56
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 5,
+     "placeId": "macedonia",
+     "ref": "Acts.20.1",
+     "certainty": "certain",
+     "coordinates": null,
+     "coordinateStatus": null,
+     "identification": "certain",
+     "regionStop": true,
+     "maps": {
+      "ane": {
+       "offMap": null,
+       "pct": null
+      },
+      "holy": {
+       "offMap": null,
+       "pct": null
+      }
+     },
+     "flag": "no coordinates: site unknown"
+    },
+    {
+     "n": 6,
+     "placeId": "greece",
+     "ref": "Acts.20.2",
+     "certainty": "certain",
+     "coordinates": null,
+     "coordinateStatus": null,
+     "identification": "certain",
+     "regionStop": true,
+     "maps": {
+      "ane": {
+       "offMap": null,
+       "pct": null
+      },
+      "holy": {
+       "offMap": null,
+       "pct": null
+      }
+     },
+     "flag": "no coordinates: site unknown"
+    },
+    {
+     "n": 7,
+     "placeId": "macedonia",
+     "ref": "Acts.20.3",
+     "certainty": "certain",
+     "coordinates": null,
+     "coordinateStatus": null,
+     "identification": "certain",
+     "regionStop": true,
+     "maps": {
+      "ane": {
+       "offMap": null,
+       "pct": null
+      },
+      "holy": {
+       "offMap": null,
+       "pct": null
+      }
+     },
+     "flag": "no coordinates: site unknown"
+    },
+    {
+     "n": 8,
+     "placeId": "philippi",
+     "ref": "Acts.20.6",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 41.01,
+      "lon": 24.29
+     },
+     "coordinateStatus": "app-hand-placed",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        13.41,
+        5.5
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 9,
+     "placeId": "troas",
+     "ref": "Acts.20.6",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 39.76,
+      "lon": 26.17
+     },
+     "coordinateStatus": "app-hand-placed",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        19.28,
+        12.44
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 10,
+     "placeId": "assos",
+     "ref": "Acts.20.13",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 39.4906,
+      "lon": 26.3367
+     },
+     "coordinateStatus": "identified-site",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        19.8,
+        13.94
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 11,
+     "placeId": "mitylene",
+     "ref": "Acts.20.14",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 39.1114,
+      "lon": 26.5621
+     },
+     "coordinateStatus": "identified-site",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        20.51,
+        16.05
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 12,
+     "placeId": "chios",
+     "ref": "Acts.20.15",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 38.4,
+      "lon": 26.0167
+     },
+     "coordinateStatus": "label-point",
+     "identification": "certain",
+     "regionStop": true,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        18.8,
+        20.0
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 13,
+     "placeId": "samos",
+     "ref": "Acts.20.15",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 37.6908,
+      "lon": 26.9383
+     },
+     "coordinateStatus": "label-point",
+     "identification": "certain",
+     "regionStop": true,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        21.68,
+        23.94
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 14,
+     "placeId": "trogyllium",
+     "ref": "Acts.20.15",
+     "certainty": "probable",
+     "note": "KJV only; BSB omits Trogyllium.",
+     "coordinates": null,
+     "coordinateStatus": null,
+     "identification": "probable",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": null,
+       "pct": null
+      },
+      "holy": {
+       "offMap": null,
+       "pct": null
+      }
+     },
+     "flag": "no coordinates: site unknown"
+    },
+    {
+     "n": 15,
+     "placeId": "miletus",
+     "ref": "Acts.20.15",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 37.5311,
+      "lon": 27.2756
+     },
+     "coordinateStatus": "identified-site",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        22.74,
+        24.83
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 16,
+     "placeId": "cos",
+     "ref": "Acts.21.1",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 36.8153,
+      "lon": 27.1103
+     },
+     "coordinateStatus": "label-point",
+     "identification": "certain",
+     "regionStop": true,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        22.22,
+        28.8
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 17,
+     "placeId": "rhodes",
+     "ref": "Acts.21.1",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 36.17,
+      "lon": 27.92
+     },
+     "coordinateStatus": "label-point",
+     "identification": "certain",
+     "regionStop": true,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        24.75,
+        32.39
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 18,
+     "placeId": "patara",
+     "ref": "Acts.21.1",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 36.2603,
+      "lon": 29.3142
+     },
+     "coordinateStatus": "identified-site",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        29.11,
+        31.89
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 19,
+     "placeId": "tyre",
+     "ref": "Acts.21.3",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 33.27,
+      "lon": 35.2
+     },
+     "coordinateStatus": "app-hand-placed",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        47.5,
+        48.5
+       ]
+      },
+      "holy": {
+       "offMap": false,
+       "pct": [
+        52.17,
+        12.22
+       ]
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 20,
+     "placeId": "ptolemais",
+     "ref": "Acts.21.7",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 32.9261,
+      "lon": 35.0839
+     },
+     "coordinateStatus": "identified-site",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        47.14,
+        50.41
+       ]
+      },
+      "holy": {
+       "offMap": false,
+       "pct": [
+        47.13,
+        24.96
+       ]
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 21,
+     "placeId": "caesarea",
+     "ref": "Acts.21.8",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 32.5,
+      "lon": 34.89
+     },
+     "coordinateStatus": "app-hand-placed",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        46.53,
+        52.78
+       ]
+      },
+      "holy": {
+       "offMap": false,
+       "pct": [
+        38.7,
+        40.74
+       ]
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 22,
+     "placeId": "jerusalem",
+     "ref": "Acts.21.15-17",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 31.78,
+      "lon": 35.23
+     },
+     "coordinateStatus": "app-hand-placed",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        47.59,
+        56.78
+       ]
+      },
+      "holy": {
+       "offMap": false,
+       "pct": [
+        53.48,
+        67.41
+       ]
+      }
+     },
+     "flag": null
+    }
+   ],
+   "legs": [
+    {
+     "from": 1,
+     "to": 4,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Acts.18.22-23",
+      "Acts.19.1"
+     ]
+    },
+    {
+     "from": 4,
+     "to": 8,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Acts.19.1",
+      "Acts.20.6"
+     ]
+    },
+    {
+     "from": 8,
+     "to": 9,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Acts.20.6",
+      "Acts.20.6"
+     ]
+    },
+    {
+     "from": 9,
+     "to": 10,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Acts.20.6",
+      "Acts.20.13"
+     ]
+    },
+    {
+     "from": 10,
+     "to": 11,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Acts.20.13",
+      "Acts.20.14"
+     ]
+    },
+    {
+     "from": 11,
+     "to": 14,
+     "draw": false,
+     "reason": "an end is not a certain or probable site with coordinates",
+     "refs": [
+      "Acts.20.14",
+      "Acts.20.15"
+     ]
+    },
+    {
+     "from": 14,
+     "to": 15,
+     "draw": false,
+     "reason": "an end is not a certain or probable site with coordinates",
+     "refs": [
+      "Acts.20.15",
+      "Acts.20.15"
+     ]
+    },
+    {
+     "from": 15,
+     "to": 18,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Acts.20.15",
+      "Acts.21.1"
+     ]
+    },
+    {
+     "from": 18,
+     "to": 19,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Acts.21.1",
+      "Acts.21.3"
+     ]
+    },
+    {
+     "from": 19,
+     "to": 20,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Acts.21.3",
+      "Acts.21.7"
+     ]
+    },
+    {
+     "from": 20,
+     "to": 21,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Acts.21.7",
+      "Acts.21.8"
+     ]
+    },
+    {
+     "from": 21,
+     "to": 22,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Acts.21.8",
+      "Acts.21.15-17"
+     ]
+    }
+   ],
+   "lineRule": "legs only, in verse order, between point stops; region stops show as stations but are not line ends"
+  },
+  {
+   "id": "paul-voyage-rome",
+   "title": "Paul's voyage to Rome",
+   "summary": "As a prisoner from Caesarea by Sidon, Myra and Crete, shipwreck on Malta, and on to Rome.",
+   "refs": [
+    "Acts.27.1-44",
+    "Acts.28.1-16"
+   ],
+   "disputed": false,
+   "drawLine": true,
+   "stops": [
+    {
+     "n": 1,
+     "placeId": "caesarea",
+     "ref": "Acts.25.13",
+     "certainty": "certain",
+     "note": "Paul is held at Caesarea before sailing (27:1 does not name the port).",
+     "coordinates": {
+      "lat": 32.5,
+      "lon": 34.89
+     },
+     "coordinateStatus": "app-hand-placed",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        46.53,
+        52.78
+       ]
+      },
+      "holy": {
+       "offMap": false,
+       "pct": [
+        38.7,
+        40.74
+       ]
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 2,
+     "placeId": "sidon",
+     "ref": "Acts.27.3",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 33.56,
+      "lon": 35.37
+     },
+     "coordinateStatus": "app-hand-placed",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        48.03,
+        46.89
+       ]
+      },
+      "holy": {
+       "offMap": false,
+       "pct": [
+        59.57,
+        1.48
+       ]
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 3,
+     "placeId": "cyprus",
+     "ref": "Acts.27.4",
+     "certainty": "certain",
+     "note": "Sailed under its lee.",
+     "coordinates": {
+      "lat": 35,
+      "lon": 33
+     },
+     "coordinateStatus": "label-point",
+     "identification": "certain",
+     "regionStop": true,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        40.62,
+        38.89
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 4,
+     "placeId": "cilicia",
+     "ref": "Acts.27.5",
+     "certainty": "certain",
+     "note": "The sea off Cilicia.",
+     "coordinates": {
+      "lat": 36.985,
+      "lon": 35.12
+     },
+     "coordinateStatus": "label-point",
+     "identification": "certain",
+     "regionStop": true,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        47.25,
+        27.86
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 5,
+     "placeId": "pamphylia",
+     "ref": "Acts.27.5",
+     "certainty": "certain",
+     "note": "The sea off Pamphylia.",
+     "coordinates": {
+      "lat": 37,
+      "lon": 31
+     },
+     "coordinateStatus": "label-point",
+     "identification": "certain",
+     "regionStop": true,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        34.38,
+        27.78
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 6,
+     "placeId": "myra",
+     "ref": "Acts.27.5",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 36.2592,
+      "lon": 29.9853
+     },
+     "coordinateStatus": "identified-site",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        31.2,
+        31.89
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 7,
+     "placeId": "cnidus",
+     "ref": "Acts.27.7",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 36.6858,
+      "lon": 27.375
+     },
+     "coordinateStatus": "identified-site",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        23.05,
+        29.52
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 8,
+     "placeId": "crete",
+     "ref": "Acts.27.7",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 35.3097,
+      "lon": 24.8933
+     },
+     "coordinateStatus": "label-point",
+     "identification": "certain",
+     "regionStop": true,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        15.29,
+        37.17
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 9,
+     "placeId": "salmone",
+     "ref": "Acts.27.7",
+     "certainty": "probable",
+     "coordinates": {
+      "lat": 35.31,
+      "lon": 26.3
+     },
+     "coordinateStatus": "identified-site",
+     "identification": "probable",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        19.69,
+        37.17
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 10,
+     "placeId": "fair-havens",
+     "ref": "Acts.27.8",
+     "certainty": "probable",
+     "coordinates": {
+      "lat": 34.9297,
+      "lon": 24.8003
+     },
+     "coordinateStatus": "identified-site",
+     "identification": "probable",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        15.0,
+        39.28
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 11,
+     "placeId": "lasea",
+     "ref": "Acts.27.8",
+     "certainty": "probable",
+     "note": "Nearby city, not a stop.",
+     "coordinates": {
+      "lat": 34.9399,
+      "lon": 24.8215
+     },
+     "coordinateStatus": "identified-site",
+     "identification": "probable",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        15.07,
+        39.22
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 12,
+     "placeId": "cauda",
+     "ref": "Acts.27.16",
+     "certainty": "certain",
+     "note": "Phoenix (27:12) was the goal but was never reached.",
+     "coordinates": {
+      "lat": 34.8333,
+      "lon": 24.0833
+     },
+     "coordinateStatus": "label-point",
+     "identification": "certain",
+     "regionStop": true,
+     "maps": {
+      "ane": {
+       "offMap": false,
+       "pct": [
+        12.76,
+        39.81
+       ]
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 13,
+     "placeId": "malta",
+     "ref": "Acts.28.1",
+     "certainty": "probable",
+     "note": "Shipwreck.",
+     "coordinates": {
+      "lat": 35.9,
+      "lon": 14.4
+     },
+     "coordinateStatus": "label-point",
+     "identification": "probable",
+     "regionStop": true,
+     "maps": {
+      "ane": {
+       "offMap": true,
+       "pct": null
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 14,
+     "placeId": "syracuse",
+     "ref": "Acts.28.12",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 37.0692,
+      "lon": 15.2875
+     },
+     "coordinateStatus": "identified-site",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": true,
+       "pct": null
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 15,
+     "placeId": "rhegium",
+     "ref": "Acts.28.13",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 38.1144,
+      "lon": 15.65
+     },
+     "coordinateStatus": "identified-site",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": true,
+       "pct": null
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 16,
+     "placeId": "puteoli",
+     "ref": "Acts.28.13",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 40.8231,
+      "lon": 14.1222
+     },
+     "coordinateStatus": "identified-site",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": true,
+       "pct": null
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 17,
+     "placeId": "forum-of-appius",
+     "ref": "Acts.28.15",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 41.4664,
+      "lon": 12.9975
+     },
+     "coordinateStatus": "identified-site",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": true,
+       "pct": null
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 18,
+     "placeId": "three-taverns",
+     "ref": "Acts.28.15",
+     "certainty": "probable",
+     "coordinates": {
+      "lat": 41.5619,
+      "lon": 12.8739
+     },
+     "coordinateStatus": "identified-site",
+     "identification": "probable",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": true,
+       "pct": null
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    },
+    {
+     "n": 19,
+     "placeId": "rome",
+     "ref": "Acts.28.16",
+     "certainty": "certain",
+     "coordinates": {
+      "lat": 41.8931,
+      "lon": 12.4828
+     },
+     "coordinateStatus": "identified-site",
+     "identification": "certain",
+     "regionStop": false,
+     "maps": {
+      "ane": {
+       "offMap": true,
+       "pct": null
+      },
+      "holy": {
+       "offMap": true,
+       "pct": null
+      }
+     },
+     "flag": null
+    }
+   ],
+   "legs": [
+    {
+     "from": 1,
+     "to": 2,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Acts.25.13",
+      "Acts.27.3"
+     ]
+    },
+    {
+     "from": 2,
+     "to": 6,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Acts.27.3",
+      "Acts.27.5"
+     ]
+    },
+    {
+     "from": 6,
+     "to": 7,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Acts.27.5",
+      "Acts.27.7"
+     ]
+    },
+    {
+     "from": 7,
+     "to": 9,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Acts.27.7",
+      "Acts.27.7"
+     ]
+    },
+    {
+     "from": 9,
+     "to": 10,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Acts.27.7",
+      "Acts.27.8"
+     ]
+    },
+    {
+     "from": 10,
+     "to": 11,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Acts.27.8",
+      "Acts.27.8"
+     ]
+    },
+    {
+     "from": 11,
+     "to": 14,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Acts.27.8",
+      "Acts.28.12"
+     ]
+    },
+    {
+     "from": 14,
+     "to": 15,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Acts.28.12",
+      "Acts.28.13"
+     ]
+    },
+    {
+     "from": 15,
+     "to": 16,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Acts.28.13",
+      "Acts.28.13"
+     ]
+    },
+    {
+     "from": 16,
+     "to": 17,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Acts.28.13",
+      "Acts.28.15"
+     ]
+    },
+    {
+     "from": 17,
+     "to": 18,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Acts.28.15",
+      "Acts.28.15"
+     ]
+    },
+    {
+     "from": 18,
+     "to": 19,
+     "draw": true,
+     "reason": null,
+     "refs": [
+      "Acts.28.15",
+      "Acts.28.16"
+     ]
+    }
+   ],
+   "lineRule": "legs only, in verse order, between point stops; region stops show as stations but are not line ends"
+  }
+ ],
+ "counts": {
+  "routes": 6,
+  "stops": 146,
+  "legs": 66,
+  "legsDrawn": 56,
+  "flaggedStops": 52
+ }
+}

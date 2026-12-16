@@ -1,0 +1,3788 @@
+{
+ "id": "theology-glossary",
+ "title": "Study glossary",
+ "version": 1,
+ "audience": "First-year theology and Bible-college students; 'simple' is the default layer, 'deeper' shows when Study level is Advanced or the user taps Go deeper.",
+ "refFormat": "Book.chapter.verse (book ids from site/data/books.json; ranges Book.chapter.start-end within one chapter)",
+ "ordering": "alphabetical by term",
+ "note": "All explanations are original plain-language text. Every text layer and every view carries citations; Easton keys open the app's own Easton's entry. DISPUTED entries list the main views without ruling between them.",
+ "citationFormat": "{src, ref|key|loc, check?}; src ids are defined in 'sources'.",
+ "categories": [
+  {
+   "id": "method",
+   "label": "Study method and tools"
+  },
+  {
+   "id": "text",
+   "label": "The Bible and its text"
+  },
+  {
+   "id": "doctrine",
+   "label": "Doctrine"
+  },
+  {
+   "id": "practice",
+   "label": "Worship and practice"
+  },
+  {
+   "id": "groups",
+   "label": "People, groups and offices"
+  },
+  {
+   "id": "history",
+   "label": "Creeds, confessions and church history"
+  }
+ ],
+ "terms": [
+  {
+   "id": "adoption",
+   "term": "Adoption",
+   "category": "doctrine",
+   "simple": {
+    "text": "Adoption is God receiving believers as His children, with the place and privileges of sons.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Adoption",
+      "check": "privileges of a son"
+     },
+     {
+      "src": "kjv",
+      "ref": "Gal.4.5"
+     },
+     {
+      "src": "kjv",
+      "ref": "Rom.8.15"
+     }
+    ]
+   },
+   "refs": [
+    "Gal.4.5",
+    "Rom.8.15"
+   ],
+   "related": [
+    "justification",
+    "grace"
+   ],
+   "easton": "Adoption",
+   "disputed": false
+  },
+  {
+   "id": "antichrist",
+   "term": "Antichrist",
+   "category": "doctrine",
+   "simple": {
+    "text": "Antichrist means one against Christ or a rival Christ. The word is used only in John's letters.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Antichrist",
+      "check": "Against Christ, or an opposition Christ, a rival Christ"
+     },
+     {
+      "src": "easton",
+      "key": "Antichrist",
+      "check": "The word is used only by the apostle John"
+     },
+     {
+      "src": "kjv",
+      "ref": "1John.2.18"
+     }
+    ]
+   },
+   "refs": [
+    "1John.2.18",
+    "1John.2.22",
+    "2John.1.7"
+   ],
+   "related": [
+    "millennium"
+   ],
+   "easton": "Antichrist",
+   "disputed": false
+  },
+  {
+   "id": "apocrypha",
+   "term": "Apocrypha",
+   "category": "text",
+   "simple": {
+    "text": "The Apocrypha, also called the deuterocanonical books, include Tobit, Judith, Wisdom, Sirach (Ecclesiasticus), Baruch and 1–2 Maccabees. Churches disagree on whether they belong in the Old Testament.",
+    "cites": [
+     {
+      "src": "trent",
+      "loc": "4",
+      "check": "Tobias, Judith"
+     },
+     {
+      "src": "trent",
+      "loc": "4",
+      "check": "Wisdom, Ecclesiasticus"
+     },
+     {
+      "src": "wiki-authorship",
+      "loc": "Deuterocanonicals",
+      "check": "Deuterocanonicals/Biblical apocrypha"
+     }
+    ]
+   },
+   "refs": [],
+   "related": [
+    "canon",
+    "septuagint"
+   ],
+   "easton": "Apocrypha",
+   "disputed": true,
+   "disputeNote": "Protestant, Roman Catholic and Orthodox Bibles differ on these books.",
+   "views": [
+    {
+     "label": "Protestant",
+     "summary": "These books are not part of inspired Scripture. Easton's dictionary (1897) gives this view.",
+     "cites": [
+      {
+       "src": "easton",
+       "key": "Apocrypha",
+       "check": "no claim to be regarded as in any sense parts of the inspired Word"
+      }
+     ]
+    },
+    {
+     "label": "Roman Catholic",
+     "summary": "The Council of Trent's decree on Scripture lists Tobit, Judith, Wisdom, Ecclesiasticus, Baruch and two books of Maccabees among the sacred books.",
+     "cites": [
+      {
+       "src": "trent",
+       "loc": "4",
+       "check": "two books of the Machabees"
+      },
+      {
+       "src": "trent",
+       "loc": "4",
+       "check": "Jeremias, with Baruch"
+      }
+     ]
+    },
+    {
+     "label": "Orthodox",
+     "summary": "Orthodox churches also include some or all of these books in their Bibles.",
+     "cites": [
+      {
+       "src": "wiki-authorship",
+       "loc": "Deuterocanonicals",
+       "check": "Catholic and Orthodox Christian churches include some or all of the following books"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "apostle",
+   "term": "Apostle",
+   "category": "groups",
+   "simple": {
+    "text": "An apostle is one sent with a commission. Jesus named twelve apostles, and Paul was called to be an apostle.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Apostle",
+      "check": "A person sent by another"
+     },
+     {
+      "src": "strongs",
+      "loc": "G652",
+      "check": "a delegate"
+     },
+     {
+      "src": "kjv",
+      "ref": "Luke.6.13"
+     },
+     {
+      "src": "kjv",
+      "ref": "Rom.1.1"
+     }
+    ]
+   },
+   "refs": [
+    "Luke.6.13",
+    "Rom.1.1"
+   ],
+   "related": [
+    "church",
+    "epistle"
+   ],
+   "easton": "Apostle",
+   "disputed": false
+  },
+  {
+   "id": "atonement",
+   "term": "Atonement",
+   "category": "doctrine",
+   "simple": {
+    "text": "Atonement means 'at-one-ment': bringing sinners and God together again by sacrifice.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Atonement",
+      "check": "at-one-ment"
+     },
+     {
+      "src": "kjv",
+      "ref": "Rom.5.11"
+     },
+     {
+      "src": "kjv",
+      "ref": "Lev.16.30"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "In the KJV New Testament the word appears only at Romans 5:11, where the Revised Version has 'reconciliation'; it is frequent in the Old Testament.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Atonement",
+      "check": "does not occur in the Authorized Version of the New Testament except in Rom. 5:11"
+     }
+    ]
+   },
+   "refs": [
+    "Rom.5.11",
+    "Lev.16.30"
+   ],
+   "related": [
+    "propitiation",
+    "sacrifice",
+    "day-of-atonement",
+    "redemption"
+   ],
+   "easton": "Atonement",
+   "disputed": false
+  },
+  {
+   "id": "baptism",
+   "term": "Baptism",
+   "category": "practice",
+   "simple": {
+    "text": "Baptism is the washing with water in the name of the Father, the Son and the Holy Spirit, commanded by Christ.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Baptism, Christian",
+      "check": "An ordinance immediately instituted by Christ"
+     },
+     {
+      "src": "kjv",
+      "ref": "Matt.28.19"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "Easton (1897) argues the Greek word alone does not settle the mode (dipping or pouring); Baptists hold that immersion is required.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Baptism, Christian",
+      "check": "The mode of baptism can in no way be determined from the Greek word"
+     },
+     {
+      "src": "lbc1689",
+      "loc": "29",
+      "check": "Immersion, or dipping of the person in water"
+     }
+    ]
+   },
+   "refs": [
+    "Matt.28.19",
+    "Acts.2.38",
+    "Rom.6.4"
+   ],
+   "related": [
+    "lords-supper",
+    "church"
+   ],
+   "easton": "Baptism, Christian",
+   "disputed": true,
+   "disputeNote": "Churches differ on who should be baptized and how.",
+   "views": [
+    {
+     "label": "Believers and their children",
+     "summary": "Those who profess faith and also the infants of believing parents are to be baptized (Westminster Confession 28.4).",
+     "cites": [
+      {
+       "src": "wcf",
+       "loc": "28.4",
+       "check": "infants of one, or both, believing parents, are to be baptized"
+      }
+     ]
+    },
+    {
+     "label": "Believers only",
+     "summary": "Only those who profess repentance and faith are to be baptized, by immersion (Second London Baptist Confession 29.2 and 29.4).",
+     "cites": [
+      {
+       "src": "lbc1689",
+       "loc": "29",
+       "check": "are the only proper subjects of this ordinance"
+      },
+      {
+       "src": "lbc1689",
+       "loc": "29",
+       "check": "Immersion, or dipping of the person in water"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "biblical-theology",
+   "term": "Biblical theology",
+   "category": "method",
+   "simple": {
+    "text": "Biblical theology studies how the Bible's themes develop along its storyline, from the Old Testament to the New.",
+    "cites": [
+     {
+      "src": "sebts-biblical-theology",
+      "loc": "How To Use This Guide",
+      "check": "the study of biblical themes as they are developed in the storyline of the Scriptures"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "Evangelical biblical theology stresses the unity of the Old and New Testaments, centred on Jesus Christ.",
+    "cites": [
+     {
+      "src": "sebts-biblical-theology",
+      "loc": "How To Use This Guide",
+      "check": "theological unity of the Old and New Testaments"
+     }
+    ]
+   },
+   "refs": [],
+   "related": [
+    "systematic-theology",
+    "typology",
+    "covenant"
+   ],
+   "easton": null,
+   "disputed": false
+  },
+  {
+   "id": "canon",
+   "term": "Canon",
+   "category": "text",
+   "simple": {
+    "text": "The canon is the list of books accepted as Holy Scripture.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Canon",
+      "check": "a rule"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "The word comes from a Hebrew and Greek word for a reed or cane, so it came to mean a rule or standard.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Canon",
+      "check": "denoting a reed or cane"
+     }
+    ]
+   },
+   "refs": [],
+   "related": [
+    "apocrypha",
+    "testament",
+    "inspiration"
+   ],
+   "easton": "Canon",
+   "disputed": false
+  },
+  {
+   "id": "catechism",
+   "term": "Catechism",
+   "category": "history",
+   "simple": {
+    "text": "A catechism teaches the faith by questions and answers, such as the Westminster Shorter Catechism.",
+    "cites": [
+     {
+      "src": "webster1913",
+      "loc": "Catechism",
+      "check": "A form of instruction by means of questions and answers"
+     },
+     {
+      "src": "webster1913",
+      "loc": "Catechism",
+      "check": "The Shorter Catechism"
+     }
+    ]
+   },
+   "refs": [],
+   "related": [
+    "creed",
+    "confession-of-faith"
+   ],
+   "easton": null,
+   "disputed": false
+  },
+  {
+   "id": "church",
+   "term": "Church",
+   "category": "groups",
+   "simple": {
+    "text": "The church is the people of God gathered in Christ, both a local congregation and all believers together.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Church"
+     },
+     {
+      "src": "kjv",
+      "ref": "Matt.16.18"
+     },
+     {
+      "src": "kjv",
+      "ref": "1Cor.1.2"
+     },
+     {
+      "src": "kjv",
+      "ref": "Eph.1.22"
+     }
+    ]
+   },
+   "refs": [
+    "Matt.16.18",
+    "1Cor.1.2",
+    "Eph.1.22-23"
+   ],
+   "related": [
+    "apostle",
+    "baptism",
+    "lords-supper"
+   ],
+   "easton": "Church",
+   "disputed": false
+  },
+  {
+   "id": "church-fathers",
+   "term": "Church Fathers",
+   "category": "history",
+   "simple": {
+    "text": "The Church Fathers are early Christian teachers and writers whose work shaped the church's doctrine.",
+    "cites": [
+     {
+      "src": "wiki-church-fathers",
+      "loc": "lead",
+      "check": "ancient and influential Christian theologians and writers who established the intellectual and doctrinal"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "The Apostolic Fathers, such as Polycarp, lived in the 1st and 2nd centuries and are believed to have known, or been influenced by, the apostles.",
+    "cites": [
+     {
+      "src": "wiki-church-fathers",
+      "loc": "Apostolic Fathers",
+      "check": "The Apostolic Fathers were Christian theologians who lived in the 1st and 2nd centuries"
+     },
+     {
+      "src": "wiki-church-fathers",
+      "loc": "Apostolic Fathers",
+      "check": "Polycarp"
+     }
+    ]
+   },
+   "refs": [],
+   "related": [
+    "ecumenical-council",
+    "creed"
+   ],
+   "easton": null,
+   "disputed": false
+  },
+  {
+   "id": "commentary",
+   "term": "Commentary",
+   "category": "method",
+   "simple": {
+    "text": "A commentary is a book that explains the Bible passage by passage.",
+    "cites": [
+     {
+      "src": "webster1913",
+      "loc": "Commentary",
+      "check": "a book of explanations or expositions on the whole or a part of the Scriptures"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "Living Word includes Matthew Henry's Concise Commentary. Exegesis guides advise reading commentaries after your own study of the text.",
+    "cites": [
+     {
+      "src": "app-credits",
+      "check": "Matthew Henry's Concise Commentary"
+     },
+     {
+      "src": "covenant-seminary",
+      "loc": "Elements of Exegesis",
+      "check": "secondary sources (e.g., commentaries"
+     }
+    ]
+   },
+   "refs": [],
+   "related": [
+    "exegesis",
+    "observation"
+   ],
+   "easton": null,
+   "disputed": false
+  },
+  {
+   "id": "concordance",
+   "term": "Concordance",
+   "category": "method",
+   "simple": {
+    "text": "A concordance is an alphabetical index showing every place a word appears in the Bible.",
+    "cites": [
+     {
+      "src": "webster1913",
+      "loc": "Concordance",
+      "check": "An alphabetical verbal index showing the places in the text of a book where each principal word may be found"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "Some concordances, such as Strong's (1890), give each word a number that leads to a short Hebrew or Greek dictionary.",
+    "cites": [
+     {
+      "src": "pts-word-study",
+      "loc": "Step 1",
+      "check": "Concordances using numbering systems will also include a number"
+     },
+     {
+      "src": "app-credits",
+      "check": "Strong's Exhaustive Concordance Hebrew and Greek dictionaries (James Strong, 1890)"
+     }
+    ]
+   },
+   "refs": [],
+   "related": [
+    "strongs-number",
+    "word-study",
+    "lexicon"
+   ],
+   "easton": null,
+   "disputed": false
+  },
+  {
+   "id": "confession-of-faith",
+   "term": "Confession of faith",
+   "category": "history",
+   "simple": {
+    "text": "A confession of faith is a written statement of what a church believes, usually longer than a creed, such as the Westminster Confession (1646).",
+    "cites": [
+     {
+      "src": "webster1913",
+      "loc": "Confession",
+      "check": "Acknowledgment of belief; profession of one's faith"
+     },
+     {
+      "src": "webster1913",
+      "loc": "Creed",
+      "check": "a confession of faith for public use"
+     },
+     {
+      "src": "wcf",
+      "loc": "title",
+      "check": "Confession of Faith"
+     }
+    ]
+   },
+   "refs": [],
+   "related": [
+    "creed",
+    "catechism"
+   ],
+   "easton": null,
+   "disputed": false
+  },
+  {
+   "id": "context",
+   "term": "Context",
+   "category": "method",
+   "simple": {
+    "text": "Context is the words and verses before and after a passage that help show what it means.",
+    "cites": [
+     {
+      "src": "webster1913",
+      "loc": "Context",
+      "check": "which precede or follow a text or quoted sentence"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "Webster's 1913 dictionary describes context as the parts around a text that throw light on its meaning. A verse read without them is easily misread.",
+    "cites": [
+     {
+      "src": "webster1913",
+      "loc": "Context",
+      "check": "so intimately associated with it as to throw light upon its meaning"
+     }
+    ]
+   },
+   "refs": [],
+   "related": [
+    "exegesis",
+    "hermeneutics",
+    "genre"
+   ],
+   "easton": null,
+   "disputed": false
+  },
+  {
+   "id": "covenant",
+   "term": "Covenant",
+   "category": "doctrine",
+   "simple": {
+    "text": "A covenant is a solemn agreement. In the Bible God binds Himself by covenant to people, as with Noah, Abraham and David.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Covenant",
+      "check": "A contract or agreement between two parties"
+     },
+     {
+      "src": "kjv",
+      "ref": "Gen.9.9"
+     },
+     {
+      "src": "kjv",
+      "ref": "Gen.17.7"
+     },
+     {
+      "src": "kjv",
+      "ref": "Ps.89.3"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "The Hebrew word is berith. The Greek word diatheke is often rendered 'testament' in the KJV.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Covenant",
+      "check": "berith"
+     },
+     {
+      "src": "easton",
+      "key": "Covenant",
+      "check": "rendered “testament” generally in the Authorized Version"
+     }
+    ]
+   },
+   "refs": [
+    "Gen.9.9",
+    "Gen.17.7",
+    "Ps.89.3",
+    "Jer.31.31"
+   ],
+   "related": [
+    "testament",
+    "covenant-theology",
+    "dispensationalism"
+   ],
+   "easton": "Covenant",
+   "disputed": false
+  },
+  {
+   "id": "covenant-theology",
+   "term": "Covenant theology",
+   "category": "doctrine",
+   "simple": {
+    "text": "Covenant theology reads the whole Bible through God's covenants, especially a covenant of works made with Adam and a covenant of grace offered in Christ.",
+    "cites": [
+     {
+      "src": "wcf",
+      "loc": "7.2",
+      "check": "a covenant of works, wherein life was promised to Adam"
+     },
+     {
+      "src": "wcf",
+      "loc": "7.3",
+      "check": "commonly called the covenant of grace"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "Many Reformed writers add a covenant of redemption within the Godhead, giving three overarching covenants: works, grace and redemption.",
+    "cites": [
+     {
+      "src": "wiki-covenant-theology",
+      "loc": "lead",
+      "check": "three overarching theological covenants: those of works, grace, and redemption"
+     }
+    ]
+   },
+   "refs": [],
+   "related": [
+    "covenant",
+    "dispensationalism",
+    "biblical-theology"
+   ],
+   "easton": null,
+   "disputed": true,
+   "disputeNote": "Covenant theology and dispensationalism are two Protestant ways of reading how Israel, the church and the biblical covenants relate.",
+   "views": [
+    {
+     "label": "Covenant theology",
+     "summary": "One covenant of grace runs through both Testaments under different administrations, as set out in the Westminster Confession (1646), chapter 7.",
+     "cites": [
+      {
+       "src": "wcf",
+       "loc": "7.6",
+       "check": "not therefore two covenants of grace"
+      }
+     ]
+    },
+    {
+     "label": "Dispensationalism",
+     "summary": "Keeps a distinction between Israel and the church in God's plan. It was systematized by John Nelson Darby in the 19th century and spread through the Scofield Reference Bible.",
+     "cites": [
+      {
+       "src": "wiki-dispensationalism",
+       "loc": "lead",
+       "check": "distinction between Israel and the Church"
+      },
+      {
+       "src": "wiki-dispensationalism",
+       "loc": "history",
+       "check": "systematized and promoted by John Nelson Darby"
+      },
+      {
+       "src": "wiki-dispensationalism",
+       "loc": "history",
+       "check": "Scofield Reference Bible"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "creed",
+   "term": "Creed",
+   "category": "history",
+   "simple": {
+    "text": "A creed is a short summary of what Christians believe, such as the Apostles' Creed and the Nicene Creed.",
+    "cites": [
+     {
+      "src": "webster1913",
+      "loc": "Creed",
+      "check": "A definite summary of what is believed"
+     },
+     {
+      "src": "webster1913",
+      "loc": "Creed",
+      "check": "the Apostles' creed"
+     },
+     {
+      "src": "app-credits",
+      "check": "Apostles' Creed and Nicene Creed"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "Webster's 1913 dictionary notes the Latin word credo, 'I believe', which opens the Apostles' Creed.",
+    "cites": [
+     {
+      "src": "webster1913",
+      "loc": "Creed",
+      "check": "credo I believe, at the beginning of the Apostles' creed"
+     }
+    ]
+   },
+   "refs": [],
+   "related": [
+    "confession-of-faith",
+    "catechism",
+    "ecumenical-council",
+    "trinity"
+   ],
+   "easton": null,
+   "disputed": false
+  },
+  {
+   "id": "cross-reference",
+   "term": "Cross-reference",
+   "category": "method",
+   "simple": {
+    "text": "A cross-reference points from one verse to other verses on the same subject or with similar wording.",
+    "cites": [
+     {
+      "src": "app-credits",
+      "check": "Cross references: OpenBible.info cross-references (TSK-derived)"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "Living Word's cross-references come from OpenBible.info, derived from the Treasury of Scripture Knowledge, trimmed to the top six per verse.",
+    "cites": [
+     {
+      "src": "app-credits",
+      "check": "Trimmed to votes ≥ 5, top 6 per verse"
+     }
+    ]
+   },
+   "refs": [],
+   "related": [
+    "context",
+    "word-study"
+   ],
+   "easton": null,
+   "disputed": false
+  },
+  {
+   "id": "day-of-atonement",
+   "term": "Day of Atonement",
+   "category": "practice",
+   "simple": {
+    "text": "The Day of Atonement was Israel's great yearly day of humbling and atonement for the sins of the nation, described in Leviticus 16.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Atonement, Day of",
+      "check": "The great annual day of humiliation and expiation for the sins of the nation"
+     },
+     {
+      "src": "kjv",
+      "ref": "Lev.16.30"
+     },
+     {
+      "src": "kjv",
+      "ref": "Lev.23.27"
+     }
+    ]
+   },
+   "refs": [
+    "Lev.16.30",
+    "Lev.23.27"
+   ],
+   "related": [
+    "atonement",
+    "mercy-seat"
+   ],
+   "easton": "Atonement, Day of",
+   "disputed": false
+  },
+  {
+   "id": "dispensationalism",
+   "term": "Dispensationalism",
+   "category": "doctrine",
+   "simple": {
+    "text": "Dispensationalism reads the Bible as a series of dispensations, stages in how God deals with people, and keeps a clear distinction between Israel and the church.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Dispensation",
+      "check": "according to which God carries out his purposes towards men"
+     },
+     {
+      "src": "wiki-dispensationalism",
+      "loc": "lead",
+      "check": "distinction between Israel and the Church"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "Dispensationalists hold premillennialism and expect a rapture of Christians before Christ's second coming. The system was set out by John Nelson Darby (1800–1882).",
+    "cites": [
+     {
+      "src": "wiki-dispensationalism",
+      "loc": "lead",
+      "check": "They maintain beliefs in premillennialism"
+     },
+     {
+      "src": "wiki-dispensationalism",
+      "loc": "lead",
+      "check": "a rapture of Christians before"
+     },
+     {
+      "src": "wiki-dispensationalism",
+      "loc": "history",
+      "check": "John Nelson Darby (1800–1882)"
+     }
+    ]
+   },
+   "refs": [],
+   "related": [
+    "covenant-theology",
+    "millennium",
+    "covenant"
+   ],
+   "easton": "Dispensation",
+   "disputed": true,
+   "disputeNote": "Covenant theology and dispensationalism are two Protestant ways of reading how Israel, the church and the biblical covenants relate.",
+   "views": [
+    {
+     "label": "Covenant theology",
+     "summary": "One covenant of grace runs through both Testaments under different administrations, as set out in the Westminster Confession (1646), chapter 7.",
+     "cites": [
+      {
+       "src": "wcf",
+       "loc": "7.6",
+       "check": "not therefore two covenants of grace"
+      }
+     ]
+    },
+    {
+     "label": "Dispensationalism",
+     "summary": "Keeps a distinction between Israel and the church in God's plan. It was systematized by John Nelson Darby in the 19th century and spread through the Scofield Reference Bible.",
+     "cites": [
+      {
+       "src": "wiki-dispensationalism",
+       "loc": "lead",
+       "check": "distinction between Israel and the Church"
+      },
+      {
+       "src": "wiki-dispensationalism",
+       "loc": "history",
+       "check": "systematized and promoted by John Nelson Darby"
+      },
+      {
+       "src": "wiki-dispensationalism",
+       "loc": "history",
+       "check": "Scofield Reference Bible"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ecumenical-council",
+   "term": "Ecumenical council",
+   "category": "history",
+   "simple": {
+    "text": "An ecumenical council is a gathering of church leaders from across the church to settle doctrine. The first was the Council of Nicaea in AD 325.",
+    "cites": [
+     {
+      "src": "wiki-ecumenical-council",
+      "loc": "list",
+      "check": "The First Council of Nicaea (325)"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "The first seven councils are accepted by both Eastern and Western churches of the Chalcedonian tradition. Nicaea rejected Arianism and adopted the original Nicene Creed.",
+    "cites": [
+     {
+      "src": "wiki-ecumenical-council",
+      "loc": "lead",
+      "check": "The first seven ecumenical councils, recognised by both the eastern and western"
+     },
+     {
+      "src": "wiki-ecumenical-council",
+      "loc": "list",
+      "check": "repudiated Arianism"
+     },
+     {
+      "src": "wiki-ecumenical-council",
+      "loc": "list",
+      "check": "adopted the original Nicene Creed"
+     }
+    ]
+   },
+   "refs": [],
+   "related": [
+    "creed",
+    "church-fathers"
+   ],
+   "easton": null,
+   "disputed": false
+  },
+  {
+   "id": "epistle",
+   "term": "Epistle",
+   "category": "text",
+   "simple": {
+    "text": "An epistle is a letter. Many New Testament books, such as Romans and James, are letters to churches or people.",
+    "cites": [
+     {
+      "src": "webster1913",
+      "loc": "Epistle",
+      "check": "A writing directed or sent to a person or persons"
+     },
+     {
+      "src": "kjv",
+      "ref": "Rom.1.7"
+     },
+     {
+      "src": "kjv",
+      "ref": "Jas.1.1"
+     }
+    ]
+   },
+   "refs": [],
+   "related": [
+    "genre",
+    "gospel"
+   ],
+   "easton": null,
+   "disputed": false
+  },
+  {
+   "id": "exegesis",
+   "term": "Exegesis",
+   "category": "method",
+   "simple": {
+    "text": "Exegesis means carefully explaining what a Bible passage says and meant, drawing the meaning out of the text itself.",
+    "cites": [
+     {
+      "src": "webster1913",
+      "loc": "Exegesis",
+      "check": "a critical explanation of a text or portion of Scripture"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "In seminary an exegetical paper is a reasoned essay on one passage, not a report. Students work with the text first and observe before interpreting; only then do they turn to Bible dictionaries, commentaries and other secondary sources.",
+    "cites": [
+     {
+      "src": "covenant-seminary",
+      "loc": "Basics",
+      "check": "exegetical paper is an essay, not a report"
+     },
+     {
+      "src": "covenant-seminary",
+      "loc": "Elements of Exegesis",
+      "check": "Observe before interpreting"
+     },
+     {
+      "src": "covenant-seminary",
+      "loc": "Elements of Exegesis",
+      "check": "Bible dictionaries, theological dictionaries"
+     }
+    ]
+   },
+   "refs": [],
+   "related": [
+    "hermeneutics",
+    "context",
+    "observation",
+    "interpretation",
+    "commentary"
+   ],
+   "easton": null,
+   "disputed": false
+  },
+  {
+   "id": "faith",
+   "term": "Faith",
+   "category": "doctrine",
+   "simple": {
+    "text": "Faith is trusting God and believing what He has said, especially relying on Jesus Christ for salvation.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Faith",
+      "check": "Its primary idea is trust"
+     },
+     {
+      "src": "strongs",
+      "loc": "G4102",
+      "check": "reliance upon Christ for salvation"
+     },
+     {
+      "src": "kjv",
+      "ref": "Heb.11.1"
+     }
+    ]
+   },
+   "refs": [
+    "Heb.11.1",
+    "Eph.2.8"
+   ],
+   "related": [
+    "grace",
+    "justification",
+    "repentance"
+   ],
+   "easton": "Faith",
+   "disputed": false
+  },
+  {
+   "id": "final-judgment",
+   "term": "Final judgment",
+   "category": "doctrine",
+   "simple": {
+    "text": "The final judgment is the day when all people will be judged, with Jesus Christ as judge.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Judgment, The final",
+      "check": "The judge is Jesus Christ"
+     },
+     {
+      "src": "kjv",
+      "ref": "2Cor.5.10"
+     }
+    ]
+   },
+   "refs": [
+    "2Cor.5.10",
+    "Acts.17.31"
+   ],
+   "related": [
+    "resurrection",
+    "millennium"
+   ],
+   "easton": "Judgment, The final",
+   "disputed": false
+  },
+  {
+   "id": "genre",
+   "term": "Genre",
+   "category": "method",
+   "simple": {
+    "text": "Genre is the kind or form of a piece of writing. Reading each passage as the kind of writing it is belongs to reading in context.",
+    "cites": [
+     {
+      "src": "webster1913",
+      "loc": "Genre",
+      "check": "Kind; genus; class; form; style, esp. in literature"
+     },
+     {
+      "src": "webster1913",
+      "loc": "Context",
+      "check": "throw light upon its meaning"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "For example, many New Testament books are epistles: letters sent to churches or people.",
+    "cites": [
+     {
+      "src": "webster1913",
+      "loc": "Epistle",
+      "check": "A writing directed or sent to a person or persons"
+     },
+     {
+      "src": "kjv",
+      "ref": "Rom.1.7"
+     }
+    ]
+   },
+   "refs": [],
+   "related": [
+    "epistle",
+    "parable",
+    "prophecy",
+    "context"
+   ],
+   "easton": null,
+   "disputed": false
+  },
+  {
+   "id": "gospel",
+   "term": "Gospel",
+   "category": "text",
+   "simple": {
+    "text": "Gospel means good news: the message of salvation through Jesus Christ. The word also names the four accounts of His life by Matthew, Mark, Luke and John.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Gospel",
+      "check": "good news"
+     },
+     {
+      "src": "easton",
+      "key": "Gospel",
+      "check": "evangelion"
+     },
+     {
+      "src": "easton",
+      "key": "Matthew, Gospel according to"
+     },
+     {
+      "src": "easton",
+      "key": "John, Gospel of"
+     }
+    ]
+   },
+   "refs": [
+    "Mark.1.1",
+    "Rom.1.16"
+   ],
+   "related": [
+    "salvation",
+    "epistle"
+   ],
+   "easton": "Gospel",
+   "disputed": false
+  },
+  {
+   "id": "grace",
+   "term": "Grace",
+   "category": "doctrine",
+   "simple": {
+    "text": "Grace is God's free, undeserved favour toward people.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Grace",
+      "check": "Favour, kindness"
+     },
+     {
+      "src": "kjv",
+      "ref": "Eph.2.8"
+     }
+    ]
+   },
+   "refs": [
+    "Eph.2.8",
+    "Rom.3.24"
+   ],
+   "related": [
+    "faith",
+    "justification",
+    "salvation"
+   ],
+   "easton": "Grace",
+   "disputed": false
+  },
+  {
+   "id": "hermeneutics",
+   "term": "Hermeneutics",
+   "category": "method",
+   "simple": {
+    "text": "Hermeneutics is the study of how to interpret; in theology, the principles for understanding Scripture rightly.",
+    "cites": [
+     {
+      "src": "webster1913",
+      "loc": "Hermeneutics",
+      "check": "The science of interpretation and explanation"
+     },
+     {
+      "src": "webster1913",
+      "loc": "Hermeneutics",
+      "check": "that branch of theology"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "Exegesis applies these principles to one passage. Reading a verse together with the words around it is one such principle.",
+    "cites": [
+     {
+      "src": "webster1913",
+      "loc": "Hermeneutics",
+      "check": "interpretation and explanation; exegesis"
+     },
+     {
+      "src": "webster1913",
+      "loc": "Context",
+      "check": "throw light upon its meaning"
+     }
+    ]
+   },
+   "refs": [],
+   "related": [
+    "exegesis",
+    "context",
+    "genre"
+   ],
+   "easton": null,
+   "disputed": false
+  },
+  {
+   "id": "holiness",
+   "term": "Holiness",
+   "category": "doctrine",
+   "simple": {
+    "text": "Holiness is being set apart and pure. God is holy, and He calls His people to be holy.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Holiness",
+      "check": "In the highest sense belongs to God"
+     },
+     {
+      "src": "kjv",
+      "ref": "Isa.6.3"
+     },
+     {
+      "src": "kjv",
+      "ref": "1Pet.1.16"
+     }
+    ]
+   },
+   "refs": [
+    "Isa.6.3",
+    "1Pet.1.16"
+   ],
+   "related": [
+    "sanctification"
+   ],
+   "easton": "Holiness",
+   "disputed": false
+  },
+  {
+   "id": "hope",
+   "term": "Hope",
+   "category": "doctrine",
+   "simple": {
+    "text": "Biblical hope is confident expectation of what God has promised.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Hope"
+     },
+     {
+      "src": "kjv",
+      "ref": "Rom.8.24"
+     },
+     {
+      "src": "kjv",
+      "ref": "Heb.6.19"
+     }
+    ]
+   },
+   "refs": [
+    "Rom.8.24",
+    "Heb.6.19"
+   ],
+   "related": [
+    "faith"
+   ],
+   "easton": "Hope",
+   "disputed": false
+  },
+  {
+   "id": "imputation",
+   "term": "Imputation",
+   "category": "doctrine",
+   "simple": {
+    "text": "Imputation means counting something to a person's account, such as sin or righteousness.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Imputation",
+      "check": "reckoned to a person"
+     },
+     {
+      "src": "kjv",
+      "ref": "Rom.4.6"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "Easton (1897) gives Adam's sin, reckoned to all his descendants, as one example in doctrinal language.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Imputation",
+      "check": "the sin of Adam is imputed to all his descendants"
+     }
+    ]
+   },
+   "refs": [
+    "Rom.4.6",
+    "Rom.4.22"
+   ],
+   "related": [
+    "justification",
+    "righteousness"
+   ],
+   "easton": "Imputation",
+   "disputed": false
+  },
+  {
+   "id": "incarnation",
+   "term": "Incarnation",
+   "category": "doctrine",
+   "simple": {
+    "text": "The incarnation is the eternal Son of God taking a full human nature and becoming man as Jesus.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Incarnation",
+      "check": "Christ took our human nature into union with his Divine Person"
+     },
+     {
+      "src": "kjv",
+      "ref": "John.1.14"
+     }
+    ]
+   },
+   "refs": [
+    "John.1.14",
+    "Phil.2.7"
+   ],
+   "related": [
+    "trinity",
+    "logos"
+   ],
+   "easton": "Incarnation",
+   "disputed": false
+  },
+  {
+   "id": "inspiration",
+   "term": "Inspiration",
+   "category": "text",
+   "simple": {
+    "text": "Inspiration is God's work in the human writers of Scripture, so that what they wrote is His word.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Inspiration",
+      "check": "divine influence vouchsafed to those who wrote the Holy Scriptures"
+     },
+     {
+      "src": "kjv",
+      "ref": "2Tim.3.16"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "2 Timothy 3:16 says all scripture is given by inspiration of God (BSB: 'God-breathed'). Easton (1897) describes this influence as making the writings infallible.",
+    "cites": [
+     {
+      "src": "kjv",
+      "ref": "2Tim.3.16"
+     },
+     {
+      "src": "bsb",
+      "ref": "2Tim.3.16"
+     },
+     {
+      "src": "easton",
+      "key": "Inspiration",
+      "check": "rendering their writings infallible"
+     }
+    ]
+   },
+   "refs": [
+    "2Tim.3.16",
+    "2Pet.1.21"
+   ],
+   "related": [
+    "canon",
+    "prophecy"
+   ],
+   "easton": "Inspiration",
+   "disputed": false
+  },
+  {
+   "id": "interlinear",
+   "term": "Interlinear",
+   "category": "method",
+   "simple": {
+    "text": "An interlinear Bible prints a translation between the lines of the Hebrew or Greek text, word by word.",
+    "cites": [
+     {
+      "src": "webster1913",
+      "loc": "Interlinear",
+      "check": "written or inserted between lines already written or printed"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "Study tools often pair each original word with its Strong's number so you can open its dictionary entry and other uses.",
+    "cites": [
+     {
+      "src": "blb-interlinear",
+      "loc": "step 3",
+      "check": "Strong's reference number corresponding to each"
+     }
+    ]
+   },
+   "refs": [],
+   "related": [
+    "strongs-number",
+    "transliteration",
+    "word-study"
+   ],
+   "easton": null,
+   "disputed": false
+  },
+  {
+   "id": "interpretation",
+   "term": "Interpretation",
+   "category": "method",
+   "simple": {
+    "text": "Interpretation is working out what a passage meant, based on what you observed and on its context.",
+    "cites": [
+     {
+      "src": "covenant-seminary",
+      "loc": "Elements of Exegesis",
+      "check": "Observe before interpreting"
+     },
+     {
+      "src": "webster1913",
+      "loc": "Hermeneutics",
+      "check": "The science of interpretation"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "After your own work on the text, check it against reference works and commentaries, then correct, refine and confirm your reading.",
+    "cites": [
+     {
+      "src": "covenant-seminary",
+      "loc": "Elements of Exegesis",
+      "check": "Correct, refine, and confirm your exegesis based upon your research"
+     }
+    ]
+   },
+   "refs": [],
+   "related": [
+    "observation",
+    "hermeneutics",
+    "commentary"
+   ],
+   "easton": null,
+   "disputed": false
+  },
+  {
+   "id": "justification",
+   "term": "Justification",
+   "category": "doctrine",
+   "simple": {
+    "text": "Justification is God putting a sinner right with Himself through Jesus Christ. Scripture says believers are 'justified freely by his grace' (Romans 3:24); traditions differ on what justification includes.",
+    "cites": [
+     {
+      "src": "kjv",
+      "ref": "Rom.3.24"
+     },
+     {
+      "src": "wcf",
+      "loc": "11.1",
+      "check": "freely justifieth"
+     },
+     {
+      "src": "trent",
+      "loc": "6",
+      "check": "which is not remission of sins merely"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "Easton (1897), writing from the Protestant side, calls it 'a forensic term, opposed to condemnation': a judge's verdict.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Justification",
+      "check": "A forensic term, opposed to condemnation"
+     }
+    ]
+   },
+   "refs": [
+    "Rom.3.24",
+    "Rom.5.1",
+    "Gal.2.16",
+    "Jas.2.24"
+   ],
+   "related": [
+    "righteousness",
+    "imputation",
+    "faith",
+    "sanctification"
+   ],
+   "easton": "Justification",
+   "disputed": true,
+   "disputeNote": "Protestant and Roman Catholic teaching differ on what justification is and how faith relates to it.",
+   "views": [
+    {
+     "label": "Protestant (Reformed and Lutheran)",
+     "summary": "A legal declaration: God pardons sins and counts the believer righteous for Christ's sake, received through faith alone.",
+     "cites": [
+      {
+       "src": "wcf",
+       "loc": "11.1",
+       "check": "not by infusing righteousness into them, but by pardoning their sins"
+      },
+      {
+       "src": "wcf",
+       "loc": "11.2",
+       "check": "the alone instrument of justification"
+      },
+      {
+       "src": "easton",
+       "key": "Justification",
+       "check": "A forensic term"
+      }
+     ]
+    },
+    {
+     "label": "Roman Catholic",
+     "summary": "Justification is not only forgiveness of sins but also the sanctification and renewal of the inner person. The Council of Trent rejected the claim that faith alone justifies in the sense that nothing else is required.",
+     "cites": [
+      {
+       "src": "trent",
+       "loc": "6",
+       "check": "not remission of sins merely, but also the sanctification and renewal of the inward man"
+      },
+      {
+       "src": "trent",
+       "loc": "6",
+       "check": "If any one saith, that by faith alone the impious is justified"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kingdom-of-god",
+   "term": "Kingdom of God",
+   "category": "doctrine",
+   "simple": {
+    "text": "The kingdom of God is God's reign as King, which Jesus announced was at hand. Matthew often says 'kingdom of heaven'.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Kingdom of God"
+     },
+     {
+      "src": "kjv",
+      "ref": "Mark.1.15"
+     },
+     {
+      "src": "kjv",
+      "ref": "Matt.4.17"
+     }
+    ]
+   },
+   "refs": [
+    "Mark.1.15",
+    "Matt.4.17"
+   ],
+   "related": [
+    "parable",
+    "millennium"
+   ],
+   "easton": "Kingdom of God",
+   "disputed": false
+  },
+  {
+   "id": "law",
+   "term": "Law",
+   "category": "doctrine",
+   "simple": {
+    "text": "The law is God's commands, especially those given through Moses. 'The law' can also mean the five books of Moses.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Law"
+     },
+     {
+      "src": "kjv",
+      "ref": "John.1.17"
+     },
+     {
+      "src": "kjv",
+      "ref": "Luke.24.44"
+     }
+    ]
+   },
+   "refs": [
+    "John.1.17",
+    "Luke.24.44",
+    "Rom.3.20"
+   ],
+   "related": [
+    "pentateuch",
+    "covenant"
+   ],
+   "easton": "Law",
+   "disputed": false
+  },
+  {
+   "id": "lexicon",
+   "term": "Lexicon",
+   "category": "method",
+   "simple": {
+    "text": "A lexicon is a dictionary, especially one for Greek or Hebrew words.",
+    "cites": [
+     {
+      "src": "webster1913",
+      "loc": "Lexicon",
+      "check": "especially, a dictionary of the Greek, Hebrew"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "Strong's short definitions are a starting point; seminary guides send students on to fuller reference works for each word.",
+    "cites": [
+     {
+      "src": "pts-word-study",
+      "loc": "Step 1",
+      "check": "there are other reference tools that will provide much more information for each term"
+     }
+    ]
+   },
+   "refs": [],
+   "related": [
+    "concordance",
+    "word-study"
+   ],
+   "easton": null,
+   "disputed": false
+  },
+  {
+   "id": "lords-supper",
+   "term": "Lord's Supper",
+   "category": "practice",
+   "aka": [
+    "communion",
+    "Eucharist"
+   ],
+   "simple": {
+    "text": "The Lord's Supper (communion, the Eucharist) is the meal of bread and cup that Christ gave His church, to be kept in remembrance of Him.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Lord’s Supper",
+      "check": "To commemorate the death of Christ"
+     },
+     {
+      "src": "kjv",
+      "ref": "1Cor.11.24"
+     }
+    ]
+   },
+   "refs": [
+    "1Cor.11.23-26",
+    "Luke.22.19"
+   ],
+   "related": [
+    "baptism",
+    "passover"
+   ],
+   "easton": "Lord’s Supper",
+   "disputed": true,
+   "disputeNote": "Churches differ on how Christ is present in the Supper.",
+   "views": [
+    {
+     "label": "Roman Catholic",
+     "summary": "Transubstantiation: the bread and wine become Christ's body and blood (Council of Trent, session 13).",
+     "cites": [
+      {
+       "src": "trent",
+       "loc": "13",
+       "check": "On Transubstantiation"
+      }
+     ]
+    },
+    {
+     "label": "Lutheran",
+     "summary": "Christ's body and blood are truly present and are given to those who eat (Augsburg Confession, article 10).",
+     "cites": [
+      {
+       "src": "augsburg",
+       "loc": "Article X",
+       "check": "the Body and Blood of Christ are truly present"
+      }
+     ]
+    },
+    {
+     "label": "Reformed",
+     "summary": "Believers by faith feed on Christ spiritually; His body is not physically in the bread (Westminster Confession 29.7).",
+     "cites": [
+      {
+       "src": "wcf",
+       "loc": "29.7",
+       "check": "yet not carnally and corporally but spiritually, receive, and feed upon, Christ crucified"
+      }
+     ]
+    },
+    {
+     "label": "Memorial",
+     "summary": "The Supper is chiefly a memorial of Christ's death, a view associated with Ulrich Zwingli.",
+     "cites": [
+      {
+       "src": "wiki-reformed-supper",
+       "loc": "Zwingli",
+       "check": "symbolic memorialism"
+      },
+      {
+       "src": "wiki-reformed-supper",
+       "loc": "Zwingli",
+       "check": "Zwingli"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "love",
+   "term": "Love",
+   "category": "doctrine",
+   "simple": {
+    "text": "Love is the self-giving care for God and others that the Bible commands. 'God is love' (1 John 4:8).",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Love"
+     },
+     {
+      "src": "kjv",
+      "ref": "1John.4.8"
+     },
+     {
+      "src": "kjv",
+      "ref": "Matt.22.37"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "New Testament words for love include agape (G26), agapao (G25) and phileo (G5368). Strong (1890) describes phileo as personal affection and agapao as wider. Let each verse's context decide the meaning.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "G26",
+      "check": "love"
+     },
+     {
+      "src": "strongs",
+      "loc": "G25",
+      "check": "to love"
+     },
+     {
+      "src": "strongs",
+      "loc": "G5368",
+      "check": "while 25 is wider"
+     },
+     {
+      "src": "wls-carson",
+      "loc": "Word Study Fallacies",
+      "check": "root fallacy"
+     }
+    ]
+   },
+   "refs": [
+    "1John.4.8",
+    "Matt.22.37",
+    "John.21.15"
+   ],
+   "related": [
+    "mercy",
+    "word-study"
+   ],
+   "easton": "Love",
+   "disputed": false
+  },
+  {
+   "id": "masoretic-text",
+   "term": "Masoretic Text",
+   "category": "text",
+   "simple": {
+    "text": "The Masoretic Text is the traditional Hebrew text of the Old Testament, preserved and handed on by Jewish scribes known as Masoretes, who worked from about the 7th to the 10th century AD.",
+    "cites": [
+     {
+      "src": "wiki-masoretic-text",
+      "loc": "lead",
+      "check": "Masoretes between the 7th and 10th centuries"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "The Leningrad Codex (AD 1009), its oldest complete copy known today, is the base text for standard critical editions of the Hebrew Bible.",
+    "cites": [
+     {
+      "src": "wiki-masoretic-text",
+      "loc": "lead",
+      "check": "The oldest known complete copy, the Leningrad Codex, dates to 1009"
+     },
+     {
+      "src": "wiki-masoretic-text",
+      "loc": "lead",
+      "check": "base text for critical editions"
+     }
+    ]
+   },
+   "refs": [],
+   "related": [
+    "septuagint",
+    "canon"
+   ],
+   "easton": null,
+   "disputed": false
+  },
+  {
+   "id": "mediator",
+   "term": "Mediator",
+   "category": "doctrine",
+   "simple": {
+    "text": "A mediator stands between two parties to bring them together. Scripture calls Christ the one mediator between God and men.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Mediator",
+      "check": "One who intervenes between two persons who are at variance"
+     },
+     {
+      "src": "kjv",
+      "ref": "1Tim.2.5"
+     }
+    ]
+   },
+   "refs": [
+    "1Tim.2.5",
+    "Heb.9.15"
+   ],
+   "related": [
+    "priest",
+    "atonement"
+   ],
+   "easton": "Mediator",
+   "disputed": false
+  },
+  {
+   "id": "mercy",
+   "term": "Mercy",
+   "category": "doctrine",
+   "simple": {
+    "text": "Mercy is compassion shown to those in need or guilt.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Mercy",
+      "check": "Compassion for the miserable"
+     },
+     {
+      "src": "kjv",
+      "ref": "Ps.136.1"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "In the KJV Old Testament 'mercy' can render Hebrew H2617 (Strong spells it checed), which Strong defines as kindness; its renderings include mercy, kindness and lovingkindness.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "H2617",
+      "check": "kindness"
+     },
+     {
+      "src": "strongs",
+      "loc": "H2617",
+      "check": "(loving-)kindness, merciful (kindness), mercy"
+     },
+     {
+      "src": "kjv",
+      "ref": "Ps.136.1"
+     }
+    ]
+   },
+   "refs": [
+    "Ps.136.1",
+    "Lam.3.22"
+   ],
+   "related": [
+    "grace",
+    "love"
+   ],
+   "easton": "Mercy",
+   "disputed": false
+  },
+  {
+   "id": "mercy-seat",
+   "term": "Mercy seat",
+   "category": "practice",
+   "simple": {
+    "text": "The mercy seat was the covering on top of the ark, made of pure gold (Exodus 25:17), where blood was sprinkled on the Day of Atonement.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Mercy-seat",
+      "check": "the covering or lid of the ark of the covenant"
+     },
+     {
+      "src": "kjv",
+      "ref": "Exod.25.17"
+     },
+     {
+      "src": "kjv",
+      "ref": "Lev.16.14"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "Hebrews 9:5 names it, and the Greek word there, hilasterion, is the word translated 'propitiation' in Romans 3:25.",
+    "cites": [
+     {
+      "src": "kjv",
+      "ref": "Heb.9.5"
+     },
+     {
+      "src": "strongs",
+      "loc": "G2435",
+      "check": "mercyseat, propitiation"
+     }
+    ]
+   },
+   "refs": [
+    "Exod.25.17",
+    "Lev.16.14",
+    "Heb.9.5"
+   ],
+   "related": [
+    "propitiation",
+    "day-of-atonement",
+    "tabernacle"
+   ],
+   "easton": "Mercy-seat",
+   "disputed": false
+  },
+  {
+   "id": "messiah",
+   "term": "Messiah",
+   "category": "doctrine",
+   "simple": {
+    "text": "Messiah (Hebrew) and Christ (Greek) both mean 'anointed one'.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Messiah",
+      "check": "It means anointed"
+     },
+     {
+      "src": "easton",
+      "key": "Messiah",
+      "check": "Christos"
+     },
+     {
+      "src": "kjv",
+      "ref": "John.1.41"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "In the Old Testament priests, prophets and kings were anointed.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Messiah",
+      "check": "Thus priests"
+     }
+    ]
+   },
+   "refs": [
+    "John.1.41",
+    "Dan.9.25"
+   ],
+   "related": [
+    "son-of-man",
+    "septuagint"
+   ],
+   "easton": "Messiah",
+   "disputed": false
+  },
+  {
+   "id": "millennium",
+   "term": "Millennium",
+   "category": "doctrine",
+   "simple": {
+    "text": "The millennium is the thousand-year reign described in Revelation 20.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Millennium",
+      "check": "the era mentioned in Rev. 20:1-7"
+     },
+     {
+      "src": "kjv",
+      "ref": "Rev.20.4"
+     }
+    ]
+   },
+   "refs": [
+    "Rev.20.1-7"
+   ],
+   "related": [
+    "dispensationalism",
+    "kingdom-of-god"
+   ],
+   "easton": "Millennium",
+   "disputed": true,
+   "disputeNote": "Christians differ on how the thousand years of Revelation 20 relate to Christ's return.",
+   "views": [
+    {
+     "label": "Premillennial",
+     "summary": "Christ returns before the thousand years and reigns on earth.",
+     "cites": [
+      {
+       "src": "wiki-millennialism",
+       "loc": "Contemporary",
+       "check": "Premillennialism sees Christ's second advent as preceding the millennium"
+      },
+      {
+       "src": "easton",
+       "key": "Millennium",
+       "check": "Christ will personally appear on earth"
+      }
+     ]
+    },
+    {
+     "label": "Postmillennial",
+     "summary": "Christ returns after the millennium, at the final judgment; the gospel's spread brings in that age.",
+     "cites": [
+      {
+       "src": "wiki-millennialism",
+       "loc": "Contemporary",
+       "check": "Postmillennialism sees Christ's second coming as subsequent to the millennium"
+      },
+      {
+       "src": "easton",
+       "key": "Millennium",
+       "check": "The millennium will thus precede his coming"
+      }
+     ]
+    },
+    {
+     "label": "Amillennial",
+     "summary": "The thousand years is a symbolic picture of Christ's present reign through the church, not a future earthly reign.",
+     "cites": [
+      {
+       "src": "wiki-millennialism",
+       "loc": "Contemporary",
+       "check": "Amillennialism sees the 1000 year kingdom as being metaphorically described"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "observation",
+   "term": "Observation",
+   "category": "method",
+   "simple": {
+    "text": "Observation is the first step of study: noticing exactly what the passage says before deciding what it means.",
+    "cites": [
+     {
+      "src": "covenant-seminary",
+      "loc": "Elements of Exegesis",
+      "check": "Observe before interpreting"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "Exegesis guides ask students to interact with the text itself before turning to secondary sources such as commentaries.",
+    "cites": [
+     {
+      "src": "covenant-seminary",
+      "loc": "Elements of Exegesis",
+      "check": "This stage involves your interaction with the text, not with secondary sources"
+     }
+    ]
+   },
+   "refs": [],
+   "related": [
+    "interpretation",
+    "exegesis"
+   ],
+   "easton": null,
+   "disputed": false
+  },
+  {
+   "id": "parable",
+   "term": "Parable",
+   "category": "text",
+   "simple": {
+    "text": "A parable is a story or comparison that teaches a spiritual lesson. Jesus often taught in parables.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Parable",
+      "check": "a comparison"
+     },
+     {
+      "src": "kjv",
+      "ref": "Matt.13.34"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "The Greek parabole means 'a placing beside'; the Old Testament word mashal can also mean a proverb.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Parable",
+      "check": "a placing beside"
+     },
+     {
+      "src": "easton",
+      "key": "Parable",
+      "check": "mashal"
+     }
+    ]
+   },
+   "refs": [
+    "Matt.13.34"
+   ],
+   "related": [
+    "genre",
+    "kingdom-of-god"
+   ],
+   "easton": "Parable",
+   "disputed": false
+  },
+  {
+   "id": "passover",
+   "term": "Passover",
+   "category": "practice",
+   "simple": {
+    "text": "Passover is Israel's yearly feast remembering how the LORD passed over their houses and brought them out of Egypt.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Passover",
+      "check": "kept in remembrance of the Lord’s passing over the houses"
+     },
+     {
+      "src": "kjv",
+      "ref": "Exod.12.13"
+     },
+     {
+      "src": "kjv",
+      "ref": "Exod.12.27"
+     }
+    ]
+   },
+   "refs": [
+    "Exod.12.13",
+    "Exod.12.27",
+    "1Cor.5.7"
+   ],
+   "related": [
+    "sacrifice",
+    "lords-supper"
+   ],
+   "easton": "Passover",
+   "disputed": false
+  },
+  {
+   "id": "pentateuch",
+   "term": "Pentateuch",
+   "category": "text",
+   "simple": {
+    "text": "The Pentateuch is the first five books of the Bible, Genesis to Deuteronomy, also called the Torah or the Law.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Pentateuch",
+      "check": "consisting of the first five books of the Old Testament"
+     },
+     {
+      "src": "wiki-authorship",
+      "loc": "Torah",
+      "check": "the Torah, meaning ' Instruction' or ' Law'"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "Who wrote it and when is debated; see the book introductions for Genesis to Deuteronomy.",
+    "cites": [
+     {
+      "src": "wiki-authorship",
+      "loc": "Torah",
+      "check": "In Jewish and Christian tradition authorship of the Torah is attributed to Moses"
+     },
+     {
+      "src": "wiki-authorship",
+      "loc": "Torah",
+      "check": "the majority of scholars agree that the Pentateuch does not have a single author"
+     }
+    ]
+   },
+   "refs": [],
+   "related": [
+    "law",
+    "canon"
+   ],
+   "easton": "Pentateuch",
+   "disputed": false
+  },
+  {
+   "id": "pharisees",
+   "term": "Pharisees",
+   "category": "groups",
+   "simple": {
+    "text": "The Pharisees were a Jewish party who held closely to the tradition of the elders and believed in the resurrection and in angels.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Pharisees"
+     },
+     {
+      "src": "kjv",
+      "ref": "Mark.7.3"
+     },
+     {
+      "src": "kjv",
+      "ref": "Acts.23.8"
+     }
+    ]
+   },
+   "refs": [
+    "Mark.7.3",
+    "Acts.23.8"
+   ],
+   "related": [
+    "sadducees",
+    "scribes"
+   ],
+   "easton": "Pharisees",
+   "disputed": false
+  },
+  {
+   "id": "predestination",
+   "term": "Predestination and election",
+   "category": "doctrine",
+   "aka": [
+    "election"
+   ],
+   "simple": {
+    "text": "Predestination is God's planning beforehand; in Scripture it is used especially of His choosing (election) of people for salvation. Christians understand it in different ways.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Predestination",
+      "check": "God’s plan or purpose of salvation"
+     },
+     {
+      "src": "kjv",
+      "ref": "Eph.1.5"
+     },
+     {
+      "src": "kjv",
+      "ref": "Rom.8.29"
+     }
+    ]
+   },
+   "refs": [
+    "Eph.1.5",
+    "Rom.8.29-30",
+    "Eph.1.11"
+   ],
+   "related": [
+    "grace",
+    "salvation"
+   ],
+   "easton": "Predestination",
+   "disputed": true,
+   "disputeNote": "Reformed (Calvinist) and Arminian Protestants differ on whether election depends on faith God foresees.",
+   "views": [
+    {
+     "label": "Reformed (Calvinist)",
+     "summary": "God's choice is unconditional, from His free grace and not from foreseen faith (Westminster Confession 3.3, 3.5).",
+     "cites": [
+      {
+       "src": "wcf",
+       "loc": "3.3",
+       "check": "some men and angels are predestinated unto everlasting life"
+      },
+      {
+       "src": "wcf",
+       "loc": "3.5",
+       "check": "without any foresight of faith"
+      },
+      {
+       "src": "easton",
+       "key": "Predestination",
+       "check": "unconditional decree"
+      }
+     ]
+    },
+    {
+     "label": "Arminian",
+     "summary": "Election is conditional on faith that God knows beforehand, and people can resist God's grace (Articles of Remonstrance, 1610).",
+     "cites": [
+      {
+       "src": "wiki-remonstrance",
+       "loc": "Article 1",
+       "check": "election is conditional upon faith in Christ"
+      },
+      {
+       "src": "wiki-remonstrance",
+       "loc": "Article 4",
+       "check": "man can resist God's grace"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "priest",
+   "term": "Priest",
+   "category": "groups",
+   "simple": {
+    "text": "A priest offered gifts and sacrifices for sins on behalf of the people. Hebrews calls Jesus the great high priest.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Priest",
+      "check": "always denote one who offers sacrifices"
+     },
+     {
+      "src": "kjv",
+      "ref": "Heb.5.1"
+     },
+     {
+      "src": "kjv",
+      "ref": "Heb.4.14"
+     }
+    ]
+   },
+   "refs": [
+    "Heb.5.1",
+    "Heb.4.14"
+   ],
+   "related": [
+    "sacrifice",
+    "mediator",
+    "tabernacle"
+   ],
+   "easton": "Priest",
+   "disputed": false
+  },
+  {
+   "id": "prophecy",
+   "term": "Prophecy",
+   "category": "text",
+   "simple": {
+    "text": "Prophecy is God's message given through a prophet; foretelling the future is one part of it.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Prophecy",
+      "check": "Or prediction, was one of the functions of the prophet"
+     },
+     {
+      "src": "kjv",
+      "ref": "2Pet.1.21"
+     }
+    ]
+   },
+   "refs": [
+    "2Pet.1.21"
+   ],
+   "related": [
+    "prophet",
+    "genre"
+   ],
+   "easton": "Prophecy",
+   "disputed": false
+  },
+  {
+   "id": "prophet",
+   "term": "Prophet",
+   "category": "groups",
+   "simple": {
+    "text": "A prophet is someone who speaks God's words to people.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Prophet"
+     },
+     {
+      "src": "kjv",
+      "ref": "Deut.18.18"
+     }
+    ]
+   },
+   "refs": [
+    "Deut.18.18",
+    "Amos.3.7"
+   ],
+   "related": [
+    "prophecy"
+   ],
+   "easton": "Prophet",
+   "disputed": false
+  },
+  {
+   "id": "propitiation",
+   "term": "Propitiation",
+   "category": "doctrine",
+   "simple": {
+    "text": "Propitiation is a sacrifice that makes God favourable (propitious) toward sinners. The BSB renders the same Greek words 'atoning sacrifice'.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Propitiation",
+      "check": "That by which God is rendered propitious"
+     },
+     {
+      "src": "kjv",
+      "ref": "Rom.3.25"
+     },
+     {
+      "src": "bsb",
+      "ref": "Rom.3.25"
+     },
+     {
+      "src": "kjv",
+      "ref": "1John.2.2"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "In Romans 3:25 the Greek word is hilasterion, also used for the mercy seat; 1 John 2:2 and 4:10 use hilasmos.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Propitiation",
+      "check": "hilasterion"
+     },
+     {
+      "src": "easton",
+      "key": "Propitiation",
+      "check": "hilasmos"
+     },
+     {
+      "src": "strongs",
+      "loc": "G2435",
+      "check": "mercyseat"
+     }
+    ]
+   },
+   "refs": [
+    "Rom.3.25",
+    "1John.2.2",
+    "1John.4.10"
+   ],
+   "related": [
+    "atonement",
+    "mercy-seat",
+    "sacrifice"
+   ],
+   "easton": "Propitiation",
+   "disputed": false
+  },
+  {
+   "id": "providence",
+   "term": "Providence",
+   "category": "doctrine",
+   "simple": {
+    "text": "Providence is God's continual care for and rule over everything He has made.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Providence",
+      "check": "preserving and governing all things"
+     },
+     {
+      "src": "kjv",
+      "ref": "Matt.10.29"
+     }
+    ]
+   },
+   "refs": [
+    "Matt.10.29"
+   ],
+   "related": [
+    "predestination"
+   ],
+   "easton": "Providence",
+   "disputed": false
+  },
+  {
+   "id": "redemption",
+   "term": "Redemption",
+   "category": "doctrine",
+   "simple": {
+    "text": "Redemption means buying back by paying a price. Scripture says Christ gave His life a ransom for many.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Redemption",
+      "check": "The purchase back of something that had been lost, by the payment of a ransom"
+     },
+     {
+      "src": "easton",
+      "key": "Ransom",
+      "check": "gave his life a ransom for many"
+     },
+     {
+      "src": "kjv",
+      "ref": "Matt.20.28"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "Easton notes that the Greek word apolutrosis occurs nine times in Scripture.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Redemption",
+      "check": "occurring nine times in Scripture"
+     }
+    ]
+   },
+   "refs": [
+    "Matt.20.28",
+    "Eph.1.7",
+    "Rom.3.24"
+   ],
+   "related": [
+    "atonement",
+    "salvation"
+   ],
+   "easton": "Redemption",
+   "disputed": false
+  },
+  {
+   "id": "regeneration",
+   "term": "Regeneration",
+   "category": "doctrine",
+   "simple": {
+    "text": "Regeneration means new birth: the Holy Spirit giving new spiritual life.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Regeneration",
+      "check": "new birth"
+     },
+     {
+      "src": "kjv",
+      "ref": "Titus.3.5"
+     },
+     {
+      "src": "kjv",
+      "ref": "John.3.3"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "The word itself appears in the KJV only in Matthew 19:28 and Titus 3:5.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Regeneration",
+      "check": "Only found in Matt. 19:28 and Titus 3:5"
+     }
+    ]
+   },
+   "refs": [
+    "John.3.3",
+    "Titus.3.5"
+   ],
+   "related": [
+    "repentance",
+    "sanctification"
+   ],
+   "easton": "Regeneration",
+   "disputed": false
+  },
+  {
+   "id": "repentance",
+   "term": "Repentance",
+   "category": "doctrine",
+   "simple": {
+    "text": "Repentance is a change of mind and heart that turns from sin to God.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Repentance",
+      "check": "change of mind"
+     },
+     {
+      "src": "kjv",
+      "ref": "Acts.3.19"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "Easton (1897) notes three Greek words for repentance in the New Testament; one, metamelomai, can mean mere regret.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Repentance",
+      "check": "There are three Greek words used in the New Testament to denote repentance"
+     },
+     {
+      "src": "easton",
+      "key": "Repentance",
+      "check": "metamelomai"
+     }
+    ]
+   },
+   "refs": [
+    "Acts.3.19",
+    "Luke.15.7"
+   ],
+   "related": [
+    "faith",
+    "regeneration"
+   ],
+   "easton": "Repentance",
+   "disputed": false
+  },
+  {
+   "id": "resurrection",
+   "term": "Resurrection",
+   "category": "doctrine",
+   "simple": {
+    "text": "Resurrection is being raised bodily from the dead. Christ rose first, and Scripture promises the resurrection of the dead.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Resurrection of Christ"
+     },
+     {
+      "src": "easton",
+      "key": "Resurrection of the dead"
+     },
+     {
+      "src": "kjv",
+      "ref": "1Cor.15.20"
+     }
+    ]
+   },
+   "refs": [
+    "1Cor.15.20",
+    "John.11.25"
+   ],
+   "related": [
+    "final-judgment",
+    "sadducees"
+   ],
+   "easton": "Resurrection of the dead",
+   "disputed": false
+  },
+  {
+   "id": "righteousness",
+   "term": "Righteousness",
+   "category": "doctrine",
+   "simple": {
+    "text": "Righteousness is being right or just, especially by God's standard. Romans speaks both of God's own righteousness and of righteousness given through faith.",
+    "cites": [
+     {
+      "src": "webster1913",
+      "loc": "Righteousness",
+      "check": "uprightness"
+     },
+     {
+      "src": "kjv",
+      "ref": "Rom.3.21"
+     },
+     {
+      "src": "kjv",
+      "ref": "Rom.3.22"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "Easton's dictionary treats righteousness under its entry on justification.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Righteousness",
+      "check": "See JUSTIFICATION"
+     }
+    ]
+   },
+   "refs": [
+    "Rom.3.21-22",
+    "Rom.1.17"
+   ],
+   "related": [
+    "justification",
+    "imputation"
+   ],
+   "easton": "Justification",
+   "disputed": false
+  },
+  {
+   "id": "sabbath",
+   "term": "Sabbath",
+   "category": "practice",
+   "simple": {
+    "text": "The Sabbath is the seventh day, which the law of Moses set apart for rest.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Sabbath"
+     },
+     {
+      "src": "kjv",
+      "ref": "Exod.20.8"
+     },
+     {
+      "src": "kjv",
+      "ref": "Exod.20.10"
+     }
+    ]
+   },
+   "refs": [
+    "Exod.20.8-10"
+   ],
+   "related": [
+    "law"
+   ],
+   "easton": "Sabbath",
+   "disputed": false
+  },
+  {
+   "id": "sacrifice",
+   "term": "Sacrifice",
+   "category": "practice",
+   "simple": {
+    "text": "A sacrifice is an offering made to God. Hebrews presents Israel's sacrifices as a shadow of Christ's once-for-all sacrifice of Himself.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Sacrifice"
+     },
+     {
+      "src": "kjv",
+      "ref": "Heb.10.1"
+     },
+     {
+      "src": "kjv",
+      "ref": "Heb.9.26"
+     }
+    ]
+   },
+   "refs": [
+    "Heb.10.1",
+    "Heb.9.26",
+    "Lev.1.4"
+   ],
+   "related": [
+    "atonement",
+    "priest",
+    "propitiation"
+   ],
+   "easton": "Sacrifice",
+   "disputed": false
+  },
+  {
+   "id": "sadducees",
+   "term": "Sadducees",
+   "category": "groups",
+   "simple": {
+    "text": "The Sadducees were a Jewish party, linked with the high priest in Acts, who said there is no resurrection, angel or spirit.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Sadducees"
+     },
+     {
+      "src": "kjv",
+      "ref": "Acts.23.8"
+     },
+     {
+      "src": "kjv",
+      "ref": "Acts.5.17"
+     }
+    ]
+   },
+   "refs": [
+    "Acts.23.8",
+    "Acts.5.17"
+   ],
+   "related": [
+    "pharisees",
+    "resurrection"
+   ],
+   "easton": "Sadducees",
+   "disputed": false
+  },
+  {
+   "id": "salvation",
+   "term": "Salvation",
+   "category": "doctrine",
+   "simple": {
+    "text": "Salvation is God rescuing people from sin and its penalty through Jesus Christ.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Salvation"
+     },
+     {
+      "src": "kjv",
+      "ref": "Acts.4.12"
+     },
+     {
+      "src": "kjv",
+      "ref": "Rom.6.23"
+     }
+    ]
+   },
+   "refs": [
+    "Acts.4.12",
+    "Eph.2.8"
+   ],
+   "related": [
+    "grace",
+    "faith",
+    "justification",
+    "redemption"
+   ],
+   "easton": "Salvation",
+   "disputed": false
+  },
+  {
+   "id": "sanctification",
+   "term": "Sanctification",
+   "category": "doctrine",
+   "simple": {
+    "text": "Sanctification is the Holy Spirit's ongoing work of making a believer holy.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Sanctification",
+      "check": "the work of the Holy Spirit"
+     },
+     {
+      "src": "kjv",
+      "ref": "1Thess.4.3"
+     }
+    ]
+   },
+   "refs": [
+    "1Thess.4.3",
+    "1Thess.5.23"
+   ],
+   "related": [
+    "holiness",
+    "justification",
+    "regeneration"
+   ],
+   "easton": "Sanctification",
+   "disputed": false
+  },
+  {
+   "id": "scribes",
+   "term": "Scribes",
+   "category": "groups",
+   "simple": {
+    "text": "In the Gospels the scribes are teachers of the law, often named alongside the Pharisees.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Scribes"
+     },
+     {
+      "src": "kjv",
+      "ref": "Matt.23.2"
+     },
+     {
+      "src": "kjv",
+      "ref": "Mark.7.5"
+     }
+    ]
+   },
+   "refs": [
+    "Matt.23.2",
+    "Mark.7.5"
+   ],
+   "related": [
+    "pharisees",
+    "law"
+   ],
+   "easton": "Scribes",
+   "disputed": false
+  },
+  {
+   "id": "septuagint",
+   "term": "Septuagint (LXX)",
+   "category": "text",
+   "aka": [
+    "LXX"
+   ],
+   "simple": {
+    "text": "The Septuagint, written LXX, is the ancient Greek version of the Old Testament.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Version",
+      "check": "The oldest of these is the Septuagint, usually quoted as the LXX"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "Easton (1897) says it was made at Alexandria and calls it the source of most New Testament quotations of the Old Testament. It renders the Hebrew word for 'anointed' (mashiah) as Christos.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Version",
+      "check": "this version was made at Alexandria"
+     },
+     {
+      "src": "easton",
+      "key": "Version",
+      "check": "the source of the great majority of quotations from the Old Testament by writers of the New Testament"
+     },
+     {
+      "src": "easton",
+      "key": "Messiah",
+      "check": "is rendered by the LXX"
+     }
+    ]
+   },
+   "refs": [],
+   "related": [
+    "masoretic-text",
+    "messiah",
+    "apocrypha"
+   ],
+   "easton": "Version",
+   "disputed": false
+  },
+  {
+   "id": "sin",
+   "term": "Sin",
+   "category": "doctrine",
+   "simple": {
+    "text": "Sin is breaking God's law and falling short of His glory.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Sin",
+      "check": "transgression of the law of God"
+     },
+     {
+      "src": "kjv",
+      "ref": "1John.3.4"
+     },
+     {
+      "src": "kjv",
+      "ref": "Rom.3.23"
+     }
+    ]
+   },
+   "refs": [
+    "1John.3.4",
+    "Rom.3.23"
+   ],
+   "related": [
+    "repentance",
+    "atonement",
+    "salvation"
+   ],
+   "easton": "Sin",
+   "disputed": false
+  },
+  {
+   "id": "son-of-man",
+   "term": "Son of man",
+   "category": "doctrine",
+   "simple": {
+    "text": "Son of man is a title Jesus used of Himself. Daniel 7:13 speaks of one 'like the Son of man' coming with the clouds of heaven.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Son of man"
+     },
+     {
+      "src": "kjv",
+      "ref": "Mark.2.10"
+     },
+     {
+      "src": "kjv",
+      "ref": "Dan.7.13"
+     }
+    ]
+   },
+   "refs": [
+    "Mark.2.10",
+    "Dan.7.13"
+   ],
+   "related": [
+    "messiah"
+   ],
+   "easton": "Son of man",
+   "disputed": false
+  },
+  {
+   "id": "strongs-number",
+   "term": "Strong's number",
+   "category": "method",
+   "simple": {
+    "text": "A Strong's number is the number James Strong gave each Hebrew (H) and Greek (G) word in his 1890 concordance.",
+    "cites": [
+     {
+      "src": "app-credits",
+      "check": "Strong's Exhaustive Concordance Hebrew and Greek dictionaries (James Strong, 1890)"
+     },
+     {
+      "src": "pts-word-study",
+      "loc": "Step 1",
+      "check": "Strong's"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "Hebrew and Greek numbers overlap: H26 is the name Abigail, while G26 is agape, love. Always note the H or G.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "H26",
+      "check": "Abigail"
+     },
+     {
+      "src": "strongs",
+      "loc": "G26",
+      "check": "love"
+     }
+    ]
+   },
+   "refs": [],
+   "related": [
+    "concordance",
+    "word-study",
+    "transliteration"
+   ],
+   "easton": null,
+   "disputed": false
+  },
+  {
+   "id": "synagogue",
+   "term": "Synagogue",
+   "category": "groups",
+   "simple": {
+    "text": "A synagogue is a Jewish meeting place for reading Scripture and prayer; Jesus taught in the synagogue at Nazareth on the sabbath.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Synagogue"
+     },
+     {
+      "src": "kjv",
+      "ref": "Luke.4.16"
+     }
+    ]
+   },
+   "refs": [
+    "Luke.4.16"
+   ],
+   "related": [
+    "sabbath"
+   ],
+   "easton": "Synagogue",
+   "disputed": false
+  },
+  {
+   "id": "systematic-theology",
+   "term": "Systematic theology",
+   "category": "method",
+   "simple": {
+    "text": "Systematic theology gathers what the whole Bible teaches on each topic, such as God or salvation, into an orderly account.",
+    "cites": [
+     {
+      "src": "wiki-systematic-theology",
+      "loc": "lead",
+      "check": "formulates an orderly, rational, and coherent account of the doctrines of the Christian faith"
+     },
+     {
+      "src": "wiki-systematic-theology",
+      "loc": "lead",
+      "check": "what the Bible teaches about certain topics"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "It also draws on biblical studies and church history. Biblical theology follows the storyline; systematic theology arranges by topic.",
+    "cites": [
+     {
+      "src": "wiki-systematic-theology",
+      "loc": "lead",
+      "check": "It also builds on biblical disciplines, church"
+     },
+     {
+      "src": "sebts-biblical-theology",
+      "loc": "How To Use This Guide",
+      "check": "storyline of the Scriptures"
+     }
+    ]
+   },
+   "refs": [],
+   "related": [
+    "biblical-theology",
+    "theology"
+   ],
+   "easton": null,
+   "disputed": false
+  },
+  {
+   "id": "tabernacle",
+   "term": "Tabernacle",
+   "category": "practice",
+   "simple": {
+    "text": "The tabernacle was the portable sanctuary God told Moses to make so that He might dwell among Israel.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Tabernacle"
+     },
+     {
+      "src": "kjv",
+      "ref": "Exod.25.8"
+     },
+     {
+      "src": "kjv",
+      "ref": "Exod.25.9"
+     }
+    ]
+   },
+   "refs": [
+    "Exod.25.8-9"
+   ],
+   "related": [
+    "mercy-seat",
+    "priest"
+   ],
+   "easton": "Tabernacle",
+   "disputed": false
+  },
+  {
+   "id": "testament",
+   "term": "Testament",
+   "category": "text",
+   "simple": {
+    "text": "Testament renders a Greek word that also means covenant; the Old and New Testaments are the writings of the old and new covenants.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Testament",
+      "check": "rendering of the Gr. diatheke"
+     },
+     {
+      "src": "easton",
+      "key": "Covenant",
+      "check": "diatheke"
+     }
+    ]
+   },
+   "refs": [],
+   "related": [
+    "covenant",
+    "canon"
+   ],
+   "easton": "Testament",
+   "disputed": false
+  },
+  {
+   "id": "theology",
+   "term": "Theology",
+   "category": "method",
+   "simple": {
+    "text": "Theology is the study of God and of what He has made known.",
+    "cites": [
+     {
+      "src": "webster1913",
+      "loc": "Theology",
+      "check": "The science of God or of religion"
+     }
+    ]
+   },
+   "refs": [],
+   "related": [
+    "systematic-theology",
+    "biblical-theology"
+   ],
+   "easton": null,
+   "disputed": false
+  },
+  {
+   "id": "transliteration",
+   "term": "Transliteration",
+   "category": "method",
+   "simple": {
+    "text": "Transliteration writes a word in the letters of another alphabet, such as Greek ἀγάπη as agape.",
+    "cites": [
+     {
+      "src": "webster1913",
+      "loc": "Transliteration",
+      "check": "by means of the characters of another alphabet"
+     },
+     {
+      "src": "strongs",
+      "loc": "G26",
+      "check": "agape"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "Spellings vary between tools (Strong's writes Hebrew H2617 as checed), so search by Strong's number when you can.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "H2617",
+      "check": "checed"
+     },
+     {
+      "src": "pts-word-study",
+      "loc": "Step 2",
+      "check": "Find the Transliteration for Each Hebrew and Greek Word"
+     }
+    ]
+   },
+   "refs": [],
+   "related": [
+    "strongs-number",
+    "interlinear"
+   ],
+   "easton": null,
+   "disputed": false
+  },
+  {
+   "id": "trinity",
+   "term": "Trinity",
+   "category": "doctrine",
+   "simple": {
+    "text": "The Trinity is the teaching that the one God exists as three persons: the Father, the Son and the Holy Spirit.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Trinity",
+      "check": "unity of God as subsisting in three distinct Persons"
+     },
+     {
+      "src": "kjv",
+      "ref": "Matt.28.19"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "The word is not found in Scripture. Easton notes the Greek trias was first used by Theophilus (AD 168–183) and the Latin trinitas by Tertullian.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Trinity",
+      "check": "A word not found in Scripture"
+     },
+     {
+      "src": "easton",
+      "key": "Trinity",
+      "check": "first used by Theophilus"
+     },
+     {
+      "src": "easton",
+      "key": "Trinity",
+      "check": "Tertullian"
+     }
+    ]
+   },
+   "refs": [
+    "Matt.28.19",
+    "2Cor.13.14"
+   ],
+   "related": [
+    "incarnation",
+    "creed"
+   ],
+   "easton": "Trinity",
+   "disputed": false
+  },
+  {
+   "id": "typology",
+   "term": "Typology",
+   "category": "method",
+   "simple": {
+    "text": "Typology is the study of types: people, events or things in Scripture that the New Testament presents as pictures pointing ahead, often to Christ.",
+    "cites": [
+     {
+      "src": "webster1913",
+      "loc": "Typology",
+      "check": "The doctrine of types"
+     },
+     {
+      "src": "easton",
+      "key": "Type"
+     },
+     {
+      "src": "kjv",
+      "ref": "1Cor.10.11"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "Example: Paul calls Adam 'the figure of him that was to come' (Romans 5:14).",
+    "cites": [
+     {
+      "src": "kjv",
+      "ref": "Rom.5.14"
+     }
+    ]
+   },
+   "refs": [
+    "Rom.5.14",
+    "1Cor.10.11"
+   ],
+   "related": [
+    "biblical-theology"
+   ],
+   "easton": "Type",
+   "disputed": false
+  },
+  {
+   "id": "logos",
+   "term": "Word (Logos)",
+   "category": "doctrine",
+   "simple": {
+    "text": "In John's writings 'the Word' (Greek logos) is a title of Jesus Christ, who makes God known.",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Word, The",
+      "check": "one of the titles of our Lord"
+     },
+     {
+      "src": "easton",
+      "key": "Word, The",
+      "check": "Christ is the revealer of God"
+     },
+     {
+      "src": "kjv",
+      "ref": "John.1.1"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "Easton notes the title is found only in John's writings (John 1:1–14; 1 John 1:1; Revelation 19:13).",
+    "cites": [
+     {
+      "src": "easton",
+      "key": "Word, The",
+      "check": "found only in the writings of John"
+     }
+    ]
+   },
+   "refs": [
+    "John.1.1",
+    "John.1.14",
+    "Rev.19.13"
+   ],
+   "related": [
+    "incarnation",
+    "trinity"
+   ],
+   "easton": "Word, The",
+   "disputed": false
+  },
+  {
+   "id": "word-study",
+   "term": "Word study",
+   "category": "method",
+   "simple": {
+    "text": "A word study traces how one Hebrew or Greek word is used across the Bible, so you can see its range of meaning.",
+    "cites": [
+     {
+      "src": "pts-word-study",
+      "loc": "Step 2",
+      "check": "Select the Most Representative Scripture Passages"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "Without knowing Greek or Hebrew: look up the English word and its synonyms in a concordance keyed to Strong's numbers, note that one English word can stand for several original words, then read fuller dictionaries. Beware of reading a word's root, or every dictionary sense, into each verse.",
+    "cites": [
+     {
+      "src": "pts-word-study",
+      "loc": "Step 1",
+      "check": "Be sure to also look up any synonyms"
+     },
+     {
+      "src": "pts-word-study",
+      "loc": "Step 2",
+      "check": "there isn't just one Hebrew or Greek term used"
+     },
+     {
+      "src": "wls-carson",
+      "loc": "Word Study Fallacies",
+      "check": "root fallacy"
+     }
+    ]
+   },
+   "refs": [],
+   "related": [
+    "concordance",
+    "strongs-number",
+    "lexicon",
+    "transliteration"
+   ],
+   "easton": null,
+   "disputed": false
+  }
+ ],
+ "byCategory": {
+  "method": [
+   "biblical-theology",
+   "commentary",
+   "concordance",
+   "context",
+   "cross-reference",
+   "exegesis",
+   "genre",
+   "hermeneutics",
+   "interlinear",
+   "interpretation",
+   "lexicon",
+   "observation",
+   "strongs-number",
+   "systematic-theology",
+   "theology",
+   "transliteration",
+   "typology",
+   "word-study"
+  ],
+  "text": [
+   "apocrypha",
+   "canon",
+   "epistle",
+   "gospel",
+   "inspiration",
+   "masoretic-text",
+   "parable",
+   "pentateuch",
+   "prophecy",
+   "septuagint",
+   "testament"
+  ],
+  "doctrine": [
+   "adoption",
+   "antichrist",
+   "atonement",
+   "covenant",
+   "covenant-theology",
+   "dispensationalism",
+   "faith",
+   "final-judgment",
+   "grace",
+   "holiness",
+   "hope",
+   "imputation",
+   "incarnation",
+   "justification",
+   "kingdom-of-god",
+   "law",
+   "love",
+   "mediator",
+   "mercy",
+   "messiah",
+   "millennium",
+   "predestination",
+   "propitiation",
+   "providence",
+   "redemption",
+   "regeneration",
+   "repentance",
+   "resurrection",
+   "righteousness",
+   "salvation",
+   "sanctification",
+   "sin",
+   "son-of-man",
+   "trinity",
+   "logos"
+  ],
+  "practice": [
+   "baptism",
+   "day-of-atonement",
+   "lords-supper",
+   "mercy-seat",
+   "passover",
+   "sabbath",
+   "sacrifice",
+   "tabernacle"
+  ],
+  "groups": [
+   "apostle",
+   "church",
+   "pharisees",
+   "priest",
+   "prophet",
+   "sadducees",
+   "scribes",
+   "synagogue"
+  ],
+  "history": [
+   "catechism",
+   "church-fathers",
+   "confession-of-faith",
+   "creed",
+   "ecumenical-council"
+  ]
+ },
+ "counts": {
+  "terms": 85,
+  "disputed": 8,
+  "withDeeper": 44,
+  "byCategory": {
+   "method": 18,
+   "text": 11,
+   "doctrine": 35,
+   "practice": 8,
+   "groups": 8,
+   "history": 5
+  }
+ },
+ "sources": {
+  "app-credits": {
+   "title": "Living Word CREDITS.md (data provenance of the app's own files)",
+   "kind": "credits",
+   "license": "App documentation"
+  },
+  "augsburg": {
+   "title": "Augsburg Confession (1530), English text at bookofconcord.org",
+   "kind": "cached",
+   "cache": "augsburg.md",
+   "license": "Cited by article; no text copied",
+   "url": "https://bookofconcord.org/augsburg-confession/"
+  },
+  "blb-interlinear": {
+   "title": "Blue Letter Bible, \"How to Use the Interlinear\" help page",
+   "kind": "cached",
+   "cache": "blb_interlinear.md",
+   "license": "Copyright its owner; cited only",
+   "url": "https://www.blueletterbible.org/help/conc.cfm"
+  },
+  "bsb": {
+   "title": "Berean Standard Bible, as shipped in site/data/bsb",
+   "kind": "scripture",
+   "license": "Public domain (dedicated by the Berean Bible translation committee, 2023)",
+   "url": "https://berean.bible/terms.htm"
+  },
+  "covenant-seminary": {
+   "title": "Covenant Theological Seminary library, \"Writing Exegetical Papers\"",
+   "kind": "cached",
+   "cache": "covenant_exegetical.md",
+   "license": "Copyright its owner; cited only",
+   "url": "https://covenantseminary.libguides.com/exegetical-papers"
+  },
+  "easton": {
+   "title": "M. G. Easton, Illustrated Bible Dictionary (1897), as shipped in site/data/easton",
+   "kind": "easton",
+   "license": "Public domain (CCEL ThML edition)"
+  },
+  "kjv": {
+   "title": "King James Version (1769 text), as shipped in site/data/kjv",
+   "kind": "scripture",
+   "license": "Public domain"
+  },
+  "lbc1689": {
+   "title": "Second London Baptist Confession of Faith (1689)",
+   "kind": "cached",
+   "cachePattern": "lbc1689_{loc}.md",
+   "license": "Confession text public domain; cited by chapter.paragraph",
+   "url": "https://www.the1689confession.com/1689/chapter-29"
+  },
+  "pts-word-study": {
+   "title": "Pittsburgh Theological Seminary library, \"How To Do A Word Study Without Knowing Hebrew Or Greek\"",
+   "kind": "cached",
+   "cache": "pts_wordstudy.md",
+   "license": "Copyright its owner; cited only",
+   "url": "https://guides.pts.edu/biblestudytools/howtodoawordstudy"
+  },
+  "sebts-biblical-theology": {
+   "title": "Southeastern Baptist Theological Seminary library, \"Biblical Theology\" guide",
+   "kind": "cached",
+   "cache": "sebts_bt.md",
+   "license": "Copyright its owner; cited only",
+   "url": "https://library.sebts.edu/c.php?g=520233"
+  },
+  "strongs": {
+   "title": "James Strong, Exhaustive Concordance Hebrew and Greek dictionaries (1890), as shipped in site/data/strongs",
+   "kind": "strongs",
+   "license": "Public domain (CrossWire SWORD modules)"
+  },
+  "trent": {
+   "title": "Canons and Decrees of the Council of Trent, tr. J. Waterworth (1848)",
+   "kind": "cached",
+   "cachePattern": "trent{loc}.md",
+   "license": "Public domain translation",
+   "url": "https://www.papalencyclicals.net/councils/trent/"
+  },
+  "wcf": {
+   "title": "Westminster Confession of Faith (1646), text as published by the Orthodox Presbyterian Church",
+   "kind": "cached",
+   "cache": "wcf_opc.md",
+   "license": "Confession text public domain; cited by chapter.section",
+   "url": "https://www.opc.org/wcf.html"
+  },
+  "webster1913": {
+   "title": "Webster's Revised Unabridged Dictionary (1913)",
+   "kind": "cached",
+   "cachePattern": "w1913_{loc}.md",
+   "license": "Public domain",
+   "url": "https://www.websters1913.com/"
+  },
+  "wiki-authorship": {
+   "title": "Wikipedia, \"Authorship of the Bible\" (accessed 2026-12-15)",
+   "kind": "cached",
+   "cache": "wiki_authorship.md",
+   "license": "CC BY-SA 4.0; cited for verification only, no text copied",
+   "url": "https://en.wikipedia.org/wiki/Authorship_of_the_Bible"
+  },
+  "wiki-church-fathers": {
+   "title": "Wikipedia, \"Church Fathers\" (accessed 2026-12-15)",
+   "kind": "cached",
+   "cache": "wiki_fathers.md",
+   "license": "CC BY-SA 4.0; cited only",
+   "url": "https://en.wikipedia.org/wiki/Church_Fathers"
+  },
+  "wiki-covenant-theology": {
+   "title": "Wikipedia, \"Covenant theology\" (accessed 2026-12-15)",
+   "kind": "cached",
+   "cache": "wiki_covth.md",
+   "license": "CC BY-SA 4.0; cited only",
+   "url": "https://en.wikipedia.org/wiki/Covenant_theology"
+  },
+  "wiki-dispensationalism": {
+   "title": "Wikipedia, \"Dispensationalism\" (accessed 2026-12-15)",
+   "kind": "cached",
+   "cache": "wiki_disp.md",
+   "license": "CC BY-SA 4.0; cited only",
+   "url": "https://en.wikipedia.org/wiki/Dispensationalism"
+  },
+  "wiki-ecumenical-council": {
+   "title": "Wikipedia, \"Ecumenical council\" (accessed 2026-12-15)",
+   "kind": "cached",
+   "cache": "wiki_councils.md",
+   "license": "CC BY-SA 4.0; cited only",
+   "url": "https://en.wikipedia.org/wiki/Ecumenical_council"
+  },
+  "wiki-masoretic-text": {
+   "title": "Wikipedia, \"Masoretic Text\" (accessed 2026-12-15)",
+   "kind": "cached",
+   "cache": "wiki_masoretic.md",
+   "license": "CC BY-SA 4.0; cited only",
+   "url": "https://en.wikipedia.org/wiki/Masoretic_Text"
+  },
+  "wiki-millennialism": {
+   "title": "Wikipedia, \"Millennialism\" (accessed 2026-12-15)",
+   "kind": "cached",
+   "cache": "wiki_millennialism.md",
+   "license": "CC BY-SA 4.0; cited only",
+   "url": "https://en.wikipedia.org/wiki/Millennialism"
+  },
+  "wiki-reformed-supper": {
+   "title": "Wikipedia, \"Lord's Supper in Reformed theology\" (accessed 2026-12-15)",
+   "kind": "cached",
+   "cache": "wiki_eucharist_ref.md",
+   "license": "CC BY-SA 4.0; cited only",
+   "url": "https://en.wikipedia.org/wiki/Lord%27s_Supper_in_Reformed_theology"
+  },
+  "wiki-remonstrance": {
+   "title": "Wikipedia, \"Five Articles of Remonstrance\" (accessed 2026-12-15)",
+   "kind": "cached",
+   "cache": "remonstrance.md",
+   "license": "CC BY-SA 4.0; cited only",
+   "url": "https://en.wikipedia.org/wiki/Five_Articles_of_Remonstrance"
+  },
+  "wiki-systematic-theology": {
+   "title": "Wikipedia, \"Systematic theology\" (accessed 2026-12-15)",
+   "kind": "cached",
+   "cache": "wiki_systematic.md",
+   "license": "CC BY-SA 4.0; cited only",
+   "url": "https://en.wikipedia.org/wiki/Systematic_theology"
+  },
+  "wls-carson": {
+   "title": "Wisconsin Lutheran Seminary, review of D. A. Carson, Exegetical Fallacies (1996)",
+   "kind": "cached",
+   "cache": "wls_carson.md",
+   "license": "Copyright its owner; cited only",
+   "url": "https://www.wls.edu/review-exegetical-fallacies/"
+  }
+ }
+}

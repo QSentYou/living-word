@@ -1,0 +1,98 @@
+{
+ "scenes": [
+  "gen-37-45-joseph"
+ ],
+ "notes": "Scripture gives no complete physical description. Where the text is silent, this look is a reverent reconstruction from Ancient Near East and first-century Judean people, dress and setting. It is the one canonical look scenes use, aged consistently from stage to stage.",
+ "id": "reuben",
+ "name": "Reuben",
+ "names": [
+  "Reuben"
+ ],
+ "portrait": "art/people/reuben.jpg",
+ "title": "Firstborn son of Jacob",
+ "meaning": "Hebrew Re’uven: “see, a son” (Gen 29:32)",
+ "scope": {
+  "books": [
+   "Gen.29-50",
+   "Num.32",
+   "Deut.33"
+  ]
+ },
+ "summary": "Jacob’s firstborn, by Leah. At Dothan he talked his brothers out of killing Joseph and meant to rescue him from the pit; finding it empty, he tore his clothes (Gen 37:21–22, 29–30). Later he offered his own two sons as pledge for Benjamin (Gen 42:37).",
+ "keyVerses": [
+  "Gen.29.32",
+  "Gen.37.21",
+  "Gen.37.22",
+  "Gen.37.29",
+  "Gen.42.22",
+  "Gen.42.37",
+  "Gen.49.3"
+ ],
+ "lifeStages": [
+  {
+   "id": "firstborn",
+   "label": "Firstborn at Dothan",
+   "age": "About 26 (traditional estimate; not stated)",
+   "build": "Tall, broad-shouldered",
+   "heightCm": 182,
+   "hair": "Dark, wavy, shoulder-length",
+   "beard": "Full dark beard",
+   "skin": "Warm olive-brown, Near Eastern",
+   "clothing": "Undyed wool tunic, brown mantle, blue sash-mantle, cream head cloth",
+   "props": [],
+   "palette": "Cream, brown, blue",
+   "marks": "Long oval face, heavy brows"
+  },
+  {
+   "id": "elder",
+   "label": "In Egypt",
+   "age": "About 48 (traditional estimate)",
+   "build": "Tall, broad",
+   "heightCm": 182,
+   "hair": "Dark, greying",
+   "beard": "Full beard, greying",
+   "skin": "Warm olive-brown, Near Eastern",
+   "clothing": "Travel-worn wool robe and mantle",
+   "props": [],
+   "palette": "Cream, brown",
+   "marks": ""
+  }
+ ],
+ "timeline": [
+  {
+   "label": "“Let us not kill him”",
+   "ref": "Gen.37.21",
+   "stage": "firstborn",
+   "scene": "gen-37-45-joseph"
+  },
+  {
+   "label": "Finds the pit empty; tears his clothes",
+   "ref": "Gen.37.29",
+   "stage": "firstborn",
+   "scene": "gen-37-45-joseph"
+  },
+  {
+   "label": "Pledges his sons for Benjamin",
+   "ref": "Gen.42.37",
+   "stage": "elder"
+  }
+ ],
+ "related": [
+  {
+   "id": "jacob",
+   "rel": "Father"
+  },
+  {
+   "id": "joseph",
+   "rel": "Brother"
+  },
+  {
+   "id": "judah",
+   "rel": "Brother"
+  },
+  {
+   "id": "benjamin",
+   "rel": "Brother"
+  }
+ ]
+}

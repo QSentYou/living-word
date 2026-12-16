@@ -1,0 +1,1792 @@
+{
+ "id": "family-tree-messiah-line",
+ "title": "The Line of the Messiah: Matthew 1:1-17 and Luke 3:23-38",
+ "version": "1.0",
+ "refFormat": "dotted (e.g. Matt.1.2)",
+ "matthew": {
+  "passage": "Matt.1.1-17",
+  "order": "Abraham to Jesus, as Matthew gives it",
+  "summary": "Matt.1.17",
+  "entries": [
+   {
+    "pos": 1,
+    "key": "abraham",
+    "nameKjv": "Abraham",
+    "nameBsb": "Abraham",
+    "ref": "Matt.1.2",
+    "personId": "abraham",
+    "personIdBasis": "certain",
+    "treeNodeId": "abraham"
+   },
+   {
+    "pos": 2,
+    "key": "isaac",
+    "nameKjv": "Isaac",
+    "nameBsb": "Isaac",
+    "ref": "Matt.1.2",
+    "personId": "isaac",
+    "personIdBasis": "certain",
+    "treeNodeId": "isaac"
+   },
+   {
+    "pos": 3,
+    "key": "jacob",
+    "nameKjv": "Jacob",
+    "nameBsb": "Jacob",
+    "ref": "Matt.1.2",
+    "personId": "jacob",
+    "personIdBasis": "certain",
+    "treeNodeId": "jacob"
+   },
+   {
+    "pos": 4,
+    "key": "judah",
+    "nameKjv": "Judas",
+    "nameBsb": "Judah",
+    "ref": "Matt.1.2",
+    "personId": "judah",
+    "personIdBasis": "certain",
+    "treeNodeId": "judah"
+   },
+   {
+    "pos": 5,
+    "key": "perez",
+    "nameKjv": "Phares",
+    "nameBsb": "Perez",
+    "ref": "Matt.1.3",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "perez"
+   },
+   {
+    "pos": 6,
+    "key": "hezron",
+    "nameKjv": "Esrom",
+    "nameBsb": "Hezron",
+    "ref": "Matt.1.3",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "hezron"
+   },
+   {
+    "pos": 7,
+    "key": "ram",
+    "nameKjv": "Aram",
+    "nameBsb": "Ram",
+    "ref": "Matt.1.3",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "ram"
+   },
+   {
+    "pos": 8,
+    "key": "amminadab",
+    "nameKjv": "Aminadab",
+    "nameBsb": "Amminadab",
+    "ref": "Matt.1.4",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "amminadab"
+   },
+   {
+    "pos": 9,
+    "key": "nahshon",
+    "nameKjv": "Naasson",
+    "nameBsb": "Nahshon",
+    "ref": "Matt.1.4",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "nahshon"
+   },
+   {
+    "pos": 10,
+    "key": "salmon",
+    "nameKjv": "Salmon",
+    "nameBsb": "Salmon",
+    "ref": "Matt.1.4",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "salmon"
+   },
+   {
+    "pos": 11,
+    "key": "boaz",
+    "nameKjv": "Booz",
+    "nameBsb": "Boaz",
+    "ref": "Matt.1.5",
+    "personId": "boaz",
+    "personIdBasis": "certain",
+    "treeNodeId": "boaz"
+   },
+   {
+    "pos": 12,
+    "key": "obed",
+    "nameKjv": "Obed",
+    "nameBsb": "Obed",
+    "ref": "Matt.1.5",
+    "personId": "obed",
+    "personIdBasis": "certain",
+    "treeNodeId": "obed"
+   },
+   {
+    "pos": 13,
+    "key": "jesse",
+    "nameKjv": "Jesse",
+    "nameBsb": "Jesse",
+    "ref": "Matt.1.5",
+    "personId": "jesse",
+    "personIdBasis": "certain",
+    "treeNodeId": "jesse"
+   },
+   {
+    "pos": 14,
+    "key": "david",
+    "nameKjv": "David",
+    "nameBsb": "David",
+    "ref": "Matt.1.6",
+    "personId": "david",
+    "personIdBasis": "certain",
+    "treeNodeId": "david"
+   },
+   {
+    "pos": 15,
+    "key": "solomon",
+    "nameKjv": "Solomon",
+    "nameBsb": "Solomon",
+    "ref": "Matt.1.6",
+    "personId": "solomon",
+    "personIdBasis": "certain",
+    "treeNodeId": "solomon"
+   },
+   {
+    "pos": 16,
+    "key": "rehoboam",
+    "nameKjv": "Roboam",
+    "nameBsb": "Rehoboam",
+    "ref": "Matt.1.7",
+    "personId": "rehoboam",
+    "personIdBasis": "certain",
+    "treeNodeId": "rehoboam"
+   },
+   {
+    "pos": 17,
+    "key": "abijah",
+    "nameKjv": "Abia",
+    "nameBsb": "Abijah",
+    "ref": "Matt.1.7",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "abijah"
+   },
+   {
+    "pos": 18,
+    "key": "asa",
+    "nameKjv": "Asa",
+    "nameBsb": "Asa",
+    "ref": "Matt.1.7",
+    "personId": "asa",
+    "personIdBasis": "certain",
+    "treeNodeId": "asa"
+   },
+   {
+    "pos": 19,
+    "key": "jehoshaphat",
+    "nameKjv": "Josaphat",
+    "nameBsb": "Jehoshaphat",
+    "ref": "Matt.1.8",
+    "personId": "jehoshaphat",
+    "personIdBasis": "certain",
+    "treeNodeId": "jehoshaphat"
+   },
+   {
+    "pos": 20,
+    "key": "jehoram",
+    "nameKjv": "Joram",
+    "nameBsb": "Joram",
+    "ref": "Matt.1.8",
+    "personId": "jehoram-judah",
+    "personIdBasis": "certain",
+    "treeNodeId": "jehoram",
+    "note": "Jehoram (Joram) king of Judah, son of Jehoshaphat (2 Kgs 8:16)."
+   },
+   {
+    "pos": 21,
+    "key": "uzziah",
+    "nameKjv": "Ozias",
+    "nameBsb": "Uzziah",
+    "ref": "Matt.1.8",
+    "personId": "uzziah",
+    "personIdBasis": "certain",
+    "treeNodeId": "uzziah"
+   },
+   {
+    "pos": 22,
+    "key": "jotham",
+    "nameKjv": "Joatham",
+    "nameBsb": "Jotham",
+    "ref": "Matt.1.9",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "jotham"
+   },
+   {
+    "pos": 23,
+    "key": "ahaz",
+    "nameKjv": "Achaz",
+    "nameBsb": "Ahaz",
+    "ref": "Matt.1.9",
+    "personId": "ahaz",
+    "personIdBasis": "certain",
+    "treeNodeId": "ahaz"
+   },
+   {
+    "pos": 24,
+    "key": "hezekiah",
+    "nameKjv": "Ezekias",
+    "nameBsb": "Hezekiah",
+    "ref": "Matt.1.9",
+    "personId": "hezekiah",
+    "personIdBasis": "certain",
+    "treeNodeId": "hezekiah"
+   },
+   {
+    "pos": 25,
+    "key": "manasseh",
+    "nameKjv": "Manasses",
+    "nameBsb": "Manasseh",
+    "ref": "Matt.1.10",
+    "personId": "manasseh-king",
+    "personIdBasis": "certain",
+    "treeNodeId": "manasseh"
+   },
+   {
+    "pos": 26,
+    "key": "amon",
+    "nameKjv": "Amon",
+    "nameBsb": "Amon",
+    "ref": "Matt.1.10",
+    "personId": "amon-king",
+    "personIdBasis": "certain",
+    "treeNodeId": "amon"
+   },
+   {
+    "pos": 27,
+    "key": "josiah",
+    "nameKjv": "Josias",
+    "nameBsb": "Josiah",
+    "ref": "Matt.1.10",
+    "personId": "josiah",
+    "personIdBasis": "certain",
+    "treeNodeId": "josiah"
+   },
+   {
+    "pos": 28,
+    "key": "jeconiah",
+    "nameKjv": "Jechonias",
+    "nameBsb": "Jeconiah",
+    "ref": "Matt.1.11",
+    "personId": "jehoiachin",
+    "personIdBasis": "name-variant",
+    "treeNodeId": "jeconiah",
+    "note": "Jeconiah is another name of Jehoiachin: Jer 24:1 (Jeconiah son of Jehoiakim) and 2 Kgs 24:8 (Jehoiachin)."
+   },
+   {
+    "pos": 29,
+    "key": "shealtiel",
+    "nameKjv": "Salathiel",
+    "nameBsb": "Shealtiel",
+    "ref": "Matt.1.12",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "shealtiel"
+   },
+   {
+    "pos": 30,
+    "key": "zerubbabel",
+    "nameKjv": "Zorobabel",
+    "nameBsb": "Zerubbabel",
+    "ref": "Matt.1.12",
+    "personId": "zerubbabel",
+    "personIdBasis": "certain",
+    "treeNodeId": "zerubbabel"
+   },
+   {
+    "pos": 31,
+    "key": "abiud",
+    "nameKjv": "Abiud",
+    "nameBsb": "Abiud",
+    "ref": "Matt.1.13",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "abiud"
+   },
+   {
+    "pos": 32,
+    "key": "eliakim",
+    "nameKjv": "Eliakim",
+    "nameBsb": "Eliakim",
+    "ref": "Matt.1.13",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "eliakim-m"
+   },
+   {
+    "pos": 33,
+    "key": "azor",
+    "nameKjv": "Azor",
+    "nameBsb": "Azor",
+    "ref": "Matt.1.13",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "azor"
+   },
+   {
+    "pos": 34,
+    "key": "zadok",
+    "nameKjv": "Sadoc",
+    "nameBsb": "Zadok",
+    "ref": "Matt.1.14",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "zadok",
+    "note": "Not the priest Zadok of David's time."
+   },
+   {
+    "pos": 35,
+    "key": "achim",
+    "nameKjv": "Achim",
+    "nameBsb": "Achim",
+    "ref": "Matt.1.14",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "achim"
+   },
+   {
+    "pos": 36,
+    "key": "eliud",
+    "nameKjv": "Eliud",
+    "nameBsb": "Eliud",
+    "ref": "Matt.1.14",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "eliud"
+   },
+   {
+    "pos": 37,
+    "key": "eleazar",
+    "nameKjv": "Eleazar",
+    "nameBsb": "Eleazar",
+    "ref": "Matt.1.15",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "eleazar",
+    "note": "Not Eleazar son of Aaron."
+   },
+   {
+    "pos": 38,
+    "key": "matthan",
+    "nameKjv": "Matthan",
+    "nameBsb": "Matthan",
+    "ref": "Matt.1.15",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "matthan"
+   },
+   {
+    "pos": 39,
+    "key": "jacob-father-of-joseph",
+    "nameKjv": "Jacob",
+    "nameBsb": "Jacob",
+    "ref": "Matt.1.15",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "jacob-m",
+    "note": "Jacob the father of Joseph (Matt 1:15-16), not the patriarch."
+   },
+   {
+    "pos": 40,
+    "key": "joseph",
+    "nameKjv": "Joseph",
+    "nameBsb": "Joseph",
+    "ref": "Matt.1.16",
+    "personId": "joseph-husband",
+    "personIdBasis": "certain",
+    "treeNodeId": "joseph-m"
+   },
+   {
+    "pos": 41,
+    "key": "jesus",
+    "nameKjv": "Jesus",
+    "nameBsb": "Jesus",
+    "ref": "Matt.1.16",
+    "personId": "jesus",
+    "personIdBasis": "certain",
+    "treeNodeId": "jesus",
+    "note": "Matt 1:16: \"Joseph the husband of Mary, of whom was born Jesus\"."
+   }
+  ],
+  "womenMentioned": [
+   {
+    "key": "tamar",
+    "nameKjv": "Thamar",
+    "nameBsb": "Tamar",
+    "ref": "Matt.1.3",
+    "personId": "tamar",
+    "role": "mother of Perez and Zerah"
+   },
+   {
+    "key": "rah",
+    "nameKjv": "Rachab",
+    "nameBsb": "Rahab",
+    "ref": "Matt.1.5",
+    "personId": "rahab",
+    "role": "mother of Boaz"
+   },
+   {
+    "key": "ruth",
+    "nameKjv": "Ruth",
+    "nameBsb": "Ruth",
+    "ref": "Matt.1.5",
+    "personId": "ruth",
+    "role": "mother of Obed"
+   },
+   {
+    "key": "wife-of-uriah",
+    "nameKjv": "Urias",
+    "nameBsb": "Uriah",
+    "ref": "Matt.1.6",
+    "personId": "bathsheba",
+    "role": "mother of Solomon (named Bath-sheba in 2 Sam 11:3)"
+   },
+   {
+    "key": "mary",
+    "nameKjv": "Mary",
+    "nameBsb": "Mary",
+    "ref": "Matt.1.16",
+    "personId": "mary",
+    "role": "mother of Jesus"
+   }
+  ],
+  "length": 41
+ },
+ "luke": {
+  "passage": "Luke.3.23-38",
+  "order": "Jesus back to Adam, then God, as Luke gives it",
+  "textNote": "\"being (as was supposed) the son of Joseph\" (Luke 3:23 KJV)",
+  "entries": [
+   {
+    "pos": 1,
+    "key": "jesus",
+    "nameKjv": "Jesus",
+    "nameBsb": "Jesus",
+    "ref": "Luke.3.23",
+    "personId": "jesus",
+    "personIdBasis": "certain",
+    "treeNodeId": "jesus"
+   },
+   {
+    "pos": 2,
+    "key": "joseph",
+    "nameKjv": "Joseph",
+    "nameBsb": "Joseph",
+    "ref": "Luke.3.23",
+    "personId": "joseph-husband",
+    "personIdBasis": "certain",
+    "treeNodeId": "joseph-l2",
+    "note": "Luke 3:23: \"being (as was supposed) the son of Joseph\"."
+   },
+   {
+    "pos": 3,
+    "key": "heli",
+    "nameKjv": "Heli",
+    "nameBsb": "Heli",
+    "ref": "Luke.3.23",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "heli"
+   },
+   {
+    "pos": 4,
+    "key": "matthat-1",
+    "nameKjv": "Matthat",
+    "nameBsb": "Matthat",
+    "ref": "Luke.3.24",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "matthat2"
+   },
+   {
+    "pos": 5,
+    "key": "levi-1",
+    "nameKjv": "Levi",
+    "nameBsb": "Levi",
+    "ref": "Luke.3.24",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "levi2"
+   },
+   {
+    "pos": 6,
+    "key": "melchi-1",
+    "nameKjv": "Melchi",
+    "nameBsb": "Melchi",
+    "ref": "Luke.3.24",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "melchi2"
+   },
+   {
+    "pos": 7,
+    "key": "jannai",
+    "nameKjv": "Janna",
+    "nameBsb": "Jannai",
+    "ref": "Luke.3.24",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "jannai"
+   },
+   {
+    "pos": 8,
+    "key": "joseph-1",
+    "nameKjv": "Joseph",
+    "nameBsb": "Joseph",
+    "ref": "Luke.3.24",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "joseph2"
+   },
+   {
+    "pos": 9,
+    "key": "mattathias-1",
+    "nameKjv": "Mattathias",
+    "nameBsb": "Mattathias",
+    "ref": "Luke.3.25",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "mattathias2"
+   },
+   {
+    "pos": 10,
+    "key": "amos",
+    "nameKjv": "Amos",
+    "nameBsb": "Amos",
+    "ref": "Luke.3.25",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "amos-l",
+    "note": "Not the prophet Amos."
+   },
+   {
+    "pos": 11,
+    "key": "nahum",
+    "nameKjv": "Naum",
+    "nameBsb": "Nahum",
+    "ref": "Luke.3.25",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "nahum-l",
+    "note": "Not the prophet Nahum."
+   },
+   {
+    "pos": 12,
+    "key": "esli",
+    "nameKjv": "Esli",
+    "nameBsb": "Esli",
+    "ref": "Luke.3.25",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "esli"
+   },
+   {
+    "pos": 13,
+    "key": "naggai",
+    "nameKjv": "Nagge",
+    "nameBsb": "Naggai",
+    "ref": "Luke.3.25",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "naggai"
+   },
+   {
+    "pos": 14,
+    "key": "maath",
+    "nameKjv": "Maath",
+    "nameBsb": "Maath",
+    "ref": "Luke.3.26",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "maath"
+   },
+   {
+    "pos": 15,
+    "key": "mattathias-2",
+    "nameKjv": "Mattathias",
+    "nameBsb": "Mattathias",
+    "ref": "Luke.3.26",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "mattathias-l"
+   },
+   {
+    "pos": 16,
+    "key": "semein",
+    "nameKjv": "Semei",
+    "nameBsb": "Semein",
+    "ref": "Luke.3.26",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "semein"
+   },
+   {
+    "pos": 17,
+    "key": "josech",
+    "nameKjv": "Joseph",
+    "nameBsb": "Josech",
+    "ref": "Luke.3.26",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "josech"
+   },
+   {
+    "pos": 18,
+    "key": "joda",
+    "nameKjv": "Juda",
+    "nameBsb": "Joda",
+    "ref": "Luke.3.26",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "joda"
+   },
+   {
+    "pos": 19,
+    "key": "joanan",
+    "nameKjv": "Joanna",
+    "nameBsb": "Joanan",
+    "ref": "Luke.3.27",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "joanan"
+   },
+   {
+    "pos": 20,
+    "key": "rhesa",
+    "nameKjv": "Rhesa",
+    "nameBsb": "Rhesa",
+    "ref": "Luke.3.27",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "rhesa"
+   },
+   {
+    "pos": 21,
+    "key": "zerubbabel",
+    "nameKjv": "Zorobabel",
+    "nameBsb": "Zerubbabel",
+    "ref": "Luke.3.27",
+    "personId": null,
+    "personIdBasis": "disputed",
+    "treeNodeId": "zerubbabel-l",
+    "note": "Same name and same father (Shealtiel) as in Matt 1:12; whether the same man is disputed."
+   },
+   {
+    "pos": 22,
+    "key": "shealtiel",
+    "nameKjv": "Salathiel",
+    "nameBsb": "Shealtiel",
+    "ref": "Luke.3.27",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "shealtiel-l",
+    "note": "Same name as in Matt 1:12, but Luke names Neri as his father; whether the same man is disputed."
+   },
+   {
+    "pos": 23,
+    "key": "neri",
+    "nameKjv": "Neri",
+    "nameBsb": "Neri",
+    "ref": "Luke.3.27",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "neri"
+   },
+   {
+    "pos": 24,
+    "key": "melchi-2",
+    "nameKjv": "Melchi",
+    "nameBsb": "Melchi",
+    "ref": "Luke.3.28",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "melchi-l"
+   },
+   {
+    "pos": 25,
+    "key": "addi",
+    "nameKjv": "Addi",
+    "nameBsb": "Addi",
+    "ref": "Luke.3.28",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "addi"
+   },
+   {
+    "pos": 26,
+    "key": "cosam",
+    "nameKjv": "Cosam",
+    "nameBsb": "Cosam",
+    "ref": "Luke.3.28",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "cosam"
+   },
+   {
+    "pos": 27,
+    "key": "elmadam",
+    "nameKjv": "Elmodam",
+    "nameBsb": "Elmadam",
+    "ref": "Luke.3.28",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "elmadam"
+   },
+   {
+    "pos": 28,
+    "key": "er",
+    "nameKjv": "Er",
+    "nameBsb": "Er",
+    "ref": "Luke.3.28",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "er"
+   },
+   {
+    "pos": 29,
+    "key": "joshua",
+    "nameKjv": "Jose",
+    "nameBsb": "Joshua",
+    "ref": "Luke.3.29",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "joshua-l"
+   },
+   {
+    "pos": 30,
+    "key": "eliezer",
+    "nameKjv": "Eliezer",
+    "nameBsb": "Eliezer",
+    "ref": "Luke.3.29",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "eliezer"
+   },
+   {
+    "pos": 31,
+    "key": "jorim",
+    "nameKjv": "Jorim",
+    "nameBsb": "Jorim",
+    "ref": "Luke.3.29",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "jorim"
+   },
+   {
+    "pos": 32,
+    "key": "matthat-2",
+    "nameKjv": "Matthat",
+    "nameBsb": "Matthat",
+    "ref": "Luke.3.29",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "matthat-l"
+   },
+   {
+    "pos": 33,
+    "key": "levi-2",
+    "nameKjv": "Levi",
+    "nameBsb": "Levi",
+    "ref": "Luke.3.29",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "levi-l"
+   },
+   {
+    "pos": 34,
+    "key": "simeon",
+    "nameKjv": "Simeon",
+    "nameBsb": "Simeon",
+    "ref": "Luke.3.30",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "simeon-l"
+   },
+   {
+    "pos": 35,
+    "key": "judah-2",
+    "nameKjv": "Juda",
+    "nameBsb": "Judah",
+    "ref": "Luke.3.30",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "judah-l"
+   },
+   {
+    "pos": 36,
+    "key": "joseph-2",
+    "nameKjv": "Joseph",
+    "nameBsb": "Joseph",
+    "ref": "Luke.3.30",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "joseph-l"
+   },
+   {
+    "pos": 37,
+    "key": "jonam",
+    "nameKjv": "Jonan",
+    "nameBsb": "Jonam",
+    "ref": "Luke.3.30",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "jonam"
+   },
+   {
+    "pos": 38,
+    "key": "eliakim",
+    "nameKjv": "Eliakim",
+    "nameBsb": "Eliakim",
+    "ref": "Luke.3.30",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "eliakim-l"
+   },
+   {
+    "pos": 39,
+    "key": "melea",
+    "nameKjv": "Melea",
+    "nameBsb": "Melea",
+    "ref": "Luke.3.31",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "melea"
+   },
+   {
+    "pos": 40,
+    "key": "menna",
+    "nameKjv": "Menan",
+    "nameBsb": "Menna",
+    "ref": "Luke.3.31",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "menna"
+   },
+   {
+    "pos": 41,
+    "key": "mattatha",
+    "nameKjv": "Mattatha",
+    "nameBsb": "Mattatha",
+    "ref": "Luke.3.31",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "mattatha"
+   },
+   {
+    "pos": 42,
+    "key": "nathan",
+    "nameKjv": "Nathan",
+    "nameBsb": "Nathan",
+    "ref": "Luke.3.31",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "nathan",
+    "note": "Nathan son of David (2 Sam 5:14; 1 Chr 3:5), not Nathan the prophet (people-places id \"nathan\")."
+   },
+   {
+    "pos": 43,
+    "key": "david",
+    "nameKjv": "David",
+    "nameBsb": "David",
+    "ref": "Luke.3.31",
+    "personId": "david",
+    "personIdBasis": "certain",
+    "treeNodeId": "david"
+   },
+   {
+    "pos": 44,
+    "key": "jesse",
+    "nameKjv": "Jesse",
+    "nameBsb": "Jesse",
+    "ref": "Luke.3.32",
+    "personId": "jesse",
+    "personIdBasis": "certain",
+    "treeNodeId": "jesse"
+   },
+   {
+    "pos": 45,
+    "key": "obed",
+    "nameKjv": "Obed",
+    "nameBsb": "Obed",
+    "ref": "Luke.3.32",
+    "personId": "obed",
+    "personIdBasis": "certain",
+    "treeNodeId": "obed"
+   },
+   {
+    "pos": 46,
+    "key": "boaz",
+    "nameKjv": "Booz",
+    "nameBsb": "Boaz",
+    "ref": "Luke.3.32",
+    "personId": "boaz",
+    "personIdBasis": "certain",
+    "treeNodeId": "boaz"
+   },
+   {
+    "pos": 47,
+    "key": "salmon",
+    "nameKjv": "Salmon",
+    "nameBsb": "Sala",
+    "ref": "Luke.3.32",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "salmon"
+   },
+   {
+    "pos": 48,
+    "key": "nahshon",
+    "nameKjv": "Naasson",
+    "nameBsb": "Nahshon",
+    "ref": "Luke.3.32",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "nahshon"
+   },
+   {
+    "pos": 49,
+    "key": "amminadab",
+    "nameKjv": "Aminadab",
+    "nameBsb": "Amminadab",
+    "ref": "Luke.3.33",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "amminadab"
+   },
+   {
+    "pos": 50,
+    "key": "aram",
+    "nameKjv": "Aram",
+    "nameBsb": "Admin",
+    "ref": "Luke.3.33",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "ram",
+    "note": "The KJV has \"Aram\"; see translationVariants."
+   },
+   {
+    "pos": 51,
+    "key": "hezron",
+    "nameKjv": "Esrom",
+    "nameBsb": "Hezron",
+    "ref": "Luke.3.33",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "hezron"
+   },
+   {
+    "pos": 52,
+    "key": "perez",
+    "nameKjv": "Phares",
+    "nameBsb": "Perez",
+    "ref": "Luke.3.33",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "perez"
+   },
+   {
+    "pos": 53,
+    "key": "judah",
+    "nameKjv": "Juda",
+    "nameBsb": "Judah",
+    "ref": "Luke.3.33",
+    "personId": "judah",
+    "personIdBasis": "certain",
+    "treeNodeId": "judah"
+   },
+   {
+    "pos": 54,
+    "key": "jacob",
+    "nameKjv": "Jacob",
+    "nameBsb": "Jacob",
+    "ref": "Luke.3.34",
+    "personId": "jacob",
+    "personIdBasis": "certain",
+    "treeNodeId": "jacob"
+   },
+   {
+    "pos": 55,
+    "key": "isaac",
+    "nameKjv": "Isaac",
+    "nameBsb": "Isaac",
+    "ref": "Luke.3.34",
+    "personId": "isaac",
+    "personIdBasis": "certain",
+    "treeNodeId": "isaac"
+   },
+   {
+    "pos": 56,
+    "key": "abraham",
+    "nameKjv": "Abraham",
+    "nameBsb": "Abraham",
+    "ref": "Luke.3.34",
+    "personId": "abraham",
+    "personIdBasis": "certain",
+    "treeNodeId": "abraham"
+   },
+   {
+    "pos": 57,
+    "key": "terah",
+    "nameKjv": "Thara",
+    "nameBsb": "Terah",
+    "ref": "Luke.3.34",
+    "personId": "terah",
+    "personIdBasis": "certain",
+    "treeNodeId": "terah"
+   },
+   {
+    "pos": 58,
+    "key": "nahor",
+    "nameKjv": "Nachor",
+    "nameBsb": "Nahor",
+    "ref": "Luke.3.34",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "nahor",
+    "note": "Nahor father of Terah (Gen 11:24). people-places \"nahor\" is Abraham's brother (Gen 11:27), so not linked."
+   },
+   {
+    "pos": 59,
+    "key": "serug",
+    "nameKjv": "Saruch",
+    "nameBsb": "Serug",
+    "ref": "Luke.3.35",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "serug"
+   },
+   {
+    "pos": 60,
+    "key": "reu",
+    "nameKjv": "Ragau",
+    "nameBsb": "Reu",
+    "ref": "Luke.3.35",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "reu"
+   },
+   {
+    "pos": 61,
+    "key": "peleg",
+    "nameKjv": "Phalec",
+    "nameBsb": "Peleg",
+    "ref": "Luke.3.35",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "peleg"
+   },
+   {
+    "pos": 62,
+    "key": "eber",
+    "nameKjv": "Heber",
+    "nameBsb": "Eber",
+    "ref": "Luke.3.35",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "eber"
+   },
+   {
+    "pos": 63,
+    "key": "shelah",
+    "nameKjv": "Sala",
+    "nameBsb": "Shelah",
+    "ref": "Luke.3.35",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "shelah"
+   },
+   {
+    "pos": 64,
+    "key": "cainan-2",
+    "nameKjv": "Cainan",
+    "nameBsb": "Cainan",
+    "ref": "Luke.3.36",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": null,
+    "note": "Between Shelah and Arphaxad in Luke 3:36; not in the Hebrew text of Gen 10:24, 11:12 or 1 Chr 1:18, 1:24. Not a node in the app's current tree."
+   },
+   {
+    "pos": 65,
+    "key": "arphaxad",
+    "nameKjv": "Arphaxad",
+    "nameBsb": "Arphaxad",
+    "ref": "Luke.3.36",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": "arphaxad"
+   },
+   {
+    "pos": 66,
+    "key": "shem",
+    "nameKjv": "Sem",
+    "nameBsb": "Shem",
+    "ref": "Luke.3.36",
+    "personId": "shem",
+    "personIdBasis": "certain",
+    "treeNodeId": "shem"
+   },
+   {
+    "pos": 67,
+    "key": "noah",
+    "nameKjv": "Noe",
+    "nameBsb": "Noah",
+    "ref": "Luke.3.36",
+    "personId": "noah",
+    "personIdBasis": "certain",
+    "treeNodeId": "noah"
+   },
+   {
+    "pos": 68,
+    "key": "lamech",
+    "nameKjv": "Lamech",
+    "nameBsb": "Lamech",
+    "ref": "Luke.3.36",
+    "personId": "lamech",
+    "personIdBasis": "certain",
+    "treeNodeId": "lamech",
+    "note": "Lamech son of Methuselah (Gen 5:25)."
+   },
+   {
+    "pos": 69,
+    "key": "methuselah",
+    "nameKjv": "Mathusala",
+    "nameBsb": "Methuselah",
+    "ref": "Luke.3.37",
+    "personId": "methuselah",
+    "personIdBasis": "certain",
+    "treeNodeId": "methuselah"
+   },
+   {
+    "pos": 70,
+    "key": "enoch",
+    "nameKjv": "Enoch",
+    "nameBsb": "Enoch",
+    "ref": "Luke.3.37",
+    "personId": "enoch",
+    "personIdBasis": "certain",
+    "treeNodeId": "enoch"
+   },
+   {
+    "pos": 71,
+    "key": "jared",
+    "nameKjv": "Jared",
+    "nameBsb": "Jared",
+    "ref": "Luke.3.37",
+    "personId": "jared",
+    "personIdBasis": "certain",
+    "treeNodeId": "jared"
+   },
+   {
+    "pos": 72,
+    "key": "mahalalel",
+    "nameKjv": "Maleleel",
+    "nameBsb": "Mahalalel",
+    "ref": "Luke.3.37",
+    "personId": "mahalaleel",
+    "personIdBasis": "name-variant",
+    "treeNodeId": "mahalaleel"
+   },
+   {
+    "pos": 73,
+    "key": "cainan-1",
+    "nameKjv": "Cainan",
+    "nameBsb": "Cainan",
+    "ref": "Luke.3.37",
+    "personId": "cainan",
+    "personIdBasis": "certain",
+    "treeNodeId": "cainan",
+    "note": "Cainan son of Enos (Gen 5:9)."
+   },
+   {
+    "pos": 74,
+    "key": "enos",
+    "nameKjv": "Enos",
+    "nameBsb": "Enosh",
+    "ref": "Luke.3.38",
+    "personId": "enos",
+    "personIdBasis": "certain",
+    "treeNodeId": "enos"
+   },
+   {
+    "pos": 75,
+    "key": "seth",
+    "nameKjv": "Seth",
+    "nameBsb": "Seth",
+    "ref": "Luke.3.38",
+    "personId": "seth",
+    "personIdBasis": "certain",
+    "treeNodeId": "seth"
+   },
+   {
+    "pos": 76,
+    "key": "adam",
+    "nameKjv": "Adam",
+    "nameBsb": "Adam",
+    "ref": "Luke.3.38",
+    "personId": "adam",
+    "personIdBasis": "certain",
+    "treeNodeId": "adam"
+   },
+   {
+    "pos": 77,
+    "key": "god",
+    "nameKjv": "God",
+    "nameBsb": "God",
+    "ref": "Luke.3.38",
+    "personId": null,
+    "personIdBasis": null,
+    "treeNodeId": null,
+    "note": "\"which was the son of God\" (Luke 3:38). Not a tree node."
+   }
+  ],
+  "length": 77,
+  "lengthWithoutGod": 76
+ },
+ "differences": [
+  {
+   "id": "solomon-vs-nathan",
+   "title": "Solomon branch (Matthew) and Nathan branch (Luke)",
+   "statement": "After David, Matthew 1:6 traces the line through Solomon; Luke 3:31 traces it through Nathan. Solomon and Nathan are both sons of David born in Jerusalem (2 Sam 5:14; 1 Chr 3:5).",
+   "refs": [
+    "Matt.1.6",
+    "Luke.3.31",
+    "2Sam.5.14",
+    "1Chr.3.5"
+   ],
+   "matthew": {
+    "from": "david",
+    "to": "solomon"
+   },
+   "luke": {
+    "from": "david",
+    "to": "nathan"
+   },
+   "views": [
+    {
+     "label": "View: legal/royal line and natural line",
+     "text": "Matthew gives Joseph's legal descent through the royal line of Solomon; Luke gives a natural descent through Nathan."
+    },
+    {
+     "label": "View: Joseph's line and Mary's line",
+     "text": "Matthew gives the genealogy of Joseph; Luke gives the genealogy of Mary, so both lines descend from David by different sons."
+    }
+   ],
+   "disputed": true
+  },
+  {
+   "id": "josephs-father",
+   "title": "Joseph's father: Jacob (Matthew) or Heli (Luke)",
+   "statement": "Matthew 1:16 says Jacob begat Joseph; Luke 3:23 calls Joseph the son of Heli.",
+   "refs": [
+    "Matt.1.16",
+    "Luke.3.23"
+   ],
+   "matthew": {
+    "josephsFather": "jacob-father-of-joseph"
+   },
+   "luke": {
+    "josephsFather": "heli"
+   },
+   "views": [
+    {
+     "label": "View: levirate marriage",
+     "text": "Jacob and Heli were half-brothers; one died childless and the other raised up seed to him, so Joseph is son of one by birth and of the other by law."
+    },
+    {
+     "label": "View: Mary's line",
+     "text": "Heli is Mary's father, and Luke calls Joseph son of Heli as his son-in-law."
+    }
+   ],
+   "disputed": true
+  },
+  {
+   "id": "shealtiel-zerubbabel",
+   "title": "Shealtiel and Zerubbabel appear in both lines",
+   "statement": "Both lists name Shealtiel (KJV Salathiel) followed by Zerubbabel (KJV Zorobabel): Matt 1:12 and Luke 3:27. Matthew names Jeconiah as the father of Shealtiel; Luke names Neri. 1 Chr 3:17 lists Shealtiel among the sons of Jeconiah; 1 Chr 3:19 names Pedaiah, not Shealtiel, as the father of Zerubbabel, while Ezra 3:2, Hag 1:1 and Neh 12:1 call Zerubbabel the son of Shealtiel. Whether the Shealtiel and Zerubbabel of Matthew are the same men as those of Luke is disputed.",
+   "refs": [
+    "Matt.1.12",
+    "Luke.3.27",
+    "1Chr.3.17",
+    "1Chr.3.19",
+    "Ezra.3.2",
+    "Hag.1.1",
+    "Neh.12.1"
+   ],
+   "sameOrDifferent": "disputed",
+   "disputed": true,
+   "views": [
+    {
+     "label": "View: same men",
+     "text": "The same Shealtiel and Zerubbabel are named in both lists."
+    },
+    {
+     "label": "View: different men",
+     "text": "Two different men named Shealtiel, and two named Zerubbabel, appear in the two lists."
+    },
+    {
+     "label": "View: levirate or adoption for Zerubbabel",
+     "text": "Zerubbabel was son of Pedaiah (1 Chr 3:19) but counted as son of Shealtiel (Ezra 3:2), for example by levirate marriage."
+    }
+   ]
+  },
+  {
+   "id": "matthew-omitted-kings-joram-uzziah",
+   "title": "Matthew omits Ahaziah, Joash and Amaziah",
+   "statement": "Matthew 1:8 says Joram begat Ozias (Uzziah). 1 Chr 3:11-12 lists Joram, Ahaziah his son, Joash his son, Amaziah his son, Azariah (Uzziah) his son. 2 Kings agrees: Ahaziah son of Jehoram (2 Kgs 8:24-25), Joash son of Ahaziah (2 Kgs 11:2), Amaziah son of Joash (2 Kgs 12:21; 14:1), Azariah son of Amaziah (2 Kgs 14:21; 15:1).",
+   "refs": [
+    "Matt.1.8",
+    "1Chr.3.11-12",
+    "2Kgs.8.24-25",
+    "2Kgs.11.2",
+    "2Kgs.12.21",
+    "2Kgs.14.1",
+    "2Kgs.14.21",
+    "2Kgs.15.1"
+   ],
+   "matthew": [
+    "jehoram",
+    "uzziah"
+   ],
+   "firstChronicles3": [
+    "Joram",
+    "Ahaziah",
+    "Joash",
+    "Amaziah",
+    "Azariah (Uzziah)"
+   ],
+   "omitted": [
+    {
+     "name": "Ahaziah",
+     "personId": "ahaziah-judah",
+     "refs": [
+      "1Chr.3.11",
+      "2Kgs.8.24-25"
+     ]
+    },
+    {
+     "name": "Joash",
+     "personId": "joash-judah",
+     "refs": [
+      "1Chr.3.11",
+      "2Kgs.11.2"
+     ]
+    },
+    {
+     "name": "Amaziah",
+     "personId": "amaziah",
+     "refs": [
+      "1Chr.3.12",
+      "2Kgs.14.1"
+     ]
+    }
+   ],
+   "views": [
+    {
+     "label": "View: counted by generations in groups of fourteen",
+     "text": "Matthew 1:17 arranges the list in three sets of fourteen generations, and 'begat' can mean descent through an ancestor."
+    }
+   ],
+   "disputed": false
+  },
+  {
+   "id": "matthew-josiah-jeconiah",
+   "title": "Matthew skips Jehoiakim between Josiah and Jeconiah",
+   "statement": "Matthew 1:11 says Josias begat Jechonias and his brethren, about the time they were carried away to Babylon. 1 Chr 3:15-16 lists Josiah's sons, including Jehoiakim, and says the sons of Jehoiakim were Jeconiah his son and Zedekiah; 2 Kgs 24:6 says Jehoiakim's son Jehoiachin reigned in his place.",
+   "refs": [
+    "Matt.1.11",
+    "1Chr.3.15-16",
+    "2Kgs.23.34",
+    "2Kgs.24.6",
+    "2Chr.36.8"
+   ],
+   "matthew": [
+    "josiah",
+    "jeconiah"
+   ],
+   "firstChronicles3": [
+    "Josiah",
+    "Jehoiakim",
+    "Jeconiah"
+   ],
+   "omitted": [
+    {
+     "name": "Jehoiakim",
+     "personId": "jehoiakim",
+     "refs": [
+      "1Chr.3.15-16",
+      "2Kgs.24.6"
+     ]
+    }
+   ],
+   "views": [
+    {
+     "label": "View: counted by generations in groups of fourteen",
+     "text": "As with the other omitted kings, 'begat' can mean descent through an ancestor."
+    },
+    {
+     "label": "View: a name dropped in copying",
+     "text": "Some hold that Jehoiakim originally stood in Matt 1:11 and was later lost, because the second set of fourteen (Matt 1:17) counts thirteen names as the text stands."
+    }
+   ],
+   "disputed": true
+  },
+  {
+   "id": "luke-cainan",
+   "title": "Cainan in Luke 3:36 is not in the Hebrew text of Genesis 11",
+   "statement": "Luke 3:35-36 reads Shelah, Cainan, Arphaxad. Gen 11:12 and 1 Chr 1:18 say Arphaxad begat Salah (Shelah), and Gen 10:24 and 1 Chr 1:24 list Arphaxad and Shelah with no Cainan between them.",
+   "refs": [
+    "Luke.3.35-36",
+    "Gen.11.12",
+    "Gen.10.24",
+    "1Chr.1.18",
+    "1Chr.1.24"
+   ],
+   "luke": [
+    "shelah",
+    "cainan-2",
+    "arphaxad"
+   ],
+   "genesisAndChronicles": [
+    "Arphaxad",
+    "Shelah"
+   ],
+   "views": [
+    {
+     "label": "View: follows the Greek Old Testament (Septuagint)",
+     "text": "Luke follows the Septuagint text of Genesis, which includes Cainan between Arphaxad and Shelah."
+    },
+    {
+     "label": "View: a name added in copying",
+     "text": "Some hold that Cainan was not in Luke's original text and was added later by copyists."
+    }
+   ],
+   "disputed": true
+  }
+ ],
+ "translationVariants": [
+  {
+   "id": "luke-3-32-salmon-sala",
+   "ref": "Luke.3.32",
+   "kjv": "Salmon",
+   "bsb": "Sala",
+   "statement": "KJV Luke 3:32 reads \"Salmon\"; BSB Luke 3:32 reads \"Sala\". Matthew 1:4-5 and Ruth 4:20-21 read Salmon (KJV and BSB)."
+  },
+  {
+   "id": "luke-3-33-aram-admin-arni",
+   "ref": "Luke.3.33",
+   "kjv": [
+    "Aminadab",
+    "Aram",
+    "Esrom"
+   ],
+   "bsb": [
+    "Amminadab",
+    "Admin",
+    "Arni",
+    "Hezron"
+   ],
+   "statement": "KJV Luke 3:33 reads \"Aminadab, which was the son of Aram, which was the son of Esrom\"; BSB Luke 3:33 reads \"Amminadab, the son of Admin, the son of Arni, the son of Hezron\". So the BSB list has two names (Admin, Arni) where the KJV has one (Aram). Matt 1:3-4 and Ruth 4:19 read Ram (KJV Aram in Matt 1:3-4) between Hezron and Amminadab."
+  }
+ ],
+ "viewsNote": "Views are traditional explanations, listed for reference only. None is endorsed, and none is stated as fact.",
+ "byRef": {
+  "Gen.10.24": [
+   "difference:luke-cainan"
+  ],
+  "Gen.11.12": [
+   "difference:luke-cainan"
+  ],
+  "2Sam.5.14": [
+   "difference:solomon-vs-nathan"
+  ],
+  "2Kgs.8.24": [
+   "difference:matthew-omitted-kings-joram-uzziah"
+  ],
+  "2Kgs.8.25": [
+   "difference:matthew-omitted-kings-joram-uzziah"
+  ],
+  "2Kgs.11.2": [
+   "difference:matthew-omitted-kings-joram-uzziah"
+  ],
+  "2Kgs.12.21": [
+   "difference:matthew-omitted-kings-joram-uzziah"
+  ],
+  "2Kgs.14.1": [
+   "difference:matthew-omitted-kings-joram-uzziah"
+  ],
+  "2Kgs.14.21": [
+   "difference:matthew-omitted-kings-joram-uzziah"
+  ],
+  "2Kgs.15.1": [
+   "difference:matthew-omitted-kings-joram-uzziah"
+  ],
+  "2Kgs.23.34": [
+   "difference:matthew-josiah-jeconiah"
+  ],
+  "2Kgs.24.6": [
+   "difference:matthew-josiah-jeconiah"
+  ],
+  "1Chr.1.18": [
+   "difference:luke-cainan"
+  ],
+  "1Chr.1.24": [
+   "difference:luke-cainan"
+  ],
+  "1Chr.3.5": [
+   "difference:solomon-vs-nathan"
+  ],
+  "1Chr.3.11": [
+   "difference:matthew-omitted-kings-joram-uzziah"
+  ],
+  "1Chr.3.12": [
+   "difference:matthew-omitted-kings-joram-uzziah"
+  ],
+  "1Chr.3.15": [
+   "difference:matthew-josiah-jeconiah"
+  ],
+  "1Chr.3.16": [
+   "difference:matthew-josiah-jeconiah"
+  ],
+  "1Chr.3.17": [
+   "difference:shealtiel-zerubbabel"
+  ],
+  "1Chr.3.19": [
+   "difference:shealtiel-zerubbabel"
+  ],
+  "2Chr.36.8": [
+   "difference:matthew-josiah-jeconiah"
+  ],
+  "Ezra.3.2": [
+   "difference:shealtiel-zerubbabel"
+  ],
+  "Neh.12.1": [
+   "difference:shealtiel-zerubbabel"
+  ],
+  "Hag.1.1": [
+   "difference:shealtiel-zerubbabel"
+  ],
+  "Matt.1.2": [
+   "matthew:abraham",
+   "matthew:isaac",
+   "matthew:jacob",
+   "matthew:judah"
+  ],
+  "Matt.1.3": [
+   "matthew:perez",
+   "matthew:hezron",
+   "matthew:ram",
+   "matthew-mentioned:tamar"
+  ],
+  "Matt.1.4": [
+   "matthew:amminadab",
+   "matthew:nahshon",
+   "matthew:salmon"
+  ],
+  "Matt.1.5": [
+   "matthew:boaz",
+   "matthew:obed",
+   "matthew:jesse",
+   "matthew-mentioned:rah",
+   "matthew-mentioned:ruth"
+  ],
+  "Matt.1.6": [
+   "matthew:david",
+   "matthew:solomon",
+   "matthew-mentioned:wife-of-uriah",
+   "difference:solomon-vs-nathan"
+  ],
+  "Matt.1.7": [
+   "matthew:rehoboam",
+   "matthew:abijah",
+   "matthew:asa"
+  ],
+  "Matt.1.8": [
+   "matthew:jehoshaphat",
+   "matthew:jehoram",
+   "matthew:uzziah",
+   "difference:matthew-omitted-kings-joram-uzziah"
+  ],
+  "Matt.1.9": [
+   "matthew:jotham",
+   "matthew:ahaz",
+   "matthew:hezekiah"
+  ],
+  "Matt.1.10": [
+   "matthew:manasseh",
+   "matthew:amon",
+   "matthew:josiah"
+  ],
+  "Matt.1.11": [
+   "matthew:jeconiah",
+   "difference:matthew-josiah-jeconiah"
+  ],
+  "Matt.1.12": [
+   "matthew:shealtiel",
+   "matthew:zerubbabel",
+   "difference:shealtiel-zerubbabel"
+  ],
+  "Matt.1.13": [
+   "matthew:abiud",
+   "matthew:eliakim",
+   "matthew:azor"
+  ],
+  "Matt.1.14": [
+   "matthew:zadok",
+   "matthew:achim",
+   "matthew:eliud"
+  ],
+  "Matt.1.15": [
+   "matthew:eleazar",
+   "matthew:matthan",
+   "matthew:jacob-father-of-joseph"
+  ],
+  "Matt.1.16": [
+   "matthew:joseph",
+   "matthew:jesus",
+   "matthew-mentioned:mary",
+   "difference:josephs-father"
+  ],
+  "Luke.3.23": [
+   "luke:jesus",
+   "luke:joseph",
+   "luke:heli",
+   "difference:josephs-father"
+  ],
+  "Luke.3.24": [
+   "luke:matthat-1",
+   "luke:levi-1",
+   "luke:melchi-1",
+   "luke:jannai",
+   "luke:joseph-1"
+  ],
+  "Luke.3.25": [
+   "luke:mattathias-1",
+   "luke:amos",
+   "luke:nahum",
+   "luke:esli",
+   "luke:naggai"
+  ],
+  "Luke.3.26": [
+   "luke:maath",
+   "luke:mattathias-2",
+   "luke:semein",
+   "luke:josech",
+   "luke:joda"
+  ],
+  "Luke.3.27": [
+   "luke:joanan",
+   "luke:rhesa",
+   "luke:zerubbabel",
+   "luke:shealtiel",
+   "luke:neri",
+   "difference:shealtiel-zerubbabel"
+  ],
+  "Luke.3.28": [
+   "luke:melchi-2",
+   "luke:addi",
+   "luke:cosam",
+   "luke:elmadam",
+   "luke:er"
+  ],
+  "Luke.3.29": [
+   "luke:joshua",
+   "luke:eliezer",
+   "luke:jorim",
+   "luke:matthat-2",
+   "luke:levi-2"
+  ],
+  "Luke.3.30": [
+   "luke:simeon",
+   "luke:judah-2",
+   "luke:joseph-2",
+   "luke:jonam",
+   "luke:eliakim"
+  ],
+  "Luke.3.31": [
+   "luke:melea",
+   "luke:menna",
+   "luke:mattatha",
+   "luke:nathan",
+   "luke:david",
+   "difference:solomon-vs-nathan"
+  ],
+  "Luke.3.32": [
+   "luke:jesse",
+   "luke:obed",
+   "luke:boaz",
+   "luke:salmon",
+   "luke:nahshon"
+  ],
+  "Luke.3.33": [
+   "luke:amminadab",
+   "luke:aram",
+   "luke:hezron",
+   "luke:perez",
+   "luke:judah"
+  ],
+  "Luke.3.34": [
+   "luke:jacob",
+   "luke:isaac",
+   "luke:abraham",
+   "luke:terah",
+   "luke:nahor"
+  ],
+  "Luke.3.35": [
+   "luke:serug",
+   "luke:reu",
+   "luke:peleg",
+   "luke:eber",
+   "luke:shelah",
+   "difference:luke-cainan"
+  ],
+  "Luke.3.36": [
+   "luke:cainan-2",
+   "luke:arphaxad",
+   "luke:shem",
+   "luke:noah",
+   "luke:lamech",
+   "difference:luke-cainan"
+  ],
+  "Luke.3.37": [
+   "luke:methuselah",
+   "luke:enoch",
+   "luke:jared",
+   "luke:mahalalel",
+   "luke:cainan-1"
+  ],
+  "Luke.3.38": [
+   "luke:enos",
+   "luke:seth",
+   "luke:adam",
+   "luke:god"
+  ]
+ },
+ "counts": {
+  "matthew": 41,
+  "luke": 77,
+  "lukeWithoutGod": 76,
+  "matthewWomenMentioned": 5,
+  "differences": 6,
+  "translationVariants": 2,
+  "matthewLinked": 23,
+  "lukeLinked": 22
+ }
+}

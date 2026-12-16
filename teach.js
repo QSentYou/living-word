@@ -1,12 +1,12 @@
 
-import {qrSvg} from './qr.js?v=0.1.38-18846912';
+import {qrSvg} from './qr.js?v=0.1.48-dc28c0e1';
 let C=null;
 let ED={edition:'standard',salt:'',codeHash:''};
 export async function loadEdition(){try{const d=await (await fetch('data/edition.json',{cache:'no-store'})).json();if(d&&typeof d==='object'&&(d.edition==='standard'||d.edition==='teaching'))ED={edition:d.edition,salt:typeof d.salt==='string'?d.salt.slice(0,128):'',codeHash:typeof d.codeHash==='string'?d.codeHash.toLowerCase():''}}catch(e){}}
 export const teachOn=()=>ED.edition==='teaching'||C.st.get('teachUnlock',false)===true;
 const hex=b=>[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('');
 async function checkCode(code){if(!ED.codeHash||!crypto.subtle)return false;const h=hex(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(ED.salt+code)));let d=h.length^ED.codeHash.length;for(let i=0;i<h.length;i++)d|=h.charCodeAt(i)^(ED.codeHash.charCodeAt(i)||0);return d===0}
-function codeEntry(msg){C.view.innerHTML='<section class="page pset">'+XC('#/settings')+C.top()+'<p class="eyebrow">Settings</p><h1 class="display sm">Enter code</h1><p class="dim">Enter the teaching-tools code to unlock Study Builder, Present, split view and the follow-along QR on this device.</p>'
+function codeEntry(msg){C.view.innerHTML='<section class="page pset">'+XC('#/settings')+C.top()+'<p class="eyebrow">Settings</p><h1 class="display sm">Enter code</h1><p class="dim">Enter the teaching-tools code to unlock Present, Preach, the follow-along QR and teaching templates on this device.</p>'
  +'<form class="sform codeform" id="codef" autocomplete="off"><input id="codein" class="otin" type="text" inputmode="numeric" maxlength="64" placeholder="Code" aria-label="Teaching-tools code" autocapitalize="off" spellcheck="false"><button class="btn gold" type="submit">Unlock</button></form><p class="dim codeerr" id="codeerr" role="alert"></p></section>';
  const err=C.view.querySelector('#codeerr');err.textContent=msg||'';
  C.view.querySelector('#codef').onsubmit=async e=>{e.preventDefault();const v=C.view.querySelector('#codein').value.trim().replace(/[\s\-.()]/g,'').slice(0,64);if(!v){err.textContent='Please enter a code.';return}
@@ -51,6 +51,18 @@ const followUrl=async o=>baseUrl()+'#/follow/'+await encodeOutline(o);
 
 /* ---- inline verse preview (on for everyone) ---- */
 let vp=null;
+const SST=[];let sskip=false;
+window.lwSheetPreview=1;async function sheetPreview(href){const sh=document.getElementById('sheet');const m=/^#\/read\/([^\/]+)\/(\d+)(?:\/(\d+))?/.exec(href);if(!m)return;const b=m[1],c=+m[2],v=+(m[3]||1);const tr=trOf();let t='';try{t=(await C.loadBook(tr,b)).ch[c-1][v-1]||''}catch(e){}
+ const body=sh.querySelector('.sbody');if(!body||sh.hidden)return;/* 0.1.47: sheet closed while the verse loaded */
+ SST.push({html:sh.innerHTML,top:sh.querySelector('.scard')?sh.querySelector('.scard').scrollTop:0});history.pushState({lw:'app',panel:1,sub:SST.length},'');
+ body.replaceChildren();const back=document.createElement('button');back.className='btn sm sback';back.type='button';back.dataset.sback='1';back.textContent='Back';body.appendChild(back);
+ const eb=document.createElement('p');eb.className='eyebrow';eb.textContent=C.refLabel(b,c,v)+' · '+tr.toUpperCase();body.appendChild(eb);
+ const pt=document.createElement('p');pt.className='vq';pt.textContent=t;body.appendChild(pt);
+ const row=document.createElement('div');row.className='row';const go=document.createElement('a');go.className='btn gold';go.href='#/read/'+b+'/'+c+'/'+v;go.textContent='Open in Reader';row.appendChild(go);body.appendChild(row);sh.querySelector('.scard').scrollTop=0}
+function sheetRestore(){const s=SST.pop();const sh=document.getElementById('sheet');if(!s||sh.hidden)return;sh.innerHTML=s.html;const sc=sh.querySelector('.scard');if(sc)sc.scrollTop=s.top}
+addEventListener('popstate',e=>{if(sskip){sskip=false;return}const st=e.state||{};if(SST.length&&(st.sub||0)<SST.length&&!sh_hidden())sheetRestore()});
+const sh_hidden=()=>document.getElementById('sheet').hidden;
+document.addEventListener('click',e=>{const k=e.target.closest&&e.target.closest('[data-sback]');if(k){e.preventDefault();history.back()}},true);
 async function preview(href){const m=/^#\/read\/([^\/]+)\/(\d+)(?:\/(\d+))?/.exec(href);if(!m)return;const b=m[1],c=+m[2],v=+(m[3]||1);const tr=trOf();let t='';try{t=(await C.loadBook(tr,b)).ch[c-1][v-1]||''}catch(e){}
  if(!vp){vp=document.createElement('div');vp.id='vprev';vp.setAttribute('role','dialog');document.body.appendChild(vp)}
  vp.innerHTML='<div class="vpc"><button class="x" data-vpx aria-label="Close">'+C.I.x+'</button><p class="eyebrow">'+E(C.refLabel(b,c,v))+' · '+tr.toUpperCase()+'</p><p class="vpt">'+E(t)+'</p><div class="row"><a class="btn gold" href="#/read/'+b+'/'+c+'/'+v+'" data-vpgo>Open in Reader</a></div></div>';
@@ -58,35 +70,38 @@ async function preview(href){const m=/^#\/read\/([^\/]+)\/(\d+)(?:\/(\d+))?/.exe
 function closePrev(){if(vp&&!vp.hidden){vp.hidden=true;C.dropPanel()}}
 function hookPreview(){document.addEventListener('click',e=>{
   if(e.target.closest('[data-vpx]')){closePrev();return}
+  {const sh=document.getElementById('sheet');const xa=e.target.closest('#sheet a[href^="#/read/"]');if(xa&&sh&&!sh.hidden&&!xa.hasAttribute('data-vsb')&&!xa.classList.contains('bsgo')){const mm=/^#\/read\/([^\/]+)\/(\d+)\/(\d+)$/.exec(xa.getAttribute('href'));if(mm&&C.bm(mm[1])){e.preventDefault();e.stopPropagation();sheetPreview(xa.getAttribute('href'));return}}}
+  if(e.target.closest('[data-a="close"]')&&SST.length&&e.target.closest('#sheet')){e.preventDefault();e.stopPropagation();sskip=true;const n=SST.length+((history.state&&history.state.panel)?1:0);SST.length=0;const sh=document.getElementById('sheet');sh.hidden=true;sh.innerHTML='';if(n)history.go(-n);return}
   if(e.target.closest('[data-vpgo]')){if(vp)vp.hidden=true;return}
   if(vp&&!vp.hidden&&e.target===vp){closePrev();return}
   const a=e.target.closest('a[href^="#/read/"]');if(!a)return;
-  if(a.closest('.rbar,.chnav,.tools,.hcont')||a.classList.contains('home')||a.hasAttribute('data-vsb')||a.closest('#vprev'))return;
+  if(a.closest('.rbar,.chnav,.tools,.hcont')||a.classList.contains('home')||a.hasAttribute('data-vsb')||a.closest('#vprev')||a.classList.contains('bsgo'))return;/* 0.1.47: picker Go-to navigates */
   const m=/^#\/read\/([^\/]+)\/(\d+)\/(\d+)$/.exec(a.getAttribute('href'));if(!m||!C.bm(m[1]))return;
   if(document.body.classList.contains('playing'))return;
   e.preventDefault();e.stopPropagation();preview(a.getAttribute('href'))},true)}
 
 /* ---- settings ---- */
 async function settings(){await loadEdition();const on=teachOn(),ed=ED.edition==='teaching';C.view.innerHTML='<section class="page pset">'+XC('#/')+C.top()+'<p class="eyebrow">Settings</p><h1 class="display sm">Settings</h1>'
- +'<div class="setrow"><div><b>Teaching tools</b><p class="dim">'+(on?(ed?'Study Builder, Present, split view and follow-along QR codes are included in this edition.':'Study Builder, Present, split view and follow-along QR codes are unlocked on this device.'):'Study Builder, Present, split view and follow-along QR codes. Locked until a code is entered.')+'</p></div><span class="ttstate'+(on?' on':'')+'">'+(on?'Unlocked':'Locked')+'</span></div>'
+ +'<div class="setrow"><div><b>Guide</b><p class="dim">Short help for each part of Living Word, and the welcome tour.</p></div><a class="btn" href="#/guide">Open the Guide</a></div>'
+ +'<div class="setrow"><div><b>Teaching tools</b><p class="dim">'+(on?(ed?'Present, Preach, follow-along QR codes and teaching templates are included in this edition.':'Present, Preach, follow-along QR codes and teaching templates are unlocked on this device.'):'Present, Preach, follow-along QR codes and teaching templates. Locked until a code is entered.')+'</p></div><span class="ttstate'+(on?' on':'')+'">'+(on?'Unlocked':'Locked')+'</span></div>'
  +(on?'<div class="row ttlinks"><a class="btn gold" href="#/split">Split view</a><a class="btn gold" href="#/outlines">Study Builder</a>'+(ed?'':'<button class="btn" data-tt="lock">Lock again</button>')+'</div>':'<div class="row ttlinks"><a class="btn gold" href="#/settings/code">Enter code</a></div>')
- +'<p class="dim tiny">Verse previews: tap any verse reference to see its text. Follow-along links open for everyone.</p></section>'}
+ +'<p class="dim tiny">About: Hebrew letters in Strong\'s Hebrew entries are from the Open Scriptures Hebrew Bible Project (HebrewLexicon, HebrewStrong.xml), CC BY 4.0. Verse previews: tap any verse reference to see its text. Follow-along links open for everyone.</p><details class="credl" id="credl"><summary>Credits &amp; Licenses</summary><div class="credbody"></div></details></section>'}
 
 /* ---- split view ---- */
 function pickSide(k,b,c){const B=C.bm(b)||C.bm('Gen');return '<div class="sppick"><select data-sp="b" data-k="'+k+'" aria-label="Book">'+C.META.books.map(x=>'<option value="'+x.id+'"'+(x.id===B.id?' selected':'')+'>'+E(x.name)+'</option>').join('')+'</select><select data-sp="c" data-k="'+k+'" aria-label="Chapter">'+Array.from({length:B.chapters},(_,i)=>'<option'+(i+1===c?' selected':'')+'>'+(i+1)+'</option>').join('')+'</select></div>'}
 async function pane(k,b,c){const tr=trOf();b=C.bm(b)?b:'Gen';const B=C.bm(b);c=Math.min(Math.max(+c||1,1),B.chapters);const bk=await C.loadBook(tr,b);
  return '<div class="spane">'+pickSide(k,b,c)+'<h2 class="h2">'+E(B.name)+' '+c+'</h2>'+bk.ch[c-1].map((t,i)=>'<p class="spv"><a class="svn" href="#/read/'+b+'/'+c+'/'+(i+1)+'">'+(i+1)+'</a> '+E(t)+'</p>').join('')+'</div>'}
-async function split(p){if(!teachOn())return off();const a=[p[1]||'Gen',+p[2]||1],b=[p[3]||'John',+p[4]||1];
+async function split(p){const a=[p[1]||'Gen',+p[2]||1],b=[p[3]||'John',+p[4]||1];
  C.view.innerHTML='<section class="page pset splitp">'+XC('#/settings')+C.top()+'<p class="eyebrow">Teaching tools</p><h1 class="display sm">Split view</h1><div class="split">'+await pane('a',a[0],a[1])+await pane('b',b[0],b[1])+'</div></section>';
  C.view.querySelectorAll('[data-sp]').forEach(s=>s.onchange=()=>{const g=k=>{const bb=C.view.querySelector('[data-sp=b][data-k='+k+']').value;const cs=C.view.querySelector('[data-sp=c][data-k='+k+']');return [bb,s.dataset.k===k&&s.dataset.sp==='b'?1:+cs.value]};const A=g('a'),Bs=g('b');const h='#/split/'+A[0]+'/'+A[1]+'/'+Bs[0]+'/'+Bs[1];if(location.hash===h){split(h.slice(2).split('/'))}else location.hash=h})}
 
 /* ---- study builder ---- */
 function off(){C.view.innerHTML='<section class="page pset">'+XC('#/')+C.top()+'<p class="eyebrow">Teaching tools</p><h1 class="display sm">Teaching tools are off</h1><p class="dim">Enter the teaching-tools code in Settings to use this.</p><a class="btn gold" href="#/settings/code">Enter code</a></section>'}
-function outlines(){if(!teachOn())return off();const O=outs();C.view.innerHTML='<section class="page pset">'+XC('#/settings')+C.top()+'<p class="eyebrow">Teaching tools</p><h1 class="display sm">Study Builder</h1><p class="dim">Outlines with points and verses. Saved only on this device.</p><div class="row"><button class="btn gold" data-tt="new">New outline</button></div>'
+function outlines(){const O=outs();C.view.innerHTML='<section class="page pset">'+XC('#/settings')+C.top()+'<p class="eyebrow">Teaching tools</p><h1 class="display sm">Study Builder</h1><p class="dim">Outlines with points and verses. Saved only on this device.</p><div class="row"><button class="btn gold" data-tt="new">New outline</button></div>'
  +(O.length?O.map(o=>'<div class="sitem"><a class="xr" href="#/outline/'+o.id+'"><b>'+E(o.t||'Untitled outline')+'</b><span>'+o.p.length+' point'+(o.p.length===1?'':'s')+'</span></a><button class="btn sm" data-tt="del" data-id="'+o.id+'">Delete</button></div>').join(''):'<p class="dim">No outlines yet.</p>')+'</section>'}
-function outline(id){if(!teachOn())return off();const o=outs().find(x=>x.id===id);if(!o){outlines();return}
+function outline(id){const o=outs().find(x=>x.id===id);if(!o){outlines();return}
  C.view.innerHTML='<section class="page pset outlinep">'+XC('#/outlines')+C.top()+'<p class="eyebrow">Study Builder</p><input class="otin" id="ott" value="'+E(o.t)+'" placeholder="Outline title" aria-label="Outline title">'
- +'<div class="row"><button class="btn" data-tt="addp" data-id="'+id+'">Add point</button><a class="btn gold" href="#/present/'+id+'">Present</a><button class="btn" data-tt="qr" data-id="'+id+'">Follow-along QR</button></div><div id="qrbox"></div>'
+ +'<div class="row"><button class="btn" data-tt="addp" data-id="'+id+'">Add point</button>'+(teachOn()?'<a class="btn gold" href="#/present/'+id+'">Present</a><button class="btn" data-tt="qr" data-id="'+id+'">Follow-along QR</button>':'')+'</div><div id="qrbox"></div>'
  +o.p.map((pt,i)=>'<div class="opt" data-i="'+i+'"><div class="opth"><b>'+(i+1)+'.</b><input class="otin" data-pt="'+i+'" value="'+E(pt.h)+'" placeholder="Point" aria-label="Point '+(i+1)+'"><button class="btn sm" data-tt="upp" data-id="'+id+'" data-i="'+i+'" aria-label="Move up">↑</button><button class="btn sm" data-tt="delp" data-id="'+id+'" data-i="'+i+'">Remove</button></div>'
    +'<div class="orefs">'+pt.r.map((r,j)=>'<span class="oref"><a href="#/read/'+refHref(r)+'">'+E(labelR(r))+'</a><button data-tt="delr" data-id="'+id+'" data-i="'+i+'" data-j="'+j+'" aria-label="Remove verse">×</button></span>').join('')+'</div>'
    +'<div class="oadd"><input class="otin" data-rin="'+i+'" placeholder="Add verse, e.g. John 3:16 or Romans 8:28-30" aria-label="Add verse"><button class="btn sm" data-tt="addr" data-id="'+id+'" data-i="'+i+'">Add</button></div></div>').join('')
@@ -98,11 +113,11 @@ function refHref(r){const p=parseR(r);return p.b+'/'+p.c+'/'+p.v}
 /* ---- present ---- */
 let pres=null;
 async function slides(o){const tr=trOf();const S=[{k:'title',h:o.t||'Outline'}];for(let i=0;i<o.p.length;i++){const pt=o.p[i];S.push({k:'point',n:i+1,h:pt.h});for(const r of pt.r){S.push({k:'verse',ref:labelR(r),vs:await textR(r,tr),tr})}}return S}
-async function present(o,back){const S=await slides(o);let i=0;if(pres)pres.remove();pres=document.createElement('div');pres.className='present';document.body.appendChild(pres);document.body.classList.add('presenting');
+async function present(o,back){const S=await slides(o);let i=0;if(pres)pres.remove();pres=document.createElement('div');pres.className='present';document.body.appendChild(pres);document.body.classList.add('presenting');if(!(history.state&&history.state.panel))history.pushState({lw:'app',panel:1,pres:1},'');let byBack=false;const onPop=()=>{if(pres){byBack=true;close()}};addEventListener('popstate',onPop);
  const draw=()=>{const s=S[i];pres.innerHTML='<button class="x" data-pr="close" aria-label="Close">'+C.I.x+'</button><div class="prslide">'
   +(s.k==='title'?'<h1>'+E(s.h)+'</h1>':s.k==='point'?'<p class="prn">Point '+s.n+'</p><h1>'+E(s.h)+'</h1>':'<p class="prv">'+s.vs.map(v=>'<sup>'+v.v+'</sup>'+E(v.t)+' ').join('')+'</p><p class="prref">'+E(s.ref)+' · '+s.tr.toUpperCase()+'</p>')
   +'</div><div class="prnav"><button class="btn" data-pr="prev"'+(i===0?' disabled':'')+'>Previous</button><span>'+(i+1)+' / '+S.length+'</span><button class="btn gold" data-pr="next"'+(i===S.length-1?' disabled':'')+'>Next</button></div>'};
- const close=()=>{removeEventListener('keydown',key);pres&&pres.remove();pres=null;document.body.classList.remove('presenting');if(back)location.hash=back};
+ const close=()=>{removeEventListener('keydown',key);removeEventListener('popstate',onPop);pres&&pres.remove();pres=null;document.body.classList.remove('presenting');if(!byBack&&history.state&&history.state.pres)history.back();if(back)location.hash=back};
  const go=d=>{i=Math.max(0,Math.min(S.length-1,i+d));draw()};
  const key=e=>{if(!pres)return;if(e.key==='ArrowRight'||e.key===' ')go(1);if(e.key==='ArrowLeft')go(-1);if(e.key==='Escape')close()};
  pres.onclick=e=>{const b=e.target.closest('[data-pr]');if(b){const a=b.dataset.pr;if(a==='close')return close();go(a==='next'?1:-1);return}if(!e.target.closest('button')&&e.clientX>innerWidth/3)go(1)};
@@ -135,4 +150,12 @@ export function initTeach(ctx){C=ctx;hookPreview();loadEdition();
  addEventListener('hashchange',()=>{if(pres&&!location.hash.startsWith('#/present/')){}}) }
 export async function teachRoute(p){switch(p[0]){case 'settings':if(p[1]==='code'){await loadEdition();if(teachOn()){settings();return true}codeEntry();return true}await settings();return true;case 'split':await split(p);return true;case 'outlines':outlines();return true;case 'outline':outline(p[1]);return true;case 'present':presentRoute(p[1]);return true;case 'follow':await follow(p[1]||'');return true}return false}
 export function settingsLink(){return '<a class="setlink" href="#/settings" aria-label="Settings">Settings</a>'}
-export function teachLinks(){return teachOn()?'<a href="#/split"><span>Split view</span></a><a href="#/outlines"><span>Study Builder</span></a>':''}
+export function teachLinks(){return '<a href="#/split"><span>Split view</span></a><a href="#/outlines"><span>Study Builder</span></a>'+(teachOn()?'<a href="#/split"><span>Split view</span></a><a href="#/outlines"><span>Study Builder</span></a>':'')}
+
+/* 0.1.42 Credits & Licenses: one collapsed row; grouped sections, each collapsed with a count; filled with textContent when opened */
+const CREDG=[['Data',[['King James Version','Public domain'],['Map labels and place coordinates: Wikidata','CC0 1.0','https://creativecommons.org/publicdomain/zero/1.0/'],['River label positions: Natural Earth','Public domain'],['Map coastlines and rivers: Natural Earth','Public domain'],['Map terrain: Terrain Tiles on AWS Open Data (SRTM/NASA, GMTED2010/USGS, ETOPO1/NOAA)','Public domain / open data'],['Berean Standard Bible','Public domain'],["Strong's Concordance (1890)",'Public domain'],["Hebrew letters in Strong's Hebrew entries: Open Scriptures Hebrew Bible Project (HebrewLexicon, HebrewStrong.xml)",'CC BY 4.0','https://creativecommons.org/licenses/by/4.0/'],["Easton's Bible Dictionary (1897)",'Public domain'],["Nave's Topical Bible",'Public domain'],["Matthew Henry's Concise Commentary",'Public domain'],['People and places, routes, battles, Dug Up','Original to Living Word, with sources cited in each card'],['Study glossary, walkthroughs, study paths, book introductions, word studies','Original to Living Word; sources listed in CREDITS'],['Book introductions: authorship views paraphrase Wikipedia, "Authorship of the Bible"','CC BY-SA, paraphrased','https://creativecommons.org/licenses/by-sa/4.0/']]],['Art',[['Scene paintings, portraits and life stages','Original, painted for Living Word'],['Maps and icons','Original to Living Word']]]];
+document.addEventListener('toggle',async e=>{const d=e.target;if(!(d instanceof HTMLElement)||d.id!=='credl'||!d.open||d.dataset.done)return;d.dataset.done='1';const body=d.querySelector('.credbody');const mk=(t,c,x)=>{const n=document.createElement(t);if(c)n.className=c;if(x!=null)n.textContent=x;return n};
+ const link=(txt,url)=>{if(!url)return mk('span',null,txt);const a=mk('a',null,txt);a.href=url;a.target='_blank';a.rel='noopener';return a};
+ const group=(name,rows,note)=>{const g=mk('details','credg');g.appendChild(mk('summary',null,name+' ('+rows.length+')'));if(note)g.appendChild(mk('p','dim tiny',note));const ul=mk('ul','credlist');rows.forEach(r=>{const li=mk('li');li.append(r[3]?link(r[0],r[3]):mk('span',null,r[0]),document.createTextNode(' · '),link(r[1],r[2]));ul.appendChild(li)});g.appendChild(ul);body.appendChild(g)};
+ const ld=async f=>{try{return (await (await fetch('data/credits/'+f)).json()).filter(x=>x.attribution_required)}catch(z){return []}};const row=x=>['"'+x.title+'" by '+x.author,x.license,x.license_url||'',x.url];
+ for(const [n,f] of [['Red Sea / Audio','redsea-audio.json'],['Creation / Audio','creation-audio.json'],['Eden / Audio','eden-audio.json'],['Cain & Abel / Audio','cain-abel-audio.json'],['Noah / Audio','noah-audio.json'],['Babel / Audio','babel-audio.json'],['Joseph / Audio','joseph-audio.json'],['Burning Bush / Audio','burning-bush-audio.json']]){const L=await ld(f);group(n,L.map(row),'Score: original, composed for Living Word. Recorded sounds are CC0 or CC BY; every CC BY sound is listed here.')}CREDG.forEach(([n,r])=>group(n,r))},true);

@@ -1,0 +1,4423 @@
+{
+ "id": "gazetteer",
+ "version": "0.1.0",
+ "matching": {
+  "caseSensitive": true,
+  "normalize": "Fold U+2013 (en dash, used inside KJV compound names) to \"-\", and Æ/æ to Ae/ae, before matching.",
+  "boundaries": "A name matches only as a whole token: not preceded or followed by a letter, digit, underscore or hyphen. So \"Bethlehemite\" or \"Beth-el-...\" do not match \"Bethlehem\"/\"Bethel\".",
+  "longestFirst": "Try longer names first and do not allow overlaps, so \"Caesarea Philippi\", \"sea of Galilee\", \"wilderness of Sin\", \"Ur of the Chaldees\" and \"mount Nebo\" win over their shorter parts.",
+  "exceptions": "An autoLink entry may carry excludeRefs/excludeBooks (never link there). refOverrides are optional, verified alternatives Forge may use at those refs.",
+  "doNotAutoLink": "Names in doNotAutoLink are never linked automatically, even when a longer phrase is not present. Each carries the reason.",
+  "safeRule": "Reader linking uses safeAutoLink only (plus verseAllowlist, which is empty). Match names exactly as listed, case-sensitive, after normalizing the text (en dash to '-', ae ligature to 'ae'). Names are stored already normalized. candidateAutoLink is the earlier, less strict list; it is kept for reference only and must not be shipped or used for linking."
+ },
+ "doNotAutoLink": [
+  {
+   "name": "City of David",
+   "candidates": [
+    "bethlehem",
+    "jerusalem"
+   ],
+   "reason": "As for \"city of David\"."
+  },
+  {
+   "name": "city of David",
+   "candidates": [
+    "bethlehem",
+    "jerusalem"
+   ],
+   "reason": "Jerusalem's stronghold in Samuel-Kings, but Bethlehem in Luke 2:4, 11."
+  },
+  {
+   "name": "Beth-shemesh",
+   "candidates": [
+    "beth-shemesh"
+   ],
+   "reason": "Several towns named Beth-shemesh, and Heliopolis in Jer 43:13."
+  },
+  {
+   "name": "Gennesaret",
+   "candidates": [
+    "gennesaret"
+   ],
+   "reason": "The land (Matt 14:34) and the lake (Luke 5:1, matched as \"lake of Gennesaret\"); bare form left unlinked."
+  },
+  {
+   "name": "Bethsaida",
+   "candidates": [
+    "bethsaida"
+   ],
+   "reason": "Location debated; some argue for two Bethsaidas."
+  },
+  {
+   "name": "Ephratah",
+   "candidates": [
+    "ephrath"
+   ],
+   "reason": "Also a woman's name (1 Chr 2:50; 4:4)."
+  },
+  {
+   "name": "Antioch",
+   "candidates": [
+    "antioch",
+    "antioch-pisidia"
+   ],
+   "reason": "Names more than one place: antioch, antioch-pisidia"
+  },
+  {
+   "name": "Bethany",
+   "candidates": [
+    "bethany",
+    "jordan-beyond-bethany"
+   ],
+   "reason": "Bethany near Jerusalem, and \"Bethany beyond the Jordan\" (John 1:28 BSB)."
+  },
+  {
+   "name": "Ephrath",
+   "candidates": [
+    "ephrath"
+   ],
+   "reason": "Also a woman's name (1 Chr 2:19)."
+  },
+  {
+   "name": "Jezreel",
+   "candidates": [
+    "jezreel"
+   ],
+   "reason": "The northern city, a town in Judah (Josh 15:56), the valley, and a person (Hos 1:4; 1 Chr 4:3)."
+  },
+  {
+   "name": "Kerioth",
+   "candidates": [
+    "kerioth"
+   ],
+   "reason": "Two places (Josh 15:25; Jer 48:24)."
+  },
+  {
+   "name": "Magadan",
+   "candidates": [
+    "magdala"
+   ],
+   "reason": "BSB reading in Matt 15:39 where the KJV has Magdala; identification debated."
+  },
+  {
+   "name": "Mizraim",
+   "candidates": [
+    "egypt"
+   ],
+   "reason": "Also a personal name (e.g. Gen.10.13, 1Chr.1.11)"
+  },
+  {
+   "name": "Phenice",
+   "candidates": [
+    "phoenix"
+   ],
+   "reason": "Means Phoenicia in Acts 11:19 and 15:3, and a Cretan harbour in Acts 27:12."
+  },
+  {
+   "name": "Phoenix",
+   "candidates": [
+    "phoenix"
+   ],
+   "reason": "BSB harbour of Crete; kept with Phenice for consistency."
+  },
+  {
+   "name": "Red Sea",
+   "candidates": [
+    "camp-by-red-sea",
+    "red-sea"
+   ],
+   "reason": "As for \"Red sea\"."
+  },
+  {
+   "name": "Red sea",
+   "candidates": [
+    "camp-by-red-sea",
+    "red-sea"
+   ],
+   "reason": "The app pin marks the crossing; \"Red sea\" also names the Gulf of Aqaba (1 Kgs 9:26) and the Exodus camp of Num 33:10."
+  },
+  {
+   "name": "Samaria",
+   "candidates": [
+    "samaria"
+   ],
+   "reason": "Both the city and the region/kingdom."
+  },
+  {
+   "name": "Shechem",
+   "candidates": [
+    "shechem"
+   ],
+   "reason": "Also the name of a person in the app's People data"
+  },
+  {
+   "name": "Shittim",
+   "candidates": [
+    "shittim"
+   ],
+   "reason": "Also a common English word in the text"
+  },
+  {
+   "name": "Succoth",
+   "candidates": [
+    "succoth-egypt",
+    "succoth-gad"
+   ],
+   "reason": "Two places (Egypt and east of the Jordan)."
+  },
+  {
+   "name": "Timnath",
+   "candidates": [
+    "timnah-samson"
+   ],
+   "reason": "More than one Timnah/Timnath."
+  },
+  {
+   "name": "Carmel",
+   "candidates": [
+    "carmel",
+    "carmel-judah"
+   ],
+   "reason": "Mount Carmel, or the town of Carmel in Judah (1 Sam 15:12; 25:2)."
+  },
+  {
+   "name": "Gibeah",
+   "candidates": [
+    "gibeah"
+   ],
+   "reason": "Several towns named Gibeah; BSB also renders some \"hill\" verses as Gibeah."
+  },
+  {
+   "name": "Gilead",
+   "candidates": [
+    "gilead"
+   ],
+   "reason": "Also a personal name (e.g. Num.26.29, Num.26.30, Num.27.1)"
+  },
+  {
+   "name": "Gilgal",
+   "candidates": [
+    "gilgal"
+   ],
+   "reason": "At least two or three places named Gilgal."
+  },
+  {
+   "name": "Goshen",
+   "candidates": [
+    "goshen"
+   ],
+   "reason": "Also a district and town in Judah (Josh 10:41; 11:16; 15:51)."
+  },
+  {
+   "name": "Hebron",
+   "candidates": [
+    "hebron"
+   ],
+   "reason": "Also a Levite personal name (Exod 6:18; Num 3:19; 1 Chr 6:2, 18; 23:12, 19; 24:23) and a Calebite (1 Chr 2:42-43)."
+  },
+  {
+   "name": "Jabesh",
+   "candidates": [
+    "jabesh-gilead"
+   ],
+   "reason": "Short form of Jabesh-gilead, but also a personal name (2 Kgs 15:10, 13, 14)."
+  },
+  {
+   "name": "Kadesh",
+   "candidates": [
+    "kadesh"
+   ],
+   "reason": "Kadesh-barnea, but easily confused with Kedesh and Kadesh on the Orontes; flagged per brief."
+  },
+  {
+   "name": "Kedesh",
+   "candidates": [
+    "kedesh-naphtali"
+   ],
+   "reason": "Several towns named Kedesh."
+  },
+  {
+   "name": "Keilah",
+   "candidates": [
+    "keilah"
+   ],
+   "reason": "Also a personal name (1 Chr 4:19)."
+  },
+  {
+   "name": "Libnah",
+   "candidates": [
+    "libnah-station"
+   ],
+   "reason": "A wilderness camp and a city of Judah."
+  },
+  {
+   "name": "Midian",
+   "candidates": [
+    "midian"
+   ],
+   "reason": "Also a personal name (e.g. Gen.25.4, 1Chr.1.33)"
+  },
+  {
+   "name": "Migdol",
+   "candidates": [
+    "migdol-exodus"
+   ],
+   "reason": "Exodus landmark and a later Egyptian border town."
+  },
+  {
+   "name": "Mizpah",
+   "candidates": [
+    "mizpah-benjamin"
+   ],
+   "reason": "Several places named Mizpah."
+  },
+  {
+   "name": "Mizpeh",
+   "candidates": [
+    "mizpah-benjamin"
+   ],
+   "reason": "Several places named Mizpeh."
+  },
+  {
+   "name": "Moriah",
+   "candidates": [
+    "moriah"
+   ],
+   "reason": "\"Land of Moriah\" (Gen 22:2) and \"mount Moriah\" (2 Chr 3:1) are identified only by tradition."
+  },
+  {
+   "name": "Ophrah",
+   "candidates": [
+    "ophrah-gideon"
+   ],
+   "reason": "Two towns named Ophrah, and a person (1 Chr 4:14)."
+  },
+  {
+   "name": "Pisgah",
+   "candidates": [
+    "nebo"
+   ],
+   "reason": "The ridge that includes Nebo; it has no pin of its own."
+  },
+  {
+   "name": "Shamir",
+   "candidates": [
+    "shamir"
+   ],
+   "reason": "Two towns named Shamir, and a person."
+  },
+  {
+   "name": "Sychem",
+   "candidates": [
+    "shechem"
+   ],
+   "reason": "Acts 7:16 uses Sychem both for the town and for the person (Shechem son of Hamor)."
+  },
+  {
+   "name": "Tahath",
+   "candidates": [
+    "tahath-station"
+   ],
+   "reason": "A wilderness camp and a personal name."
+  },
+  {
+   "name": "Timnah",
+   "candidates": [
+    "timnah-samson"
+   ],
+   "reason": "More than one Timnah/Timnath; also an Edomite chief."
+  },
+  {
+   "name": "Aphek",
+   "candidates": [
+    "aphek-east",
+    "aphek-sharon"
+   ],
+   "reason": "Several towns named Aphek."
+  },
+  {
+   "name": "Ariel",
+   "candidates": [
+    "jerusalem"
+   ],
+   "reason": "A poetic name for Jerusalem in Isa 29, but also a personal name (Ezra 8:16)."
+  },
+  {
+   "name": "Dibon",
+   "candidates": [
+    "dibon"
+   ],
+   "reason": "Also a town in Judah (Neh 11:25)."
+  },
+  {
+   "name": "Edrei",
+   "candidates": [
+    "edrei"
+   ],
+   "reason": "Also a town of Naphtali (Josh 19:37)."
+  },
+  {
+   "name": "Haran",
+   "candidates": [
+    "haran"
+   ],
+   "reason": "Also a personal name (e.g. Gen.11.27, Gen.11.31, 1Chr.2.46)"
+  },
+  {
+   "name": "Hazor",
+   "candidates": [
+    "hazor"
+   ],
+   "reason": "Several towns named Hazor (Josh 15:23, 25; Neh 11:33; Jer 49:28-33)."
+  },
+  {
+   "name": "Laish",
+   "candidates": [
+    "dan"
+   ],
+   "reason": "Also a personal name (e.g. 1Sam.25.44, 2Sam.3.15)"
+  },
+  {
+   "name": "Mamre",
+   "candidates": [
+    "mamre"
+   ],
+   "reason": "Also a person, \"Mamre the Amorite\" (Gen 14:13, 24)."
+  },
+  {
+   "name": "Ophir",
+   "candidates": [
+    "ophir"
+   ],
+   "reason": "Easton's Bible Dictionary also lists a person of this name"
+  },
+  {
+   "name": "Ramah",
+   "candidates": [
+    "ramah",
+    "ramah-ephraim-palm",
+    "ramathaim-zophim"
+   ],
+   "reason": "Several towns named Ramah."
+  },
+  {
+   "name": "Salem",
+   "candidates": [
+    "salem"
+   ],
+   "reason": "Usually read as early Jerusalem (Ps 76:2), but Genesis does not say so; flagged rather than linked."
+  },
+  {
+   "name": "Tabor",
+   "candidates": [
+    "tabor"
+   ],
+   "reason": "Mount Tabor, but also the oak/plain of Tabor (1 Sam 10:3) and a Levitical town."
+  },
+  {
+   "name": "Tekoa",
+   "candidates": [
+    "tekoa"
+   ],
+   "reason": "Also a personal name (1 Chr 2:24; 4:5)."
+  },
+  {
+   "name": "Teman",
+   "candidates": [
+    "teman"
+   ],
+   "reason": "A district of Edom and a personal name."
+  },
+  {
+   "name": "Terah",
+   "candidates": [
+    "tarah"
+   ],
+   "reason": "BSB spelling of the camp Tarah, and Abraham's father."
+  },
+  {
+   "name": "Arba",
+   "candidates": [
+    "hebron"
+   ],
+   "reason": "A person (Josh 14:15); only Kirjath-arba is linked."
+  },
+  {
+   "name": "Eden",
+   "candidates": [
+    "eden"
+   ],
+   "reason": "Also a person (2 Chr 29:12) and a Mesopotamian Eden (Isa 37:12; Ezek 27:23)."
+  },
+  {
+   "name": "Edom",
+   "candidates": [
+    "edom"
+   ],
+   "reason": "Also a personal name (e.g. Ps.137.7)"
+  },
+  {
+   "name": "Moab",
+   "candidates": [
+    "moab"
+   ],
+   "reason": "Also Lot's son (Gen 19:37); the people as often as the land."
+  },
+  {
+   "name": "Nebo",
+   "candidates": [
+    "nebo"
+   ],
+   "reason": "Mount Nebo, the Moabite town Nebo, a Judean Nebo (Ezra 2:29) and the god Nebo (Isa 46:1)."
+  },
+  {
+   "name": "Rama",
+   "candidates": [
+    "ramah"
+   ],
+   "reason": "Several towns named Ramah."
+  },
+  {
+   "name": "Sion",
+   "candidates": [
+    "jerusalem"
+   ],
+   "reason": "In the KJV OT, Deut 4:48 \"mount Sion, which is Hermon\" is a different place; in the NT it is Zion."
+  },
+  {
+   "name": "Zion",
+   "candidates": [
+    "jerusalem"
+   ],
+   "reason": "Mostly Jerusalem or its temple hill, but often a name for the people or for the heavenly city; not a map point."
+  },
+  {
+   "name": "Ziph",
+   "candidates": [
+    "ziph"
+   ],
+   "reason": "Easton's Bible Dictionary also lists a person of this name"
+  },
+  {
+   "name": "Dan",
+   "candidates": [
+    "dan"
+   ],
+   "reason": "Also Jacob's son and the tribe."
+  },
+  {
+   "name": "Iim",
+   "candidates": [
+    "iye-abarim"
+   ],
+   "reason": "Josh 15:29 names a town Iim in Judah; Num 33:45 uses Iim for Iye-abarim."
+  },
+  {
+   "name": "Luz",
+   "candidates": [
+    "luz"
+   ],
+   "reason": "Two places: the old name of Bethel, and a Hittite city (Judg 1:26)."
+  },
+  {
+   "name": "Sin",
+   "candidates": [
+    "wilderness-of-sin"
+   ],
+   "reason": "A common English word; only \"wilderness of Sin\" is linked."
+  },
+  {
+   "name": "On",
+   "candidates": [
+    "on"
+   ],
+   "reason": "Also a common English word in the text"
+  },
+  {
+   "name": "Ur",
+   "candidates": [
+    "ur"
+   ],
+   "reason": "Also a personal name (e.g. 1Chr.11.35)"
+  },
+  {
+   "name": "Ur of the Chaldeans",
+   "candidates": [
+    "ur"
+   ],
+   "reason": "not proven: no KJV occurrence with a Strong number to prove it",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Lake of Gennesaret",
+   "candidates": [
+    "galilee"
+   ],
+   "reason": "not proven: no KJV occurrence with a Strong number to prove it",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Ur of the Chaldees",
+   "candidates": [
+    "ur"
+   ],
+   "reason": "not proven: Strong's check failed",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Caesarea Philippi",
+   "candidates": [
+    "caesarea-philippi"
+   ],
+   "reason": "not proven: 2 BSB occurrence(s) not matched to a proven KJV occurrence; no KJV occurrence with a Strong number to prove it",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Sea of Chinnereth",
+   "candidates": [
+    "galilee"
+   ],
+   "reason": "not proven: 1 BSB occurrence(s) not matched to a proven KJV occurrence; no KJV occurrence with a Strong number to prove it",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Wilderness of Sin",
+   "candidates": [
+    "wilderness-of-sin"
+   ],
+   "reason": "not proven: also a common English word; name spelling never occurs in the text after normalization",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Wilderness of Zin",
+   "candidates": [
+    "wilderness-of-zin"
+   ],
+   "reason": "not proven: no KJV occurrence with a Strong number to prove it",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "sea of Chinnereth",
+   "candidates": [
+    "galilee"
+   ],
+   "reason": "not proven: Strong's check failed",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "wilderness of Sin",
+   "candidates": [
+    "wilderness-of-sin"
+   ],
+   "reason": "not proven: also a common English word",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Cæsarea Philippi",
+   "candidates": [
+    "caesarea-philippi"
+   ],
+   "reason": "not proven: name spelling never occurs in the text after normalization",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Mountain of Nebo",
+   "candidates": [
+    "nebo"
+   ],
+   "reason": "not proven: name spelling never occurs in the text after normalization",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Bethlehem-judah",
+   "candidates": [
+    "bethlehem"
+   ],
+   "reason": "not proven: name spelling never occurs in the text after normalization",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Forum of Appius",
+   "candidates": [
+    "forum-of-appius"
+   ],
+   "reason": "not proven: also a common English word; no KJV occurrence with a Strong number to prove it",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Mount of Olives",
+   "candidates": [
+    "mount-of-olives"
+   ],
+   "reason": "not proven: also a common English word; no KJV occurrence with a Strong number to prove it",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Ramathaimzophim",
+   "candidates": [
+    "ramathaim-zophim"
+   ],
+   "reason": "not proven: name spelling never occurs in the text after normalization",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Sea of Tiberias",
+   "candidates": [
+    "galilee"
+   ],
+   "reason": "not proven: no KJV occurrence with a Strong number to prove it",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "mount of Olives",
+   "candidates": [
+    "mount-of-olives"
+   ],
+   "reason": "not proven: Strong's check failed; also a common English word",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Kiriath-jearim",
+   "candidates": [
+    "kiriath-jearim"
+   ],
+   "reason": "not proven: 2 BSB occurrence(s) not matched to a proven KJV occurrence; no KJV occurrence with a Strong number to prove it",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Kirjath-jearim",
+   "candidates": [
+    "kiriath-jearim"
+   ],
+   "reason": "not proven: Strong's check failed",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Land of Canaan",
+   "candidates": [
+    "canaan"
+   ],
+   "reason": "not proven: name spelling never occurs in the text after normalization",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Plains of Moab",
+   "candidates": [
+    "plains-of-moab"
+   ],
+   "reason": "not proven: name spelling never occurs in the text after normalization",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Sea of Galilee",
+   "candidates": [
+    "galilee"
+   ],
+   "reason": "not proven: no KJV occurrence with a Strong number to prove it",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Valley of Elah",
+   "candidates": [
+    "elah"
+   ],
+   "reason": "not proven: no KJV occurrence with a Strong number to prove it",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Valley of Salt",
+   "candidates": [
+    "valley-of-salt"
+   ],
+   "reason": "not proven: no KJV occurrence with a Strong number to prove it",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Valley of salt",
+   "candidates": [
+    "valley-of-salt"
+   ],
+   "reason": "not proven: name spelling never occurs in the text after normalization",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "land of Canaan",
+   "candidates": [
+    "canaan"
+   ],
+   "reason": "not proven: Strong's check failed; known verse exceptions (a different place, person or symbol)",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "plains of Moab",
+   "candidates": [
+    "plains-of-moab"
+   ],
+   "reason": "not proven: Strong's check failed",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "valley of salt",
+   "candidates": [
+    "valley-of-salt"
+   ],
+   "reason": "not proven: Strong's check failed",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Hill of Moreh",
+   "candidates": [
+    "hill-of-moreh"
+   ],
+   "reason": "not proven: name spelling never occurs in the text after normalization",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Hor-haggidgad",
+   "candidates": [
+    "hor-haggidgad"
+   ],
+   "reason": "not proven: no KJV occurrence with a Strong number to prove it",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Ramoth-gilead",
+   "candidates": [
+    "ramoth-gilead"
+   ],
+   "reason": "not proven: Strong's check failed; 1 BSB occurrence(s) not matched to a proven KJV occurrence",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Three Taverns",
+   "candidates": [
+    "three-taverns"
+   ],
+   "reason": "not proven: also a common English word; no KJV occurrence with a Strong number to prove it",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Three taverns",
+   "candidates": [
+    "three-taverns"
+   ],
+   "reason": "not proven: name spelling never occurs in the text after normalization",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "hill of Moreh",
+   "candidates": [
+    "hill-of-moreh"
+   ],
+   "reason": "not proven: Strong's check failed",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Kiriath-arba",
+   "candidates": [
+    "hebron"
+   ],
+   "reason": "not proven: 3 BSB occurrence(s) not matched to a proven KJV occurrence; no KJV occurrence with a Strong number to prove it",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Kirjath-arba",
+   "candidates": [
+    "hebron"
+   ],
+   "reason": "not proven: Strong's check failed",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Mount Carmel",
+   "candidates": [
+    "carmel"
+   ],
+   "reason": "not proven: 1 BSB occurrence(s) not matched to a proven KJV occurrence; no KJV occurrence with a Strong number to prove it",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Rimmon-perez",
+   "candidates": [
+    "rimmon-perez"
+   ],
+   "reason": "not proven: no KJV occurrence with a Strong number to prove it",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Thessalonica",
+   "candidates": [
+    "thessalonica"
+   ],
+   "reason": "not proven: Strong's check failed; 1 BSB occurrence(s) not matched to a proven KJV occurrence",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Bene-jaakan",
+   "candidates": [
+    "bene-jaakan"
+   ],
+   "reason": "not proven: 1 BSB occurrence(s) not matched to a proven KJV occurrence",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Charchemish",
+   "candidates": [
+    "carchemish"
+   ],
+   "reason": "not proven: name spelling never occurs in the text after normalization",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Fair Havens",
+   "candidates": [
+    "fair-havens"
+   ],
+   "reason": "not proven: also a common English word; 1 BSB occurrence(s) not matched to a proven KJV occurrence; no KJV occurrence with a Strong number to prove it",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Land of Nod",
+   "candidates": [
+    "nod"
+   ],
+   "reason": "not proven: name spelling never occurs in the text after normalization",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Mount Tabor",
+   "candidates": [
+    "tabor"
+   ],
+   "reason": "not proven: no KJV occurrence with a Strong number to prove it",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Paddan-aram",
+   "candidates": [
+    "paddan-aram"
+   ],
+   "reason": "not proven: no KJV occurrence with a Strong number to prove it",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Alexandria",
+   "candidates": [
+    "alexandria"
+   ],
+   "reason": "not proven: Strong's check failed",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Arimathaea",
+   "candidates": [
+    "arimathea"
+   ],
+   "reason": "not proven: name spelling never occurs in the text after normalization",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Beth-lehem",
+   "candidates": [
+    "bethlehem"
+   ],
+   "reason": "not proven: also a person name or person pattern; known verse exceptions (a different place, person or symbol)",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Eziongaber",
+   "candidates": [
+    "ezion-geber"
+   ],
+   "reason": "not proven: name spelling never occurs in the text after normalization",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Eziongeber",
+   "candidates": [
+    "ezion-geber"
+   ],
+   "reason": "not proven: name spelling never occurs in the text after normalization",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Iye-abarim",
+   "candidates": [
+    "iye-abarim"
+   ],
+   "reason": "not proven: no KJV occurrence with a Strong number to prove it",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Land of Uz",
+   "candidates": [
+    "uz"
+   ],
+   "reason": "not proven: name spelling never occurs in the text after normalization",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Mount Nebo",
+   "candidates": [
+    "nebo"
+   ],
+   "reason": "not proven: no KJV occurrence with a Strong number to prove it",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Mount Seir",
+   "candidates": [
+    "seir"
+   ],
+   "reason": "not proven: known verse exceptions (a different place, person or symbol); no KJV occurrence with a Strong number to prove it",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Samothrace",
+   "candidates": [
+    "samothrace"
+   ],
+   "reason": "not proven: no KJV occurrence with a Strong number to prove it",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "land of Uz",
+   "candidates": [
+    "uz"
+   ],
+   "reason": "not proven: Strong's check failed",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "mount Seir",
+   "candidates": [
+    "seir"
+   ],
+   "reason": "not proven: known verse exceptions (a different place, person or symbol)",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Beersheba",
+   "candidates": [
+    "beersheba"
+   ],
+   "reason": "not proven: no KJV occurrence with a Strong number to prove it",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Bethlehem",
+   "candidates": [
+    "bethlehem"
+   ],
+   "reason": "not proven: known verse exceptions (a different place, person or symbol); 3 BSB occurrence(s) not matched to a proven KJV occurrence",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Cenchreae",
+   "candidates": [
+    "cenchreae"
+   ],
+   "reason": "not proven: name spelling never occurs in the text after normalization",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Euphrates",
+   "candidates": [
+    "euphrates"
+   ],
+   "reason": "not proven: 39 BSB occurrence(s) not matched to a proven KJV occurrence",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Jerusalem",
+   "candidates": [
+    "jerusalem"
+   ],
+   "reason": "not proven: Strong's check failed; also a person name or person pattern; 8 BSB occurrence(s) not matched to a proven KJV occurrence",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Macedonia",
+   "candidates": [
+    "macedonia"
+   ],
+   "reason": "not proven: Strong's check failed",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Moresheth",
+   "candidates": [
+    "moresheth"
+   ],
+   "reason": "not proven: name spelling never occurs in the text after normalization",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Mount Hor",
+   "candidates": [
+    "mount-hor"
+   ],
+   "reason": "not proven: no KJV occurrence with a Strong number to prove it",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Nicopolis",
+   "candidates": [
+    "nicopolis"
+   ],
+   "reason": "not proven: Strong's check failed; known verse exceptions (a different place, person or symbol)",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Anathoth",
+   "candidates": [
+    "anathoth"
+   ],
+   "reason": "not proven: Strong's check failed; known verse exceptions (a different place, person or symbol)",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Ashkelon",
+   "candidates": [
+    "ashkelon"
+   ],
+   "reason": "not proven: 1 BSB occurrence(s) not matched to a proven KJV occurrence",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Bethpeor",
+   "candidates": [
+    "beth-peor"
+   ],
+   "reason": "not proven: name spelling never occurs in the text after normalization",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Bethshan",
+   "candidates": [
+    "beth-shan"
+   ],
+   "reason": "not proven: name spelling never occurs in the text after normalization",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Caesarea",
+   "candidates": [
+    "caesarea"
+   ],
+   "reason": "not proven: 15 BSB occurrence(s) not matched to a proven KJV occurrence; no KJV occurrence with a Strong number to prove it",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Cenchrea",
+   "candidates": [
+    "cenchreae"
+   ],
+   "reason": "not proven: Strong's check failed",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Colossae",
+   "candidates": [
+    "colossae"
+   ],
+   "reason": "not proven: no KJV occurrence with a Strong number to prove it",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Damascus",
+   "candidates": [
+    "damascus"
+   ],
+   "reason": "not proven: Strong's check failed; 1 BSB occurrence(s) not matched to a proven KJV occurrence",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Dead Sea",
+   "candidates": [
+    "dead-sea"
+   ],
+   "reason": "not proven: also a common English word; 1 BSB occurrence(s) not matched to a proven KJV occurrence; no KJV occurrence with a Strong number to prove it",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Ecbatana",
+   "candidates": [
+    "ecbatana"
+   ],
+   "reason": "not proven: no KJV occurrence with a Strong number to prove it",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Ethiopia",
+   "candidates": [
+    "ethiopia"
+   ],
+   "reason": "not proven: Strong's check failed",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Gomorrah",
+   "candidates": [
+    "sodom"
+   ],
+   "reason": "not proven: 1 BSB occurrence(s) not matched to a proven KJV occurrence",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Laodicea",
+   "candidates": [
+    "laodicea"
+   ],
+   "reason": "not proven: Strong's check failed; 1 BSB occurrence(s) not matched to a proven KJV occurrence",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Lycaonia",
+   "candidates": [
+    "lycaonia"
+   ],
+   "reason": "not proven: Strong's check failed",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Mahanaim",
+   "candidates": [
+    "mahanaim"
+   ],
+   "reason": "not proven: 1 BSB occurrence(s) not matched to a proven KJV occurrence",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Nazareth",
+   "candidates": [
+    "nazareth"
+   ],
+   "reason": "not proven: Strong's check failed",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Pergamum",
+   "candidates": [
+    "pergamum"
+   ],
+   "reason": "not proven: no KJV occurrence with a Strong number to prove it",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Philippi",
+   "candidates": [
+    "philippi"
+   ],
+   "reason": "not proven: Strong's check failed",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Salt Sea",
+   "candidates": [
+    "dead-sea"
+   ],
+   "reason": "not proven: no KJV occurrence with a Strong number to prove it",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Salt sea",
+   "candidates": [
+    "dead-sea"
+   ],
+   "reason": "not proven: name spelling never occurs in the text after normalization",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "salt sea",
+   "candidates": [
+    "dead-sea"
+   ],
+   "reason": "not proven: Strong's check failed",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Abronah",
+   "candidates": [
+    "ebronah"
+   ],
+   "reason": "not proven: no KJV occurrence with a Strong number to prove it",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Assyria",
+   "candidates": [
+    "assyria"
+   ],
+   "reason": "not proven: Strong's check failed; 21 BSB occurrence(s) not matched to a proven KJV occurrence",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Attalia",
+   "candidates": [
+    "attalia"
+   ],
+   "reason": "not proven: 1 BSB occurrence(s) not matched to a proven KJV occurrence",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Babylon",
+   "candidates": [
+    "babylon"
+   ],
+   "reason": "not proven: Strong's check failed; also a person name or person pattern; known verse exceptions (a different place, person or symbol); 5 BSB occurrence(s) not matched to a proven KJV occurrence",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Calvary",
+   "candidates": [
+    "golgotha"
+   ],
+   "reason": "not proven: Strong's check failed",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Chaldea",
+   "candidates": [
+    "chaldea"
+   ],
+   "reason": "not proven: Strong's check failed",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Corinth",
+   "candidates": [
+    "corinth"
+   ],
+   "reason": "not proven: 1 BSB occurrence(s) not matched to a proven KJV occurrence",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Cæsarea",
+   "candidates": [
+    "caesarea"
+   ],
+   "reason": "not proven: name spelling never occurs in the text after normalization",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Ephesus",
+   "candidates": [
+    "ephesus"
+   ],
+   "reason": "not proven: Strong's check failed; 1 BSB occurrence(s) not matched to a proven KJV occurrence",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Galatia",
+   "candidates": [
+    "galatia"
+   ],
+   "reason": "not proven: Strong's check failed",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Galilee",
+   "candidates": [
+    "galilee-region"
+   ],
+   "reason": "not proven: Strong's check failed",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Jericho",
+   "candidates": [
+    "jericho"
+   ],
+   "reason": "not proven: also a person name or person pattern",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Mithkah",
+   "candidates": [
+    "mithcah"
+   ],
+   "reason": "not proven: no KJV occurrence with a Strong number to prove it",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Nineveh",
+   "candidates": [
+    "nineveh"
+   ],
+   "reason": "not proven: Strong's check failed; 4 BSB occurrence(s) not matched to a proven KJV occurrence",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Phrygia",
+   "candidates": [
+    "phrygia"
+   ],
+   "reason": "not proven: Strong's check failed",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Shepher",
+   "candidates": [
+    "mount-shepher"
+   ],
+   "reason": "not proven: no KJV occurrence with a Strong number to prove it",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Telabib",
+   "candidates": [
+    "tel-abib"
+   ],
+   "reason": "not proven: name spelling never occurs in the text after normalization",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Abarim",
+   "candidates": [
+    "abarim"
+   ],
+   "reason": "not proven: 1 BSB occurrence(s) not matched to a proven KJV occurrence",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Arabia",
+   "candidates": [
+    "arabia"
+   ],
+   "reason": "not proven: Strong's check failed",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Ararat",
+   "candidates": [
+    "ararat"
+   ],
+   "reason": "not proven: Strong's check failed; 2 BSB occurrence(s) not matched to a proven KJV occurrence",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Ashdod",
+   "candidates": [
+    "ashdod"
+   ],
+   "reason": "not proven: Strong's check failed; 1 BSB occurrence(s) not matched to a proven KJV occurrence",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Athens",
+   "candidates": [
+    "athens"
+   ],
+   "reason": "not proven: Strong's check failed",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Bashan",
+   "candidates": [
+    "bashan"
+   ],
+   "reason": "not proven: Strong's check failed; 1 BSB occurrence(s) not matched to a proven KJV occurrence",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Beroea",
+   "candidates": [
+    "berea"
+   ],
+   "reason": "not proven: name spelling never occurs in the text after normalization",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Bethel",
+   "candidates": [
+    "bethel"
+   ],
+   "reason": "not proven: known verse exceptions (a different place, person or symbol); 5 BSB occurrence(s) not matched to a proven KJV occurrence; no KJV occurrence with a Strong number to prove it",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Cyprus",
+   "candidates": [
+    "cyprus"
+   ],
+   "reason": "not proven: Strong's check failed; 5 BSB occurrence(s) not matched to a proven KJV occurrence",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Cyrene",
+   "candidates": [
+    "cyrene"
+   ],
+   "reason": "not proven: Strong's check failed; 2 BSB occurrence(s) not matched to a proven KJV occurrence",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Engedi",
+   "candidates": [
+    "engedi"
+   ],
+   "reason": "not proven: name spelling never occurs in the text after normalization",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Gibeon",
+   "candidates": [
+    "gibeon"
+   ],
+   "reason": "not proven: also a person name or person pattern; 3 BSB occurrence(s) not matched to a proven KJV occurrence",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Greece",
+   "candidates": [
+    "greece"
+   ],
+   "reason": "not proven: Strong's check failed; 3 BSB occurrence(s) not matched to a proven KJV occurrence",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Hamath",
+   "candidates": [
+    "hamath"
+   ],
+   "reason": "not proven: Strong's check failed",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Hermon",
+   "candidates": [
+    "hermon"
+   ],
+   "reason": "not proven: 1 BSB occurrence(s) not matched to a proven KJV occurrence",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Idumea",
+   "candidates": [
+    "edom"
+   ],
+   "reason": "not proven: Strong's check failed",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Jordan",
+   "candidates": [
+    "jordan"
+   ],
+   "reason": "not proven: 5 BSB occurrence(s) not matched to a proven KJV occurrence",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Judaea",
+   "candidates": [
+    "judea"
+   ],
+   "reason": "not proven: name spelling never occurs in the text after normalization",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Kishon",
+   "candidates": [
+    "kishon"
+   ],
+   "reason": "not proven: Strong's check failed",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Olivet",
+   "candidates": [
+    "mount-of-olives"
+   ],
+   "reason": "not proven: Strong's check failed",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Penuel",
+   "candidates": [
+    "peniel"
+   ],
+   "reason": "not proven: known verse exceptions (a different place, person or symbol)",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Persia",
+   "candidates": [
+    "persia"
+   ],
+   "reason": "not proven: Strong's check failed; 2 BSB occurrence(s) not matched to a proven KJV occurrence",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Pontus",
+   "candidates": [
+    "pontus"
+   ],
+   "reason": "not proven: Strong's check failed",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Riblah",
+   "candidates": [
+    "riblah"
+   ],
+   "reason": "not proven: known verse exceptions (a different place, person or symbol)",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Shiloh",
+   "candidates": [
+    "shiloh"
+   ],
+   "reason": "not proven: Strong's check failed; also a person name or person pattern; known verse exceptions (a different place, person or symbol)",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Shinar",
+   "candidates": [
+    "shinar"
+   ],
+   "reason": "not proven: Strong's check failed; 1 BSB occurrence(s) not matched to a proven KJV occurrence",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Sichem",
+   "candidates": [
+    "shechem"
+   ],
+   "reason": "not proven: Strong's check failed",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Tarsus",
+   "candidates": [
+    "tarsus"
+   ],
+   "reason": "not proven: Strong's check failed",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Tekoah",
+   "candidates": [
+    "tekoa"
+   ],
+   "reason": "not proven: Strong's check failed",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Tigris",
+   "candidates": [
+    "tigris"
+   ],
+   "reason": "not proven: no KJV occurrence with a Strong number to prove it",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Tirzah",
+   "candidates": [
+    "tirzah"
+   ],
+   "reason": "not proven: known verse exceptions (a different place, person or symbol)",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Zoreah",
+   "candidates": [
+    "zorah"
+   ],
+   "reason": "not proven: Strong's check failed",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Aiath",
+   "candidates": [
+    "ai"
+   ],
+   "reason": "not proven: Strong's check failed",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Berea",
+   "candidates": [
+    "berea"
+   ],
+   "reason": "not proven: 1 BSB occurrence(s) not matched to a proven KJV occurrence",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Cauda",
+   "candidates": [
+    "cauda"
+   ],
+   "reason": "not proven: no KJV occurrence with a Strong number to prove it",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Derbe",
+   "candidates": [
+    "derbe"
+   ],
+   "reason": "not proven: Strong's check failed",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Egypt",
+   "candidates": [
+    "egypt"
+   ],
+   "reason": "not proven: Strong's check failed; also a person name or person pattern; known verse exceptions (a different place, person or symbol); 27 BSB occurrence(s) not matched to a proven KJV occurrence",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Ekron",
+   "candidates": [
+    "ekron"
+   ],
+   "reason": "not proven: 1 BSB occurrence(s) not matched to a proven KJV occurrence",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Gezer",
+   "candidates": [
+    "gezer"
+   ],
+   "reason": "not proven: Strong's check failed; 2 BSB occurrence(s) not matched to a proven KJV occurrence",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Horeb",
+   "candidates": [
+    "sinai"
+   ],
+   "reason": "not proven: Strong's check failed",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Italy",
+   "candidates": [
+    "italy"
+   ],
+   "reason": "not proven: Strong's check failed",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Judea",
+   "candidates": [
+    "judea"
+   ],
+   "reason": "not proven: Strong's check failed; 3 BSB occurrence(s) not matched to a proven KJV occurrence",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Kamon",
+   "candidates": [
+    "camon"
+   ],
+   "reason": "not proven: no KJV occurrence with a Strong number to prove it",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Kebar",
+   "candidates": [
+    "chebar"
+   ],
+   "reason": "not proven: no KJV occurrence with a Strong number to prove it",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Malta",
+   "candidates": [
+    "malta"
+   ],
+   "reason": "not proven: no KJV occurrence with a Strong number to prove it",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Media",
+   "candidates": [
+    "media"
+   ],
+   "reason": "not proven: Strong's check failed; 3 BSB occurrence(s) not matched to a proven KJV occurrence",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Negev",
+   "candidates": [
+    "negev"
+   ],
+   "reason": "not proven: 39 BSB occurrence(s) not matched to a proven KJV occurrence; no KJV occurrence with a Strong number to prove it",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Sidon",
+   "candidates": [
+    "sidon"
+   ],
+   "reason": "not proven: Strong's check failed; also a person name or person pattern; known verse exceptions (a different place, person or symbol); 1 BSB occurrence(s) not matched to a proven KJV occurrence",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Sinai",
+   "candidates": [
+    "sinai"
+   ],
+   "reason": "not proven: Strong's check failed; 2 BSB occurrence(s) not matched to a proven KJV occurrence",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Sodom",
+   "candidates": [
+    "sodom"
+   ],
+   "reason": "not proven: Strong's check failed; known verse exceptions (a different place, person or symbol); 1 BSB occurrence(s) not matched to a proven KJV occurrence",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Syria",
+   "candidates": [
+    "syria"
+   ],
+   "reason": "not proven: Strong's check failed; also a person name or person pattern",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Tarah",
+   "candidates": [
+    "tarah"
+   ],
+   "reason": "not proven: Strong's check failed",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Zidon",
+   "candidates": [
+    "sidon"
+   ],
+   "reason": "not proven: Strong's check failed; also a person name or person pattern; known verse exceptions (a different place, person or symbol)",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Zorah",
+   "candidates": [
+    "zorah"
+   ],
+   "reason": "not proven: Strong's check failed; 1 BSB occurrence(s) not matched to a proven KJV occurrence",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Acco",
+   "candidates": [
+    "ptolemais"
+   ],
+   "reason": "not proven: no KJV occurrence with a Strong number to prove it",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Aija",
+   "candidates": [
+    "ai"
+   ],
+   "reason": "not proven: Strong's check failed",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Asia",
+   "candidates": [
+    "asia"
+   ],
+   "reason": "not proven: Strong's check failed; 1 BSB occurrence(s) not matched to a proven KJV occurrence",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Enon",
+   "candidates": [
+    "aenon"
+   ],
+   "reason": "not proven: name spelling never occurs in the text after normalization",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Gath",
+   "candidates": [
+    "gath"
+   ],
+   "reason": "not proven: 4 BSB occurrence(s) not matched to a proven KJV occurrence",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Gaza",
+   "candidates": [
+    "gaza"
+   ],
+   "reason": "not proven: known verse exceptions (a different place, person or symbol); 1 BSB occurrence(s) not matched to a proven KJV occurrence",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Lehi",
+   "candidates": [
+    "lehi"
+   ],
+   "reason": "not proven: 1 BSB occurrence(s) not matched to a proven KJV occurrence",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Maon",
+   "candidates": [
+    "maon"
+   ],
+   "reason": "not proven: Strong's check failed; known verse exceptions (a different place, person or symbol)",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Noph",
+   "candidates": [
+    "memphis"
+   ],
+   "reason": "not proven: also a person name or person pattern",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Rome",
+   "candidates": [
+    "rome"
+   ],
+   "reason": "not proven: Strong's check failed",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Susa",
+   "candidates": [
+    "susa"
+   ],
+   "reason": "not proven: 1 BSB occurrence(s) not matched to a proven KJV occurrence; no KJV occurrence with a Strong number to prove it",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Tyre",
+   "candidates": [
+    "tyre"
+   ],
+   "reason": "not proven: Strong's check failed; also a person name or person pattern; 3 BSB occurrence(s) not matched to a proven KJV occurrence",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Zela",
+   "candidates": [
+    "zelah"
+   ],
+   "reason": "not proven: no KJV occurrence with a Strong number to prove it",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Cos",
+   "candidates": [
+    "cos"
+   ],
+   "reason": "not proven: no KJV occurrence with a Strong number to prove it",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Hai",
+   "candidates": [
+    "ai"
+   ],
+   "reason": "not proven: Strong's check failed",
+   "demotedFromCandidates": true
+  },
+  {
+   "name": "Ai",
+   "candidates": [
+    "ai"
+   ],
+   "reason": "not proven: Strong's check failed; known verse exceptions (a different place, person or symbol); 3 BSB occurrence(s) not matched to a proven KJV occurrence",
+   "demotedFromCandidates": true
+  }
+ ],
+ "counts": {
+  "safeAutoLink": 206,
+  "candidateAutoLink": 380,
+  "demotedNotProven": 174,
+  "doNotAutoLink": 248,
+  "verseAllowlist": 0,
+  "placesReachable": 178
+ },
+ "safeAutoLink": [
+  {
+   "name": "lake of Gennesaret",
+   "placeId": "galilee",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "G1082"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Kibroth-hattaavah",
+   "placeId": "kibroth-hattaavah",
+   "proof": {
+    "kjvOccurrences": 5,
+    "bsbOccurrences": 5,
+    "strongs": [
+     "H6914"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "wilderness of Zin",
+   "placeId": "wilderness-of-zin",
+   "proof": {
+    "kjvOccurrences": 6,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "H6790"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Almon-diblathaim",
+   "placeId": "almon-diblathaim",
+   "proof": {
+    "kjvOccurrences": 2,
+    "bsbOccurrences": 2,
+    "strongs": [
+     "H5963"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Beth-lehem-judah",
+   "placeId": "bethlehem",
+   "proof": {
+    "kjvOccurrences": 10,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "H1035"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Ramathaim-zophim",
+   "placeId": "ramathaim-zophim",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 1,
+    "strongs": [
+     "H7436"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "mountain of Nebo",
+   "placeId": "nebo",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "H5015"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Kedesh-naphtali",
+   "placeId": "kedesh-naphtali",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "H6943"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "sea of Tiberias",
+   "placeId": "galilee",
+   "proof": {
+    "kjvOccurrences": 2,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "G5085"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Baale of Judah",
+   "placeId": "kiriath-jearim",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 1,
+    "strongs": [
+     "H1184"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Beer-lahai-roi",
+   "placeId": "beer-lahai-roi",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 3,
+    "strongs": [
+     "H883"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Beth-jeshimoth",
+   "placeId": "beth-jeshimoth",
+   "proof": {
+    "kjvOccurrences": 3,
+    "bsbOccurrences": 4,
+    "strongs": [
+     "H1020"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Moresheth-gath",
+   "placeId": "moresheth",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 1,
+    "strongs": [
+     "H4182"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "sea of Galilee",
+   "placeId": "galilee",
+   "proof": {
+    "kjvOccurrences": 5,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "G1056"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "valley of Elah",
+   "placeId": "elah",
+   "proof": {
+    "kjvOccurrences": 3,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "H425"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Aram-naharaim",
+   "placeId": "mesopotamia",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 5,
+    "strongs": [
+     "H763"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Beth-jesimoth",
+   "placeId": "beth-jeshimoth",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "H1020"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Gittah-hepher",
+   "placeId": "gath-hepher",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "H1662"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Jabesh-gilead",
+   "placeId": "jabesh-gilead",
+   "proof": {
+    "kjvOccurrences": 12,
+    "bsbOccurrences": 12,
+    "strongs": [
+     "H3003"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Kadesh-barnea",
+   "placeId": "kadesh",
+   "proof": {
+    "kjvOccurrences": 10,
+    "bsbOccurrences": 10,
+    "strongs": [
+     "H6947"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Timnath-heres",
+   "placeId": "timnath-serah",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 1,
+    "strongs": [
+     "H8556"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Timnath-serah",
+   "placeId": "timnath-serah",
+   "proof": {
+    "kjvOccurrences": 2,
+    "bsbOccurrences": 2,
+    "strongs": [
+     "H8556"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "three taverns",
+   "placeId": "three-taverns",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "G4999"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Abel-meholah",
+   "placeId": "abel-meholah",
+   "proof": {
+    "kjvOccurrences": 3,
+    "bsbOccurrences": 3,
+    "strongs": [
+     "H65"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Abel-shittim",
+   "placeId": "shittim",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 1,
+    "strongs": [
+     "H63"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Hor-hagidgad",
+   "placeId": "hor-haggidgad",
+   "proof": {
+    "kjvOccurrences": 2,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "H2735"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Kirjath-baal",
+   "placeId": "kiriath-jearim",
+   "proof": {
+    "kjvOccurrences": 2,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "H7154"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Philadelphia",
+   "placeId": "philadelphia",
+   "proof": {
+    "kjvOccurrences": 2,
+    "bsbOccurrences": 2,
+    "strongs": [
+     "G5359"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Rimmon-parez",
+   "placeId": "rimmon-perez",
+   "proof": {
+    "kjvOccurrences": 2,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "H7428"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "mount Carmel",
+   "placeId": "carmel",
+   "proof": {
+    "kjvOccurrences": 4,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "H3760"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Appii forum",
+   "placeId": "forum-of-appius",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "G5410",
+     "G675"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Baal-zephon",
+   "placeId": "baal-zephon",
+   "proof": {
+    "kjvOccurrences": 3,
+    "bsbOccurrences": 3,
+    "strongs": [
+     "H1189"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Ezion-gaber",
+   "placeId": "ezion-geber",
+   "proof": {
+    "kjvOccurrences": 3,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "H6100"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Ezion-geber",
+   "placeId": "ezion-geber",
+   "proof": {
+    "kjvOccurrences": 4,
+    "bsbOccurrences": 7,
+    "strongs": [
+     "H6100"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Gath-hepher",
+   "placeId": "gath-hepher",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 2,
+    "strongs": [
+     "H1662"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Mesopotamia",
+   "placeId": "mesopotamia",
+   "proof": {
+    "kjvOccurrences": 7,
+    "bsbOccurrences": 2,
+    "strongs": [
+     "G3318",
+     "H763"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Pi-hahiroth",
+   "placeId": "pi-hahiroth",
+   "proof": {
+    "kjvOccurrences": 4,
+    "bsbOccurrences": 4,
+    "strongs": [
+     "H6367"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Samothracia",
+   "placeId": "samothrace",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "G4543"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Tehaphnehes",
+   "placeId": "tahpanhes",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "H8471"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "land of Nod",
+   "placeId": "nod",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 1,
+    "strongs": [
+     "H5113"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "mount Tabor",
+   "placeId": "tabor",
+   "proof": {
+    "kjvOccurrences": 3,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "H8396"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Amphipolis",
+   "placeId": "amphipolis",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 1,
+    "strongs": [
+     "G295"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Antipatris",
+   "placeId": "antipatris",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 1,
+    "strongs": [
+     "G494"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Beer-sheba",
+   "placeId": "beersheba",
+   "proof": {
+    "kjvOccurrences": 34,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "H884"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Beth-shean",
+   "placeId": "beth-shan",
+   "proof": {
+    "kjvOccurrences": 6,
+    "bsbOccurrences": 6,
+    "strongs": [
+     "H1052"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Cappadocia",
+   "placeId": "cappadocia",
+   "proof": {
+    "kjvOccurrences": 2,
+    "bsbOccurrences": 2,
+    "strongs": [
+     "G2587"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Carchemish",
+   "placeId": "carchemish",
+   "proof": {
+    "kjvOccurrences": 3,
+    "bsbOccurrences": 3,
+    "strongs": [
+     "H3751"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Gethsemane",
+   "placeId": "gethsemane",
+   "proof": {
+    "kjvOccurrences": 2,
+    "bsbOccurrences": 2,
+    "strongs": [
+     "G1068"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Hierapolis",
+   "placeId": "hierapolis",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 1,
+    "strongs": [
+     "G2404"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Ije-abarim",
+   "placeId": "iye-abarim",
+   "proof": {
+    "kjvOccurrences": 2,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "H5863"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Kehelathah",
+   "placeId": "kehelathah",
+   "proof": {
+    "kjvOccurrences": 2,
+    "bsbOccurrences": 2,
+    "strongs": [
+     "H6954"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Padan-aram",
+   "placeId": "paddan-aram",
+   "proof": {
+    "kjvOccurrences": 10,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "H6307"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Trogyllium",
+   "placeId": "trogyllium",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "G5175"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "mount Nebo",
+   "placeId": "nebo",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "H5015"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Apollonia",
+   "placeId": "apollonia",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 1,
+    "strongs": [
+     "G624"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Arimathea",
+   "placeId": "arimathea",
+   "proof": {
+    "kjvOccurrences": 4,
+    "bsbOccurrences": 4,
+    "strongs": [
+     "G707"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Beth-peor",
+   "placeId": "beth-peor",
+   "proof": {
+    "kjvOccurrences": 4,
+    "bsbOccurrences": 4,
+    "strongs": [
+     "H1047"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Beth-shan",
+   "placeId": "beth-shan",
+   "proof": {
+    "kjvOccurrences": 3,
+    "bsbOccurrences": 3,
+    "strongs": [
+     "H1052"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Bethabara",
+   "placeId": "jordan-beyond-bethany",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "G962"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Bethphage",
+   "placeId": "bethphage",
+   "proof": {
+    "kjvOccurrences": 3,
+    "bsbOccurrences": 3,
+    "strongs": [
+     "G967"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Capernaum",
+   "placeId": "capernaum",
+   "proof": {
+    "kjvOccurrences": 16,
+    "bsbOccurrences": 16,
+    "strongs": [
+     "G2584"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Decapolis",
+   "placeId": "decapolis",
+   "proof": {
+    "kjvOccurrences": 3,
+    "bsbOccurrences": 3,
+    "strongs": [
+     "G1179"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Dibon-gad",
+   "placeId": "dibon",
+   "proof": {
+    "kjvOccurrences": 2,
+    "bsbOccurrences": 2,
+    "strongs": [
+     "H1769"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Harosheth",
+   "placeId": "harosheth",
+   "proof": {
+    "kjvOccurrences": 3,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "H2800"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Hashmonah",
+   "placeId": "hashmonah",
+   "proof": {
+    "kjvOccurrences": 2,
+    "bsbOccurrences": 2,
+    "strongs": [
+     "H2832"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Illyricum",
+   "placeId": "illyricum",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 1,
+    "strongs": [
+     "G2437"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Jotbathah",
+   "placeId": "jotbathah",
+   "proof": {
+    "kjvOccurrences": 2,
+    "bsbOccurrences": 3,
+    "strongs": [
+     "H3193"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Lahai-roi",
+   "placeId": "beer-lahai-roi",
+   "proof": {
+    "kjvOccurrences": 2,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "H883"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Machpelah",
+   "placeId": "machpelah",
+   "proof": {
+    "kjvOccurrences": 6,
+    "bsbOccurrences": 6,
+    "strongs": [
+     "H4375"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Makheloth",
+   "placeId": "makheloth",
+   "proof": {
+    "kjvOccurrences": 2,
+    "bsbOccurrences": 2,
+    "strongs": [
+     "H4722"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Pamphylia",
+   "placeId": "pamphylia",
+   "proof": {
+    "kjvOccurrences": 5,
+    "bsbOccurrences": 5,
+    "strongs": [
+     "G3828"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Ptolemais",
+   "placeId": "ptolemais",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 1,
+    "strongs": [
+     "G4424"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Tahapanes",
+   "placeId": "tahpanhes",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "H8471"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Tahpanhes",
+   "placeId": "tahpanhes",
+   "proof": {
+    "kjvOccurrences": 5,
+    "bsbOccurrences": 7,
+    "strongs": [
+     "H8471"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Zarephath",
+   "placeId": "zarephath",
+   "proof": {
+    "kjvOccurrences": 3,
+    "bsbOccurrences": 4,
+    "strongs": [
+     "H6886"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "mount Hor",
+   "placeId": "mount-hor",
+   "proof": {
+    "kjvOccurrences": 12,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "H2023"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Achmetha",
+   "placeId": "ecbatana",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "H307"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Bethesda",
+   "placeId": "bethesda",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 1,
+    "strongs": [
+     "G964"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Bithynia",
+   "placeId": "bithynia",
+   "proof": {
+    "kjvOccurrences": 2,
+    "bsbOccurrences": 2,
+    "strongs": [
+     "G978"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Chorazin",
+   "placeId": "chorazin",
+   "proof": {
+    "kjvOccurrences": 2,
+    "bsbOccurrences": 2,
+    "strongs": [
+     "G5523"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Dalmatia",
+   "placeId": "dalmatia",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 1,
+    "strongs": [
+     "G1149"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Golgotha",
+   "placeId": "golgotha",
+   "proof": {
+    "kjvOccurrences": 3,
+    "bsbOccurrences": 3,
+    "strongs": [
+     "G1115"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Hazeroth",
+   "placeId": "hazeroth",
+   "proof": {
+    "kjvOccurrences": 6,
+    "bsbOccurrences": 5,
+    "strongs": [
+     "H2698"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Hiddekel",
+   "placeId": "tigris",
+   "proof": {
+    "kjvOccurrences": 2,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "H2313"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Megiddon",
+   "placeId": "megiddo",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "H4023"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Michmash",
+   "placeId": "michmash",
+   "proof": {
+    "kjvOccurrences": 9,
+    "bsbOccurrences": 11,
+    "strongs": [
+     "H4363"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Mitylene",
+   "placeId": "mitylene",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 1,
+    "strongs": [
+     "G3412"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Moseroth",
+   "placeId": "moseroth",
+   "proof": {
+    "kjvOccurrences": 2,
+    "bsbOccurrences": 2,
+    "strongs": [
+     "H4149"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Neapolis",
+   "placeId": "neapolis",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 1,
+    "strongs": [
+     "G3496"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Pergamos",
+   "placeId": "pergamum",
+   "proof": {
+    "kjvOccurrences": 2,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "G4010"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Rephidim",
+   "placeId": "rephidim",
+   "proof": {
+    "kjvOccurrences": 5,
+    "bsbOccurrences": 5,
+    "strongs": [
+     "H7508"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Seleucia",
+   "placeId": "seleucia",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 1,
+    "strongs": [
+     "G4581"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Syracuse",
+   "placeId": "syracuse",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 1,
+    "strongs": [
+     "G4946"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Tel-abib",
+   "placeId": "tel-abib",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 1,
+    "strongs": [
+     "H8512"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Thyatira",
+   "placeId": "thyatira",
+   "proof": {
+    "kjvOccurrences": 4,
+    "bsbOccurrences": 4,
+    "strongs": [
+     "G2363"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Zalmonah",
+   "placeId": "zalmonah",
+   "proof": {
+    "kjvOccurrences": 2,
+    "bsbOccurrences": 2,
+    "strongs": [
+     "H6758"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Adullam",
+   "placeId": "adullam",
+   "proof": {
+    "kjvOccurrences": 8,
+    "bsbOccurrences": 8,
+    "strongs": [
+     "H5725"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Askelon",
+   "placeId": "ashkelon",
+   "proof": {
+    "kjvOccurrences": 3,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "H831"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Beth-el",
+   "placeId": "bethel",
+   "proof": {
+    "kjvOccurrences": 66,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "H1008"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Charran",
+   "placeId": "haran",
+   "proof": {
+    "kjvOccurrences": 2,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "G5488"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Cilicia",
+   "placeId": "cilicia",
+   "proof": {
+    "kjvOccurrences": 8,
+    "bsbOccurrences": 8,
+    "strongs": [
+     "G2791"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Colosse",
+   "placeId": "colossae",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "G2857"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Dophkah",
+   "placeId": "dophkah",
+   "proof": {
+    "kjvOccurrences": 2,
+    "bsbOccurrences": 2,
+    "strongs": [
+     "H1850"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Ebronah",
+   "placeId": "ebronah",
+   "proof": {
+    "kjvOccurrences": 2,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "H5684"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "En-gedi",
+   "placeId": "engedi",
+   "proof": {
+    "kjvOccurrences": 6,
+    "bsbOccurrences": 6,
+    "strongs": [
+     "H5872"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Eshtaol",
+   "placeId": "eshtaol",
+   "proof": {
+    "kjvOccurrences": 7,
+    "bsbOccurrences": 7,
+    "strongs": [
+     "H847"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Haradah",
+   "placeId": "haradah",
+   "proof": {
+    "kjvOccurrences": 2,
+    "bsbOccurrences": 2,
+    "strongs": [
+     "H2732"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Heshbon",
+   "placeId": "heshbon",
+   "proof": {
+    "kjvOccurrences": 38,
+    "bsbOccurrences": 38,
+    "strongs": [
+     "H2809"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Iconium",
+   "placeId": "iconium",
+   "proof": {
+    "kjvOccurrences": 6,
+    "bsbOccurrences": 6,
+    "strongs": [
+     "G2430"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Jotbath",
+   "placeId": "jotbathah",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "H3193"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Lachish",
+   "placeId": "lachish",
+   "proof": {
+    "kjvOccurrences": 24,
+    "bsbOccurrences": 24,
+    "strongs": [
+     "H3923"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Lebanon",
+   "placeId": "lebanon",
+   "proof": {
+    "kjvOccurrences": 71,
+    "bsbOccurrences": 70,
+    "strongs": [
+     "H3844"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Magdala",
+   "placeId": "magdala",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "G3093"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Megiddo",
+   "placeId": "megiddo",
+   "proof": {
+    "kjvOccurrences": 11,
+    "bsbOccurrences": 12,
+    "strongs": [
+     "H4023"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Memphis",
+   "placeId": "memphis",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 8,
+    "strongs": [
+     "H4644"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Michmas",
+   "placeId": "michmash",
+   "proof": {
+    "kjvOccurrences": 2,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "H4363"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Miletum",
+   "placeId": "miletus",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "G3399"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Miletus",
+   "placeId": "miletus",
+   "proof": {
+    "kjvOccurrences": 2,
+    "bsbOccurrences": 3,
+    "strongs": [
+     "G3399"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Mithcah",
+   "placeId": "mithcah",
+   "proof": {
+    "kjvOccurrences": 2,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "H4989"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Pisidia",
+   "placeId": "pisidia",
+   "proof": {
+    "kjvOccurrences": 2,
+    "bsbOccurrences": 1,
+    "strongs": [
+     "G4099"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Puteoli",
+   "placeId": "puteoli",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 1,
+    "strongs": [
+     "G4223"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Raamses",
+   "placeId": "goshen",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "H7486"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Rameses",
+   "placeId": "goshen",
+   "proof": {
+    "kjvOccurrences": 4,
+    "bsbOccurrences": 5,
+    "strongs": [
+     "H7486"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Rhegium",
+   "placeId": "rhegium",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 1,
+    "strongs": [
+     "G4484"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Rithmah",
+   "placeId": "rithmah",
+   "proof": {
+    "kjvOccurrences": 2,
+    "bsbOccurrences": 2,
+    "strongs": [
+     "H7575"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Salamis",
+   "placeId": "salamis",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 1,
+    "strongs": [
+     "G4529"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Salmone",
+   "placeId": "salmone",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 1,
+    "strongs": [
+     "G4534"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Sarepta",
+   "placeId": "zarephath",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "G4558"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Shapher",
+   "placeId": "mount-shepher",
+   "proof": {
+    "kjvOccurrences": 2,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "H8234"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Shiloah",
+   "placeId": "siloam",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 1,
+    "strongs": [
+     "H7975"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Shushan",
+   "placeId": "susa",
+   "proof": {
+    "kjvOccurrences": 21,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "H7800"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Taberah",
+   "placeId": "taberah",
+   "proof": {
+    "kjvOccurrences": 2,
+    "bsbOccurrences": 2,
+    "strongs": [
+     "H8404"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Achaia",
+   "placeId": "achaia",
+   "proof": {
+    "kjvOccurrences": 11,
+    "bsbOccurrences": 10,
+    "strongs": [
+     "G882"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Azotus",
+   "placeId": "ashdod",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 1,
+    "strongs": [
+     "G108"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Cedron",
+   "placeId": "kidron",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "G2748"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Chebar",
+   "placeId": "chebar",
+   "proof": {
+    "kjvOccurrences": 8,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "H3529"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Clauda",
+   "placeId": "cauda",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "G2802"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Cnidus",
+   "placeId": "cnidus",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 1,
+    "strongs": [
+     "G2834"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Dothan",
+   "placeId": "dothan",
+   "proof": {
+    "kjvOccurrences": 3,
+    "bsbOccurrences": 3,
+    "strongs": [
+     "H1886"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Emmaus",
+   "placeId": "emmaus",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 1,
+    "strongs": [
+     "G1695"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "En-dor",
+   "placeId": "endor",
+   "proof": {
+    "kjvOccurrences": 2,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "H5874"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Gilboa",
+   "placeId": "gilboa",
+   "proof": {
+    "kjvOccurrences": 8,
+    "bsbOccurrences": 8,
+    "strongs": [
+     "H1533"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Jabbok",
+   "placeId": "jabbok",
+   "proof": {
+    "kjvOccurrences": 7,
+    "bsbOccurrences": 7,
+    "strongs": [
+     "H2999"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Kidron",
+   "placeId": "kidron",
+   "proof": {
+    "kjvOccurrences": 11,
+    "bsbOccurrences": 11,
+    "strongs": [
+     "H6939"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Leshem",
+   "placeId": "dan",
+   "proof": {
+    "kjvOccurrences": 2,
+    "bsbOccurrences": 2,
+    "strongs": [
+     "H3959"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Lystra",
+   "placeId": "lystra",
+   "proof": {
+    "kjvOccurrences": 6,
+    "bsbOccurrences": 6,
+    "strongs": [
+     "G3082"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Melita",
+   "placeId": "malta",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "G3194"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Mosera",
+   "placeId": "moseroth",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "H4149"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Nineve",
+   "placeId": "nineveh",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "G3535"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Paphos",
+   "placeId": "paphos",
+   "proof": {
+    "kjvOccurrences": 2,
+    "bsbOccurrences": 2,
+    "strongs": [
+     "G3974"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Patara",
+   "placeId": "patara",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 1,
+    "strongs": [
+     "G3959"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Patmos",
+   "placeId": "patmos",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 1,
+    "strongs": [
+     "G3963"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Peniel",
+   "placeId": "peniel",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 1,
+    "strongs": [
+     "H6439"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Rhodes",
+   "placeId": "rhodes",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 1,
+    "strongs": [
+     "G4499"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Rissah",
+   "placeId": "rissah",
+   "proof": {
+    "kjvOccurrences": 2,
+    "bsbOccurrences": 2,
+    "strongs": [
+     "H7446"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Sardis",
+   "placeId": "sardis",
+   "proof": {
+    "kjvOccurrences": 3,
+    "bsbOccurrences": 3,
+    "strongs": [
+     "G4554"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Shunem",
+   "placeId": "shunem",
+   "proof": {
+    "kjvOccurrences": 3,
+    "bsbOccurrences": 3,
+    "strongs": [
+     "H7766"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Siloah",
+   "placeId": "siloam",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "H7975"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Siloam",
+   "placeId": "siloam",
+   "proof": {
+    "kjvOccurrences": 3,
+    "bsbOccurrences": 3,
+    "strongs": [
+     "G4611"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Smyrna",
+   "placeId": "smyrna",
+   "proof": {
+    "kjvOccurrences": 2,
+    "bsbOccurrences": 2,
+    "strongs": [
+     "G4667",
+     "G4668"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Sychar",
+   "placeId": "sychar",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 1,
+    "strongs": [
+     "G4965"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Ziklag",
+   "placeId": "ziklag",
+   "proof": {
+    "kjvOccurrences": 15,
+    "bsbOccurrences": 13,
+    "strongs": [
+     "H6860"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Accho",
+   "placeId": "ptolemais",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "H5910"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Achor",
+   "placeId": "achor",
+   "proof": {
+    "kjvOccurrences": 5,
+    "bsbOccurrences": 5,
+    "strongs": [
+     "H5911"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Aenon",
+   "placeId": "aenon",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 1,
+    "strongs": [
+     "G137"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Alush",
+   "placeId": "alush",
+   "proof": {
+    "kjvOccurrences": 2,
+    "bsbOccurrences": 2,
+    "strongs": [
+     "H442"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Assos",
+   "placeId": "assos",
+   "proof": {
+    "kjvOccurrences": 2,
+    "bsbOccurrences": 2,
+    "strongs": [
+     "G789"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Azzah",
+   "placeId": "gaza",
+   "proof": {
+    "kjvOccurrences": 3,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "H5804"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Babel",
+   "placeId": "babylon",
+   "proof": {
+    "kjvOccurrences": 2,
+    "bsbOccurrences": 1,
+    "strongs": [
+     "H894"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Besor",
+   "placeId": "brook-besor",
+   "proof": {
+    "kjvOccurrences": 3,
+    "bsbOccurrences": 2,
+    "strongs": [
+     "H1308"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Camon",
+   "placeId": "camon",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "H7056"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Chios",
+   "placeId": "chios",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 1,
+    "strongs": [
+     "G5508"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Crete",
+   "placeId": "crete",
+   "proof": {
+    "kjvOccurrences": 5,
+    "bsbOccurrences": 5,
+    "strongs": [
+     "G2914"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Endor",
+   "placeId": "endor",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 3,
+    "strongs": [
+     "H5874"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Etham",
+   "placeId": "etham",
+   "proof": {
+    "kjvOccurrences": 4,
+    "bsbOccurrences": 4,
+    "strongs": [
+     "H864"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Gerar",
+   "placeId": "gerar",
+   "proof": {
+    "kjvOccurrences": 10,
+    "bsbOccurrences": 10,
+    "strongs": [
+     "H1642"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Giloh",
+   "placeId": "giloh",
+   "proof": {
+    "kjvOccurrences": 2,
+    "bsbOccurrences": 2,
+    "strongs": [
+     "H1542"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Harod",
+   "placeId": "well-of-harod",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 1,
+    "strongs": [
+     "H5878"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Hobah",
+   "placeId": "hobah",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 1,
+    "strongs": [
+     "H2327"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Japho",
+   "placeId": "joppa",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "H3305"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Jebus",
+   "placeId": "jerusalem",
+   "proof": {
+    "kjvOccurrences": 4,
+    "bsbOccurrences": 5,
+    "strongs": [
+     "H2982"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Joppa",
+   "placeId": "joppa",
+   "proof": {
+    "kjvOccurrences": 13,
+    "bsbOccurrences": 14,
+    "strongs": [
+     "G2445",
+     "H3305"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Kison",
+   "placeId": "kishon",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "H7028"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Lasea",
+   "placeId": "lasea",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 1,
+    "strongs": [
+     "G2996"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Lydda",
+   "placeId": "lydda",
+   "proof": {
+    "kjvOccurrences": 3,
+    "bsbOccurrences": 3,
+    "strongs": [
+     "G3069"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Marah",
+   "placeId": "marah",
+   "proof": {
+    "kjvOccurrences": 5,
+    "bsbOccurrences": 4,
+    "strongs": [
+     "H4785"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Mysia",
+   "placeId": "mysia",
+   "proof": {
+    "kjvOccurrences": 2,
+    "bsbOccurrences": 2,
+    "strongs": [
+     "G3465"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Oboth",
+   "placeId": "oboth",
+   "proof": {
+    "kjvOccurrences": 4,
+    "bsbOccurrences": 4,
+    "strongs": [
+     "H88"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Padan",
+   "placeId": "paddan-aram",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "H6307"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Paran",
+   "placeId": "wilderness-of-paran",
+   "proof": {
+    "kjvOccurrences": 11,
+    "bsbOccurrences": 11,
+    "strongs": [
+     "H6290"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Perga",
+   "placeId": "perga",
+   "proof": {
+    "kjvOccurrences": 3,
+    "bsbOccurrences": 3,
+    "strongs": [
+     "G4011"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Punon",
+   "placeId": "punon",
+   "proof": {
+    "kjvOccurrences": 2,
+    "bsbOccurrences": 2,
+    "strongs": [
+     "H6325"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Samos",
+   "placeId": "samos",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 1,
+    "strongs": [
+     "G4544"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Troas",
+   "placeId": "troas",
+   "proof": {
+    "kjvOccurrences": 6,
+    "bsbOccurrences": 6,
+    "strongs": [
+     "G5174"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Tyrus",
+   "placeId": "tyre",
+   "proof": {
+    "kjvOccurrences": 22,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "H6865"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Zelah",
+   "placeId": "zelah",
+   "proof": {
+    "kjvOccurrences": 2,
+    "bsbOccurrences": 1,
+    "strongs": [
+     "H6762"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Cana",
+   "placeId": "cana",
+   "proof": {
+    "kjvOccurrences": 4,
+    "bsbOccurrences": 4,
+    "strongs": [
+     "G2580"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Coos",
+   "placeId": "cos",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 0,
+    "strongs": [
+     "G2972"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Elim",
+   "placeId": "elim",
+   "proof": {
+    "kjvOccurrences": 6,
+    "bsbOccurrences": 5,
+    "strongs": [
+     "H362"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Myra",
+   "placeId": "myra",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 1,
+    "strongs": [
+     "G3460"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Nain",
+   "placeId": "nain",
+   "proof": {
+    "kjvOccurrences": 1,
+    "bsbOccurrences": 1,
+    "strongs": [
+     "G3484"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Shur",
+   "placeId": "wilderness-of-shur",
+   "proof": {
+    "kjvOccurrences": 6,
+    "bsbOccurrences": 6,
+    "strongs": [
+     "H7793"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Ulai",
+   "placeId": "ulai",
+   "proof": {
+    "kjvOccurrences": 2,
+    "bsbOccurrences": 2,
+    "strongs": [
+     "H195"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Zoar",
+   "placeId": "zoar",
+   "proof": {
+    "kjvOccurrences": 10,
+    "bsbOccurrences": 10,
+    "strongs": [
+     "H6820"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Nob",
+   "placeId": "nob",
+   "proof": {
+    "kjvOccurrences": 6,
+    "bsbOccurrences": 6,
+    "strongs": [
+     "H5011"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  },
+  {
+   "name": "Zin",
+   "placeId": "wilderness-of-zin",
+   "proof": {
+    "kjvOccurrences": 4,
+    "bsbOccurrences": 2,
+    "strongs": [
+     "H6790"
+    ],
+    "bsbAlignedByVerse": 0
+   }
+  }
+ ],
+ "verseAllowlist": []
+}

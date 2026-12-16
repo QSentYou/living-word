@@ -80,6 +80,22 @@
   "file": "data/scenes/gen-11-babel.json"
  },
  {
+  "id": "exod-3-burning-bush",
+  "title": "The Burning Bush",
+  "status": "ready",
+  "file": "data/scenes/exod-3-burning-bush.json",
+  "ranges": [
+   [
+    "Exod",
+    3,
+    1,
+    4,
+    17
+   ]
+  ],
+  "deepLink": "#/scene/exod-3-burning-bush"
+ },
+ {
   "id": "exod-14-red-sea",
   "title": "The Red Sea Crossing",
   "status": "ready",
@@ -98,7 +114,7 @@
  {
   "id": "gen-22-abraham-isaac",
   "title": "Abraham and Isaac",
-  "status": "coming",
+  "status": "ready",
   "ranges": [
    [
     "Gen",
@@ -108,12 +124,13 @@
     999
    ]
   ],
-  "deepLink": "#/scene/gen-22-abraham-isaac"
+  "deepLink": "#/scene/gen-22-abraham-isaac",
+  "file": "data/scenes/gen-22-abraham-isaac.json"
  },
  {
   "id": "1sam-17-david-goliath",
   "title": "David and Goliath",
-  "status": "coming",
+  "status": "ready",
   "ranges": [
    [
     "1Sam",
@@ -123,7 +140,8 @@
     999
    ]
   ],
-  "deepLink": "#/scene/1sam-17-david-goliath"
+  "deepLink": "#/scene/1sam-17-david-goliath",
+  "file": "data/scenes/1sam-17-david-goliath.json"
  },
  {
   "id": "dan-6-daniel",
@@ -199,5 +217,28 @@
    ]
   ],
   "deepLink": "#/scene/john-20-resurrection"
+ },
+ {
+  "id": "gen-37-45-joseph",
+  "title": "Joseph: Sold, then Revealed",
+  "status": "ready",
+  "file": "data/scenes/gen-37-45-joseph.json",
+  "ranges": [
+   [
+    "Gen",
+    37,
+    1,
+    37,
+    36
+   ],
+   [
+    "Gen",
+    45,
+    1,
+    45,
+    15
+   ]
+  ],
+  "deepLink": "#/scene/gen-37-45-joseph"
  }
 ]

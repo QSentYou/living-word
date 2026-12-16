@@ -1,0 +1,362 @@
+{
+ "_note": "Guide registry: one card per feature. 'routes' are the first part of the screen's link (#/<route>). tools/check_guide.py fails the build if a Home tile has no card.",
+ "cards": [
+  {
+   "id": "home",
+   "title": "Home",
+   "icon": "lw",
+   "routes": [
+    ""
+   ],
+   "line": "Your starting place, with every part of Living Word one tap away.",
+   "steps": [
+    "Tap Read the Bible to open any book.",
+    "Tap a picture card to watch a scene.",
+    "Use the tiles to open People, Scenes, Map and more."
+   ],
+   "try": "#/"
+  },
+  {
+   "id": "read",
+   "title": "Read the Bible",
+   "icon": "book",
+   "routes": [
+    "read",
+    "pick"
+   ],
+   "line": "The whole Bible in the King James Version and the Berean Standard Bible.",
+   "steps": [
+    "Tap Read the Bible on Home, then choose a book.",
+    "Tap a verse to highlight it, bookmark it or add a note.",
+    "Tap the small gold dot after a verse for prophecies, threads and more about it."
+   ],
+   "try": "#/read/John/3"
+  },
+  {
+   "id": "scenes",
+   "title": "Scenes",
+   "icon": "film",
+   "routes": [
+    "scenes",
+    "coverage",
+    "scene"
+   ],
+   "line": "Painted, moving scenes of Bible stories, with the verses on screen.",
+   "steps": [
+    "Open Scenes to see which stories are ready.",
+    "Tap a ready story, then tap Begin.",
+    "Tap the numbers at the bottom to jump to a part of the story."
+   ],
+   "try": "#/scenes"
+  },
+  {
+   "id": "map",
+   "title": "Map",
+   "icon": "pin",
+   "routes": [
+    "map",
+    "places"
+   ],
+   "line": "A map of the Bible lands, with what happened at each place.",
+   "steps": [
+    "Drag to move and use + and − to zoom.",
+    "Tap a pin to read what happened there.",
+    "Some places have a badge, like Proposed site, when where it was is not certain."
+   ],
+   "try": "#/map"
+  },
+  {
+   "id": "people",
+   "title": "People",
+   "icon": "people",
+   "routes": [
+    "people",
+    "person",
+    "characters"
+   ],
+   "line": "Profiles of the people of the Bible, with their life story and key verses.",
+   "steps": [
+    "Open People and search by name.",
+    "Tap a person to open their profile.",
+    "Tap a place chip to see it on the Map, or a verse to read it."
+   ],
+   "try": "#/people"
+  },
+  {
+   "id": "plans",
+   "title": "Plans",
+   "icon": "plan",
+   "routes": [
+    "plans",
+    "plan"
+   ],
+   "line": "Reading plans that take you through the Bible a little each day.",
+   "steps": [
+    "Open Plans and pick one.",
+    "Read today's passage.",
+    "Tick it off to keep your place."
+   ],
+   "try": "#/plans"
+  },
+  {
+   "id": "timeline",
+   "title": "Timeline",
+   "icon": "time",
+   "routes": [
+    "timeline"
+   ],
+   "line": "See when people lived and how their lives overlap.",
+   "steps": [
+    "Drag to move along the years.",
+    "Pinch or use + and − to zoom.",
+    "Tap a bar to open that person."
+   ],
+   "try": "#/timeline"
+  },
+  {
+   "id": "tree",
+   "title": "Family tree",
+   "icon": "tree",
+   "routes": [
+    "tree"
+   ],
+   "line": "The family line from Adam to Jesus.",
+   "steps": [
+    "Drag to move and pinch to zoom.",
+    "Tap Fit to see the whole tree.",
+    "Tap a name to open that person."
+   ],
+   "try": "#/tree"
+  },
+  {
+   "id": "search",
+   "title": "Search",
+   "icon": "search",
+   "routes": [
+    "search"
+   ],
+   "line": "Find any word, phrase or verse.",
+   "steps": [
+    "Type a word, like grace.",
+    "Or type a reference, like John 3:16.",
+    "Tap a result to open it."
+   ],
+   "try": "#/search"
+  },
+  {
+   "id": "library",
+   "title": "Library",
+   "icon": "library",
+   "routes": [
+    "library"
+   ],
+   "line": "Doctrines, creeds, a Bible dictionary and a commentary.",
+   "steps": [
+    "Open Library.",
+    "Choose a shelf.",
+    "Tap a topic to read it."
+   ],
+   "try": "#/library"
+  },
+  {
+   "id": "study",
+   "title": "My study",
+   "icon": "study",
+   "routes": [
+    "study"
+   ],
+   "line": "Your bookmarks, highlights and notes in one place.",
+   "steps": [
+    "In the Reader, tap a verse.",
+    "Bookmark, highlight or write a note.",
+    "Find them all here."
+   ],
+   "try": "#/study"
+  },
+  {
+   "id": "prophecy",
+   "title": "Prophecy Threads",
+   "icon": "proph",
+   "routes": [
+    "prophecy"
+   ],
+   "line": "Old Testament promises and where they were fulfilled.",
+   "steps": [
+    "Pick a category.",
+    "Tap a thread.",
+    "Read the promise and its fulfillment side by side."
+   ],
+   "try": "#/prophecy"
+  },
+  {
+   "id": "threads",
+   "title": "Follow the Thread",
+   "icon": "chain",
+   "routes": [
+    "follow-thread"
+   ],
+   "line": "Follow one theme, like the lamb or water, through the whole Bible.",
+   "steps": [
+    "Pick a theme.",
+    "Read the first stop.",
+    "Tap Next stop to keep going."
+   ],
+   "try": "#/follow-thread"
+  },
+  {
+   "id": "battles",
+   "title": "Battles",
+   "icon": "sword",
+   "routes": [
+    "battles"
+   ],
+   "line": "The battles of the Bible, step by step, as the text tells them.",
+   "steps": [
+    "Pick a battle.",
+    "Read the forces on each side.",
+    "Tap Next step to follow the battle."
+   ],
+   "try": "#/battles"
+  },
+  {
+   "id": "dugup",
+   "title": "Dug Up",
+   "icon": "find",
+   "routes": [
+    "dug-up"
+   ],
+   "line": "Things found in the ground that connect to the Bible.",
+   "steps": [
+    "Pick a find.",
+    "Read what it shows.",
+    "Tap a verse to read it in the Bible."
+   ],
+   "try": "#/dug-up"
+  },
+  {
+   "id": "angels",
+   "title": "Angels",
+   "icon": "angel",
+   "routes": [
+    "angels",
+    "angel"
+   ],
+   "line": "What the Bible says about angels, cherubim and seraphim.",
+   "steps": [
+    "Open Angels.",
+    "Tap a card.",
+    "Read the verses that describe them."
+   ],
+   "try": "#/angels"
+  },
+  {
+   "id": "settings",
+   "title": "Settings",
+   "icon": "study",
+   "routes": [
+    "settings",
+    "split",
+    "outlines",
+    "outline",
+    "present",
+    "follow"
+   ],
+   "line": "Teaching tools, and this Guide.",
+   "steps": [
+    "Open Settings.",
+    "Enter a teaching code if you have one.",
+    "Open the Guide or replay the tour."
+   ],
+   "try": "#/settings"
+  },
+  {
+   "id": "theology",
+   "title": "Learn to study",
+   "icon": "study",
+   "routes": [
+    "theology",
+    "glossary",
+    "walk",
+    "paths",
+    "about-book",
+    "words"
+   ],
+   "line": "A glossary, study paths, passage walkthroughs, word studies and book introductions.",
+   "steps": [
+    "Open Learn to study from Home.",
+    "Pick the glossary, a study path or a walkthrough.",
+    "Tap Go deeper or turn on Advanced for more detail."
+   ],
+   "try": "#/theology"
+  },
+  {
+   "id": "hubs",
+   "title": "Home hubs",
+   "icon": "grid",
+   "routes": [
+    "hub-read",
+    "explore",
+    "hub-study",
+    "teach"
+   ],
+   "line": "Read, Explore, Study and Teach each open a screen of their own.",
+   "steps": [
+    "Tap a hub on Home or in the bottom bar.",
+    "Pick a tool on the hub screen.",
+    "Back returns to the hub."
+   ],
+   "try": "#/hub-study"
+  },
+  {
+   "id": "guide",
+   "title": "Guide",
+   "icon": "lw",
+   "routes": [
+    "guide"
+   ],
+   "line": "Short help for every part of Living Word.",
+   "steps": [
+    "Search for what you need.",
+    "Read the steps.",
+    "Tap Try it to open that part of the app."
+   ],
+   "try": "#/guide"
+  }
+ ],
+ "tour": [
+  {
+   "title": "Read",
+   "text": "Tap Read the Bible to open any book. Tap a verse to highlight it or add a note.",
+   "go": "#/read/John/1"
+  },
+  {
+   "title": "Scenes",
+   "text": "Scenes are painted, moving Bible stories. Watch one from Home or Scenes.",
+   "go": "#/scenes"
+  },
+  {
+   "title": "Map",
+   "text": "The Map shows the places of the Bible. Place chips in People, Battles and Dug up open it.",
+   "go": "#/map"
+  },
+  {
+   "title": "People",
+   "text": "People has a profile for each person, with their story and verses.",
+   "go": "#/people"
+  },
+  {
+   "title": "Threads",
+   "text": "Prophecy Threads and Follow the Thread connect verses across the whole Bible.",
+   "go": "#/follow-thread"
+  },
+  {
+   "title": "My study",
+   "text": "Your bookmarks, highlights and notes are kept in My study, on this device only.",
+   "go": "#/study"
+  }
+ ],
+ "hints": {
+  "verse": "Tip: tap a verse to highlight, bookmark or add a note. Press and hold to select words.",
+  "place": "Tip: gold place names open on the Map. A small gold dot after a verse lists more."
+ }
+}

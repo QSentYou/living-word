@@ -1,0 +1,5 @@
+{
+  "_note": "0.1.43 app entitlements map (feature -> lowest tier). Mirrors the tier manifest owned in data-packs; no lock UI yet.",
+  "search.plain": "Free",
+  "search.strongs": "Base"
+}

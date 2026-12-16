@@ -1,5 +1,5 @@
 /* Battles and Dug up (0.1.38). All text is set with textContent. */
-import {addMarkerSource} from './threads.js?v=0.1.38-18846912';
+import {addMarkerSource} from './threads.js?v=0.1.48-dc28c0e1';
 let C=null,BT=null,DU=null,IMG={};
 export function initHistory(ctx){C=ctx}
 export async function loadHistory(){let f={};try{f=(await (await fetch('data/flags.json')).json()).on||{}}catch(e){}
@@ -26,8 +26,8 @@ const personName=id=>{const p=C.people().find(x=>x.id===id);return p?p.name:id};
 const placeName=id=>{const p=C.place(id);return p?p.name:id};
 function linksRow(people,places,unmatched){const d=el('div','hlinks');
  (people||[]).forEach(id=>{const a=el('a','hchip',personName(id));a.href='#/person/'+id;d.appendChild(a)});
- (places||[]).forEach(id=>{const a=el('a','hchip place',placeName(id));a.href='#/places/'+id;d.appendChild(a)});
- if(unmatched){[...(unmatched.people||[]),...(unmatched.places||[])].forEach(n=>d.appendChild(el('span','hchip plain',n)))}
+ (places||[]).forEach(id=>{const a=el('a','hchip place',placeName(id));a.href='#/map/'+id;d.appendChild(a)});
+ if(unmatched){(unmatched.people||[]).forEach(n=>d.appendChild(el('span','hchip plain',n)));(unmatched.places||[]).forEach(n=>{const id=C.unmatchedPlace&&C.unmatchedPlace(n);if(id&&!(places||[]).includes(id)){const a=el('a','hchip place',placeName(id));a.href='#/map/'+id;d.appendChild(a)}else if(!id)d.appendChild(el('span','hchip plain',n))})}
  return d.children.length?d:null}
 const sceneOf=id=>C.scenes().find(s=>s.id===id);
 

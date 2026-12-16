@@ -1,0 +1,601 @@
+{
+  "id": "exod-3-burning-bush",
+  "version": 1,
+  "title": "The Burning Bush",
+  "ref": "Exodus 3:1 – 4:17",
+  "deepLink": "#/scene/exod-3-burning-bush",
+  "picker": "beats",
+  "end": {
+    "eyebrow": "Exodus 3:1 – 4:17",
+    "title": "I AM THAT I AM",
+    "read": "Read Exodus 3"
+  },
+  "book": "Exod",
+  "bookName": "Exodus",
+  "shots": [
+    {
+      "id": "b1",
+      "label": "To the Backside of the Desert",
+      "sub": "Exodus 3:1",
+      "art": "art/bush/bb1-desert.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Exod.3.1"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/bb-b1.mp3",
+          "vol": 0.42
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        },
+        {
+          "kit": "bloom",
+          "x": 0.7,
+          "y": 0.1,
+          "r": 0.25,
+          "color": "#ffe0a8",
+          "intensity": 0.25,
+          "pulse": 0.08
+        },
+        {
+          "kit": "dust",
+          "count": 4,
+          "color": "#f0d8b0"
+        }
+      ],
+      "subject": [
+        4,
+        12,
+        84,
+        86
+      ],
+      "fitWidth": true
+    },
+    {
+      "id": "b2",
+      "label": "The Bush Burned with Fire",
+      "sub": "Exodus 3:2",
+      "art": "art/bush/bb2-burning.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Exod.3.2"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/bb-b2.mp3",
+          "vol": 0.42
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        },
+        {
+          "kit": "bloom",
+          "x": 0.73,
+          "y": 0.5,
+          "r": 0.2,
+          "color": "#ffb050",
+          "intensity": 0.35,
+          "pulse": 0.2
+        }
+      ],
+      "subject": [
+        12,
+        8,
+        86,
+        90
+      ],
+      "fitWidth": true
+    },
+    {
+      "id": "b3",
+      "label": "I Will Now Turn Aside",
+      "sub": "Exodus 3:3",
+      "art": "art/bush/bb3-turn.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Exod.3.3"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/bb-b3.mp3",
+          "vol": 0.42
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        },
+        {
+          "kit": "bloom",
+          "x": 0.76,
+          "y": 0.4,
+          "r": 0.18,
+          "color": "#ffb050",
+          "intensity": 0.35,
+          "pulse": 0.2
+        },
+        {
+          "kit": "dust",
+          "count": 3,
+          "color": "#f0d8b0"
+        }
+      ],
+      "subject": [
+        2,
+        8,
+        94,
+        90
+      ],
+      "fitWidth": true
+    },
+    {
+      "id": "b4",
+      "label": "Moses, Moses",
+      "sub": "Exodus 3:4",
+      "art": "art/bush/bb4-moses.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Exod.3.4"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/bb-b4.mp3",
+          "vol": 0.42
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        },
+        {
+          "kit": "bloom",
+          "x": 0.73,
+          "y": 0.5,
+          "r": 0.2,
+          "color": "#ffb050",
+          "intensity": 0.35,
+          "pulse": 0.2
+        },
+        {
+          "kit": "rays",
+          "x": 0.73,
+          "y": 0.45,
+          "color": "#ffe2a8",
+          "intensity": 0.1,
+          "count": 8,
+          "grow": 3
+        }
+      ],
+      "subject": [
+        16,
+        8,
+        82,
+        90
+      ],
+      "fitWidth": true
+    },
+    {
+      "id": "b5",
+      "label": "Put Off Thy Shoes from Off Thy Feet",
+      "sub": "Exodus 3:5–6",
+      "art": "art/bush/bb5-shoes.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Exod.3.5",
+        "Exod.3.6"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/bb-b5.mp3",
+          "vol": 0.42
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        },
+        {
+          "kit": "bloom",
+          "x": 0.72,
+          "y": 0.55,
+          "r": 0.22,
+          "color": "#ffb050",
+          "intensity": 0.4,
+          "pulse": 0.2
+        },
+        {
+          "kit": "rays",
+          "x": 0.72,
+          "y": 0.5,
+          "color": "#ffe2a8",
+          "intensity": 0.12,
+          "count": 8,
+          "grow": 3
+        }
+      ],
+      "subject": [
+        6,
+        8,
+        88,
+        90
+      ],
+      "fitWidth": true
+    },
+    {
+      "id": "b6",
+      "label": "I Have Surely Seen the Affliction of My People",
+      "sub": "Exodus 3:7–10",
+      "art": "art/bush/bb6-affliction.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Exod.3.7",
+        "Exod.3.8",
+        "Exod.3.9",
+        "Exod.3.10"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/bb-b6.mp3",
+          "vol": 0.42
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        },
+        {
+          "kit": "bloom",
+          "x": 0.5,
+          "y": 0.02,
+          "r": 0.3,
+          "color": "#fff4d8",
+          "intensity": 0.3,
+          "pulse": 0.06
+        },
+        {
+          "kit": "dust",
+          "count": 6,
+          "color": "#e0c8a0"
+        }
+      ],
+      "subject": [
+        2,
+        10,
+        96,
+        88
+      ],
+      "fitWidth": true
+    },
+    {
+      "id": "b7",
+      "label": "I AM THAT I AM",
+      "sub": "Exodus 3:13–15",
+      "art": "art/bush/bb7-iam.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Exod.3.13",
+        "Exod.3.14",
+        "Exod.3.15"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/bb-b7.mp3",
+          "vol": 0.42
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        },
+        {
+          "kit": "bloom",
+          "x": 0.68,
+          "y": 0.45,
+          "r": 0.25,
+          "color": "#ffb050",
+          "intensity": 0.45,
+          "pulse": 0.2
+        },
+        {
+          "kit": "rays",
+          "x": 0.68,
+          "y": 0.4,
+          "color": "#ffe2a8",
+          "intensity": 0.16,
+          "count": 12,
+          "grow": 3
+        }
+      ],
+      "subject": [
+        6,
+        4,
+        90,
+        92
+      ],
+      "fitWidth": true
+    },
+    {
+      "id": "b8",
+      "label": "Cast It on the Ground",
+      "sub": "Exodus 4:1–5",
+      "art": "art/bush/bb8-serpent.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Exod.4.1",
+        "Exod.4.2",
+        "Exod.4.3",
+        "Exod.4.4"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/bb-b8.mp3",
+          "vol": 0.42
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        },
+        {
+          "kit": "bloom",
+          "x": 0.78,
+          "y": 0.35,
+          "r": 0.2,
+          "color": "#ffb050",
+          "intensity": 0.35,
+          "pulse": 0.2
+        },
+        {
+          "kit": "dust",
+          "count": 3,
+          "color": "#f0d8b0"
+        }
+      ],
+      "subject": [
+        4,
+        6,
+        92,
+        90
+      ],
+      "fitWidth": true
+    },
+    {
+      "id": "b9",
+      "label": "Leprous as Snow",
+      "sub": "Exodus 4:6–7",
+      "art": "art/bush/bb9-hand.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Exod.4.6",
+        "Exod.4.7"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/bb-b9.mp3",
+          "vol": 0.42
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        },
+        {
+          "kit": "bloom",
+          "x": 0.68,
+          "y": 0.35,
+          "r": 0.22,
+          "color": "#ffb050",
+          "intensity": 0.35,
+          "pulse": 0.2
+        }
+      ],
+      "subject": [
+        16,
+        8,
+        82,
+        90
+      ],
+      "fitWidth": true
+    },
+    {
+      "id": "b10",
+      "label": "Thou Shalt Take This Rod in Thine Hand",
+      "sub": "Exodus 4:10–17",
+      "art": "art/bush/bb10-rod.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Exod.4.10",
+        "Exod.4.13",
+        "Exod.4.14",
+        "Exod.4.17"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/bb-b10.mp3",
+          "vol": 0.42
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        },
+        {
+          "kit": "bloom",
+          "x": 0.84,
+          "y": 0.78,
+          "r": 0.18,
+          "color": "#ffb050",
+          "intensity": 0.35,
+          "pulse": 0.2
+        },
+        {
+          "kit": "rays",
+          "x": 0.5,
+          "y": 0.0,
+          "color": "#ffe2a8",
+          "intensity": 0.12,
+          "count": 10,
+          "grow": 3
+        },
+        {
+          "kit": "dust",
+          "count": 2,
+          "color": "#f0d8b0"
+        }
+      ],
+      "subject": [
+        10,
+        8,
+        86,
+        90
+      ],
+      "fitWidth": true
+    }
+  ]
+}

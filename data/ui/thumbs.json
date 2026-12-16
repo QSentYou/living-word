@@ -1,0 +1,74 @@
+[
+ {
+  "id": "creation",
+  "timelineEvent": "Creation",
+  "source": "living-word/site/art/d1-light.jpg",
+  "card": "thumbs/creation-640x360.jpg",
+  "card2x": "thumbs/creation-640x360@2x.jpg",
+  "square": "thumbs/creation-400.jpg",
+  "squareSource": "living-word/site/art/d1-light.jpg"
+ },
+ {
+  "id": "flood",
+  "timelineEvent": "The Flood",
+  "source": "living-word/site/art/noah/n3-enter.jpg",
+  "card": "thumbs/flood-640x360.jpg",
+  "card2x": "thumbs/flood-640x360@2x.jpg",
+  "square": "thumbs/flood-400.jpg",
+  "squareSource": "living-word/site/art/noah/n3-enter.jpg"
+ },
+ {
+  "id": "babel",
+  "timelineEvent": "Babel",
+  "source": "living-word/site/art/babel/k3-tower.jpg",
+  "card": "thumbs/babel-640x360.jpg",
+  "card2x": "thumbs/babel-640x360@2x.jpg",
+  "square": "thumbs/babel-400.jpg",
+  "squareSource": "living-word/site/art/babel/k3-tower.jpg"
+ },
+ {
+  "id": "red-sea",
+  "timelineEvent": "The Exodus and Red Sea",
+  "source": "living-word/site/art/redsea/r6-walls.jpg",
+  "card": "thumbs/red-sea-640x360.jpg",
+  "card2x": "thumbs/red-sea-640x360@2x.jpg",
+  "square": "thumbs/red-sea-400.jpg",
+  "squareSource": "living-word/site/art/redsea/r5-wind.jpg"
+ },
+ {
+  "id": "eden",
+  "timelineEvent": null,
+  "source": "living-word/site/art/eden/e2-garden.jpg",
+  "card": "thumbs/eden-640x360.jpg",
+  "card2x": "thumbs/eden-640x360@2x.jpg",
+  "square": "thumbs/eden-400.jpg",
+  "squareSource": "living-word/site/art/eden/e2-garden.jpg"
+ },
+ {
+  "id": "cain-abel",
+  "timelineEvent": null,
+  "source": "living-word/site/art/cain/c2-altars.jpg",
+  "card": "thumbs/cain-abel-640x360.jpg",
+  "card2x": "thumbs/cain-abel-640x360@2x.jpg",
+  "square": "thumbs/cain-abel-400.jpg",
+  "squareSource": "living-word/site/art/cain/c2-altars.jpg"
+ },
+ {
+  "id": "abraham-isaac",
+  "timelineEvent": null,
+  "source": "scene-packs/gen-22-abraham-isaac/site/art/isaac/ai1-call.jpg",
+  "card": "thumbs/abraham-isaac-640x360.jpg",
+  "card2x": "thumbs/abraham-isaac-640x360@2x.jpg",
+  "square": "thumbs/abraham-isaac-400.jpg",
+  "squareSource": "scene-packs/gen-22-abraham-isaac/site/art/isaac/ai1-call.jpg"
+ },
+ {
+  "id": "david-goliath",
+  "timelineEvent": null,
+  "source": "scene-packs/1sam-17-david-goliath/site/art/goliath/dg6-name.jpg",
+  "card": "thumbs/david-goliath-640x360.jpg",
+  "card2x": "thumbs/david-goliath-640x360@2x.jpg",
+  "square": "thumbs/david-goliath-400.jpg",
+  "squareSource": "scene-packs/1sam-17-david-goliath/site/art/goliath/dg5-stones.jpg"
+ }
+]

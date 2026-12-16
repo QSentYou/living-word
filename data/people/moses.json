@@ -1,7 +1,8 @@
 {
  "stub": true,
  "scenes": [
-  "exod-14-red-sea"
+  "exod-14-red-sea",
+  "exod-3-burning-bush"
  ],
  "notes": "Stub record. Appearance details will be expanded with each new scene. Grounded in Late Bronze Age Egyptian and Semitic dress.",
  "id": "moses",
@@ -94,7 +95,8 @@
     "hairColor": "#3a3028",
     "garmentColor": "#9b8463"
    },
-   "portrait": "art/stages/moses-shepherd.webp"
+   "portrait": "art/stages/moses-shepherd.webp",
+   "marks": "At the burning bush (age 80, Exod 7:7) scenes show him with long white hair and a long white beard, as in his portrait and the Red Sea scene; striped dark-brown and tan mantle, cream head covering."
   },
   {
    "id": "leader",
@@ -141,7 +143,8 @@
   {
    "label": "The burning bush",
    "ref": "Exod.3.2",
-   "stage": "shepherd"
+   "stage": "shepherd",
+   "scene": "exod-3-burning-bush"
   },
   {
    "label": "The plagues on Egypt",

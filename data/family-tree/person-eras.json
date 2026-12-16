@@ -1,0 +1,6913 @@
+{
+ "id": "family-tree-person-eras",
+ "title": "Family Tree: era for each person",
+ "version": "1.0",
+ "refFormat": "dotted (e.g. Gen.12.1-4)",
+ "eraIds": [
+  {
+   "id": "primeval",
+   "order": 1,
+   "name": "Creation to the Flood"
+  },
+  {
+   "id": "patriarchs",
+   "order": 2,
+   "name": "Patriarchs"
+  },
+  {
+   "id": "egypt-exodus",
+   "order": 3,
+   "name": "Egypt and Exodus"
+  },
+  {
+   "id": "judges",
+   "order": 4,
+   "name": "Judges"
+  },
+  {
+   "id": "united-kingdom",
+   "order": 5,
+   "name": "United Kingdom"
+  },
+  {
+   "id": "divided-kingdom",
+   "order": 6,
+   "name": "Divided Kingdom"
+  },
+  {
+   "id": "exile",
+   "order": 7,
+   "name": "Exile"
+  },
+  {
+   "id": "return",
+   "order": 8,
+   "name": "Return"
+  },
+  {
+   "id": "intertestamental",
+   "order": 9,
+   "name": "Intertestamental"
+  },
+  {
+   "id": "life-of-christ",
+   "order": 10,
+   "name": "Life of Christ"
+  },
+  {
+   "id": "early-church",
+   "order": 11,
+   "name": "Early Church"
+  }
+ ],
+ "eraSource": "/workspace/data-packs/timeline/eras.json",
+ "basisLegend": {
+  "narrative": "The cited verse places the person in a narrative whose era is set by the timeline bands.",
+  "genealogy": "The person is named in a genealogy whose place in the sequence sets the era."
+ },
+ "note": "era is the band in which the person's cited narrative falls. alsoEras lists other bands the person's story reaches. era null means Scripture does not establish an era; see flag and note.",
+ "people": [
+  {
+   "personId": "aaron",
+   "name": "Aaron",
+   "era": "egypt-exodus",
+   "eraRefs": [
+    "Exod.4.27"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "abel",
+   "name": "Abel",
+   "era": "primeval",
+   "eraRefs": [
+    "Gen.4.2",
+    "Gen.4.8"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "abraham",
+   "name": "Abraham",
+   "era": "patriarchs",
+   "eraRefs": [
+    "Gen.12.1-4"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "adam",
+   "name": "Adam",
+   "era": "primeval",
+   "eraRefs": [
+    "Gen.2.7",
+    "Gen.5.5"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "cain",
+   "name": "Cain",
+   "era": "primeval",
+   "eraRefs": [
+    "Gen.4.1",
+    "Gen.4.8"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "david",
+   "name": "David",
+   "era": "united-kingdom",
+   "eraRefs": [
+    "1Sam.16.13",
+    "2Sam.5.3"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "elijah",
+   "name": "Elijah",
+   "era": "divided-kingdom",
+   "eraRefs": [
+    "1Kgs.17.1",
+    "2Kgs.2.11"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "enos",
+   "name": "Enos",
+   "era": "primeval",
+   "eraRefs": [
+    "Gen.4.26"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "eve",
+   "name": "Eve",
+   "era": "primeval",
+   "eraRefs": [
+    "Gen.2.22",
+    "Gen.3.20"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "ham",
+   "name": "Ham",
+   "era": "primeval",
+   "eraRefs": [
+    "Gen.5.32",
+    "Gen.7.13"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "hams-wife",
+   "name": "Ham’s wife",
+   "era": "primeval",
+   "eraRefs": [
+    "Gen.7.13"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": "Unnamed; entered the ark."
+  },
+  {
+   "personId": "isaac",
+   "name": "Isaac",
+   "era": "patriarchs",
+   "eraRefs": [
+    "Gen.21.2-3"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "isaiah",
+   "name": "Isaiah",
+   "era": "divided-kingdom",
+   "eraRefs": [
+    "Isa.1.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "jacob",
+   "name": "Jacob",
+   "era": "patriarchs",
+   "eraRefs": [
+    "Gen.25.26"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "japheth",
+   "name": "Japheth",
+   "era": "primeval",
+   "eraRefs": [
+    "Gen.5.32",
+    "Gen.7.13"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "japheths-wife",
+   "name": "Japheth’s wife",
+   "era": "primeval",
+   "eraRefs": [
+    "Gen.7.13"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": "Unnamed; entered the ark."
+  },
+  {
+   "personId": "jesus",
+   "name": "Jesus",
+   "era": "life-of-christ",
+   "eraRefs": [
+    "Luke.2.6-7",
+    "Acts.1.9"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "john",
+   "name": "John",
+   "era": "life-of-christ",
+   "eraRefs": [
+    "Matt.4.21",
+    "Matt.17.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [
+    "early-church"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "joseph",
+   "name": "Joseph",
+   "era": "patriarchs",
+   "eraRefs": [
+    "Gen.37.2",
+    "Gen.37.28"
+   ],
+   "basis": "narrative",
+   "alsoEras": [
+    "egypt-exodus"
+   ],
+   "flag": null,
+   "note": "Timeline eras.json starts Egypt and Exodus at \"Joseph sold\" (Gen 37:28); Joseph's story begins in Canaan (Gen 37:2)."
+  },
+  {
+   "personId": "mary",
+   "name": "Mary",
+   "era": "life-of-christ",
+   "eraRefs": [
+    "Luke.1.27",
+    "Luke.2.7"
+   ],
+   "basis": "narrative",
+   "alsoEras": [
+    "early-church"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "miriam",
+   "name": "Miriam",
+   "era": "egypt-exodus",
+   "eraRefs": [
+    "Exod.15.20"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "moses",
+   "name": "Moses",
+   "era": "egypt-exodus",
+   "eraRefs": [
+    "Exod.2.10",
+    "Deut.34.5"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "noah",
+   "name": "Noah",
+   "era": "primeval",
+   "eraRefs": [
+    "Gen.6.8",
+    "Gen.7.11-13"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": "Lived on after the Flood (Gen 9:28), but his story centres on the Flood."
+  },
+  {
+   "personId": "noahs-wife",
+   "name": "Noah’s wife",
+   "era": "primeval",
+   "eraRefs": [
+    "Gen.7.13"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": "Unnamed; entered the ark."
+  },
+  {
+   "personId": "paul",
+   "name": "Paul",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.9.4"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "peter",
+   "name": "Peter",
+   "era": "life-of-christ",
+   "eraRefs": [
+    "Matt.14.29",
+    "Matt.16.16"
+   ],
+   "basis": "narrative",
+   "alsoEras": [
+    "early-church"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "pharaoh",
+   "name": "Pharaoh of the Exodus",
+   "era": "egypt-exodus",
+   "eraRefs": [
+    "Exod.5.2"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": "The Pharaoh of the Exodus."
+  },
+  {
+   "personId": "seth",
+   "name": "Seth",
+   "era": "primeval",
+   "eraRefs": [
+    "Gen.4.25"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "shem",
+   "name": "Shem",
+   "era": "primeval",
+   "eraRefs": [
+    "Gen.5.32",
+    "Gen.7.13"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": "Lived 500 years after the Flood (Gen 11:11)."
+  },
+  {
+   "personId": "shems-wife",
+   "name": "Shem’s wife",
+   "era": "primeval",
+   "eraRefs": [
+    "Gen.7.13"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": "Unnamed; entered the ark."
+  },
+  {
+   "personId": "barnabas",
+   "name": "Barnabas",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.4.36",
+    "Acts.11.25"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "daniel",
+   "name": "Daniel",
+   "era": "exile",
+   "eraRefs": [
+    "Dan.1.1-6"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "deborah",
+   "name": "Deborah",
+   "era": "judges",
+   "eraRefs": [
+    "Judg.4.4"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "elisha",
+   "name": "Elisha",
+   "era": "divided-kingdom",
+   "eraRefs": [
+    "1Kgs.19.16",
+    "2Kgs.13.14"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "esther",
+   "name": "Esther",
+   "era": "return",
+   "eraRefs": [
+    "Esth.2.5-7"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": "Placed in the Return band, as in the timeline pack (event esther-and-haman)."
+  },
+  {
+   "personId": "ezekiel",
+   "name": "Ezekiel",
+   "era": "exile",
+   "eraRefs": [
+    "Ezek.1.1-3"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "ezra",
+   "name": "Ezra",
+   "era": "return",
+   "eraRefs": [
+    "Ezra.7.1",
+    "Ezra.7.6"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "gideon",
+   "name": "Gideon",
+   "era": "judges",
+   "eraRefs": [
+    "Judg.6.11"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "jeremiah",
+   "name": "Jeremiah",
+   "era": "divided-kingdom",
+   "eraRefs": [
+    "Jer.1.2",
+    "Jer.1.3"
+   ],
+   "basis": "narrative",
+   "alsoEras": [
+    "exile"
+   ],
+   "flag": null,
+   "note": "Called in Josiah's reign; prophesied until Jerusalem went into captivity (Jer 1:2-3)."
+  },
+  {
+   "personId": "job",
+   "name": "Job",
+   "era": null,
+   "eraRefs": [
+    "Job.1.1"
+   ],
+   "basis": null,
+   "alsoEras": [],
+   "flag": "era-not-established-from-scripture",
+   "note": "The book of Job gives no date or synchronism. The app catalog labels Job \"Patriarchs\", but Scripture does not state it."
+  },
+  {
+   "personId": "john-baptist",
+   "name": "John the Baptist",
+   "era": "life-of-christ",
+   "eraRefs": [
+    "Matt.3.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "jonah",
+   "name": "Jonah",
+   "era": "divided-kingdom",
+   "eraRefs": [
+    "2Kgs.14.25"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": "Spoke in the days of Jeroboam son of Joash."
+  },
+  {
+   "personId": "jonathan",
+   "name": "Jonathan",
+   "era": "united-kingdom",
+   "eraRefs": [
+    "1Sam.13.2",
+    "1Sam.31.2"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "joshua",
+   "name": "Joshua",
+   "era": "judges",
+   "eraRefs": [
+    "Josh.1.1-2"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "mary-magdalene",
+   "name": "Mary Magdalene",
+   "era": "life-of-christ",
+   "eraRefs": [
+    "Matt.28.1",
+    "Mark.15.40"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "nehemiah",
+   "name": "Nehemiah",
+   "era": "return",
+   "eraRefs": [
+    "Neh.1.1",
+    "Neh.2.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "ruth",
+   "name": "Ruth",
+   "era": "judges",
+   "eraRefs": [
+    "Ruth.1.1",
+    "Ruth.4.13"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "samson",
+   "name": "Samson",
+   "era": "judges",
+   "eraRefs": [
+    "Judg.13.24"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "samuel",
+   "name": "Samuel",
+   "era": "judges",
+   "eraRefs": [
+    "1Sam.7.15",
+    "1Sam.10.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [
+    "united-kingdom"
+   ],
+   "flag": null,
+   "note": "Judged Israel (1 Sam 7:15) and anointed Saul and David (1 Sam 10:1, 16:13)."
+  },
+  {
+   "personId": "saul-king",
+   "name": "Saul",
+   "era": "united-kingdom",
+   "eraRefs": [
+    "1Sam.10.1",
+    "1Sam.10.24"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "solomon",
+   "name": "Solomon",
+   "era": "united-kingdom",
+   "eraRefs": [
+    "1Kgs.1.39",
+    "1Kgs.11.42"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "stephen",
+   "name": "Stephen",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.6.5",
+    "Acts.7.59"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "thomas",
+   "name": "Thomas",
+   "era": "life-of-christ",
+   "eraRefs": [
+    "John.11.16",
+    "John.20.24"
+   ],
+   "basis": "narrative",
+   "alsoEras": [
+    "early-church"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "timothy",
+   "name": "Timothy",
+   "era": "early-church",
+   "eraRefs": [
+    "1Tim.1.2",
+    "Acts.16.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "abigail",
+   "name": "Abigail",
+   "era": "united-kingdom",
+   "eraRefs": [
+    "1Sam.25.3",
+    "1Sam.25.42"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "absalom",
+   "name": "Absalom",
+   "era": "united-kingdom",
+   "eraRefs": [
+    "2Sam.3.3",
+    "2Sam.15.10"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "ahab",
+   "name": "Ahab",
+   "era": "divided-kingdom",
+   "eraRefs": [
+    "1Kgs.16.29"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "ananias-damascus",
+   "name": "Ananias",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.9.10",
+    "Acts.9.17"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "andrew",
+   "name": "Andrew",
+   "era": "life-of-christ",
+   "eraRefs": [
+    "Mark.1.16",
+    "John.1.40"
+   ],
+   "basis": "narrative",
+   "alsoEras": [
+    "early-church"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "apollos",
+   "name": "Apollos",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.18.24"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "aquila",
+   "name": "Aquila",
+   "era": "early-church",
+   "eraRefs": [
+    "2Tim.4.19",
+    "Rom.16.3"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "balaam",
+   "name": "Balaam",
+   "era": "egypt-exodus",
+   "eraRefs": [
+    "Num.22.5"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "bartimaeus",
+   "name": "Bartimaeus",
+   "era": "life-of-christ",
+   "eraRefs": [
+    "Mark.10.46"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "bathsheba",
+   "name": "Bathsheba",
+   "era": "united-kingdom",
+   "eraRefs": [
+    "2Sam.11.3",
+    "2Sam.12.24"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "benjamin",
+   "name": "Benjamin",
+   "era": "patriarchs",
+   "eraRefs": [
+    "Gen.35.18"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "boaz",
+   "name": "Boaz",
+   "era": "judges",
+   "eraRefs": [
+    "Ruth.2.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "caiaphas",
+   "name": "Caiaphas",
+   "era": "life-of-christ",
+   "eraRefs": [
+    "John.11.49",
+    "John.18.13"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "caleb",
+   "name": "Caleb",
+   "era": "judges",
+   "eraRefs": [
+    "Num.13.6",
+    "Josh.14.6"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "cornelius",
+   "name": "Cornelius",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.10.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "cyrus",
+   "name": "Cyrus",
+   "era": "return",
+   "eraRefs": [
+    "Ezra.1.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "eli",
+   "name": "Eli",
+   "era": "judges",
+   "eraRefs": [
+    "1Sam.1.9",
+    "1Sam.4.18"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "elizabeth",
+   "name": "Elizabeth",
+   "era": "life-of-christ",
+   "eraRefs": [
+    "Luke.1.41"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "enoch",
+   "name": "Enoch",
+   "era": "primeval",
+   "eraRefs": [
+    "Gen.5.21"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "esau",
+   "name": "Esau",
+   "era": "patriarchs",
+   "eraRefs": [
+    "Gen.25.25"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "goliath",
+   "name": "Goliath",
+   "era": "united-kingdom",
+   "eraRefs": [
+    "1Sam.17.4"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "hagar",
+   "name": "Hagar",
+   "era": "patriarchs",
+   "eraRefs": [
+    "Gen.16.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "hannah",
+   "name": "Hannah",
+   "era": "judges",
+   "eraRefs": [
+    "1Sam.1.2",
+    "1Sam.1.20"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "herod-antipas",
+   "name": "Herod Antipas",
+   "era": "life-of-christ",
+   "eraRefs": [
+    "Luke.3.1",
+    "Luke.3.19"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "herod-great",
+   "name": "Herod the Great",
+   "era": "life-of-christ",
+   "eraRefs": [
+    "Luke.1.5",
+    "Matt.2.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "hezekiah",
+   "name": "Hezekiah",
+   "era": "divided-kingdom",
+   "eraRefs": [
+    "2Kgs.18.1",
+    "2Kgs.18.13"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "ishmael",
+   "name": "Ishmael",
+   "era": "patriarchs",
+   "eraRefs": [
+    "Gen.16.15"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "james-lord",
+   "name": "James",
+   "era": "early-church",
+   "eraRefs": [
+    "Gal.1.19",
+    "Acts.15.13"
+   ],
+   "basis": "narrative",
+   "alsoEras": [
+    "life-of-christ"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "james-zebedee",
+   "name": "James son of Zebedee",
+   "era": "life-of-christ",
+   "eraRefs": [
+    "Matt.4.21",
+    "Mark.5.37"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "jeroboam",
+   "name": "Jeroboam",
+   "era": "divided-kingdom",
+   "eraRefs": [
+    "1Kgs.11.26",
+    "1Kgs.12.20"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "jezebel",
+   "name": "Jezebel",
+   "era": "divided-kingdom",
+   "eraRefs": [
+    "2Kgs.9.7",
+    "1Kgs.16.31"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "joab",
+   "name": "Joab",
+   "era": "united-kingdom",
+   "eraRefs": [
+    "2Sam.2.13"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "joseph-husband",
+   "name": "Joseph",
+   "era": "life-of-christ",
+   "eraRefs": [
+    "Matt.1.16",
+    "Matt.1.18"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "josiah",
+   "name": "Josiah",
+   "era": "divided-kingdom",
+   "eraRefs": [
+    "2Kgs.22.1",
+    "Jer.25.3"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "judah",
+   "name": "Judah",
+   "era": "patriarchs",
+   "eraRefs": [
+    "Gen.29.35"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "judas",
+   "name": "Judas Iscariot",
+   "era": "life-of-christ",
+   "eraRefs": [
+    "John.6.71"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "lazarus",
+   "name": "Lazarus",
+   "era": "life-of-christ",
+   "eraRefs": [
+    "John.11.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "leah",
+   "name": "Leah",
+   "era": "patriarchs",
+   "eraRefs": [
+    "Gen.29.23"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "lot",
+   "name": "Lot",
+   "era": "patriarchs",
+   "eraRefs": [
+    "Gen.12.4-5",
+    "Gen.13.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "luke",
+   "name": "Luke",
+   "era": "early-church",
+   "eraRefs": [
+    "2Tim.4.11",
+    "Col.4.14"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "lydia",
+   "name": "Lydia",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.16.14"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "mark",
+   "name": "Mark",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.12.12"
+   ],
+   "basis": "narrative",
+   "alsoEras": [
+    "life-of-christ"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "martha",
+   "name": "Martha",
+   "era": "life-of-christ",
+   "eraRefs": [
+    "Luke.10.38",
+    "Luke.10.40"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "mary-bethany",
+   "name": "Mary of Bethany",
+   "era": "life-of-christ",
+   "eraRefs": [
+    "John.11.20",
+    "John.11.31"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "matthew",
+   "name": "Matthew",
+   "era": "life-of-christ",
+   "eraRefs": [
+    "Matt.9.9"
+   ],
+   "basis": "narrative",
+   "alsoEras": [
+    "early-church"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "melchizedek",
+   "name": "Melchizedek",
+   "era": "patriarchs",
+   "eraRefs": [
+    "Gen.14.18"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": "Met Abram (Gen 14:18)."
+  },
+  {
+   "personId": "mordecai",
+   "name": "Mordecai",
+   "era": "return",
+   "eraRefs": [
+    "Esth.2.5"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": "Placed in the Return band, as in the timeline pack."
+  },
+  {
+   "personId": "naomi",
+   "name": "Naomi",
+   "era": "judges",
+   "eraRefs": [
+    "Ruth.1.1-2"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "nathan",
+   "name": "Nathan",
+   "era": "united-kingdom",
+   "eraRefs": [
+    "2Sam.7.2"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": "Nathan the prophet."
+  },
+  {
+   "personId": "nebuchadnezzar",
+   "name": "Nebuchadnezzar",
+   "era": "exile",
+   "eraRefs": [
+    "Dan.1.1",
+    "2Kgs.25.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "nicodemus",
+   "name": "Nicodemus",
+   "era": "life-of-christ",
+   "eraRefs": [
+    "John.3.1",
+    "John.19.39"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "philip-apostle",
+   "name": "Philip",
+   "era": "life-of-christ",
+   "eraRefs": [
+    "John.1.43-44"
+   ],
+   "basis": "narrative",
+   "alsoEras": [
+    "early-church"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "philip-evangelist",
+   "name": "Philip",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.6.5",
+    "Acts.21.8"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "pilate",
+   "name": "Pontius Pilate",
+   "era": "life-of-christ",
+   "eraRefs": [
+    "Luke.3.1",
+    "Matt.27.2"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "priscilla",
+   "name": "Priscilla",
+   "era": "early-church",
+   "eraRefs": [
+    "Rom.16.3",
+    "Acts.18.2"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "rachel",
+   "name": "Rachel",
+   "era": "patriarchs",
+   "eraRefs": [
+    "Gen.29.28"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "rebekah",
+   "name": "Rebekah",
+   "era": "patriarchs",
+   "eraRefs": [
+    "Gen.24.67"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "rehoboam",
+   "name": "Rehoboam",
+   "era": "divided-kingdom",
+   "eraRefs": [
+    "1Kgs.12.1",
+    "1Kgs.12.16-20"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": "King at the division of the kingdom."
+  },
+  {
+   "personId": "sarah",
+   "name": "Sarah",
+   "era": "patriarchs",
+   "eraRefs": [
+    "Gen.11.31",
+    "Gen.17.15"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "silas",
+   "name": "Silas",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.15.22",
+    "Acts.16.19"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "zacchaeus",
+   "name": "Zacchaeus",
+   "era": "life-of-christ",
+   "eraRefs": [
+    "Luke.19.2"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "zechariah-priest",
+   "name": "Zechariah",
+   "era": "life-of-christ",
+   "eraRefs": [
+    "Luke.1.5",
+    "Luke.1.12"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "abednego",
+   "name": "Abed-nego",
+   "era": "exile",
+   "eraRefs": [
+    "Dan.1.6-7"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "abimelech",
+   "name": "Abimelech",
+   "era": "judges",
+   "eraRefs": [
+    "Judg.9.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": "Son of Gideon (Judg 9:1)."
+  },
+  {
+   "personId": "abishai",
+   "name": "Abishai",
+   "era": "united-kingdom",
+   "eraRefs": [
+    "2Sam.2.18"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "abner",
+   "name": "Abner",
+   "era": "united-kingdom",
+   "eraRefs": [
+    "1Sam.14.50",
+    "2Sam.2.8"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "agrippa",
+   "name": "Agrippa",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.25.13"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "amos",
+   "name": "Amos",
+   "era": "divided-kingdom",
+   "eraRefs": [
+    "Amos.1.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "ananias-jerusalem",
+   "name": "Ananias",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.5.1",
+    "Acts.5.3"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "anna",
+   "name": "Anna",
+   "era": "life-of-christ",
+   "eraRefs": [
+    "Luke.2.36"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "asa",
+   "name": "Asa",
+   "era": "divided-kingdom",
+   "eraRefs": [
+    "1Kgs.15.8",
+    "2Chr.16.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "asher",
+   "name": "Asher",
+   "era": "patriarchs",
+   "eraRefs": [
+    "Gen.30.13"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "bezalel",
+   "name": "Bezaleel",
+   "era": "egypt-exodus",
+   "eraRefs": [
+    "Exod.31.2"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "dan",
+   "name": "Dan",
+   "era": "patriarchs",
+   "eraRefs": [
+    "Gen.30.6"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "delilah",
+   "name": "Delilah",
+   "era": "judges",
+   "eraRefs": [
+    "Judg.16.4"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "dinah",
+   "name": "Dinah",
+   "era": "patriarchs",
+   "eraRefs": [
+    "Gen.30.21",
+    "Gen.34.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "dorcas",
+   "name": "Dorcas",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.9.36",
+    "Acts.9.36"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "epaphras",
+   "name": "Epaphras",
+   "era": "early-church",
+   "eraRefs": [
+    "Col.1.7",
+    "Col.4.12"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "felix",
+   "name": "Felix",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.24.25"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "festus",
+   "name": "Festus",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.24.27",
+    "Acts.25.12"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "gabriel",
+   "name": "Gabriel",
+   "era": null,
+   "eraRefs": [
+    "Dan.9.21",
+    "Luke.1.19",
+    "Luke.1.26"
+   ],
+   "basis": null,
+   "alsoEras": [],
+   "flag": "era-not-established-from-scripture",
+   "note": "An angel, named in Daniel (exile period) and in Luke 1 (before the birth of Jesus). No single era applies."
+  },
+  {
+   "personId": "gad",
+   "name": "Gad",
+   "era": "patriarchs",
+   "eraRefs": [
+    "Gen.30.11"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "gamaliel",
+   "name": "Gamaliel",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.5.34"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "habakkuk",
+   "name": "Habakkuk",
+   "era": null,
+   "eraRefs": [
+    "Hab.1.1",
+    "Hab.1.6"
+   ],
+   "basis": null,
+   "alsoEras": [],
+   "flag": "era-not-established-from-scripture",
+   "note": "No king is named. Hab 1:6 speaks of the Chaldeans being raised up, but does not fix the era."
+  },
+  {
+   "personId": "haggai",
+   "name": "Haggai",
+   "era": "return",
+   "eraRefs": [
+    "Hag.1.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "haman",
+   "name": "Haman",
+   "era": "return",
+   "eraRefs": [
+    "Esth.3.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": "Placed in the Return band, as in the timeline pack."
+  },
+  {
+   "personId": "hosea",
+   "name": "Hosea",
+   "era": "divided-kingdom",
+   "eraRefs": [
+    "Hos.1.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "issachar",
+   "name": "Issachar",
+   "era": "patriarchs",
+   "eraRefs": [
+    "Gen.30.18"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "jael",
+   "name": "Jael",
+   "era": "judges",
+   "eraRefs": [
+    "Judg.4.17"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "jehoiakim",
+   "name": "Jehoiakim",
+   "era": "divided-kingdom",
+   "eraRefs": [
+    "2Kgs.23.34",
+    "2Kgs.24.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": "Reigned before Jerusalem fell (2 Kgs 24:6)."
+  },
+  {
+   "personId": "jehoshaphat",
+   "name": "Jehoshaphat",
+   "era": "divided-kingdom",
+   "eraRefs": [
+    "2Chr.17.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "jehu",
+   "name": "Jehu",
+   "era": "divided-kingdom",
+   "eraRefs": [
+    "2Kgs.9.6"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "jesse",
+   "name": "Jesse",
+   "era": "united-kingdom",
+   "eraRefs": [
+    "1Sam.17.12"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "jethro",
+   "name": "Jethro",
+   "era": "egypt-exodus",
+   "eraRefs": [
+    "Exod.18.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "joel",
+   "name": "Joel",
+   "era": null,
+   "eraRefs": [
+    "Joel.1.1"
+   ],
+   "basis": null,
+   "alsoEras": [],
+   "flag": "era-not-established-from-scripture",
+   "note": "Joel 1:1 names no king; the date is not stated."
+  },
+  {
+   "personId": "lamech",
+   "name": "Lamech",
+   "era": "primeval",
+   "eraRefs": [
+    "Gen.5.25"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": "Lamech son of Methuselah (Gen 5:25), not Lamech of Cain's line (Gen 4:18)."
+  },
+  {
+   "personId": "levi",
+   "name": "Levi",
+   "era": "patriarchs",
+   "eraRefs": [
+    "Gen.29.34"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "malachi",
+   "name": "Malachi",
+   "era": null,
+   "eraRefs": [
+    "Mal.1.1"
+   ],
+   "basis": null,
+   "alsoEras": [],
+   "flag": "era-not-established-from-scripture",
+   "note": "Malachi 1:1 gives no date. The app catalog labels Malachi \"Return\", but Scripture does not state it."
+  },
+  {
+   "personId": "mephibosheth",
+   "name": "Mephibosheth",
+   "era": "united-kingdom",
+   "eraRefs": [
+    "2Sam.9.6"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "meshach",
+   "name": "Meshach",
+   "era": "exile",
+   "eraRefs": [
+    "Dan.1.6-7"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "methuselah",
+   "name": "Methuselah",
+   "era": "primeval",
+   "eraRefs": [
+    "Gen.5.21"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "micah",
+   "name": "Micah",
+   "era": "divided-kingdom",
+   "eraRefs": [
+    "Mic.1.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "naaman",
+   "name": "Naaman",
+   "era": "divided-kingdom",
+   "eraRefs": [
+    "2Kgs.5.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "nahum",
+   "name": "Nahum",
+   "era": null,
+   "eraRefs": [
+    "Nah.1.1"
+   ],
+   "basis": null,
+   "alsoEras": [],
+   "flag": "era-not-established-from-scripture",
+   "note": "Nahum 1:1 names no king; the date is not stated."
+  },
+  {
+   "personId": "naphtali",
+   "name": "Naphtali",
+   "era": "patriarchs",
+   "eraRefs": [
+    "Gen.30.8"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "obadiah",
+   "name": "Obadiah",
+   "era": null,
+   "eraRefs": [
+    "Obad.1.1"
+   ],
+   "basis": null,
+   "alsoEras": [],
+   "flag": "era-not-established-from-scripture",
+   "note": "Obadiah 1:1 gives no date; the date is disputed."
+  },
+  {
+   "personId": "onesimus",
+   "name": "Onesimus",
+   "era": "early-church",
+   "eraRefs": [
+    "Phlm.1.10"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "philemon",
+   "name": "Philemon",
+   "era": "early-church",
+   "eraRefs": [
+    "Phlm.1.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "phinehas",
+   "name": "Phinehas",
+   "era": "egypt-exodus",
+   "eraRefs": [
+    "Num.25.7"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": "Phinehas son of Eleazar."
+  },
+  {
+   "personId": "rahab",
+   "name": "Rahab",
+   "era": "judges",
+   "eraRefs": [
+    "Josh.2.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "reuben",
+   "name": "Reuben",
+   "era": "patriarchs",
+   "eraRefs": [
+    "Gen.29.32"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "sapphira",
+   "name": "Sapphira",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.5.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "shadrach",
+   "name": "Shadrach",
+   "era": "exile",
+   "eraRefs": [
+    "Dan.1.6-7"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "simeon-patriarch",
+   "name": "Simeon",
+   "era": "patriarchs",
+   "eraRefs": [
+    "Gen.29.33"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "simeon-temple",
+   "name": "Simeon",
+   "era": "life-of-christ",
+   "eraRefs": [
+    "Luke.2.25"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "titus",
+   "name": "Titus",
+   "era": "early-church",
+   "eraRefs": [
+    "2Cor.8.6",
+    "2Cor.12.18"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "uriah",
+   "name": "Uriah",
+   "era": "united-kingdom",
+   "eraRefs": [
+    "2Sam.11.3"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "zebulun",
+   "name": "Zebulun",
+   "era": "patriarchs",
+   "eraRefs": [
+    "Gen.30.20"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "zechariah-prophet",
+   "name": "Zechariah",
+   "era": "return",
+   "eraRefs": [
+    "Zech.1.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "zedekiah",
+   "name": "Zedekiah",
+   "era": "exile",
+   "eraRefs": [
+    "2Kgs.24.17",
+    "2Kgs.25.6-7"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "zephaniah",
+   "name": "Zephaniah",
+   "era": "divided-kingdom",
+   "eraRefs": [
+    "Zeph.1.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "zerubbabel",
+   "name": "Zerubbabel",
+   "era": "return",
+   "eraRefs": [
+    "Ezra.2.2",
+    "Hag.1.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "zipporah",
+   "name": "Zipporah",
+   "era": "egypt-exodus",
+   "eraRefs": [
+    "Exod.2.21"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "barak",
+   "name": "Barak",
+   "era": "judges",
+   "eraRefs": [
+    "Judg.4.6"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "tamar",
+   "name": "Tamar",
+   "era": "patriarchs",
+   "eraRefs": [
+    "Gen.38.6"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": "Judah's daughter-in-law."
+  },
+  {
+   "personId": "jochebed",
+   "name": "Jochebed",
+   "era": "egypt-exodus",
+   "eraRefs": [
+    "Exod.6.20"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "korah",
+   "name": "Korah",
+   "era": "egypt-exodus",
+   "eraRefs": [
+    "Num.16.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "dathan",
+   "name": "Dathan",
+   "era": "egypt-exodus",
+   "eraRefs": [
+    "Num.16.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "balak",
+   "name": "Balak",
+   "era": "egypt-exodus",
+   "eraRefs": [
+    "Num.22.4"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "sisera",
+   "name": "Sisera",
+   "era": "judges",
+   "eraRefs": [
+    "Judg.4.2"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "jephthah",
+   "name": "Jephthah",
+   "era": "judges",
+   "eraRefs": [
+    "Judg.11.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "ehud",
+   "name": "Ehud",
+   "era": "judges",
+   "eraRefs": [
+    "Judg.3.15"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "othniel",
+   "name": "Othniel",
+   "era": "judges",
+   "eraRefs": [
+    "Judg.3.9"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "manoah",
+   "name": "Manoah",
+   "era": "judges",
+   "eraRefs": [
+    "Judg.13.2"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "micah-ephraim",
+   "name": "Micah",
+   "era": "judges",
+   "eraRefs": [
+    "Judg.17.1",
+    "Judg.17.6"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "michal",
+   "name": "Michal",
+   "era": "united-kingdom",
+   "eraRefs": [
+    "1Sam.18.27"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "ish-bosheth",
+   "name": "Ish-bosheth",
+   "era": "united-kingdom",
+   "eraRefs": [
+    "2Sam.2.8"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "ahithophel",
+   "name": "Ahithophel",
+   "era": "united-kingdom",
+   "eraRefs": [
+    "2Sam.15.12"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "hushai",
+   "name": "Hushai",
+   "era": "united-kingdom",
+   "eraRefs": [
+    "2Sam.15.32"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "joanna",
+   "name": "Joanna",
+   "era": "life-of-christ",
+   "eraRefs": [
+    "Luke.8.3"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "salome",
+   "name": "Salome",
+   "era": "life-of-christ",
+   "eraRefs": [
+    "Mark.15.40",
+    "Mark.16.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "cleopas",
+   "name": "Cleopas",
+   "era": "life-of-christ",
+   "eraRefs": [
+    "Luke.24.18"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "nathanael",
+   "name": "Nathanael",
+   "era": "life-of-christ",
+   "eraRefs": [
+    "John.1.45",
+    "John.21.2"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "bartholomew",
+   "name": "Bartholomew",
+   "era": "life-of-christ",
+   "eraRefs": [
+    "Matt.10.3",
+    "Acts.1.13"
+   ],
+   "basis": "narrative",
+   "alsoEras": [
+    "early-church"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "thaddaeus",
+   "name": "Thaddaeus",
+   "era": "life-of-christ",
+   "eraRefs": [
+    "Matt.10.3",
+    "Mark.3.18"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "alphaeus",
+   "name": "Alphaeus",
+   "era": "life-of-christ",
+   "eraRefs": [
+    "Matt.10.3"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "zebedee",
+   "name": "Zebedee",
+   "era": "life-of-christ",
+   "eraRefs": [
+    "Matt.4.21",
+    "Matt.20.20"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "simon-zealot",
+   "name": "Simon the Zealot",
+   "era": "life-of-christ",
+   "eraRefs": [
+    "Luke.6.15",
+    "Matt.10.4"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "malchus",
+   "name": "Malchus",
+   "era": "life-of-christ",
+   "eraRefs": [
+    "John.18.10"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "barabbas",
+   "name": "Barabbas",
+   "era": "life-of-christ",
+   "eraRefs": [
+    "Matt.27.16",
+    "Luke.23.18"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "annas",
+   "name": "Annas",
+   "era": "life-of-christ",
+   "eraRefs": [
+    "Luke.3.2",
+    "John.18.13"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "herodias",
+   "name": "Herodias",
+   "era": "life-of-christ",
+   "eraRefs": [
+    "Matt.14.3",
+    "Matt.14.6"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "simon-cyrenian",
+   "name": "Simon of Cyrene",
+   "era": "life-of-christ",
+   "eraRefs": [
+    "Matt.27.32",
+    "Mark.15.21"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "simon-leper",
+   "name": "Simon the leper",
+   "era": "life-of-christ",
+   "eraRefs": [
+    "Matt.26.6",
+    "Mark.14.3"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "simon-pharisee",
+   "name": "Simon the Pharisee",
+   "era": "life-of-christ",
+   "eraRefs": [
+    "Luke.7.36"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "simon-magus",
+   "name": "Simon the sorcerer",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.8.9"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "mary-clopas",
+   "name": "Mary",
+   "era": "life-of-christ",
+   "eraRefs": [
+    "Matt.27.56",
+    "Matt.27.61"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "mary-mark",
+   "name": "Mary",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.12.12"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "laban",
+   "name": "Laban",
+   "era": "patriarchs",
+   "eraRefs": [
+    "Gen.29.15"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "terah",
+   "name": "Terah",
+   "era": "patriarchs",
+   "eraRefs": [
+    "Gen.11.27",
+    "Gen.11.31"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "nahor",
+   "name": "Nahor",
+   "era": "patriarchs",
+   "eraRefs": [
+    "Gen.11.27",
+    "Gen.11.29"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": "Abraham's brother Nahor."
+  },
+  {
+   "personId": "keturah",
+   "name": "Keturah",
+   "era": "patriarchs",
+   "eraRefs": [
+    "Gen.25.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "bethuel",
+   "name": "Bethuel",
+   "era": "patriarchs",
+   "eraRefs": [
+    "Gen.24.15",
+    "Gen.24.50"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "potiphar",
+   "name": "Potiphar",
+   "era": "egypt-exodus",
+   "eraRefs": [
+    "Gen.37.36",
+    "Gen.39.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "asenath",
+   "name": "Asenath",
+   "era": "egypt-exodus",
+   "eraRefs": [
+    "Gen.41.45"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "bilhah",
+   "name": "Bilhah",
+   "era": "patriarchs",
+   "eraRefs": [
+    "Gen.29.29",
+    "Gen.30.4"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "zilpah",
+   "name": "Zilpah",
+   "era": "patriarchs",
+   "eraRefs": [
+    "Gen.29.24",
+    "Gen.30.9"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "milcah",
+   "name": "Milcah",
+   "era": "patriarchs",
+   "eraRefs": [
+    "Gen.11.29"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "zippor",
+   "name": "Zippor",
+   "era": "egypt-exodus",
+   "eraRefs": [
+    "Num.22.2"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "eleazar",
+   "name": "Eleazar",
+   "era": "egypt-exodus",
+   "eraRefs": [
+    "Num.20.25-26"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "hur",
+   "name": "Hur",
+   "era": "egypt-exodus",
+   "eraRefs": [
+    "Exod.17.10"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "ithamar",
+   "name": "Ithamar",
+   "era": "egypt-exodus",
+   "eraRefs": [
+    "Exod.28.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "shiphrah",
+   "name": "Shiphrah",
+   "era": "egypt-exodus",
+   "eraRefs": [
+    "Exod.1.15"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "puah",
+   "name": "Puah",
+   "era": "egypt-exodus",
+   "eraRefs": [
+    "Exod.1.15"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "og",
+   "name": "Og",
+   "era": "egypt-exodus",
+   "eraRefs": [
+    "Num.21.33"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "sihon",
+   "name": "Sihon",
+   "era": "egypt-exodus",
+   "eraRefs": [
+    "Num.21.21"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "zelophehad",
+   "name": "Zelophehad",
+   "era": "egypt-exodus",
+   "eraRefs": [
+    "Num.27.3"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "achsah",
+   "name": "Achsah",
+   "era": "judges",
+   "eraRefs": [
+    "Josh.15.16-17"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "achan",
+   "name": "Achan",
+   "era": "judges",
+   "eraRefs": [
+    "Josh.7.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "adonizedek",
+   "name": "Adoni-zedec",
+   "era": "judges",
+   "eraRefs": [
+    "Josh.10.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "jabin",
+   "name": "Jabin",
+   "era": "judges",
+   "eraRefs": [
+    "Judg.4.2"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": "Jabin king of Canaan in Hazor (Judg 4:2); Josh 11:1 names a Jabin king of Hazor at the conquest."
+  },
+  {
+   "personId": "abimelech-shechem",
+   "name": "Abimelech",
+   "era": "judges",
+   "eraRefs": [
+    "Judg.9.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "tola",
+   "name": "Tola",
+   "era": "judges",
+   "eraRefs": [
+    "Judg.10.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "jair",
+   "name": "Jair",
+   "era": "judges",
+   "eraRefs": [
+    "Judg.10.3"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "ibzan",
+   "name": "Ibzan",
+   "era": "judges",
+   "eraRefs": [
+    "Judg.12.8"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "eliab",
+   "name": "Eliab",
+   "era": "united-kingdom",
+   "eraRefs": [
+    "1Sam.17.13"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "abinadab",
+   "name": "Abinadab",
+   "era": "united-kingdom",
+   "eraRefs": [
+    "1Sam.17.13"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "shammah",
+   "name": "Shammah",
+   "era": "united-kingdom",
+   "eraRefs": [
+    "1Sam.17.13"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "ahinoam",
+   "name": "Ahinoam",
+   "era": "united-kingdom",
+   "eraRefs": [
+    "1Sam.25.43"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "abishag",
+   "name": "Abishag",
+   "era": "united-kingdom",
+   "eraRefs": [
+    "1Kgs.1.3"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "adonijah",
+   "name": "Adonijah",
+   "era": "united-kingdom",
+   "eraRefs": [
+    "1Kgs.1.5"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "zadok",
+   "name": "Zadok",
+   "era": "united-kingdom",
+   "eraRefs": [
+    "2Sam.15.24",
+    "1Kgs.1.39"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "abiathar",
+   "name": "Abiathar",
+   "era": "united-kingdom",
+   "eraRefs": [
+    "1Sam.22.20",
+    "1Kgs.2.27"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "benaiah",
+   "name": "Benaiah",
+   "era": "united-kingdom",
+   "eraRefs": [
+    "2Sam.23.20",
+    "1Kgs.2.35"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "asahel",
+   "name": "Asahel",
+   "era": "united-kingdom",
+   "eraRefs": [
+    "2Sam.2.18"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "rizpah",
+   "name": "Rizpah",
+   "era": "united-kingdom",
+   "eraRefs": [
+    "2Sam.3.7",
+    "2Sam.21.8"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "ittai",
+   "name": "Ittai",
+   "era": "united-kingdom",
+   "eraRefs": [
+    "2Sam.15.19"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "araunah",
+   "name": "Araunah",
+   "era": "united-kingdom",
+   "eraRefs": [
+    "2Sam.24.18"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "shimei",
+   "name": "Shimei",
+   "era": "united-kingdom",
+   "eraRefs": [
+    "2Sam.16.5"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "zeruiah",
+   "name": "Zeruiah",
+   "era": "united-kingdom",
+   "eraRefs": [
+    "2Sam.2.18"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "ahijah",
+   "name": "Ahijah",
+   "era": "divided-kingdom",
+   "eraRefs": [
+    "1Kgs.11.29"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "baasha",
+   "name": "Baasha",
+   "era": "divided-kingdom",
+   "eraRefs": [
+    "1Kgs.15.16",
+    "1Kgs.15.27"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "omri",
+   "name": "Omri",
+   "era": "divided-kingdom",
+   "eraRefs": [
+    "1Kgs.16.16",
+    "1Kgs.16.17"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "athaliah",
+   "name": "Athaliah",
+   "era": "divided-kingdom",
+   "eraRefs": [
+    "2Kgs.8.26",
+    "2Kgs.11.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "jehoiada",
+   "name": "Jehoiada",
+   "era": "divided-kingdom",
+   "eraRefs": [
+    "2Kgs.12.2",
+    "2Chr.22.11"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "joash-judah",
+   "name": "Joash",
+   "era": "divided-kingdom",
+   "eraRefs": [
+    "2Kgs.11.2",
+    "2Kgs.12.19"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "joash-israel",
+   "name": "Joash",
+   "era": "divided-kingdom",
+   "eraRefs": [
+    "2Kgs.13.14",
+    "2Kgs.13.25"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "amaziah",
+   "name": "Amaziah",
+   "era": "divided-kingdom",
+   "eraRefs": [
+    "2Kgs.14.1",
+    "2Kgs.14.8"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "uzziah",
+   "name": "Uzziah",
+   "era": "divided-kingdom",
+   "eraRefs": [
+    "2Chr.26.1",
+    "2Chr.26.2"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "ahaz",
+   "name": "Ahaz",
+   "era": "divided-kingdom",
+   "eraRefs": [
+    "2Kgs.15.38",
+    "2Kgs.16.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "manasseh-king",
+   "name": "Manasseh",
+   "era": "divided-kingdom",
+   "eraRefs": [
+    "2Kgs.21.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "amon-king",
+   "name": "Amon",
+   "era": "divided-kingdom",
+   "eraRefs": [
+    "2Kgs.21.18",
+    "2Kgs.21.19"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "jehoahaz",
+   "name": "Jehoahaz",
+   "era": "divided-kingdom",
+   "eraRefs": [
+    "2Kgs.10.35",
+    "2Kgs.13.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "jehoiachin",
+   "name": "Jehoiachin",
+   "era": "exile",
+   "eraRefs": [
+    "2Kgs.24.12",
+    "2Kgs.24.15"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "gedaliah",
+   "name": "Gedaliah",
+   "era": "exile",
+   "eraRefs": [
+    "2Kgs.25.22"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "ebed-melech",
+   "name": "Ebed-melech",
+   "era": "exile",
+   "eraRefs": [
+    "Jer.38.7"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "baruch",
+   "name": "Baruch",
+   "era": "exile",
+   "eraRefs": [
+    "Jer.36.4"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "sennacherib",
+   "name": "Sennacherib",
+   "era": "divided-kingdom",
+   "eraRefs": [
+    "2Kgs.18.13",
+    "2Kgs.19.36"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "belshazzar",
+   "name": "Belshazzar",
+   "era": "exile",
+   "eraRefs": [
+    "Dan.5.30"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "darius",
+   "name": "Darius",
+   "era": "exile",
+   "eraRefs": [
+    "Dan.5.31",
+    "Dan.6.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": "Darius the Median (Dan 5:31). The profile also lists Ezra refs to Darius king of Persia; whether these are the same king is not settled here."
+  },
+  {
+   "personId": "artaxerxes",
+   "name": "Artaxerxes",
+   "era": "return",
+   "eraRefs": [
+    "Ezra.7.1",
+    "Neh.2.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "sanballat",
+   "name": "Sanballat",
+   "era": "return",
+   "eraRefs": [
+    "Neh.2.10"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "tobias",
+   "name": "Tobiah",
+   "era": "return",
+   "eraRefs": [
+    "Neh.2.10"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "hazael",
+   "name": "Hazael",
+   "era": "divided-kingdom",
+   "eraRefs": [
+    "2Kgs.8.8",
+    "2Kgs.8.12"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "benhadad",
+   "name": "Ben-hadad",
+   "era": "divided-kingdom",
+   "eraRefs": [
+    "1Kgs.15.18",
+    "1Kgs.20.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "gehazi",
+   "name": "Gehazi",
+   "era": "divided-kingdom",
+   "eraRefs": [
+    "2Kgs.4.12",
+    "2Kgs.4.14"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "naboth",
+   "name": "Naboth",
+   "era": "divided-kingdom",
+   "eraRefs": [
+    "1Kgs.21.1",
+    "1Kgs.21.2"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "micaiah",
+   "name": "Micaiah",
+   "era": "divided-kingdom",
+   "eraRefs": [
+    "1Kgs.22.8"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "widow-zarephath",
+   "name": "Widow of Zarephath",
+   "era": "divided-kingdom",
+   "eraRefs": [
+    "1Kgs.17.9-10"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "shunammite",
+   "name": "Shunammite woman",
+   "era": "divided-kingdom",
+   "eraRefs": [
+    "2Kgs.4.8"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "eliphaz",
+   "name": "Eliphaz",
+   "era": null,
+   "eraRefs": [
+    "Job.2.11"
+   ],
+   "basis": null,
+   "alsoEras": [],
+   "flag": "era-not-established-from-scripture",
+   "note": "Friend of Job; undated like Job."
+  },
+  {
+   "personId": "bildad",
+   "name": "Bildad",
+   "era": null,
+   "eraRefs": [
+    "Job.2.11"
+   ],
+   "basis": null,
+   "alsoEras": [],
+   "flag": "era-not-established-from-scripture",
+   "note": "Friend of Job; undated like Job."
+  },
+  {
+   "personId": "zophar",
+   "name": "Zophar",
+   "era": null,
+   "eraRefs": [
+    "Job.2.11"
+   ],
+   "basis": null,
+   "alsoEras": [],
+   "flag": "era-not-established-from-scripture",
+   "note": "Friend of Job; undated like Job."
+  },
+  {
+   "personId": "elihu",
+   "name": "Elihu",
+   "era": null,
+   "eraRefs": [
+    "Job.32.2"
+   ],
+   "basis": null,
+   "alsoEras": [],
+   "flag": "era-not-established-from-scripture",
+   "note": "Spoke to Job; undated like Job."
+  },
+  {
+   "personId": "lemuel",
+   "name": "Lemuel",
+   "era": null,
+   "eraRefs": [
+    "Prov.31.1"
+   ],
+   "basis": null,
+   "alsoEras": [],
+   "flag": "era-not-established-from-scripture",
+   "note": "King Lemuel; Scripture gives no synchronism."
+  },
+  {
+   "personId": "agur",
+   "name": "Agur",
+   "era": null,
+   "eraRefs": [
+    "Prov.30.1"
+   ],
+   "basis": null,
+   "alsoEras": [],
+   "flag": "era-not-established-from-scripture",
+   "note": "Scripture gives no synchronism."
+  },
+  {
+   "personId": "jared",
+   "name": "Jared",
+   "era": "primeval",
+   "eraRefs": [
+    "Gen.5.15"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "mahalaleel",
+   "name": "Mahalaleel",
+   "era": "primeval",
+   "eraRefs": [
+    "Gen.5.12"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "cainan",
+   "name": "Cainan",
+   "era": "primeval",
+   "eraRefs": [
+    "Gen.5.9"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "jubal",
+   "name": "Jubal",
+   "era": "primeval",
+   "eraRefs": [
+    "Gen.4.21"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": "Cain's line (Gen 4:17-22), before the Flood."
+  },
+  {
+   "personId": "jabal",
+   "name": "Jabal",
+   "era": "primeval",
+   "eraRefs": [
+    "Gen.4.20"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": "Cain's line (Gen 4:17-22), before the Flood."
+  },
+  {
+   "personId": "tubal-cain",
+   "name": "Tubal-cain",
+   "era": "primeval",
+   "eraRefs": [
+    "Gen.4.22"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": "Cain's line (Gen 4:17-22), before the Flood."
+  },
+  {
+   "personId": "nimrod",
+   "name": "Nimrod",
+   "era": "patriarchs",
+   "eraRefs": [
+    "Gen.10.8",
+    "Gen.10.10"
+   ],
+   "basis": "genealogy",
+   "alsoEras": [],
+   "flag": null,
+   "note": "Son of Cush, after the Flood (Gen 10:1, 10:8). eras.json puts Babel in the Patriarchs band, but the timeline event \"babel\" is tagged primeval (see README open questions)."
+  },
+  {
+   "personId": "abimelech-gerar",
+   "name": "Abimelech",
+   "era": "patriarchs",
+   "eraRefs": [
+    "Gen.20.2"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "hamor",
+   "name": "Hamor",
+   "era": "patriarchs",
+   "eraRefs": [
+    "Gen.34.2"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "shechem",
+   "name": "Shechem",
+   "era": "patriarchs",
+   "eraRefs": [
+    "Gen.34.2"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "obed",
+   "name": "Obed",
+   "era": "judges",
+   "eraRefs": [
+    "Ruth.4.17"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "orpah",
+   "name": "Orpah",
+   "era": "judges",
+   "eraRefs": [
+    "Ruth.1.4"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "chilion",
+   "name": "Chilion",
+   "era": "judges",
+   "eraRefs": [
+    "Ruth.1.2"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "mahlon",
+   "name": "Mahlon",
+   "era": "judges",
+   "eraRefs": [
+    "Ruth.1.2"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "elimelech",
+   "name": "Elimelech",
+   "era": "judges",
+   "eraRefs": [
+    "Ruth.1.1-2"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "vashti",
+   "name": "Vashti",
+   "era": "return",
+   "eraRefs": [
+    "Esth.1.9"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": "Placed in the Return band, as in the timeline pack."
+  },
+  {
+   "personId": "peninnah",
+   "name": "Peninnah",
+   "era": "judges",
+   "eraRefs": [
+    "1Sam.1.2"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "elkanah",
+   "name": "Elkanah",
+   "era": "judges",
+   "eraRefs": [
+    "1Sam.1.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "hophni",
+   "name": "Hophni",
+   "era": "judges",
+   "eraRefs": [
+    "1Sam.1.3",
+    "1Sam.4.11"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "phinehas-eli",
+   "name": "Phinehas",
+   "era": "judges",
+   "eraRefs": [
+    "1Sam.1.3",
+    "1Sam.4.11"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": "Phinehas son of Eli."
+  },
+  {
+   "personId": "ichabod",
+   "name": "Ichabod",
+   "era": "judges",
+   "eraRefs": [
+    "1Sam.4.21"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "doeg",
+   "name": "Doeg",
+   "era": "united-kingdom",
+   "eraRefs": [
+    "1Sam.22.9"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "ahimelech",
+   "name": "Ahimelech",
+   "era": "united-kingdom",
+   "eraRefs": [
+    "1Sam.21.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "agag",
+   "name": "Agag",
+   "era": "united-kingdom",
+   "eraRefs": [
+    "1Sam.15.8"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "achish",
+   "name": "Achish",
+   "era": "united-kingdom",
+   "eraRefs": [
+    "1Sam.21.10"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "witch-endor",
+   "name": "Woman of Endor",
+   "era": "united-kingdom",
+   "eraRefs": [
+    "1Sam.28.7"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "nabal",
+   "name": "Nabal",
+   "era": "united-kingdom",
+   "eraRefs": [
+    "1Sam.25.2-3"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "amasa",
+   "name": "Amasa",
+   "era": "united-kingdom",
+   "eraRefs": [
+    "2Sam.17.25"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "amnon",
+   "name": "Amnon",
+   "era": "united-kingdom",
+   "eraRefs": [
+    "2Sam.3.2",
+    "2Sam.13.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "tamar-david",
+   "name": "Tamar",
+   "era": "united-kingdom",
+   "eraRefs": [
+    "2Sam.13.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "hiram",
+   "name": "Hiram",
+   "era": "united-kingdom",
+   "eraRefs": [
+    "2Sam.5.11",
+    "1Kgs.5.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "queen-sheba",
+   "name": "Queen of Sheba",
+   "era": "united-kingdom",
+   "eraRefs": [
+    "1Kgs.10.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "hadad",
+   "name": "Hadad",
+   "era": "united-kingdom",
+   "eraRefs": [
+    "1Kgs.11.14"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "obadiah-servant",
+   "name": "Obadiah",
+   "era": "divided-kingdom",
+   "eraRefs": [
+    "1Kgs.18.3",
+    "1Kgs.18.4"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "jehoram-israel",
+   "name": "Jehoram",
+   "era": "divided-kingdom",
+   "eraRefs": [
+    "2Kgs.1.17",
+    "2Kgs.3.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "jehoram-judah",
+   "name": "Jehoram",
+   "era": "divided-kingdom",
+   "eraRefs": [
+    "2Kgs.8.16",
+    "2Chr.21.5"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "ahaziah-israel",
+   "name": "Ahaziah",
+   "era": "divided-kingdom",
+   "eraRefs": [
+    "2Kgs.1.18",
+    "2Chr.20.35"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "ahaziah-judah",
+   "name": "Ahaziah",
+   "era": "divided-kingdom",
+   "eraRefs": [
+    "2Kgs.8.24",
+    "2Kgs.8.25"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "matthias",
+   "name": "Matthias",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.1.23"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "theudas",
+   "name": "Theudas",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.5.36"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "judas-galilee",
+   "name": "Judas of Galilee",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.5.37"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "agabus",
+   "name": "Agabus",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.11.28",
+    "Acts.21.10"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "rhoda",
+   "name": "Rhoda",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.12.13"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "herod-agrippa",
+   "name": "Herod",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.12.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "elymas",
+   "name": "Bar-jesus",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.13.8"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "sergius",
+   "name": "Sergius Paulus",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.13.7"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "jailer-philippi",
+   "name": "Philippian jailer",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.16.27"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "damaris",
+   "name": "Damaris",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.17.34"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "dionysius",
+   "name": "Dionysius",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.17.34"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "jason",
+   "name": "Jason",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.17.5",
+    "Acts.17.6"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "crispus",
+   "name": "Crispus",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.18.8",
+    "1Cor.1.14"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "sosthenes",
+   "name": "Sosthenes",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.18.17",
+    "1Cor.1.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "gallio",
+   "name": "Gallio",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.18.12"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "sceva",
+   "name": "Sceva",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.19.14"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "demetrius-silversmith",
+   "name": "Demetrius",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.19.24"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "demetrius-john",
+   "name": "Demetrius",
+   "era": "early-church",
+   "eraRefs": [
+    "3John.1.12"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "eutychus",
+   "name": "Eutychus",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.20.9"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "tychicus",
+   "name": "Tychicus",
+   "era": "early-church",
+   "eraRefs": [
+    "Eph.6.21",
+    "Col.4.7"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "trophimus",
+   "name": "Trophimus",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.20.4",
+    "Acts.21.29"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "aristarchus",
+   "name": "Aristarchus",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.19.29",
+    "Acts.20.4"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "gaius",
+   "name": "Gaius",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.19.29",
+    "1Cor.1.14"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "gaius-corinth",
+   "name": "Gaius",
+   "era": "early-church",
+   "eraRefs": [
+    "Rom.16.23",
+    "1Cor.1.14"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "gaius-john",
+   "name": "Gaius",
+   "era": "early-church",
+   "eraRefs": [
+    "3John.1.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "mnason",
+   "name": "Mnason",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.21.16"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "drusilla",
+   "name": "Drusilla",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.24.24"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "bern",
+   "name": "Bernice",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.25.13",
+    "Acts.25.23"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "julius",
+   "name": "Julius",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.27.1",
+    "Acts.27.3"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "epaphroditus",
+   "name": "Epaphroditus",
+   "era": "early-church",
+   "eraRefs": [
+    "Phil.2.25",
+    "Phil.4.18"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "onesiphorus",
+   "name": "Onesiphorus",
+   "era": "early-church",
+   "eraRefs": [
+    "2Tim.1.16",
+    "2Tim.4.19"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "demas",
+   "name": "Demas",
+   "era": "early-church",
+   "eraRefs": [
+    "Col.4.14",
+    "2Tim.4.10"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "phebe",
+   "name": "Phebe",
+   "era": "early-church",
+   "eraRefs": [
+    "Rom.16.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "junia",
+   "name": "Junia",
+   "era": "early-church",
+   "eraRefs": [
+    "Rom.16.7"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "andronicus",
+   "name": "Andronicus",
+   "era": "early-church",
+   "eraRefs": [
+    "Rom.16.7"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "rufus",
+   "name": "Rufus",
+   "era": "early-church",
+   "eraRefs": [
+    "Mark.15.21",
+    "Rom.16.13"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "tertus",
+   "name": "Tertius",
+   "era": "early-church",
+   "eraRefs": [
+    "Rom.16.22"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "chloe",
+   "name": "Chloe",
+   "era": "early-church",
+   "eraRefs": [
+    "1Cor.1.11"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "stephanas",
+   "name": "Stephanas",
+   "era": "early-church",
+   "eraRefs": [
+    "1Cor.1.16",
+    "1Cor.16.15"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "euodia",
+   "name": "Euodias",
+   "era": "early-church",
+   "eraRefs": [
+    "Phil.4.2"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "syntyche",
+   "name": "Syntyche",
+   "era": "early-church",
+   "eraRefs": [
+    "Phil.4.2"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "clement",
+   "name": "Clement",
+   "era": "early-church",
+   "eraRefs": [
+    "Phil.4.3"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "archippus",
+   "name": "Archippus",
+   "era": "early-church",
+   "eraRefs": [
+    "Col.4.17"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "nympha",
+   "name": "Nymphas",
+   "era": "early-church",
+   "eraRefs": [
+    "Col.4.15"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "eunice",
+   "name": "Eunice",
+   "era": "early-church",
+   "eraRefs": [
+    "2Tim.1.5"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "lois",
+   "name": "Lois",
+   "era": "early-church",
+   "eraRefs": [
+    "2Tim.1.5"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "artemas",
+   "name": "Artemas",
+   "era": "early-church",
+   "eraRefs": [
+    "Titus.3.12"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "zenas",
+   "name": "Zenas",
+   "era": "early-church",
+   "eraRefs": [
+    "Titus.3.13"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "alexander-coppersmith",
+   "name": "Alexander",
+   "era": "early-church",
+   "eraRefs": [
+    "1Tim.1.20",
+    "2Tim.4.14"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "hymenaeus",
+   "name": "Hymenaeus",
+   "era": "early-church",
+   "eraRefs": [
+    "1Tim.1.20",
+    "2Tim.2.17"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "jude",
+   "name": "Jude",
+   "era": "early-church",
+   "eraRefs": [
+    "Matt.13.55",
+    "Jude.1.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [
+    "life-of-christ"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "candace",
+   "name": "Candace",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.8.27"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "ethiopian",
+   "name": "Ethiopian eunuch",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.8.27"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "manaen",
+   "name": "Manaen",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.13.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "simeon-niger",
+   "name": "Simeon",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.13.1"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "lucius",
+   "name": "Lucius",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.13.1",
+    "Rom.16.21"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "nicanor",
+   "name": "Nicanor",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.6.5"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "nicolas",
+   "name": "Nicolas",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.6.5"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "parmenas",
+   "name": "Parmenas",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.6.5"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "prochorus",
+   "name": "Prochorus",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.6.5"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "timon",
+   "name": "Timon",
+   "era": "early-church",
+   "eraRefs": [
+    "Acts.6.5"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "apphia",
+   "name": "Apphia",
+   "era": "early-church",
+   "eraRefs": [
+    "Phlm.1.2"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  },
+  {
+   "personId": "jesus-justus",
+   "name": "Justus",
+   "era": "early-church",
+   "eraRefs": [
+    "Col.4.11"
+   ],
+   "basis": "narrative",
+   "alsoEras": [],
+   "flag": null,
+   "note": null
+  }
+ ],
+ "byEra": {
+  "primeval": [
+   "abel",
+   "adam",
+   "cain",
+   "enos",
+   "eve",
+   "ham",
+   "hams-wife",
+   "japheth",
+   "japheths-wife",
+   "noah",
+   "noahs-wife",
+   "seth",
+   "shem",
+   "shems-wife",
+   "enoch",
+   "lamech",
+   "methuselah",
+   "jared",
+   "mahalaleel",
+   "cainan",
+   "jubal",
+   "jabal",
+   "tubal-cain"
+  ],
+  "patriarchs": [
+   "abraham",
+   "isaac",
+   "jacob",
+   "joseph",
+   "benjamin",
+   "esau",
+   "hagar",
+   "ishmael",
+   "judah",
+   "leah",
+   "lot",
+   "melchizedek",
+   "rachel",
+   "rebekah",
+   "sarah",
+   "asher",
+   "dan",
+   "dinah",
+   "gad",
+   "issachar",
+   "levi",
+   "naphtali",
+   "reuben",
+   "simeon-patriarch",
+   "zebulun",
+   "tamar",
+   "laban",
+   "terah",
+   "nahor",
+   "keturah",
+   "bethuel",
+   "bilhah",
+   "zilpah",
+   "milcah",
+   "nimrod",
+   "abimelech-gerar",
+   "hamor",
+   "shechem"
+  ],
+  "egypt-exodus": [
+   "aaron",
+   "miriam",
+   "moses",
+   "pharaoh",
+   "balaam",
+   "bezalel",
+   "jethro",
+   "phinehas",
+   "zipporah",
+   "jochebed",
+   "korah",
+   "dathan",
+   "balak",
+   "potiphar",
+   "asenath",
+   "zippor",
+   "eleazar",
+   "hur",
+   "ithamar",
+   "shiphrah",
+   "puah",
+   "og",
+   "sihon",
+   "zelophehad"
+  ],
+  "judges": [
+   "deborah",
+   "gideon",
+   "joshua",
+   "ruth",
+   "samson",
+   "samuel",
+   "boaz",
+   "caleb",
+   "eli",
+   "hannah",
+   "naomi",
+   "abimelech",
+   "delilah",
+   "jael",
+   "rahab",
+   "barak",
+   "sisera",
+   "jephthah",
+   "ehud",
+   "othniel",
+   "manoah",
+   "micah-ephraim",
+   "achsah",
+   "achan",
+   "adonizedek",
+   "jabin",
+   "abimelech-shechem",
+   "tola",
+   "jair",
+   "ibzan",
+   "obed",
+   "orpah",
+   "chilion",
+   "mahlon",
+   "elimelech",
+   "peninnah",
+   "elkanah",
+   "hophni",
+   "phinehas-eli",
+   "ichabod"
+  ],
+  "united-kingdom": [
+   "david",
+   "jonathan",
+   "saul-king",
+   "solomon",
+   "abigail",
+   "absalom",
+   "bathsheba",
+   "goliath",
+   "joab",
+   "nathan",
+   "abishai",
+   "abner",
+   "jesse",
+   "mephibosheth",
+   "uriah",
+   "michal",
+   "ish-bosheth",
+   "ahithophel",
+   "hushai",
+   "eliab",
+   "abinadab",
+   "shammah",
+   "ahinoam",
+   "abishag",
+   "adonijah",
+   "zadok",
+   "abiathar",
+   "benaiah",
+   "asahel",
+   "rizpah",
+   "ittai",
+   "araunah",
+   "shimei",
+   "zeruiah",
+   "doeg",
+   "ahimelech",
+   "agag",
+   "achish",
+   "witch-endor",
+   "nabal",
+   "amasa",
+   "amnon",
+   "tamar-david",
+   "hiram",
+   "queen-sheba",
+   "hadad"
+  ],
+  "divided-kingdom": [
+   "elijah",
+   "isaiah",
+   "elisha",
+   "jeremiah",
+   "jonah",
+   "ahab",
+   "hezekiah",
+   "jeroboam",
+   "jezebel",
+   "josiah",
+   "rehoboam",
+   "amos",
+   "asa",
+   "hosea",
+   "jehoiakim",
+   "jehoshaphat",
+   "jehu",
+   "micah",
+   "naaman",
+   "zephaniah",
+   "ahijah",
+   "baasha",
+   "omri",
+   "athaliah",
+   "jehoiada",
+   "joash-judah",
+   "joash-israel",
+   "amaziah",
+   "uzziah",
+   "ahaz",
+   "manasseh-king",
+   "amon-king",
+   "jehoahaz",
+   "sennacherib",
+   "hazael",
+   "benhadad",
+   "gehazi",
+   "naboth",
+   "micaiah",
+   "widow-zarephath",
+   "shunammite",
+   "obadiah-servant",
+   "jehoram-israel",
+   "jehoram-judah",
+   "ahaziah-israel",
+   "ahaziah-judah"
+  ],
+  "exile": [
+   "daniel",
+   "ezekiel",
+   "nebuchadnezzar",
+   "abednego",
+   "meshach",
+   "shadrach",
+   "zedekiah",
+   "jehoiachin",
+   "gedaliah",
+   "ebed-melech",
+   "baruch",
+   "belshazzar",
+   "darius"
+  ],
+  "return": [
+   "esther",
+   "ezra",
+   "nehemiah",
+   "cyrus",
+   "mordecai",
+   "haggai",
+   "haman",
+   "zechariah-prophet",
+   "zerubbabel",
+   "artaxerxes",
+   "sanballat",
+   "tobias",
+   "vashti"
+  ],
+  "intertestamental": [],
+  "life-of-christ": [
+   "jesus",
+   "john",
+   "mary",
+   "peter",
+   "john-baptist",
+   "mary-magdalene",
+   "thomas",
+   "andrew",
+   "bartimaeus",
+   "caiaphas",
+   "elizabeth",
+   "herod-antipas",
+   "herod-great",
+   "james-zebedee",
+   "joseph-husband",
+   "judas",
+   "lazarus",
+   "martha",
+   "mary-bethany",
+   "matthew",
+   "nicodemus",
+   "philip-apostle",
+   "pilate",
+   "zacchaeus",
+   "zechariah-priest",
+   "anna",
+   "simeon-temple",
+   "joanna",
+   "salome",
+   "cleopas",
+   "nathanael",
+   "bartholomew",
+   "thaddaeus",
+   "alphaeus",
+   "zebedee",
+   "simon-zealot",
+   "malchus",
+   "barabbas",
+   "annas",
+   "herodias",
+   "simon-cyrenian",
+   "simon-leper",
+   "simon-pharisee",
+   "mary-clopas"
+  ],
+  "early-church": [
+   "paul",
+   "barnabas",
+   "stephen",
+   "timothy",
+   "ananias-damascus",
+   "apollos",
+   "aquila",
+   "cornelius",
+   "james-lord",
+   "luke",
+   "lydia",
+   "mark",
+   "philip-evangelist",
+   "priscilla",
+   "silas",
+   "agrippa",
+   "ananias-jerusalem",
+   "dorcas",
+   "epaphras",
+   "felix",
+   "festus",
+   "gamaliel",
+   "onesimus",
+   "philemon",
+   "sapphira",
+   "titus",
+   "simon-magus",
+   "mary-mark",
+   "matthias",
+   "theudas",
+   "judas-galilee",
+   "agabus",
+   "rhoda",
+   "herod-agrippa",
+   "elymas",
+   "sergius",
+   "jailer-philippi",
+   "damaris",
+   "dionysius",
+   "jason",
+   "crispus",
+   "sosthenes",
+   "gallio",
+   "sceva",
+   "demetrius-silversmith",
+   "demetrius-john",
+   "eutychus",
+   "tychicus",
+   "trophimus",
+   "aristarchus",
+   "gaius",
+   "gaius-corinth",
+   "gaius-john",
+   "mnason",
+   "drusilla",
+   "bern",
+   "julius",
+   "epaphroditus",
+   "onesiphorus",
+   "demas",
+   "phebe",
+   "junia",
+   "andronicus",
+   "rufus",
+   "tertus",
+   "chloe",
+   "stephanas",
+   "euodia",
+   "syntyche",
+   "clement",
+   "archippus",
+   "nympha",
+   "eunice",
+   "lois",
+   "artemas",
+   "zenas",
+   "alexander-coppersmith",
+   "hymenaeus",
+   "jude",
+   "candace",
+   "ethiopian",
+   "manaen",
+   "simeon-niger",
+   "lucius",
+   "nicanor",
+   "nicolas",
+   "parmenas",
+   "prochorus",
+   "timon",
+   "apphia",
+   "jesus-justus"
+  ],
+  "null": [
+   "job",
+   "gabriel",
+   "habakkuk",
+   "joel",
+   "malachi",
+   "nahum",
+   "obadiah",
+   "eliphaz",
+   "bildad",
+   "zophar",
+   "elihu",
+   "lemuel",
+   "agur"
+  ]
+ },
+ "byRef": {
+  "Gen.2.7": [
+   "adam"
+  ],
+  "Gen.2.22": [
+   "eve"
+  ],
+  "Gen.3.20": [
+   "eve"
+  ],
+  "Gen.4.1": [
+   "cain"
+  ],
+  "Gen.4.2": [
+   "abel"
+  ],
+  "Gen.4.8": [
+   "abel",
+   "cain"
+  ],
+  "Gen.4.20": [
+   "jabal"
+  ],
+  "Gen.4.21": [
+   "jubal"
+  ],
+  "Gen.4.22": [
+   "tubal-cain"
+  ],
+  "Gen.4.25": [
+   "seth"
+  ],
+  "Gen.4.26": [
+   "enos"
+  ],
+  "Gen.5.5": [
+   "adam"
+  ],
+  "Gen.5.9": [
+   "cainan"
+  ],
+  "Gen.5.12": [
+   "mahalaleel"
+  ],
+  "Gen.5.15": [
+   "jared"
+  ],
+  "Gen.5.21": [
+   "enoch",
+   "methuselah"
+  ],
+  "Gen.5.25": [
+   "lamech"
+  ],
+  "Gen.5.32": [
+   "ham",
+   "japheth",
+   "shem"
+  ],
+  "Gen.6.8": [
+   "noah"
+  ],
+  "Gen.7.11": [
+   "noah"
+  ],
+  "Gen.7.12": [
+   "noah"
+  ],
+  "Gen.7.13": [
+   "ham",
+   "hams-wife",
+   "japheth",
+   "japheths-wife",
+   "noah",
+   "noahs-wife",
+   "shem",
+   "shems-wife"
+  ],
+  "Gen.10.8": [
+   "nimrod"
+  ],
+  "Gen.10.10": [
+   "nimrod"
+  ],
+  "Gen.11.27": [
+   "terah",
+   "nahor"
+  ],
+  "Gen.11.29": [
+   "nahor",
+   "milcah"
+  ],
+  "Gen.11.31": [
+   "sarah",
+   "terah"
+  ],
+  "Gen.12.1": [
+   "abraham"
+  ],
+  "Gen.12.2": [
+   "abraham"
+  ],
+  "Gen.12.3": [
+   "abraham"
+  ],
+  "Gen.12.4": [
+   "abraham",
+   "lot"
+  ],
+  "Gen.12.5": [
+   "lot"
+  ],
+  "Gen.13.1": [
+   "lot"
+  ],
+  "Gen.14.18": [
+   "melchizedek"
+  ],
+  "Gen.16.1": [
+   "hagar"
+  ],
+  "Gen.16.15": [
+   "ishmael"
+  ],
+  "Gen.17.15": [
+   "sarah"
+  ],
+  "Gen.20.2": [
+   "abimelech-gerar"
+  ],
+  "Gen.21.2": [
+   "isaac"
+  ],
+  "Gen.21.3": [
+   "isaac"
+  ],
+  "Gen.24.15": [
+   "bethuel"
+  ],
+  "Gen.24.50": [
+   "bethuel"
+  ],
+  "Gen.24.67": [
+   "rebekah"
+  ],
+  "Gen.25.1": [
+   "keturah"
+  ],
+  "Gen.25.25": [
+   "esau"
+  ],
+  "Gen.25.26": [
+   "jacob"
+  ],
+  "Gen.29.15": [
+   "laban"
+  ],
+  "Gen.29.23": [
+   "leah"
+  ],
+  "Gen.29.24": [
+   "zilpah"
+  ],
+  "Gen.29.28": [
+   "rachel"
+  ],
+  "Gen.29.29": [
+   "bilhah"
+  ],
+  "Gen.29.32": [
+   "reuben"
+  ],
+  "Gen.29.33": [
+   "simeon-patriarch"
+  ],
+  "Gen.29.34": [
+   "levi"
+  ],
+  "Gen.29.35": [
+   "judah"
+  ],
+  "Gen.30.4": [
+   "bilhah"
+  ],
+  "Gen.30.6": [
+   "dan"
+  ],
+  "Gen.30.8": [
+   "naphtali"
+  ],
+  "Gen.30.9": [
+   "zilpah"
+  ],
+  "Gen.30.11": [
+   "gad"
+  ],
+  "Gen.30.13": [
+   "asher"
+  ],
+  "Gen.30.18": [
+   "issachar"
+  ],
+  "Gen.30.20": [
+   "zebulun"
+  ],
+  "Gen.30.21": [
+   "dinah"
+  ],
+  "Gen.34.1": [
+   "dinah"
+  ],
+  "Gen.34.2": [
+   "hamor",
+   "shechem"
+  ],
+  "Gen.35.18": [
+   "benjamin"
+  ],
+  "Gen.37.2": [
+   "joseph"
+  ],
+  "Gen.37.28": [
+   "joseph"
+  ],
+  "Gen.37.36": [
+   "potiphar"
+  ],
+  "Gen.38.6": [
+   "tamar"
+  ],
+  "Gen.39.1": [
+   "potiphar"
+  ],
+  "Gen.41.45": [
+   "asenath"
+  ],
+  "Exod.1.15": [
+   "shiphrah",
+   "puah"
+  ],
+  "Exod.2.10": [
+   "moses"
+  ],
+  "Exod.2.21": [
+   "zipporah"
+  ],
+  "Exod.4.27": [
+   "aaron"
+  ],
+  "Exod.5.2": [
+   "pharaoh"
+  ],
+  "Exod.6.20": [
+   "jochebed"
+  ],
+  "Exod.15.20": [
+   "miriam"
+  ],
+  "Exod.17.10": [
+   "hur"
+  ],
+  "Exod.18.1": [
+   "jethro"
+  ],
+  "Exod.28.1": [
+   "ithamar"
+  ],
+  "Exod.31.2": [
+   "bezalel"
+  ],
+  "Num.13.6": [
+   "caleb"
+  ],
+  "Num.16.1": [
+   "korah",
+   "dathan"
+  ],
+  "Num.20.25": [
+   "eleazar"
+  ],
+  "Num.20.26": [
+   "eleazar"
+  ],
+  "Num.21.21": [
+   "sihon"
+  ],
+  "Num.21.33": [
+   "og"
+  ],
+  "Num.22.2": [
+   "zippor"
+  ],
+  "Num.22.4": [
+   "balak"
+  ],
+  "Num.22.5": [
+   "balaam"
+  ],
+  "Num.25.7": [
+   "phinehas"
+  ],
+  "Num.27.3": [
+   "zelophehad"
+  ],
+  "Deut.34.5": [
+   "moses"
+  ],
+  "Josh.1.1": [
+   "joshua"
+  ],
+  "Josh.1.2": [
+   "joshua"
+  ],
+  "Josh.2.1": [
+   "rahab"
+  ],
+  "Josh.7.1": [
+   "achan"
+  ],
+  "Josh.10.1": [
+   "adonizedek"
+  ],
+  "Josh.14.6": [
+   "caleb"
+  ],
+  "Josh.15.16": [
+   "achsah"
+  ],
+  "Josh.15.17": [
+   "achsah"
+  ],
+  "Judg.3.9": [
+   "othniel"
+  ],
+  "Judg.3.15": [
+   "ehud"
+  ],
+  "Judg.4.2": [
+   "sisera",
+   "jabin"
+  ],
+  "Judg.4.4": [
+   "deborah"
+  ],
+  "Judg.4.6": [
+   "barak"
+  ],
+  "Judg.4.17": [
+   "jael"
+  ],
+  "Judg.6.11": [
+   "gideon"
+  ],
+  "Judg.9.1": [
+   "abimelech",
+   "abimelech-shechem"
+  ],
+  "Judg.10.1": [
+   "tola"
+  ],
+  "Judg.10.3": [
+   "jair"
+  ],
+  "Judg.11.1": [
+   "jephthah"
+  ],
+  "Judg.12.8": [
+   "ibzan"
+  ],
+  "Judg.13.2": [
+   "manoah"
+  ],
+  "Judg.13.24": [
+   "samson"
+  ],
+  "Judg.16.4": [
+   "delilah"
+  ],
+  "Judg.17.1": [
+   "micah-ephraim"
+  ],
+  "Judg.17.6": [
+   "micah-ephraim"
+  ],
+  "Ruth.1.1": [
+   "ruth",
+   "naomi",
+   "elimelech"
+  ],
+  "Ruth.1.2": [
+   "naomi",
+   "chilion",
+   "mahlon",
+   "elimelech"
+  ],
+  "Ruth.1.4": [
+   "orpah"
+  ],
+  "Ruth.2.1": [
+   "boaz"
+  ],
+  "Ruth.4.13": [
+   "ruth"
+  ],
+  "Ruth.4.17": [
+   "obed"
+  ],
+  "1Sam.1.1": [
+   "elkanah"
+  ],
+  "1Sam.1.2": [
+   "hannah",
+   "peninnah"
+  ],
+  "1Sam.1.3": [
+   "hophni",
+   "phinehas-eli"
+  ],
+  "1Sam.1.9": [
+   "eli"
+  ],
+  "1Sam.1.20": [
+   "hannah"
+  ],
+  "1Sam.4.11": [
+   "hophni",
+   "phinehas-eli"
+  ],
+  "1Sam.4.18": [
+   "eli"
+  ],
+  "1Sam.4.21": [
+   "ichabod"
+  ],
+  "1Sam.7.15": [
+   "samuel"
+  ],
+  "1Sam.10.1": [
+   "samuel",
+   "saul-king"
+  ],
+  "1Sam.10.24": [
+   "saul-king"
+  ],
+  "1Sam.13.2": [
+   "jonathan"
+  ],
+  "1Sam.14.50": [
+   "abner"
+  ],
+  "1Sam.15.8": [
+   "agag"
+  ],
+  "1Sam.16.13": [
+   "david"
+  ],
+  "1Sam.17.4": [
+   "goliath"
+  ],
+  "1Sam.17.12": [
+   "jesse"
+  ],
+  "1Sam.17.13": [
+   "eliab",
+   "abinadab",
+   "shammah"
+  ],
+  "1Sam.18.27": [
+   "michal"
+  ],
+  "1Sam.21.1": [
+   "ahimelech"
+  ],
+  "1Sam.21.10": [
+   "achish"
+  ],
+  "1Sam.22.9": [
+   "doeg"
+  ],
+  "1Sam.22.20": [
+   "abiathar"
+  ],
+  "1Sam.25.2": [
+   "nabal"
+  ],
+  "1Sam.25.3": [
+   "abigail",
+   "nabal"
+  ],
+  "1Sam.25.42": [
+   "abigail"
+  ],
+  "1Sam.25.43": [
+   "ahinoam"
+  ],
+  "1Sam.28.7": [
+   "witch-endor"
+  ],
+  "1Sam.31.2": [
+   "jonathan"
+  ],
+  "2Sam.2.8": [
+   "abner",
+   "ish-bosheth"
+  ],
+  "2Sam.2.13": [
+   "joab"
+  ],
+  "2Sam.2.18": [
+   "abishai",
+   "asahel",
+   "zeruiah"
+  ],
+  "2Sam.3.2": [
+   "amnon"
+  ],
+  "2Sam.3.3": [
+   "absalom"
+  ],
+  "2Sam.3.7": [
+   "rizpah"
+  ],
+  "2Sam.5.3": [
+   "david"
+  ],
+  "2Sam.5.11": [
+   "hiram"
+  ],
+  "2Sam.7.2": [
+   "nathan"
+  ],
+  "2Sam.9.6": [
+   "mephibosheth"
+  ],
+  "2Sam.11.3": [
+   "bathsheba",
+   "uriah"
+  ],
+  "2Sam.12.24": [
+   "bathsheba"
+  ],
+  "2Sam.13.1": [
+   "amnon",
+   "tamar-david"
+  ],
+  "2Sam.15.10": [
+   "absalom"
+  ],
+  "2Sam.15.12": [
+   "ahithophel"
+  ],
+  "2Sam.15.19": [
+   "ittai"
+  ],
+  "2Sam.15.24": [
+   "zadok"
+  ],
+  "2Sam.15.32": [
+   "hushai"
+  ],
+  "2Sam.16.5": [
+   "shimei"
+  ],
+  "2Sam.17.25": [
+   "amasa"
+  ],
+  "2Sam.21.8": [
+   "rizpah"
+  ],
+  "2Sam.23.20": [
+   "benaiah"
+  ],
+  "2Sam.24.18": [
+   "araunah"
+  ],
+  "1Kgs.1.3": [
+   "abishag"
+  ],
+  "1Kgs.1.5": [
+   "adonijah"
+  ],
+  "1Kgs.1.39": [
+   "solomon",
+   "zadok"
+  ],
+  "1Kgs.2.27": [
+   "abiathar"
+  ],
+  "1Kgs.2.35": [
+   "benaiah"
+  ],
+  "1Kgs.5.1": [
+   "hiram"
+  ],
+  "1Kgs.10.1": [
+   "queen-sheba"
+  ],
+  "1Kgs.11.14": [
+   "hadad"
+  ],
+  "1Kgs.11.26": [
+   "jeroboam"
+  ],
+  "1Kgs.11.29": [
+   "ahijah"
+  ],
+  "1Kgs.11.42": [
+   "solomon"
+  ],
+  "1Kgs.12.1": [
+   "rehoboam"
+  ],
+  "1Kgs.12.16": [
+   "rehoboam"
+  ],
+  "1Kgs.12.17": [
+   "rehoboam"
+  ],
+  "1Kgs.12.18": [
+   "rehoboam"
+  ],
+  "1Kgs.12.19": [
+   "rehoboam"
+  ],
+  "1Kgs.12.20": [
+   "jeroboam",
+   "rehoboam"
+  ],
+  "1Kgs.15.8": [
+   "asa"
+  ],
+  "1Kgs.15.16": [
+   "baasha"
+  ],
+  "1Kgs.15.18": [
+   "benhadad"
+  ],
+  "1Kgs.15.27": [
+   "baasha"
+  ],
+  "1Kgs.16.16": [
+   "omri"
+  ],
+  "1Kgs.16.17": [
+   "omri"
+  ],
+  "1Kgs.16.29": [
+   "ahab"
+  ],
+  "1Kgs.16.31": [
+   "jezebel"
+  ],
+  "1Kgs.17.1": [
+   "elijah"
+  ],
+  "1Kgs.17.9": [
+   "widow-zarephath"
+  ],
+  "1Kgs.17.10": [
+   "widow-zarephath"
+  ],
+  "1Kgs.18.3": [
+   "obadiah-servant"
+  ],
+  "1Kgs.18.4": [
+   "obadiah-servant"
+  ],
+  "1Kgs.19.16": [
+   "elisha"
+  ],
+  "1Kgs.20.1": [
+   "benhadad"
+  ],
+  "1Kgs.21.1": [
+   "naboth"
+  ],
+  "1Kgs.21.2": [
+   "naboth"
+  ],
+  "1Kgs.22.8": [
+   "micaiah"
+  ],
+  "2Kgs.1.17": [
+   "jehoram-israel"
+  ],
+  "2Kgs.1.18": [
+   "ahaziah-israel"
+  ],
+  "2Kgs.2.11": [
+   "elijah"
+  ],
+  "2Kgs.3.1": [
+   "jehoram-israel"
+  ],
+  "2Kgs.4.8": [
+   "shunammite"
+  ],
+  "2Kgs.4.12": [
+   "gehazi"
+  ],
+  "2Kgs.4.14": [
+   "gehazi"
+  ],
+  "2Kgs.5.1": [
+   "naaman"
+  ],
+  "2Kgs.8.8": [
+   "hazael"
+  ],
+  "2Kgs.8.12": [
+   "hazael"
+  ],
+  "2Kgs.8.16": [
+   "jehoram-judah"
+  ],
+  "2Kgs.8.24": [
+   "ahaziah-judah"
+  ],
+  "2Kgs.8.25": [
+   "ahaziah-judah"
+  ],
+  "2Kgs.8.26": [
+   "athaliah"
+  ],
+  "2Kgs.9.6": [
+   "jehu"
+  ],
+  "2Kgs.9.7": [
+   "jezebel"
+  ],
+  "2Kgs.10.35": [
+   "jehoahaz"
+  ],
+  "2Kgs.11.1": [
+   "athaliah"
+  ],
+  "2Kgs.11.2": [
+   "joash-judah"
+  ],
+  "2Kgs.12.2": [
+   "jehoiada"
+  ],
+  "2Kgs.12.19": [
+   "joash-judah"
+  ],
+  "2Kgs.13.1": [
+   "jehoahaz"
+  ],
+  "2Kgs.13.14": [
+   "elisha",
+   "joash-israel"
+  ],
+  "2Kgs.13.25": [
+   "joash-israel"
+  ],
+  "2Kgs.14.1": [
+   "amaziah"
+  ],
+  "2Kgs.14.8": [
+   "amaziah"
+  ],
+  "2Kgs.14.25": [
+   "jonah"
+  ],
+  "2Kgs.15.38": [
+   "ahaz"
+  ],
+  "2Kgs.16.1": [
+   "ahaz"
+  ],
+  "2Kgs.18.1": [
+   "hezekiah"
+  ],
+  "2Kgs.18.13": [
+   "hezekiah",
+   "sennacherib"
+  ],
+  "2Kgs.19.36": [
+   "sennacherib"
+  ],
+  "2Kgs.21.1": [
+   "manasseh-king"
+  ],
+  "2Kgs.21.18": [
+   "amon-king"
+  ],
+  "2Kgs.21.19": [
+   "amon-king"
+  ],
+  "2Kgs.22.1": [
+   "josiah"
+  ],
+  "2Kgs.23.34": [
+   "jehoiakim"
+  ],
+  "2Kgs.24.1": [
+   "jehoiakim"
+  ],
+  "2Kgs.24.12": [
+   "jehoiachin"
+  ],
+  "2Kgs.24.15": [
+   "jehoiachin"
+  ],
+  "2Kgs.24.17": [
+   "zedekiah"
+  ],
+  "2Kgs.25.1": [
+   "nebuchadnezzar"
+  ],
+  "2Kgs.25.6": [
+   "zedekiah"
+  ],
+  "2Kgs.25.7": [
+   "zedekiah"
+  ],
+  "2Kgs.25.22": [
+   "gedaliah"
+  ],
+  "2Chr.16.1": [
+   "asa"
+  ],
+  "2Chr.17.1": [
+   "jehoshaphat"
+  ],
+  "2Chr.20.35": [
+   "ahaziah-israel"
+  ],
+  "2Chr.21.5": [
+   "jehoram-judah"
+  ],
+  "2Chr.22.11": [
+   "jehoiada"
+  ],
+  "2Chr.26.1": [
+   "uzziah"
+  ],
+  "2Chr.26.2": [
+   "uzziah"
+  ],
+  "Ezra.1.1": [
+   "cyrus"
+  ],
+  "Ezra.2.2": [
+   "zerubbabel"
+  ],
+  "Ezra.7.1": [
+   "ezra",
+   "artaxerxes"
+  ],
+  "Ezra.7.6": [
+   "ezra"
+  ],
+  "Neh.1.1": [
+   "nehemiah"
+  ],
+  "Neh.2.1": [
+   "nehemiah",
+   "artaxerxes"
+  ],
+  "Neh.2.10": [
+   "sanballat",
+   "tobias"
+  ],
+  "Esth.1.9": [
+   "vashti"
+  ],
+  "Esth.2.5": [
+   "esther",
+   "mordecai"
+  ],
+  "Esth.2.6": [
+   "esther"
+  ],
+  "Esth.2.7": [
+   "esther"
+  ],
+  "Esth.3.1": [
+   "haman"
+  ],
+  "Job.1.1": [
+   "job"
+  ],
+  "Job.2.11": [
+   "eliphaz",
+   "bildad",
+   "zophar"
+  ],
+  "Job.32.2": [
+   "elihu"
+  ],
+  "Prov.30.1": [
+   "agur"
+  ],
+  "Prov.31.1": [
+   "lemuel"
+  ],
+  "Isa.1.1": [
+   "isaiah"
+  ],
+  "Jer.1.2": [
+   "jeremiah"
+  ],
+  "Jer.1.3": [
+   "jeremiah"
+  ],
+  "Jer.25.3": [
+   "josiah"
+  ],
+  "Jer.36.4": [
+   "baruch"
+  ],
+  "Jer.38.7": [
+   "ebed-melech"
+  ],
+  "Ezek.1.1": [
+   "ezekiel"
+  ],
+  "Ezek.1.2": [
+   "ezekiel"
+  ],
+  "Ezek.1.3": [
+   "ezekiel"
+  ],
+  "Dan.1.1": [
+   "daniel",
+   "nebuchadnezzar"
+  ],
+  "Dan.1.2": [
+   "daniel"
+  ],
+  "Dan.1.3": [
+   "daniel"
+  ],
+  "Dan.1.4": [
+   "daniel"
+  ],
+  "Dan.1.5": [
+   "daniel"
+  ],
+  "Dan.1.6": [
+   "daniel",
+   "abednego",
+   "meshach",
+   "shadrach"
+  ],
+  "Dan.1.7": [
+   "abednego",
+   "meshach",
+   "shadrach"
+  ],
+  "Dan.5.30": [
+   "belshazzar"
+  ],
+  "Dan.5.31": [
+   "darius"
+  ],
+  "Dan.6.1": [
+   "darius"
+  ],
+  "Dan.9.21": [
+   "gabriel"
+  ],
+  "Hos.1.1": [
+   "hosea"
+  ],
+  "Joel.1.1": [
+   "joel"
+  ],
+  "Amos.1.1": [
+   "amos"
+  ],
+  "Obad.1.1": [
+   "obadiah"
+  ],
+  "Mic.1.1": [
+   "micah"
+  ],
+  "Nah.1.1": [
+   "nahum"
+  ],
+  "Hab.1.1": [
+   "habakkuk"
+  ],
+  "Hab.1.6": [
+   "habakkuk"
+  ],
+  "Zeph.1.1": [
+   "zephaniah"
+  ],
+  "Hag.1.1": [
+   "haggai",
+   "zerubbabel"
+  ],
+  "Zech.1.1": [
+   "zechariah-prophet"
+  ],
+  "Mal.1.1": [
+   "malachi"
+  ],
+  "Matt.1.16": [
+   "joseph-husband"
+  ],
+  "Matt.1.18": [
+   "joseph-husband"
+  ],
+  "Matt.2.1": [
+   "herod-great"
+  ],
+  "Matt.3.1": [
+   "john-baptist"
+  ],
+  "Matt.4.21": [
+   "john",
+   "james-zebedee",
+   "zebedee"
+  ],
+  "Matt.9.9": [
+   "matthew"
+  ],
+  "Matt.10.3": [
+   "bartholomew",
+   "thaddaeus",
+   "alphaeus"
+  ],
+  "Matt.10.4": [
+   "simon-zealot"
+  ],
+  "Matt.13.55": [
+   "jude"
+  ],
+  "Matt.14.3": [
+   "herodias"
+  ],
+  "Matt.14.6": [
+   "herodias"
+  ],
+  "Matt.14.29": [
+   "peter"
+  ],
+  "Matt.16.16": [
+   "peter"
+  ],
+  "Matt.17.1": [
+   "john"
+  ],
+  "Matt.20.20": [
+   "zebedee"
+  ],
+  "Matt.26.6": [
+   "simon-leper"
+  ],
+  "Matt.27.2": [
+   "pilate"
+  ],
+  "Matt.27.16": [
+   "barabbas"
+  ],
+  "Matt.27.32": [
+   "simon-cyrenian"
+  ],
+  "Matt.27.56": [
+   "mary-clopas"
+  ],
+  "Matt.27.61": [
+   "mary-clopas"
+  ],
+  "Matt.28.1": [
+   "mary-magdalene"
+  ],
+  "Mark.1.16": [
+   "andrew"
+  ],
+  "Mark.3.18": [
+   "thaddaeus"
+  ],
+  "Mark.5.37": [
+   "james-zebedee"
+  ],
+  "Mark.10.46": [
+   "bartimaeus"
+  ],
+  "Mark.14.3": [
+   "simon-leper"
+  ],
+  "Mark.15.21": [
+   "simon-cyrenian",
+   "rufus"
+  ],
+  "Mark.15.40": [
+   "mary-magdalene",
+   "salome"
+  ],
+  "Mark.16.1": [
+   "salome"
+  ],
+  "Luke.1.5": [
+   "herod-great",
+   "zechariah-priest"
+  ],
+  "Luke.1.12": [
+   "zechariah-priest"
+  ],
+  "Luke.1.19": [
+   "gabriel"
+  ],
+  "Luke.1.26": [
+   "gabriel"
+  ],
+  "Luke.1.27": [
+   "mary"
+  ],
+  "Luke.1.41": [
+   "elizabeth"
+  ],
+  "Luke.2.6": [
+   "jesus"
+  ],
+  "Luke.2.7": [
+   "jesus",
+   "mary"
+  ],
+  "Luke.2.25": [
+   "simeon-temple"
+  ],
+  "Luke.2.36": [
+   "anna"
+  ],
+  "Luke.3.1": [
+   "herod-antipas",
+   "pilate"
+  ],
+  "Luke.3.2": [
+   "annas"
+  ],
+  "Luke.3.19": [
+   "herod-antipas"
+  ],
+  "Luke.6.15": [
+   "simon-zealot"
+  ],
+  "Luke.7.36": [
+   "simon-pharisee"
+  ],
+  "Luke.8.3": [
+   "joanna"
+  ],
+  "Luke.10.38": [
+   "martha"
+  ],
+  "Luke.10.40": [
+   "martha"
+  ],
+  "Luke.19.2": [
+   "zacchaeus"
+  ],
+  "Luke.23.18": [
+   "barabbas"
+  ],
+  "Luke.24.18": [
+   "cleopas"
+  ],
+  "John.1.40": [
+   "andrew"
+  ],
+  "John.1.43": [
+   "philip-apostle"
+  ],
+  "John.1.44": [
+   "philip-apostle"
+  ],
+  "John.1.45": [
+   "nathanael"
+  ],
+  "John.3.1": [
+   "nicodemus"
+  ],
+  "John.6.71": [
+   "judas"
+  ],
+  "John.11.1": [
+   "lazarus"
+  ],
+  "John.11.16": [
+   "thomas"
+  ],
+  "John.11.20": [
+   "mary-bethany"
+  ],
+  "John.11.31": [
+   "mary-bethany"
+  ],
+  "John.11.49": [
+   "caiaphas"
+  ],
+  "John.18.10": [
+   "malchus"
+  ],
+  "John.18.13": [
+   "caiaphas",
+   "annas"
+  ],
+  "John.19.39": [
+   "nicodemus"
+  ],
+  "John.20.24": [
+   "thomas"
+  ],
+  "John.21.2": [
+   "nathanael"
+  ],
+  "Acts.1.9": [
+   "jesus"
+  ],
+  "Acts.1.13": [
+   "bartholomew"
+  ],
+  "Acts.1.23": [
+   "matthias"
+  ],
+  "Acts.4.36": [
+   "barnabas"
+  ],
+  "Acts.5.1": [
+   "ananias-jerusalem",
+   "sapphira"
+  ],
+  "Acts.5.3": [
+   "ananias-jerusalem"
+  ],
+  "Acts.5.34": [
+   "gamaliel"
+  ],
+  "Acts.5.36": [
+   "theudas"
+  ],
+  "Acts.5.37": [
+   "judas-galilee"
+  ],
+  "Acts.6.5": [
+   "stephen",
+   "philip-evangelist",
+   "nicanor",
+   "nicolas",
+   "parmenas",
+   "prochorus",
+   "timon"
+  ],
+  "Acts.7.59": [
+   "stephen"
+  ],
+  "Acts.8.9": [
+   "simon-magus"
+  ],
+  "Acts.8.27": [
+   "candace",
+   "ethiopian"
+  ],
+  "Acts.9.4": [
+   "paul"
+  ],
+  "Acts.9.10": [
+   "ananias-damascus"
+  ],
+  "Acts.9.17": [
+   "ananias-damascus"
+  ],
+  "Acts.9.36": [
+   "dorcas"
+  ],
+  "Acts.10.1": [
+   "cornelius"
+  ],
+  "Acts.11.25": [
+   "barnabas"
+  ],
+  "Acts.11.28": [
+   "agabus"
+  ],
+  "Acts.12.1": [
+   "herod-agrippa"
+  ],
+  "Acts.12.12": [
+   "mark",
+   "mary-mark"
+  ],
+  "Acts.12.13": [
+   "rhoda"
+  ],
+  "Acts.13.1": [
+   "manaen",
+   "simeon-niger",
+   "lucius"
+  ],
+  "Acts.13.7": [
+   "sergius"
+  ],
+  "Acts.13.8": [
+   "elymas"
+  ],
+  "Acts.15.13": [
+   "james-lord"
+  ],
+  "Acts.15.22": [
+   "silas"
+  ],
+  "Acts.16.1": [
+   "timothy"
+  ],
+  "Acts.16.14": [
+   "lydia"
+  ],
+  "Acts.16.19": [
+   "silas"
+  ],
+  "Acts.16.27": [
+   "jailer-philippi"
+  ],
+  "Acts.17.5": [
+   "jason"
+  ],
+  "Acts.17.6": [
+   "jason"
+  ],
+  "Acts.17.34": [
+   "damaris",
+   "dionysius"
+  ],
+  "Acts.18.2": [
+   "priscilla"
+  ],
+  "Acts.18.8": [
+   "crispus"
+  ],
+  "Acts.18.12": [
+   "gallio"
+  ],
+  "Acts.18.17": [
+   "sosthenes"
+  ],
+  "Acts.18.24": [
+   "apollos"
+  ],
+  "Acts.19.14": [
+   "sceva"
+  ],
+  "Acts.19.24": [
+   "demetrius-silversmith"
+  ],
+  "Acts.19.29": [
+   "aristarchus",
+   "gaius"
+  ],
+  "Acts.20.4": [
+   "trophimus",
+   "aristarchus"
+  ],
+  "Acts.20.9": [
+   "eutychus"
+  ],
+  "Acts.21.8": [
+   "philip-evangelist"
+  ],
+  "Acts.21.10": [
+   "agabus"
+  ],
+  "Acts.21.16": [
+   "mnason"
+  ],
+  "Acts.21.29": [
+   "trophimus"
+  ],
+  "Acts.24.24": [
+   "drusilla"
+  ],
+  "Acts.24.25": [
+   "felix"
+  ],
+  "Acts.24.27": [
+   "festus"
+  ],
+  "Acts.25.12": [
+   "festus"
+  ],
+  "Acts.25.13": [
+   "agrippa",
+   "bern"
+  ],
+  "Acts.25.23": [
+   "bern"
+  ],
+  "Acts.27.1": [
+   "julius"
+  ],
+  "Acts.27.3": [
+   "julius"
+  ],
+  "Rom.16.1": [
+   "phebe"
+  ],
+  "Rom.16.3": [
+   "aquila",
+   "priscilla"
+  ],
+  "Rom.16.7": [
+   "junia",
+   "andronicus"
+  ],
+  "Rom.16.13": [
+   "rufus"
+  ],
+  "Rom.16.21": [
+   "lucius"
+  ],
+  "Rom.16.22": [
+   "tertus"
+  ],
+  "Rom.16.23": [
+   "gaius-corinth"
+  ],
+  "1Cor.1.1": [
+   "sosthenes"
+  ],
+  "1Cor.1.11": [
+   "chloe"
+  ],
+  "1Cor.1.14": [
+   "crispus",
+   "gaius",
+   "gaius-corinth"
+  ],
+  "1Cor.1.16": [
+   "stephanas"
+  ],
+  "1Cor.16.15": [
+   "stephanas"
+  ],
+  "2Cor.8.6": [
+   "titus"
+  ],
+  "2Cor.12.18": [
+   "titus"
+  ],
+  "Gal.1.19": [
+   "james-lord"
+  ],
+  "Eph.6.21": [
+   "tychicus"
+  ],
+  "Phil.2.25": [
+   "epaphroditus"
+  ],
+  "Phil.4.2": [
+   "euodia",
+   "syntyche"
+  ],
+  "Phil.4.3": [
+   "clement"
+  ],
+  "Phil.4.18": [
+   "epaphroditus"
+  ],
+  "Col.1.7": [
+   "epaphras"
+  ],
+  "Col.4.7": [
+   "tychicus"
+  ],
+  "Col.4.11": [
+   "jesus-justus"
+  ],
+  "Col.4.12": [
+   "epaphras"
+  ],
+  "Col.4.14": [
+   "luke",
+   "demas"
+  ],
+  "Col.4.15": [
+   "nympha"
+  ],
+  "Col.4.17": [
+   "archippus"
+  ],
+  "1Tim.1.2": [
+   "timothy"
+  ],
+  "1Tim.1.20": [
+   "alexander-coppersmith",
+   "hymenaeus"
+  ],
+  "2Tim.1.5": [
+   "eunice",
+   "lois"
+  ],
+  "2Tim.1.16": [
+   "onesiphorus"
+  ],
+  "2Tim.2.17": [
+   "hymenaeus"
+  ],
+  "2Tim.4.10": [
+   "demas"
+  ],
+  "2Tim.4.11": [
+   "luke"
+  ],
+  "2Tim.4.14": [
+   "alexander-coppersmith"
+  ],
+  "2Tim.4.19": [
+   "aquila",
+   "onesiphorus"
+  ],
+  "Titus.3.12": [
+   "artemas"
+  ],
+  "Titus.3.13": [
+   "zenas"
+  ],
+  "Phlm.1.1": [
+   "philemon"
+  ],
+  "Phlm.1.2": [
+   "apphia"
+  ],
+  "Phlm.1.10": [
+   "onesimus"
+  ],
+  "3John.1.1": [
+   "gaius-john"
+  ],
+  "3John.1.12": [
+   "demetrius-john"
+  ],
+  "Jude.1.1": [
+   "jude"
+  ]
+ },
+ "counts": {
+  "people": 391,
+  "withEra": 378,
+  "nullEra": 13,
+  "byEra": {
+   "primeval": 23,
+   "patriarchs": 38,
+   "egypt-exodus": 24,
+   "judges": 40,
+   "united-kingdom": 46,
+   "divided-kingdom": 46,
+   "exile": 13,
+   "return": 13,
+   "intertestamental": 0,
+   "life-of-christ": 44,
+   "early-church": 91,
+   "null": 13
+  }
+ }
+}

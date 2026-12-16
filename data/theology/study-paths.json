@@ -1,0 +1,858 @@
+{
+ "id": "theology-study-paths",
+ "title": "Beginner study paths",
+ "version": 1,
+ "audience": "First-year students. 'facts', 'do', 'task' and 'try' are the simple layer; 'deeper' shows in Advanced mode or on Go deeper.",
+ "refFormat": "Book.chapter.verse (book ids from site/data/books.json)",
+ "note": "Lessons are original. Each lesson states its method or fact with citations, gives one thing to do in the app, and one written task.",
+ "citationFormat": "{src, ref|key|loc, check?}",
+ "paths": [
+  {
+   "id": "start-here",
+   "title": "Start here: studying the Bible in Living Word",
+   "summary": "Five short lessons that set up the habits every later course assumes.",
+   "lessons": [
+    {
+     "id": "two-translations",
+     "title": "Two translations side by side",
+     "facts": [
+      {
+       "text": "Living Word has the King James Version (public domain) and the Berean Standard Bible, which its translators dedicated to the public domain.",
+       "cites": [
+        {
+         "src": "app-credits",
+         "check": "King James Version text: public domain"
+        },
+        {
+         "src": "app-credits",
+         "check": "Berean Standard Bible: dedicated to the public domain"
+        }
+       ]
+      }
+     ],
+     "do": "Open split view and read Romans 3:21–26 in both translations.",
+     "task": "Write down one verse where the two translations differ, and how.",
+     "try": {
+      "label": "Open split view",
+      "href": "#/split"
+     },
+     "glossary": [],
+     "walkthrough": null,
+     "refs": [
+      "Rom.3.25"
+     ]
+    },
+    {
+     "id": "observe-first",
+     "title": "Observe before you interpret",
+     "facts": [
+      {
+       "text": "Seminary guides to exegesis put observation first: work with the text itself before secondary sources, and observe before interpreting.",
+       "cites": [
+        {
+         "src": "covenant-seminary",
+         "loc": "Elements of Exegesis",
+         "check": "This stage involves your interaction with the text, not with secondary sources"
+        },
+        {
+         "src": "covenant-seminary",
+         "loc": "Elements of Exegesis",
+         "check": "Observe before interpreting"
+        }
+       ]
+      }
+     ],
+     "do": "Read Psalm 136 and list what repeats and what changes. Do not explain anything yet.",
+     "task": "Write five observations about Psalm 136.",
+     "try": {
+      "label": "Open Psalm 136",
+      "href": "#/read/Ps/136"
+     },
+     "glossary": [
+      "observation"
+     ],
+     "walkthrough": {
+      "id": "psalm-136",
+      "step": "observe"
+     },
+     "refs": []
+    },
+    {
+     "id": "context",
+     "title": "Read in context",
+     "facts": [
+      {
+       "text": "Context is the words before and after a text that help show its meaning.",
+       "cites": [
+        {
+         "src": "webster1913",
+         "loc": "Context",
+         "check": "which precede or follow a text or quoted sentence"
+        },
+        {
+         "src": "webster1913",
+         "loc": "Context",
+         "check": "throw light upon its meaning"
+        }
+       ]
+      }
+     ],
+     "do": "Read Romans 3:9–31 before you study verses 21–26.",
+     "task": "In one sentence, say what problem verse 20 states.",
+     "try": {
+      "label": "Open Romans 3",
+      "href": "#/read/Rom/3"
+     },
+     "glossary": [
+      "context"
+     ],
+     "walkthrough": {
+      "id": "romans-3-21-26",
+      "step": "context"
+     },
+     "refs": [
+      "Rom.3.20"
+     ]
+    },
+    {
+     "id": "first-word-study",
+     "title": "Your first word study",
+     "facts": [
+      {
+       "text": "A concordance lists where each word appears; concordances keyed to Strong's numbers lead to a short Hebrew or Greek dictionary.",
+       "cites": [
+        {
+         "src": "pts-word-study",
+         "loc": "Step 1",
+         "check": "A Bible concordance is an alphabetical list of the main words used in a particular translation"
+        },
+        {
+         "src": "pts-word-study",
+         "loc": "Step 1",
+         "check": "Concordances using numbering systems will also include a number"
+        }
+       ]
+      }
+     ],
+     "do": "Search H2617 and read the definition, then open three of the verses that use it.",
+     "task": "Write the word's Strong's number, its definition in your own words, and the three verses.",
+     "try": {
+      "label": "Search H2617",
+      "href": "#/search/H2617"
+     },
+     "glossary": [
+      "concordance",
+      "strongs-number",
+      "word-study"
+     ],
+     "walkthrough": {
+      "id": "psalm-136",
+      "step": "words"
+     },
+     "refs": []
+    },
+    {
+     "id": "check-your-work",
+     "title": "Check your work, then save it",
+     "facts": [
+      {
+       "text": "Exegesis guides advise reading commentaries after your own study, then correcting, refining and confirming your reading.",
+       "cites": [
+        {
+         "src": "covenant-seminary",
+         "loc": "Elements of Exegesis",
+         "check": "secondary sources (e.g., commentaries"
+        },
+        {
+         "src": "covenant-seminary",
+         "loc": "Elements of Exegesis",
+         "check": "Correct, refine, and confirm your exegesis based upon your research"
+        }
+       ]
+      },
+      {
+       "text": "The app's Library includes Matthew Henry's Concise Commentary, which is public domain.",
+       "cites": [
+        {
+         "src": "app-credits",
+         "check": "Matthew Henry's Concise Commentary"
+        }
+       ]
+      }
+     ],
+     "do": "Read Matthew Henry on Psalm 136 after your own notes, then save your best observation as a note.",
+     "task": "Note one thing the commentary saw that you missed.",
+     "try": {
+      "label": "Matthew Henry on Psalm 136",
+      "href": "#/library/mhcc/Ps/136"
+     },
+     "glossary": [
+      "commentary"
+     ],
+     "walkthrough": null,
+     "refs": []
+    }
+   ]
+  },
+  {
+   "id": "exegesis-paper",
+   "title": "Your first exegesis paper",
+   "summary": "The phases a seminary library guide sets out for writing an exegetical paper, one lesson each.",
+   "lessons": [
+    {
+     "id": "essay-not-report",
+     "title": "An essay, not a report",
+     "facts": [
+      {
+       "text": "An exegetical paper is a reasoned essay that makes and defends claims about a text, not a report of what others said.",
+       "cites": [
+        {
+         "src": "covenant-seminary",
+         "loc": "Basics",
+         "check": "exegetical paper is an essay, not a report"
+        },
+        {
+         "src": "covenant-seminary",
+         "loc": "Basics",
+         "check": "a reasoned investigation that makes definite assertions"
+        }
+       ]
+      }
+     ],
+     "deeper": {
+      "text": "The same guide lists marks of a good paper, among them clear writing, rigorous argument, balanced judgment and fair handling of opposing views.",
+      "cites": [
+       {
+        "src": "covenant-seminary",
+        "loc": "Basics",
+        "check": "fairness in handling opposing views"
+       },
+       {
+        "src": "covenant-seminary",
+        "loc": "Basics",
+        "check": "rigor in argumentation"
+       }
+      ]
+     },
+     "do": "Read the walkthrough introduction for Romans 3:21–26 and decide what question your paper would answer.",
+     "task": "Write your paper's question in one sentence.",
+     "try": {
+      "label": "Open Romans 3:21",
+      "href": "#/read/Rom/3/21"
+     },
+     "glossary": [
+      "exegesis"
+     ],
+     "walkthrough": null,
+     "refs": []
+    },
+    {
+     "id": "explore-the-text",
+     "title": "Choose a text and explore it",
+     "facts": [
+      {
+       "text": "The first phases are choosing a text, then exploring the text itself before any secondary sources.",
+       "cites": [
+        {
+         "src": "covenant-seminary",
+         "loc": "Elements of Exegesis",
+         "check": "choose a text"
+        },
+        {
+         "src": "covenant-seminary",
+         "loc": "Elements of Exegesis",
+         "check": "This stage involves your interaction with the text, not with secondary sources"
+        }
+       ]
+      }
+     ],
+     "do": "Work through the observe, context and key-word steps of the Romans 3 walkthrough.",
+     "task": "List ten observations and three key words with their Strong's numbers.",
+     "try": {
+      "label": "Open Romans 3:21",
+      "href": "#/read/Rom/3/21"
+     },
+     "glossary": [
+      "observation",
+      "word-study"
+     ],
+     "walkthrough": {
+      "id": "romans-3-21-26",
+      "step": "observe"
+     },
+     "refs": []
+    },
+    {
+     "id": "research",
+     "title": "Research the secondary sources",
+     "facts": [
+      {
+       "text": "Research means building a bibliography: Bible and theological dictionaries, commentaries, articles and books on the passage.",
+       "cites": [
+        {
+         "src": "covenant-seminary",
+         "loc": "Elements of Exegesis",
+         "check": "Bible dictionaries, theological dictionaries"
+        },
+        {
+         "src": "covenant-seminary",
+         "loc": "Elements of Exegesis",
+         "check": "Create and explore your bibliography of sources"
+        }
+       ]
+      }
+     ],
+     "do": "Read Easton's article on justification and Matthew Henry on Romans 3. Note where each agrees or disagrees with your observations.",
+     "task": "Write down two sources and one claim from each that you will test.",
+     "try": {
+      "label": "Easton: Justification",
+      "href": "#/library/easton/Justification"
+     },
+     "glossary": [
+      "commentary",
+      "lexicon"
+     ],
+     "walkthrough": null,
+     "refs": []
+    },
+    {
+     "id": "consolidate",
+     "title": "Consolidate and outline",
+     "facts": [
+      {
+       "text": "Consolidation means correcting, refining and confirming your exegesis from your research, then drafting the outline of your paper.",
+       "cites": [
+        {
+         "src": "covenant-seminary",
+         "loc": "Elements of Exegesis",
+         "check": "Correct, refine, and confirm your exegesis based upon your research"
+        },
+        {
+         "src": "covenant-seminary",
+         "loc": "Elements of Exegesis",
+         "check": "Develop the outline for your paper"
+        }
+       ]
+      }
+     ],
+     "do": "Read the interpret step of the Romans 3 walkthrough and decide how your paper will handle the places where readers differ.",
+     "task": "Write a three-point outline.",
+     "try": {
+      "label": "Open Romans 3:22",
+      "href": "#/read/Rom/3/22"
+     },
+     "glossary": [
+      "interpretation"
+     ],
+     "walkthrough": {
+      "id": "romans-3-21-26",
+      "step": "interpret"
+     },
+     "refs": []
+    },
+    {
+     "id": "write",
+     "title": "Write, credit and edit",
+     "facts": [
+      {
+       "text": "Write the paper in your own words, giving proper credit for others' words and ideas, and leave time for editing.",
+       "cites": [
+        {
+         "src": "covenant-seminary",
+         "loc": "Basics",
+         "check": "written in your own words, with proper credit given"
+        },
+        {
+         "src": "covenant-seminary",
+         "loc": "Elements of Exegesis",
+         "check": "leave time to edit your paper"
+        }
+       ]
+      }
+     ],
+     "do": "Export your notes and use them to draft the paper.",
+     "task": "Draft your opening paragraph.",
+     "try": {
+      "label": "Your notes",
+      "href": "#/study"
+     },
+     "glossary": [],
+     "walkthrough": null,
+     "refs": []
+    }
+   ]
+  },
+  {
+   "id": "word-study-basics",
+   "title": "Word studies without Greek or Hebrew",
+   "summary": "The steps a seminary library guide gives for word studies with a numbered concordance, and the mistakes to avoid.",
+   "lessons": [
+    {
+     "id": "concordance",
+     "title": "Start with a concordance",
+     "facts": [
+      {
+       "text": "A concordance lists a translation's main words alphabetically, with the passages where each one appears.",
+       "cites": [
+        {
+         "src": "pts-word-study",
+         "loc": "Step 1",
+         "check": "alphabetical list of the main words used in a particular translation"
+        },
+        {
+         "src": "webster1913",
+         "loc": "Concordance",
+         "check": "An alphabetical verbal index"
+        }
+       ]
+      }
+     ],
+     "do": "Search the word 'mercy' and scan the results.",
+     "task": "Write down five verses that best show what the word means.",
+     "try": {
+      "label": "Search 'mercy'",
+      "href": "#/search/mercy"
+     },
+     "glossary": [
+      "concordance"
+     ],
+     "walkthrough": null,
+     "refs": []
+    },
+    {
+     "id": "synonyms",
+     "title": "Look up synonyms too",
+     "facts": [
+      {
+       "text": "The guide says to look up synonyms and word variations as well, such as 'compassion', 'mercy' and 'merciful'.",
+       "cites": [
+        {
+         "src": "pts-word-study",
+         "loc": "Step 1",
+         "check": "Be sure to also look up any synonyms"
+        },
+        {
+         "src": "pts-word-study",
+         "loc": "Step 1",
+         "check": "'compassionate,' 'merciful,'"
+        }
+       ]
+      }
+     ],
+     "do": "Search 'compassion' and compare the results with 'mercy'.",
+     "task": "Which verses use both ideas together?",
+     "try": {
+      "label": "Search 'compassion'",
+      "href": "#/search/compassion"
+     },
+     "glossary": [
+      "word-study"
+     ],
+     "walkthrough": null,
+     "refs": []
+    },
+    {
+     "id": "numbers",
+     "title": "Find the Strong's numbers",
+     "facts": [
+      {
+       "text": "One English word can stand for several Hebrew or Greek words, so list every number you find, keeping Old and New Testament lists separate.",
+       "cites": [
+        {
+         "src": "pts-word-study",
+         "loc": "Step 2",
+         "check": "there isn't just one Hebrew or Greek term used"
+        },
+        {
+         "src": "pts-word-study",
+         "loc": "Step 2",
+         "check": "another list of all the different numbers given for the New Testament passages"
+        }
+       ]
+      }
+     ],
+     "do": "Tap 'mercy' in Psalm 136:1 and in Luke 6:36 and compare the numbers.",
+     "task": "Write each number with its short definition.",
+     "try": {
+      "label": "Open Psalm 136:1",
+      "href": "#/read/Ps/136/1"
+     },
+     "glossary": [
+      "strongs-number",
+      "lexicon"
+     ],
+     "walkthrough": null,
+     "refs": [
+      "Ps.136.1",
+      "Luke.6.36"
+     ]
+    },
+    {
+     "id": "transliteration",
+     "title": "Write down the transliteration",
+     "facts": [
+      {
+       "text": "Next to each number, note the word in English letters, as in charis for χάρις (grace).",
+       "cites": [
+        {
+         "src": "pts-word-study",
+         "loc": "Step 2",
+         "check": "Find the Transliteration for Each Hebrew and Greek Word"
+        },
+        {
+         "src": "strongs",
+         "loc": "G5485",
+         "check": "charis"
+        }
+       ]
+      }
+     ],
+     "do": "Search G26 and G25 and write both transliterations.",
+     "task": "How are agape and agapao related, according to Strong?",
+     "try": {
+      "label": "Search G26",
+      "href": "#/search/G26"
+     },
+     "glossary": [
+      "transliteration"
+     ],
+     "walkthrough": {
+      "id": "1-john-4-7-12",
+      "step": "words"
+     },
+     "refs": []
+    },
+    {
+     "id": "avoid-fallacies",
+     "title": "Avoid the common mistakes",
+     "facts": [
+      {
+       "text": "Two common errors: the root fallacy (thinking a word's parts or origin fix its meaning) and semantic anachronism (reading a later meaning back into an older text).",
+       "cites": [
+        {
+         "src": "wls-carson",
+         "loc": "Word Study Fallacies",
+         "check": "root fallacy"
+        },
+        {
+         "src": "wls-carson",
+         "loc": "Word Study Fallacies",
+         "check": "semantic anachronism"
+        }
+       ]
+      },
+      {
+       "text": "Carson's example: Greek dunamis (power) is the root of English 'dynamite', but Paul did not mean dynamite.",
+       "cites": [
+        {
+         "src": "wls-carson",
+         "loc": "Word Study Fallacies",
+         "check": "dynamite"
+        },
+        {
+         "src": "strongs",
+         "loc": "G1411",
+         "check": "dunamis"
+        }
+       ]
+      }
+     ],
+     "do": "Search G1411 and read three verses. Describe the word's meaning from the verses, not from English 'dynamite'.",
+     "task": "Write one sentence that would be a root fallacy, and one that avoids it.",
+     "try": {
+      "label": "Search G1411",
+      "href": "#/search/G1411"
+     },
+     "glossary": [
+      "word-study"
+     ],
+     "walkthrough": {
+      "id": "1-john-4-7-12",
+      "step": "words"
+     },
+     "refs": []
+    }
+   ]
+  },
+  {
+   "id": "map-of-theology",
+   "title": "A map of theology",
+   "summary": "The main fields and documents a first-year student meets, and how to handle the places Christians differ.",
+   "lessons": [
+    {
+     "id": "biblical-theology",
+     "title": "Biblical theology",
+     "facts": [
+      {
+       "text": "Biblical theology studies how the Bible's themes develop along its storyline.",
+       "cites": [
+        {
+         "src": "sebts-biblical-theology",
+         "loc": "How To Use This Guide",
+         "check": "the study of biblical themes as they are developed in the storyline of the Scriptures"
+        }
+       ]
+      }
+     ],
+     "do": "Pick one theme, such as covenant, and follow it with the glossary refs from Genesis to Jeremiah.",
+     "task": "List the covenant verses in Bible order with one line each.",
+     "try": {
+      "label": "Open Genesis 9:9",
+      "href": "#/read/Gen/9/9"
+     },
+     "glossary": [
+      "biblical-theology",
+      "covenant"
+     ],
+     "walkthrough": null,
+     "refs": [
+      "Gen.9.9",
+      "Gen.17.7",
+      "Jer.31.31"
+     ]
+    },
+    {
+     "id": "systematic-theology",
+     "title": "Systematic theology",
+     "facts": [
+      {
+       "text": "Systematic theology arranges what the Bible teaches by topic, into an orderly account of Christian doctrine.",
+       "cites": [
+        {
+         "src": "wiki-systematic-theology",
+         "loc": "lead",
+         "check": "what the Bible teaches about certain topics"
+        },
+        {
+         "src": "wiki-systematic-theology",
+         "loc": "lead",
+         "check": "orderly, rational, and coherent account"
+        }
+       ]
+      }
+     ],
+     "do": "Open the app's Doctrines and read one doctrine with its proof texts.",
+     "task": "For one proof text, read the verses around it and note whether the context supports the point.",
+     "try": {
+      "label": "Doctrines",
+      "href": "#/library/doctrines"
+     },
+     "glossary": [
+      "systematic-theology",
+      "theology"
+     ],
+     "walkthrough": null,
+     "refs": []
+    },
+    {
+     "id": "creeds",
+     "title": "Creeds, confessions and catechisms",
+     "facts": [
+      {
+       "text": "A creed is a short summary of belief; a confession of faith is a church's fuller written statement; a catechism teaches by questions and answers.",
+       "cites": [
+        {
+         "src": "webster1913",
+         "loc": "Creed",
+         "check": "A definite summary of what is believed"
+        },
+        {
+         "src": "webster1913",
+         "loc": "Creed",
+         "check": "a confession of faith for public use"
+        },
+        {
+         "src": "webster1913",
+         "loc": "Catechism",
+         "check": "A form of instruction by means of questions and answers"
+        }
+       ]
+      }
+     ],
+     "do": "Read the Apostles' Creed and the Nicene Creed in the Library.",
+     "task": "List three lines of the Nicene Creed and a verse behind each.",
+     "try": {
+      "label": "Read the creeds",
+      "href": "#/library/creeds"
+     },
+     "glossary": [
+      "creed",
+      "confession-of-faith",
+      "catechism"
+     ],
+     "walkthrough": null,
+     "refs": []
+    },
+    {
+     "id": "church-history",
+     "title": "Councils and Church Fathers",
+     "facts": [
+      {
+       "text": "The first ecumenical council met at Nicaea in AD 325; the Church Fathers were early Christian writers whose work shaped doctrine.",
+       "cites": [
+        {
+         "src": "wiki-ecumenical-council",
+         "loc": "list",
+         "check": "The First Council of Nicaea (325)"
+        },
+        {
+         "src": "wiki-church-fathers",
+         "loc": "lead",
+         "check": "ancient and influential Christian theologians and writers"
+        }
+       ]
+      }
+     ],
+     "do": "Read the glossary entries for ecumenical council and Church Fathers, then reread the Nicene Creed.",
+     "task": "Write one question about church history to bring to class.",
+     "try": {
+      "label": "Read the creeds",
+      "href": "#/library/creeds"
+     },
+     "glossary": [
+      "ecumenical-council",
+      "church-fathers"
+     ],
+     "walkthrough": null,
+     "refs": []
+    },
+    {
+     "id": "where-christians-differ",
+     "title": "Where Christians differ",
+     "facts": [
+      {
+       "text": "On some questions Bible-believing traditions hold different views, such as who should be baptized and how to read the millennium in Revelation 20. Their own confessions state their positions.",
+       "cites": [
+        {
+         "src": "wcf",
+         "loc": "28.4",
+         "check": "infants of one, or both, believing parents, are to be baptized"
+        },
+        {
+         "src": "lbc1689",
+         "loc": "29",
+         "check": "are the only proper subjects of this ordinance"
+        },
+        {
+         "src": "wiki-millennialism",
+         "loc": "Contemporary",
+         "check": "Premillennialism sees Christ's second advent as preceding the millennium"
+        }
+       ]
+      }
+     ],
+     "do": "Open three glossary entries marked 'Views differ' and read each view in its own words.",
+     "task": "For one disputed topic, write each view's strongest verse.",
+     "try": {
+      "label": "Open Revelation 20",
+      "href": "#/read/Rev/20"
+     },
+     "glossary": [
+      "baptism",
+      "lords-supper",
+      "millennium",
+      "covenant-theology",
+      "dispensationalism",
+      "justification"
+     ],
+     "walkthrough": null,
+     "refs": []
+    }
+   ]
+  }
+ ],
+ "counts": {
+  "paths": 4,
+  "lessons": 20,
+  "facts": 22
+ },
+ "sources": {
+  "app-credits": {
+   "title": "Living Word CREDITS.md (data provenance of the app's own files)",
+   "kind": "credits",
+   "license": "App documentation"
+  },
+  "covenant-seminary": {
+   "title": "Covenant Theological Seminary library, \"Writing Exegetical Papers\"",
+   "kind": "cached",
+   "cache": "covenant_exegetical.md",
+   "license": "Copyright its owner; cited only",
+   "url": "https://covenantseminary.libguides.com/exegetical-papers"
+  },
+  "lbc1689": {
+   "title": "Second London Baptist Confession of Faith (1689)",
+   "kind": "cached",
+   "cachePattern": "lbc1689_{loc}.md",
+   "license": "Confession text public domain; cited by chapter.paragraph",
+   "url": "https://www.the1689confession.com/1689/chapter-29"
+  },
+  "pts-word-study": {
+   "title": "Pittsburgh Theological Seminary library, \"How To Do A Word Study Without Knowing Hebrew Or Greek\"",
+   "kind": "cached",
+   "cache": "pts_wordstudy.md",
+   "license": "Copyright its owner; cited only",
+   "url": "https://guides.pts.edu/biblestudytools/howtodoawordstudy"
+  },
+  "sebts-biblical-theology": {
+   "title": "Southeastern Baptist Theological Seminary library, \"Biblical Theology\" guide",
+   "kind": "cached",
+   "cache": "sebts_bt.md",
+   "license": "Copyright its owner; cited only",
+   "url": "https://library.sebts.edu/c.php?g=520233"
+  },
+  "strongs": {
+   "title": "James Strong, Exhaustive Concordance Hebrew and Greek dictionaries (1890), as shipped in site/data/strongs",
+   "kind": "strongs",
+   "license": "Public domain (CrossWire SWORD modules)"
+  },
+  "wcf": {
+   "title": "Westminster Confession of Faith (1646), text as published by the Orthodox Presbyterian Church",
+   "kind": "cached",
+   "cache": "wcf_opc.md",
+   "license": "Confession text public domain; cited by chapter.section",
+   "url": "https://www.opc.org/wcf.html"
+  },
+  "webster1913": {
+   "title": "Webster's Revised Unabridged Dictionary (1913)",
+   "kind": "cached",
+   "cachePattern": "w1913_{loc}.md",
+   "license": "Public domain",
+   "url": "https://www.websters1913.com/"
+  },
+  "wiki-church-fathers": {
+   "title": "Wikipedia, \"Church Fathers\" (accessed 2026-12-15)",
+   "kind": "cached",
+   "cache": "wiki_fathers.md",
+   "license": "CC BY-SA 4.0; cited only",
+   "url": "https://en.wikipedia.org/wiki/Church_Fathers"
+  },
+  "wiki-ecumenical-council": {
+   "title": "Wikipedia, \"Ecumenical council\" (accessed 2026-12-15)",
+   "kind": "cached",
+   "cache": "wiki_councils.md",
+   "license": "CC BY-SA 4.0; cited only",
+   "url": "https://en.wikipedia.org/wiki/Ecumenical_council"
+  },
+  "wiki-millennialism": {
+   "title": "Wikipedia, \"Millennialism\" (accessed 2026-12-15)",
+   "kind": "cached",
+   "cache": "wiki_millennialism.md",
+   "license": "CC BY-SA 4.0; cited only",
+   "url": "https://en.wikipedia.org/wiki/Millennialism"
+  },
+  "wiki-systematic-theology": {
+   "title": "Wikipedia, \"Systematic theology\" (accessed 2026-12-15)",
+   "kind": "cached",
+   "cache": "wiki_systematic.md",
+   "license": "CC BY-SA 4.0; cited only",
+   "url": "https://en.wikipedia.org/wiki/Systematic_theology"
+  },
+  "wls-carson": {
+   "title": "Wisconsin Lutheran Seminary, review of D. A. Carson, Exegetical Fallacies (1996)",
+   "kind": "cached",
+   "cache": "wls_carson.md",
+   "license": "Copyright its owner; cited only",
+   "url": "https://www.wls.edu/review-exegetical-fallacies/"
+  }
+ }
+}

@@ -1,0 +1,2763 @@
+{
+ "id": "timeline-events",
+ "title": "Living Timeline events",
+ "version": 1,
+ "yearNumbering": "BC years are positive; AD years are stored as 1-year (AD 33 = -32), matching chrono.js yr().",
+ "dateBasisLegend": {
+  "traditional": "Ussher's Annals (Annales Veteris Testamenti), cited by paragraph",
+  "approximate": "Scholarly range or conventional date",
+  "null": "No verified date; placed by sequence (seq) only"
+ },
+ "linksNote": "links.prophecyThreads / battles / dugUp are ids in those packs. people and place are ids in the app catalog and places.json (the people-places pack is keyed by these same ids).",
+ "events": [
+  {
+   "id": "creation",
+   "seq": 1,
+   "name": "Creation",
+   "era": "primeval",
+   "refs": [
+    "Gen.1.1-31",
+    "Gen.2.1-3"
+   ],
+   "dateBasis": "traditional",
+   "y": 4004,
+   "label": "4004 BC",
+   "traditional": {
+    "year": 4004,
+    "label": "4004 BC",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": null,
+     "yearHeading": "4004 BC",
+     "line": 11
+    }
+   },
+   "approximate": null,
+   "disputed": false,
+   "disputeNote": null,
+   "people": [
+    "adam",
+    "eve"
+   ],
+   "place": "eden",
+   "scene": "gen-1-creation",
+   "links": {
+    "prophecyThreads": [],
+    "battles": [],
+    "dugUp": [],
+    "people": [
+     "adam",
+     "eve"
+    ],
+    "places": [
+     "eden"
+    ]
+   },
+   "note": "Traditional date from Ussher. No scholarly calendar date is given for creation."
+  },
+  {
+   "id": "the-flood",
+   "seq": 2,
+   "name": "The Flood",
+   "era": "primeval",
+   "refs": [
+    "Gen.7.11-24",
+    "Gen.8.13-14"
+   ],
+   "dateBasis": "traditional",
+   "y": 2349,
+   "label": "2349 BC",
+   "traditional": {
+    "year": 2349,
+    "label": "2349 BC",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "35",
+     "yearHeading": "2349 BC",
+     "line": 121
+    }
+   },
+   "approximate": null,
+   "disputed": false,
+   "disputeNote": null,
+   "people": [
+    "noah"
+   ],
+   "place": "ararat",
+   "scene": "gen-6-noah",
+   "links": {
+    "prophecyThreads": [],
+    "battles": [],
+    "dugUp": [],
+    "people": [
+     "noah"
+    ],
+    "places": [
+     "ararat"
+    ]
+   },
+   "note": "Ussher dates the Flood to 2349 BC; the ark left in the next year, which he labels 2348 BC (the year used by the app's current \"The Flood\" event)."
+  },
+  {
+   "id": "babel",
+   "seq": 3,
+   "name": "The Tower of Babel",
+   "era": "patriarchs",
+   "refs": [
+    "Gen.11.1-9"
+   ],
+   "dateBasis": "traditional",
+   "y": 2247,
+   "label": "about 2247 BC",
+   "traditional": {
+    "year": 2247,
+    "label": "about 2247 BC",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "47",
+     "yearHeading": "2247 BC",
+     "line": 155
+    }
+   },
+   "approximate": null,
+   "disputed": true,
+   "disputeNote": "Ussher puts the building of Babel in the year of Peleg's birth (2247 BC) but notes that the dispersion led by Joktan's sons must have come some years later. The app's current event says \"about 2242 BC\".",
+   "people": [
+    "nimrod"
+   ],
+   "place": "babylon",
+   "scene": "gen-11-babel",
+   "links": {
+    "prophecyThreads": [],
+    "battles": [],
+    "dugUp": [],
+    "people": [
+     "nimrod"
+    ],
+    "places": [
+     "babylon"
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "abraham-called",
+   "seq": 4,
+   "name": "Abraham called",
+   "era": "patriarchs",
+   "refs": [
+    "Gen.12.1-6"
+   ],
+   "dateBasis": "traditional",
+   "y": 1921,
+   "label": "1921 BC",
+   "traditional": {
+    "year": 1921,
+    "label": "1921 BC",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "72",
+     "yearHeading": "1921 BC",
+     "line": 253
+    }
+   },
+   "approximate": null,
+   "disputed": false,
+   "disputeNote": null,
+   "people": [
+    "abraham",
+    "sarah",
+    "lot"
+   ],
+   "place": "haran",
+   "scene": null,
+   "links": {
+    "prophecyThreads": [],
+    "battles": [],
+    "dugUp": [],
+    "people": [
+     "abraham",
+     "sarah",
+     "lot"
+    ],
+    "places": [
+     "haran"
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "abram-rescues-lot",
+   "seq": 5,
+   "name": "Abram rescues Lot",
+   "era": "patriarchs",
+   "refs": [
+    "Gen.14.1-16"
+   ],
+   "dateBasis": "traditional",
+   "y": 1912,
+   "label": "1912 BC",
+   "traditional": {
+    "year": 1912,
+    "label": "1912 BC",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "76",
+     "yearHeading": "1912 BC",
+     "line": 267
+    }
+   },
+   "approximate": null,
+   "disputed": false,
+   "disputeNote": null,
+   "people": [
+    "abraham",
+    "lot",
+    "melchizedek"
+   ],
+   "place": null,
+   "scene": null,
+   "links": {
+    "prophecyThreads": [],
+    "battles": [
+     "abram-rescues-lot"
+    ],
+    "dugUp": [],
+    "people": [
+     "abraham",
+     "lot",
+     "melchizedek"
+    ],
+    "places": []
+   },
+   "note": null
+  },
+  {
+   "id": "sodom-destroyed",
+   "seq": 6,
+   "name": "Sodom and Gomorrah destroyed",
+   "era": "patriarchs",
+   "refs": [
+    "Gen.19.24-25"
+   ],
+   "dateBasis": "traditional",
+   "y": 1897,
+   "label": "1897 BC",
+   "traditional": {
+    "year": 1897,
+    "label": "1897 BC",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "82",
+     "yearHeading": "1897 BC",
+     "line": 287
+    }
+   },
+   "approximate": null,
+   "disputed": false,
+   "disputeNote": null,
+   "people": [],
+   "place": "sodom",
+   "scene": null,
+   "links": {
+    "prophecyThreads": [],
+    "battles": [],
+    "dugUp": [],
+    "people": [],
+    "places": [
+     "sodom"
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "isaac-born",
+   "seq": 7,
+   "name": "Isaac born",
+   "era": "patriarchs",
+   "refs": [
+    "Gen.21.1-5"
+   ],
+   "dateBasis": "traditional",
+   "y": 1896,
+   "label": "1896 BC",
+   "traditional": {
+    "year": 1896,
+    "label": "1896 BC",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "85",
+     "yearHeading": "1896 BC",
+     "line": 295
+    }
+   },
+   "approximate": null,
+   "disputed": false,
+   "disputeNote": null,
+   "people": [
+    "abraham",
+    "sarah",
+    "isaac"
+   ],
+   "place": null,
+   "scene": null,
+   "links": {
+    "prophecyThreads": [],
+    "battles": [],
+    "dugUp": [],
+    "people": [
+     "abraham",
+     "sarah",
+     "isaac"
+    ],
+    "places": []
+   },
+   "note": null
+  },
+  {
+   "id": "abraham-offers-isaac",
+   "seq": 8,
+   "name": "Abraham offers Isaac",
+   "era": "patriarchs",
+   "refs": [
+    "Gen.22.1-14"
+   ],
+   "dateBasis": "traditional",
+   "y": 1871,
+   "label": "1871 BC",
+   "traditional": {
+    "year": 1871,
+    "label": "1871 BC",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "90",
+     "yearHeading": "1871 BC",
+     "line": 313
+    }
+   },
+   "approximate": null,
+   "disputed": false,
+   "disputeNote": null,
+   "people": [
+    "abraham",
+    "isaac"
+   ],
+   "place": null,
+   "scene": "gen-22-abraham-isaac",
+   "links": {
+    "prophecyThreads": [],
+    "battles": [],
+    "dugUp": [],
+    "people": [
+     "abraham",
+     "isaac"
+    ],
+    "places": []
+   },
+   "note": null
+  },
+  {
+   "id": "jacob-and-esau-born",
+   "seq": 9,
+   "name": "Jacob and Esau born",
+   "era": "patriarchs",
+   "refs": [
+    "Gen.25.24-26"
+   ],
+   "dateBasis": "traditional",
+   "y": 1836,
+   "label": "1836 BC",
+   "traditional": {
+    "year": 1836,
+    "label": "1836 BC",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "98",
+     "yearHeading": "1836 BC",
+     "line": 337
+    }
+   },
+   "approximate": null,
+   "disputed": false,
+   "disputeNote": null,
+   "people": [
+    "isaac",
+    "rebekah",
+    "jacob",
+    "esau"
+   ],
+   "place": null,
+   "scene": null,
+   "links": {
+    "prophecyThreads": [],
+    "battles": [],
+    "dugUp": [],
+    "people": [
+     "isaac",
+     "rebekah",
+     "jacob",
+     "esau"
+    ],
+    "places": []
+   },
+   "note": null
+  },
+  {
+   "id": "jacobs-ladder",
+   "seq": 10,
+   "name": "Jacob's dream at Bethel",
+   "era": "patriarchs",
+   "refs": [
+    "Gen.28.10-19"
+   ],
+   "dateBasis": "traditional",
+   "y": 1760,
+   "label": "1760 BC",
+   "traditional": {
+    "year": 1760,
+    "label": "1760 BC",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "112",
+     "yearHeading": "1760 BC",
+     "line": 389
+    }
+   },
+   "approximate": null,
+   "disputed": false,
+   "disputeNote": null,
+   "people": [
+    "jacob"
+   ],
+   "place": "bethel",
+   "scene": null,
+   "links": {
+    "prophecyThreads": [],
+    "battles": [],
+    "dugUp": [],
+    "people": [
+     "jacob"
+    ],
+    "places": [
+     "bethel"
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "joseph-sold",
+   "seq": 11,
+   "name": "Joseph sold into Egypt",
+   "era": "egypt-exodus",
+   "refs": [
+    "Gen.37.23-28"
+   ],
+   "dateBasis": "traditional",
+   "y": 1728,
+   "label": "1728 BC",
+   "traditional": {
+    "year": 1728,
+    "label": "1728 BC",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "128",
+     "yearHeading": "1728 BC",
+     "line": 437
+    }
+   },
+   "approximate": null,
+   "disputed": false,
+   "disputeNote": null,
+   "people": [
+    "joseph"
+   ],
+   "place": null,
+   "scene": null,
+   "links": {
+    "prophecyThreads": [],
+    "battles": [],
+    "dugUp": [],
+    "people": [
+     "joseph"
+    ],
+    "places": []
+   },
+   "note": null
+  },
+  {
+   "id": "jacob-goes-to-egypt",
+   "seq": 12,
+   "name": "Jacob's family goes down to Egypt",
+   "era": "egypt-exodus",
+   "refs": [
+    "Gen.46.1-7",
+    "Gen.47.11"
+   ],
+   "dateBasis": "traditional",
+   "y": 1706,
+   "label": "1706 BC",
+   "traditional": {
+    "year": 1706,
+    "label": "1706 BC",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "138",
+     "yearHeading": "1706 BC",
+     "line": 469
+    }
+   },
+   "approximate": null,
+   "disputed": false,
+   "disputeNote": null,
+   "people": [
+    "jacob",
+    "joseph"
+   ],
+   "place": "goshen",
+   "scene": null,
+   "links": {
+    "prophecyThreads": [],
+    "battles": [],
+    "dugUp": [],
+    "people": [
+     "jacob",
+     "joseph"
+    ],
+    "places": [
+     "goshen"
+    ]
+   },
+   "note": "The app's current \"Joseph in Egypt\" event uses this same year."
+  },
+  {
+   "id": "moses-born",
+   "seq": 13,
+   "name": "Moses born",
+   "era": "egypt-exodus",
+   "refs": [
+    "Exod.2.1-10"
+   ],
+   "dateBasis": "traditional",
+   "y": 1571,
+   "label": "1571 BC",
+   "traditional": {
+    "year": 1571,
+    "label": "1571 BC",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "162",
+     "yearHeading": "1571 BC",
+     "line": 557
+    }
+   },
+   "approximate": null,
+   "disputed": false,
+   "disputeNote": null,
+   "people": [
+    "moses",
+    "jochebed",
+    "miriam"
+   ],
+   "place": null,
+   "scene": null,
+   "links": {
+    "prophecyThreads": [],
+    "battles": [],
+    "dugUp": [],
+    "people": [
+     "moses",
+     "jochebed",
+     "miriam"
+    ],
+    "places": []
+   },
+   "note": null
+  },
+  {
+   "id": "burning-bush",
+   "seq": 14,
+   "name": "The burning bush",
+   "era": "egypt-exodus",
+   "refs": [
+    "Exod.3.1-10"
+   ],
+   "dateBasis": "traditional",
+   "y": 1491,
+   "label": "1491 BC",
+   "traditional": {
+    "year": 1491,
+    "label": "1491 BC",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "172",
+     "yearHeading": "1491 BC",
+     "line": 591
+    }
+   },
+   "approximate": null,
+   "disputed": false,
+   "disputeNote": null,
+   "people": [
+    "moses"
+   ],
+   "place": "sinai",
+   "scene": null,
+   "links": {
+    "prophecyThreads": [],
+    "battles": [],
+    "dugUp": [],
+    "people": [
+     "moses"
+    ],
+    "places": [
+     "sinai"
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "the-exodus",
+   "seq": 15,
+   "name": "The Exodus and Red Sea",
+   "era": "egypt-exodus",
+   "refs": [
+    "Exod.12.37-42",
+    "Exod.14.21-31"
+   ],
+   "dateBasis": "traditional",
+   "y": 1491,
+   "label": "1491 BC",
+   "traditional": {
+    "year": 1491,
+    "label": "1491 BC",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "190",
+     "yearHeading": "1491 BC",
+     "line": 629
+    }
+   },
+   "approximate": null,
+   "disputed": true,
+   "disputeNote": "Scholars place the Exodus either in the 15th century BC (early date, about 1446 BC) or in the 13th century BC (late date, about the reign of Ramesses II). The date shown is Ussher's traditional date.",
+   "people": [
+    "moses",
+    "aaron"
+   ],
+   "place": "red-sea",
+   "scene": "exod-14-red-sea",
+   "links": {
+    "prophecyThreads": [],
+    "battles": [],
+    "dugUp": [
+     "merneptah-stele"
+    ],
+    "people": [
+     "moses",
+     "aaron"
+    ],
+    "places": [
+     "red-sea"
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "law-at-sinai",
+   "seq": 16,
+   "name": "The Law given at Sinai",
+   "era": "egypt-exodus",
+   "refs": [
+    "Exod.19.1-6",
+    "Exod.20.1-17"
+   ],
+   "dateBasis": "traditional",
+   "y": 1491,
+   "label": "1491 BC",
+   "traditional": {
+    "year": 1491,
+    "label": "1491 BC",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "194",
+     "yearHeading": "1491 BC",
+     "line": 637
+    }
+   },
+   "approximate": null,
+   "disputed": true,
+   "disputeNote": "Depends on the date of the Exodus (early or late date).",
+   "people": [
+    "moses"
+   ],
+   "place": "sinai",
+   "scene": null,
+   "links": {
+    "prophecyThreads": [],
+    "battles": [],
+    "dugUp": [],
+    "people": [
+     "moses"
+    ],
+    "places": [
+     "sinai"
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "moses-dies",
+   "seq": 17,
+   "name": "Moses dies on Mount Nebo",
+   "era": "egypt-exodus",
+   "refs": [
+    "Deut.34.1-7"
+   ],
+   "dateBasis": "traditional",
+   "y": 1451,
+   "label": "1451 BC",
+   "traditional": {
+    "year": 1451,
+    "label": "1451 BC",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "297",
+     "yearHeading": "1451 BC",
+     "line": 873
+    }
+   },
+   "approximate": null,
+   "disputed": false,
+   "disputeNote": null,
+   "people": [
+    "moses"
+   ],
+   "place": "nebo",
+   "scene": null,
+   "links": {
+    "prophecyThreads": [],
+    "battles": [],
+    "dugUp": [],
+    "people": [
+     "moses"
+    ],
+    "places": [
+     "nebo"
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "entry-into-canaan",
+   "seq": 18,
+   "name": "Israel crosses the Jordan",
+   "era": "judges",
+   "refs": [
+    "Josh.3.14-17",
+    "Josh.4.19"
+   ],
+   "dateBasis": "traditional",
+   "y": 1451,
+   "label": "1451 BC",
+   "traditional": {
+    "year": 1451,
+    "label": "1451 BC",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "307",
+     "yearHeading": "1451 BC",
+     "line": 895
+    }
+   },
+   "approximate": null,
+   "disputed": true,
+   "disputeNote": "Depends on the date of the Exodus (early or late date).",
+   "people": [
+    "joshua"
+   ],
+   "place": "jordan",
+   "scene": null,
+   "links": {
+    "prophecyThreads": [],
+    "battles": [],
+    "dugUp": [],
+    "people": [
+     "joshua"
+    ],
+    "places": [
+     "jordan"
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "fall-of-jericho",
+   "seq": 19,
+   "name": "The fall of Jericho",
+   "era": "judges",
+   "refs": [
+    "Josh.6.1-27"
+   ],
+   "dateBasis": "traditional",
+   "y": 1451,
+   "label": "1451 BC",
+   "traditional": {
+    "year": 1451,
+    "label": "1451 BC",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "312",
+     "yearHeading": "1451 BC",
+     "line": 905
+    }
+   },
+   "approximate": null,
+   "disputed": true,
+   "disputeNote": "Depends on the date of the Exodus and conquest; the archaeology of Jericho is also debated.",
+   "people": [
+    "joshua",
+    "rahab"
+   ],
+   "place": "jericho",
+   "scene": null,
+   "links": {
+    "prophecyThreads": [],
+    "battles": [
+     "jericho"
+    ],
+    "dugUp": [],
+    "people": [
+     "joshua",
+     "rahab"
+    ],
+    "places": [
+     "jericho"
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "othniel",
+   "seq": 20,
+   "name": "Othniel delivers Israel",
+   "era": "judges",
+   "refs": [
+    "Judg.3.9-11"
+   ],
+   "dateBasis": "traditional",
+   "y": 1405,
+   "label": "1405 BC",
+   "traditional": {
+    "year": 1405,
+    "label": "1405 BC",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "342",
+     "yearHeading": "1405 BC",
+     "line": 979
+    }
+   },
+   "approximate": null,
+   "disputed": false,
+   "disputeNote": null,
+   "people": [
+    "othniel"
+   ],
+   "place": null,
+   "scene": null,
+   "links": {
+    "prophecyThreads": [],
+    "battles": [],
+    "dugUp": [],
+    "people": [
+     "othniel"
+    ],
+    "places": []
+   },
+   "note": null
+  },
+  {
+   "id": "deborah-and-barak",
+   "seq": 21,
+   "name": "Deborah and Barak defeat Sisera",
+   "era": "judges",
+   "refs": [
+    "Judg.4.1-24"
+   ],
+   "dateBasis": "traditional",
+   "y": 1285,
+   "label": "1285 BC",
+   "traditional": {
+    "year": 1285,
+    "label": "1285 BC",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "351",
+     "yearHeading": "1285 BC",
+     "line": 1013
+    }
+   },
+   "approximate": null,
+   "disputed": false,
+   "disputeNote": null,
+   "people": [
+    "deborah",
+    "barak",
+    "jael",
+    "sisera"
+   ],
+   "place": "megiddo",
+   "scene": null,
+   "links": {
+    "prophecyThreads": [],
+    "battles": [
+     "deborah-and-barak"
+    ],
+    "dugUp": [],
+    "people": [
+     "deborah",
+     "barak",
+     "jael",
+     "sisera"
+    ],
+    "places": [
+     "megiddo"
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "gideon",
+   "seq": 22,
+   "name": "Gideon defeats Midian",
+   "era": "judges",
+   "refs": [
+    "Judg.7.1-25"
+   ],
+   "dateBasis": null,
+   "y": null,
+   "label": "Date not given",
+   "traditional": null,
+   "approximate": null,
+   "disputed": false,
+   "disputeNote": null,
+   "people": [
+    "gideon"
+   ],
+   "place": null,
+   "scene": null,
+   "links": {
+    "prophecyThreads": [],
+    "battles": [
+     "gideon-300"
+    ],
+    "dugUp": [],
+    "people": [
+     "gideon"
+    ],
+    "places": []
+   },
+   "note": "No Ussher date verified for this event; placed by sequence."
+  },
+  {
+   "id": "samson",
+   "seq": 23,
+   "name": "Samson",
+   "era": "judges",
+   "refs": [
+    "Judg.13.24-25",
+    "Judg.16.30"
+   ],
+   "dateBasis": null,
+   "y": null,
+   "label": "Date not given",
+   "traditional": null,
+   "approximate": null,
+   "disputed": false,
+   "disputeNote": null,
+   "people": [
+    "samson"
+   ],
+   "place": null,
+   "scene": null,
+   "links": {
+    "prophecyThreads": [],
+    "battles": [
+     "samson-at-lehi"
+    ],
+    "dugUp": [],
+    "people": [
+     "samson"
+    ],
+    "places": []
+   },
+   "note": "No Ussher date verified for this event; placed by sequence."
+  },
+  {
+   "id": "saul-made-king",
+   "seq": 24,
+   "name": "Saul made king",
+   "era": "united-kingdom",
+   "refs": [
+    "1Sam.10.1",
+    "1Sam.10.24"
+   ],
+   "dateBasis": "traditional",
+   "y": 1095,
+   "label": "1095 BC",
+   "traditional": {
+    "year": 1095,
+    "label": "1095 BC",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "391",
+     "yearHeading": "1095 BC",
+     "line": 1159
+    }
+   },
+   "approximate": null,
+   "disputed": false,
+   "disputeNote": null,
+   "people": [
+    "saul-king",
+    "samuel"
+   ],
+   "place": null,
+   "scene": null,
+   "links": {
+    "prophecyThreads": [],
+    "battles": [],
+    "dugUp": [],
+    "people": [
+     "saul-king",
+     "samuel"
+    ],
+    "places": []
+   },
+   "note": null
+  },
+  {
+   "id": "david-and-goliath",
+   "seq": 25,
+   "name": "David and Goliath",
+   "era": "united-kingdom",
+   "refs": [
+    "1Sam.17.1-54"
+   ],
+   "dateBasis": null,
+   "y": null,
+   "label": "Date not given",
+   "traditional": null,
+   "approximate": null,
+   "disputed": false,
+   "disputeNote": null,
+   "people": [
+    "david",
+    "goliath",
+    "saul-king"
+   ],
+   "place": "elah",
+   "scene": "1sam-17-david-goliath",
+   "links": {
+    "prophecyThreads": [],
+    "battles": [
+     "david-and-goliath"
+    ],
+    "dugUp": [],
+    "people": [
+     "david",
+     "goliath",
+     "saul-king"
+    ],
+    "places": [
+     "elah"
+    ]
+   },
+   "note": "No separate Ussher date found; placed by sequence."
+  },
+  {
+   "id": "david-anointed",
+   "seq": 26,
+   "name": "Samuel anoints David",
+   "era": "united-kingdom",
+   "refs": [
+    "1Sam.16.1-13"
+   ],
+   "dateBasis": "traditional",
+   "y": 1063,
+   "label": "1063 BC",
+   "traditional": {
+    "year": 1063,
+    "label": "1063 BC",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "395",
+     "yearHeading": "1063 BC",
+     "line": 1173
+    }
+   },
+   "approximate": null,
+   "disputed": false,
+   "disputeNote": null,
+   "people": [
+    "david",
+    "samuel"
+   ],
+   "place": "bethlehem",
+   "scene": null,
+   "links": {
+    "prophecyThreads": [],
+    "battles": [],
+    "dugUp": [],
+    "people": [
+     "david",
+     "samuel"
+    ],
+    "places": [
+     "bethlehem"
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "gilboa",
+   "seq": 27,
+   "name": "Saul dies at Mount Gilboa",
+   "era": "united-kingdom",
+   "refs": [
+    "1Sam.31.1-6"
+   ],
+   "dateBasis": "traditional",
+   "y": 1055,
+   "label": "1055 BC",
+   "traditional": {
+    "year": 1055,
+    "label": "1055 BC",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "405",
+     "yearHeading": "1055 BC",
+     "line": 1201
+    }
+   },
+   "approximate": null,
+   "disputed": false,
+   "disputeNote": null,
+   "people": [
+    "saul-king",
+    "jonathan"
+   ],
+   "place": "gilboa",
+   "scene": null,
+   "links": {
+    "prophecyThreads": [],
+    "battles": [
+     "gilboa"
+    ],
+    "dugUp": [],
+    "people": [
+     "saul-king",
+     "jonathan"
+    ],
+    "places": [
+     "gilboa"
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "david-king-over-judah",
+   "seq": 28,
+   "name": "David king over Judah at Hebron",
+   "era": "united-kingdom",
+   "refs": [
+    "2Sam.2.1-4"
+   ],
+   "dateBasis": "traditional",
+   "y": 1055,
+   "label": "1055 BC",
+   "traditional": {
+    "year": 1055,
+    "label": "1055 BC",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "410",
+     "yearHeading": "1055 BC",
+     "line": 1209
+    }
+   },
+   "approximate": null,
+   "disputed": false,
+   "disputeNote": null,
+   "people": [
+    "david"
+   ],
+   "place": "hebron",
+   "scene": null,
+   "links": {
+    "prophecyThreads": [],
+    "battles": [],
+    "dugUp": [],
+    "people": [
+     "david"
+    ],
+    "places": [
+     "hebron"
+    ]
+   },
+   "note": "The app's current \"David king\" event uses this year."
+  },
+  {
+   "id": "david-takes-jerusalem",
+   "seq": 29,
+   "name": "David takes Jerusalem and reigns over all Israel",
+   "era": "united-kingdom",
+   "refs": [
+    "2Sam.5.1-9"
+   ],
+   "dateBasis": "traditional",
+   "y": 1048,
+   "label": "1048 BC",
+   "traditional": {
+    "year": 1048,
+    "label": "1048 BC",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "418",
+     "yearHeading": "1048 BC",
+     "line": 1231
+    }
+   },
+   "approximate": null,
+   "disputed": false,
+   "disputeNote": null,
+   "people": [
+    "david",
+    "joab"
+   ],
+   "place": "jerusalem",
+   "scene": null,
+   "links": {
+    "prophecyThreads": [],
+    "battles": [],
+    "dugUp": [],
+    "people": [
+     "david",
+     "joab"
+    ],
+    "places": [
+     "jerusalem"
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "temple-foundation",
+   "seq": 30,
+   "name": "Solomon lays the foundation of the Temple",
+   "era": "united-kingdom",
+   "refs": [
+    "1Kgs.6.1",
+    "1Kgs.6.37"
+   ],
+   "dateBasis": "traditional",
+   "y": 1012,
+   "label": "1012 BC",
+   "traditional": {
+    "year": 1012,
+    "label": "1012 BC",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "465",
+     "yearHeading": "1012 BC",
+     "line": 1379
+    }
+   },
+   "approximate": null,
+   "disputed": false,
+   "disputeNote": null,
+   "people": [
+    "solomon"
+   ],
+   "place": "jerusalem",
+   "scene": null,
+   "links": {
+    "prophecyThreads": [],
+    "battles": [],
+    "dugUp": [],
+    "people": [
+     "solomon"
+    ],
+    "places": [
+     "jerusalem"
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "kingdom-divided",
+   "seq": 31,
+   "name": "The kingdom divided",
+   "era": "divided-kingdom",
+   "refs": [
+    "1Kgs.12.1-20"
+   ],
+   "dateBasis": "traditional",
+   "y": 975,
+   "label": "975 BC",
+   "traditional": {
+    "year": 975,
+    "label": "975 BC",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "476",
+     "yearHeading": "975 BC",
+     "line": 1411
+    }
+   },
+   "approximate": {
+    "from": 931,
+    "to": 930,
+    "label": "about 930 BC",
+    "note": "Commonly dated 931/930 BC.",
+    "source": "Conventional scholarly date"
+   },
+   "disputed": true,
+   "disputeNote": "The traditional date (975 BC) and the conventional scholarly date (about 930 BC) differ.",
+   "people": [
+    "rehoboam",
+    "jeroboam"
+   ],
+   "place": "shechem",
+   "scene": null,
+   "links": {
+    "prophecyThreads": [],
+    "battles": [],
+    "dugUp": [],
+    "people": [
+     "rehoboam",
+     "jeroboam"
+    ],
+    "places": [
+     "shechem"
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "shishak-invades",
+   "seq": 32,
+   "name": "Shishak invades Judah",
+   "era": "divided-kingdom",
+   "refs": [
+    "1Kgs.14.25-26",
+    "2Chr.12.2-9"
+   ],
+   "dateBasis": "traditional",
+   "y": 971,
+   "label": "971 BC",
+   "traditional": {
+    "year": 971,
+    "label": "971 BC",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "485",
+     "yearHeading": "971 BC",
+     "line": 1435
+    }
+   },
+   "approximate": null,
+   "disputed": false,
+   "disputeNote": null,
+   "people": [
+    "rehoboam"
+   ],
+   "place": "jerusalem",
+   "scene": null,
+   "links": {
+    "prophecyThreads": [],
+    "battles": [],
+    "dugUp": [],
+    "people": [
+     "rehoboam"
+    ],
+    "places": [
+     "jerusalem"
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "elijah-taken-up",
+   "seq": 33,
+   "name": "Elijah taken up into heaven",
+   "era": "divided-kingdom",
+   "refs": [
+    "2Kgs.2.1-11"
+   ],
+   "dateBasis": "traditional",
+   "y": 896,
+   "label": "896 BC",
+   "traditional": {
+    "year": 896,
+    "label": "896 BC",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "523",
+     "yearHeading": "896 BC",
+     "line": 1575
+    }
+   },
+   "approximate": null,
+   "disputed": false,
+   "disputeNote": null,
+   "people": [
+    "elijah"
+   ],
+   "place": null,
+   "scene": null,
+   "links": {
+    "prophecyThreads": [],
+    "battles": [],
+    "dugUp": [],
+    "people": [
+     "elijah"
+    ],
+    "places": []
+   },
+   "note": null
+  },
+  {
+   "id": "jehu-anointed",
+   "seq": 34,
+   "name": "Jehu anointed king and the house of Ahab ended",
+   "era": "divided-kingdom",
+   "refs": [
+    "2Kgs.9.1-10",
+    "2Kgs.9.24-27"
+   ],
+   "dateBasis": "traditional",
+   "y": 884,
+   "label": "884 BC",
+   "traditional": {
+    "year": 884,
+    "label": "884 BC",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "533",
+     "yearHeading": "884 BC",
+     "line": 1611
+    }
+   },
+   "approximate": null,
+   "disputed": false,
+   "disputeNote": null,
+   "people": [
+    "jehu",
+    "elisha"
+   ],
+   "place": "jezreel",
+   "scene": null,
+   "links": {
+    "prophecyThreads": [],
+    "battles": [],
+    "dugUp": [
+     "black-obelisk",
+     "tel-dan-stele"
+    ],
+    "people": [
+     "jehu",
+     "elisha"
+    ],
+    "places": [
+     "jezreel"
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "samaria-falls",
+   "seq": 35,
+   "name": "Samaria falls to Assyria",
+   "era": "divided-kingdom",
+   "refs": [
+    "2Kgs.17.5-6",
+    "2Kgs.18.9-11"
+   ],
+   "dateBasis": "traditional",
+   "y": 721,
+   "label": "721 BC",
+   "traditional": {
+    "year": 721,
+    "label": "721 BC",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "633",
+     "yearHeading": "721 BC",
+     "line": 1913
+    }
+   },
+   "approximate": {
+    "from": 722,
+    "to": 722,
+    "label": "722 BC",
+    "note": "Commonly dated 722 BC (some give 721 BC).",
+    "source": "Conventional scholarly date"
+   },
+   "disputed": true,
+   "disputeNote": "Commonly dated 722 BC, sometimes 721 BC.",
+   "people": [],
+   "place": "samaria",
+   "scene": null,
+   "links": {
+    "prophecyThreads": [],
+    "battles": [],
+    "dugUp": [
+     "sargon-ii-inscriptions"
+    ],
+    "people": [],
+    "places": [
+     "samaria"
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "sennacherib-invades",
+   "seq": 36,
+   "name": "Sennacherib invades Judah",
+   "era": "divided-kingdom",
+   "refs": [
+    "2Kgs.18.13",
+    "2Kgs.19.35-36"
+   ],
+   "dateBasis": "traditional",
+   "y": 713,
+   "label": "713 BC",
+   "traditional": {
+    "year": 713,
+    "label": "713 BC",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "642",
+     "yearHeading": "713 BC",
+     "line": 1941
+    }
+   },
+   "approximate": {
+    "from": 701,
+    "to": 701,
+    "label": "701 BC",
+    "note": "Dated 701 BC by Sennacherib's own annals.",
+    "source": "Conventional scholarly date"
+   },
+   "disputed": true,
+   "disputeNote": "The traditional date (713 BC) differs from the date derived from Assyrian records (701 BC).",
+   "people": [
+    "hezekiah",
+    "isaiah",
+    "sennacherib"
+   ],
+   "place": "jerusalem",
+   "scene": null,
+   "links": {
+    "prophecyThreads": [],
+    "battles": [
+     "hezekiah-sennacherib"
+    ],
+    "dugUp": [
+     "taylor-prism",
+     "lachish-reliefs",
+     "hezekiahs-tunnel-siloam-inscription"
+    ],
+    "people": [
+     "hezekiah",
+     "isaiah",
+     "sennacherib"
+    ],
+    "places": [
+     "jerusalem"
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "josiah-killed",
+   "seq": 37,
+   "name": "Josiah killed at Megiddo",
+   "era": "divided-kingdom",
+   "refs": [
+    "2Kgs.23.29-30"
+   ],
+   "dateBasis": "traditional",
+   "y": 610,
+   "label": "610 BC",
+   "traditional": {
+    "year": 610,
+    "label": "610 BC",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "754",
+     "yearHeading": "610 BC",
+     "line": 2263
+    }
+   },
+   "approximate": {
+    "from": 609,
+    "to": 609,
+    "label": "609 BC",
+    "note": "Commonly dated 609 BC.",
+    "source": "Conventional scholarly date"
+   },
+   "disputed": true,
+   "disputeNote": "The traditional date (610 BC) differs from the conventional scholarly date (609 BC).",
+   "people": [
+    "josiah"
+   ],
+   "place": "megiddo",
+   "scene": null,
+   "links": {
+    "prophecyThreads": [],
+    "battles": [],
+    "dugUp": [],
+    "people": [
+     "josiah"
+    ],
+    "places": [
+     "megiddo"
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "daniel-taken-to-babylon",
+   "seq": 38,
+   "name": "Daniel and others taken to Babylon",
+   "era": "exile",
+   "refs": [
+    "Dan.1.1-6"
+   ],
+   "dateBasis": "traditional",
+   "y": 607,
+   "label": "607 BC",
+   "traditional": {
+    "year": 607,
+    "label": "607 BC",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "776",
+     "yearHeading": "607 BC",
+     "line": 2319
+    }
+   },
+   "approximate": {
+    "from": 605,
+    "to": 605,
+    "label": "605 BC",
+    "note": "Commonly dated 605 BC.",
+    "source": "Conventional scholarly date"
+   },
+   "disputed": true,
+   "disputeNote": "The traditional date (607 BC) differs from the conventional scholarly date (605 BC).",
+   "people": [
+    "daniel",
+    "nebuchadnezzar"
+   ],
+   "place": "babylon",
+   "scene": null,
+   "links": {
+    "prophecyThreads": [],
+    "battles": [],
+    "dugUp": [],
+    "people": [
+     "daniel",
+     "nebuchadnezzar"
+    ],
+    "places": [
+     "babylon"
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "jehoiachin-exiled",
+   "seq": 39,
+   "name": "Jehoiachin taken captive to Babylon",
+   "era": "exile",
+   "refs": [
+    "2Kgs.24.10-16"
+   ],
+   "dateBasis": "traditional",
+   "y": 599,
+   "label": "599 BC",
+   "traditional": {
+    "year": 599,
+    "label": "599 BC",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "796",
+     "yearHeading": "599 BC",
+     "line": 2367
+    }
+   },
+   "approximate": {
+    "from": 597,
+    "to": 597,
+    "label": "597 BC",
+    "note": "Dated to March 597 BC by the Babylonian Chronicle.",
+    "source": "Babylonian Chronicle"
+   },
+   "disputed": true,
+   "disputeNote": "The traditional date (599 BC) differs from the Babylonian Chronicle date (597 BC).",
+   "people": [
+    "jehoiachin",
+    "nebuchadnezzar"
+   ],
+   "place": "jerusalem",
+   "scene": null,
+   "links": {
+    "prophecyThreads": [],
+    "battles": [],
+    "dugUp": [
+     "babylonian-chronicle-597"
+    ],
+    "people": [
+     "jehoiachin",
+     "nebuchadnezzar"
+    ],
+    "places": [
+     "jerusalem"
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "jerusalem-falls",
+   "seq": 40,
+   "name": "Jerusalem falls and the Temple is burned",
+   "era": "exile",
+   "refs": [
+    "2Kgs.25.1-10",
+    "Jer.52.12-13"
+   ],
+   "dateBasis": "traditional",
+   "y": 588,
+   "label": "588 BC",
+   "traditional": {
+    "year": 588,
+    "label": "588 BC",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "849",
+     "yearHeading": "588 BC",
+     "line": 2507
+    }
+   },
+   "approximate": {
+    "from": 587,
+    "to": 586,
+    "label": "587/586 BC",
+    "note": "Dated 587 or 586 BC.",
+    "source": "Conventional scholarly date"
+   },
+   "disputed": true,
+   "disputeNote": "The traditional date (588 BC) differs from the scholarly dates (587 or 586 BC).",
+   "people": [
+    "zedekiah",
+    "nebuchadnezzar",
+    "jeremiah"
+   ],
+   "place": "jerusalem",
+   "scene": null,
+   "links": {
+    "prophecyThreads": [],
+    "battles": [
+     "jerusalem-falls-586"
+    ],
+    "dugUp": [
+     "lachish-letters",
+     "ketef-hinnom-scrolls"
+    ],
+    "people": [
+     "zedekiah",
+     "nebuchadnezzar",
+     "jeremiah"
+    ],
+    "places": [
+     "jerusalem"
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "belshazzar-slain",
+   "seq": 41,
+   "name": "Babylon falls; Belshazzar slain",
+   "era": "exile",
+   "refs": [
+    "Dan.5.30-31"
+   ],
+   "dateBasis": "traditional",
+   "y": 538,
+   "label": "538 BC",
+   "traditional": {
+    "year": 538,
+    "label": "538 BC",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "938",
+     "yearHeading": "538 BC",
+     "line": 2763
+    }
+   },
+   "approximate": null,
+   "disputed": true,
+   "disputeNote": "Ussher dates the fall of Babylon to 538 BC; it is commonly dated October 539 BC.",
+   "people": [
+    "belshazzar",
+    "daniel"
+   ],
+   "place": "babylon",
+   "scene": null,
+   "links": {
+    "prophecyThreads": [
+     "fall-of-babylon"
+    ],
+    "battles": [],
+    "dugUp": [
+     "nabonidus-cylinders"
+    ],
+    "people": [
+     "belshazzar",
+     "daniel"
+    ],
+    "places": [
+     "babylon"
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "return-from-exile",
+   "seq": 42,
+   "name": "Cyrus' decree and the return from exile",
+   "era": "return",
+   "refs": [
+    "Ezra.1.1-5",
+    "2Chr.36.22-23"
+   ],
+   "dateBasis": "traditional",
+   "y": 537,
+   "label": "537 BC",
+   "traditional": {
+    "year": 537,
+    "label": "537 BC",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "949",
+     "yearHeading": "537 BC",
+     "line": 2787
+    }
+   },
+   "approximate": {
+    "from": 538,
+    "to": 538,
+    "label": "538 BC",
+    "note": "The decree is commonly dated 538 BC.",
+    "source": "Conventional scholarly date"
+   },
+   "disputed": true,
+   "disputeNote": "Ussher puts the decree in 537 BC and the return journey in 536 BC (the year used by the app's current event); the decree is commonly dated 538 BC.",
+   "people": [
+    "cyrus",
+    "zerubbabel"
+   ],
+   "place": "jerusalem",
+   "scene": null,
+   "links": {
+    "prophecyThreads": [
+     "cyrus-named",
+     "babylon-seventy-years"
+    ],
+    "battles": [],
+    "dugUp": [
+     "cyrus-cylinder"
+    ],
+    "people": [
+     "cyrus",
+     "zerubbabel"
+    ],
+    "places": [
+     "jerusalem"
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "temple-foundation-laid-return",
+   "seq": 43,
+   "name": "Foundation of the second Temple laid",
+   "era": "return",
+   "refs": [
+    "Ezra.3.8-13"
+   ],
+   "dateBasis": "traditional",
+   "y": 535,
+   "label": "535 BC",
+   "traditional": {
+    "year": 535,
+    "label": "535 BC",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "953",
+     "yearHeading": "535 BC",
+     "line": 2801
+    }
+   },
+   "approximate": null,
+   "disputed": false,
+   "disputeNote": null,
+   "people": [
+    "zerubbabel"
+   ],
+   "place": "jerusalem",
+   "scene": null,
+   "links": {
+    "prophecyThreads": [],
+    "battles": [],
+    "dugUp": [],
+    "people": [
+     "zerubbabel"
+    ],
+    "places": [
+     "jerusalem"
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "temple-rebuilt",
+   "seq": 44,
+   "name": "The second Temple finished",
+   "era": "return",
+   "refs": [
+    "Ezra.6.15"
+   ],
+   "dateBasis": "traditional",
+   "y": 515,
+   "label": "515 BC",
+   "traditional": {
+    "year": 515,
+    "label": "515 BC",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "1032",
+     "yearHeading": "515 BC",
+     "line": 2993
+    }
+   },
+   "approximate": null,
+   "disputed": false,
+   "disputeNote": null,
+   "people": [
+    "zerubbabel"
+   ],
+   "place": "jerusalem",
+   "scene": null,
+   "links": {
+    "prophecyThreads": [],
+    "battles": [],
+    "dugUp": [],
+    "people": [
+     "zerubbabel"
+    ],
+    "places": [
+     "jerusalem"
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "esther-and-haman",
+   "seq": 45,
+   "name": "Haman's plot against the Jews",
+   "era": "return",
+   "refs": [
+    "Esth.3.7-13",
+    "Esth.9.1-2"
+   ],
+   "dateBasis": "traditional",
+   "y": 514,
+   "label": "514 BC",
+   "traditional": {
+    "year": 514,
+    "label": "514 BC",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "1038",
+     "yearHeading": "514 BC",
+     "line": 3009
+    }
+   },
+   "approximate": null,
+   "disputed": true,
+   "disputeNote": "The identity of Ahasuerus (Xerxes I or another Persian king) is debated.",
+   "people": [
+    "esther",
+    "mordecai",
+    "haman"
+   ],
+   "place": "susa",
+   "scene": null,
+   "links": {
+    "prophecyThreads": [],
+    "battles": [
+     "esther-thirteenth-of-adar"
+    ],
+    "dugUp": [],
+    "people": [
+     "esther",
+     "mordecai",
+     "haman"
+    ],
+    "places": [
+     "susa"
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "ezra-comes-to-jerusalem",
+   "seq": 46,
+   "name": "Ezra comes to Jerusalem",
+   "era": "return",
+   "refs": [
+    "Ezra.7.6-9"
+   ],
+   "dateBasis": "traditional",
+   "y": 467,
+   "label": "467 BC",
+   "traditional": {
+    "year": 467,
+    "label": "467 BC",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "1203",
+     "yearHeading": "467 BC",
+     "line": 3413
+    }
+   },
+   "approximate": null,
+   "disputed": true,
+   "disputeNote": "Depends on whether Ezra's \"seventh year of Artaxerxes\" is 458 BC (Artaxerxes I, the usual view) or later.",
+   "people": [
+    "ezra"
+   ],
+   "place": "jerusalem",
+   "scene": null,
+   "links": {
+    "prophecyThreads": [],
+    "battles": [],
+    "dugUp": [],
+    "people": [
+     "ezra"
+    ],
+    "places": [
+     "jerusalem"
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "nehemiah-rebuilds-wall",
+   "seq": 47,
+   "name": "Nehemiah rebuilds the wall of Jerusalem",
+   "era": "return",
+   "refs": [
+    "Neh.2.1-8",
+    "Neh.6.15"
+   ],
+   "dateBasis": "traditional",
+   "y": 454,
+   "label": "454 BC",
+   "traditional": {
+    "year": 454,
+    "label": "454 BC",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "1227",
+     "yearHeading": "454 BC",
+     "line": 3483
+    }
+   },
+   "approximate": {
+    "from": 445,
+    "to": 445,
+    "label": "445 BC",
+    "note": "Commonly dated 445 BC (20th year of Artaxerxes I).",
+    "source": "Conventional scholarly date"
+   },
+   "disputed": true,
+   "disputeNote": "The traditional date (454 BC) differs from the conventional scholarly date (445 BC); Ussher also links this year to the start of Daniel's seventy weeks.",
+   "people": [
+    "nehemiah",
+    "artaxerxes"
+   ],
+   "place": "jerusalem",
+   "scene": null,
+   "links": {
+    "prophecyThreads": [
+     "seventy-weeks"
+    ],
+    "battles": [],
+    "dugUp": [],
+    "people": [
+     "nehemiah",
+     "artaxerxes"
+    ],
+    "places": [
+     "jerusalem"
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "temple-rededicated",
+   "seq": 48,
+   "name": "The Temple rededicated (Hanukkah)",
+   "era": "intertestamental",
+   "refs": [
+    "John.10.22"
+   ],
+   "dateBasis": "traditional",
+   "y": 165,
+   "label": "165 BC",
+   "traditional": {
+    "year": 165,
+    "label": "165 BC",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "3419",
+     "yearHeading": "165 BC",
+     "line": 8486
+    }
+   },
+   "approximate": null,
+   "disputed": false,
+   "disputeNote": null,
+   "people": [],
+   "place": "jerusalem",
+   "scene": null,
+   "links": {
+    "prophecyThreads": [],
+    "battles": [],
+    "dugUp": [],
+    "people": [],
+    "places": [
+     "jerusalem"
+    ]
+   },
+   "note": "John 10:22 mentions the feast of the dedication; the event itself is recorded in 1 Maccabees 4."
+  },
+  {
+   "id": "birth-of-jesus",
+   "seq": 49,
+   "name": "Birth of Jesus",
+   "era": "life-of-christ",
+   "refs": [
+    "Luke.2.1-7",
+    "Matt.2.1"
+   ],
+   "dateBasis": "traditional",
+   "y": 5,
+   "label": "5 BC",
+   "traditional": {
+    "year": 5,
+    "label": "5 BC",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "6057",
+     "yearHeading": "5 BC",
+     "line": 14116
+    }
+   },
+   "approximate": {
+    "from": 6,
+    "to": 4,
+    "label": "about 6-4 BC",
+    "note": "Commonly placed between 6 and 4 BC, before the death of Herod the Great.",
+    "source": "Conventional scholarly range"
+   },
+   "disputed": true,
+   "disputeNote": "Ussher dates the birth to 5 BC; the app's current event says \"about 4 BC\"; commonly placed 6-4 BC.",
+   "people": [
+    "jesus",
+    "mary",
+    "joseph-husband",
+    "herod-great"
+   ],
+   "place": "bethlehem",
+   "scene": null,
+   "links": {
+    "prophecyThreads": [
+     "born-in-bethlehem"
+    ],
+    "battles": [],
+    "dugUp": [],
+    "people": [
+     "jesus",
+     "mary",
+     "joseph-husband",
+     "herod-great"
+    ],
+    "places": [
+     "bethlehem"
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "jesus-baptized",
+   "seq": 50,
+   "name": "Jesus baptized by John",
+   "era": "life-of-christ",
+   "refs": [
+    "Matt.3.13-17",
+    "Luke.3.21-22"
+   ],
+   "dateBasis": "traditional",
+   "y": -26,
+   "label": "AD 27",
+   "traditional": {
+    "year": -26,
+    "label": "AD 27",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "6288",
+     "yearHeading": "27 AD",
+     "line": 14642
+    }
+   },
+   "approximate": null,
+   "disputed": false,
+   "disputeNote": null,
+   "people": [
+    "jesus",
+    "john-baptist"
+   ],
+   "place": "jordan",
+   "scene": null,
+   "links": {
+    "prophecyThreads": [],
+    "battles": [],
+    "dugUp": [],
+    "people": [
+     "jesus",
+     "john-baptist"
+    ],
+    "places": [
+     "jordan"
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "crucifixion",
+   "seq": 51,
+   "name": "The crucifixion and resurrection",
+   "era": "life-of-christ",
+   "refs": [
+    "Matt.27.33-50",
+    "Matt.28.1-6"
+   ],
+   "dateBasis": "traditional",
+   "y": -32,
+   "label": "AD 33",
+   "traditional": {
+    "year": -32,
+    "label": "AD 33",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "6471",
+     "yearHeading": "33 AD",
+     "line": 15014
+    }
+   },
+   "approximate": {
+    "from": -29,
+    "to": -32,
+    "label": "AD 30 or 33",
+    "note": "Commonly dated AD 30 or AD 33.",
+    "source": "Conventional scholarly range"
+   },
+   "disputed": true,
+   "disputeNote": "Commonly dated AD 30 or AD 33.",
+   "people": [
+    "jesus",
+    "pilate",
+    "caiaphas"
+   ],
+   "place": "jerusalem",
+   "scene": null,
+   "links": {
+    "prophecyThreads": [],
+    "battles": [],
+    "dugUp": [
+     "pilate-stone",
+     "caiaphas-ossuary"
+    ],
+    "people": [
+     "jesus",
+     "pilate",
+     "caiaphas"
+    ],
+    "places": [
+     "jerusalem"
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "ascension",
+   "seq": 52,
+   "name": "The ascension",
+   "era": "life-of-christ",
+   "refs": [
+    "Acts.1.9-11",
+    "Luke.24.50-51"
+   ],
+   "dateBasis": "traditional",
+   "y": -32,
+   "label": "AD 33",
+   "traditional": {
+    "year": -32,
+    "label": "AD 33",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "6493",
+     "yearHeading": "33 AD",
+     "line": 15056
+    }
+   },
+   "approximate": null,
+   "disputed": false,
+   "disputeNote": null,
+   "people": [
+    "jesus"
+   ],
+   "place": null,
+   "scene": null,
+   "links": {
+    "prophecyThreads": [],
+    "battles": [],
+    "dugUp": [],
+    "people": [
+     "jesus"
+    ],
+    "places": []
+   },
+   "note": null
+  },
+  {
+   "id": "pentecost",
+   "seq": 53,
+   "name": "Pentecost: the Spirit poured out",
+   "era": "early-church",
+   "refs": [
+    "Acts.2.1-4"
+   ],
+   "dateBasis": "traditional",
+   "y": -32,
+   "label": "AD 33",
+   "traditional": {
+    "year": -32,
+    "label": "AD 33",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "6510",
+     "yearHeading": "33 AD",
+     "line": 15088
+    }
+   },
+   "approximate": null,
+   "disputed": true,
+   "disputeNote": "Follows the date of the crucifixion (AD 30 or 33). The app's current event says \"about AD 30\".",
+   "people": [
+    "peter"
+   ],
+   "place": "jerusalem",
+   "scene": null,
+   "links": {
+    "prophecyThreads": [
+     "spirit-poured-out"
+    ],
+    "battles": [],
+    "dugUp": [],
+    "people": [
+     "peter"
+    ],
+    "places": [
+     "jerusalem"
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "stephen-martyred",
+   "seq": 54,
+   "name": "Stephen martyred",
+   "era": "early-church",
+   "refs": [
+    "Acts.7.54-60"
+   ],
+   "dateBasis": "traditional",
+   "y": -32,
+   "label": "AD 33",
+   "traditional": {
+    "year": -32,
+    "label": "AD 33",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "6520",
+     "yearHeading": "33 AD",
+     "line": 15108
+    }
+   },
+   "approximate": null,
+   "disputed": false,
+   "disputeNote": null,
+   "people": [
+    "stephen",
+    "paul"
+   ],
+   "place": "jerusalem",
+   "scene": null,
+   "links": {
+    "prophecyThreads": [],
+    "battles": [],
+    "dugUp": [],
+    "people": [
+     "stephen",
+     "paul"
+    ],
+    "places": [
+     "jerusalem"
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "saul-converted",
+   "seq": 55,
+   "name": "Saul converted on the road to Damascus",
+   "era": "early-church",
+   "refs": [
+    "Acts.9.1-9"
+   ],
+   "dateBasis": "traditional",
+   "y": -34,
+   "label": "AD 35",
+   "traditional": {
+    "year": -34,
+    "label": "AD 35",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "6535",
+     "yearHeading": "35 AD",
+     "line": 15144
+    }
+   },
+   "approximate": null,
+   "disputed": false,
+   "disputeNote": null,
+   "people": [
+    "paul"
+   ],
+   "place": "damascus",
+   "scene": null,
+   "links": {
+    "prophecyThreads": [],
+    "battles": [],
+    "dugUp": [],
+    "people": [
+     "paul"
+    ],
+    "places": [
+     "damascus"
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "cornelius",
+   "seq": 56,
+   "name": "Peter and Cornelius: Gentiles receive the Spirit",
+   "era": "early-church",
+   "refs": [
+    "Acts.10.1-48"
+   ],
+   "dateBasis": "traditional",
+   "y": -39,
+   "label": "AD 40",
+   "traditional": {
+    "year": -39,
+    "label": "AD 40",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "6657",
+     "yearHeading": "40 AD",
+     "line": 15402
+    }
+   },
+   "approximate": null,
+   "disputed": false,
+   "disputeNote": null,
+   "people": [
+    "peter",
+    "cornelius"
+   ],
+   "place": "caesarea",
+   "scene": null,
+   "links": {
+    "prophecyThreads": [],
+    "battles": [],
+    "dugUp": [],
+    "people": [
+     "peter",
+     "cornelius"
+    ],
+    "places": [
+     "caesarea"
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "james-killed",
+   "seq": 57,
+   "name": "James the brother of John killed",
+   "era": "early-church",
+   "refs": [
+    "Acts.12.1-2"
+   ],
+   "dateBasis": "traditional",
+   "y": -43,
+   "label": "AD 44",
+   "traditional": {
+    "year": -43,
+    "label": "AD 44",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "6675",
+     "yearHeading": "44 AD",
+     "line": 15438
+    }
+   },
+   "approximate": null,
+   "disputed": false,
+   "disputeNote": null,
+   "people": [
+    "james-zebedee",
+    "peter",
+    "herod-agrippa"
+   ],
+   "place": "jerusalem",
+   "scene": null,
+   "links": {
+    "prophecyThreads": [],
+    "battles": [],
+    "dugUp": [],
+    "people": [
+     "james-zebedee",
+     "peter",
+     "herod-agrippa"
+    ],
+    "places": [
+     "jerusalem"
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "jerusalem-council",
+   "seq": 58,
+   "name": "The council at Jerusalem",
+   "era": "early-church",
+   "refs": [
+    "Acts.15.1-29"
+   ],
+   "dateBasis": "traditional",
+   "y": -51,
+   "label": "AD 52",
+   "traditional": {
+    "year": -51,
+    "label": "AD 52",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "6757",
+     "yearHeading": "52 AD",
+     "line": 15618
+    }
+   },
+   "approximate": null,
+   "disputed": false,
+   "disputeNote": null,
+   "people": [
+    "paul",
+    "barnabas",
+    "peter"
+   ],
+   "place": "jerusalem",
+   "scene": null,
+   "links": {
+    "prophecyThreads": [],
+    "battles": [],
+    "dugUp": [],
+    "people": [
+     "paul",
+     "barnabas",
+     "peter"
+    ],
+    "places": [
+     "jerusalem"
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "paul-before-gallio",
+   "seq": 59,
+   "name": "Paul before Gallio at Corinth",
+   "era": "early-church",
+   "refs": [
+    "Acts.18.12-17"
+   ],
+   "dateBasis": "traditional",
+   "y": -53,
+   "label": "AD 54",
+   "traditional": {
+    "year": -53,
+    "label": "AD 54",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "6815",
+     "yearHeading": "54 AD",
+     "line": 15738
+    }
+   },
+   "approximate": null,
+   "disputed": false,
+   "disputeNote": null,
+   "people": [
+    "paul",
+    "gallio"
+   ],
+   "place": "corinth",
+   "scene": null,
+   "links": {
+    "prophecyThreads": [],
+    "battles": [],
+    "dugUp": [
+     "gallio-inscription"
+    ],
+    "people": [
+     "paul",
+     "gallio"
+    ],
+    "places": [
+     "corinth"
+    ]
+   },
+   "note": null
+  },
+  {
+   "id": "paul-arrives-in-rome",
+   "seq": 60,
+   "name": "Paul arrives in Rome",
+   "era": "early-church",
+   "refs": [
+    "Acts.28.14-16"
+   ],
+   "dateBasis": "traditional",
+   "y": -62,
+   "label": "AD 63",
+   "traditional": {
+    "year": -62,
+    "label": "AD 63",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "6878",
+     "yearHeading": "63 AD",
+     "line": 15882
+    }
+   },
+   "approximate": null,
+   "disputed": false,
+   "disputeNote": null,
+   "people": [
+    "paul"
+   ],
+   "place": null,
+   "scene": null,
+   "links": {
+    "prophecyThreads": [],
+    "battles": [],
+    "dugUp": [],
+    "people": [
+     "paul"
+    ],
+    "places": []
+   },
+   "note": null
+  },
+  {
+   "id": "jerusalem-destroyed-70",
+   "seq": 61,
+   "name": "Jerusalem and the Temple destroyed by Rome",
+   "era": "early-church",
+   "refs": [
+    "Luke.21.5-6",
+    "Matt.24.1-2"
+   ],
+   "dateBasis": "traditional",
+   "y": -69,
+   "label": "AD 70",
+   "traditional": {
+    "year": -69,
+    "label": "AD 70",
+    "source": {
+     "work": "Ussher, Annales Veteris Testamenti (Annals of the World), English translation",
+     "paragraph": "6977",
+     "yearHeading": "70 AD",
+     "line": 16090
+    }
+   },
+   "approximate": null,
+   "disputed": false,
+   "disputeNote": null,
+   "people": [],
+   "place": "jerusalem",
+   "scene": null,
+   "links": {
+    "prophecyThreads": [],
+    "battles": [],
+    "dugUp": [],
+    "people": [],
+    "places": [
+     "jerusalem"
+    ]
+   },
+   "note": null
+  }
+ ],
+ "counts": {
+  "events": 61,
+  "traditional": 58,
+  "approximate": 0,
+  "undated": 3,
+  "disputed": 20,
+  "withApproximateRange": 11,
+  "heldForReview": 4,
+  "eras": 11
+ }
+}

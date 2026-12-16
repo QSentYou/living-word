@@ -1,0 +1,4974 @@
+{
+ "id": "places-additions",
+ "version": "0.1.0",
+ "note": "Places missing from site/data/places.json. Same id space as the app places; no app id is reused. Coordinates come only from Wikidata (CC0). OpenBible.info (CC BY) was not used.",
+ "identificationLegend": {
+  "certain": "Location not in doubt",
+  "probable": "Scholarly consensus identification",
+  "traditional": "Location rests on tradition",
+  "uncertain": "Several sites proposed; coordinates, when given, mark one proposed site",
+  "unknown": "Not identified; coordinates are null"
+ },
+ "coordinateStatusLegend": {
+  "identified-site": "Point at the identified site",
+  "proposed-site": "Point at one proposed site only",
+  "traditional-site": "Point at the traditional site",
+  "label-point": "A region, river or range: the point only places a label",
+  "null": "No coordinates"
+ },
+ "places": [
+  {
+   "id": "ai",
+   "name": "Ai",
+   "kind": "city",
+   "identification": "uncertain",
+   "names": [
+    "Ai",
+    "Hai",
+    "Aiath",
+    "Aija"
+   ],
+   "coordinates": {
+    "lat": 31.9167,
+    "lon": 35.2883
+   },
+   "coordinateStatus": "proposed-site",
+   "coordinateSource": {
+    "wikidata": "Q5402334",
+    "label": "Et-Tell",
+    "description": "archaeological site",
+    "url": "https://www.wikidata.org/wiki/Q5402334",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Usually placed at et-Tell near Bethel, but the site shows no occupation in the usual dates for Joshua; Khirbet el-Maqatir is also proposed."
+  },
+  {
+   "id": "michmash",
+   "name": "Michmash",
+   "kind": "town",
+   "identification": "probable",
+   "names": [
+    "Michmash",
+    "Michmas"
+   ],
+   "coordinates": {
+    "lat": 31.8728,
+    "lon": 35.2769
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q6849813",
+    "label": "Mikhmas",
+    "description": "village council in Jerusalem Governorate",
+    "url": "https://www.wikidata.org/wiki/Q6849813",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Placed at or near the village of Mukhmas north-east of Jerusalem; the name survives."
+  },
+  {
+   "id": "ziklag",
+   "name": "Ziklag",
+   "kind": "town",
+   "identification": "uncertain",
+   "names": [
+    "Ziklag"
+   ],
+   "coordinates": {
+    "lat": 31.39,
+    "lon": 34.68
+   },
+   "coordinateStatus": "proposed-site",
+   "coordinateSource": {
+    "wikidata": "Q6127412",
+    "label": "Ziklag",
+    "description": "archaeological site",
+    "url": "https://www.wikidata.org/wiki/Q6127412",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Several sites proposed (Tel Sera, Khirbet al-Ra'i, Tel Halif); none settled."
+  },
+  {
+   "id": "rephidim",
+   "name": "Rephidim",
+   "kind": "station",
+   "identification": "unknown",
+   "names": [
+    "Rephidim"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "A wilderness camp between the Wilderness of Sin and Sinai; location unknown because Sinai's own location is disputed."
+  },
+  {
+   "id": "lehi",
+   "name": "Lehi",
+   "kind": "place",
+   "identification": "unknown",
+   "names": [
+    "Lehi"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Place in Judah where Samson struck the Philistines; not identified."
+  },
+  {
+   "id": "gibeah",
+   "name": "Gibeah (of Saul / of Benjamin)",
+   "kind": "town",
+   "identification": "probable",
+   "names": [
+    "Gibeah"
+   ],
+   "coordinates": {
+    "lat": 31.8233,
+    "lon": 35.2311
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q137920842",
+    "label": "Tell el-Ful",
+    "description": "hill in East Jerusalem",
+    "url": "https://www.wikidata.org/wiki/Q137920842",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Commonly placed at Tell el-Ful north of Jerusalem; Jaba is also argued. Other towns named Gibeah exist (Josh 15:57)."
+  },
+  {
+   "id": "gilgal",
+   "name": "Gilgal (near Jericho)",
+   "kind": "camp",
+   "identification": "uncertain",
+   "names": [
+    "Gilgal"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Israel's first camp west of the Jordan, east of Jericho (Josh 4:19). Exact site unknown; other places named Gilgal exist."
+  },
+  {
+   "id": "hazor",
+   "name": "Hazor",
+   "kind": "city",
+   "identification": "probable",
+   "names": [
+    "Hazor"
+   ],
+   "coordinates": {
+    "lat": 33.0183,
+    "lon": 35.5692
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q740138",
+    "label": "Tel Hazor",
+    "description": "Archeological site in Israel",
+    "url": "https://www.wikidata.org/wiki/Q740138",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "The great Canaanite city of the north, generally identified with Tel Hazor. Other towns named Hazor exist in Judah and Benjamin."
+  },
+  {
+   "id": "mamre",
+   "name": "Mamre",
+   "kind": "place",
+   "identification": "traditional",
+   "names": [
+    "Mamre"
+   ],
+   "coordinates": {
+    "lat": 31.5565,
+    "lon": 35.1053
+   },
+   "coordinateStatus": "traditional-site",
+   "coordinateSource": {
+    "wikidata": "Q2143048",
+    "label": "Mamre",
+    "description": "archaeological site in Israel",
+    "url": "https://www.wikidata.org/wiki/Q2143048",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "The oaks of Mamre at Hebron (Gen 13:18; 23:19). The traditional site is Ramat el-Khalil north of Hebron. Mamre is also a person (Gen 14:13)."
+  },
+  {
+   "id": "machpelah",
+   "name": "Cave of Machpelah",
+   "kind": "cave",
+   "identification": "traditional",
+   "names": [
+    "Machpelah"
+   ],
+   "coordinates": {
+    "lat": 31.5247,
+    "lon": 35.1108
+   },
+   "coordinateStatus": "traditional-site",
+   "coordinateSource": {
+    "wikidata": "Q204200",
+    "label": "Cavern of the Patriarchs",
+    "description": "series of caves located in the heart of the old city of Hebron",
+    "url": "https://www.wikidata.org/wiki/Q204200",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "The field and cave Abraham bought, \"before Mamre: the same is Hebron\" (Gen 23:19). Traditionally the Cave of the Patriarchs in Hebron."
+  },
+  {
+   "id": "hill-of-moreh",
+   "name": "Hill of Moreh",
+   "kind": "hill",
+   "identification": "probable",
+   "names": [
+    "hill of Moreh"
+   ],
+   "coordinates": {
+    "lat": 32.6158,
+    "lon": 35.3636
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q1092415",
+    "label": "Givat HaMoreh",
+    "description": "mountain in Israel",
+    "url": "https://www.wikidata.org/wiki/Q1092415",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Hill in the Jezreel Valley north of the spring of Harod (Judg 7:1); generally identified with Givat HaMoreh."
+  },
+  {
+   "id": "well-of-harod",
+   "name": "Spring (well) of Harod",
+   "kind": "spring",
+   "identification": "probable",
+   "names": [
+    "Harod"
+   ],
+   "coordinates": {
+    "lat": 32.5486,
+    "lon": 35.3558
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q603425",
+    "label": "Well of Harod",
+    "description": "spring on the southern border of the Jezreel Valley",
+    "url": "https://www.wikidata.org/wiki/Q603425",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Where Gideon camped (Judg 7:1); generally identified with the spring at the foot of Mount Gilboa."
+  },
+  {
+   "id": "kishon",
+   "name": "River Kishon",
+   "kind": "river",
+   "identification": "certain",
+   "names": [
+    "Kishon",
+    "Kison"
+   ],
+   "coordinates": {
+    "lat": 32.8167,
+    "lon": 35.0333
+   },
+   "coordinateStatus": "label-point",
+   "coordinateSource": {
+    "wikidata": "Q1743701",
+    "label": "Kishon River",
+    "description": "river in northern Israel",
+    "url": "https://www.wikidata.org/wiki/Q1743701",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "The river of the Jezreel Valley flowing to the sea by Carmel."
+  },
+  {
+   "id": "brook-besor",
+   "name": "Brook Besor",
+   "kind": "brook",
+   "identification": "probable",
+   "names": [
+    "Besor"
+   ],
+   "coordinates": {
+    "lat": 30.816,
+    "lon": 34.728
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q2668577",
+    "label": "Besor River",
+    "description": "wadi in southern Israel and Palestine",
+    "url": "https://www.wikidata.org/wiki/Q2668577",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "A wadi south of Ziklag (1 Sam 30:9-10); generally identified with Nahal Besor."
+  },
+  {
+   "id": "tekoa",
+   "name": "Tekoa",
+   "kind": "town",
+   "identification": "probable",
+   "names": [
+    "Tekoa",
+    "Tekoah"
+   ],
+   "coordinates": {
+    "lat": 31.6329,
+    "lon": 35.2113
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q12210361",
+    "label": "Khirbet Tuqu'",
+    "description": "village",
+    "url": "https://www.wikidata.org/wiki/Q12210361",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Town south of Bethlehem; home of the wise woman and of Amos."
+  },
+  {
+   "id": "valley-of-salt",
+   "name": "Valley of Salt",
+   "kind": "valley",
+   "identification": "uncertain",
+   "names": [
+    "valley of salt",
+    "Valley of Salt"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Battle site with Edom (2 Sam 8:13; 2 Kgs 14:7); usually sought south of the Dead Sea, not identified."
+  },
+  {
+   "id": "aphek-sharon",
+   "name": "Aphek (in the Sharon)",
+   "kind": "city",
+   "identification": "probable",
+   "names": [],
+   "coordinates": {
+    "lat": 32.105,
+    "lon": 34.9304
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q682612",
+    "label": "Antipatris",
+    "description": "ancient human settlement",
+    "url": "https://www.wikidata.org/wiki/Q682612",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Philistine staging camp (1 Sam 4:1; 29:1); generally placed at Tel Afek (Antipatris).",
+   "sameSiteAs": "antipatris"
+  },
+  {
+   "id": "aphek-east",
+   "name": "Aphek (east of the Sea of Galilee)",
+   "kind": "city",
+   "identification": "uncertain",
+   "names": [],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Where Ahab defeated Ben-hadad (1 Kgs 20:26-30); usually placed east of the Sea of Galilee; site uncertain."
+  },
+  {
+   "id": "dan",
+   "name": "Dan (Laish)",
+   "kind": "city",
+   "identification": "certain",
+   "names": [
+    "Laish",
+    "Leshem"
+   ],
+   "coordinates": {
+    "lat": 33.249,
+    "lon": 35.652
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q1346856",
+    "label": "Dan",
+    "description": "ancient city in northern Israel",
+    "url": "https://www.wikidata.org/wiki/Q1346856",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Northern border city, formerly Laish/Leshem; Tel Dan. \"Dan\" is also a person and a tribe, so the bare name is not auto-linked."
+  },
+  {
+   "id": "succoth-egypt",
+   "name": "Succoth (in Egypt)",
+   "kind": "station",
+   "identification": "uncertain",
+   "names": [],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "First camp after Rameses (Exod 12:37; Num 33:5); often linked to Tell el-Maskhuta, unproven."
+  },
+  {
+   "id": "etham",
+   "name": "Etham",
+   "kind": "station",
+   "identification": "unknown",
+   "names": [
+    "Etham"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Camp \"in the edge of the wilderness\" (Num 33:6)."
+  },
+  {
+   "id": "pi-hahiroth",
+   "name": "Pi-hahiroth",
+   "kind": "station",
+   "identification": "unknown",
+   "names": [
+    "Pi-hahiroth"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Camp before the sea crossing (Exod 14:2; Num 33:7)."
+  },
+  {
+   "id": "migdol-exodus",
+   "name": "Migdol (Exodus camp)",
+   "kind": "station",
+   "identification": "unknown",
+   "names": [],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Landmark near the sea crossing (Exod 14:2; Num 33:7); a different Migdol of Egypt appears in Jeremiah and Ezekiel."
+  },
+  {
+   "id": "baal-zephon",
+   "name": "Baal-zephon",
+   "kind": "station",
+   "identification": "unknown",
+   "names": [
+    "Baal-zephon"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Landmark near the sea crossing (Exod 14:2; Num 33:7)."
+  },
+  {
+   "id": "marah",
+   "name": "Marah",
+   "kind": "station",
+   "identification": "unknown",
+   "names": [
+    "Marah"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Bitter waters three days into the Wilderness of Shur/Etham (Exod 15:23; Num 33:8). Proposed sites are guesses."
+  },
+  {
+   "id": "elim",
+   "name": "Elim",
+   "kind": "station",
+   "identification": "unknown",
+   "names": [
+    "Elim"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Twelve springs and seventy palms (Exod 15:27; Num 33:9)."
+  },
+  {
+   "id": "camp-by-red-sea",
+   "name": "Camp by the Red Sea",
+   "kind": "station",
+   "identification": "unknown",
+   "names": [],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Camp after Elim (Num 33:10)."
+  },
+  {
+   "id": "wilderness-of-sin",
+   "name": "Wilderness of Sin",
+   "kind": "wilderness",
+   "identification": "unknown",
+   "names": [
+    "wilderness of Sin"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Between Elim and Sinai (Exod 16:1; Num 33:11). Not the same as the Wilderness of Zin."
+  },
+  {
+   "id": "dophkah",
+   "name": "Dophkah",
+   "kind": "station",
+   "identification": "unknown",
+   "names": [
+    "Dophkah"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Num 33:12."
+  },
+  {
+   "id": "alush",
+   "name": "Alush",
+   "kind": "station",
+   "identification": "unknown",
+   "names": [
+    "Alush"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Num 33:13."
+  },
+  {
+   "id": "kibroth-hattaavah",
+   "name": "Kibroth-hattaavah",
+   "kind": "station",
+   "identification": "unknown",
+   "names": [
+    "Kibroth-hattaavah"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "\"Graves of craving\" (Num 11:34; 33:16)."
+  },
+  {
+   "id": "hazeroth",
+   "name": "Hazeroth",
+   "kind": "station",
+   "identification": "unknown",
+   "names": [
+    "Hazeroth"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Num 11:35; 33:17."
+  },
+  {
+   "id": "rithmah",
+   "name": "Rithmah",
+   "kind": "station",
+   "identification": "unknown",
+   "names": [
+    "Rithmah"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Num 33:18."
+  },
+  {
+   "id": "rimmon-perez",
+   "name": "Rimmon-perez",
+   "kind": "station",
+   "identification": "unknown",
+   "names": [
+    "Rimmon-parez",
+    "Rimmon-perez"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Num 33:19."
+  },
+  {
+   "id": "libnah-station",
+   "name": "Libnah (wilderness camp)",
+   "kind": "station",
+   "identification": "unknown",
+   "names": [],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Num 33:20; not the Libnah city of Judah."
+  },
+  {
+   "id": "rissah",
+   "name": "Rissah",
+   "kind": "station",
+   "identification": "unknown",
+   "names": [
+    "Rissah"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Num 33:21."
+  },
+  {
+   "id": "kehelathah",
+   "name": "Kehelathah",
+   "kind": "station",
+   "identification": "unknown",
+   "names": [
+    "Kehelathah"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Num 33:22."
+  },
+  {
+   "id": "mount-shepher",
+   "name": "Mount Shapher (Shepher)",
+   "kind": "station",
+   "identification": "unknown",
+   "names": [
+    "Shapher",
+    "Shepher"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Num 33:23."
+  },
+  {
+   "id": "haradah",
+   "name": "Haradah",
+   "kind": "station",
+   "identification": "unknown",
+   "names": [
+    "Haradah"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Num 33:24."
+  },
+  {
+   "id": "makheloth",
+   "name": "Makheloth",
+   "kind": "station",
+   "identification": "unknown",
+   "names": [
+    "Makheloth"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Num 33:25."
+  },
+  {
+   "id": "tahath-station",
+   "name": "Tahath (wilderness camp)",
+   "kind": "station",
+   "identification": "unknown",
+   "names": [],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Num 33:26; Tahath is also a personal name."
+  },
+  {
+   "id": "tarah",
+   "name": "Tarah (Terah)",
+   "kind": "station",
+   "identification": "unknown",
+   "names": [
+    "Tarah"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Num 33:27; BSB spells it Terah, which is also Abraham's father."
+  },
+  {
+   "id": "mithcah",
+   "name": "Mithcah (Mithkah)",
+   "kind": "station",
+   "identification": "unknown",
+   "names": [
+    "Mithcah",
+    "Mithkah"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Num 33:28."
+  },
+  {
+   "id": "hashmonah",
+   "name": "Hashmonah",
+   "kind": "station",
+   "identification": "unknown",
+   "names": [
+    "Hashmonah"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Num 33:29."
+  },
+  {
+   "id": "moseroth",
+   "name": "Moseroth (Mosera)",
+   "kind": "station",
+   "identification": "unknown",
+   "names": [
+    "Moseroth",
+    "Mosera"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Num 33:30; Deut 10:6 says Aaron died at Mosera, Num 33:38 says Mount Hor."
+  },
+  {
+   "id": "bene-jaakan",
+   "name": "Bene-jaakan",
+   "kind": "station",
+   "identification": "unknown",
+   "names": [
+    "Bene-jaakan"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Num 33:31."
+  },
+  {
+   "id": "hor-haggidgad",
+   "name": "Hor-haggidgad (Hor-hagidgad)",
+   "kind": "station",
+   "identification": "unknown",
+   "names": [
+    "Hor-hagidgad",
+    "Hor-haggidgad"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Num 33:32."
+  },
+  {
+   "id": "jotbathah",
+   "name": "Jotbathah",
+   "kind": "station",
+   "identification": "unknown",
+   "names": [
+    "Jotbathah",
+    "Jotbath"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Num 33:33."
+  },
+  {
+   "id": "ebronah",
+   "name": "Ebronah (Abronah)",
+   "kind": "station",
+   "identification": "unknown",
+   "names": [
+    "Ebronah",
+    "Abronah"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Num 33:34."
+  },
+  {
+   "id": "ezion-geber",
+   "name": "Ezion-geber",
+   "kind": "port",
+   "identification": "uncertain",
+   "names": [
+    "Ezion-gaber",
+    "Ezion-geber",
+    "Eziongaber",
+    "Eziongeber"
+   ],
+   "coordinates": {
+    "lat": 29.5472,
+    "lon": 34.9803
+   },
+   "coordinateStatus": "proposed-site",
+   "coordinateSource": {
+    "wikidata": "Q1386052",
+    "label": "Ezion-Geber",
+    "description": "biblical seaport on the northern extremity of the Gulf of Aqaba",
+    "url": "https://www.wikidata.org/wiki/Q1386052",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Port at the head of the Gulf of Aqaba; Tell el-Kheleifeh was long proposed, but the identification is disputed."
+  },
+  {
+   "id": "wilderness-of-zin",
+   "name": "Wilderness of Zin",
+   "kind": "wilderness",
+   "identification": "uncertain",
+   "names": [
+    "wilderness of Zin",
+    "Zin"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Region around Kadesh (Num 20:1; 33:36); broad area south of Canaan."
+  },
+  {
+   "id": "mount-hor",
+   "name": "Mount Hor",
+   "kind": "mountain",
+   "identification": "traditional",
+   "names": [
+    "mount Hor",
+    "Mount Hor"
+   ],
+   "coordinates": {
+    "lat": 30.317,
+    "lon": 35.407
+   },
+   "coordinateStatus": "traditional-site",
+   "coordinateSource": {
+    "wikidata": "Q2900633",
+    "label": "Mount Haroun",
+    "description": "mountain in Jordan",
+    "url": "https://www.wikidata.org/wiki/Q2900633",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Where Aaron died, on the edge of Edom (Num 20:22-28; 33:38). Tradition points to Jebel Harun near Petra; many scholars prefer a site nearer Kadesh. A different Mount Hor lies in the north (Num 34:7)."
+  },
+  {
+   "id": "zalmonah",
+   "name": "Zalmonah",
+   "kind": "station",
+   "identification": "unknown",
+   "names": [
+    "Zalmonah"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Num 33:41."
+  },
+  {
+   "id": "punon",
+   "name": "Punon",
+   "kind": "station",
+   "identification": "probable",
+   "names": [
+    "Punon"
+   ],
+   "coordinates": {
+    "lat": 30.6228,
+    "lon": 35.4477
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q12250629",
+    "label": "Wadi Feynan",
+    "description": "Seasonal river in southern Jordan",
+    "url": "https://www.wikidata.org/wiki/Q12250629",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Num 33:42; commonly identified with the copper site of Feinan."
+  },
+  {
+   "id": "oboth",
+   "name": "Oboth",
+   "kind": "station",
+   "identification": "unknown",
+   "names": [
+    "Oboth"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Num 21:10; 33:43."
+  },
+  {
+   "id": "iye-abarim",
+   "name": "Ije-abarim (Iye-abarim)",
+   "kind": "station",
+   "identification": "unknown",
+   "names": [
+    "Ije-abarim",
+    "Iye-abarim",
+    "Iim"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "On the border of Moab (Num 33:44)."
+  },
+  {
+   "id": "dibon",
+   "name": "Dibon (Dibon-gad)",
+   "kind": "city",
+   "identification": "certain",
+   "names": [
+    "Dibon",
+    "Dibon-gad"
+   ],
+   "coordinates": {
+    "lat": 31.5,
+    "lon": 35.7833
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q1019166",
+    "label": "Dhiban",
+    "description": "town in Jordan",
+    "url": "https://www.wikidata.org/wiki/Q1019166",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Moabite city, modern Dhiban, where the Mesha Stele was found."
+  },
+  {
+   "id": "almon-diblathaim",
+   "name": "Almon-diblathaim",
+   "kind": "station",
+   "identification": "unknown",
+   "names": [
+    "Almon-diblathaim"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Num 33:46."
+  },
+  {
+   "id": "abarim",
+   "name": "Mountains of Abarim",
+   "kind": "mountains",
+   "identification": "probable",
+   "names": [
+    "Abarim"
+   ],
+   "coordinates": {
+    "lat": 31.7539,
+    "lon": 35.7152
+   },
+   "coordinateStatus": "label-point",
+   "coordinateSource": {
+    "wikidata": "Q337141",
+    "label": "Abarim",
+    "description": "mountain range in Jordan",
+    "url": "https://www.wikidata.org/wiki/Q337141",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "The range east of the Dead Sea that includes Nebo (Num 33:47; Deut 32:49). A range, not a point."
+  },
+  {
+   "id": "plains-of-moab",
+   "name": "Plains of Moab",
+   "kind": "plain",
+   "identification": "probable",
+   "names": [
+    "plains of Moab"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "The lowland east of the Jordan opposite Jericho (Num 33:48-50), stretching from Beth-jeshimoth to Abel-shittim."
+  },
+  {
+   "id": "beth-jeshimoth",
+   "name": "Beth-jeshimoth",
+   "kind": "town",
+   "identification": "uncertain",
+   "names": [
+    "Beth-jesimoth",
+    "Beth-jeshimoth"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Num 33:49; a town on the plains of Moab."
+  },
+  {
+   "id": "shittim",
+   "name": "Shittim (Abel-shittim)",
+   "kind": "camp",
+   "identification": "uncertain",
+   "names": [
+    "Shittim",
+    "Abel-shittim"
+   ],
+   "coordinates": {
+    "lat": 31.8402,
+    "lon": 35.6737
+   },
+   "coordinateStatus": "proposed-site",
+   "coordinateSource": {
+    "wikidata": "Q55634648",
+    "label": "Tell el-Hammam",
+    "description": "Archaeological site in Jordan",
+    "url": "https://www.wikidata.org/wiki/Q55634648",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Last camp before the Jordan crossing (Num 25:1; Josh 2:1). Site uncertain."
+  },
+  {
+   "id": "taberah",
+   "name": "Taberah",
+   "kind": "place",
+   "identification": "unknown",
+   "names": [
+    "Taberah"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Num 11:3; Deut 9:22."
+  },
+  {
+   "id": "wilderness-of-shur",
+   "name": "Wilderness of Shur",
+   "kind": "wilderness",
+   "identification": "uncertain",
+   "names": [
+    "Shur"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Desert east of Egypt toward Canaan (Gen 16:7; Exod 15:22)."
+  },
+  {
+   "id": "wilderness-of-paran",
+   "name": "Wilderness of Paran",
+   "kind": "wilderness",
+   "identification": "uncertain",
+   "names": [
+    "Paran"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Broad desert south of Canaan (Gen 21:21; Num 10:12)."
+  },
+  {
+   "id": "egypt",
+   "name": "Egypt",
+   "kind": "country",
+   "identification": "certain",
+   "names": [
+    "Egypt",
+    "Mizraim"
+   ],
+   "coordinates": {
+    "lat": 29.8,
+    "lon": 31.3
+   },
+   "coordinateStatus": "label-point",
+   "coordinateSource": {
+    "wikidata": "Q11768",
+    "label": "Ancient Egypt",
+    "description": "Egyptian civilization from the 4th millennium BC",
+    "url": "https://www.wikidata.org/wiki/Q11768",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "The land of the Nile. \"Mizraim\" is also a person (Gen 10:6)."
+  },
+  {
+   "id": "canaan",
+   "name": "Land of Canaan",
+   "kind": "region",
+   "identification": "certain",
+   "names": [
+    "land of Canaan"
+   ],
+   "coordinates": {
+    "lat": 32.7667,
+    "lon": 35.3333
+   },
+   "coordinateStatus": "label-point",
+   "coordinateSource": {
+    "wikidata": "Q163329",
+    "label": "Canaan",
+    "description": "Levantine civilization in the Ancient Near East during the late 2nd millennium BC",
+    "url": "https://www.wikidata.org/wiki/Q163329",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "The land west of the Jordan promised to Abraham. Bare \"Canaan\" is also Ham's son."
+  },
+  {
+   "id": "negev",
+   "name": "Negev (the South)",
+   "kind": "region",
+   "identification": "certain",
+   "names": [
+    "Negev"
+   ],
+   "coordinates": {
+    "lat": 30.5,
+    "lon": 34.9167
+   },
+   "coordinateStatus": "label-point",
+   "coordinateSource": {
+    "wikidata": "Q162843",
+    "label": "Negev",
+    "description": "desert and semidesert region of southern Israel",
+    "url": "https://www.wikidata.org/wiki/Q162843",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "The dry south of Judah; KJV usually says \"the south\"."
+  },
+  {
+   "id": "salem",
+   "name": "Salem",
+   "kind": "city",
+   "identification": "probable",
+   "names": [
+    "Salem"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "City of Melchizedek (Gen 14:18). Ps 76:2 sets Salem in parallel with Zion, so most read it as early Jerusalem, but the text of Genesis does not say so. Coordinates are shared with Jerusalem only by inference, so none are given."
+  },
+  {
+   "id": "moriah",
+   "name": "Land of Moriah",
+   "kind": "region",
+   "identification": "traditional",
+   "names": [
+    "Moriah"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Where Abraham was sent to offer Isaac (Gen 22:2). 2 Chr 3:1 names the temple hill \"mount Moriah\"; that the two are the same is a long tradition, not stated in Genesis."
+  },
+  {
+   "id": "hobah",
+   "name": "Hobah",
+   "kind": "place",
+   "identification": "unknown",
+   "names": [
+    "Hobah"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "\"on the left hand of Damascus\" (Gen 14:15)."
+  },
+  {
+   "id": "zoar",
+   "name": "Zoar (Bela)",
+   "kind": "town",
+   "identification": "uncertain",
+   "names": [
+    "Zoar"
+   ],
+   "coordinates": {
+    "lat": 31.0469,
+    "lon": 35.5025
+   },
+   "coordinateStatus": "proposed-site",
+   "coordinateSource": {
+    "wikidata": "Q218016",
+    "label": "Zoara",
+    "description": "biblical location",
+    "url": "https://www.wikidata.org/wiki/Q218016",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "The small city Lot fled to (Gen 19:22), near the south end of the Dead Sea; site uncertain."
+  },
+  {
+   "id": "gerar",
+   "name": "Gerar",
+   "kind": "city",
+   "identification": "probable",
+   "names": [
+    "Gerar"
+   ],
+   "coordinates": {
+    "lat": 31.3821,
+    "lon": 34.6065
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q770842",
+    "label": "Tel Haror",
+    "description": "archaeological site in Southern District, Israel",
+    "url": "https://www.wikidata.org/wiki/Q770842",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Philistine city in the western Negev; commonly placed at Tel Haror."
+  },
+  {
+   "id": "beer-lahai-roi",
+   "name": "Beer-lahai-roi",
+   "kind": "well",
+   "identification": "unknown",
+   "names": [
+    "Beer-lahai-roi",
+    "Lahai-roi"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "\"between Kadesh and Bered\" (Gen 16:14)."
+  },
+  {
+   "id": "paddan-aram",
+   "name": "Paddan-aram",
+   "kind": "region",
+   "identification": "probable",
+   "names": [
+    "Padan-aram",
+    "Paddan-aram",
+    "Padan"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "The region of Haran in upper Mesopotamia (Gen 28:2-7)."
+  },
+  {
+   "id": "mesopotamia",
+   "name": "Mesopotamia (Aram-naharaim)",
+   "kind": "region",
+   "identification": "certain",
+   "names": [
+    "Mesopotamia",
+    "Aram-naharaim"
+   ],
+   "coordinates": {
+    "lat": 33.7,
+    "lon": 43.5
+   },
+   "coordinateStatus": "label-point",
+   "coordinateSource": {
+    "wikidata": "Q11767",
+    "label": "Mesopotamia",
+    "description": "historical region within the Tigris–Euphrates river system",
+    "url": "https://www.wikidata.org/wiki/Q11767",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "The land between the Euphrates and the Tigris."
+  },
+  {
+   "id": "peniel",
+   "name": "Peniel (Penuel)",
+   "kind": "place",
+   "identification": "uncertain",
+   "names": [
+    "Peniel",
+    "Penuel"
+   ],
+   "coordinates": {
+    "lat": 32.1856,
+    "lon": 35.6866
+   },
+   "coordinateStatus": "proposed-site",
+   "coordinateSource": {
+    "wikidata": "Q656842",
+    "label": "Tulul adh-Dhahab",
+    "description": "Archaeological site in Jordan",
+    "url": "https://www.wikidata.org/wiki/Q656842",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Where Jacob wrestled (Gen 32:30), by the Jabbok; site uncertain. Penuel is also a personal name (1 Chr 4:4)."
+  },
+  {
+   "id": "succoth-gad",
+   "name": "Succoth (east of the Jordan)",
+   "kind": "town",
+   "identification": "probable",
+   "names": [],
+   "coordinates": {
+    "lat": 32.1889,
+    "lon": 35.6031
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q4166525",
+    "label": "Deir Alla",
+    "description": "city in Balqa Governorate, Jordan",
+    "url": "https://www.wikidata.org/wiki/Q4166525",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Jacob's stopping place (Gen 33:17); often placed at Tell Deir Alla."
+  },
+  {
+   "id": "mahanaim",
+   "name": "Mahanaim",
+   "kind": "town",
+   "identification": "uncertain",
+   "names": [
+    "Mahanaim"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "East of the Jordan near the Jabbok (Gen 32:2; 2 Sam 2:8); site uncertain."
+  },
+  {
+   "id": "ephrath",
+   "name": "Ephrath (Ephratah)",
+   "kind": "town",
+   "identification": "probable",
+   "names": [
+    "Ephrath",
+    "Ephratah"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Old name tied to Bethlehem: \"Ephrath, which is Bethlehem\" (Gen 35:19). Also a woman's name (1 Chr 2:19)."
+  },
+  {
+   "id": "luz",
+   "name": "Luz",
+   "kind": "town",
+   "identification": "probable",
+   "names": [
+    "Luz"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Older name of Bethel (Gen 28:19). A second Luz was founded in the land of the Hittites (Judg 1:26)."
+  },
+  {
+   "id": "jabbok",
+   "name": "River Jabbok",
+   "kind": "river",
+   "identification": "certain",
+   "names": [
+    "Jabbok"
+   ],
+   "coordinates": {
+    "lat": 32.1917,
+    "lon": 35.8017
+   },
+   "coordinateStatus": "label-point",
+   "coordinateSource": {
+    "wikidata": "Q798460",
+    "label": "Zarqa River",
+    "description": "Jordanian river near Amman, tributary to the lower Jordan River",
+    "url": "https://www.wikidata.org/wiki/Q798460",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Tributary of the Jordan from the east; the Zarqa."
+  },
+  {
+   "id": "edom",
+   "name": "Edom (Idumea)",
+   "kind": "region",
+   "identification": "certain",
+   "names": [
+    "Edom",
+    "Idumea"
+   ],
+   "coordinates": {
+    "lat": 30.3286,
+    "lon": 35.4419
+   },
+   "coordinateStatus": "label-point",
+   "coordinateSource": {
+    "wikidata": "Q208475",
+    "label": "Edom",
+    "description": "ancient kingdom in Transjordan located between Moab to the northeast, the Arabah to the west and the Arabian Desert to the south and east, today part of Israel and Jordan",
+    "url": "https://www.wikidata.org/wiki/Q208475",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "The land of Esau's descendants south-east of the Dead Sea. \"Edom\" is also a name for Esau himself (Gen 25:30)."
+  },
+  {
+   "id": "seir",
+   "name": "Mount Seir",
+   "kind": "region",
+   "identification": "certain",
+   "names": [
+    "mount Seir",
+    "Mount Seir"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "The highland of Edom. \"Seir\" is also a person (Gen 36:20)."
+  },
+  {
+   "id": "moab",
+   "name": "Moab",
+   "kind": "region",
+   "identification": "certain",
+   "names": [
+    "Moab"
+   ],
+   "coordinates": {
+    "lat": 31.5017,
+    "lon": 35.7767
+   },
+   "coordinateStatus": "label-point",
+   "coordinateSource": {
+    "wikidata": "Q326304",
+    "label": "Moab",
+    "description": "ancient country",
+    "url": "https://www.wikidata.org/wiki/Q326304",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Land east of the Dead Sea. \"Moab\" is also Lot's son (Gen 19:37)."
+  },
+  {
+   "id": "uz",
+   "name": "Land of Uz",
+   "kind": "region",
+   "identification": "unknown",
+   "names": [
+    "land of Uz"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Job's homeland (Job 1:1). Location unknown (Edom and the Hauran are proposed). \"Uz\" is also a person."
+  },
+  {
+   "id": "gilead",
+   "name": "Gilead",
+   "kind": "region",
+   "identification": "certain",
+   "names": [
+    "Gilead"
+   ],
+   "coordinates": {
+    "lat": 32.55,
+    "lon": 35.85
+   },
+   "coordinateStatus": "label-point",
+   "coordinateSource": {
+    "wikidata": "Q922498",
+    "label": "Gilead",
+    "description": "ancient Israelite geographical location in modern day Jordan",
+    "url": "https://www.wikidata.org/wiki/Q922498",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Highland east of the Jordan. \"Gilead\" is also a person."
+  },
+  {
+   "id": "bashan",
+   "name": "Bashan",
+   "kind": "region",
+   "identification": "certain",
+   "names": [
+    "Bashan"
+   ],
+   "coordinates": {
+    "lat": 33.0178,
+    "lon": 35.8358
+   },
+   "coordinateStatus": "label-point",
+   "coordinateSource": {
+    "wikidata": "Q612952",
+    "label": "Bashan",
+    "description": "Biblical region in the Levant",
+    "url": "https://www.wikidata.org/wiki/Q612952",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Fertile plateau east of the Sea of Galilee."
+  },
+  {
+   "id": "jabesh-gilead",
+   "name": "Jabesh-gilead",
+   "kind": "town",
+   "identification": "uncertain",
+   "names": [
+    "Jabesh-gilead"
+   ],
+   "coordinates": {
+    "lat": 32.399,
+    "lon": 35.5951
+   },
+   "coordinateStatus": "proposed-site",
+   "coordinateSource": {
+    "wikidata": "Q2905361",
+    "label": "Jabesh-Gilead",
+    "description": "",
+    "url": "https://www.wikidata.org/wiki/Q2905361",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Town in Gilead that buried Saul (1 Sam 31:11-13); site uncertain. Bare \"Jabesh\" is also a person (2 Kgs 15:10)."
+  },
+  {
+   "id": "ramoth-gilead",
+   "name": "Ramoth-gilead",
+   "kind": "city",
+   "identification": "uncertain",
+   "names": [
+    "Ramoth-gilead"
+   ],
+   "coordinates": {
+    "lat": 32.5,
+    "lon": 36.0167
+   },
+   "coordinateStatus": "proposed-site",
+   "coordinateSource": {
+    "wikidata": "Q2006096",
+    "label": "Ramoth-Gilead",
+    "description": "human settlement in Jordan",
+    "url": "https://www.wikidata.org/wiki/Q2006096",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Fortified city of Gilead, where Ahab fell (1 Kgs 22); site debated."
+  },
+  {
+   "id": "endor",
+   "name": "Endor",
+   "kind": "village",
+   "identification": "probable",
+   "names": [
+    "Endor",
+    "En-dor"
+   ],
+   "coordinates": {
+    "lat": 32.6562,
+    "lon": 35.4671
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q431722",
+    "label": "Endor",
+    "description": "biblical place",
+    "url": "https://www.wikidata.org/wiki/Q431722",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Where Saul consulted a medium (1 Sam 28:7); near Mount Tabor."
+  },
+  {
+   "id": "nob",
+   "name": "Nob",
+   "kind": "town",
+   "identification": "uncertain",
+   "names": [
+    "Nob"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "\"City of the priests\" near Jerusalem (1 Sam 22:19); site uncertain."
+  },
+  {
+   "id": "kiriath-jearim",
+   "name": "Kiriath-jearim",
+   "kind": "town",
+   "identification": "probable",
+   "names": [
+    "Kirjath-jearim",
+    "Kiriath-jearim",
+    "Kirjath-baal",
+    "Baale of Judah"
+   ],
+   "coordinates": {
+    "lat": 31.809,
+    "lon": 35.1038
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q3303084",
+    "label": "Kiriath-Jearim",
+    "description": "archaeological tell",
+    "url": "https://www.wikidata.org/wiki/Q3303084",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Where the ark stayed twenty years (1 Sam 7:1-2); Deir el-Azar near Abu Ghosh."
+  },
+  {
+   "id": "beth-shemesh",
+   "name": "Beth-shemesh (Judah)",
+   "kind": "town",
+   "identification": "probable",
+   "names": [],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Where the ark returned from the Philistines (1 Sam 6); Tel Beth-Shemesh. Other towns named Beth-shemesh exist."
+  },
+  {
+   "id": "beth-shan",
+   "name": "Beth-shan (Beth-shean)",
+   "kind": "city",
+   "identification": "certain",
+   "names": [
+    "Beth-shan",
+    "Beth-shean",
+    "Bethshan"
+   ],
+   "coordinates": {
+    "lat": 32.4961,
+    "lon": 35.4989
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q152368",
+    "label": "Beit She'an",
+    "description": "ancient city and modern regional center in the Northern District of Israel",
+    "url": "https://www.wikidata.org/wiki/Q152368",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Where Saul's body was hung (1 Sam 31:10); Tel Beth-Shean."
+  },
+  {
+   "id": "zorah",
+   "name": "Zorah",
+   "kind": "town",
+   "identification": "probable",
+   "names": [
+    "Zorah",
+    "Zoreah"
+   ],
+   "coordinates": {
+    "lat": 31.7751,
+    "lon": 34.9853
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q2916162",
+    "label": "Zorah",
+    "description": "biblical town in Judah",
+    "url": "https://www.wikidata.org/wiki/Q2916162",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Samson's hometown (Judg 13:2); Tel Zora."
+  },
+  {
+   "id": "eshtaol",
+   "name": "Eshtaol",
+   "kind": "town",
+   "identification": "probable",
+   "names": [
+    "Eshtaol"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Near Zorah; Samson was buried between Zorah and Eshtaol (Judg 16:31)."
+  },
+  {
+   "id": "timnah-samson",
+   "name": "Timnah (Timnath, of Samson)",
+   "kind": "town",
+   "identification": "probable",
+   "names": [],
+   "coordinates": {
+    "lat": 31.7864,
+    "lon": 34.9108
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q16610074",
+    "label": "Tel Batash",
+    "description": "archaeological site in Jerusalem District, Israel",
+    "url": "https://www.wikidata.org/wiki/Q16610074",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Philistine town where Samson took a wife (Judg 14:1); commonly Tel Batash. Judah's Timnah in Gen 38 may be a different town."
+  },
+  {
+   "id": "gath",
+   "name": "Gath",
+   "kind": "city",
+   "identification": "probable",
+   "names": [
+    "Gath"
+   ],
+   "coordinates": {
+    "lat": 31.6994,
+    "lon": 34.8467
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q2402271",
+    "label": "Tell es-Safi",
+    "description": "depopulated Palestinian village",
+    "url": "https://www.wikidata.org/wiki/Q2402271",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Philistine city, home of Goliath; generally identified with Tell es-Safi."
+  },
+  {
+   "id": "ekron",
+   "name": "Ekron",
+   "kind": "city",
+   "identification": "certain",
+   "names": [
+    "Ekron"
+   ],
+   "coordinates": {
+    "lat": 31.7789,
+    "lon": 34.8511
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q1323557",
+    "label": "Ekron",
+    "description": "archaeological site in Israel",
+    "url": "https://www.wikidata.org/wiki/Q1323557",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Philistine city; Tel Miqne, where an inscription naming Ekron was found."
+  },
+  {
+   "id": "ashkelon",
+   "name": "Ashkelon",
+   "kind": "city",
+   "identification": "certain",
+   "names": [
+    "Ashkelon",
+    "Askelon"
+   ],
+   "coordinates": {
+    "lat": 31.6619,
+    "lon": 34.5461
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q104664899",
+    "label": "Ascalon",
+    "description": "ancient city in Israel",
+    "url": "https://www.wikidata.org/wiki/Q104664899",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Philistine port city."
+  },
+  {
+   "id": "gezer",
+   "name": "Gezer",
+   "kind": "city",
+   "identification": "certain",
+   "names": [
+    "Gezer"
+   ],
+   "coordinates": {
+    "lat": 31.8599,
+    "lon": 34.9196
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q1466687",
+    "label": "Gezer",
+    "description": "archaeological site in the foothills of the Judaean Mountains",
+    "url": "https://www.wikidata.org/wiki/Q1466687",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "City Pharaoh gave to Solomon (1 Kgs 9:16); boundary inscriptions confirm the site."
+  },
+  {
+   "id": "ophrah-gideon",
+   "name": "Ophrah (of Abiezer)",
+   "kind": "town",
+   "identification": "unknown",
+   "names": [],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Gideon's town (Judg 6:11, 24; 8:32). Another Ophrah lies in Benjamin (Josh 18:23)."
+  },
+  {
+   "id": "harosheth",
+   "name": "Harosheth of the Gentiles",
+   "kind": "town",
+   "identification": "unknown",
+   "names": [
+    "Harosheth"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Base of Sisera (Judg 4:2)."
+  },
+  {
+   "id": "kedesh-naphtali",
+   "name": "Kedesh (of Naphtali)",
+   "kind": "city",
+   "identification": "probable",
+   "names": [
+    "Kedesh-naphtali"
+   ],
+   "coordinates": {
+    "lat": 33.1116,
+    "lon": 35.5295
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q2585161",
+    "label": "Kedesh",
+    "description": "archeological site in Israel",
+    "url": "https://www.wikidata.org/wiki/Q2585161",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Barak's home (Judg 4:6); Tel Kedesh in upper Galilee."
+  },
+  {
+   "id": "timnath-serah",
+   "name": "Timnath-serah (Timnath-heres)",
+   "kind": "town",
+   "identification": "uncertain",
+   "names": [
+    "Timnath-serah",
+    "Timnath-heres"
+   ],
+   "coordinates": {
+    "lat": 32.1195,
+    "lon": 35.1569
+   },
+   "coordinateStatus": "proposed-site",
+   "coordinateSource": {
+    "wikidata": "Q2157993",
+    "label": "Timnath-heres",
+    "description": "ancient city in modern Palestine",
+    "url": "https://www.wikidata.org/wiki/Q2157993",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Joshua's inheritance and burial place (Josh 24:30; Judg 2:9)."
+  },
+  {
+   "id": "shamir",
+   "name": "Shamir (Ephraim)",
+   "kind": "town",
+   "identification": "unknown",
+   "names": [],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Tola dwelt and was buried here (Judg 10:1-2)."
+  },
+  {
+   "id": "camon",
+   "name": "Camon (Kamon)",
+   "kind": "town",
+   "identification": "unknown",
+   "names": [
+    "Camon",
+    "Kamon"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Burial place of Jair (Judg 10:5)."
+  },
+  {
+   "id": "ramah",
+   "name": "Ramah (of Benjamin)",
+   "kind": "town",
+   "identification": "probable",
+   "names": [],
+   "coordinates": {
+    "lat": 31.85,
+    "lon": 35.2317
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q926868",
+    "label": "Ramah in Benjamin",
+    "description": "biblical city of ancient Israel",
+    "url": "https://www.wikidata.org/wiki/Q926868",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Town north of Jerusalem (Judg 19:13; Jer 31:15); commonly er-Ram. Several towns are named Ramah."
+  },
+  {
+   "id": "ramathaim-zophim",
+   "name": "Ramathaim-zophim (Ramah of Samuel)",
+   "kind": "town",
+   "identification": "uncertain",
+   "names": [
+    "Ramathaim-zophim",
+    "Ramathaimzophim"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Samuel's home (1 Sam 1:1; 1:19 \"Ramah\"). Site disputed (Nebi Samwil, Rentis, er-Ram are proposed)."
+  },
+  {
+   "id": "mizpah-benjamin",
+   "name": "Mizpah (of Benjamin)",
+   "kind": "town",
+   "identification": "probable",
+   "names": [],
+   "coordinates": {
+    "lat": 31.8851,
+    "lon": 35.2164
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q1755389",
+    "label": "Mizpah in Benjamin",
+    "description": "city of the tribe of Benjamin referred to in the Hebrew Bible",
+    "url": "https://www.wikidata.org/wiki/Q1755389",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Assembly site of Samuel and seat of Gedaliah; commonly Tell en-Nasbeh. Several places are named Mizpah/Mizpeh."
+  },
+  {
+   "id": "anathoth",
+   "name": "Anathoth",
+   "kind": "town",
+   "identification": "probable",
+   "names": [
+    "Anathoth"
+   ],
+   "coordinates": {
+    "lat": 31.8141,
+    "lon": 35.2647
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q2662138",
+    "label": "Anathoth",
+    "description": "Country of Judah",
+    "url": "https://www.wikidata.org/wiki/Q2662138",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Priestly town north-east of Jerusalem; Jeremiah's home (Jer 1:1). Also a personal name."
+  },
+  {
+   "id": "abel-meholah",
+   "name": "Abel-meholah",
+   "kind": "town",
+   "identification": "uncertain",
+   "names": [
+    "Abel-meholah"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Elisha's home (1 Kgs 19:16); in the Jordan valley, site uncertain."
+  },
+  {
+   "id": "zarephath",
+   "name": "Zarephath (Sarepta)",
+   "kind": "town",
+   "identification": "certain",
+   "names": [
+    "Zarephath",
+    "Sarepta"
+   ],
+   "coordinates": {
+    "lat": 33.4575,
+    "lon": 35.2958
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q616837",
+    "label": "Sarepta",
+    "description": "Phoenician city known biblically as Zarephath",
+    "url": "https://www.wikidata.org/wiki/Q616837",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Phoenician town between Tyre and Sidon (1 Kgs 17:9; Luke 4:26)."
+  },
+  {
+   "id": "shunem",
+   "name": "Shunem",
+   "kind": "town",
+   "identification": "probable",
+   "names": [
+    "Shunem"
+   ],
+   "coordinates": {
+    "lat": 32.6056,
+    "lon": 35.3343
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q2916070",
+    "label": "Shunem",
+    "description": "village mentioned in the Bible in the possession of the Tribe of Issachar",
+    "url": "https://www.wikidata.org/wiki/Q2916070",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Village of the Shunammite woman (2 Kgs 4:8); modern Sulam."
+  },
+  {
+   "id": "gath-hepher",
+   "name": "Gath-hepher",
+   "kind": "town",
+   "identification": "probable",
+   "names": [
+    "Gath-hepher",
+    "Gittah-hepher"
+   ],
+   "coordinates": {
+    "lat": 32.7417,
+    "lon": 35.325
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q5527338",
+    "label": "Gath-hepher",
+    "description": "border town in ancient Israel",
+    "url": "https://www.wikidata.org/wiki/Q5527338",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Jonah's town in Zebulun (2 Kgs 14:25)."
+  },
+  {
+   "id": "moresheth",
+   "name": "Moresheth (Moresheth-gath)",
+   "kind": "town",
+   "identification": "uncertain",
+   "names": [
+    "Moresheth",
+    "Moresheth-gath"
+   ],
+   "coordinates": {
+    "lat": 31.6334,
+    "lon": 34.9166
+   },
+   "coordinateStatus": "proposed-site",
+   "coordinateSource": {
+    "wikidata": "Q124305083",
+    "label": "Moresheth-Gath",
+    "description": "Biblical city mentioned once in the Book of Micah",
+    "url": "https://www.wikidata.org/wiki/Q124305083",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Micah's town (Mic 1:1, 14)."
+  },
+  {
+   "id": "tirzah",
+   "name": "Tirzah",
+   "kind": "city",
+   "identification": "probable",
+   "names": [
+    "Tirzah"
+   ],
+   "coordinates": {
+    "lat": 32.2874,
+    "lon": 35.3378
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q2002121",
+    "label": "Tirzah",
+    "description": "ancient Samarian town",
+    "url": "https://www.wikidata.org/wiki/Q2002121",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Early capital of the northern kingdom (1 Kgs 15:33; 16:8). Also a woman's name (Num 26:33)."
+  },
+  {
+   "id": "ramah-ephraim-palm",
+   "name": "Palm of Deborah (between Ramah and Bethel)",
+   "kind": "place",
+   "identification": "unknown",
+   "names": [],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Where Deborah judged (Judg 4:5)."
+  },
+  {
+   "id": "riblah",
+   "name": "Riblah",
+   "kind": "town",
+   "identification": "probable",
+   "names": [
+    "Riblah"
+   ],
+   "coordinates": {
+    "lat": 34.4333,
+    "lon": 36.55
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q7322376",
+    "label": "Riblah",
+    "description": "Ancient town, now in Syria",
+    "url": "https://www.wikidata.org/wiki/Q7322376",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Babylonian headquarters in the land of Hamath (2 Kgs 25:6)."
+  },
+  {
+   "id": "carchemish",
+   "name": "Carchemish",
+   "kind": "city",
+   "identification": "certain",
+   "names": [
+    "Carchemish",
+    "Charchemish"
+   ],
+   "coordinates": {
+    "lat": 36.8297,
+    "lon": 38.015
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q283680",
+    "label": "Carchemish",
+    "description": "ancient city in Turkey / Syria",
+    "url": "https://www.wikidata.org/wiki/Q283680",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Battle of 605 BC (Jer 46:2)."
+  },
+  {
+   "id": "hamath",
+   "name": "Hamath",
+   "kind": "city",
+   "identification": "certain",
+   "names": [
+    "Hamath"
+   ],
+   "coordinates": {
+    "lat": 35.135,
+    "lon": 36.75
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q173545",
+    "label": "Hama",
+    "description": "city in Hama Governorate, Syria",
+    "url": "https://www.wikidata.org/wiki/Q173545",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "City on the Orontes (modern Hama)."
+  },
+  {
+   "id": "tahpanhes",
+   "name": "Tahpanhes",
+   "kind": "city",
+   "identification": "probable",
+   "names": [
+    "Tahpanhes",
+    "Tahapanes",
+    "Tehaphnehes"
+   ],
+   "coordinates": {
+    "lat": 30.8606,
+    "lon": 32.1714
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q1810451",
+    "label": "Tahpanhes",
+    "description": "city in Ancient Egypt",
+    "url": "https://www.wikidata.org/wiki/Q1810451",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Egyptian border city where Jeremiah was taken (Jer 43:7)."
+  },
+  {
+   "id": "chebar",
+   "name": "River Chebar (Kebar)",
+   "kind": "river",
+   "identification": "probable",
+   "names": [
+    "Chebar",
+    "Kebar"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Canal near Nippur in Babylonia (Ezek 1:1)."
+  },
+  {
+   "id": "tel-abib",
+   "name": "Tel-abib",
+   "kind": "town",
+   "identification": "unknown",
+   "names": [
+    "Tel-abib",
+    "Telabib"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Exiles' settlement by the Chebar (Ezek 3:15)."
+  },
+  {
+   "id": "ulai",
+   "name": "River Ulai",
+   "kind": "river",
+   "identification": "probable",
+   "names": [
+    "Ulai"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "River (canal) by Susa (Dan 8:2)."
+  },
+  {
+   "id": "ecbatana",
+   "name": "Achmetha (Ecbatana)",
+   "kind": "city",
+   "identification": "certain",
+   "names": [
+    "Achmetha",
+    "Ecbatana"
+   ],
+   "coordinates": {
+    "lat": 34.8065,
+    "lon": 48.5162
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q696193",
+    "label": "Ecbatana",
+    "description": "ancient city that was the capital of the Median empire",
+    "url": "https://www.wikidata.org/wiki/Q696193",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Median capital, modern Hamadan (Ezra 6:2)."
+  },
+  {
+   "id": "persia",
+   "name": "Persia",
+   "kind": "country",
+   "identification": "certain",
+   "names": [
+    "Persia"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "The Persian Empire."
+  },
+  {
+   "id": "media",
+   "name": "Media",
+   "kind": "country",
+   "identification": "certain",
+   "names": [
+    "Media"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Land of the Medes."
+  },
+  {
+   "id": "chaldea",
+   "name": "Chaldea",
+   "kind": "region",
+   "identification": "certain",
+   "names": [
+    "Chaldea"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Southern Babylonia."
+  },
+  {
+   "id": "shinar",
+   "name": "Shinar",
+   "kind": "region",
+   "identification": "certain",
+   "names": [
+    "Shinar"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "The plain of Babylonia (Gen 11:2)."
+  },
+  {
+   "id": "assyria",
+   "name": "Assyria",
+   "kind": "country",
+   "identification": "certain",
+   "names": [
+    "Assyria"
+   ],
+   "coordinates": {
+    "lat": 36,
+    "lon": 43.3
+   },
+   "coordinateStatus": "label-point",
+   "coordinateSource": {
+    "wikidata": "Q41137",
+    "label": "Assyrian Empire",
+    "description": "major Mesopotamian East Semitic kingdom",
+    "url": "https://www.wikidata.org/wiki/Q41137",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Empire on the upper Tigris. \"Asshur\" is also a person."
+  },
+  {
+   "id": "syria",
+   "name": "Syria (Aram)",
+   "kind": "region",
+   "identification": "certain",
+   "names": [
+    "Syria"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Aram, with its capital at Damascus."
+  },
+  {
+   "id": "lebanon",
+   "name": "Lebanon",
+   "kind": "region",
+   "identification": "certain",
+   "names": [
+    "Lebanon"
+   ],
+   "coordinates": {
+    "lat": 34.3008,
+    "lon": 36.1158
+   },
+   "coordinateStatus": "label-point",
+   "coordinateSource": {
+    "wikidata": "Q333711",
+    "label": "Mount Lebanon",
+    "description": "mountain range in Lebanon",
+    "url": "https://www.wikidata.org/wiki/Q333711",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "The mountain range north of Israel."
+  },
+  {
+   "id": "hermon",
+   "name": "Mount Hermon",
+   "kind": "mountain",
+   "identification": "certain",
+   "names": [
+    "Hermon"
+   ],
+   "coordinates": {
+    "lat": 33.4,
+    "lon": 35.85
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q215471",
+    "label": "Mount Hermon",
+    "description": "mountain range in Syria and Lebanon",
+    "url": "https://www.wikidata.org/wiki/Q215471",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "The high peak on the northern border."
+  },
+  {
+   "id": "euphrates",
+   "name": "River Euphrates",
+   "kind": "river",
+   "identification": "certain",
+   "names": [
+    "Euphrates"
+   ],
+   "coordinates": {
+    "lat": 39.7283,
+    "lon": 40.2569
+   },
+   "coordinateStatus": "label-point",
+   "coordinateSource": {
+    "wikidata": "Q34589",
+    "label": "Euphrates",
+    "description": "river in Asia",
+    "url": "https://www.wikidata.org/wiki/Q34589",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": ""
+  },
+  {
+   "id": "tigris",
+   "name": "River Tigris (Hiddekel)",
+   "kind": "river",
+   "identification": "certain",
+   "names": [
+    "Hiddekel",
+    "Tigris"
+   ],
+   "coordinates": {
+    "lat": 38.5032,
+    "lon": 39.5058
+   },
+   "coordinateStatus": "label-point",
+   "coordinateSource": {
+    "wikidata": "Q35591",
+    "label": "Tigris",
+    "description": "river flowing from Turkey through Iraq and Syria",
+    "url": "https://www.wikidata.org/wiki/Q35591",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": ""
+  },
+  {
+   "id": "kidron",
+   "name": "Brook Kidron (Cedron)",
+   "kind": "valley",
+   "identification": "certain",
+   "names": [
+    "Kidron",
+    "Cedron"
+   ],
+   "coordinates": {
+    "lat": 31.777,
+    "lon": 35.239
+   },
+   "coordinateStatus": "label-point",
+   "coordinateSource": {
+    "wikidata": "Q860532",
+    "label": "Kidron Valley",
+    "description": "valley on the eastern side of The Old City of Jerusalem",
+    "url": "https://www.wikidata.org/wiki/Q860532",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Valley east of Jerusalem."
+  },
+  {
+   "id": "achor",
+   "name": "Valley of Achor",
+   "kind": "valley",
+   "identification": "uncertain",
+   "names": [
+    "Achor"
+   ],
+   "coordinates": {
+    "lat": 31.8369,
+    "lon": 35.3998
+   },
+   "coordinateStatus": "label-point",
+   "coordinateSource": {
+    "wikidata": "Q4673880",
+    "label": "Achor",
+    "description": "valley near Jericho",
+    "url": "https://www.wikidata.org/wiki/Q4673880",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Where Achan was stoned (Josh 7:24-26)."
+  },
+  {
+   "id": "carmel-judah",
+   "name": "Carmel (town in Judah)",
+   "kind": "town",
+   "identification": "probable",
+   "names": [],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Town in Judah near Maon where Nabal kept his flocks (1 Sam 25:2); not Mount Carmel."
+  },
+  {
+   "id": "maon",
+   "name": "Maon",
+   "kind": "town",
+   "identification": "probable",
+   "names": [
+    "Maon"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Town in the Judean hills (1 Sam 25:2). Also a personal name."
+  },
+  {
+   "id": "adullam",
+   "name": "Adullam",
+   "kind": "town",
+   "identification": "probable",
+   "names": [
+    "Adullam"
+   ],
+   "coordinates": {
+    "lat": 31.6547,
+    "lon": 35.0031
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q2914860",
+    "label": "Adullam",
+    "description": "Archaeological site mentioned in the Bible",
+    "url": "https://www.wikidata.org/wiki/Q2914860",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Cave and town in the Shephelah (1 Sam 22:1)."
+  },
+  {
+   "id": "keilah",
+   "name": "Keilah",
+   "kind": "town",
+   "identification": "probable",
+   "names": [
+    "Keilah"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Town David rescued (1 Sam 23:1-5)."
+  },
+  {
+   "id": "ziph",
+   "name": "Ziph",
+   "kind": "town",
+   "identification": "probable",
+   "names": [
+    "Ziph"
+   ],
+   "coordinates": {
+    "lat": 31.4748,
+    "lon": 35.1351
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q8072636",
+    "label": "Ziph",
+    "description": "former town in the Judean Mountains, south-east of Hebron",
+    "url": "https://www.wikidata.org/wiki/Q8072636",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Wilderness where David hid (1 Sam 23:14). Also a personal name."
+  },
+  {
+   "id": "zelah",
+   "name": "Zelah (Zela)",
+   "kind": "town",
+   "identification": "unknown",
+   "names": [
+    "Zelah",
+    "Zela"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Burial place of Saul and Jonathan in Benjamin (2 Sam 21:14)."
+  },
+  {
+   "id": "giloh",
+   "name": "Giloh",
+   "kind": "town",
+   "identification": "unknown",
+   "names": [
+    "Giloh"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Ahithophel's town (2 Sam 15:12; 17:23)."
+  },
+  {
+   "id": "beth-peor",
+   "name": "Beth-peor",
+   "kind": "town",
+   "identification": "unknown",
+   "names": [
+    "Beth-peor",
+    "Bethpeor"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Moses was buried in a valley of Moab \"over against Beth-peor\" (Deut 34:6)."
+  },
+  {
+   "id": "heshbon",
+   "name": "Heshbon",
+   "kind": "city",
+   "identification": "probable",
+   "names": [
+    "Heshbon"
+   ],
+   "coordinates": {
+    "lat": 31.8186,
+    "lon": 35.7989
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q1615584",
+    "label": "Heshbon",
+    "description": "human settlement",
+    "url": "https://www.wikidata.org/wiki/Q1615584",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "City of Sihon (Num 21:26)."
+  },
+  {
+   "id": "edrei",
+   "name": "Edrei",
+   "kind": "city",
+   "identification": "probable",
+   "names": [
+    "Edrei"
+   ],
+   "coordinates": {
+    "lat": 32.6253,
+    "lon": 36.1061
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q238217",
+    "label": "Daraa",
+    "description": "city in southwestern Syria",
+    "url": "https://www.wikidata.org/wiki/Q238217",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Where Og was defeated (Num 21:33); modern Daraa."
+  },
+  {
+   "id": "ophir",
+   "name": "Ophir",
+   "kind": "region",
+   "identification": "unknown",
+   "names": [
+    "Ophir"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Source of gold (1 Kgs 9:28); location unknown. Also a person (Gen 10:29)."
+  },
+  {
+   "id": "golgotha",
+   "name": "Golgotha (Calvary)",
+   "kind": "place",
+   "identification": "traditional",
+   "names": [
+    "Golgotha",
+    "Calvary"
+   ],
+   "coordinates": {
+    "lat": 31.7786,
+    "lon": 35.2294
+   },
+   "coordinateStatus": "traditional-site",
+   "coordinateSource": {
+    "wikidata": "Q170516",
+    "label": "Calvary",
+    "description": "site outside Jerusalem where Jesus was crucified according to the Gospels",
+    "url": "https://www.wikidata.org/wiki/Q170516",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "\"The place of a skull\" outside the city (John 19:17, 20). The Church of the Holy Sepulchre is the traditional site; the Garden Tomb is an alternative. No coordinates are given because the site is not certain."
+  },
+  {
+   "id": "gethsemane",
+   "name": "Gethsemane",
+   "kind": "garden",
+   "identification": "traditional",
+   "names": [
+    "Gethsemane"
+   ],
+   "coordinates": {
+    "lat": 31.7794,
+    "lon": 35.2394
+   },
+   "coordinateStatus": "traditional-site",
+   "coordinateSource": {
+    "wikidata": "Q205333",
+    "label": "Gethsemane",
+    "description": "garden at the foot of the Mount of Olives in Jerusalem",
+    "url": "https://www.wikidata.org/wiki/Q205333",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Garden across the Kidron (Matt 26:36; John 18:1); traditional site on the lower Mount of Olives."
+  },
+  {
+   "id": "mount-of-olives",
+   "name": "Mount of Olives (Olivet)",
+   "kind": "mountain",
+   "identification": "certain",
+   "names": [
+    "mount of Olives",
+    "Mount of Olives",
+    "Olivet"
+   ],
+   "coordinates": {
+    "lat": 31.7779,
+    "lon": 35.2457
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q205976",
+    "label": "Mount of Olives",
+    "description": "mountain in Jerusalem that is mentioned several times in the Bible",
+    "url": "https://www.wikidata.org/wiki/Q205976",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "The ridge east of Jerusalem."
+  },
+  {
+   "id": "siloam",
+   "name": "Pool of Siloam",
+   "kind": "pool",
+   "identification": "probable",
+   "names": [
+    "Siloam",
+    "Siloah",
+    "Shiloah"
+   ],
+   "coordinates": {
+    "lat": 31.7706,
+    "lon": 35.235
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q1483483",
+    "label": "Pool of Siloam",
+    "description": "reservoir in East Jerusalem",
+    "url": "https://www.wikidata.org/wiki/Q1483483",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Pool in the south of the city of David (John 9:7)."
+  },
+  {
+   "id": "bethesda",
+   "name": "Pool of Bethesda",
+   "kind": "pool",
+   "identification": "probable",
+   "names": [
+    "Bethesda"
+   ],
+   "coordinates": {
+    "lat": 31.7814,
+    "lon": 35.2358
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q831297",
+    "label": "Pool of Bethesda",
+    "description": "reservoir in Jerusalem",
+    "url": "https://www.wikidata.org/wiki/Q831297",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Pool by the sheep gate (John 5:2)."
+  },
+  {
+   "id": "bethany",
+   "name": "Bethany (near Jerusalem)",
+   "kind": "village",
+   "identification": "certain",
+   "names": [],
+   "coordinates": {
+    "lat": 31.7714,
+    "lon": 35.2613
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q831190",
+    "label": "Bethany",
+    "description": "village recorded in the New Testament as the home of the siblings Mary, Martha, and Lazarus, as well as that of Simon the Leper",
+    "url": "https://www.wikidata.org/wiki/Q831190",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Village on the Mount of Olives, home of Lazarus, Martha and Mary. A different \"Bethany beyond Jordan\" appears in John 1:28 (BSB)."
+  },
+  {
+   "id": "bethphage",
+   "name": "Bethphage",
+   "kind": "village",
+   "identification": "probable",
+   "names": [
+    "Bethphage"
+   ],
+   "coordinates": {
+    "lat": 31.7772,
+    "lon": 35.2508
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q2193088",
+    "label": "Bethphage",
+    "description": "ancient biblical town",
+    "url": "https://www.wikidata.org/wiki/Q2193088",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Village on the Mount of Olives (Matt 21:1)."
+  },
+  {
+   "id": "bethsaida",
+   "name": "Bethsaida",
+   "kind": "town",
+   "identification": "uncertain",
+   "names": [
+    "Bethsaida"
+   ],
+   "coordinates": {
+    "lat": 32.91,
+    "lon": 35.6305
+   },
+   "coordinateStatus": "proposed-site",
+   "coordinateSource": {
+    "wikidata": "Q501773",
+    "label": "Bethsaida",
+    "description": "archaeological site in Israel",
+    "url": "https://www.wikidata.org/wiki/Q501773",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Town of Philip, Andrew and Peter (John 1:44). Et-Tell and el-Araj are both proposed, and some have argued for two Bethsaidas."
+  },
+  {
+   "id": "chorazin",
+   "name": "Chorazin",
+   "kind": "town",
+   "identification": "probable",
+   "names": [
+    "Chorazin"
+   ],
+   "coordinates": {
+    "lat": 32.9114,
+    "lon": 35.5639
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q2456076",
+    "label": "Chorazin",
+    "description": "human settlement in Israel",
+    "url": "https://www.wikidata.org/wiki/Q2456076",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Town above the Sea of Galilee (Matt 11:21)."
+  },
+  {
+   "id": "nain",
+   "name": "Nain",
+   "kind": "village",
+   "identification": "probable",
+   "names": [
+    "Nain"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Village where a widow's son was raised (Luke 7:11)."
+  },
+  {
+   "id": "sychar",
+   "name": "Sychar",
+   "kind": "town",
+   "identification": "uncertain",
+   "names": [
+    "Sychar"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Samaritan town near Jacob's well (John 4:5)."
+  },
+  {
+   "id": "emmaus",
+   "name": "Emmaus",
+   "kind": "village",
+   "identification": "uncertain",
+   "names": [
+    "Emmaus"
+   ],
+   "coordinates": {
+    "lat": 31.8393,
+    "lon": 34.9895
+   },
+   "coordinateStatus": "proposed-site",
+   "coordinateSource": {
+    "wikidata": "Q165887",
+    "label": "Emmaus",
+    "description": "village near Jerusalem where the risen Jesus appeared to two disciples (Luke 24); its site is disputed",
+    "url": "https://www.wikidata.org/wiki/Q165887",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Village about sixty furlongs from Jerusalem (Luke 24:13); several sites proposed."
+  },
+  {
+   "id": "arimathea",
+   "name": "Arimathea",
+   "kind": "town",
+   "identification": "uncertain",
+   "names": [
+    "Arimathaea",
+    "Arimathea"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Home of Joseph who buried Jesus."
+  },
+  {
+   "id": "cyrene",
+   "name": "Cyrene",
+   "kind": "city",
+   "identification": "certain",
+   "names": [
+    "Cyrene"
+   ],
+   "coordinates": {
+    "lat": 32.8167,
+    "lon": 21.85
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q44112",
+    "label": "Cyrene",
+    "description": "ancient Greek and Roman city near present-day Shahhat, Libya",
+    "url": "https://www.wikidata.org/wiki/Q44112",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Greek city in Libya (Matt 27:32)."
+  },
+  {
+   "id": "galilee-region",
+   "name": "Galilee (region)",
+   "kind": "region",
+   "identification": "certain",
+   "names": [
+    "Galilee"
+   ],
+   "coordinates": {
+    "lat": 33,
+    "lon": 35.3
+   },
+   "coordinateStatus": "label-point",
+   "coordinateSource": {
+    "wikidata": "Q83241",
+    "label": "Galilee",
+    "description": "large region mainly located in northern Israel",
+    "url": "https://www.wikidata.org/wiki/Q83241",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "The northern region. The bare word may also name the sea (\"sea of Galilee\")."
+  },
+  {
+   "id": "judea",
+   "name": "Judea",
+   "kind": "region",
+   "identification": "certain",
+   "names": [
+    "Judaea",
+    "Judea"
+   ],
+   "coordinates": {
+    "lat": 31.6989,
+    "lon": 35.3064
+   },
+   "coordinateStatus": "label-point",
+   "coordinateSource": {
+    "wikidata": "Q104028",
+    "label": "Judea",
+    "description": "region of ancient Israel",
+    "url": "https://www.wikidata.org/wiki/Q104028",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": ""
+  },
+  {
+   "id": "decapolis",
+   "name": "Decapolis",
+   "kind": "region",
+   "identification": "certain",
+   "names": [
+    "Decapolis"
+   ],
+   "coordinates": {
+    "lat": 32.7167,
+    "lon": 35.8
+   },
+   "coordinateStatus": "label-point",
+   "coordinateSource": {
+    "wikidata": "Q823244",
+    "label": "Decapolis",
+    "description": "group of ten cities on the eastern frontier of the Roman Empire in the southeastern Levant",
+    "url": "https://www.wikidata.org/wiki/Q823244",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "League of Greek cities, mostly east of the Jordan."
+  },
+  {
+   "id": "gennesaret",
+   "name": "Gennesaret",
+   "kind": "region",
+   "identification": "probable",
+   "names": [
+    "Gennesaret"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Plain (and lake name) on the west shore of the Sea of Galilee (Matt 14:34; Luke 5:1)."
+  },
+  {
+   "id": "magdala",
+   "name": "Magdala",
+   "kind": "town",
+   "identification": "uncertain",
+   "names": [
+    "Magdala"
+   ],
+   "coordinates": {
+    "lat": 32.8392,
+    "lon": 35.5075
+   },
+   "coordinateStatus": "proposed-site",
+   "coordinateSource": {
+    "wikidata": "Q4880851",
+    "label": "Magdala",
+    "description": "ancient city, biblical location",
+    "url": "https://www.wikidata.org/wiki/Q4880851",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "KJV Matt 15:39 reads Magdala; BSB reads Magadan, a textual difference. The link to Mary \"Magdalene\" is inferred, not stated."
+  },
+  {
+   "id": "jordan-beyond-bethany",
+   "name": "Bethany beyond the Jordan (Bethabara)",
+   "kind": "place",
+   "identification": "uncertain",
+   "names": [
+    "Bethabara"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Where John baptized (John 1:28; KJV Bethabara, BSB Bethany). Site uncertain."
+  },
+  {
+   "id": "aenon",
+   "name": "Aenon near Salim",
+   "kind": "place",
+   "identification": "unknown",
+   "names": [
+    "Aenon",
+    "Enon"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Where John baptized (John 3:23)."
+  },
+  {
+   "id": "seleucia",
+   "name": "Seleucia (Pieria)",
+   "kind": "port",
+   "identification": "certain",
+   "names": [
+    "Seleucia"
+   ],
+   "coordinates": {
+    "lat": 36.124,
+    "lon": 35.922
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q1605894",
+    "label": "Seleucia Pieria",
+    "description": "ancient city in Syria",
+    "url": "https://www.wikidata.org/wiki/Q1605894",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Port of Syrian Antioch (Acts 13:4)."
+  },
+  {
+   "id": "salamis",
+   "name": "Salamis (Cyprus)",
+   "kind": "city",
+   "identification": "certain",
+   "names": [
+    "Salamis"
+   ],
+   "coordinates": {
+    "lat": 35.1833,
+    "lon": 33.9
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q767089",
+    "label": "Salamis",
+    "description": "historical state on Cyprus and archaeological site",
+    "url": "https://www.wikidata.org/wiki/Q767089",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Acts 13:5."
+  },
+  {
+   "id": "cyprus",
+   "name": "Cyprus",
+   "kind": "island",
+   "identification": "certain",
+   "names": [
+    "Cyprus"
+   ],
+   "coordinates": {
+    "lat": 35,
+    "lon": 33
+   },
+   "coordinateStatus": "label-point",
+   "coordinateSource": {
+    "wikidata": "Q229",
+    "label": "Cyprus",
+    "description": "country in the Mediterranean Sea",
+    "url": "https://www.wikidata.org/wiki/Q229",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": ""
+  },
+  {
+   "id": "perga",
+   "name": "Perga",
+   "kind": "city",
+   "identification": "certain",
+   "names": [
+    "Perga"
+   ],
+   "coordinates": {
+    "lat": 36.9604,
+    "lon": 30.8537
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q719815",
+    "label": "Perge",
+    "description": "ancient city of Pamphylia in modern-day Turkey",
+    "url": "https://www.wikidata.org/wiki/Q719815",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "City of Pamphylia (Acts 13:13)."
+  },
+  {
+   "id": "attalia",
+   "name": "Attalia",
+   "kind": "port",
+   "identification": "certain",
+   "names": [
+    "Attalia"
+   ],
+   "coordinates": {
+    "lat": 36.9081,
+    "lon": 30.6956
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q6487",
+    "label": "Antalya",
+    "description": "city in Turkey",
+    "url": "https://www.wikidata.org/wiki/Q6487",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Port of Pamphylia (Acts 14:25)."
+  },
+  {
+   "id": "antioch-pisidia",
+   "name": "Antioch (Pisidia)",
+   "kind": "city",
+   "identification": "certain",
+   "names": [],
+   "coordinates": {
+    "lat": 38.3061,
+    "lon": 31.1892
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q579468",
+    "label": "Antioch of Pisidia",
+    "description": "ancient city of Pisidia, in modern-day Turkey",
+    "url": "https://www.wikidata.org/wiki/Q579468",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Acts 13:14."
+  },
+  {
+   "id": "iconium",
+   "name": "Iconium",
+   "kind": "city",
+   "identification": "certain",
+   "names": [
+    "Iconium"
+   ],
+   "coordinates": {
+    "lat": 37.8728,
+    "lon": 32.4921
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q79857",
+    "label": "Konya",
+    "description": "metropolitan municipality in Central Anatolia, Turkey",
+    "url": "https://www.wikidata.org/wiki/Q79857",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Acts 13:51."
+  },
+  {
+   "id": "derbe",
+   "name": "Derbe",
+   "kind": "city",
+   "identification": "probable",
+   "names": [
+    "Derbe"
+   ],
+   "coordinates": {
+    "lat": 37.3486,
+    "lon": 33.3615
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q20717624",
+    "label": "Derbe",
+    "description": "ancient city",
+    "url": "https://www.wikidata.org/wiki/Q20717624",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Acts 14:6, 20; Kerti Huyuk is the usual identification."
+  },
+  {
+   "id": "samothrace",
+   "name": "Samothrace (Samothracia)",
+   "kind": "island",
+   "identification": "certain",
+   "names": [
+    "Samothracia",
+    "Samothrace"
+   ],
+   "coordinates": {
+    "lat": 40.45,
+    "lon": 25.5875
+   },
+   "coordinateStatus": "label-point",
+   "coordinateSource": {
+    "wikidata": "Q203175",
+    "label": "Samothrace",
+    "description": "island in the north Aegean",
+    "url": "https://www.wikidata.org/wiki/Q203175",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Acts 16:11."
+  },
+  {
+   "id": "neapolis",
+   "name": "Neapolis",
+   "kind": "port",
+   "identification": "certain",
+   "names": [
+    "Neapolis"
+   ],
+   "coordinates": {
+    "lat": 40.9396,
+    "lon": 24.4069
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q187352",
+    "label": "Kavala",
+    "description": "city in northern Greece, the principal seaport of eastern Macedonia and the capital of Kavala regional unit",
+    "url": "https://www.wikidata.org/wiki/Q187352",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Port of Philippi, modern Kavala (Acts 16:11)."
+  },
+  {
+   "id": "amphipolis",
+   "name": "Amphipolis",
+   "kind": "city",
+   "identification": "certain",
+   "names": [
+    "Amphipolis"
+   ],
+   "coordinates": {
+    "lat": 40.8238,
+    "lon": 23.8478
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q217414",
+    "label": "Amphipolis",
+    "description": "ancient city of Macedonia, Greece",
+    "url": "https://www.wikidata.org/wiki/Q217414",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Acts 17:1."
+  },
+  {
+   "id": "apollonia",
+   "name": "Apollonia (Macedonia)",
+   "kind": "city",
+   "identification": "probable",
+   "names": [
+    "Apollonia"
+   ],
+   "coordinates": {
+    "lat": 40.6222,
+    "lon": 23.4677
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q2751389",
+    "label": "Apollonia",
+    "description": "town of Mygdonia in Macedon, south of Lake Bolbe",
+    "url": "https://www.wikidata.org/wiki/Q2751389",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Acts 17:1."
+  },
+  {
+   "id": "berea",
+   "name": "Berea (Beroea)",
+   "kind": "city",
+   "identification": "certain",
+   "names": [
+    "Berea",
+    "Beroea"
+   ],
+   "coordinates": {
+    "lat": 40.5203,
+    "lon": 22.2019
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q201722",
+    "label": "Veria",
+    "description": "town in Macedonia, Greece",
+    "url": "https://www.wikidata.org/wiki/Q201722",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Acts 17:10."
+  },
+  {
+   "id": "cenchreae",
+   "name": "Cenchrea (Cenchreae)",
+   "kind": "port",
+   "identification": "certain",
+   "names": [
+    "Cenchrea",
+    "Cenchreae"
+   ],
+   "coordinates": {
+    "lat": 37.8833,
+    "lon": 22.9886
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q1738703",
+    "label": null,
+    "description": "modern settlement in Corinthia, Peloponnese, Greece",
+    "url": "https://www.wikidata.org/wiki/Q1738703",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Eastern port of Corinth (Acts 18:18; Rom 16:1)."
+  },
+  {
+   "id": "assos",
+   "name": "Assos",
+   "kind": "port",
+   "identification": "certain",
+   "names": [
+    "Assos"
+   ],
+   "coordinates": {
+    "lat": 39.4906,
+    "lon": 26.3367
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q744631",
+    "label": "Assos",
+    "description": "ancient city of Troas in modern-day Turkey",
+    "url": "https://www.wikidata.org/wiki/Q744631",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Acts 20:13."
+  },
+  {
+   "id": "mitylene",
+   "name": "Mitylene",
+   "kind": "city",
+   "identification": "certain",
+   "names": [
+    "Mitylene"
+   ],
+   "coordinates": {
+    "lat": 39.1114,
+    "lon": 26.5621
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q42295059",
+    "label": "Mytilene",
+    "description": "ancient polis of Lesbos, Greece",
+    "url": "https://www.wikidata.org/wiki/Q42295059",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Acts 20:14."
+  },
+  {
+   "id": "chios",
+   "name": "Chios",
+   "kind": "island",
+   "identification": "certain",
+   "names": [
+    "Chios"
+   ],
+   "coordinates": {
+    "lat": 38.4,
+    "lon": 26.0167
+   },
+   "coordinateStatus": "label-point",
+   "coordinateSource": {
+    "wikidata": "Q160483",
+    "label": "Chios",
+    "description": "Greek island in the Aegean Sea",
+    "url": "https://www.wikidata.org/wiki/Q160483",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Acts 20:15."
+  },
+  {
+   "id": "samos",
+   "name": "Samos",
+   "kind": "island",
+   "identification": "certain",
+   "names": [
+    "Samos"
+   ],
+   "coordinates": {
+    "lat": 37.6908,
+    "lon": 26.9383
+   },
+   "coordinateStatus": "label-point",
+   "coordinateSource": {
+    "wikidata": "Q13580795",
+    "label": "Samos",
+    "description": "ancient Greek city-state",
+    "url": "https://www.wikidata.org/wiki/Q13580795",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Acts 20:15."
+  },
+  {
+   "id": "trogyllium",
+   "name": "Trogyllium",
+   "kind": "cape",
+   "identification": "probable",
+   "names": [
+    "Trogyllium"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "KJV Acts 20:15 only; BSB omits it (textual difference)."
+  },
+  {
+   "id": "miletus",
+   "name": "Miletus",
+   "kind": "city",
+   "identification": "certain",
+   "names": [
+    "Miletus",
+    "Miletum"
+   ],
+   "coordinates": {
+    "lat": 37.5311,
+    "lon": 27.2756
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q169460",
+    "label": "Miletus",
+    "description": "ancient city of Ionia, in modern-day Turkey",
+    "url": "https://www.wikidata.org/wiki/Q169460",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Acts 20:15; 2 Tim 4:20."
+  },
+  {
+   "id": "cos",
+   "name": "Cos (Coos)",
+   "kind": "island",
+   "identification": "certain",
+   "names": [
+    "Coos",
+    "Cos"
+   ],
+   "coordinates": {
+    "lat": 36.8153,
+    "lon": 27.1103
+   },
+   "coordinateStatus": "label-point",
+   "coordinateSource": {
+    "wikidata": "Q187027",
+    "label": "Kos",
+    "description": "Greek island",
+    "url": "https://www.wikidata.org/wiki/Q187027",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Acts 21:1."
+  },
+  {
+   "id": "rhodes",
+   "name": "Rhodes",
+   "kind": "island",
+   "identification": "certain",
+   "names": [
+    "Rhodes"
+   ],
+   "coordinates": {
+    "lat": 36.17,
+    "lon": 27.92
+   },
+   "coordinateStatus": "label-point",
+   "coordinateSource": {
+    "wikidata": "Q43048",
+    "label": "Rhodes",
+    "description": "island in Aegean sea, Greece",
+    "url": "https://www.wikidata.org/wiki/Q43048",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Acts 21:1."
+  },
+  {
+   "id": "patara",
+   "name": "Patara",
+   "kind": "port",
+   "identification": "certain",
+   "names": [
+    "Patara"
+   ],
+   "coordinates": {
+    "lat": 36.2603,
+    "lon": 29.3142
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q233121",
+    "label": "Patara",
+    "description": "Lycian settlement on the Mediterranean coast of Turkey",
+    "url": "https://www.wikidata.org/wiki/Q233121",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Acts 21:1."
+  },
+  {
+   "id": "ptolemais",
+   "name": "Ptolemais (Accho)",
+   "kind": "port",
+   "identification": "certain",
+   "names": [
+    "Ptolemais",
+    "Accho",
+    "Acco"
+   ],
+   "coordinates": {
+    "lat": 32.9261,
+    "lon": 35.0839
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q126084",
+    "label": "Acre",
+    "description": "city in Israel",
+    "url": "https://www.wikidata.org/wiki/Q126084",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Acts 21:7; Judg 1:31."
+  },
+  {
+   "id": "myra",
+   "name": "Myra",
+   "kind": "city",
+   "identification": "certain",
+   "names": [
+    "Myra"
+   ],
+   "coordinates": {
+    "lat": 36.2592,
+    "lon": 29.9853
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q652024",
+    "label": "Myra",
+    "description": "ancient city of Lycia in modern-day Turkey",
+    "url": "https://www.wikidata.org/wiki/Q652024",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Acts 27:5."
+  },
+  {
+   "id": "cnidus",
+   "name": "Cnidus",
+   "kind": "city",
+   "identification": "certain",
+   "names": [
+    "Cnidus"
+   ],
+   "coordinates": {
+    "lat": 36.6858,
+    "lon": 27.375
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q690575",
+    "label": "Knidos",
+    "description": "ancient city of Caria in modern-day Turkey",
+    "url": "https://www.wikidata.org/wiki/Q690575",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Acts 27:7."
+  },
+  {
+   "id": "crete",
+   "name": "Crete",
+   "kind": "island",
+   "identification": "certain",
+   "names": [
+    "Crete"
+   ],
+   "coordinates": {
+    "lat": 35.3097,
+    "lon": 24.8933
+   },
+   "coordinateStatus": "label-point",
+   "coordinateSource": {
+    "wikidata": "Q34374",
+    "label": "Crete",
+    "description": "island of Greece",
+    "url": "https://www.wikidata.org/wiki/Q34374",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Acts 27:7."
+  },
+  {
+   "id": "salmone",
+   "name": "Salmone",
+   "kind": "cape",
+   "identification": "probable",
+   "names": [
+    "Salmone"
+   ],
+   "coordinates": {
+    "lat": 35.31,
+    "lon": 26.3
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q2937111",
+    "label": "Cape Sideros",
+    "description": "Cape on the northeast promontory of Crete, Greece",
+    "url": "https://www.wikidata.org/wiki/Q2937111",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Eastern cape of Crete (Acts 27:7)."
+  },
+  {
+   "id": "fair-havens",
+   "name": "Fair Havens",
+   "kind": "harbour",
+   "identification": "probable",
+   "names": [
+    "Fair Havens"
+   ],
+   "coordinates": {
+    "lat": 34.9297,
+    "lon": 24.8003
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q11818846",
+    "label": "Kaloi Limenes",
+    "description": "Greek village and port in Herakleion, Crete",
+    "url": "https://www.wikidata.org/wiki/Q11818846",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Bay on the south coast of Crete (Acts 27:8)."
+  },
+  {
+   "id": "lasea",
+   "name": "Lasea",
+   "kind": "city",
+   "identification": "probable",
+   "names": [
+    "Lasea"
+   ],
+   "coordinates": {
+    "lat": 34.9399,
+    "lon": 24.8215
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q6492763",
+    "label": "Lasaea",
+    "description": "ancient city and archaeological site in Crete",
+    "url": "https://www.wikidata.org/wiki/Q6492763",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Acts 27:8."
+  },
+  {
+   "id": "phoenix",
+   "name": "Phoenix (Phenice, Crete)",
+   "kind": "harbour",
+   "identification": "uncertain",
+   "names": [],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Harbour of Crete (Acts 27:12). KJV \"Phenice\" also means Phoenicia in Acts 11:19 and 15:3, so it is never auto-linked."
+  },
+  {
+   "id": "cauda",
+   "name": "Clauda (Cauda)",
+   "kind": "island",
+   "identification": "certain",
+   "names": [
+    "Clauda",
+    "Cauda"
+   ],
+   "coordinates": {
+    "lat": 34.8333,
+    "lon": 24.0833
+   },
+   "coordinateStatus": "label-point",
+   "coordinateSource": {
+    "wikidata": "Q213895",
+    "label": "Gavdos",
+    "description": "island in Greece",
+    "url": "https://www.wikidata.org/wiki/Q213895",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Acts 27:16."
+  },
+  {
+   "id": "malta",
+   "name": "Melita (Malta)",
+   "kind": "island",
+   "identification": "probable",
+   "names": [
+    "Melita",
+    "Malta"
+   ],
+   "coordinates": {
+    "lat": 35.9,
+    "lon": 14.4
+   },
+   "coordinateStatus": "label-point",
+   "coordinateSource": {
+    "wikidata": "Q233",
+    "label": "Malta",
+    "description": "country in Southern Europe situated on an archipelago in the Mediterranean Sea",
+    "url": "https://www.wikidata.org/wiki/Q233",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Acts 28:1. Malta is the usual identification; a few argue for other islands."
+  },
+  {
+   "id": "syracuse",
+   "name": "Syracuse",
+   "kind": "city",
+   "identification": "certain",
+   "names": [
+    "Syracuse"
+   ],
+   "coordinates": {
+    "lat": 37.0692,
+    "lon": 15.2875
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q13670",
+    "label": "Syracuse",
+    "description": "Italian municipality",
+    "url": "https://www.wikidata.org/wiki/Q13670",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Acts 28:12."
+  },
+  {
+   "id": "rhegium",
+   "name": "Rhegium",
+   "kind": "city",
+   "identification": "certain",
+   "names": [
+    "Rhegium"
+   ],
+   "coordinates": {
+    "lat": 38.1144,
+    "lon": 15.65
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q8471",
+    "label": "Reggio Calabria",
+    "description": "commune of Italy",
+    "url": "https://www.wikidata.org/wiki/Q8471",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Acts 28:13."
+  },
+  {
+   "id": "puteoli",
+   "name": "Puteoli",
+   "kind": "port",
+   "identification": "certain",
+   "names": [
+    "Puteoli"
+   ],
+   "coordinates": {
+    "lat": 40.8231,
+    "lon": 14.1222
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q72425",
+    "label": "Pozzuoli",
+    "description": "Italian comune",
+    "url": "https://www.wikidata.org/wiki/Q72425",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Acts 28:13."
+  },
+  {
+   "id": "forum-of-appius",
+   "name": "Appii forum (Forum of Appius)",
+   "kind": "town",
+   "identification": "certain",
+   "names": [
+    "Appii forum",
+    "Forum of Appius"
+   ],
+   "coordinates": {
+    "lat": 41.4664,
+    "lon": 12.9975
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q3748871",
+    "label": "Forum Appii",
+    "description": "archaeological site in Latina, Italy",
+    "url": "https://www.wikidata.org/wiki/Q3748871",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Acts 28:15."
+  },
+  {
+   "id": "three-taverns",
+   "name": "Three Taverns",
+   "kind": "town",
+   "identification": "probable",
+   "names": [
+    "three taverns",
+    "Three Taverns"
+   ],
+   "coordinates": {
+    "lat": 41.5619,
+    "lon": 12.8739
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q622536",
+    "label": "Three Taverns",
+    "description": "ancient road station on the Via Appia that is referred to in the Christian Bible",
+    "url": "https://www.wikidata.org/wiki/Q622536",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Acts 28:15."
+  },
+  {
+   "id": "rome",
+   "name": "Rome",
+   "kind": "city",
+   "identification": "certain",
+   "names": [
+    "Rome"
+   ],
+   "coordinates": {
+    "lat": 41.8931,
+    "lon": 12.4828
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q220",
+    "label": "Rome",
+    "description": "capital and largest city of Italy",
+    "url": "https://www.wikidata.org/wiki/Q220",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": ""
+  },
+  {
+   "id": "italy",
+   "name": "Italy",
+   "kind": "region",
+   "identification": "certain",
+   "names": [
+    "Italy"
+   ],
+   "coordinates": {
+    "lat": 42.5,
+    "lon": 12.5
+   },
+   "coordinateStatus": "label-point",
+   "coordinateSource": {
+    "wikidata": "Q38",
+    "label": "Italy",
+    "description": "country in southern Europe",
+    "url": "https://www.wikidata.org/wiki/Q38",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": ""
+  },
+  {
+   "id": "macedonia",
+   "name": "Macedonia",
+   "kind": "region",
+   "identification": "certain",
+   "names": [
+    "Macedonia"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": ""
+  },
+  {
+   "id": "achaia",
+   "name": "Achaia",
+   "kind": "region",
+   "identification": "certain",
+   "names": [
+    "Achaia"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": ""
+  },
+  {
+   "id": "asia",
+   "name": "Asia (Roman province)",
+   "kind": "region",
+   "identification": "certain",
+   "names": [
+    "Asia"
+   ],
+   "coordinates": {
+    "lat": 38.4,
+    "lon": 28.3
+   },
+   "coordinateStatus": "label-point",
+   "coordinateSource": {
+    "wikidata": "Q210718",
+    "label": "Asia",
+    "description": "Roman province",
+    "url": "https://www.wikidata.org/wiki/Q210718",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Western Asia Minor, not the continent."
+  },
+  {
+   "id": "galatia",
+   "name": "Galatia",
+   "kind": "region",
+   "identification": "certain",
+   "names": [
+    "Galatia"
+   ],
+   "coordinates": {
+    "lat": 39.2667,
+    "lon": 32.9833
+   },
+   "coordinateStatus": "label-point",
+   "coordinateSource": {
+    "wikidata": "Q26847",
+    "label": "Galatia",
+    "description": "area in the highlands of central Asia Minor",
+    "url": "https://www.wikidata.org/wiki/Q26847",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": ""
+  },
+  {
+   "id": "phrygia",
+   "name": "Phrygia",
+   "kind": "region",
+   "identification": "certain",
+   "names": [
+    "Phrygia"
+   ],
+   "coordinates": {
+    "lat": 39,
+    "lon": 31
+   },
+   "coordinateStatus": "label-point",
+   "coordinateSource": {
+    "wikidata": "Q32579",
+    "label": "Phrygia",
+    "description": "ancient kingdom in Asia Minor",
+    "url": "https://www.wikidata.org/wiki/Q32579",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": ""
+  },
+  {
+   "id": "pamphylia",
+   "name": "Pamphylia",
+   "kind": "region",
+   "identification": "certain",
+   "names": [
+    "Pamphylia"
+   ],
+   "coordinates": {
+    "lat": 37,
+    "lon": 31
+   },
+   "coordinateStatus": "label-point",
+   "coordinateSource": {
+    "wikidata": "Q585250",
+    "label": "Pamphylia",
+    "description": "historical region of Asia Minor",
+    "url": "https://www.wikidata.org/wiki/Q585250",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": ""
+  },
+  {
+   "id": "pisidia",
+   "name": "Pisidia",
+   "kind": "region",
+   "identification": "certain",
+   "names": [
+    "Pisidia"
+   ],
+   "coordinates": {
+    "lat": 38.3,
+    "lon": 31.0167
+   },
+   "coordinateStatus": "label-point",
+   "coordinateSource": {
+    "wikidata": "Q621805",
+    "label": "Pisidia",
+    "description": "historical region of Asia Minor",
+    "url": "https://www.wikidata.org/wiki/Q621805",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": ""
+  },
+  {
+   "id": "lycaonia",
+   "name": "Lycaonia",
+   "kind": "region",
+   "identification": "certain",
+   "names": [
+    "Lycaonia"
+   ],
+   "coordinates": {
+    "lat": 38,
+    "lon": 33
+   },
+   "coordinateStatus": "label-point",
+   "coordinateSource": {
+    "wikidata": "Q622598",
+    "label": "Lycaonia",
+    "description": "historical region of Asia Minor",
+    "url": "https://www.wikidata.org/wiki/Q622598",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": ""
+  },
+  {
+   "id": "cilicia",
+   "name": "Cilicia",
+   "kind": "region",
+   "identification": "certain",
+   "names": [
+    "Cilicia"
+   ],
+   "coordinates": {
+    "lat": 36.985,
+    "lon": 35.12
+   },
+   "coordinateStatus": "label-point",
+   "coordinateSource": {
+    "wikidata": "Q620864",
+    "label": "Cilicia",
+    "description": "ancient region of Asia Minor",
+    "url": "https://www.wikidata.org/wiki/Q620864",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": ""
+  },
+  {
+   "id": "mysia",
+   "name": "Mysia",
+   "kind": "region",
+   "identification": "certain",
+   "names": [
+    "Mysia"
+   ],
+   "coordinates": {
+    "lat": 40,
+    "lon": 28.5
+   },
+   "coordinateStatus": "label-point",
+   "coordinateSource": {
+    "wikidata": "Q622319",
+    "label": "Mysia",
+    "description": "historical region in the northwest of ancient Asia Minor",
+    "url": "https://www.wikidata.org/wiki/Q622319",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": ""
+  },
+  {
+   "id": "bithynia",
+   "name": "Bithynia",
+   "kind": "region",
+   "identification": "certain",
+   "names": [
+    "Bithynia"
+   ],
+   "coordinates": {
+    "lat": 40.5,
+    "lon": 31
+   },
+   "coordinateStatus": "label-point",
+   "coordinateSource": {
+    "wikidata": "Q373189",
+    "label": "Bithynia",
+    "description": "ancient region of Asia Minor",
+    "url": "https://www.wikidata.org/wiki/Q373189",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": ""
+  },
+  {
+   "id": "pontus",
+   "name": "Pontus",
+   "kind": "region",
+   "identification": "certain",
+   "names": [
+    "Pontus"
+   ],
+   "coordinates": {
+    "lat": 40.68,
+    "lon": 37.83
+   },
+   "coordinateStatus": "label-point",
+   "coordinateSource": {
+    "wikidata": "Q621672",
+    "label": "Pontus",
+    "description": "region in the eastern Black Sea Region of Turkey",
+    "url": "https://www.wikidata.org/wiki/Q621672",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": ""
+  },
+  {
+   "id": "cappadocia",
+   "name": "Cappadocia",
+   "kind": "region",
+   "identification": "certain",
+   "names": [
+    "Cappadocia"
+   ],
+   "coordinates": {
+    "lat": 38.6706,
+    "lon": 34.8392
+   },
+   "coordinateStatus": "label-point",
+   "coordinateSource": {
+    "wikidata": "Q217265",
+    "label": "Cappadocia",
+    "description": "historical region of Anatolia in Turkey",
+    "url": "https://www.wikidata.org/wiki/Q217265",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": ""
+  },
+  {
+   "id": "thyatira",
+   "name": "Thyatira",
+   "kind": "city",
+   "identification": "certain",
+   "names": [
+    "Thyatira"
+   ],
+   "coordinates": {
+    "lat": 38.9208,
+    "lon": 27.8417
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q1135603",
+    "label": "Thyatira",
+    "description": "ancient city of Caria in modern-day Turkey",
+    "url": "https://www.wikidata.org/wiki/Q1135603",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Acts 16:14; Rev 2:18."
+  },
+  {
+   "id": "smyrna",
+   "name": "Smyrna",
+   "kind": "city",
+   "identification": "certain",
+   "names": [
+    "Smyrna"
+   ],
+   "coordinates": {
+    "lat": 38.4127,
+    "lon": 27.1384
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q35997",
+    "label": "İzmir",
+    "description": "city in İzmir Province, Turkey",
+    "url": "https://www.wikidata.org/wiki/Q35997",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Rev 2:8."
+  },
+  {
+   "id": "pergamum",
+   "name": "Pergamos (Pergamum)",
+   "kind": "city",
+   "identification": "certain",
+   "names": [
+    "Pergamos",
+    "Pergamum"
+   ],
+   "coordinates": {
+    "lat": 39.1295,
+    "lon": 27.1841
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q18986",
+    "label": "Pergamon",
+    "description": "ancient city of Ionia in modern-day Turkey and UNESCO World Heritage Site",
+    "url": "https://www.wikidata.org/wiki/Q18986",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Rev 2:12."
+  },
+  {
+   "id": "sardis",
+   "name": "Sardis",
+   "kind": "city",
+   "identification": "certain",
+   "names": [
+    "Sardis"
+   ],
+   "coordinates": {
+    "lat": 38.4883,
+    "lon": 28.0403
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q232615",
+    "label": "Sardis",
+    "description": "ancient city in Anatolia, today an archaeological site at Sart, Turkey",
+    "url": "https://www.wikidata.org/wiki/Q232615",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Rev 3:1."
+  },
+  {
+   "id": "philadelphia",
+   "name": "Philadelphia (Asia)",
+   "kind": "city",
+   "identification": "certain",
+   "names": [
+    "Philadelphia"
+   ],
+   "coordinates": {
+    "lat": 38.35,
+    "lon": 28.5167
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q138280",
+    "label": "Alaşehir",
+    "description": "district seat in Manisa Province, Turkey",
+    "url": "https://www.wikidata.org/wiki/Q138280",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Rev 3:7."
+  },
+  {
+   "id": "laodicea",
+   "name": "Laodicea",
+   "kind": "city",
+   "identification": "certain",
+   "names": [
+    "Laodicea"
+   ],
+   "coordinates": {
+    "lat": 37.8358,
+    "lon": 29.1075
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q849709",
+    "label": "Laodicea on the Lycus",
+    "description": "ancient city of Phrygia in modern-day Turkey",
+    "url": "https://www.wikidata.org/wiki/Q849709",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Col 4:13; Rev 3:14."
+  },
+  {
+   "id": "colossae",
+   "name": "Colosse (Colossae)",
+   "kind": "city",
+   "identification": "certain",
+   "names": [
+    "Colosse",
+    "Colossae"
+   ],
+   "coordinates": {
+    "lat": 37.7866,
+    "lon": 29.2612
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q135581858",
+    "label": "Colossae Theater",
+    "description": "",
+    "url": "https://www.wikidata.org/wiki/Q135581858",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Col 1:2."
+  },
+  {
+   "id": "hierapolis",
+   "name": "Hierapolis",
+   "kind": "city",
+   "identification": "certain",
+   "names": [
+    "Hierapolis"
+   ],
+   "coordinates": {
+    "lat": 37.925,
+    "lon": 29.1258
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q7428276",
+    "label": "Hierapolis",
+    "description": "ancient city of Phrygia in modern-day Turkey",
+    "url": "https://www.wikidata.org/wiki/Q7428276",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Col 4:13."
+  },
+  {
+   "id": "lydda",
+   "name": "Lydda",
+   "kind": "town",
+   "identification": "certain",
+   "names": [
+    "Lydda"
+   ],
+   "coordinates": {
+    "lat": 31.95,
+    "lon": 34.9
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q207540",
+    "label": "Lod",
+    "description": "city in Israel",
+    "url": "https://www.wikidata.org/wiki/Q207540",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Acts 9:32."
+  },
+  {
+   "id": "antipatris",
+   "name": "Antipatris",
+   "kind": "town",
+   "identification": "certain",
+   "names": [
+    "Antipatris"
+   ],
+   "coordinates": {
+    "lat": 32.105,
+    "lon": 34.9304
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q682612",
+    "label": "Antipatris",
+    "description": "ancient human settlement",
+    "url": "https://www.wikidata.org/wiki/Q682612",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Acts 23:31.",
+   "sameSiteAs": "aphek-sharon"
+  },
+  {
+   "id": "ethiopia",
+   "name": "Ethiopia (Cush)",
+   "kind": "country",
+   "identification": "certain",
+   "names": [
+    "Ethiopia"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "The upper Nile kingdom (Kush), not modern Ethiopia."
+  },
+  {
+   "id": "arabia",
+   "name": "Arabia",
+   "kind": "region",
+   "identification": "certain",
+   "names": [
+    "Arabia"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Gal 1:17."
+  },
+  {
+   "id": "nicopolis",
+   "name": "Nicopolis",
+   "kind": "city",
+   "identification": "probable",
+   "names": [
+    "Nicopolis"
+   ],
+   "coordinates": {
+    "lat": 39.008,
+    "lon": 20.7361
+   },
+   "coordinateStatus": "identified-site",
+   "coordinateSource": {
+    "wikidata": "Q943637",
+    "label": "Nicopolis",
+    "description": "ancient city founded by Augustus after the battle of Actium",
+    "url": "https://www.wikidata.org/wiki/Q943637",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Titus 3:12; usually Nicopolis in Epirus."
+  },
+  {
+   "id": "dalmatia",
+   "name": "Dalmatia",
+   "kind": "region",
+   "identification": "certain",
+   "names": [
+    "Dalmatia"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "2 Tim 4:10."
+  },
+  {
+   "id": "illyricum",
+   "name": "Illyricum",
+   "kind": "region",
+   "identification": "certain",
+   "names": [
+    "Illyricum"
+   ],
+   "coordinates": {
+    "lat": 43.8044,
+    "lon": 17.3294
+   },
+   "coordinateStatus": "label-point",
+   "coordinateSource": {
+    "wikidata": "Q753824",
+    "label": "Illyricum",
+    "description": "Roman province from 27 BC to 69/79 AD",
+    "url": "https://www.wikidata.org/wiki/Q753824",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Rom 15:19."
+  },
+  {
+   "id": "kerioth",
+   "name": "Kerioth",
+   "kind": "town",
+   "identification": "uncertain",
+   "names": [
+    "Kerioth"
+   ],
+   "coordinates": {
+    "lat": 31.345,
+    "lon": 35.1244
+   },
+   "coordinateStatus": "proposed-site",
+   "coordinateSource": {
+    "wikidata": "Q2903488",
+    "label": "Kerioth",
+    "description": "City in the Bible",
+    "url": "https://www.wikidata.org/wiki/Q2903488",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Moabite town (Jer 48:24) and a Judean Kerioth (Josh 15:25). Judas \"Iscariot\" is often read as \"man of Kerioth\", which is inferred, not stated."
+  },
+  {
+   "id": "nod",
+   "name": "Land of Nod",
+   "kind": "region",
+   "identification": "unknown",
+   "names": [
+    "land of Nod"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Where Cain dwelt, \"on the east of Eden\" (Gen 4:16)."
+  },
+  {
+   "id": "teman",
+   "name": "Teman",
+   "kind": "region",
+   "identification": "uncertain",
+   "names": [],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "District of Edom. Also a personal name (Gen 36:11), so not auto-linked."
+  },
+  {
+   "id": "elkosh",
+   "name": "Elkosh",
+   "kind": "town",
+   "identification": "unknown",
+   "names": [],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Implied by \"Nahum the Elkoshite\" (Nah 1:1); never named on its own."
+  },
+  {
+   "id": "greece",
+   "name": "Greece",
+   "kind": "region",
+   "identification": "certain",
+   "names": [
+    "Greece"
+   ],
+   "coordinates": null,
+   "coordinateStatus": null,
+   "coordinateSource": null,
+   "note": "Acts 20:2 (Greek Hellas). In the KJV Old Testament \"Grecia\" translates Javan."
+  }
+ ],
+ "appPlaceVariants": {
+  "goshen": [
+   "Goshen",
+   "Rameses",
+   "Raamses"
+  ],
+  "memphis": [
+   "Memphis",
+   "Noph"
+  ],
+  "on": [
+   "On"
+  ],
+  "alexandria": [
+   "Alexandria"
+  ],
+  "red-sea": [
+   "Red sea",
+   "Red Sea"
+  ],
+  "sinai": [
+   "Sinai",
+   "Horeb"
+  ],
+  "midian": [
+   "Midian"
+  ],
+  "kadesh": [
+   "Kadesh-barnea",
+   "Kadesh"
+  ],
+  "nebo": [
+   "Nebo",
+   "Pisgah"
+  ],
+  "jerusalem": [
+   "Jerusalem",
+   "Jebus",
+   "Zion",
+   "Sion",
+   "Salem",
+   "Ariel"
+  ],
+  "bethlehem": [
+   "Bethlehem",
+   "Beth-lehem",
+   "Bethlehem-judah",
+   "Beth-lehem-judah"
+  ],
+  "hebron": [
+   "Hebron",
+   "Kirjath-arba",
+   "Kiriath-arba",
+   "Arba"
+  ],
+  "beersheba": [
+   "Beer-sheba",
+   "Beersheba"
+  ],
+  "gaza": [
+   "Gaza",
+   "Azzah"
+  ],
+  "ashdod": [
+   "Ashdod",
+   "Azotus"
+  ],
+  "joppa": [
+   "Joppa",
+   "Japho"
+  ],
+  "caesarea": [
+   "Caesarea",
+   "Cæsarea"
+  ],
+  "jericho": [
+   "Jericho"
+  ],
+  "jordan": [
+   "Jordan"
+  ],
+  "bethel": [
+   "Bethel",
+   "Beth-el"
+  ],
+  "gibeon": [
+   "Gibeon"
+  ],
+  "shiloh": [
+   "Shiloh"
+  ],
+  "shechem": [
+   "Shechem",
+   "Sichem",
+   "Sychem"
+  ],
+  "samaria": [
+   "Samaria"
+  ],
+  "dothan": [
+   "Dothan"
+  ],
+  "carmel": [
+   "Carmel",
+   "mount Carmel",
+   "Mount Carmel"
+  ],
+  "megiddo": [
+   "Megiddo",
+   "Megiddon"
+  ],
+  "jezreel": [
+   "Jezreel"
+  ],
+  "gilboa": [
+   "Gilboa"
+  ],
+  "tabor": [
+   "Tabor"
+  ],
+  "nazareth": [
+   "Nazareth"
+  ],
+  "cana": [
+   "Cana"
+  ],
+  "capernaum": [
+   "Capernaum"
+  ],
+  "galilee": [
+   "sea of Galilee",
+   "Sea of Galilee",
+   "sea of Tiberias",
+   "Sea of Tiberias",
+   "lake of Gennesaret",
+   "Lake of Gennesaret",
+   "sea of Chinnereth",
+   "Sea of Chinnereth"
+  ],
+  "caesarea-philippi": [
+   "Caesarea Philippi",
+   "Cæsarea Philippi"
+  ],
+  "dead-sea": [
+   "salt sea",
+   "Salt Sea",
+   "Dead Sea"
+  ],
+  "sodom": [
+   "Sodom",
+   "Gomorrah"
+  ],
+  "engedi": [
+   "En-gedi",
+   "Engedi"
+  ],
+  "elah": [
+   "valley of Elah",
+   "Valley of Elah"
+  ],
+  "lachish": [
+   "Lachish"
+  ],
+  "tyre": [
+   "Tyre",
+   "Tyrus"
+  ],
+  "sidon": [
+   "Sidon",
+   "Zidon"
+  ],
+  "damascus": [
+   "Damascus"
+  ],
+  "antioch": [
+   "Antioch"
+  ],
+  "tarsus": [
+   "Tarsus"
+  ],
+  "paphos": [
+   "Paphos"
+  ],
+  "lystra": [
+   "Lystra"
+  ],
+  "ephesus": [
+   "Ephesus"
+  ],
+  "patmos": [
+   "Patmos"
+  ],
+  "troas": [
+   "Troas"
+  ],
+  "philippi": [
+   "Philippi"
+  ],
+  "thessalonica": [
+   "Thessalonica"
+  ],
+  "athens": [
+   "Athens"
+  ],
+  "corinth": [
+   "Corinth"
+  ],
+  "eden": [
+   "Eden"
+  ],
+  "ararat": [
+   "Ararat"
+  ],
+  "babylon": [
+   "Babylon",
+   "Babel"
+  ],
+  "ur": [
+   "Ur",
+   "Ur of the Chaldees",
+   "Ur of the Chaldeans"
+  ],
+  "haran": [
+   "Haran",
+   "Charran"
+  ],
+  "nineveh": [
+   "Nineveh",
+   "Nineve"
+  ],
+  "susa": [
+   "Shushan",
+   "Susa"
+  ]
+ },
+ "battlesUnmatched": {
+  "Ai": "ai",
+  "Aphek": "aphek-east",
+  "Brook Besor": "brook-besor",
+  "Dan": "dan",
+  "Gibeah": "gibeah",
+  "Gilgal": "gilgal",
+  "Hazor": "hazor",
+  "Hebron (plain of Mamre)": "mamre",
+  "Hill of Moreh": "hill-of-moreh",
+  "Lehi": "lehi",
+  "Michmash": "michmash",
+  "Rephidim": "rephidim",
+  "River Kishon": "kishon",
+  "Tekoa": "tekoa",
+  "Valley of Salt": "valley-of-salt",
+  "Well of Harod": "well-of-harod",
+  "Ziklag": "ziklag"
+ },
+ "counts": {
+  "places": 244,
+  "withCoordinates": 147,
+  "byIdentification": {
+   "uncertain": 32,
+   "probable": 57,
+   "unknown": 52,
+   "traditional": 6,
+   "certain": 97
+  },
+  "byCoordinateStatus": {
+   "proposed-site": 14,
+   "identified-site": 86,
+   "null": 97,
+   "traditional-site": 5,
+   "label-point": 42
+  }
+ }
+}

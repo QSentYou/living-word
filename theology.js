@@ -1,0 +1,68 @@
+/* Theology packs (0.1.41): glossary, walkthroughs, study paths, book intros, word studies. Data from Apollos's packs, shipped unchanged. All text set with textContent. Simple layer by default; deeper layers only in Advanced or on Go deeper. */
+let C=null;const D={};
+export function initTheology(ctx){C=ctx}
+const j=async n=>D[n]||(D[n]=await (await fetch('data/theology/'+n+'.json')).json());
+const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e};
+const add=(p,...k)=>{k.forEach(x=>x&&p.appendChild(x));return p};
+const adv=()=>!!C.st.get('thAdv',false);
+function page(back,eyebrow,title){const s=el('section','page pset thpage');const x=el('a','xclose');x.href=back;x.setAttribute('aria-label','Close');x.innerHTML=C.I.x;s.appendChild(x);const t=document.createElement('div');t.innerHTML=C.top();while(t.firstChild)s.appendChild(t.firstChild);if(eyebrow)s.appendChild(el('p','eyebrow',eyebrow));if(title)s.appendChild(el('h1','display sm',title));C.view.textContent='';C.view.appendChild(s);document.title=(title||'Study')+' · Living Word';return s}
+function parseR(r){const p=String(r).split('-');const a=p[0].split('.');return {b:a[0],c:+a[1],v:+a[2]||1,end:p[1]||''}}
+const labelR=r=>{const p=parseR(r);return C.refLabel(p.b,p.c,p.v)+(p.end?'–'+p.end.split('.').pop():'')};
+const hrefR=r=>{const p=parseR(r);return '#/read/'+p.b+'/'+p.c+'/'+p.v};
+function chips(refs){if(!refs||!refs.length)return null;const d=el('div','hlinks threfs');refs.forEach(r=>{const a=el('a','hchip',labelR(r));a.href=hrefR(r);d.appendChild(a)});return d}
+function views(o){if(!o||!o.disputed)return null;const w=el('div','thviews');const b=el('button','thtag disp','Views differ');b.type='button';b.setAttribute('aria-expanded','false');const box=el('div','thvbox');box.hidden=true;if(o.disputeNote)box.appendChild(el('p','thsub',o.disputeNote));(o.views||[]).forEach(v=>{const p=el('p','thview');add(p,el('b',null,v.label+'. '),document.createTextNode(v.summary));box.appendChild(p)});box.appendChild(el('p','dim tiny','Listed in no ranked order.'));b.addEventListener('click',()=>{box.hidden=!box.hidden;b.setAttribute('aria-expanded',String(!box.hidden))});return add(w,b,box)}
+function deeper(layer){if(!layer||!layer.text)return null;const w=el('div','thdeep');const t=el('p','thdtext',layer.text);if(adv())return add(w,el('p','eyebrow','Go deeper'),t);const b=el('button','btn sm','Go deeper');b.type='button';t.hidden=true;b.addEventListener('click',()=>{t.hidden=false;b.remove()});return add(w,b,t)}
+function advToggle(){const b=el('button','btn sm thadv',adv()?'Advanced: on':'Advanced: off');b.type='button';b.setAttribute('aria-pressed',String(adv()));b.addEventListener('click',()=>{C.st.set('thAdv',!adv());C.rerender()});return b}
+function eastonLink(key){if(!key)return null;const a=el('a','btn sm',"Read in Easton's");a.href='#/library/easton/'+encodeURIComponent(key);return a}
+function glossChips(ids,G){if(!ids||!ids.length||!G)return null;const d=el('div','hlinks');ids.forEach(id=>{const t=G.terms.find(x=>x.id===id);if(!t)return;const a=el('a','hchip',t.term);a.href='#/glossary/t/'+id;d.appendChild(a)});return d}
+
+/* hub */
+async function hub(){const s=page('#/','Study','Learn to study');s.appendChild(el('p','dim','Short, plain helps for reading the Bible well. Start simple; turn on Advanced for more.'));s.appendChild(advToggle());const g=el('div','scards2');[['#/glossary','Glossary','Plain meanings of study words, with the verses behind them.'],['#/paths','Study paths','Step-by-step lessons for beginners, each with something to try.'],['#/walk','Walkthroughs','Study one passage, one step at a time. Your answers save as notes.'],['#/words','Word studies','Key Hebrew and Greek words, how often they occur, and cautions.'],['#/about-book','Book introductions','What each book contains and who wrote it.']].forEach(([h,t,l])=>{const a=el('a','scard2');a.href=h;add(a,el('b',null,t),el('small',null,l));g.appendChild(a)});s.appendChild(g)}
+
+/* glossary */
+async function glossary(p){const G=await j('glossary');
+ if(p[1]==='t'&&p[2]){const t=G.terms.find(x=>x.id===p[2]);if(!t)return false;const cat=G.categories.find(c=>c.id===t.category);const s=page('#/glossary',cat?cat.label:'Glossary',t.term);if(t.aka&&t.aka.length)s.appendChild(el('p','dim','Also called: '+t.aka.join(', ')));s.appendChild(el('p','meaning',t.simple.text));add(s,views(t),deeper(t.deeper),chips(t.refs));const row=el('div','row l');add(row,eastonLink(t.easton));s.appendChild(row);if(t.related&&t.related.length){s.appendChild(el('h2','h2','Related'));s.appendChild(glossChips(t.related,G))}return true}
+ const cat=p[1]==='c'?p[2]:null;const c0=cat&&G.categories.find(c=>c.id===cat);const s=page(cat?'#/glossary':'#/theology','Glossary',c0?c0.label:'Study glossary');
+ const f=el('input','thq');f.type='search';f.placeholder='Search a term, e.g. grace or LXX';f.setAttribute('aria-label','Search the glossary');s.appendChild(f);
+ if(!cat){const cl=el('div','hlinks');G.categories.forEach(c=>{const a=el('a','hchip',c.label+' ('+(G.byCategory[c.id]||[]).length+')');a.href='#/glossary/c/'+c.id;cl.appendChild(a)});s.appendChild(cl)}
+ const list=el('div','thlist');s.appendChild(list);
+ const draw=q=>{list.textContent='';q=(q||'').trim().toLowerCase();let T=G.terms.filter(t=>!cat||t.category===cat);if(q)T=G.terms.filter(t=>t.term.toLowerCase().includes(q)||(t.aka||[]).some(a=>a.toLowerCase().includes(q)));if(!cat&&!q){list.appendChild(el('p','dim','Pick a group above, or search.'));return}if(!T.length){list.appendChild(el('p','dim','No term found.'));return}T.forEach(t=>{const a=el('a','thitem');a.href='#/glossary/t/'+t.id;add(a,el('b',null,t.term),el('small',null,t.simple.text));if(t.disputed)a.appendChild(el('span','thtag disp','Views differ'));list.appendChild(a)})};
+ f.addEventListener('input',()=>draw(f.value));draw('');return true}
+
+/* walkthroughs */
+const notesOf=k=>{const x=C.st.get('notes',{})[k];return Array.isArray(x)?x:(x?[x]:[])};
+function saveNote(key,text){const o=C.st.get('notes',{});const a=notesOf(key);a.push(text);o[key]=a;C.st.set('notes',o)}
+async function walk(p){const W=await j('walkthroughs');let G=null;try{G=await j('glossary')}catch(e){}
+ if(!p[1]){const s=page('#/theology','Walkthroughs','Study a passage');s.appendChild(el('p','dim','One step per screen. Answers you write save as notes on the passage.'));const g=el('div','scards2');W.walkthroughs.forEach(w=>{const a=el('a','scard2');a.href='#/walk/'+w.id+'/1';add(a,el('b',null,w.title),el('small',null,labelR(w.passage)+' · '+w.steps.length+' steps · '+w.summary));g.appendChild(a)});s.appendChild(g);return true}
+ const w=W.walkthroughs.find(x=>x.id===p[1]);if(!w)return false;const n=Math.min(Math.max(+p[2]||1,1),w.steps.length),st=w.steps[n-1];
+ const s=page('#/walk',w.title+' · '+labelR(w.passage),st.title);
+ const dots=el('div','thstep');w.steps.forEach((x,i)=>{const a=el('a',i+1===n?'on':'',String(i+1));a.href='#/walk/'+w.id+'/'+(i+1);a.setAttribute('aria-label','Step '+(i+1)+': '+x.title);if(i+1===n)a.setAttribute('aria-current','step');dots.appendChild(a)});s.appendChild(dots);
+ s.appendChild(el('p','meaning',st.do));(st.facts||[]).forEach(f=>{const p=el('p','thfact',f.text);s.appendChild(p);add(s,views(f))});add(s,deeper(st.deeper),chips(st.refs),glossChips(st.glossary,G));
+ const key=(()=>{const q=parseR(w.passage);return q.b+'.'+q.c+'.'+q.v})();
+ (st.prompts||[]).forEach((q,i)=>{const box=el('div','thprompt');const lab=el('label',null,q);const ta=el('textarea');ta.rows=3;ta.id='thp'+i;lab.htmlFor=ta.id;const b=el('button','btn sm','Save as note');b.type='button';b.addEventListener('click',()=>{const v=ta.value.trim();if(!v)return;saveNote(key,w.title+', '+st.title+': '+q+' '+v);ta.value='';C.toast&&C.toast('Saved as a note on '+labelR(w.passage))});add(box,lab,ta,b);s.appendChild(box)});
+ if(st.links&&st.links.length){const r=el('div','row l');st.links.forEach(l=>{const a=el('a','btn sm',l.label);a.href=l.href;r.appendChild(a)});s.appendChild(r)}
+ const nav=el('div','chnav');if(n>1){const a=el('a','btn','Previous step');a.href='#/walk/'+w.id+'/'+(n-1);nav.appendChild(a)}else nav.appendChild(el('span'));if(n<w.steps.length){const a=el('a','btn gold','Next step');a.href='#/walk/'+w.id+'/'+(n+1);nav.appendChild(a)}else{const a=el('a','btn gold','Finish');a.href='#/walk';nav.appendChild(a)}s.appendChild(nav);return true}
+
+/* study paths */
+async function paths(p){const P=await j('study-paths');let G=null;try{G=await j('glossary')}catch(e){}const done=C.st.get('thDone',{});
+ if(!p[1]){const s=page('#/theology','Study paths','Study paths');const g=el('div','scards2');P.paths.forEach(x=>{const k=x.lessons.filter(l=>done[x.id+'/'+l.id]).length;const a=el('a','scard2');a.href='#/paths/'+x.id;add(a,el('b',null,x.title),el('small',null,x.summary),el('small','thprog',k+' of '+x.lessons.length+' done'));const t=el('span','thticks');x.lessons.forEach(l=>t.appendChild(el('i',done[x.id+'/'+l.id]?'on':'')));a.appendChild(t);g.appendChild(a)});s.appendChild(g);return true}
+ const x=P.paths.find(z=>z.id===p[1]);if(!x)return false;const s=page('#/paths','Study path',x.title);s.appendChild(el('p','dim',x.summary));
+ x.lessons.forEach((l,i)=>{const k=x.id+'/'+l.id;const c=el('div','thlesson');const h=el('h2','h2',(i+1)+'. '+l.title);c.appendChild(h);l.facts.forEach(f=>c.appendChild(el('p','thfact',f.text)));add(c,deeper(l.deeper));c.appendChild(el('p','meaning',l.do));c.appendChild(el('p','thtask',l.task));add(c,chips(l.refs),glossChips(l.glossary,G));const r=el('div','row l');const tr=el('a','btn gold sm','Try it: '+l.try.label);tr.href=l.try.href;r.appendChild(tr);if(l.walkthrough){const a=el('a','btn sm','Walkthrough');a.href='#/walk/'+l.walkthrough.id+'/1';r.appendChild(a)}const tk=el('button','btn sm'+(done[k]?' on':''),done[k]?'Done':'Mark done');tk.type='button';tk.setAttribute('aria-pressed',String(!!done[k]));tk.addEventListener('click',()=>{const d=C.st.get('thDone',{});if(d[k])delete d[k];else d[k]=true;C.st.set('thDone',d);tk.textContent=d[k]?'Done':'Mark done';tk.classList.toggle('on',!!d[k]);tk.setAttribute('aria-pressed',String(!!d[k]))});r.appendChild(tk);c.appendChild(r);s.appendChild(c)});return true}
+
+/* book intros */
+async function aboutBook(p){const B=await j('book-intros');
+ if(!p[1]){const s=page('#/theology','Book introductions','About the books');(B.sections||[]).forEach(sec=>{s.appendChild(el('h2','h2',sec.label));const d=el('div','hlinks');sec.books.forEach(id=>{const b=B.books.find(z=>z.id===id);if(!b)return;const a=el('a','hchip',b.name);a.href='#/about-book/'+id;d.appendChild(a)});s.appendChild(d)});return true}
+ const b=B.books.find(z=>z.id===p[1]);if(!b)return false;const s=page('#/read/'+b.id+'/1','About this book',b.name);s.appendChild(el('p','meaning',b.simple.text));
+ const au=el('div','thauthor');au.appendChild(el('p','thfact',b.author.statement));const bl=B.basisLegend&&B.basisLegend[b.author.basis];if(bl)au.appendChild(el('p','dim tiny','Basis: '+(typeof bl==='string'?bl:(bl.label||b.author.basis))));add(au,views(b.author));s.appendChild(au);
+ if(adv())add(s,deeper(b.deeper));add(s,chips(b.keyRefs));const r=el('div','row l');const rd=el('a','btn gold sm','Read '+b.name+' 1');rd.href='#/read/'+b.id+'/1';r.appendChild(rd);add(r,eastonLink(b.easton));s.appendChild(r);return true}
+export async function bookCard(b){try{const B=await j('book-intros');const x=B.books.find(z=>z.id===b);if(!x)return null;const a=el('a','thbook');a.href='#/about-book/'+b;add(a,el('b',null,'About this book'),el('small',null,x.author.statement));if(x.author.disputed)a.appendChild(el('span','thtag disp','Views differ'));return a}catch(e){return null}}
+
+/* word studies */
+async function words(p){const W=await j('word-study');
+ if(!p[1]){const s=page('#/theology','Word studies','Key words');const g=el('div','thlist');W.words.forEach(w=>{const a=el('a','thitem');a.href='#/words/'+w.id;add(a,el('b',null,w.translit+' ('+w.strongs+')'),el('small',null,w.english+' · '+w.occurrences.verses+' verses'));g.appendChild(a)});s.appendChild(g);return true}
+ const w=W.words.find(z=>z.id===p[1]);if(!w)return false;const s=page('#/words','Word study · '+w.strongs,w.translit);
+ const lm=el('p','thlemma',w.lemma);lm.lang=w.testament==='OT'?'he':'el';s.appendChild(lm);s.appendChild(el('p','dim',w.english+' · used in '+w.occurrences.verses+' verses ('+w.occurrences.scope+')'));s.appendChild(el('p','meaning',w.simple.text));add(s,deeper(w.deeper));
+ const bc=el('div','thcaution');bc.appendChild(el('b',null,'Before you conclude'));(W.cautions||[]).forEach(c=>bc.appendChild(el('p',null,c.text)));s.appendChild(bc);add(s,chips(w.sampleRefs));const r=el('div','row l');const a=el('a','btn gold sm','Find every verse');a.href=w.search;r.appendChild(a);s.appendChild(r);return true}
+export async function wordOffer(q){q=String(q||'').trim().toLowerCase();if(!q||q.length<3||/\s/.test(q))return null;let W;try{W=await j('word-study')}catch(e){return null}const w=W.words.find(z=>(z.aliases||[]).includes(q)||z.translit===q||z.id===q);if(!w)return null;const a=el('a','thoffer');a.href='#/words/'+w.id;add(a,el('b',null,'Word study: '+w.translit+' ('+w.strongs+')'),el('small',null,w.english+' · '+w.occurrences.verses+' verses. Open the study, with a "Before you conclude" box.'));return a}
+
+export async function theologyRoute(p){try{switch(p[0]){case 'theology':await hub();return true;case 'glossary':return await glossary(p);case 'walk':return await walk(p);case 'paths':return await paths(p);case 'about-book':return await aboutBook(p);case 'words':return await words(p)}}catch(e){return false}return false}

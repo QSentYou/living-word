@@ -1,0 +1,4345 @@
+{
+ "id": "map-features",
+ "version": 1,
+ "projection": "plain equirectangular, x=(lon-lon0)/(lon1-lon0), y=(lat1-lat)/(lat1-lat0); same as proj() in site/places.js",
+ "maps": {
+  "ane": {
+   "lon0": 20,
+   "lon1": 52,
+   "lat0": 24,
+   "lat1": 42,
+   "w": 2100,
+   "h": 1400
+  },
+  "holy": {
+   "lon0": 34.0,
+   "lon1": 36.3,
+   "lat0": 30.9,
+   "lat1": 33.6,
+   "w": 1050,
+   "h": 1500
+  }
+ },
+ "tierRule": {
+  "tiers": {
+   "1": "minZoom 0",
+   "2": "minZoom 1",
+   "3": "minZoom 2",
+   "4": "minZoom 3"
+  },
+  "scaleToTier": {
+   "ane": {
+    "major": 1,
+    "large": 2,
+    "medium": 3,
+    "small": 4,
+    "tiny": null
+   },
+   "holy": {
+    "major": 1,
+    "large": 1,
+    "medium": 2,
+    "small": 3,
+    "tiny": 4
+   }
+  }
+ },
+ "identificationLegend": {
+  "certain": "site or area agreed",
+  "probable": "usual identification, widely held",
+  "traditional": "traditional site; not proven",
+  "uncertain": "several proposals",
+  "unknown": "not known; no point"
+ },
+ "features": [
+  {
+   "id": "great-sea",
+   "kind": "sea",
+   "label": "Great Sea",
+   "names": [
+    "great sea",
+    "Great Sea",
+    "Mediterranean"
+   ],
+   "refs": [
+    "Num.34.6",
+    "Josh.1.4",
+    "Josh.15.12"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 38,
+    "lon": 17
+   },
+   "coordinateSource": {
+    "wikidata": "Q4918",
+    "label": "Mediterranean Sea",
+    "url": "https://www.wikidata.org/wiki/Q4918",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "The Mediterranean, called the great sea on Israel's western border.",
+   "maps": {
+    "ane": {
+     "pointOnMap": false,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 28.0,
+      "lat": 34.2,
+      "pct": [
+       25.0,
+       43.33
+      ],
+      "how": "set"
+     },
+     "tier": 1,
+     "minZoom": 0
+    },
+    "holy": {
+     "pointOnMap": false,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 34.35,
+      "lat": 32.3,
+      "pct": [
+       15.22,
+       48.15
+      ],
+      "how": "set"
+     },
+     "tier": 1,
+     "minZoom": 0
+    }
+   }
+  },
+  {
+   "id": "salt-sea",
+   "kind": "sea",
+   "label": "Salt Sea (Dead Sea)",
+   "names": [
+    "salt sea",
+    "Salt Sea",
+    "Dead Sea"
+   ],
+   "refs": [
+    "Gen.14.3",
+    "Num.34.3",
+    "Josh.3.16"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 31.5207,
+    "lon": 35.4845
+   },
+   "coordinateSource": {
+    "wikidata": "Q23883",
+    "label": "Dead Sea",
+    "url": "https://www.wikidata.org/wiki/Q23883",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "The salt lake at the south end of the Jordan.",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.4845,
+      "lat": 31.5207,
+      "pct": [
+       48.39,
+       58.22
+      ],
+      "how": "point"
+     },
+     "tier": 2,
+     "minZoom": 1
+    },
+    "holy": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.4845,
+      "lat": 31.5207,
+      "pct": [
+       64.54,
+       77.01
+      ],
+      "how": "point"
+     },
+     "tier": 1,
+     "minZoom": 0
+    }
+   }
+  },
+  {
+   "id": "sea-of-galilee",
+   "kind": "sea",
+   "label": "Sea of Galilee",
+   "names": [
+    "sea of Galilee",
+    "Sea of Galilee",
+    "sea of Chinnereth",
+    "Sea of Chinnereth",
+    "lake of Gennesaret",
+    "Lake of Gennesaret",
+    "sea of Tiberias",
+    "Sea of Tiberias"
+   ],
+   "refs": [
+    "Num.34.11",
+    "Matt.4.18",
+    "Luke.5.1",
+    "John.21.1"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 32.8189,
+    "lon": 35.59
+   },
+   "coordinateSource": {
+    "wikidata": "Q126982",
+    "label": "Sea of Galilee",
+    "url": "https://www.wikidata.org/wiki/Q126982",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Also called Chinnereth, Gennesaret and Tiberias.",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.59,
+      "lat": 32.8189,
+      "pct": [
+       48.72,
+       51.01
+      ],
+      "how": "point"
+     },
+     "tier": 2,
+     "minZoom": 1
+    },
+    "holy": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.59,
+      "lat": 32.8189,
+      "pct": [
+       69.13,
+       28.93
+      ],
+      "how": "point"
+     },
+     "tier": 1,
+     "minZoom": 0
+    }
+   }
+  },
+  {
+   "id": "red-sea",
+   "kind": "sea",
+   "label": "Red Sea",
+   "names": [
+    "Red sea",
+    "Red Sea"
+   ],
+   "refs": [
+    "Exod.10.19",
+    "Num.33.10",
+    "1Kgs.9.26"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 22,
+    "lon": 38
+   },
+   "coordinateSource": {
+    "wikidata": "Q23406",
+    "label": "Red Sea",
+    "url": "https://www.wikidata.org/wiki/Q23406",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "The label marks the sea and its northern gulfs. Where Israel crossed is a separate, disputed item (red-sea-crossing).",
+   "maps": {
+    "ane": {
+     "pointOnMap": false,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 36.3,
+      "lat": 25.8,
+      "pct": [
+       50.94,
+       90.0
+      ],
+      "how": "set"
+     },
+     "tier": 1,
+     "minZoom": 0
+    },
+    "holy": {
+     "pointOnMap": false,
+     "offMap": true,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null
+    }
+   }
+  },
+  {
+   "id": "nile",
+   "kind": "river",
+   "label": "Nile",
+   "names": [
+    "Nile"
+   ],
+   "refs": [
+    "Gen.41.1",
+    "Exod.2.3",
+    "Exod.7.20"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 15.6401,
+    "lon": 32.5055
+   },
+   "coordinateSource": {
+    "wikidata": "Q3392",
+    "label": "Nile",
+    "url": "https://www.wikidata.org/wiki/Q3392",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "The KJV usually says \"the river\"; the BSB names the Nile.",
+   "maps": {
+    "ane": {
+     "pointOnMap": false,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 30.9662,
+      "lat": 27.3468,
+      "pct": [
+       34.27,
+       81.41
+      ],
+      "how": "natural-earth-centerline"
+     },
+     "tier": 1,
+     "minZoom": 0
+    },
+    "holy": {
+     "pointOnMap": false,
+     "offMap": true,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null
+    }
+   },
+   "riverArt": "natural-earth-10m"
+  },
+  {
+   "id": "euphrates",
+   "kind": "river",
+   "label": "Euphrates",
+   "names": [
+    "Euphrates"
+   ],
+   "refs": [
+    "Gen.2.14",
+    "Gen.15.18",
+    "Rev.9.14"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 39.7283,
+    "lon": 40.2569
+   },
+   "coordinateSource": {
+    "wikidata": "Q34589",
+    "label": "Euphrates",
+    "url": "https://www.wikidata.org/wiki/Q34589",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15",
+    "via": "people-places/places-additions.json"
+   },
+   "note": "",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 40.9273,
+      "lat": 34.512,
+      "pct": [
+       65.4,
+       41.6
+      ],
+      "how": "natural-earth-centerline"
+     },
+     "tier": 1,
+     "minZoom": 0
+    },
+    "holy": {
+     "pointOnMap": false,
+     "offMap": true,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null
+    }
+   },
+   "riverArt": "natural-earth-10m"
+  },
+  {
+   "id": "tigris",
+   "kind": "river",
+   "label": "Tigris (Hiddekel)",
+   "names": [
+    "Hiddekel",
+    "Tigris"
+   ],
+   "refs": [
+    "Gen.2.14",
+    "Dan.10.4"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 38.5032,
+    "lon": 39.5058
+   },
+   "coordinateSource": {
+    "wikidata": "Q35591",
+    "label": "Tigris",
+    "url": "https://www.wikidata.org/wiki/Q35591",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15",
+    "via": "people-places/places-additions.json"
+   },
+   "note": "The KJV calls it Hiddekel.",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 43.7162,
+      "lat": 34.5537,
+      "pct": [
+       74.11,
+       41.37
+      ],
+      "how": "natural-earth-centerline"
+     },
+     "tier": 1,
+     "minZoom": 0
+    },
+    "holy": {
+     "pointOnMap": false,
+     "offMap": true,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null
+    }
+   },
+   "riverArt": "natural-earth-10m"
+  },
+  {
+   "id": "jordan",
+   "kind": "river",
+   "label": "Jordan",
+   "names": [
+    "Jordan"
+   ],
+   "refs": [
+    "Gen.13.10",
+    "Josh.3.17",
+    "Matt.3.13"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 33.1867,
+    "lon": 35.6192
+   },
+   "coordinateSource": {
+    "wikidata": "Q40059",
+    "label": "Jordan River",
+    "url": "https://www.wikidata.org/wiki/Q40059",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.572,
+      "lat": 32.4644,
+      "pct": [
+       48.66,
+       52.98
+      ],
+      "how": "natural-earth-centerline"
+     },
+     "tier": 2,
+     "minZoom": 1
+    },
+    "holy": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.5514,
+      "lat": 32.4365,
+      "pct": [
+       67.45,
+       43.09
+      ],
+      "how": "natural-earth-centerline"
+     },
+     "tier": 1,
+     "minZoom": 0
+    }
+   },
+   "riverArt": "natural-earth-10m"
+  },
+  {
+   "id": "kishon",
+   "kind": "river",
+   "label": "Kishon",
+   "names": [
+    "Kishon",
+    "Kison"
+   ],
+   "refs": [
+    "Judg.4.7",
+    "Judg.5.21",
+    "1Kgs.18.40"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 32.8167,
+    "lon": 35.0333
+   },
+   "coordinateSource": {
+    "wikidata": "Q1743701",
+    "label": "Kishon River",
+    "url": "https://www.wikidata.org/wiki/Q1743701",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15",
+    "via": "people-places/places-additions.json"
+   },
+   "note": "",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.0333,
+      "lat": 32.8167,
+      "pct": [
+       46.98,
+       51.02
+      ],
+      "how": "point"
+     },
+     "tier": 3,
+     "minZoom": 2
+    },
+    "holy": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.0333,
+      "lat": 32.8167,
+      "pct": [
+       44.93,
+       29.01
+      ],
+      "how": "point"
+     },
+     "tier": 2,
+     "minZoom": 1
+    }
+   },
+   "riverArt": null
+  },
+  {
+   "id": "jabbok",
+   "kind": "river",
+   "label": "Jabbok",
+   "names": [
+    "Jabbok"
+   ],
+   "refs": [
+    "Gen.32.22",
+    "Deut.3.16",
+    "Josh.12.2"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 32.1917,
+    "lon": 35.8017
+   },
+   "coordinateSource": {
+    "wikidata": "Q798460",
+    "label": "Zarqa River",
+    "url": "https://www.wikidata.org/wiki/Q798460",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15",
+    "via": "people-places/places-additions.json"
+   },
+   "note": "Today the Zarqa.",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.8017,
+      "lat": 32.1917,
+      "pct": [
+       49.38,
+       54.49
+      ],
+      "how": "point"
+     },
+     "tier": 3,
+     "minZoom": 2
+    },
+    "holy": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.8017,
+      "lat": 32.1917,
+      "pct": [
+       78.33,
+       52.16
+      ],
+      "how": "point"
+     },
+     "tier": 2,
+     "minZoom": 1
+    }
+   },
+   "riverArt": null
+  },
+  {
+   "id": "arnon",
+   "kind": "river",
+   "label": "Arnon",
+   "names": [
+    "Arnon"
+   ],
+   "refs": [
+    "Num.21.13",
+    "Deut.2.24",
+    "Judg.11.18"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 31.4658,
+    "lon": 35.5733
+   },
+   "coordinateSource": {
+    "wikidata": "Q2120208",
+    "label": "Wadi Mujib",
+    "url": "https://www.wikidata.org/wiki/Q2120208",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Today Wadi Mujib, the border of Moab.",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.5733,
+      "lat": 31.4658,
+      "pct": [
+       48.67,
+       58.52
+      ],
+      "how": "point"
+     },
+     "tier": 3,
+     "minZoom": 2
+    },
+    "holy": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.5733,
+      "lat": 31.4658,
+      "pct": [
+       68.4,
+       79.04
+      ],
+      "how": "point"
+     },
+     "tier": 2,
+     "minZoom": 1
+    }
+   },
+   "riverArt": null
+  },
+  {
+   "id": "zered",
+   "kind": "river",
+   "label": "Zered",
+   "names": [
+    "Zered"
+   ],
+   "refs": [
+    "Num.21.12",
+    "Deut.2.13"
+   ],
+   "identification": "probable",
+   "disputed": false,
+   "coordinates": {
+    "lat": 31.0342,
+    "lon": 35.475
+   },
+   "coordinateSource": {
+    "wikidata": "Q2451612",
+    "label": "Wadi Zered",
+    "url": "https://www.wikidata.org/wiki/Q2451612",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Usually identified with Wadi al-Hasa.",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.475,
+      "lat": 31.0342,
+      "pct": [
+       48.36,
+       60.92
+      ],
+      "how": "point"
+     },
+     "tier": 4,
+     "minZoom": 3
+    },
+    "holy": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.475,
+      "lat": 31.0342,
+      "pct": [
+       64.13,
+       95.03
+      ],
+      "how": "point"
+     },
+     "tier": 3,
+     "minZoom": 2
+    }
+   },
+   "riverArt": null
+  },
+  {
+   "id": "kidron",
+   "kind": "valley",
+   "label": "Brook Kidron",
+   "names": [
+    "Kidron",
+    "Cedron"
+   ],
+   "refs": [
+    "2Sam.15.23",
+    "2Kgs.23.6",
+    "John.18.1"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 31.777,
+    "lon": 35.239
+   },
+   "coordinateSource": {
+    "wikidata": "Q860532",
+    "label": "Kidron Valley",
+    "url": "https://www.wikidata.org/wiki/Q860532",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15",
+    "via": "people-places/places-additions.json"
+   },
+   "note": "The valley east of Jerusalem.",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null,
+     "hiddenReason": "too small for this map"
+    },
+    "holy": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.239,
+      "lat": 31.777,
+      "pct": [
+       53.87,
+       67.52
+      ],
+      "how": "point"
+     },
+     "tier": 4,
+     "minZoom": 3
+    }
+   },
+   "riverArt": null
+  },
+  {
+   "id": "abana",
+   "kind": "river",
+   "label": "Abana",
+   "names": [
+    "Abana",
+    "Amana"
+   ],
+   "refs": [
+    "2Kgs.5.12"
+   ],
+   "identification": "probable",
+   "disputed": false,
+   "coordinates": {
+    "lat": 33.5135,
+    "lon": 36.305
+   },
+   "coordinateSource": {
+    "wikidata": "Q765106",
+    "label": "Barada",
+    "url": "https://www.wikidata.org/wiki/Q765106",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Usually identified with the Barada at Damascus.",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 36.305,
+      "lat": 33.5135,
+      "pct": [
+       50.95,
+       47.15
+      ],
+      "how": "point"
+     },
+     "tier": 4,
+     "minZoom": 3
+    },
+    "holy": {
+     "pointOnMap": false,
+     "offMap": true,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null
+    }
+   },
+   "riverArt": null
+  },
+  {
+   "id": "habor",
+   "kind": "river",
+   "label": "Habor",
+   "names": [
+    "Habor"
+   ],
+   "refs": [
+    "2Kgs.17.6",
+    "2Kgs.18.11",
+    "1Chr.5.26"
+   ],
+   "identification": "probable",
+   "disputed": false,
+   "coordinates": {
+    "lat": 35.1425,
+    "lon": 40.4308
+   },
+   "coordinateSource": {
+    "wikidata": "Q685344",
+    "label": "Khabur River",
+    "url": "https://www.wikidata.org/wiki/Q685344",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "The river of Gozan where Israel was exiled; usually the Khabur.",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 40.4308,
+      "lat": 35.1425,
+      "pct": [
+       63.85,
+       38.1
+      ],
+      "how": "point"
+     },
+     "tier": 3,
+     "minZoom": 2
+    },
+    "holy": {
+     "pointOnMap": false,
+     "offMap": true,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null
+    }
+   },
+   "riverArt": null
+  },
+  {
+   "id": "brook-of-egypt",
+   "kind": "river",
+   "label": "Brook of Egypt",
+   "names": [
+    "river of Egypt",
+    "Brook of Egypt",
+    "brook of Egypt",
+    "Wadi of Egypt"
+   ],
+   "refs": [
+    "Num.34.5",
+    "Josh.15.4",
+    "1Kgs.8.65"
+   ],
+   "identification": "uncertain",
+   "disputed": true,
+   "coordinates": {
+    "lat": 31.1457,
+    "lon": 33.8065
+   },
+   "coordinateSource": {
+    "wikidata": "Q10719024",
+    "label": "Wadi al-Arish",
+    "url": "https://www.wikidata.org/wiki/Q10719024",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Often taken as Wadi el-Arish; some take it as an eastern arm of the Nile. Disputed.",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 33.8065,
+      "lat": 31.1457,
+      "pct": [
+       43.15,
+       60.3
+      ],
+      "how": "point"
+     },
+     "tier": 3,
+     "minZoom": 2
+    },
+    "holy": {
+     "pointOnMap": false,
+     "offMap": true,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null
+    }
+   },
+   "riverArt": null
+  },
+  {
+   "id": "mount-sinai",
+   "kind": "mountain",
+   "label": "Mount Sinai (Horeb)",
+   "names": [
+    "Sinai",
+    "Horeb"
+   ],
+   "refs": [
+    "Exod.3.1",
+    "Exod.19.20",
+    "Deut.4.10"
+   ],
+   "identification": "traditional",
+   "disputed": true,
+   "coordinates": {
+    "lat": 28.5384,
+    "lon": 33.9752
+   },
+   "coordinateSource": {
+    "wikidata": "Q377485",
+    "label": "Mount Sinai",
+    "url": "https://www.wikidata.org/wiki/Q377485",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Point is the traditional site, Jebel Musa. Other proposals include Jebel Serbal, Jebel al-Lawz and Har Karkom. Disputed.",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 33.9752,
+      "lat": 28.5384,
+      "pct": [
+       43.67,
+       74.79
+      ],
+      "how": "point"
+     },
+     "tier": 2,
+     "minZoom": 1
+    },
+    "holy": {
+     "pointOnMap": false,
+     "offMap": true,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null
+    }
+   }
+  },
+  {
+   "id": "mountains-of-ararat",
+   "kind": "mountain",
+   "label": "Mountains of Ararat",
+   "names": [
+    "Ararat"
+   ],
+   "refs": [
+    "Gen.8.4"
+   ],
+   "identification": "traditional",
+   "disputed": true,
+   "coordinates": {
+    "lat": 39.7019,
+    "lon": 44.2983
+   },
+   "coordinateSource": {
+    "wikidata": "Q72303",
+    "label": "Mount Ararat",
+    "url": "https://www.wikidata.org/wiki/Q72303",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Scripture names the mountains of a land (Urartu), not one peak. The point is the modern Mount Ararat, a later identification. Disputed.",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 44.2983,
+      "lat": 39.7019,
+      "pct": [
+       75.93,
+       12.77
+      ],
+      "how": "point"
+     },
+     "tier": 2,
+     "minZoom": 1
+    },
+    "holy": {
+     "pointOnMap": false,
+     "offMap": true,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null
+    }
+   }
+  },
+  {
+   "id": "mount-carmel",
+   "kind": "mountain",
+   "label": "Mount Carmel",
+   "names": [
+    "Carmel"
+   ],
+   "refs": [
+    "1Kgs.18.19",
+    "1Kgs.18.20",
+    "2Kgs.2.25"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 32.6725,
+    "lon": 35.0233
+   },
+   "coordinateSource": {
+    "wikidata": "Q185318",
+    "label": "Mount Carmel",
+    "url": "https://www.wikidata.org/wiki/Q185318",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.0233,
+      "lat": 32.6725,
+      "pct": [
+       46.95,
+       51.82
+      ],
+      "how": "point"
+     },
+     "tier": 3,
+     "minZoom": 2
+    },
+    "holy": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.0233,
+      "lat": 32.6725,
+      "pct": [
+       44.49,
+       34.35
+      ],
+      "how": "point"
+     },
+     "tier": 2,
+     "minZoom": 1
+    }
+   }
+  },
+  {
+   "id": "mount-hermon",
+   "kind": "mountain",
+   "label": "Mount Hermon",
+   "names": [
+    "Hermon"
+   ],
+   "refs": [
+    "Deut.3.8",
+    "Josh.12.1",
+    "Ps.133.3"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 33.4,
+    "lon": 35.85
+   },
+   "coordinateSource": {
+    "wikidata": "Q215471",
+    "label": "Mount Hermon",
+    "url": "https://www.wikidata.org/wiki/Q215471",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.85,
+      "lat": 33.4,
+      "pct": [
+       49.53,
+       47.78
+      ],
+      "how": "point"
+     },
+     "tier": 3,
+     "minZoom": 2
+    },
+    "holy": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.85,
+      "lat": 33.4,
+      "pct": [
+       80.43,
+       7.41
+      ],
+      "how": "point"
+     },
+     "tier": 2,
+     "minZoom": 1
+    }
+   }
+  },
+  {
+   "id": "mount-tabor",
+   "kind": "mountain",
+   "label": "Mount Tabor",
+   "names": [
+    "Tabor"
+   ],
+   "refs": [
+    "Judg.4.6",
+    "Judg.4.12",
+    "Ps.89.12"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 32.6863,
+    "lon": 35.3929
+   },
+   "coordinateSource": {
+    "wikidata": "Q193785",
+    "label": "Mount Tabor",
+    "url": "https://www.wikidata.org/wiki/Q193785",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.3929,
+      "lat": 32.6863,
+      "pct": [
+       48.1,
+       51.74
+      ],
+      "how": "point"
+     },
+     "tier": 4,
+     "minZoom": 3
+    },
+    "holy": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.3929,
+      "lat": 32.6863,
+      "pct": [
+       60.56,
+       33.84
+      ],
+      "how": "point"
+     },
+     "tier": 3,
+     "minZoom": 2
+    }
+   }
+  },
+  {
+   "id": "mount-gilboa",
+   "kind": "mountain",
+   "label": "Mount Gilboa",
+   "names": [
+    "Gilboa"
+   ],
+   "refs": [
+    "1Sam.31.1",
+    "1Sam.31.8",
+    "2Sam.1.21"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 32.4339,
+    "lon": 35.4144
+   },
+   "coordinateSource": {
+    "wikidata": "Q1161616",
+    "label": "Mount Gilboa",
+    "url": "https://www.wikidata.org/wiki/Q1161616",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.4144,
+      "lat": 32.4339,
+      "pct": [
+       48.17,
+       53.14
+      ],
+      "how": "point"
+     },
+     "tier": 4,
+     "minZoom": 3
+    },
+    "holy": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.4144,
+      "lat": 32.4339,
+      "pct": [
+       61.5,
+       43.19
+      ],
+      "how": "point"
+     },
+     "tier": 3,
+     "minZoom": 2
+    }
+   }
+  },
+  {
+   "id": "mount-ebal",
+   "kind": "mountain",
+   "label": "Mount Ebal",
+   "names": [
+    "Ebal"
+   ],
+   "refs": [
+    "Deut.11.29",
+    "Deut.27.13",
+    "Josh.8.30"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 32.234,
+    "lon": 35.2733
+   },
+   "coordinateSource": {
+    "wikidata": "Q1975866",
+    "label": "Mount Ebal",
+    "url": "https://www.wikidata.org/wiki/Q1975866",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.2733,
+      "lat": 32.234,
+      "pct": [
+       47.73,
+       54.26
+      ],
+      "how": "point"
+     },
+     "tier": 4,
+     "minZoom": 3
+    },
+    "holy": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.2733,
+      "lat": 32.234,
+      "pct": [
+       55.36,
+       50.59
+      ],
+      "how": "point"
+     },
+     "tier": 3,
+     "minZoom": 2
+    }
+   }
+  },
+  {
+   "id": "mount-gerizim",
+   "kind": "mountain",
+   "label": "Mount Gerizim",
+   "names": [
+    "Gerizim"
+   ],
+   "refs": [
+    "Deut.11.29",
+    "Deut.27.12",
+    "Judg.9.7"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 32.1994,
+    "lon": 35.2728
+   },
+   "coordinateSource": {
+    "wikidata": "Q1288751",
+    "label": "Mount Gerizim",
+    "url": "https://www.wikidata.org/wiki/Q1288751",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.2728,
+      "lat": 32.1994,
+      "pct": [
+       47.73,
+       54.45
+      ],
+      "how": "point"
+     },
+     "tier": 4,
+     "minZoom": 3
+    },
+    "holy": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.2728,
+      "lat": 32.1994,
+      "pct": [
+       55.34,
+       51.87
+      ],
+      "how": "point"
+     },
+     "tier": 3,
+     "minZoom": 2
+    }
+   }
+  },
+  {
+   "id": "mount-of-olives",
+   "kind": "mountain",
+   "label": "Mount of Olives",
+   "names": [
+    "mount of Olives",
+    "Mount of Olives",
+    "Olivet"
+   ],
+   "refs": [
+    "Zech.14.4",
+    "Matt.24.3",
+    "Acts.1.12"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 31.7779,
+    "lon": 35.2457
+   },
+   "coordinateSource": {
+    "wikidata": "Q205976",
+    "label": "Mount of Olives",
+    "url": "https://www.wikidata.org/wiki/Q205976",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null,
+     "hiddenReason": "too small for this map"
+    },
+    "holy": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.2457,
+      "lat": 31.7779,
+      "pct": [
+       54.16,
+       67.49
+      ],
+      "how": "point"
+     },
+     "tier": 4,
+     "minZoom": 3
+    }
+   }
+  },
+  {
+   "id": "mount-zion",
+   "kind": "mountain",
+   "label": "Mount Zion",
+   "names": [
+    "Zion",
+    "Sion"
+   ],
+   "refs": [
+    "2Sam.5.7",
+    "Ps.48.2"
+   ],
+   "identification": "uncertain",
+   "disputed": true,
+   "coordinates": {
+    "lat": 31.7717,
+    "lon": 35.2286
+   },
+   "coordinateSource": {
+    "wikidata": "Q332444",
+    "label": "Mount Zion",
+    "url": "https://www.wikidata.org/wiki/Q332444",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "The point is the hill called Mount Zion today (south-west hill). In David's day Zion was the stronghold on the eastern ridge (City of David). Disputed.",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null,
+     "hiddenReason": "too small for this map"
+    },
+    "holy": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.2286,
+      "lat": 31.7717,
+      "pct": [
+       53.42,
+       67.71
+      ],
+      "how": "point"
+     },
+     "tier": 4,
+     "minZoom": 3
+    }
+   }
+  },
+  {
+   "id": "mount-moriah",
+   "kind": "mountain",
+   "label": "Mount Moriah",
+   "names": [
+    "Moriah"
+   ],
+   "refs": [
+    "2Chr.3.1"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 31.7778,
+    "lon": 35.2356
+   },
+   "coordinateSource": {
+    "wikidata": "Q193163",
+    "label": "Temple Mount",
+    "url": "https://www.wikidata.org/wiki/Q193163",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "2 Chr 3:1 places the Temple on Mount Moriah. Linking it to the land of Moriah in Gen 22 is tradition, not asserted here.",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null,
+     "hiddenReason": "too small for this map"
+    },
+    "holy": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.2356,
+      "lat": 31.7778,
+      "pct": [
+       53.72,
+       67.49
+      ],
+      "how": "point"
+     },
+     "tier": 4,
+     "minZoom": 3
+    }
+   }
+  },
+  {
+   "id": "mount-nebo",
+   "kind": "mountain",
+   "label": "Mount Nebo",
+   "names": [
+    "Nebo"
+   ],
+   "refs": [
+    "Num.33.47",
+    "Deut.32.49",
+    "Deut.34.1"
+   ],
+   "identification": "traditional",
+   "disputed": false,
+   "coordinates": {
+    "lat": 31.7678,
+    "lon": 35.7256
+   },
+   "coordinateSource": {
+    "wikidata": "Q680161",
+    "label": "Mount Nebo",
+    "url": "https://www.wikidata.org/wiki/Q680161",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "The traditional peak is widely accepted.",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.7256,
+      "lat": 31.7678,
+      "pct": [
+       49.14,
+       56.85
+      ],
+      "how": "point"
+     },
+     "tier": 4,
+     "minZoom": 3
+    },
+    "holy": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.7256,
+      "lat": 31.7678,
+      "pct": [
+       75.03,
+       67.86
+      ],
+      "how": "point"
+     },
+     "tier": 3,
+     "minZoom": 2
+    }
+   }
+  },
+  {
+   "id": "mount-hor",
+   "kind": "mountain",
+   "label": "Mount Hor",
+   "names": [
+    "Hor"
+   ],
+   "refs": [
+    "Num.20.22",
+    "Num.20.27",
+    "Num.33.38"
+   ],
+   "identification": "traditional",
+   "disputed": true,
+   "coordinates": {
+    "lat": 30.317,
+    "lon": 35.407
+   },
+   "coordinateSource": {
+    "wikidata": "Q2900633",
+    "label": "Mount Haroun",
+    "url": "https://www.wikidata.org/wiki/Q2900633",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Point is the traditional Jebel Harun near Petra; other sites nearer Kadesh are proposed. Disputed.",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.407,
+      "lat": 30.317,
+      "pct": [
+       48.15,
+       64.91
+      ],
+      "how": "point"
+     },
+     "tier": 4,
+     "minZoom": 3
+    },
+    "holy": {
+     "pointOnMap": false,
+     "offMap": true,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null
+    }
+   }
+  },
+  {
+   "id": "mount-seir",
+   "kind": "mountain",
+   "label": "Mount Seir",
+   "names": [
+    "Seir"
+   ],
+   "refs": [
+    "Gen.36.8",
+    "Deut.2.1",
+    "Deut.2.5"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 30.1843,
+    "lon": 35.3166
+   },
+   "coordinateSource": {
+    "wikidata": "Q15944872",
+    "label": "Mount Seir",
+    "url": "https://www.wikidata.org/wiki/Q15944872",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "The highlands of Edom.",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.3166,
+      "lat": 30.1843,
+      "pct": [
+       47.86,
+       65.64
+      ],
+      "how": "point"
+     },
+     "tier": 3,
+     "minZoom": 2
+    },
+    "holy": {
+     "pointOnMap": false,
+     "offMap": true,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null
+    }
+   }
+  },
+  {
+   "id": "hill-country-of-ephraim",
+   "kind": "mountain",
+   "label": "Hill country of Ephraim",
+   "names": [
+    "mount Ephraim",
+    "hill country of Ephraim"
+   ],
+   "refs": [
+    "Josh.17.15",
+    "Judg.17.1",
+    "1Sam.1.1"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 31.9419,
+    "lon": 35.2231
+   },
+   "coordinateSource": {
+    "wikidata": "Q12346828",
+    "label": "Mount Ephraim",
+    "url": "https://www.wikidata.org/wiki/Q12346828",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.2231,
+      "lat": 31.9419,
+      "pct": [
+       47.57,
+       55.88
+      ],
+      "how": "point"
+     },
+     "tier": 3,
+     "minZoom": 2
+    },
+    "holy": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.2231,
+      "lat": 31.9419,
+      "pct": [
+       53.18,
+       61.41
+      ],
+      "how": "point"
+     },
+     "tier": 2,
+     "minZoom": 1
+    }
+   }
+  },
+  {
+   "id": "abarim",
+   "kind": "mountain",
+   "label": "Abarim",
+   "names": [
+    "Abarim"
+   ],
+   "refs": [
+    "Num.27.12",
+    "Num.33.47",
+    "Deut.32.49"
+   ],
+   "identification": "probable",
+   "disputed": false,
+   "coordinates": {
+    "lat": 31.7539,
+    "lon": 35.7152
+   },
+   "coordinateSource": {
+    "wikidata": "Q337141",
+    "label": "Abarim",
+    "url": "https://www.wikidata.org/wiki/Q337141",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15",
+    "via": "people-places/places-additions.json"
+   },
+   "note": "The range east of the Dead Sea that includes Nebo.",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.7152,
+      "lat": 31.7539,
+      "pct": [
+       49.11,
+       56.92
+      ],
+      "how": "point"
+     },
+     "tier": 4,
+     "minZoom": 3
+    },
+    "holy": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.7152,
+      "lat": 31.7539,
+      "pct": [
+       74.57,
+       68.37
+      ],
+      "how": "point"
+     },
+     "tier": 3,
+     "minZoom": 2
+    }
+   }
+  },
+  {
+   "id": "lebanon",
+   "kind": "mountain",
+   "label": "Lebanon",
+   "names": [
+    "Lebanon"
+   ],
+   "refs": [
+    "Deut.1.7",
+    "1Kgs.5.6",
+    "Ps.104.16"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 34.3008,
+    "lon": 36.1158
+   },
+   "coordinateSource": {
+    "wikidata": "Q333711",
+    "label": "Mount Lebanon",
+    "url": "https://www.wikidata.org/wiki/Q333711",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15",
+    "via": "people-places/places-additions.json"
+   },
+   "note": "The Lebanon range.",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 36.1158,
+      "lat": 34.3008,
+      "pct": [
+       50.36,
+       42.77
+      ],
+      "how": "point"
+     },
+     "tier": 2,
+     "minZoom": 1
+    },
+    "holy": {
+     "pointOnMap": false,
+     "offMap": true,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null
+    }
+   }
+  },
+  {
+   "id": "egypt",
+   "kind": "region",
+   "label": "Egypt",
+   "names": [
+    "Egypt"
+   ],
+   "refs": [
+    "Gen.12.10",
+    "Exod.1.1"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 29.8,
+    "lon": 31.3
+   },
+   "coordinateSource": {
+    "wikidata": "Q11768",
+    "label": "Ancient Egypt",
+    "url": "https://www.wikidata.org/wiki/Q11768",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15",
+    "via": "people-places/places-additions.json"
+   },
+   "note": "",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 30.6,
+      "lat": 26.3,
+      "pct": [
+       33.13,
+       87.22
+      ],
+      "how": "set"
+     },
+     "tier": 1,
+     "minZoom": 0
+    },
+    "holy": {
+     "pointOnMap": false,
+     "offMap": true,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null
+    }
+   }
+  },
+  {
+   "id": "canaan",
+   "kind": "region",
+   "label": "Canaan",
+   "names": [
+    "Canaan"
+   ],
+   "refs": [
+    "Gen.12.5",
+    "Num.34.2"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 32.7667,
+    "lon": 35.3333
+   },
+   "coordinateSource": {
+    "wikidata": "Q163329",
+    "label": "Canaan",
+    "url": "https://www.wikidata.org/wiki/Q163329",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15",
+    "via": "people-places/places-additions.json"
+   },
+   "note": "",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.3333,
+      "lat": 32.7667,
+      "pct": [
+       47.92,
+       51.3
+      ],
+      "how": "point"
+     },
+     "tier": 1,
+     "minZoom": 0
+    },
+    "holy": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.3333,
+      "lat": 32.7667,
+      "pct": [
+       57.97,
+       30.86
+      ],
+      "how": "point"
+     },
+     "tier": 1,
+     "minZoom": 0
+    }
+   }
+  },
+  {
+   "id": "assyria",
+   "kind": "region",
+   "label": "Assyria",
+   "names": [
+    "Assyria"
+   ],
+   "refs": [
+    "2Kgs.15.29",
+    "2Kgs.17.6",
+    "Isa.7.18"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 36,
+    "lon": 43.3
+   },
+   "coordinateSource": {
+    "wikidata": "Q41137",
+    "label": "Assyrian Empire",
+    "url": "https://www.wikidata.org/wiki/Q41137",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15",
+    "via": "people-places/places-additions.json"
+   },
+   "note": "",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 43.3,
+      "lat": 36,
+      "pct": [
+       72.81,
+       33.33
+      ],
+      "how": "point"
+     },
+     "tier": 1,
+     "minZoom": 0
+    },
+    "holy": {
+     "pointOnMap": false,
+     "offMap": true,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null
+    }
+   }
+  },
+  {
+   "id": "mesopotamia",
+   "kind": "region",
+   "label": "Mesopotamia",
+   "names": [
+    "Mesopotamia",
+    "Aram-naharaim"
+   ],
+   "refs": [
+    "Gen.24.10",
+    "Acts.2.9",
+    "Acts.7.2"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 33.7,
+    "lon": 43.5
+   },
+   "coordinateSource": {
+    "wikidata": "Q11767",
+    "label": "Mesopotamia",
+    "url": "https://www.wikidata.org/wiki/Q11767",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15",
+    "via": "people-places/places-additions.json"
+   },
+   "note": "",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 43.5,
+      "lat": 33.7,
+      "pct": [
+       73.44,
+       46.11
+      ],
+      "how": "point"
+     },
+     "tier": 1,
+     "minZoom": 0
+    },
+    "holy": {
+     "pointOnMap": false,
+     "offMap": true,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null
+    }
+   }
+  },
+  {
+   "id": "persia",
+   "kind": "region",
+   "label": "Persia",
+   "names": [
+    "Persia"
+   ],
+   "refs": [
+    "Ezra.1.1",
+    "Esth.1.3",
+    "Dan.8.20"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 30,
+    "lon": 52
+   },
+   "coordinateSource": {
+    "wikidata": "Q3746183",
+    "label": "Persis",
+    "url": "https://www.wikidata.org/wiki/Q3746183",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "The Persian homeland (Persis) at the east edge of the map.",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 51.5,
+      "lat": 30,
+      "pct": [
+       98.44,
+       66.67
+      ],
+      "how": "clamped-inside"
+     },
+     "tier": 1,
+     "minZoom": 0
+    },
+    "holy": {
+     "pointOnMap": false,
+     "offMap": true,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null
+    }
+   }
+  },
+  {
+   "id": "urartu",
+   "kind": "region",
+   "label": "Ararat (Armenia)",
+   "names": [
+    "Armenia",
+    "Ararat"
+   ],
+   "refs": [
+    "2Kgs.19.37",
+    "Jer.51.27"
+   ],
+   "identification": "probable",
+   "disputed": false,
+   "coordinates": {
+    "lat": 38.5,
+    "lon": 43.3425
+   },
+   "coordinateSource": {
+    "wikidata": "Q185068",
+    "label": "Urartu",
+    "url": "https://www.wikidata.org/wiki/Q185068",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "KJV says Armenia, BSB says Ararat: the land of Urartu.",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 43.3425,
+      "lat": 38.5,
+      "pct": [
+       72.95,
+       19.44
+      ],
+      "how": "point"
+     },
+     "tier": 2,
+     "minZoom": 1
+    },
+    "holy": {
+     "pointOnMap": false,
+     "offMap": true,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null
+    }
+   }
+  },
+  {
+   "id": "aram-damascus",
+   "kind": "region",
+   "label": "Syria (Aram)",
+   "names": [
+    "Syria",
+    "Aram"
+   ],
+   "refs": [
+    "2Sam.8.6",
+    "1Kgs.20.1"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 33.513,
+    "lon": 36.292
+   },
+   "coordinateSource": {
+    "wikidata": "Q625649",
+    "label": "Aram-Damascus",
+    "url": "https://www.wikidata.org/wiki/Q625649",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "The Aramean kingdom of Damascus; KJV says Syria, BSB says Aram.",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 36.292,
+      "lat": 33.513,
+      "pct": [
+       50.91,
+       47.15
+      ],
+      "how": "point"
+     },
+     "tier": 2,
+     "minZoom": 1
+    },
+    "holy": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 36.292,
+      "lat": 33.513,
+      "pct": [
+       99.65,
+       3.22
+      ],
+      "how": "point"
+     },
+     "tier": 1,
+     "minZoom": 0
+    }
+   }
+  },
+  {
+   "id": "arabia",
+   "kind": "region",
+   "label": "Arabia",
+   "names": [
+    "Arabia"
+   ],
+   "refs": [
+    "2Chr.9.14",
+    "Gal.1.17",
+    "Gal.4.25"
+   ],
+   "identification": "probable",
+   "disputed": false,
+   "coordinates": {
+    "lat": 23,
+    "lon": 46
+   },
+   "coordinateSource": {
+    "wikidata": "Q31945",
+    "label": "Arabian Peninsula",
+    "url": "https://www.wikidata.org/wiki/Q31945",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "How far Arabia reached in each verse varies; the label marks the peninsula in general.",
+   "maps": {
+    "ane": {
+     "pointOnMap": false,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 42.5,
+      "lat": 26.6,
+      "pct": [
+       70.31,
+       85.56
+      ],
+      "how": "set"
+     },
+     "tier": 1,
+     "minZoom": 0
+    },
+    "holy": {
+     "pointOnMap": false,
+     "offMap": true,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null
+    }
+   }
+  },
+  {
+   "id": "midian",
+   "kind": "region",
+   "label": "Midian",
+   "names": [
+    "Midian"
+   ],
+   "refs": [
+    "Exod.2.15",
+    "Judg.6.1"
+   ],
+   "identification": "probable",
+   "disputed": false,
+   "coordinates": {
+    "lat": 28.5,
+    "lon": 35
+   },
+   "coordinateSource": {
+    "wikidata": "Q851761",
+    "label": "Midian",
+    "url": "https://www.wikidata.org/wiki/Q851761",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "North-west Arabia, east of the Gulf of Aqaba, is the usual identification.",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35,
+      "lat": 28.5,
+      "pct": [
+       46.88,
+       75.0
+      ],
+      "how": "point"
+     },
+     "tier": 3,
+     "minZoom": 2
+    },
+    "holy": {
+     "pointOnMap": false,
+     "offMap": true,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null
+    }
+   }
+  },
+  {
+   "id": "edom",
+   "kind": "region",
+   "label": "Edom",
+   "names": [
+    "Edom"
+   ],
+   "refs": [
+    "Num.20.14",
+    "Num.20.23",
+    "2Kgs.8.20"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 30.3286,
+    "lon": 35.4419
+   },
+   "coordinateSource": {
+    "wikidata": "Q208475",
+    "label": "Edom",
+    "url": "https://www.wikidata.org/wiki/Q208475",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15",
+    "via": "people-places/places-additions.json"
+   },
+   "note": "",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.4419,
+      "lat": 30.3286,
+      "pct": [
+       48.26,
+       64.84
+      ],
+      "how": "point"
+     },
+     "tier": 3,
+     "minZoom": 2
+    },
+    "holy": {
+     "pointOnMap": false,
+     "offMap": true,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null
+    }
+   }
+  },
+  {
+   "id": "moab",
+   "kind": "region",
+   "label": "Moab",
+   "names": [
+    "Moab"
+   ],
+   "refs": [
+    "Num.22.1",
+    "Ruth.1.1",
+    "Deut.34.5"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 31.5017,
+    "lon": 35.7767
+   },
+   "coordinateSource": {
+    "wikidata": "Q326304",
+    "label": "Moab",
+    "url": "https://www.wikidata.org/wiki/Q326304",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15",
+    "via": "people-places/places-additions.json"
+   },
+   "note": "",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.7767,
+      "lat": 31.5017,
+      "pct": [
+       49.3,
+       58.32
+      ],
+      "how": "point"
+     },
+     "tier": 3,
+     "minZoom": 2
+    },
+    "holy": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.7767,
+      "lat": 31.5017,
+      "pct": [
+       77.25,
+       77.71
+      ],
+      "how": "point"
+     },
+     "tier": 2,
+     "minZoom": 1
+    }
+   }
+  },
+  {
+   "id": "gilead",
+   "kind": "region",
+   "label": "Gilead",
+   "names": [
+    "Gilead"
+   ],
+   "refs": [
+    "Gen.31.21",
+    "Num.32.1",
+    "Deut.3.12"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 32.55,
+    "lon": 35.85
+   },
+   "coordinateSource": {
+    "wikidata": "Q922498",
+    "label": "Gilead",
+    "url": "https://www.wikidata.org/wiki/Q922498",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15",
+    "via": "people-places/places-additions.json"
+   },
+   "note": "",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.85,
+      "lat": 32.55,
+      "pct": [
+       49.53,
+       52.5
+      ],
+      "how": "point"
+     },
+     "tier": 3,
+     "minZoom": 2
+    },
+    "holy": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.85,
+      "lat": 32.55,
+      "pct": [
+       80.43,
+       38.89
+      ],
+      "how": "point"
+     },
+     "tier": 2,
+     "minZoom": 1
+    }
+   }
+  },
+  {
+   "id": "bashan",
+   "kind": "region",
+   "label": "Bashan",
+   "names": [
+    "Bashan"
+   ],
+   "refs": [
+    "Num.21.33",
+    "Deut.3.1",
+    "Ps.22.12"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 33.0178,
+    "lon": 35.8358
+   },
+   "coordinateSource": {
+    "wikidata": "Q612952",
+    "label": "Bashan",
+    "url": "https://www.wikidata.org/wiki/Q612952",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15",
+    "via": "people-places/places-additions.json"
+   },
+   "note": "",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.8358,
+      "lat": 33.0178,
+      "pct": [
+       49.49,
+       49.9
+      ],
+      "how": "point"
+     },
+     "tier": 3,
+     "minZoom": 2
+    },
+    "holy": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.8358,
+      "lat": 33.0178,
+      "pct": [
+       79.82,
+       21.56
+      ],
+      "how": "point"
+     },
+     "tier": 2,
+     "minZoom": 1
+    }
+   }
+  },
+  {
+   "id": "galilee",
+   "kind": "region",
+   "label": "Galilee",
+   "names": [
+    "Galilee"
+   ],
+   "refs": [
+    "Isa.9.1",
+    "Matt.4.23",
+    "Luke.4.14"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 33,
+    "lon": 35.3
+   },
+   "coordinateSource": {
+    "wikidata": "Q83241",
+    "label": "Galilee",
+    "url": "https://www.wikidata.org/wiki/Q83241",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15",
+    "via": "people-places/places-additions.json"
+   },
+   "note": "",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.3,
+      "lat": 33,
+      "pct": [
+       47.81,
+       50.0
+      ],
+      "how": "point"
+     },
+     "tier": 3,
+     "minZoom": 2
+    },
+    "holy": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.3,
+      "lat": 33,
+      "pct": [
+       56.52,
+       22.22
+      ],
+      "how": "point"
+     },
+     "tier": 1,
+     "minZoom": 0
+    }
+   }
+  },
+  {
+   "id": "samaria-region",
+   "kind": "region",
+   "label": "Samaria",
+   "names": [
+    "Samaria"
+   ],
+   "refs": [
+    "John.4.4",
+    "Acts.1.8",
+    "Acts.8.1"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 32.275,
+    "lon": 35.19
+   },
+   "coordinateSource": {
+    "wikidata": "Q1294629",
+    "label": "Samaria",
+    "url": "https://www.wikidata.org/wiki/Q1294629",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "The region, not the city.",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.19,
+      "lat": 32.275,
+      "pct": [
+       47.47,
+       54.03
+      ],
+      "how": "point"
+     },
+     "tier": 3,
+     "minZoom": 2
+    },
+    "holy": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.19,
+      "lat": 32.275,
+      "pct": [
+       51.74,
+       49.07
+      ],
+      "how": "point"
+     },
+     "tier": 1,
+     "minZoom": 0
+    }
+   }
+  },
+  {
+   "id": "judea",
+   "kind": "region",
+   "label": "Judea",
+   "names": [
+    "Judaea",
+    "Judea"
+   ],
+   "refs": [
+    "Matt.2.1",
+    "Acts.1.8"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 31.6989,
+    "lon": 35.3064
+   },
+   "coordinateSource": {
+    "wikidata": "Q104028",
+    "label": "Judea",
+    "url": "https://www.wikidata.org/wiki/Q104028",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15",
+    "via": "people-places/places-additions.json"
+   },
+   "note": "",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.3064,
+      "lat": 31.6989,
+      "pct": [
+       47.83,
+       57.23
+      ],
+      "how": "point"
+     },
+     "tier": 3,
+     "minZoom": 2
+    },
+    "holy": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.3064,
+      "lat": 31.6989,
+      "pct": [
+       56.8,
+       70.41
+      ],
+      "how": "point"
+     },
+     "tier": 1,
+     "minZoom": 0
+    }
+   }
+  },
+  {
+   "id": "negev",
+   "kind": "region",
+   "label": "Negev (the South)",
+   "names": [
+    "Negev"
+   ],
+   "refs": [
+    "Gen.12.9",
+    "Gen.13.1",
+    "Num.13.17"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 30.5,
+    "lon": 34.9167
+   },
+   "coordinateSource": {
+    "wikidata": "Q162843",
+    "label": "Negev",
+    "url": "https://www.wikidata.org/wiki/Q162843",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15",
+    "via": "people-places/places-additions.json"
+   },
+   "note": "The KJV says \"the south\"; the BSB names the Negev.",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 34.9167,
+      "lat": 30.5,
+      "pct": [
+       46.61,
+       63.89
+      ],
+      "how": "point"
+     },
+     "tier": 3,
+     "minZoom": 2
+    },
+    "holy": {
+     "pointOnMap": false,
+     "offMap": true,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null
+    }
+   }
+  },
+  {
+   "id": "phoenicia",
+   "kind": "region",
+   "label": "Phoenicia",
+   "names": [
+    "Phenice",
+    "Phoenicia",
+    "Phenicia"
+   ],
+   "refs": [
+    "Acts.11.19",
+    "Acts.15.3",
+    "Acts.21.2"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 34.1167,
+    "lon": 35.65
+   },
+   "coordinateSource": {
+    "wikidata": "Q41642",
+    "label": "Phoenicia",
+    "url": "https://www.wikidata.org/wiki/Q41642",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.65,
+      "lat": 34.1167,
+      "pct": [
+       48.91,
+       43.8
+      ],
+      "how": "point"
+     },
+     "tier": 3,
+     "minZoom": 2
+    },
+    "holy": {
+     "pointOnMap": false,
+     "offMap": true,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null
+    }
+   }
+  },
+  {
+   "id": "decapolis",
+   "kind": "region",
+   "label": "Decapolis",
+   "names": [
+    "Decapolis"
+   ],
+   "refs": [
+    "Matt.4.25",
+    "Mark.5.20",
+    "Mark.7.31"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 32.7167,
+    "lon": 35.8
+   },
+   "coordinateSource": {
+    "wikidata": "Q823244",
+    "label": "Decapolis",
+    "url": "https://www.wikidata.org/wiki/Q823244",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15",
+    "via": "people-places/places-additions.json"
+   },
+   "note": "",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.8,
+      "lat": 32.7167,
+      "pct": [
+       49.37,
+       51.57
+      ],
+      "how": "point"
+     },
+     "tier": 3,
+     "minZoom": 2
+    },
+    "holy": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.8,
+      "lat": 32.7167,
+      "pct": [
+       78.26,
+       32.71
+      ],
+      "how": "point"
+     },
+     "tier": 2,
+     "minZoom": 1
+    }
+   }
+  },
+  {
+   "id": "goshen",
+   "kind": "region",
+   "label": "Goshen",
+   "names": [
+    "Goshen"
+   ],
+   "refs": [
+    "Gen.45.10",
+    "Gen.47.27",
+    "Exod.8.22"
+   ],
+   "identification": "probable",
+   "disputed": false,
+   "coordinates": {
+    "lat": 30.8722,
+    "lon": 31.4775
+   },
+   "coordinateSource": {
+    "wikidata": "Q1261081",
+    "label": "Land of Goshen",
+    "url": "https://www.wikidata.org/wiki/Q1261081",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "The eastern Nile Delta; exact limits are not known.",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 31.4775,
+      "lat": 30.8722,
+      "pct": [
+       35.87,
+       61.82
+      ],
+      "how": "point"
+     },
+     "tier": 3,
+     "minZoom": 2
+    },
+    "holy": {
+     "pointOnMap": false,
+     "offMap": true,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null
+    }
+   }
+  },
+  {
+   "id": "sharon",
+   "kind": "region",
+   "label": "Sharon",
+   "names": [
+    "Sharon",
+    "Saron"
+   ],
+   "refs": [
+    "1Chr.27.29",
+    "Isa.35.2",
+    "Acts.9.35"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 32.2833,
+    "lon": 34.9167
+   },
+   "coordinateSource": {
+    "wikidata": "Q218907",
+    "label": "Sharon Plain",
+    "url": "https://www.wikidata.org/wiki/Q218907",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "The coastal plain.",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 34.9167,
+      "lat": 32.2833,
+      "pct": [
+       46.61,
+       53.98
+      ],
+      "how": "point"
+     },
+     "tier": 4,
+     "minZoom": 3
+    },
+    "holy": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 34.9167,
+      "lat": 32.2833,
+      "pct": [
+       39.86,
+       48.77
+      ],
+      "how": "point"
+     },
+     "tier": 3,
+     "minZoom": 2
+    }
+   }
+  },
+  {
+   "id": "valley-of-jezreel",
+   "kind": "valley",
+   "label": "Valley of Jezreel",
+   "names": [
+    "valley of Jezreel",
+    "Valley of Jezreel"
+   ],
+   "refs": [
+    "Josh.17.16",
+    "Judg.6.33",
+    "Hos.1.5"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 32.5964,
+    "lon": 35.2419
+   },
+   "coordinateSource": {
+    "wikidata": "Q763829",
+    "label": "Jezreel Valley",
+    "url": "https://www.wikidata.org/wiki/Q763829",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.2419,
+      "lat": 32.5964,
+      "pct": [
+       47.63,
+       52.24
+      ],
+      "how": "point"
+     },
+     "tier": 4,
+     "minZoom": 3
+    },
+    "holy": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.2419,
+      "lat": 32.5964,
+      "pct": [
+       54.0,
+       37.17
+      ],
+      "how": "point"
+     },
+     "tier": 3,
+     "minZoom": 2
+    }
+   },
+   "riverArt": null
+  },
+  {
+   "id": "cyprus",
+   "kind": "island",
+   "label": "Cyprus",
+   "names": [
+    "Cyprus"
+   ],
+   "refs": [
+    "Acts.4.36",
+    "Acts.13.4",
+    "Acts.27.4"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 35,
+    "lon": 33
+   },
+   "coordinateSource": {
+    "wikidata": "Q229",
+    "label": "Cyprus",
+    "url": "https://www.wikidata.org/wiki/Q229",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15",
+    "via": "people-places/places-additions.json"
+   },
+   "note": "",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 33,
+      "lat": 35,
+      "pct": [
+       40.62,
+       38.89
+      ],
+      "how": "point"
+     },
+     "tier": 2,
+     "minZoom": 1
+    },
+    "holy": {
+     "pointOnMap": false,
+     "offMap": true,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null
+    }
+   }
+  },
+  {
+   "id": "crete",
+   "kind": "island",
+   "label": "Crete",
+   "names": [
+    "Crete"
+   ],
+   "refs": [
+    "Acts.27.7",
+    "Acts.27.12",
+    "Titus.1.5"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 35.3097,
+    "lon": 24.8933
+   },
+   "coordinateSource": {
+    "wikidata": "Q34374",
+    "label": "Crete",
+    "url": "https://www.wikidata.org/wiki/Q34374",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15",
+    "via": "people-places/places-additions.json"
+   },
+   "note": "",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 24.8933,
+      "lat": 35.3097,
+      "pct": [
+       15.29,
+       37.17
+      ],
+      "how": "point"
+     },
+     "tier": 2,
+     "minZoom": 1
+    },
+    "holy": {
+     "pointOnMap": false,
+     "offMap": true,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null
+    }
+   }
+  },
+  {
+   "id": "asia",
+   "kind": "region",
+   "label": "Asia",
+   "names": [
+    "Asia"
+   ],
+   "refs": [
+    "Acts.16.6",
+    "Acts.19.10",
+    "Rev.1.4"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 38.4,
+    "lon": 28.3
+   },
+   "coordinateSource": {
+    "wikidata": "Q210718",
+    "label": "Asia",
+    "url": "https://www.wikidata.org/wiki/Q210718",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15",
+    "via": "people-places/places-additions.json"
+   },
+   "note": "The Roman province of Asia, not the continent.",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 28.3,
+      "lat": 38.4,
+      "pct": [
+       25.94,
+       20.0
+      ],
+      "how": "point"
+     },
+     "tier": 2,
+     "minZoom": 1
+    },
+    "holy": {
+     "pointOnMap": false,
+     "offMap": true,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null
+    }
+   }
+  },
+  {
+   "id": "galatia",
+   "kind": "region",
+   "label": "Galatia",
+   "names": [
+    "Galatia"
+   ],
+   "refs": [
+    "Acts.16.6",
+    "1Cor.16.1",
+    "Gal.1.2"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 39.2667,
+    "lon": 32.9833
+   },
+   "coordinateSource": {
+    "wikidata": "Q26847",
+    "label": "Galatia",
+    "url": "https://www.wikidata.org/wiki/Q26847",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15",
+    "via": "people-places/places-additions.json"
+   },
+   "note": "",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 32.9833,
+      "lat": 39.2667,
+      "pct": [
+       40.57,
+       15.18
+      ],
+      "how": "point"
+     },
+     "tier": 2,
+     "minZoom": 1
+    },
+    "holy": {
+     "pointOnMap": false,
+     "offMap": true,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null
+    }
+   }
+  },
+  {
+   "id": "phrygia",
+   "kind": "region",
+   "label": "Phrygia",
+   "names": [
+    "Phrygia"
+   ],
+   "refs": [
+    "Acts.2.10",
+    "Acts.16.6",
+    "Acts.18.23"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 39,
+    "lon": 31
+   },
+   "coordinateSource": {
+    "wikidata": "Q32579",
+    "label": "Phrygia",
+    "url": "https://www.wikidata.org/wiki/Q32579",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15",
+    "via": "people-places/places-additions.json"
+   },
+   "note": "",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 31,
+      "lat": 39,
+      "pct": [
+       34.38,
+       16.67
+      ],
+      "how": "point"
+     },
+     "tier": 3,
+     "minZoom": 2
+    },
+    "holy": {
+     "pointOnMap": false,
+     "offMap": true,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null
+    }
+   }
+  },
+  {
+   "id": "pamphylia",
+   "kind": "region",
+   "label": "Pamphylia",
+   "names": [
+    "Pamphylia"
+   ],
+   "refs": [
+    "Acts.13.13",
+    "Acts.14.24",
+    "Acts.27.5"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 37,
+    "lon": 31
+   },
+   "coordinateSource": {
+    "wikidata": "Q585250",
+    "label": "Pamphylia",
+    "url": "https://www.wikidata.org/wiki/Q585250",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15",
+    "via": "people-places/places-additions.json"
+   },
+   "note": "",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 31,
+      "lat": 37,
+      "pct": [
+       34.38,
+       27.78
+      ],
+      "how": "point"
+     },
+     "tier": 3,
+     "minZoom": 2
+    },
+    "holy": {
+     "pointOnMap": false,
+     "offMap": true,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null
+    }
+   }
+  },
+  {
+   "id": "pisidia",
+   "kind": "region",
+   "label": "Pisidia",
+   "names": [
+    "Pisidia"
+   ],
+   "refs": [
+    "Acts.13.14",
+    "Acts.14.24"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 38.3,
+    "lon": 31.0167
+   },
+   "coordinateSource": {
+    "wikidata": "Q621805",
+    "label": "Pisidia",
+    "url": "https://www.wikidata.org/wiki/Q621805",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15",
+    "via": "people-places/places-additions.json"
+   },
+   "note": "",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 31.0167,
+      "lat": 38.3,
+      "pct": [
+       34.43,
+       20.56
+      ],
+      "how": "point"
+     },
+     "tier": 3,
+     "minZoom": 2
+    },
+    "holy": {
+     "pointOnMap": false,
+     "offMap": true,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null
+    }
+   }
+  },
+  {
+   "id": "lycaonia",
+   "kind": "region",
+   "label": "Lycaonia",
+   "names": [
+    "Lycaonia"
+   ],
+   "refs": [
+    "Acts.14.6",
+    "Acts.14.11"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 38,
+    "lon": 33
+   },
+   "coordinateSource": {
+    "wikidata": "Q622598",
+    "label": "Lycaonia",
+    "url": "https://www.wikidata.org/wiki/Q622598",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15",
+    "via": "people-places/places-additions.json"
+   },
+   "note": "",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 33,
+      "lat": 38,
+      "pct": [
+       40.62,
+       22.22
+      ],
+      "how": "point"
+     },
+     "tier": 3,
+     "minZoom": 2
+    },
+    "holy": {
+     "pointOnMap": false,
+     "offMap": true,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null
+    }
+   }
+  },
+  {
+   "id": "cilicia",
+   "kind": "region",
+   "label": "Cilicia",
+   "names": [
+    "Cilicia"
+   ],
+   "refs": [
+    "Acts.15.41",
+    "Acts.21.39",
+    "Acts.27.5"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 36.985,
+    "lon": 35.12
+   },
+   "coordinateSource": {
+    "wikidata": "Q620864",
+    "label": "Cilicia",
+    "url": "https://www.wikidata.org/wiki/Q620864",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15",
+    "via": "people-places/places-additions.json"
+   },
+   "note": "",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 35.12,
+      "lat": 36.985,
+      "pct": [
+       47.25,
+       27.86
+      ],
+      "how": "point"
+     },
+     "tier": 3,
+     "minZoom": 2
+    },
+    "holy": {
+     "pointOnMap": false,
+     "offMap": true,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null
+    }
+   }
+  },
+  {
+   "id": "lycia",
+   "kind": "region",
+   "label": "Lycia",
+   "names": [
+    "Lycia"
+   ],
+   "refs": [
+    "Acts.27.5"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 36.7333,
+    "lon": 29.9
+   },
+   "coordinateSource": {
+    "wikidata": "Q18927",
+    "label": "Lycia",
+    "url": "https://www.wikidata.org/wiki/Q18927",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 29.9,
+      "lat": 36.7333,
+      "pct": [
+       30.94,
+       29.26
+      ],
+      "how": "point"
+     },
+     "tier": 3,
+     "minZoom": 2
+    },
+    "holy": {
+     "pointOnMap": false,
+     "offMap": true,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null
+    }
+   }
+  },
+  {
+   "id": "mysia",
+   "kind": "region",
+   "label": "Mysia",
+   "names": [
+    "Mysia"
+   ],
+   "refs": [
+    "Acts.16.7",
+    "Acts.16.8"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 40,
+    "lon": 28.5
+   },
+   "coordinateSource": {
+    "wikidata": "Q622319",
+    "label": "Mysia",
+    "url": "https://www.wikidata.org/wiki/Q622319",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15",
+    "via": "people-places/places-additions.json"
+   },
+   "note": "",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 28.5,
+      "lat": 40,
+      "pct": [
+       26.56,
+       11.11
+      ],
+      "how": "point"
+     },
+     "tier": 3,
+     "minZoom": 2
+    },
+    "holy": {
+     "pointOnMap": false,
+     "offMap": true,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null
+    }
+   }
+  },
+  {
+   "id": "bithynia",
+   "kind": "region",
+   "label": "Bithynia",
+   "names": [
+    "Bithynia"
+   ],
+   "refs": [
+    "Acts.16.7",
+    "1Pet.1.1"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 40.5,
+    "lon": 31
+   },
+   "coordinateSource": {
+    "wikidata": "Q373189",
+    "label": "Bithynia",
+    "url": "https://www.wikidata.org/wiki/Q373189",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15",
+    "via": "people-places/places-additions.json"
+   },
+   "note": "",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 31,
+      "lat": 40.5,
+      "pct": [
+       34.38,
+       8.33
+      ],
+      "how": "point"
+     },
+     "tier": 3,
+     "minZoom": 2
+    },
+    "holy": {
+     "pointOnMap": false,
+     "offMap": true,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null
+    }
+   }
+  },
+  {
+   "id": "pontus",
+   "kind": "region",
+   "label": "Pontus",
+   "names": [
+    "Pontus"
+   ],
+   "refs": [
+    "Acts.2.9",
+    "1Pet.1.1"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 40.68,
+    "lon": 37.83
+   },
+   "coordinateSource": {
+    "wikidata": "Q621672",
+    "label": "Pontus",
+    "url": "https://www.wikidata.org/wiki/Q621672",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15",
+    "via": "people-places/places-additions.json"
+   },
+   "note": "",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 37.83,
+      "lat": 40.68,
+      "pct": [
+       55.72,
+       7.33
+      ],
+      "how": "point"
+     },
+     "tier": 3,
+     "minZoom": 2
+    },
+    "holy": {
+     "pointOnMap": false,
+     "offMap": true,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null
+    }
+   }
+  },
+  {
+   "id": "cappadocia",
+   "kind": "region",
+   "label": "Cappadocia",
+   "names": [
+    "Cappadocia"
+   ],
+   "refs": [
+    "Acts.2.9",
+    "1Pet.1.1"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 38.6706,
+    "lon": 34.8392
+   },
+   "coordinateSource": {
+    "wikidata": "Q217265",
+    "label": "Cappadocia",
+    "url": "https://www.wikidata.org/wiki/Q217265",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15",
+    "via": "people-places/places-additions.json"
+   },
+   "note": "",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 34.8392,
+      "lat": 38.6706,
+      "pct": [
+       46.37,
+       18.5
+      ],
+      "how": "point"
+     },
+     "tier": 3,
+     "minZoom": 2
+    },
+    "holy": {
+     "pointOnMap": false,
+     "offMap": true,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null
+    }
+   }
+  },
+  {
+   "id": "achaia",
+   "kind": "region",
+   "label": "Achaia",
+   "names": [
+    "Achaia"
+   ],
+   "refs": [
+    "Acts.18.12",
+    "Rom.15.26",
+    "2Cor.1.1"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 37.89,
+    "lon": 22.45
+   },
+   "coordinateSource": {
+    "wikidata": "Q204772",
+    "label": "Achaea",
+    "url": "https://www.wikidata.org/wiki/Q204772",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "The Roman province of southern Greece.",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 22.45,
+      "lat": 37.89,
+      "pct": [
+       7.66,
+       22.83
+      ],
+      "how": "point"
+     },
+     "tier": 2,
+     "minZoom": 1
+    },
+    "holy": {
+     "pointOnMap": false,
+     "offMap": true,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null
+    }
+   }
+  },
+  {
+   "id": "illyricum",
+   "kind": "region",
+   "label": "Illyricum",
+   "names": [
+    "Illyricum"
+   ],
+   "refs": [
+    "Rom.15.19"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 43.8044,
+    "lon": 17.3294
+   },
+   "coordinateSource": {
+    "wikidata": "Q753824",
+    "label": "Illyricum",
+    "url": "https://www.wikidata.org/wiki/Q753824",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15",
+    "via": "people-places/places-additions.json"
+   },
+   "note": "",
+   "maps": {
+    "ane": {
+     "pointOnMap": false,
+     "offMap": true,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null
+    },
+    "holy": {
+     "pointOnMap": false,
+     "offMap": true,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null
+    }
+   }
+  },
+  {
+   "id": "italy",
+   "kind": "region",
+   "label": "Italy",
+   "names": [
+    "Italy"
+   ],
+   "refs": [
+    "Acts.18.2",
+    "Acts.27.1",
+    "Heb.13.24"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 42.5,
+    "lon": 12.5
+   },
+   "coordinateSource": {
+    "wikidata": "Q38",
+    "label": "Italy",
+    "url": "https://www.wikidata.org/wiki/Q38",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15",
+    "via": "people-places/places-additions.json"
+   },
+   "note": "",
+   "maps": {
+    "ane": {
+     "pointOnMap": false,
+     "offMap": true,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null
+    },
+    "holy": {
+     "pointOnMap": false,
+     "offMap": true,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null
+    }
+   }
+  },
+  {
+   "id": "libya",
+   "kind": "region",
+   "label": "Libya (Cyrenaica)",
+   "names": [
+    "Libya"
+   ],
+   "refs": [
+    "Acts.2.10"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 32.2833,
+    "lon": 21.6333
+   },
+   "coordinateSource": {
+    "wikidata": "Q165198",
+    "label": "Cyrenaica",
+    "url": "https://www.wikidata.org/wiki/Q165198",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "Acts 2:10 means the parts of Libya around Cyrene.",
+   "maps": {
+    "ane": {
+     "pointOnMap": true,
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 21.6333,
+      "lat": 32.2833,
+      "pct": [
+       5.1,
+       53.98
+      ],
+      "how": "point"
+     },
+     "tier": 2,
+     "minZoom": 1
+    },
+    "holy": {
+     "pointOnMap": false,
+     "offMap": true,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null
+    }
+   }
+  },
+  {
+   "id": "cush",
+   "kind": "region",
+   "label": "Ethiopia (Cush)",
+   "names": [
+    "Ethiopia",
+    "Cush"
+   ],
+   "refs": [
+    "Esth.1.1",
+    "Acts.8.27"
+   ],
+   "identification": "certain",
+   "disputed": false,
+   "coordinates": {
+    "lat": 17.18,
+    "lon": 33.83
+   },
+   "coordinateSource": {
+    "wikidata": "Q241790",
+    "label": "Kingdom of Kush",
+    "url": "https://www.wikidata.org/wiki/Q241790",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "note": "The Nile kingdom south of Egypt (Nubia), not modern Ethiopia.",
+   "maps": {
+    "ane": {
+     "pointOnMap": false,
+     "offMap": true,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null
+    },
+    "holy": {
+     "pointOnMap": false,
+     "offMap": true,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null
+    }
+   }
+  },
+  {
+   "id": "red-sea-crossing",
+   "kind": "site",
+   "label": "Red Sea crossing",
+   "names": [
+    "Red sea",
+    "Red Sea"
+   ],
+   "refs": [
+    "Exod.13.18",
+    "Exod.15.4"
+   ],
+   "identification": "unknown",
+   "disputed": true,
+   "coordinates": null,
+   "coordinateSource": null,
+   "note": "Where Israel crossed is not known. Proposals include the Gulf of Suez, the Bitter Lakes, Lake Timsah and the Gulf of Aqaba. No point is given.",
+   "maps": {
+    "ane": {
+     "pointOnMap": false,
+     "offMap": null,
+     "noPoint": true,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null
+    },
+    "holy": {
+     "pointOnMap": false,
+     "offMap": null,
+     "noPoint": true,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null
+    }
+   }
+  },
+  {
+   "id": "sodom-gomorrah",
+   "kind": "site",
+   "label": "Sodom and Gomorrah",
+   "names": [
+    "Sodom",
+    "Gomorrah",
+    "Gomorrha"
+   ],
+   "refs": [
+    "Gen.13.10",
+    "Gen.19.24"
+   ],
+   "identification": "unknown",
+   "disputed": true,
+   "coordinates": null,
+   "coordinateSource": null,
+   "note": "Location disputed: south of the Dead Sea or north-east of it (Tall el-Hammam has been proposed). No point is given.",
+   "maps": {
+    "ane": {
+     "pointOnMap": false,
+     "offMap": null,
+     "noPoint": true,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null
+    },
+    "holy": {
+     "pointOnMap": false,
+     "offMap": null,
+     "noPoint": true,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null
+    }
+   }
+  }
+ ],
+ "orientationLabels": [
+  {
+   "id": "persian-gulf",
+   "label": "Persian Gulf",
+   "biblical": false,
+   "coordinates": {
+    "lat": 26,
+    "lon": 52
+   },
+   "coordinateSource": {
+    "wikidata": "Q34675",
+    "url": "https://www.wikidata.org/wiki/Q34675",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "maps": {
+    "ane": {
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 50.5,
+      "lat": 28.3,
+      "pct": [
+       95.31,
+       76.11
+      ]
+     },
+     "tier": 2,
+     "minZoom": 1
+    },
+    "holy": {
+     "offMap": true,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null
+    }
+   }
+  },
+  {
+   "id": "black-sea",
+   "label": "Black Sea",
+   "biblical": false,
+   "coordinates": {
+    "lat": 43.41,
+    "lon": 34.26
+   },
+   "coordinateSource": {
+    "wikidata": "Q166",
+    "url": "https://www.wikidata.org/wiki/Q166",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "maps": {
+    "ane": {
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 34.0,
+      "lat": 41.6,
+      "pct": [
+       43.75,
+       2.22
+      ]
+     },
+     "tier": 2,
+     "minZoom": 1
+    },
+    "holy": {
+     "offMap": true,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null
+    }
+   }
+  },
+  {
+   "id": "caspian-sea",
+   "label": "Caspian Sea",
+   "biblical": false,
+   "coordinates": {
+    "lat": 42,
+    "lon": 50.5
+   },
+   "coordinateSource": {
+    "wikidata": "Q5484",
+    "url": "https://www.wikidata.org/wiki/Q5484",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "maps": {
+    "ane": {
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 51.2,
+      "lat": 40.3,
+      "pct": [
+       97.5,
+       9.44
+      ]
+     },
+     "tier": 2,
+     "minZoom": 1
+    },
+    "holy": {
+     "offMap": true,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null
+    }
+   }
+  },
+  {
+   "id": "aegean-sea",
+   "label": "Aegean Sea",
+   "biblical": false,
+   "coordinates": {
+    "lat": 38.5,
+    "lon": 25.3
+   },
+   "coordinateSource": {
+    "wikidata": "Q34575",
+    "url": "https://www.wikidata.org/wiki/Q34575",
+    "license": "CC0 1.0",
+    "retrieved": "2026-12-15"
+   },
+   "maps": {
+    "ane": {
+     "offMap": false,
+     "labelAnchor": {
+      "lon": 25.3,
+      "lat": 38.5,
+      "pct": [
+       16.56,
+       19.44
+      ]
+     },
+     "tier": 2,
+     "minZoom": 1
+    },
+    "holy": {
+     "offMap": true,
+     "labelAnchor": null,
+     "tier": null,
+     "minZoom": null
+    }
+   }
+  }
+ ],
+ "counts": {
+  "features": 76,
+  "byKind": {
+   "island": 2,
+   "mountain": 17,
+   "region": 38,
+   "river": 11,
+   "sea": 4,
+   "site": 2,
+   "valley": 2
+  },
+  "disputed": 7,
+  "notCertain": 16,
+  "noPoint": 2,
+  "offMap": {
+   "ane": 3,
+   "holy": 42
+  },
+  "labelled": {
+   "ane": 67,
+   "holy": 32
+  },
+  "byTier": {
+   "ane": {
+    "1": 11,
+    "2": 14,
+    "3": 31,
+    "4": 11
+   },
+   "holy": {
+    "1": 9,
+    "2": 10,
+    "3": 9,
+    "4": 4
+   }
+  },
+  "orientationLabels": 4,
+  "review": 17
+ }
+}
