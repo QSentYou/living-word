@@ -9,5 +9,5 @@
     s.appendChild(h);s.appendChild(p);s.appendChild(b);v.appendChild(s)}
   window.LW_FAIL=fail;
   setTimeout(function(){var v=document.getElementById('view');if(v&&!v.children.length)fail()},12000);
-  document.addEventListener('DOMContentLoaded',function(){var f=document.querySelector('.footc');if(!f)return;f.addEventListener('click',function(){var t=document.querySelector('.foott'),o=t.hidden;t.hidden=false;requestAnimationFrame(function(){t.classList.toggle('on',o)});f.setAttribute('aria-expanded',o);if(!o)setTimeout(function(){if(!t.classList.contains('on'))t.hidden=true},450)})});
+  document.addEventListener('DOMContentLoaded',function(){var f=document.querySelector('.footc');if(!f)return;f.addEventListener('click',function(){var t=document.querySelector('.foott'),o=t.hidden;t.hidden=false;requestAnimationFrame(function(){t.classList.toggle('on',o)});f.setAttribute('aria-expanded',o);if(o){try{history.pushState(Object.assign({},history.state||{},{lw:'app',panel:1,foot:1}),'')}catch(z){}}else if(history.state&&history.state.foot){history.back()}/* 0.1.59: Back closes the footer reveal */if(!o)setTimeout(function(){if(!t.classList.contains('on'))t.hidden=true},450)})});
 })();

@@ -141,7 +141,8 @@
   {
    "label": "The crucifixion",
    "ref": "John.19.18",
-   "stage": "ministry"
+   "stage": "ministry",
+   "scene": "matt-26-27-crucifixion"
   },
   {
    "label": "The resurrection",
@@ -2055,5 +2056,8 @@
   "Rev.22.16",
   "Rev.22.20",
   "Rev.22.21"
+ ],
+ "scenes": [
+  "matt-26-27-crucifixion"
  ]
 }
