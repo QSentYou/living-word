@@ -50,6 +50,25 @@
           "kit": "dust",
           "count": 2,
           "color": "#f0e0c0"
+        },
+        {
+          "kit": "rays",
+          "x": 0.15,
+          "y": 0.0,
+          "color": "#fff0c8",
+          "intensity": 0.11,
+          "count": 12,
+          "grow": 4
+        },
+        {
+          "kit": "bloom",
+          "x": 0.12,
+          "y": 0.1,
+          "r": 0.16,
+          "color": "#fff0c8",
+          "intensity": 0.28,
+          "pulse": 0.06,
+          "grow": 3
         }
       ],
       "subject": [
@@ -91,6 +110,35 @@
       "layers": [
         {
           "kit": "image"
+        },
+        {
+          "kit": "bloom",
+          "x": 0.92,
+          "y": 0.9,
+          "r": 0.16,
+          "color": "#ffb060",
+          "intensity": 0.32,
+          "pulse": 0.06,
+          "grow": 3
+        },
+        {
+          "kit": "mist",
+          "count": 8,
+          "color": "#e8c8a0",
+          "alpha": 0.06
+        },
+        {
+          "kit": "dust",
+          "count": 50,
+          "color": "#ffe2a0"
+        },
+        {
+          "kit": "stars",
+          "count": 140,
+          "u0": 0,
+          "u1": 1,
+          "v0": 0,
+          "v1": 0.43
         }
       ],
       "subject": [
@@ -141,6 +189,32 @@
           "color": "#ffe0a0",
           "intensity": 0.3,
           "pulse": 0.08
+        },
+        {
+          "kit": "rays",
+          "x": 0.15,
+          "y": 0.0,
+          "color": "#fff4dc",
+          "intensity": 0.18,
+          "count": 12,
+          "grow": 4
+        },
+        {
+          "kit": "spirit",
+          "count": 90,
+          "color": "#fff2dc",
+          "y": 0.9
+        },
+        {
+          "kit": "dust",
+          "count": 80,
+          "color": "#ffe2a0"
+        },
+        {
+          "kit": "mist",
+          "count": 8,
+          "color": "#8fa6d8",
+          "alpha": 0.07
         }
       ],
       "subject": [
@@ -193,6 +267,26 @@
           "color": "#ffe8b0",
           "intensity": 0.35,
           "pulse": 0.08
+        },
+        {
+          "kit": "rays",
+          "x": 0.85,
+          "y": 0.0,
+          "color": "#fff4dc",
+          "intensity": 0.18,
+          "count": 12,
+          "grow": 4
+        },
+        {
+          "kit": "spirit",
+          "count": 90,
+          "color": "#fff2dc",
+          "y": 0.9
+        },
+        {
+          "kit": "dust",
+          "count": 80,
+          "color": "#ffe2a0"
         }
       ],
       "subject": [
@@ -235,6 +329,31 @@
       "layers": [
         {
           "kit": "image"
+        },
+        {
+          "kit": "mist",
+          "count": 8,
+          "color": "#8fa6d8",
+          "alpha": 0.07
+        },
+        {
+          "kit": "stars",
+          "count": 140,
+          "u0": 0,
+          "u1": 1,
+          "v0": 0,
+          "v1": 0.146
+        },
+        {
+          "kit": "dust",
+          "count": 40,
+          "color": "#c8d4f0"
+        },
+        {
+          "kit": "spirit",
+          "count": 90,
+          "color": "#fff2dc",
+          "y": 0.08
         }
       ],
       "subject": [
@@ -277,6 +396,36 @@
       "layers": [
         {
           "kit": "image"
+        },
+        {
+          "kit": "rays",
+          "x": 0.85,
+          "y": 0.0,
+          "color": "#ffe6b0",
+          "intensity": 0.13,
+          "count": 12,
+          "grow": 4
+        },
+        {
+          "kit": "bloom",
+          "x": 0.12,
+          "y": 0.1,
+          "r": 0.16,
+          "color": "#ffd890",
+          "intensity": 0.35,
+          "pulse": 0.06,
+          "grow": 3
+        },
+        {
+          "kit": "mist",
+          "count": 8,
+          "color": "#f5d9a0",
+          "alpha": 0.06
+        },
+        {
+          "kit": "dust",
+          "count": 60,
+          "color": "#ffe2a0"
         }
       ],
       "subject": [
@@ -320,6 +469,30 @@
       "layers": [
         {
           "kit": "image"
+        },
+        {
+          "kit": "rays",
+          "x": 0.85,
+          "y": 0.0,
+          "color": "#fff0c8",
+          "intensity": 0.11,
+          "count": 12,
+          "grow": 4
+        },
+        {
+          "kit": "bloom",
+          "x": 0.88,
+          "y": 0.1,
+          "r": 0.16,
+          "color": "#fff0c8",
+          "intensity": 0.28,
+          "pulse": 0.06,
+          "grow": 3
+        },
+        {
+          "kit": "dust",
+          "count": 70,
+          "color": "#f0d8b0"
         }
       ],
       "subject": [

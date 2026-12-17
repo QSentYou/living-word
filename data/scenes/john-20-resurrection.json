@@ -1,374 +1,511 @@
 {
- "id": "john-20-resurrection",
- "version": 1,
- "title": "The Resurrection",
- "ref": "Matthew 28 · Mark 16 · Luke 24 · John 20 · Acts 1",
- "deepLink": "#/scene/john-20-resurrection",
- "picker": "beats",
- "end": {
-  "eyebrow": "Matthew 28 · Mark 16 · Luke 24 · John 20 · Acts 1",
-  "title": "He is not here: for he is risen",
-  "read": "Read John 20"
- },
- "book": "John",
- "bookName": "John",
- "shots": [
-  {
-   "id": "b1",
-   "label": "Very Early in the Morning",
-   "sub": "Mark 16:1–4",
-   "art": "art/resurrection/rz1-dawn.jpg",
-   "camera": {
-    "from": {
-     "fx": 0.5,
-     "fy": 0.5,
-     "z": 1.04
-    },
-    "to": {
-     "fx": 0.5,
-     "fy": 0.55,
-     "z": 1.12
-    }
-   },
-   "captions": [
-    "Mark.16.1",
-    "Mark.16.2",
-    "Mark.16.3",
-    "Mark.16.4"
-   ],
-   "capStart": 5.5,
-   "audio": [
-    {
-     "at": 0,
-     "cue": "sfx",
-     "src": "audio/birds.mp3",
-     "vol": 0.36
-    }
-   ],
-   "layers": [
-    {
-     "kit": "image"
-    },
-    {
-     "kit": "bloom",
-     "x": 0.72,
-     "y": 0.3,
-     "r": 0.22,
-     "color": "#ffd890",
-     "intensity": 0.3,
-     "pulse": 0.2
-    }
-   ],
-   "subject": [
-    17.8,
-    19.8,
-    77.2,
-    63.2
-   ],
-   "fitWidth": true
+  "id": "john-20-resurrection",
+  "version": 1,
+  "title": "The Resurrection",
+  "ref": "Matthew 28 · Mark 16 · Luke 24 · John 20 · Acts 1",
+  "deepLink": "#/scene/john-20-resurrection",
+  "picker": "beats",
+  "end": {
+    "eyebrow": "Matthew 28 · Mark 16 · Luke 24 · John 20 · Acts 1",
+    "title": "He is not here: for he is risen",
+    "read": "Read John 20"
   },
-  {
-   "id": "b2",
-   "label": "His Countenance Was Like Lightning",
-   "sub": "Matthew 28:2–6",
-   "art": "art/resurrection/rz2-angel.jpg",
-   "camera": {
-    "from": {
-     "fx": 0.5,
-     "fy": 0.5,
-     "z": 1.04
-    },
-    "to": {
-     "fx": 0.5,
-     "fy": 0.55,
-     "z": 1.12
-    }
-   },
-   "captions": [
-    "Matt.28.2",
-    "Matt.28.3",
-    "Matt.28.4",
-    "Matt.28.5",
-    "Matt.28.6"
-   ],
-   "capStart": 5.5,
-   "audio": [
+  "book": "John",
+  "bookName": "John",
+  "shots": [
     {
-     "at": 0,
-     "cue": "sfx",
-     "src": "audio/birds.mp3",
-     "vol": 0.36
-    }
-   ],
-   "layers": [
-    {
-     "kit": "image"
-    },
-    {
-     "kit": "bloom",
-     "x": 0.42,
-     "y": 0.25,
-     "r": 0.2,
-     "color": "#fff4d8",
-     "intensity": 0.35,
-     "pulse": 0.3
-    }
-   ],
-   "subject": [
-    4.6,
-    15.8,
-    84.8,
-    58.6
-   ],
-   "fitWidth": true
-  },
-  {
-   "id": "b3",
-   "label": "The Linen Clothes Lie",
-   "sub": "John 20:3–8",
-   "art": "art/resurrection/rz3-linen.jpg",
-   "camera": {
-    "from": {
-     "fx": 0.5,
-     "fy": 0.5,
-     "z": 1.04
-    },
-    "to": {
-     "fx": 0.5,
-     "fy": 0.55,
-     "z": 1.12
-    }
-   },
-   "captions": [
-    "John.20.3",
-    "John.20.4",
-    "John.20.6",
-    "John.20.7",
-    "John.20.8"
-   ],
-   "capStart": 5.5,
-   "audio": [
-    {
-     "at": 0,
-     "cue": "sfx",
-     "src": "audio/birds.mp3",
-     "vol": 0.36
-    }
-   ],
-   "layers": [
-    {
-     "kit": "image"
+      "id": "b1",
+      "label": "Very Early in the Morning",
+      "sub": "Mark 16:1–4",
+      "art": "art/resurrection/rz1-dawn.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Mark.16.1",
+        "Mark.16.2",
+        "Mark.16.3",
+        "Mark.16.4"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/birds.mp3",
+          "vol": 0.36
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        },
+        {
+          "kit": "bloom",
+          "x": 0.72,
+          "y": 0.3,
+          "r": 0.22,
+          "color": "#ffd890",
+          "intensity": 0.3,
+          "pulse": 0.2
+        },
+        {
+          "kit": "rays",
+          "x": 0.15,
+          "y": 0.0,
+          "color": "#ffe6b0",
+          "intensity": 0.13,
+          "count": 12,
+          "grow": 4
+        },
+        {
+          "kit": "mist",
+          "count": 8,
+          "color": "#f5d9a0",
+          "alpha": 0.06
+        },
+        {
+          "kit": "dust",
+          "count": 60,
+          "color": "#ffe2a0"
+        }
+      ],
+      "subject": [
+        17.8,
+        19.8,
+        77.2,
+        63.2
+      ],
+      "fitWidth": true
     },
     {
-     "kit": "dust",
-     "count": 10,
-     "color": "#f0d8a0"
-    }
-   ],
-   "subject": [
-    16.2,
-    9.8,
-    63.8,
-    75.2
-   ],
-   "fitWidth": true
-  },
-  {
-   "id": "b4",
-   "label": "Rabboni",
-   "sub": "John 20:14–17",
-   "art": "art/resurrection/rz4-rabboni.jpg",
-   "camera": {
-    "from": {
-     "fx": 0.5,
-     "fy": 0.5,
-     "z": 1.04
-    },
-    "to": {
-     "fx": 0.5,
-     "fy": 0.55,
-     "z": 1.12
-    }
-   },
-   "captions": [
-    "John.20.14",
-    "John.20.15",
-    "John.20.16",
-    "John.20.17"
-   ],
-   "capStart": 5.5,
-   "audio": [
-    {
-     "at": 0,
-     "cue": "sfx",
-     "src": "audio/birds.mp3",
-     "vol": 0.36
-    }
-   ],
-   "layers": [
-    {
-     "kit": "image"
-    },
-    {
-     "kit": "bloom",
-     "x": 0.3,
-     "y": 0.15,
-     "r": 0.2,
-     "color": "#ffe2a8",
-     "intensity": 0.25,
-     "pulse": 0.2
-    }
-   ],
-   "subject": [
-    29.4,
-    7.6,
-    38.7,
-    42.2
-   ],
-   "fitWidth": true
-  },
-  {
-   "id": "b5",
-   "label": "Did Not Our Heart Burn Within Us",
-   "sub": "Luke 24:13–32",
-   "art": "art/resurrection/rz5-emmaus.jpg",
-   "camera": {
-    "from": {
-     "fx": 0.5,
-     "fy": 0.5,
-     "z": 1.04
-    },
-    "to": {
-     "fx": 0.5,
-     "fy": 0.55,
-     "z": 1.12
-    }
-   },
-   "captions": [
-    "Luke.24.13",
-    "Luke.24.15",
-    "Luke.24.16",
-    "Luke.24.27",
-    "Luke.24.32"
-   ],
-   "capStart": 5.5,
-   "audio": [
-    {
-     "at": 0,
-     "cue": "sfx",
-     "src": "audio/birds.mp3",
-     "vol": 0.36
-    }
-   ],
-   "layers": [
-    {
-     "kit": "image"
-    }
-   ],
-   "subject": [
-    22.2,
-    8.9,
-    54.0,
-    24.5
-   ],
-   "fitWidth": true
-  },
-  {
-   "id": "b6",
-   "label": "My Lord and My God",
-   "sub": "John 20:24–29",
-   "art": "art/resurrection/rz6-thomas.jpg",
-   "camera": {
-    "from": {
-     "fx": 0.5,
-     "fy": 0.5,
-     "z": 1.04
-    },
-    "to": {
-     "fx": 0.5,
-     "fy": 0.55,
-     "z": 1.12
-    }
-   },
-   "captions": [
-    "John.20.24",
-    "John.20.26",
-    "John.20.27",
-    "John.20.28",
-    "John.20.29"
-   ],
-   "capStart": 5.5,
-   "audio": [
-    {
-     "at": 0,
-     "cue": "sfx",
-     "src": "audio/birds.mp3",
-     "vol": 0.36
-    }
-   ],
-   "layers": [
-    {
-     "kit": "image"
-    }
-   ],
-   "subject": [
-    6.5,
-    9.7,
-    89.1,
-    65.8
-   ],
-   "fitWidth": true
-  },
-  {
-   "id": "b7",
-   "label": "A Cloud Received Him",
-   "sub": "Acts 1:9",
-   "art": "art/resurrection/rz7-ascension.jpg",
-   "camera": {
-    "from": {
-     "fx": 0.5,
-     "fy": 0.56,
-     "z": 1.12
-    },
-    "to": {
-     "fx": 0.5,
-     "fy": 0.44,
-     "z": 1.0
-    }
-   },
-   "captions": [
-    "Acts.1.9"
-   ],
-   "capStart": 5.5,
-   "audio": [
-    {
-     "at": 0,
-     "cue": "sfx",
-     "src": "audio/birds.mp3",
-     "vol": 0.36
-    }
-   ],
-   "layers": [
-    {
-     "kit": "image"
+      "id": "b2",
+      "label": "His Countenance Was Like Lightning",
+      "sub": "Matthew 28:2–6",
+      "art": "art/resurrection/rz2-angel.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Matt.28.2",
+        "Matt.28.3",
+        "Matt.28.4",
+        "Matt.28.5",
+        "Matt.28.6"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/birds.mp3",
+          "vol": 0.36
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        },
+        {
+          "kit": "bloom",
+          "x": 0.42,
+          "y": 0.25,
+          "r": 0.2,
+          "color": "#fff4d8",
+          "intensity": 0.35,
+          "pulse": 0.3
+        },
+        {
+          "kit": "rays",
+          "x": 0.85,
+          "y": 0.0,
+          "color": "#fff4dc",
+          "intensity": 0.18,
+          "count": 12,
+          "grow": 4
+        },
+        {
+          "kit": "spirit",
+          "count": 90,
+          "color": "#fff2dc",
+          "y": 0.08
+        },
+        {
+          "kit": "dust",
+          "count": 80,
+          "color": "#ffe2a0"
+        }
+      ],
+      "subject": [
+        4.6,
+        15.8,
+        84.8,
+        58.6
+      ],
+      "fitWidth": true
     },
     {
-     "kit": "bloom",
-     "x": 0.5,
-     "y": 0.1,
-     "r": 0.25,
-     "color": "#fff1cc",
-     "intensity": 0.35,
-     "pulse": 0.2
+      "id": "b3",
+      "label": "The Linen Clothes Lie",
+      "sub": "John 20:3–8",
+      "art": "art/resurrection/rz3-linen.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "John.20.3",
+        "John.20.4",
+        "John.20.6",
+        "John.20.7",
+        "John.20.8"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/birds.mp3",
+          "vol": 0.36
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        },
+        {
+          "kit": "dust",
+          "count": 10,
+          "color": "#f0d8a0"
+        },
+        {
+          "kit": "rays",
+          "x": 0.85,
+          "y": 0.0,
+          "color": "#ffe6b0",
+          "intensity": 0.13,
+          "count": 12,
+          "grow": 4
+        },
+        {
+          "kit": "bloom",
+          "x": 0.06,
+          "y": 0.5,
+          "r": 0.16,
+          "color": "#ffd890",
+          "intensity": 0.35,
+          "pulse": 0.06,
+          "grow": 3
+        },
+        {
+          "kit": "mist",
+          "count": 8,
+          "color": "#f5d9a0",
+          "alpha": 0.06
+        }
+      ],
+      "subject": [
+        16.2,
+        9.8,
+        63.8,
+        75.2
+      ],
+      "fitWidth": true
+    },
+    {
+      "id": "b4",
+      "label": "Rabboni",
+      "sub": "John 20:14–17",
+      "art": "art/resurrection/rz4-rabboni.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "John.20.14",
+        "John.20.15",
+        "John.20.16",
+        "John.20.17"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/birds.mp3",
+          "vol": 0.36
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        },
+        {
+          "kit": "bloom",
+          "x": 0.3,
+          "y": 0.15,
+          "r": 0.2,
+          "color": "#ffe2a8",
+          "intensity": 0.25,
+          "pulse": 0.2
+        },
+        {
+          "kit": "rays",
+          "x": 0.85,
+          "y": 0.0,
+          "color": "#ffe6b0",
+          "intensity": 0.13,
+          "count": 12,
+          "grow": 4
+        },
+        {
+          "kit": "mist",
+          "count": 8,
+          "color": "#f5d9a0",
+          "alpha": 0.06
+        },
+        {
+          "kit": "dust",
+          "count": 60,
+          "color": "#ffe2a0"
+        }
+      ],
+      "subject": [
+        29.4,
+        7.6,
+        38.7,
+        42.2
+      ],
+      "fitWidth": true
+    },
+    {
+      "id": "b5",
+      "label": "Did Not Our Heart Burn Within Us",
+      "sub": "Luke 24:13–32",
+      "art": "art/resurrection/rz5-emmaus.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Luke.24.13",
+        "Luke.24.15",
+        "Luke.24.16",
+        "Luke.24.27",
+        "Luke.24.32"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/birds.mp3",
+          "vol": 0.36
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        },
+        {
+          "kit": "bloom",
+          "x": 0.08,
+          "y": 0.9,
+          "r": 0.16,
+          "color": "#ffb060",
+          "intensity": 0.32,
+          "pulse": 0.06,
+          "grow": 3
+        },
+        {
+          "kit": "mist",
+          "count": 8,
+          "color": "#e8c8a0",
+          "alpha": 0.06
+        },
+        {
+          "kit": "dust",
+          "count": 50,
+          "color": "#ffe2a0"
+        }
+      ],
+      "subject": [
+        22.2,
+        8.9,
+        54.0,
+        24.5
+      ],
+      "fitWidth": true
+    },
+    {
+      "id": "b6",
+      "label": "My Lord and My God",
+      "sub": "John 20:24–29",
+      "art": "art/resurrection/rz6-thomas.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "John.20.24",
+        "John.20.26",
+        "John.20.27",
+        "John.20.28",
+        "John.20.29"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/birds.mp3",
+          "vol": 0.36
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        },
+        {
+          "kit": "dust",
+          "count": 40,
+          "color": "#ffe2a0"
+        },
+        {
+          "kit": "mist",
+          "count": 8,
+          "color": "#d8c0a0",
+          "alpha": 0.05
+        }
+      ],
+      "subject": [
+        6.5,
+        9.7,
+        89.1,
+        65.8
+      ],
+      "fitWidth": true
+    },
+    {
+      "id": "b7",
+      "label": "A Cloud Received Him",
+      "sub": "Acts 1:9",
+      "art": "art/resurrection/rz7-ascension.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.56,
+          "z": 1.12
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.44,
+          "z": 1.0
+        }
+      },
+      "captions": [
+        "Acts.1.9"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/birds.mp3",
+          "vol": 0.36
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        },
+        {
+          "kit": "bloom",
+          "x": 0.5,
+          "y": 0.1,
+          "r": 0.25,
+          "color": "#fff1cc",
+          "intensity": 0.35,
+          "pulse": 0.2
+        },
+        {
+          "kit": "rays",
+          "x": 0.15,
+          "y": 0.0,
+          "color": "#fff4dc",
+          "intensity": 0.18,
+          "count": 12,
+          "grow": 4
+        },
+        {
+          "kit": "spirit",
+          "count": 90,
+          "color": "#fff2dc",
+          "y": 0.08
+        },
+        {
+          "kit": "dust",
+          "count": 80,
+          "color": "#ffe2a0"
+        }
+      ],
+      "subject": [
+        34.0,
+        29.0,
+        74.5,
+        87.5
+      ],
+      "fitWidth": true
     }
-   ],
-   "subject": [
-    34.0,
-    29.0,
-    74.5,
-    87.5
-   ],
-   "fitWidth": true
-  }
- ]
+  ]
 }

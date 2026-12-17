@@ -1,0 +1,501 @@
+{
+ "id": "luke-2-nativity",
+ "version": 1,
+ "title": "The Nativity",
+ "ref": "Luke 2:1–40",
+ "deepLink": "#/scene/luke-2-nativity",
+ "picker": "beats",
+ "end": {
+  "eyebrow": "Luke 2:1–40",
+  "title": "For unto you is born this day in the city of David a Saviour",
+  "read": "Read Luke 2"
+ },
+ "book": "Luke",
+ "bookName": "Luke",
+ "shots": [
+  {
+   "id": "b1",
+   "label": "The Decree and the Journey to Bethlehem",
+   "sub": "Luke 2:1–5",
+   "art": "art/nativity/nat1-journey.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.04
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.1
+    }
+   },
+   "captions": [
+    "Luke.2.1",
+    "Luke.2.3",
+    "Luke.2.4",
+    "Luke.2.5"
+   ],
+   "capStart": 5.5,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/nat-b1.mp3",
+     "vol": 0.42
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "rays",
+     "x": 0.43,
+     "y": 0.14,
+     "color": "#ffd896",
+     "intensity": 0.1,
+     "count": 10,
+     "grow": 3.0,
+     "seed": 211
+    },
+    {
+     "kit": "bloom",
+     "x": 0.43,
+     "y": 0.18,
+     "r": 0.34,
+     "color": "#ffcf86",
+     "intensity": 0.24,
+     "pulse": 0.1,
+     "grow": 2.0
+    },
+    {
+     "kit": "mist",
+     "count": 8,
+     "color": "#e8c494",
+     "alpha": 0.06,
+     "seed": 212
+    },
+    {
+     "kit": "dust",
+     "count": 45,
+     "color": "#f5d49a",
+     "seed": 213
+    }
+   ],
+   "subject": [
+    25.5,
+    9.3,
+    74.0,
+    83.0
+   ],
+   "fitWidth": true
+  },
+  {
+   "id": "b2",
+   "label": "Laid in a Manger",
+   "sub": "Luke 2:6–7",
+   "art": "art/nativity/nat2-manger.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.04
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.1
+    }
+   },
+   "captions": [
+    "Luke.2.6",
+    "Luke.2.7"
+   ],
+   "capStart": 5.5,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/nat-b2.mp3",
+     "vol": 0.42
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "stars",
+     "count": 18,
+     "color": "#dce8ff",
+     "u0": 0.01,
+     "u1": 0.22,
+     "v0": 0.01,
+     "v1": 0.16,
+     "seed": 221
+    },
+    {
+     "kit": "bloom",
+     "x": 0.23,
+     "y": 0.68,
+     "r": 0.22,
+     "color": "#ffb85c",
+     "intensity": 0.34,
+     "pulse": 0.28
+    },
+    {
+     "kit": "mist",
+     "count": 6,
+     "color": "#d8a86a",
+     "alpha": 0.05,
+     "seed": 222
+    },
+    {
+     "kit": "dust",
+     "count": 42,
+     "color": "#ffd898",
+     "seed": 223
+    }
+   ],
+   "subject": [
+    16.0,
+    11.5,
+    75.7,
+    87.0
+   ],
+   "fitWidth": true
+  },
+  {
+   "id": "b3",
+   "label": "The Angel and the Heavenly Host",
+   "sub": "Luke 2:8–14",
+   "art": "art/nativity/nat3-angels.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.04
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.1
+    }
+   },
+   "captions": [
+    "Luke.2.8",
+    "Luke.2.9",
+    "Luke.2.10",
+    "Luke.2.11",
+    "Luke.2.12",
+    "Luke.2.13",
+    "Luke.2.14"
+   ],
+   "capStart": 5.5,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/nat-b3.mp3",
+     "vol": 0.42
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "stars",
+     "count": 48,
+     "color": "#e4eeff",
+     "u0": 0.02,
+     "u1": 0.42,
+     "v0": 0.02,
+     "v1": 0.34,
+     "seed": 231
+    },
+    {
+     "kit": "rays",
+     "x": 0.67,
+     "y": 0.19,
+     "color": "#fff0b8",
+     "intensity": 0.18,
+     "count": 16,
+     "grow": 2.2,
+     "seed": 232
+    },
+    {
+     "kit": "bloom",
+     "x": 0.67,
+     "y": 0.2,
+     "r": 0.4,
+     "color": "#fff2c6",
+     "intensity": 0.42,
+     "pulse": 0.14,
+     "grow": 1.8
+    },
+    {
+     "kit": "spirit",
+     "count": 90,
+     "color": "#fff4d0",
+     "y": 0.22,
+     "seed": 233
+    },
+    {
+     "kit": "bloom",
+     "x": 0.11,
+     "y": 0.87,
+     "r": 0.12,
+     "color": "#ff9a40",
+     "intensity": 0.26,
+     "pulse": 0.35
+    }
+   ],
+   "subject": [
+    3.0,
+    11.2,
+    73.0,
+    93.0
+   ],
+   "fitWidth": true
+  },
+  {
+   "id": "b4",
+   "label": "The Shepherds Find the Babe",
+   "sub": "Luke 2:15–20",
+   "art": "art/nativity/nat4-shepherds.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.04
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.1
+    }
+   },
+   "captions": [
+    "Luke.2.15",
+    "Luke.2.16",
+    "Luke.2.17",
+    "Luke.2.19",
+    "Luke.2.20"
+   ],
+   "capStart": 5.5,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/nat-b4.mp3",
+     "vol": 0.42
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "stars",
+     "count": 18,
+     "color": "#dce8ff",
+     "u0": 0.01,
+     "u1": 0.24,
+     "v0": 0.01,
+     "v1": 0.18,
+     "seed": 241
+    },
+    {
+     "kit": "bloom",
+     "x": 0.32,
+     "y": 0.66,
+     "r": 0.22,
+     "color": "#ffb85c",
+     "intensity": 0.32,
+     "pulse": 0.26
+    },
+    {
+     "kit": "mist",
+     "count": 6,
+     "color": "#d8a86a",
+     "alpha": 0.05,
+     "seed": 242
+    },
+    {
+     "kit": "dust",
+     "count": 45,
+     "color": "#ffd898",
+     "seed": 243
+    }
+   ],
+   "subject": [
+    10.4,
+    9.5,
+    77.7,
+    86.0
+   ],
+   "fitWidth": true
+  },
+  {
+   "id": "b5",
+   "label": "Simeon and Anna in the Temple",
+   "sub": "Luke 2:21–38",
+   "art": "art/nativity/nat5-temple.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.04
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.1
+    }
+   },
+   "captions": [
+    "Luke.2.22",
+    "Luke.2.24",
+    "Luke.2.25",
+    "Luke.2.28",
+    "Luke.2.29",
+    "Luke.2.30",
+    "Luke.2.36",
+    "Luke.2.38"
+   ],
+   "capStart": 5.5,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/nat-b5.mp3",
+     "vol": 0.42
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "rays",
+     "x": 0.18,
+     "y": 0.06,
+     "color": "#fff0c4",
+     "intensity": 0.14,
+     "count": 12,
+     "grow": 2.8,
+     "seed": 251
+    },
+    {
+     "kit": "bloom",
+     "x": 0.2,
+     "y": 0.1,
+     "r": 0.3,
+     "color": "#ffebb8",
+     "intensity": 0.24,
+     "pulse": 0.08,
+     "grow": 2.0
+    },
+    {
+     "kit": "mist",
+     "count": 7,
+     "color": "#f2e2be",
+     "alpha": 0.05,
+     "seed": 252
+    },
+    {
+     "kit": "dust",
+     "count": 65,
+     "color": "#ffe8b2",
+     "seed": 253
+    }
+   ],
+   "subject": [
+    15.0,
+    8.9,
+    88.0,
+    93.0
+   ],
+   "fitWidth": true
+  },
+  {
+   "id": "b6",
+   "label": "Return to Nazareth; the Child Grows",
+   "sub": "Luke 2:39–40",
+   "art": "art/nativity/nat6-nazareth.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.04
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.1
+    }
+   },
+   "captions": [
+    "Luke.2.39",
+    "Luke.2.40"
+   ],
+   "capStart": 5.5,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/nat-b6.mp3",
+     "vol": 0.42
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "rays",
+     "x": 0.22,
+     "y": 0.08,
+     "color": "#fff0c2",
+     "intensity": 0.13,
+     "count": 12,
+     "grow": 2.6,
+     "seed": 261
+    },
+    {
+     "kit": "bloom",
+     "x": 0.24,
+     "y": 0.1,
+     "r": 0.32,
+     "color": "#ffecb8",
+     "intensity": 0.26,
+     "pulse": 0.08,
+     "grow": 2.0
+    },
+    {
+     "kit": "birds",
+     "count": 4,
+     "color": "#5a4d3e",
+     "v0": 0.04,
+     "v1": 0.16,
+     "seed": 262
+    },
+    {
+     "kit": "dust",
+     "count": 55,
+     "color": "#ffe6aa",
+     "seed": 263
+    }
+   ],
+   "subject": [
+    16.0,
+    20.7,
+    71.2,
+    93.0
+   ],
+   "fitWidth": true
+  }
+ ]
+}

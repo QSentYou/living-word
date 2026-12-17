@@ -1092,3 +1092,6 @@ body.shon #bnav{display:none}
 .pcard.minor.rb-shepherd,.mhero.rb-shepherd{background-image:url('art/roles/shepherd.jpg')}
 .pcard.minor.rb-household,.mhero.rb-household{background-image:url('art/roles/household.jpg')}
 .pcard.minor.rb-church,.mhero.rb-church{background-image:url('art/roles/church.jpg')}
+
+/* 0.1.64: highlighted map place pin & cluster */
+.pin.hi{z-index:9}.pin.hi i{width:14px;height:14px;background:#f0cc7a;border:2px solid #161310;box-shadow:0 0 0 4px rgba(240,204,122,.45),0 0 14px rgba(240,204,122,.85);animation:plhi 1.8s ease-in-out infinite}.pin.hi span{display:block!important;background:rgba(20,17,13,.92);color:#f7e4b2;border:1px solid #d9b56a;padding:2px 7px;border-radius:6px;font-weight:600;box-shadow:0 2px 8px rgba(0,0,0,.45)}.plcl.hi{z-index:9;box-shadow:0 0 0 4px rgba(240,204,122,.5),0 0 14px rgba(240,204,122,.85);border-color:#f0cc7a}.plcl-lb{position:absolute;left:50%;bottom:calc(100% + 5px);transform:translateX(-50%);white-space:nowrap;background:rgba(20,17,13,.92);color:#f7e4b2;border:1px solid #d9b56a;padding:2px 7px;border-radius:6px;font-size:11px;font-weight:600;pointer-events:none}@keyframes plhi{0%,100%{box-shadow:0 0 0 4px rgba(240,204,122,.45),0 0 12px rgba(240,204,122,.8)}50%{box-shadow:0 0 0 9px rgba(240,204,122,.15),0 0 18px rgba(240,204,122,.95)}}
