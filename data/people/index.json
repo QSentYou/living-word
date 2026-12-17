@@ -299,5 +299,29 @@
   "portrait": "art/stages/saul-king-young.webp",
   "stub": false,
   "count": 283
+ },
+ {
+  "id": "mary-magdalene",
+  "name": "Mary Magdalene",
+  "title": "Disciple",
+  "portrait": null,
+  "stub": false,
+  "count": 18
+ },
+ {
+  "id": "thomas",
+  "name": "Thomas",
+  "title": "Apostle",
+  "portrait": null,
+  "stub": false,
+  "count": 13
+ },
+ {
+  "id": "cleopas",
+  "name": "Cleopas",
+  "title": "Disciple on the Emmaus road",
+  "portrait": null,
+  "stub": false,
+  "count": 3
  }
 ]

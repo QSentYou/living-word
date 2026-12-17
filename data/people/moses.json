@@ -18,7 +18,7 @@
  "scope": {
   "books": "all"
  },
- "lifeStages": [
+ "keyVerses":["Exod.2.3", "Exod.2.10", "Exod.3.2", "Exod.7.20", "Exod.14.21"],"lifeStages": [
   {
    "id": "infant",
    "label": "Infant in the basket",
