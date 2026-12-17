@@ -1,0 +1,332 @@
+{
+ "id": "acts-19-ephesus",
+ "version": 1,
+ "title": "Paul at Ephesus",
+ "ref": "Acts 19:11–41",
+ "deepLink": "#/scene/acts-19-ephesus",
+ "picker": "beats",
+ "end": {
+  "eyebrow": "Acts 19:11–41",
+  "title": "So mightily grew the word of God and prevailed",
+  "read": "Read Acts 19"
+ },
+ "book": "Acts",
+ "bookName": "Acts",
+ "shots": [
+  {
+   "id": "b1",
+   "label": "Special Miracles by the Hands of Paul",
+   "sub": "Acts 19:11–12",
+   "art": "art/ephesus/ep1-miracles.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.04
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.1
+    }
+   },
+   "captions": [
+    "Acts.19.11",
+    "Acts.19.12"
+   ],
+   "capStart": 5.5,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/ep-b1.mp3",
+     "vol": 0.42
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "bloom",
+     "x": 0.6,
+     "y": 0.2,
+     "r": 0.22,
+     "color": "#ffe2a8",
+     "intensity": 0.25,
+     "pulse": 0.2
+    }
+   ],
+   "subject": [
+    25.0,
+    7.1,
+    81.5,
+    69.0
+   ],
+   "fitWidth": true
+  },
+  {
+   "id": "b2",
+   "label": "Jesus I Know, and Paul I Know",
+   "sub": "Acts 19:13–16",
+   "art": "art/ephesus/ep2-sceva.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.04
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.1
+    }
+   },
+   "captions": [
+    "Acts.19.13",
+    "Acts.19.14",
+    "Acts.19.15",
+    "Acts.19.16"
+   ],
+   "capStart": 5.5,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/ep-b2.mp3",
+     "vol": 0.42
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "dust",
+     "count": 12,
+     "color": "#d8c090"
+    }
+   ],
+   "subject": [
+    26.7,
+    20.6,
+    100,
+    86.0
+   ],
+   "fitWidth": true
+  },
+  {
+   "id": "b3",
+   "label": "So Mightily Grew the Word of God",
+   "sub": "Acts 19:18–20",
+   "art": "art/ephesus/ep3-books.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.04
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.1
+    }
+   },
+   "captions": [
+    "Acts.19.18",
+    "Acts.19.19",
+    "Acts.19.20"
+   ],
+   "capStart": 5.5,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/ep-b3.mp3",
+     "vol": 0.42
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "bloom",
+     "x": 0.58,
+     "y": 0.35,
+     "r": 0.22,
+     "color": "#ffb060",
+     "intensity": 0.35,
+     "pulse": 0.45
+    }
+   ],
+   "subject": [
+    30.1,
+    5.0,
+    88.0,
+    89.0
+   ],
+   "fitWidth": true
+  },
+  {
+   "id": "b4",
+   "label": "By This Craft We Have Our Wealth",
+   "sub": "Acts 19:24–28",
+   "art": "art/ephesus/ep4-demetrius.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.04
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.1
+    }
+   },
+   "captions": [
+    "Acts.19.24",
+    "Acts.19.25",
+    "Acts.19.26",
+    "Acts.19.27",
+    "Acts.19.28"
+   ],
+   "capStart": 5.5,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/ep-b4.mp3",
+     "vol": 0.42
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "bloom",
+     "x": 0.2,
+     "y": 0.85,
+     "r": 0.16,
+     "color": "#ff9a50",
+     "intensity": 0.3,
+     "pulse": 0.4
+    }
+   ],
+   "subject": [
+    33.5,
+    0,
+    51.1,
+    29.0
+   ],
+   "fitWidth": true
+  },
+  {
+   "id": "b5",
+   "label": "Great Is Diana of the Ephesians",
+   "sub": "Acts 19:29–34",
+   "art": "art/ephesus/ep5-riot.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.04
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.1
+    }
+   },
+   "captions": [
+    "Acts.19.29",
+    "Acts.19.30",
+    "Acts.19.32",
+    "Acts.19.33",
+    "Acts.19.34"
+   ],
+   "capStart": 5.5,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/ep-b5.mp3",
+     "vol": 0.42
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "dust",
+     "count": 14,
+     "color": "#e8d0a0"
+    }
+   ],
+   "subject": [
+    46.0,
+    37.1,
+    55.1,
+    61.9
+   ],
+   "fitWidth": true
+  },
+  {
+   "id": "b6",
+   "label": "He Dismissed the Assembly",
+   "sub": "Acts 19:35–41",
+   "art": "art/ephesus/ep6-clerk.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.04
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.1
+    }
+   },
+   "captions": [
+    "Acts.19.35",
+    "Acts.19.36",
+    "Acts.19.37",
+    "Acts.19.41"
+   ],
+   "capStart": 5.5,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/ep-b6.mp3",
+     "vol": 0.42
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "bloom",
+     "x": 0.5,
+     "y": 0.1,
+     "r": 0.25,
+     "color": "#ffe8b8",
+     "intensity": 0.2,
+     "pulse": 0.15
+    }
+   ],
+   "subject": [
+    30.6,
+    28.0,
+    58.3,
+    53.6
+   ],
+   "fitWidth": true
+  }
+ ]
+}

@@ -365,6 +365,22 @@
   "deepLink": "#/scene/john-20-resurrection"
  },
  {
+  "id": "acts-19-ephesus",
+  "title": "Paul at Ephesus",
+  "status": "ready",
+  "file": "data/scenes/acts-19-ephesus.json",
+  "ranges": [
+   [
+    "Acts",
+    19,
+    11,
+    19,
+    41
+   ]
+  ],
+  "deepLink": "#/scene/acts-19-ephesus"
+ },
+ {
   "id": "gen-37-45-joseph",
   "title": "Joseph: Sold, then Revealed",
   "status": "ready",

@@ -1041,3 +1041,5 @@ body.shon #bnav{display:none}
 .mhero .mpchips{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:8px}
 .mhero .mpchip{display:inline-flex;align-items:center;gap:4px;min-height:44px;padding:0 12px;border-radius:999px;border:1px solid #8a6a2c;background:#f6ecd2aa;color:#3a2a12;font-family:var(--sans);font-size:13px;text-decoration:none}
 .mhero .mpchip small{color:#5a4318}
+/* 0.1.62: clickable person names stay inline in captions */
+.p-cap q .pn{display:inline}

@@ -1,4 +1,4 @@
-import {I} from './icons.js?v=0.1.61-ee1a74dd';import {drawFigure} from './rig.js?v=0.1.61-ee1a74dd';
+import {I} from './icons.js?v=0.1.62-927437fb';import {drawFigure} from './rig.js?v=0.1.62-927437fb';
 const ease=t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2, cl=(v,a,b)=>Math.max(a,Math.min(b,v)), lerp=(a,b,t)=>a+(b-a)*t;
 const rnd=s=>()=>(s=(s*16807)%2147483647)/2147483647;
 const hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
