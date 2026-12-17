@@ -1,5 +1,5 @@
 
-import {qrSvg} from './qr.js?v=0.1.59-1e0cf859';
+import {qrSvg} from './qr.js?v=0.1.60-219a11c8';
 let C=null;
 let ED={edition:'standard',salt:'',codeHash:''};
 export async function loadEdition(){try{const d=await (await fetch('data/edition.json',{cache:'no-store'})).json();if(d&&typeof d==='object'&&(d.edition==='standard'||d.edition==='teaching'))ED={edition:d.edition,salt:typeof d.salt==='string'?d.salt.slice(0,128):'',codeHash:typeof d.codeHash==='string'?d.codeHash.toLowerCase():''}}catch(e){}}

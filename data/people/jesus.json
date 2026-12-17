@@ -147,12 +147,14 @@
   {
    "label": "The resurrection",
    "ref": "Luke.24.6",
-   "stage": "risen"
+   "stage": "risen",
+   "scene": "john-20-resurrection"
   },
   {
    "label": "The ascension",
    "ref": "Acts.1.9",
-   "stage": "risen"
+   "stage": "risen",
+   "scene": "john-20-resurrection"
   }
  ],
  "related": [
@@ -2058,6 +2060,7 @@
   "Rev.22.21"
  ],
  "scenes": [
-  "matt-26-27-crucifixion"
+  "matt-26-27-crucifixion",
+  "john-20-resurrection"
  ]
 }
