@@ -1,0 +1,333 @@
+{
+  "id": "gen-28-jacobs-ladder",
+  "version": 1,
+  "title": "Jacob's Ladder",
+  "ref": "Genesis 28:10–22",
+  "deepLink": "#/scene/gen-28-jacobs-ladder",
+  "picker": "beats",
+  "end": {
+    "eyebrow": "Genesis 28:10–22",
+    "title": "This is none other but the house of God, and this is the gate of heaven",
+    "read": "Read Genesis 28"
+  },
+  "book": "Gen",
+  "bookName": "Genesis",
+  "shots": [
+    {
+      "id": "b1",
+      "label": "Jacob Went Out from Beer-sheba",
+      "sub": "Genesis 28:10",
+      "art": "art/ladder/jl1-toward-haran.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Gen.28.10"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/jl-b1.mp3",
+          "vol": 0.42
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        },
+        {
+          "kit": "dust",
+          "count": 2,
+          "color": "#f0e0c0"
+        }
+      ],
+      "subject": [
+        41.1,
+        13.5,
+        20.6,
+        65.2
+      ]
+    },
+    {
+      "id": "b2",
+      "label": "He Put Them for His Pillows",
+      "sub": "Genesis 28:11",
+      "art": "art/ladder/jl2-stone-pillow.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Gen.28.11"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/jl-b2.mp3",
+          "vol": 0.42
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        }
+      ],
+      "subject": [
+        15.6,
+        45.0,
+        32.3,
+        48.8
+      ]
+    },
+    {
+      "id": "b3",
+      "label": "The Top of It Reached to Heaven",
+      "sub": "Genesis 28:12",
+      "art": "art/ladder/jl3-stairway.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Gen.28.12"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/jl-b3.mp3",
+          "vol": 0.42
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        },
+        {
+          "kit": "bloom",
+          "x": 0.66,
+          "y": 0.04,
+          "r": 0.12,
+          "color": "#ffe0a0",
+          "intensity": 0.3,
+          "pulse": 0.08
+        }
+      ],
+      "subject": [
+        14.6,
+        3.4,
+        83.0,
+        69.5
+      ]
+    },
+    {
+      "id": "b4",
+      "label": "I Am with Thee, and Will Keep Thee",
+      "sub": "Genesis 28:13–15",
+      "art": "art/ladder/jl4-lord-above.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Gen.28.13",
+        "Gen.28.14",
+        "Gen.28.15"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/jl-b4.mp3",
+          "vol": 0.42
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        },
+        {
+          "kit": "bloom",
+          "x": 0.36,
+          "y": 0.03,
+          "r": 0.16,
+          "color": "#ffe8b0",
+          "intensity": 0.35,
+          "pulse": 0.08
+        }
+      ],
+      "subject": [
+        1.9,
+        0.0,
+        69.4,
+        78.1
+      ]
+    },
+    {
+      "id": "b5",
+      "label": "How Dreadful Is This Place!",
+      "sub": "Genesis 28:16–17",
+      "art": "art/ladder/jl5-afraid.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Gen.28.16",
+        "Gen.28.17"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/jl-b5.mp3",
+          "vol": 0.42
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        }
+      ],
+      "subject": [
+        15.6,
+        16.6,
+        44.0,
+        65.8
+      ]
+    },
+    {
+      "id": "b6",
+      "label": "He Called the Name of That Place Beth‑el",
+      "sub": "Genesis 28:18–19",
+      "art": "art/ladder/jl6-pillar-oil.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Gen.28.18",
+        "Gen.28.19"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/jl-b6.mp3",
+          "vol": 0.42
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        }
+      ],
+      "subject": [
+        37.6,
+        13.3,
+        17.3,
+        80.4
+      ]
+    },
+    {
+      "id": "b7",
+      "label": "Then Shall the LORD Be My God",
+      "sub": "Genesis 28:20–22",
+      "art": "art/ladder/jl7-vow.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Gen.28.20",
+        "Gen.28.21",
+        "Gen.28.22"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/jl-b7.mp3",
+          "vol": 0.42
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        }
+      ],
+      "subject": [
+        19.1,
+        17.7,
+        33.2,
+        70.0
+      ]
+    }
+  ]
+}

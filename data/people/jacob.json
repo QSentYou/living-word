@@ -84,7 +84,8 @@
   {
    "label": "Dream of the ladder",
    "ref": "Gen.28.12",
-   "stage": "youth"
+   "stage": "youth",
+   "scene": "gen-28-jacobs-ladder"
   },
   {
    "label": "Marries Leah and Rachel",
@@ -94,7 +95,8 @@
   {
    "label": "Wrestles at Peniel; named Israel",
    "ref": "Gen.32.28",
-   "stage": "israel"
+   "stage": "israel",
+   "scene": "gen-32-jacob-wrestles"
   },
   {
    "label": "Joseph is sold; Jacob mourns",
@@ -490,6 +492,8 @@
   "Heb.11.21"
  ],
  "scenes": [
-  "gen-37-45-joseph"
+  "gen-37-45-joseph",
+  "gen-28-jacobs-ladder",
+  "gen-32-jacob-wrestles"
  ]
 }

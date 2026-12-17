@@ -1,0 +1,237 @@
+{
+  "id": "gen-32-jacob-wrestles",
+  "version": 1,
+  "title": "Peniel: Jacob Wrestles",
+  "ref": "Genesis 32:22–32",
+  "deepLink": "#/scene/gen-32-jacob-wrestles",
+  "picker": "beats",
+  "end": {
+    "eyebrow": "Genesis 32:22–32",
+    "title": "I will not let thee go, except thou bless me",
+    "read": "Read Genesis 32"
+  },
+  "book": "Gen",
+  "bookName": "Genesis",
+  "shots": [
+    {
+      "id": "b1",
+      "label": "He Sent Them Over the Brook",
+      "sub": "Genesis 32:22–23",
+      "art": "art/peniel/pn1-ford.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Gen.32.22",
+        "Gen.32.23"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/pn-b1.mp3",
+          "vol": 0.42
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        }
+      ],
+      "subject": [
+        22.9,
+        13.9,
+        65.9,
+        49.1
+      ]
+    },
+    {
+      "id": "b2",
+      "label": "There Wrestled a Man with Him",
+      "sub": "Genesis 32:24–25",
+      "art": "art/peniel/pn2-wrestle.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Gen.32.24",
+        "Gen.32.25"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/pn-b3.mp3",
+          "vol": 0.42
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        }
+      ],
+      "subject": [
+        33.7,
+        8.3,
+        22.0,
+        36.9
+      ]
+    },
+    {
+      "id": "b3",
+      "label": "I Will Not Let Thee Go, Except Thou Bless Me",
+      "sub": "Genesis 32:26",
+      "art": "art/peniel/pn3-hold.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Gen.32.26"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/pn-b4.mp3",
+          "vol": 0.42
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        }
+      ],
+      "subject": [
+        21.0,
+        6.5,
+        35.1,
+        41.3
+      ]
+    },
+    {
+      "id": "b4",
+      "label": "Thy Name Shall Be Called Israel",
+      "sub": "Genesis 32:27–30",
+      "art": "art/peniel/pn4-israel.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Gen.32.27",
+        "Gen.32.28",
+        "Gen.32.29",
+        "Gen.32.30"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/pn-b5.mp3",
+          "vol": 0.42
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        }
+      ],
+      "subject": [
+        29.3,
+        2.6,
+        30.3,
+        68.6
+      ]
+    },
+    {
+      "id": "b5",
+      "label": "He Halted upon His Thigh",
+      "sub": "Genesis 32:31–32",
+      "art": "art/peniel/pn5-sunrise-limp.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Gen.32.31",
+        "Gen.32.32"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/pn-b6.mp3",
+          "vol": 0.42
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        },
+        {
+          "kit": "bloom",
+          "x": 0.22,
+          "y": 0.18,
+          "r": 0.12,
+          "color": "#ffc060",
+          "intensity": 0.35,
+          "pulse": 0.08
+        }
+      ],
+      "subject": [
+        38.1,
+        9.6,
+        24.0,
+        54.6
+      ]
+    }
+  ]
+}

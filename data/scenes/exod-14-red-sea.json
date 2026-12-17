@@ -59,10 +59,10 @@
     }
    ],
    "subject": [
-    22,
-    18,
-    74,
-    78
+    4.0,
+    0.0,
+    82.0,
+    62.6
    ]
   },
   {
@@ -107,10 +107,10 @@
     }
    ],
    "subject": [
-    10,
-    30,
-    80,
-    64
+    0.6,
+    26.1,
+    94.9,
+    61.1
    ]
   },
   {
@@ -154,10 +154,10 @@
     }
    ],
    "subject": [
-    4,
-    14,
-    92,
-    82
+    1.8,
+    0.0,
+    97.5,
+    99.0
    ]
   },
   {
@@ -205,10 +205,10 @@
     }
    ],
    "subject": [
-    30,
-    10,
-    40,
-    84
+    5.0,
+    2.0,
+    93.4,
+    76.5
    ]
   },
   {
@@ -252,17 +252,17 @@
     }
    ],
    "subject": [
-    30,
-    22,
-    40,
-    74
+    1.2,
+    16.5,
+    98.7,
+    63.5
    ]
   },
   {
    "id": "b6",
    "label": "A Wall on Their Right Hand, and on Their Left",
    "sub": "Exodus 14:22, 29",
-   "art": "art/redsea/r6-walls.jpg",
+   "art": "art/redsea/r6-walls-v.jpg",
    "camera": {
     "from": {
      "fx": 0.5,
@@ -303,12 +303,11 @@
     }
    ],
    "subject": [
-    22,
-    4,
-    56,
-    92
-   ],
-   "artPortrait": "art/redsea/r6-walls-v.jpg"
+    0.0,
+    0.0,
+    99.9,
+    62.5
+   ]
   },
   {
    "id": "b7",
@@ -351,12 +350,18 @@
     }
    ],
    "subject": [
-    2,
-    18,
-    96,
-    78
+    0.0,
+    0.0,
+    99.9,
+    99.9
    ],
-   "artFallback": "art/redsea/r7-chariots.jpg"
+   "artFallback": "art/redsea/r7-chariots.jpg",
+   "subjectFallback": [
+    0.0,
+    0.0,
+    99.9,
+    99.9
+   ]
   },
   {
    "id": "b8",
@@ -401,13 +406,18 @@
     }
    ],
    "subject": [
-    2,
-    20,
-    96,
-    74
+    18.2,
+    15.9,
+    81.7,
+    84.0
    ],
    "artFallback": "art/redsea/r8-return.jpg",
-   "artPortrait": "art/redsea/r8-return-g-v.jpg"
+   "subjectFallback": [
+    28.4,
+    22.4,
+    71.5,
+    77.5
+   ]
   },
   {
    "id": "b9",
@@ -454,10 +464,10 @@
     }
    ],
    "subject": [
-    4,
-    22,
-    92,
-    74
+    1.0,
+    16.0,
+    96.1,
+    54.6
    ]
   },
   {
@@ -506,10 +516,10 @@
     }
    ],
    "subject": [
-    2,
-    14,
-    96,
-    84
+    3.5,
+    18.0,
+    93.0,
+    52.0
    ]
   }
  ]

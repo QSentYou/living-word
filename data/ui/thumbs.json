@@ -29,7 +29,7 @@
  {
   "id": "red-sea",
   "timelineEvent": "The Exodus and Red Sea",
-  "source": "living-word/site/art/redsea/r6-walls.jpg",
+  "source": "living-word/site/art/redsea/r6-walls-v.jpg",
   "card": "thumbs/red-sea-640x360.jpg",
   "card2x": "thumbs/red-sea-640x360@2x.jpg",
   "square": "thumbs/red-sea-400.jpg",
@@ -65,7 +65,7 @@
  {
   "id": "david-goliath",
   "timelineEvent": null,
-  "source": "scene-packs/1sam-17-david-goliath/site/art/goliath/dg6-name.jpg",
+  "source": "scene-packs/1sam-17-david-goliath/site/art/goliath/dg6-name-v.jpg",
   "card": "thumbs/david-goliath-640x360.jpg",
   "card2x": "thumbs/david-goliath-640x360@2x.jpg",
   "square": "thumbs/david-goliath-400.jpg",

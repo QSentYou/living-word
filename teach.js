@@ -1,5 +1,5 @@
 
-import {qrSvg} from './qr.js?v=0.1.50-5c5ff156';
+import {qrSvg} from './qr.js?v=0.1.58-7e4bccef';
 let C=null;
 let ED={edition:'standard',salt:'',codeHash:''};
 export async function loadEdition(){try{const d=await (await fetch('data/edition.json',{cache:'no-store'})).json();if(d&&typeof d==='object'&&(d.edition==='standard'||d.edition==='teaching'))ED={edition:d.edition,salt:typeof d.salt==='string'?d.salt.slice(0,128):'',codeHash:typeof d.codeHash==='string'?d.codeHash.toLowerCase():''}}catch(e){}}
@@ -11,7 +11,7 @@ function codeEntry(msg){C.view.innerHTML='<section class="page pset">'+XC('#/set
  const err=C.view.querySelector('#codeerr');err.textContent=msg||'';
  C.view.querySelector('#codef').onsubmit=async e=>{e.preventDefault();const v=C.view.querySelector('#codein').value.trim().replace(/[\s\-.()]/g,'').slice(0,64);if(!v){err.textContent='Please enter a code.';return}
   let ok=false;try{ok=await checkCode(v)}catch(x){}
-  if(ok){C.st.set('teachUnlock',true);C.toast('Teaching tools unlocked');location.hash='#/settings'}else{err.textContent='That code was not recognised. Please check it and try again.'}}}
+  if(ok){C.st.set('teachUnlock',true);C.toast('Teaching tools unlocked');location.hash='#/settings'}else{err.textContent='That code was not recognized. Please check it and try again.'}}}
 const outs=()=>{const O=C.st.get('outlines',[]);if(!Array.isArray(O))return [];return O.filter(o=>o&&typeof o==='object'&&typeof o.id==='string'&&/^[a-z0-9]{1,20}$/.test(o.id)).slice(0,500).map(o=>({id:o.id,t:typeof o.t==='string'?o.t.slice(0,300):'',p:(Array.isArray(o.p)?o.p:[]).filter(x=>x&&typeof x==='object').slice(0,200).map(x=>({h:typeof x.h==='string'?x.h.slice(0,1000):'',r:(Array.isArray(x.r)?x.r:[]).filter(y=>typeof y==='string'&&REF.test(y)).slice(0,100)}))}))};
 const saveOuts=o=>C.st.set('outlines',o);
 const E=s=>C.esc(s);
@@ -59,6 +59,7 @@ window.lwSheetPreview=1;async function sheetPreview(href){const sh=document.getE
  const eb=document.createElement('p');eb.className='eyebrow';eb.textContent=C.refLabel(b,c,v)+' · '+tr.toUpperCase();body.appendChild(eb);
  const pt=document.createElement('p');pt.className='vq';pt.textContent=t;body.appendChild(pt);
  const row=document.createElement('div');row.className='row';const go=document.createElement('a');go.className='btn gold';go.href='#/read/'+b+'/'+c+'/'+v;go.textContent='Open in Reader';row.appendChild(go);body.appendChild(row);sh.querySelector('.scard').scrollTop=0}
+window.lwSheetSub=()=>{const sh=document.getElementById('sheet');if(sh.hidden)return false;SST.push({html:sh.innerHTML,top:sh.querySelector('.scard')?sh.querySelector('.scard').scrollTop:0});history.pushState({lw:'app',panel:1,sub:SST.length},'');return true};/* 0.1.51: a locked-link card inside a sheet is one sub-step; Back restores the sheet and its scroll */
 function sheetRestore(){const s=SST.pop();const sh=document.getElementById('sheet');if(!s||sh.hidden)return;sh.innerHTML=s.html;const sc=sh.querySelector('.scard');if(sc)sc.scrollTop=s.top}
 addEventListener('popstate',e=>{if(sskip){sskip=false;return}const st=e.state||{};if(SST.length&&(st.sub||0)<SST.length&&!sh_hidden())sheetRestore()});
 const sh_hidden=()=>document.getElementById('sheet').hidden;
@@ -85,6 +86,7 @@ async function settings(){await loadEdition();const on=teachOn(),ed=ED.edition==
  +'<div class="setrow"><div><b>Guide</b><p class="dim">Short help for each part of Living Word, and the welcome tour.</p></div><a class="btn" href="#/guide">Open the Guide</a></div>'
  +'<div class="setrow"><div><b>Teaching tools</b><p class="dim">'+(on?(ed?'Present, Preach, follow-along QR codes and teaching templates are included in this edition.':'Present, Preach, follow-along QR codes and teaching templates are unlocked on this device.'):'Present, Preach, follow-along QR codes and teaching templates. Locked until a code is entered.')+'</p></div><span class="ttstate'+(on?' on':'')+'">'+(on?'Unlocked':'Locked')+'</span></div>'
  +(on?'<div class="row ttlinks"><a class="btn gold" href="#/split">Split view</a><a class="btn gold" href="#/outlines">Study Builder</a>'+(ed?'':'<button class="btn" data-tt="lock">Lock again</button>')+'</div>':'<div class="row ttlinks"><a class="btn gold" href="#/settings/code">Enter code</a></div>')
+ +'<div class="setrow"><div><b>Show landscape hint</b><p class="dim">In portrait, scenes suggest turning the phone sideways, the first 3 times only.</p></div><button class="btn" data-tt="landhint" role="switch" aria-checked="'+((()=>{try{return localStorage.getItem('lw.landHint')!=='off'}catch(e){return true}})()?'true':'false')+'">'+((()=>{try{return localStorage.getItem('lw.landHint')!=='off'}catch(e){return true}})()?'On':'Off')+'</button></div>'
  +'<p class="dim tiny">About: Hebrew letters in Strong\'s Hebrew entries are from the Open Scriptures Hebrew Bible Project (HebrewLexicon, HebrewStrong.xml), CC BY 4.0. Verse previews: tap any verse reference to see its text. Follow-along links open for everyone.</p><details class="credl" id="credl"><summary>Credits &amp; Licenses</summary><div class="credbody"></div></details></section>'}
 
 /* ---- split view ---- */
@@ -130,6 +132,7 @@ async function follow(code){let o;try{o=await decodeOutline(code)}catch(e){C.vie
 
 /* ---- actions ---- */
 async function act(b){const a=b.dataset.tt,id=b.dataset.id;let O=outs();
+ if(a==='landhint'){let off=false;try{off=localStorage.getItem('lw.landHint')==='off';if(off){localStorage.removeItem('lw.landHint');localStorage.removeItem('lw.landHintN')}else localStorage.setItem('lw.landHint','off')}catch(e){}return settings()}
  if(a==='lock'){C.st.set('teachUnlock',false);C.toast('Teaching tools locked');return settings()}
  if(a==='new'){const o={id:Date.now().toString(36),t:'',p:[{h:'',r:[]}]};O.push(o);saveOuts(O);location.hash='#/outline/'+o.id;return}
  if(a==='del'){saveOuts(O.filter(x=>x.id!==id));return outlines()}
@@ -158,4 +161,4 @@ document.addEventListener('toggle',async e=>{const d=e.target;if(!(d instanceof 
  const link=(txt,url)=>{if(!url)return mk('span',null,txt);const a=mk('a',null,txt);a.href=url;a.target='_blank';a.rel='noopener';return a};
  const group=(name,rows,note)=>{const g=mk('details','credg');g.appendChild(mk('summary',null,name+' ('+rows.length+')'));if(note)g.appendChild(mk('p','dim tiny',note));const ul=mk('ul','credlist');rows.forEach(r=>{const li=mk('li');li.append(r[3]?link(r[0],r[3]):mk('span',null,r[0]),document.createTextNode(' · '),link(r[1],r[2]));ul.appendChild(li)});g.appendChild(ul);body.appendChild(g)};
  const ld=async f=>{try{return (await (await fetch('data/credits/'+f)).json()).filter(x=>x.attribution_required)}catch(z){return []}};const row=x=>['"'+x.title+'" by '+x.author,x.license,x.license_url||'',x.url];
- for(const [n,f] of [['Red Sea / Audio','redsea-audio.json'],['Creation / Audio','creation-audio.json'],['Eden / Audio','eden-audio.json'],['Cain & Abel / Audio','cain-abel-audio.json'],['Noah / Audio','noah-audio.json'],['Babel / Audio','babel-audio.json'],['Joseph / Audio','joseph-audio.json'],['Burning Bush / Audio','burning-bush-audio.json'],['Plagues & Passover / Audio','plagues-passover-audio.json'],['Sinai & Golden Calf / Audio','sinai-golden-calf-audio.json']]){const L=await ld(f);group(n,L.map(row),'Score: original, composed for Living Word. Recorded sounds are CC0 or CC BY; every CC BY sound is listed here.')}CREDG.forEach(([n,r])=>group(n,r))},true);
+ for(const [n,f] of [['Red Sea / Audio','redsea-audio.json'],['Creation / Audio','creation-audio.json'],['Eden / Audio','eden-audio.json'],['Cain & Abel / Audio','cain-abel-audio.json'],['Noah / Audio','noah-audio.json'],['Babel / Audio','babel-audio.json'],['Joseph / Audio','joseph-audio.json'],['Burning Bush / Audio','burning-bush-audio.json'],['Plagues & Passover / Audio','plagues-passover-audio.json'],['Sinai & Golden Calf / Audio','sinai-golden-calf-audio.json'],['Call of Abram / Audio','call-of-abram-audio.json'],['Sodom & Gomorrah / Audio','sodom-audio.json'],['Jacob\'s Ladder / Audio','jacobs-ladder-audio.json'],['Peniel: Jacob Wrestles / Audio','jacob-wrestles-audio.json']]){const L=await ld(f);group(n,L.map(row),'Score: original, composed for Living Word. Recorded sounds are CC0 or CC BY; every CC BY sound is listed here.')}CREDG.forEach(([n,r])=>group(n,r))},true);

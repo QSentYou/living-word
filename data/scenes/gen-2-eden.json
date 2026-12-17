@@ -77,10 +77,10 @@
     }
    ],
    "subject": [
-    0,
-    48,
-    45,
-    35
+    0.0,
+    45.0,
+    99.9,
+    54.9
    ]
   },
   {
@@ -152,10 +152,10 @@
     }
    ],
    "subject": [
-    32,
-    28,
-    40,
-    60
+    10.0,
+    30.0,
+    80.0,
+    60.0
    ]
   },
   {
@@ -225,10 +225,16 @@
    ],
    "artFallback": "art/eden/e3-r32.jpg",
    "subject": [
-    30,
-    22,
-    28,
-    50
+    30.0,
+    0.0,
+    40.0,
+    50.0
+   ],
+   "subjectFallback": [
+    30.0,
+    0.0,
+    45.0,
+    50.0
    ]
   },
   {
@@ -299,10 +305,16 @@
    ],
    "artFallback": "art/eden/e4-r32.jpg",
    "subject": [
-    20,
-    12,
-    56,
-    62
+    26.7,
+    21.5,
+    17.6,
+    34.8
+   ],
+   "subjectFallback": [
+    38.3,
+    13.7,
+    22.9,
+    34.5
    ]
   },
   {
@@ -372,12 +384,18 @@
    ],
    "artFallback": "art/eden/e5-r33.jpg",
    "subject": [
-    14,
-    8,
-    45,
-    72
+    8.0,
+    18.0,
+    67.6,
+    52.0
    ],
-   "fitWidth": true
+   "fitWidth": true,
+   "subjectFallback": [
+    8.0,
+    18.1,
+    67.7,
+    51.9
+   ]
   },
   {
    "id": "b6",
@@ -447,12 +465,18 @@
    ],
    "artFallback": "art/eden/e6-r33.jpg",
    "subject": [
-    14,
-    8,
-    52,
-    82
+    28.5,
+    29.1,
+    16.0,
+    25.5
    ],
-   "fitWidth": true
+   "fitWidth": true,
+   "subjectFallback": [
+    35.3,
+    8.5,
+    24.0,
+    27.9
+   ]
   },
   {
    "id": "b7",
@@ -515,12 +539,18 @@
    ],
    "artFallback": "art/eden/e7-r35b.jpg",
    "subject": [
-    27,
-    8,
-    40,
-    88
+    28.0,
+    12.9,
+    44.0,
+    67.1
    ],
-   "fitWidth": true
+   "fitWidth": true,
+   "subjectFallback": [
+    38.0,
+    5.8,
+    22.0,
+    74.2
+   ]
   },
   {
    "id": "b8",
@@ -603,10 +633,16 @@
    ],
    "artFallback": "art/eden/e8-gate.jpg",
    "subject": [
-    15,
-    18,
-    78,
-    72
+    15.0,
+    25.0,
+    62.8,
+    55.0
+   ],
+   "subjectFallback": [
+    15.0,
+    25.0,
+    62.7,
+    55.0
    ]
   }
  ]

@@ -1,0 +1,529 @@
+{
+  "id": "gen-12-call-of-abram",
+  "version": 1,
+  "title": "The Call of Abram",
+  "ref": "Genesis 11:27 – 12:9",
+  "deepLink": "#/scene/gen-12-call-of-abram",
+  "picker": "beats",
+  "end": {
+    "eyebrow": "Genesis 11:27 – 12:9",
+    "title": "Unto a land that I will shew thee",
+    "read": "Read Genesis 12"
+  },
+  "book": "Gen",
+  "bookName": "Genesis",
+  "shots": [
+    {
+      "id": "b1",
+      "label": "From Ur of the Chaldees",
+      "sub": "Genesis 11:27–31",
+      "art": "art/abram/ab1-ur.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Gen.11.27",
+        "Gen.11.30",
+        "Gen.11.31"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/ab-b1.mp3",
+          "vol": 0.42
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        },
+        {
+          "kit": "bloom",
+          "x": 0.85,
+          "y": 0.25,
+          "r": 0.12,
+          "color": "#ffd890",
+          "intensity": 0.3,
+          "pulse": 0.06
+        },
+        {
+          "kit": "dust",
+          "count": 2,
+          "color": "#f0d8b0"
+        }
+      ],
+      "subject": [
+        0.0,
+        0.0,
+        90.0,
+        60.0
+      ],
+      "fitWidth": true
+    },
+    {
+      "id": "b2",
+      "label": "And Terah Died in Haran",
+      "sub": "Genesis 11:32",
+      "art": "art/abram/ab2-haran.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Gen.11.32"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/ab-b2.mp3",
+          "vol": 0.42
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        },
+        {
+          "kit": "bloom",
+          "x": 0.06,
+          "y": 0.17,
+          "r": 0.06,
+          "color": "#ffb050",
+          "intensity": 0.3,
+          "pulse": 0.2
+        },
+        {
+          "kit": "bloom",
+          "x": 0.82,
+          "y": 0.17,
+          "r": 0.06,
+          "color": "#ffb050",
+          "intensity": 0.3,
+          "pulse": 0.2
+        }
+      ],
+      "subject": [
+        15.0,
+        8.0,
+        72.8,
+        52.0
+      ],
+      "fitWidth": true
+    },
+    {
+      "id": "b3",
+      "label": "Unto a Land That I Will Shew Thee",
+      "sub": "Genesis 12:1–3",
+      "art": "art/abram/ab3-call.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Gen.12.1",
+        "Gen.12.2",
+        "Gen.12.3"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/ab-b3.mp3",
+          "vol": 0.42
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        },
+        {
+          "kit": "bloom",
+          "x": 0.89,
+          "y": 0.52,
+          "r": 0.14,
+          "color": "#ffd890",
+          "intensity": 0.3,
+          "pulse": 0.06
+        }
+      ],
+      "subject": [
+        0.0,
+        7.5,
+        71.4,
+        82.5
+      ],
+      "fitWidth": true
+    },
+    {
+      "id": "b4",
+      "label": "So Abram Departed",
+      "sub": "Genesis 12:4",
+      "art": "art/abram/ab4-depart.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Gen.12.4"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/ab-b4.mp3",
+          "vol": 0.42
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        }
+      ],
+      "subject": [
+        0.0,
+        5.6,
+        99.9,
+        74.4
+      ],
+      "fitWidth": true
+    },
+    {
+      "id": "b5",
+      "label": "To Go into the Land of Canaan",
+      "sub": "Genesis 12:5",
+      "art": "art/abram/ab5-caravan.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Gen.12.5"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/ab-b5.mp3",
+          "vol": 0.42
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        },
+        {
+          "kit": "dust",
+          "count": 3,
+          "color": "#f0d8b0"
+        }
+      ],
+      "subject": [
+        0.0,
+        5.9,
+        99.9,
+        84.1
+      ],
+      "fitWidth": true
+    },
+    {
+      "id": "b6",
+      "label": "Unto the Plain of Moreh",
+      "sub": "Genesis 12:6",
+      "art": "art/abram/ab6-moreh.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Gen.12.6"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/ab-b6.mp3",
+          "vol": 0.42
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        }
+      ],
+      "subject": [
+        0.0,
+        0.0,
+        99.9,
+        75.0
+      ],
+      "fitWidth": true
+    },
+    {
+      "id": "b7",
+      "label": "Unto Thy Seed Will I Give This Land",
+      "sub": "Genesis 12:7",
+      "art": "art/abram/ab7-appeared.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Gen.12.7"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/ab-b7.mp3",
+          "vol": 0.42
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        },
+        {
+          "kit": "bloom",
+          "x": 0.84,
+          "y": 0.18,
+          "r": 0.18,
+          "color": "#ffe0a0",
+          "intensity": 0.3,
+          "pulse": 0.06
+        }
+      ],
+      "subject": [
+        0.0,
+        0.0,
+        50.0,
+        80.0
+      ],
+      "fitWidth": true
+    },
+    {
+      "id": "b8",
+      "label": "There Builded He an Altar",
+      "sub": "Genesis 12:7",
+      "art": "art/abram/ab8-altar-shechem.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Gen.12.6",
+        "Gen.12.7"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/ab-b8.mp3",
+          "vol": 0.42
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        }
+      ],
+      "subject": [
+        8.6,
+        7.3,
+        71.4,
+        72.7
+      ],
+      "fitWidth": true
+    },
+    {
+      "id": "b9",
+      "label": "And Called upon the Name of the LORD",
+      "sub": "Genesis 12:8",
+      "art": "art/abram/ab9-bethel.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Gen.12.8"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/ab-b9.mp3",
+          "vol": 0.42
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        },
+        {
+          "kit": "bloom",
+          "x": 0.34,
+          "y": 0.86,
+          "r": 0.06,
+          "color": "#ff9030",
+          "intensity": 0.35,
+          "pulse": 0.25
+        },
+        {
+          "kit": "bloom",
+          "x": 0.6,
+          "y": 0.84,
+          "r": 0.05,
+          "color": "#ffb050",
+          "intensity": 0.3,
+          "pulse": 0.2
+        }
+      ],
+      "subject": [
+        0.0,
+        8.0,
+        80.3,
+        72.0
+      ],
+      "fitWidth": true
+    },
+    {
+      "id": "b10",
+      "label": "Going On Still toward the South",
+      "sub": "Genesis 12:9",
+      "art": "art/abram/ab10-south.jpg",
+      "camera": {
+        "from": {
+          "fx": 0.5,
+          "fy": 0.5,
+          "z": 1.04
+        },
+        "to": {
+          "fx": 0.5,
+          "fy": 0.55,
+          "z": 1.12
+        }
+      },
+      "captions": [
+        "Gen.12.9"
+      ],
+      "capStart": 5.5,
+      "audio": [
+        {
+          "at": 0,
+          "cue": "sfx",
+          "src": "audio/ab-b10.mp3",
+          "vol": 0.42
+        }
+      ],
+      "layers": [
+        {
+          "kit": "image"
+        },
+        {
+          "kit": "bloom",
+          "x": 0.9,
+          "y": 0.24,
+          "r": 0.14,
+          "color": "#ffd890",
+          "intensity": 0.3,
+          "pulse": 0.06
+        },
+        {
+          "kit": "dust",
+          "count": 3,
+          "color": "#f0d8b0"
+        }
+      ],
+      "subject": [
+        22.2,
+        5.0,
+        77.7,
+        75.0
+      ],
+      "fitWidth": true
+    }
+  ]
+}

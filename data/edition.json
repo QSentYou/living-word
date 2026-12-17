@@ -2,5 +2,12 @@
   "edition": "standard",
   "salt": "2e3dac4a20753fb73f99b3826c49e3be",
   "codeHash": "f1ba8546ce0b40e4babfff0348bc6c1c92d03fae2cb840c761ff6af5e82244a9",
-  "_note": "codeHash = SHA-256 of salt + code (UTF-8). The entered code is trimmed, then spaces, dashes, dots and parentheses are removed before hashing."
+  "_note": "codeHash = SHA-256 of salt + code (UTF-8). The entered code is trimmed, then spaces, dashes, dots and parentheses are removed before hashing.",
+  "web": {
+    "previewMode": false
+  },
+  "android": {
+    "gating": false
+  },
+  "_gating": "0.1.49: editions and trial gating (ent.js) runs only when web.previewMode is true, or in the Android app when android.gating is true. With both false the app is open exactly as before; teaching tools stay behind the code."
 }

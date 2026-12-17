@@ -29,11 +29,12 @@ function prophecyList(cat){const s=page('#/');add(s,el('p','eyebrow','Study'),el
  const nav=el('nav','thcats');const all=el('a','thcat'+(!cat?' on':''),'All');all.href='#/prophecy';nav.appendChild(all);
  PT.categories.forEach(c=>{const a=el('a','thcat'+(cat===c.id?' on':''),c.name);a.href='#/prophecy/'+c.id;nav.appendChild(a)});s.appendChild(nav);
  const cats=cat?PT.categories.filter(c=>c.id===cat):PT.categories;
- for(const c of cats){add(s,el('h2','h2',c.name),el('p','dim thcs',c.summary));const L=el('div','thlist');
+ const AO=(()=>{try{return JSON.parse(localStorage.getItem('lw.acc')||'{}')}catch(e){return {}}})();
+ for(const c of cats){/* 0.1.57: each category is a collapsed accordion row (open when it is the only one shown); open rows are remembered */const D=el('details','acc thacc');D.dataset.acc='pt-'+c.id;if(cat||AO['pt-'+c.id])D.open=true;const sm=el('summary');add(sm,el('span','sh3',c.name),el('span','chip',String(c.threadIds.filter(id=>thrOf(id)).length)));add(D,sm,el('p','dim thcs',c.summary));s.appendChild(D);const L=el('div','thlist');
   for(const id of c.threadIds){const t=thrOf(id);if(!t)continue;const a=el('div','thitem');const tl=el('a','thtitle',t.title);tl.href='#/prophecy/t/'+t.id;a.appendChild(tl);
    const m=el('span','thmeta');m.appendChild(document.createTextNode(t.prophecy.map(labelR).join(', ')+'  ·  '+(t.fulfillment.length?t.fulfillment.map(labelR).join(', '):(t.fulfillmentStatus==='unsettled'?'Unsettled':''))));a.appendChild(m);
    const tg=el('span','thtags');tg.appendChild(tag(t.confidence==='explicit'?'Explicit':'Traditional',t.confidence));if(t.disputed)tg.appendChild(tag('Disputed','disp',t.disputeNote));a.appendChild(tg);L.appendChild(a)}
-  s.appendChild(L)}
+  D.appendChild(L)}
  const lg=PT.confidenceLegend||{};if(lg.explicit||lg.traditional){const d=el('div','thlegend');if(lg.explicit)d.appendChild(subtle('Explicit: '+lg.explicit));if(lg.traditional)d.appendChild(subtle('Traditional: '+lg.traditional));s.appendChild(d)}
  C.view.replaceChildren(s)}
 async function prophecyThread(id){const t=thrOf(id);if(!t)return prophecyList();const c=catOf(t.category);const s=page('#/prophecy/'+t.category);
@@ -51,7 +52,7 @@ async function prophecyThread(id){const t=thrOf(id);if(!t)return prophecyList();
 /* ---------- Follow the thread ---------- */
 const chainOf=id=>FT.chains.find(c=>c.id===id);
 function followList(){const s=page('#/');add(s,el('p','eyebrow','Study'),el('h1','display sm','Follow the Thread'),el('p','dim',FT.chains.length+' theme chains across the Bible, with stops in Bible order. Open a chain and step through its stops.'));
- const L=el('div','thlist');for(const c of FT.chains){const a=el('a','thitem');a.href='#/follow-thread/'+c.id+'/1';add(a,el('b','',c.title),el('span','thmeta',c.summary),el('span','thmeta',c.stops.length+' stops'));L.appendChild(a)}s.appendChild(L);C.view.replaceChildren(s)}
+ const L=el('div','thlist');for(const c of FT.chains){const a=el('a','thitem');a.href='#/follow-thread/'+c.id+'/1';{/* 0.1.58: the stop count is its own chip beside the title */const hd=el('span','thhd');add(hd,el('b','',c.title),el('span','cntchip',c.stops.length+' stops'));add(a,hd,el('span','thmeta',c.summary))}L.appendChild(a)}s.appendChild(L);C.view.replaceChildren(s)}
 async function followChain(id,n){const c=chainOf(id);if(!c)return followList();const N=c.stops.length;n=Math.min(Math.max(parseInt(n,10)||1,1),N);const st=c.stops[n-1];
  const s=page('#/follow-thread');add(s,el('p','eyebrow','Follow the Thread'),el('h1','display sm',c.title),el('p','dim',c.summary));
  const prog=el('div','thprog');const bar=el('i');bar.style.width=Math.round(n/N*100)+'%';prog.appendChild(bar);s.appendChild(prog);

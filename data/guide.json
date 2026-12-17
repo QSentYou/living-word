@@ -321,6 +321,21 @@
     "Tap Try it to open that part of the app."
    ],
    "try": "#/guide"
+  },
+  {
+   "id": "watch",
+   "title": "Watch",
+   "icon": "film",
+   "routes": [
+    "watch"
+   ],
+   "line": "Sermons on the passages you are reading.",
+   "steps": [
+    "Open Watch from Explore.",
+    "Pick a sermon from a row, or use Watch on this passage in the reader.",
+    "Write sermon notes under the video; they stay on this device."
+   ],
+   "try": "#/watch"
   }
  ],
  "tour": [

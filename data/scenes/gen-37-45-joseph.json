@@ -1,623 +1,629 @@
 {
-  "id": "gen-37-45-joseph",
-  "version": 1,
-  "title": "Joseph: Sold, then Revealed",
-  "ref": "Genesis 37–45",
-  "deepLink": "#/scene/gen-37-45-joseph",
-  "picker": "beats",
-  "end": {
-    "eyebrow": "Genesis 37 – 45",
-    "title": "God Did Send Me before You",
-    "read": "Read Genesis 37"
-  },
-  "book": "Gen",
-  "bookName": "Genesis",
-  "shots": [
-    {
-      "id": "b1",
-      "label": "A Coat of Many Colours",
-      "sub": "Genesis 37:3–4",
-      "art": "art/joseph/jo1-coat.jpg",
-      "camera": {
-        "from": {
-          "fx": 0.5,
-          "fy": 0.5,
-          "z": 1.04
-        },
-        "to": {
-          "fx": 0.5,
-          "fy": 0.55,
-          "z": 1.12
-        }
-      },
-      "captions": [
-        "Gen.37.3",
-        "Gen.37.4"
-      ],
-      "capStart": 5.5,
-      "audio": [
-        {
-          "at": 0,
-          "cue": "sfx",
-          "src": "audio/jo-b1.mp3",
-          "vol": 0.42
-        }
-      ],
-      "layers": [
-        {
-          "kit": "image"
-        },
-        {
-          "kit": "bloom",
-          "x": 0.62,
-          "y": 0.12,
-          "r": 0.25,
-          "color": "#ffd8a0",
-          "intensity": 0.25,
-          "pulse": 0.1
-        },
-        {
-          "kit": "dust",
-          "count": 6,
-          "color": "#f0d8b0"
-        }
-      ],
-      "subject": [
-        14,
-        4,
-        86,
-        94
-      ],
-      "fitWidth": true
+ "id": "gen-37-45-joseph",
+ "version": 1,
+ "title": "Joseph: Sold, then Revealed",
+ "ref": "Genesis 37–45",
+ "deepLink": "#/scene/gen-37-45-joseph",
+ "picker": "beats",
+ "end": {
+  "eyebrow": "Genesis 37 – 45",
+  "title": "God Did Send Me before You",
+  "read": "Read Genesis 37"
+ },
+ "book": "Gen",
+ "bookName": "Genesis",
+ "shots": [
+  {
+   "id": "b1",
+   "label": "A Coat of Many Colours",
+   "sub": "Genesis 37:3–4",
+   "art": "art/joseph/jo1-coat.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.04
     },
-    {
-      "id": "b2",
-      "label": "Hear, I Pray You, This Dream",
-      "sub": "Genesis 37:5–11",
-      "art": "art/joseph/jo2-dreams.jpg",
-      "camera": {
-        "from": {
-          "fx": 0.5,
-          "fy": 0.5,
-          "z": 1.04
-        },
-        "to": {
-          "fx": 0.5,
-          "fy": 0.55,
-          "z": 1.12
-        }
-      },
-      "captions": [
-        "Gen.37.5",
-        "Gen.37.6",
-        "Gen.37.7",
-        "Gen.37.9",
-        "Gen.37.10",
-        "Gen.37.11"
-      ],
-      "capStart": 5.5,
-      "audio": [
-        {
-          "at": 0,
-          "cue": "sfx",
-          "src": "audio/jo-b2.mp3",
-          "vol": 0.42
-        }
-      ],
-      "layers": [
-        {
-          "kit": "image"
-        },
-        {
-          "kit": "bloom",
-          "x": 0.55,
-          "y": 0.15,
-          "r": 0.25,
-          "color": "#ffc890",
-          "intensity": 0.25,
-          "pulse": 0.1
-        },
-        {
-          "kit": "dust",
-          "count": 5,
-          "color": "#f0d8b0"
-        }
-      ],
-      "subject": [
-        2,
-        8,
-        96,
-        90
-      ],
-      "fitWidth": true
-    },
-    {
-      "id": "b3",
-      "label": "Behold, This Dreamer Cometh",
-      "sub": "Genesis 37:12–20",
-      "art": "art/joseph/jo3-afar.jpg",
-      "camera": {
-        "from": {
-          "fx": 0.5,
-          "fy": 0.5,
-          "z": 1.04
-        },
-        "to": {
-          "fx": 0.5,
-          "fy": 0.55,
-          "z": 1.12
-        }
-      },
-      "captions": [
-        "Gen.37.12",
-        "Gen.37.17",
-        "Gen.37.18",
-        "Gen.37.19",
-        "Gen.37.20"
-      ],
-      "capStart": 5.5,
-      "audio": [
-        {
-          "at": 0,
-          "cue": "sfx",
-          "src": "audio/jo-b3.mp3",
-          "vol": 0.42
-        }
-      ],
-      "layers": [
-        {
-          "kit": "image"
-        },
-        {
-          "kit": "bloom",
-          "x": 0.7,
-          "y": 0.1,
-          "r": 0.22,
-          "color": "#fff0c0",
-          "intensity": 0.25,
-          "pulse": 0.1
-        },
-        {
-          "kit": "mist",
-          "count": 5,
-          "color": "#e8dcc0",
-          "alpha": 0.05
-        },
-        {
-          "kit": "birds",
-          "count": 4,
-          "v0": 0.06,
-          "v1": 0.2
-        }
-      ],
-      "subject": [
-        2,
-        4,
-        96,
-        94
-      ],
-      "fitWidth": true
-    },
-    {
-      "id": "b4",
-      "label": "Cast into the Pit",
-      "sub": "Genesis 37:23–24",
-      "art": "art/joseph/jo4-pit.jpg",
-      "camera": {
-        "from": {
-          "fx": 0.5,
-          "fy": 0.5,
-          "z": 1.04
-        },
-        "to": {
-          "fx": 0.5,
-          "fy": 0.55,
-          "z": 1.12
-        }
-      },
-      "captions": [
-        "Gen.37.23",
-        "Gen.37.24"
-      ],
-      "capStart": 5.5,
-      "audio": [
-        {
-          "at": 0,
-          "cue": "sfx",
-          "src": "audio/jo-b4.mp3",
-          "vol": 0.42
-        }
-      ],
-      "layers": [
-        {
-          "kit": "image"
-        },
-        {
-          "kit": "bloom",
-          "x": 0.5,
-          "y": 0.05,
-          "r": 0.25,
-          "color": "#fff4d8",
-          "intensity": 0.3,
-          "pulse": 0.08
-        },
-        {
-          "kit": "dust",
-          "count": 8,
-          "color": "#f0d8b0"
-        }
-      ],
-      "subject": [
-        4,
-        4,
-        92,
-        92
-      ],
-      "fitWidth": true
-    },
-    {
-      "id": "b5",
-      "label": "Twenty Pieces of Silver",
-      "sub": "Genesis 37:25–29",
-      "art": "art/joseph/jo5-sold.jpg",
-      "camera": {
-        "from": {
-          "fx": 0.5,
-          "fy": 0.5,
-          "z": 1.04
-        },
-        "to": {
-          "fx": 0.5,
-          "fy": 0.55,
-          "z": 1.12
-        }
-      },
-      "captions": [
-        "Gen.37.25",
-        "Gen.37.26",
-        "Gen.37.27",
-        "Gen.37.28",
-        "Gen.37.29"
-      ],
-      "capStart": 5.5,
-      "audio": [
-        {
-          "at": 0,
-          "cue": "sfx",
-          "src": "audio/jo-b5.mp3",
-          "vol": 0.42
-        }
-      ],
-      "layers": [
-        {
-          "kit": "image"
-        },
-        {
-          "kit": "bloom",
-          "x": 0.75,
-          "y": 0.1,
-          "r": 0.25,
-          "color": "#ffc890",
-          "intensity": 0.25,
-          "pulse": 0.1
-        },
-        {
-          "kit": "dust",
-          "count": 8,
-          "color": "#f0d8b0"
-        }
-      ],
-      "subject": [
-        3,
-        4,
-        94,
-        92
-      ],
-      "fitWidth": true
-    },
-    {
-      "id": "b6",
-      "label": "It Is My Son’s Coat",
-      "sub": "Genesis 37:31–35",
-      "art": "art/joseph/jo6-coat-g.jpg",
-      "artFallback": "art/joseph/jo6-coat.jpg",
-      "camera": {
-        "from": {
-          "fx": 0.5,
-          "fy": 0.5,
-          "z": 1.04
-        },
-        "to": {
-          "fx": 0.5,
-          "fy": 0.55,
-          "z": 1.12
-        }
-      },
-      "captions": [
-        "Gen.37.31",
-        "Gen.37.32",
-        "Gen.37.33",
-        "Gen.37.34",
-        "Gen.37.35"
-      ],
-      "capStart": 5.5,
-      "audio": [
-        {
-          "at": 0,
-          "cue": "sfx",
-          "src": "audio/jo-b6.mp3",
-          "vol": 0.42
-        }
-      ],
-      "layers": [
-        {
-          "kit": "image"
-        },
-        {
-          "kit": "bloom",
-          "x": 0.2,
-          "y": 0.5,
-          "r": 0.18,
-          "color": "#ffb070",
-          "intensity": 0.2,
-          "pulse": 0.15
-        },
-        {
-          "kit": "mist",
-          "count": 6,
-          "color": "#c8b8a0",
-          "alpha": 0.05
-        }
-      ],
-      "subject": [
-        30,
-        5,
-        40,
-        93
-      ],
-      "fitWidth": true
-    },
-    {
-      "id": "b7",
-      "label": "Over All the Land of Egypt",
-      "sub": "Genesis 41:41–43",
-      "art": "art/joseph/jo7-ruler.jpg",
-      "camera": {
-        "from": {
-          "fx": 0.5,
-          "fy": 0.5,
-          "z": 1.04
-        },
-        "to": {
-          "fx": 0.5,
-          "fy": 0.55,
-          "z": 1.12
-        }
-      },
-      "captions": [
-        "Gen.41.41",
-        "Gen.41.42",
-        "Gen.41.43"
-      ],
-      "capStart": 5.5,
-      "audio": [
-        {
-          "at": 0,
-          "cue": "sfx",
-          "src": "audio/jo-b7.mp3",
-          "vol": 0.42
-        }
-      ],
-      "layers": [
-        {
-          "kit": "image"
-        },
-        {
-          "kit": "rays",
-          "x": 0.45,
-          "y": 0,
-          "color": "#fff2c8",
-          "intensity": 0.15,
-          "count": 10,
-          "grow": 3
-        },
-        {
-          "kit": "bloom",
-          "x": 0.42,
-          "y": 0.25,
-          "r": 0.22,
-          "color": "#ffe8b0",
-          "intensity": 0.25,
-          "pulse": 0.1
-        }
-      ],
-      "subject": [
-        3,
-        4,
-        94,
-        94
-      ],
-      "fitWidth": true
-    },
-    {
-      "id": "b8",
-      "label": "They Bowed Down before Him",
-      "sub": "Genesis 42:3–9",
-      "art": "art/joseph/jo8-bowed.jpg",
-      "camera": {
-        "from": {
-          "fx": 0.5,
-          "fy": 0.5,
-          "z": 1.04
-        },
-        "to": {
-          "fx": 0.5,
-          "fy": 0.55,
-          "z": 1.12
-        }
-      },
-      "captions": [
-        "Gen.42.3",
-        "Gen.42.6",
-        "Gen.42.7",
-        "Gen.42.8",
-        "Gen.42.9"
-      ],
-      "capStart": 5.5,
-      "audio": [
-        {
-          "at": 0,
-          "cue": "sfx",
-          "src": "audio/jo-b8.mp3",
-          "vol": 0.42
-        }
-      ],
-      "layers": [
-        {
-          "kit": "image"
-        },
-        {
-          "kit": "bloom",
-          "x": 0.3,
-          "y": 0.25,
-          "r": 0.22,
-          "color": "#ffe0a8",
-          "intensity": 0.25,
-          "pulse": 0.1
-        },
-        {
-          "kit": "dust",
-          "count": 6,
-          "color": "#f0d8b0"
-        }
-      ],
-      "subject": [
-        2,
-        3,
-        96,
-        94
-      ],
-      "fitWidth": true
-    },
-    {
-      "id": "b9",
-      "label": "I Am Joseph",
-      "sub": "Genesis 45:1–4",
-      "art": "art/joseph/jo9-iamjoseph.jpg",
-      "camera": {
-        "from": {
-          "fx": 0.5,
-          "fy": 0.5,
-          "z": 1.04
-        },
-        "to": {
-          "fx": 0.5,
-          "fy": 0.55,
-          "z": 1.12
-        }
-      },
-      "captions": [
-        "Gen.45.1",
-        "Gen.45.2",
-        "Gen.45.3",
-        "Gen.45.4"
-      ],
-      "capStart": 5.5,
-      "audio": [
-        {
-          "at": 0,
-          "cue": "sfx",
-          "src": "audio/jo-b9.mp3",
-          "vol": 0.42
-        }
-      ],
-      "layers": [
-        {
-          "kit": "image"
-        },
-        {
-          "kit": "rays",
-          "x": 0.76,
-          "y": 0,
-          "color": "#fff2c8",
-          "intensity": 0.15,
-          "count": 8,
-          "grow": 3
-        },
-        {
-          "kit": "bloom",
-          "x": 0.62,
-          "y": 0.3,
-          "r": 0.22,
-          "color": "#ffe0a8",
-          "intensity": 0.25,
-          "pulse": 0.1
-        }
-      ],
-      "subject": [
-        2,
-        12,
-        96,
-        86
-      ],
-      "fitWidth": true
-    },
-    {
-      "id": "b10",
-      "label": "He Fell upon Benjamin’s Neck",
-      "sub": "Genesis 45:14–15",
-      "art": "art/joseph/jo10-embrace.jpg",
-      "camera": {
-        "from": {
-          "fx": 0.5,
-          "fy": 0.5,
-          "z": 1.04
-        },
-        "to": {
-          "fx": 0.5,
-          "fy": 0.55,
-          "z": 1.12
-        }
-      },
-      "captions": [
-        "Gen.45.14",
-        "Gen.45.15"
-      ],
-      "capStart": 5.5,
-      "audio": [
-        {
-          "at": 0,
-          "cue": "sfx",
-          "src": "audio/jo-b10.mp3",
-          "vol": 0.42
-        }
-      ],
-      "layers": [
-        {
-          "kit": "image"
-        },
-        {
-          "kit": "bloom",
-          "x": 0.48,
-          "y": 0.25,
-          "r": 0.25,
-          "color": "#ffd8a0",
-          "intensity": 0.3,
-          "pulse": 0.1
-        },
-        {
-          "kit": "dust",
-          "count": 4,
-          "color": "#f0d8b0"
-        }
-      ],
-      "subject": [
-        2,
-        6,
-        96,
-        92
-      ],
-      "fitWidth": true
+    "to": {
+     "fx": 0.5,
+     "fy": 0.55,
+     "z": 1.12
     }
-  ]
+   },
+   "captions": [
+    "Gen.37.3",
+    "Gen.37.4"
+   ],
+   "capStart": 5.5,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/jo-b1.mp3",
+     "vol": 0.42
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "bloom",
+     "x": 0.62,
+     "y": 0.12,
+     "r": 0.25,
+     "color": "#ffd8a0",
+     "intensity": 0.25,
+     "pulse": 0.1
+    },
+    {
+     "kit": "dust",
+     "count": 6,
+     "color": "#f0d8b0"
+    }
+   ],
+   "subject": [
+    4.3,
+    7.2,
+    90.4,
+    77.8
+   ],
+   "fitWidth": true
+  },
+  {
+   "id": "b2",
+   "label": "Hear, I Pray You, This Dream",
+   "sub": "Genesis 37:5–11",
+   "art": "art/joseph/jo2-dreams.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.04
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.55,
+     "z": 1.12
+    }
+   },
+   "captions": [
+    "Gen.37.5",
+    "Gen.37.6",
+    "Gen.37.7",
+    "Gen.37.9",
+    "Gen.37.10",
+    "Gen.37.11"
+   ],
+   "capStart": 5.5,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/jo-b2.mp3",
+     "vol": 0.42
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "bloom",
+     "x": 0.55,
+     "y": 0.15,
+     "r": 0.25,
+     "color": "#ffc890",
+     "intensity": 0.25,
+     "pulse": 0.1
+    },
+    {
+     "kit": "dust",
+     "count": 5,
+     "color": "#f0d8b0"
+    }
+   ],
+   "subject": [
+    11.6,
+    10.3,
+    83.4,
+    84.7
+   ],
+   "fitWidth": true
+  },
+  {
+   "id": "b3",
+   "label": "Behold, This Dreamer Cometh",
+   "sub": "Genesis 37:12–20",
+   "art": "art/joseph/jo3-afar.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.04
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.55,
+     "z": 1.12
+    }
+   },
+   "captions": [
+    "Gen.37.12",
+    "Gen.37.17",
+    "Gen.37.18",
+    "Gen.37.19",
+    "Gen.37.20"
+   ],
+   "capStart": 5.5,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/jo-b3.mp3",
+     "vol": 0.42
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "bloom",
+     "x": 0.7,
+     "y": 0.1,
+     "r": 0.22,
+     "color": "#fff0c0",
+     "intensity": 0.25,
+     "pulse": 0.1
+    },
+    {
+     "kit": "mist",
+     "count": 5,
+     "color": "#e8dcc0",
+     "alpha": 0.05
+    },
+    {
+     "kit": "birds",
+     "count": 4,
+     "v0": 0.06,
+     "v1": 0.2
+    }
+   ],
+   "subject": [
+    12.2,
+    6.5,
+    80.8,
+    68.0
+   ],
+   "fitWidth": true
+  },
+  {
+   "id": "b4",
+   "label": "Cast into the Pit",
+   "sub": "Genesis 37:23–24",
+   "art": "art/joseph/jo4-pit.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.04
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.55,
+     "z": 1.12
+    }
+   },
+   "captions": [
+    "Gen.37.23",
+    "Gen.37.24"
+   ],
+   "capStart": 5.5,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/jo-b4.mp3",
+     "vol": 0.42
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "bloom",
+     "x": 0.5,
+     "y": 0.05,
+     "r": 0.25,
+     "color": "#fff4d8",
+     "intensity": 0.3,
+     "pulse": 0.08
+    },
+    {
+     "kit": "dust",
+     "count": 8,
+     "color": "#f0d8b0"
+    }
+   ],
+   "subject": [
+    14.7,
+    2.4,
+    79.3,
+    97.5
+   ],
+   "fitWidth": true
+  },
+  {
+   "id": "b5",
+   "label": "Twenty Pieces of Silver",
+   "sub": "Genesis 37:25–29",
+   "art": "art/joseph/jo5-sold.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.04
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.55,
+     "z": 1.12
+    }
+   },
+   "captions": [
+    "Gen.37.25",
+    "Gen.37.26",
+    "Gen.37.27",
+    "Gen.37.28",
+    "Gen.37.29"
+   ],
+   "capStart": 5.5,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/jo-b5.mp3",
+     "vol": 0.42
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "bloom",
+     "x": 0.75,
+     "y": 0.1,
+     "r": 0.25,
+     "color": "#ffc890",
+     "intensity": 0.25,
+     "pulse": 0.1
+    },
+    {
+     "kit": "dust",
+     "count": 8,
+     "color": "#f0d8b0"
+    }
+   ],
+   "subject": [
+    0.5,
+    15.0,
+    95.1,
+    55.0
+   ],
+   "fitWidth": true
+  },
+  {
+   "id": "b6",
+   "label": "It Is My Son’s Coat",
+   "sub": "Genesis 37:31–35",
+   "art": "art/joseph/jo6-coat-g.jpg",
+   "artFallback": "art/joseph/jo6-coat.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.04
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.55,
+     "z": 1.12
+    }
+   },
+   "captions": [
+    "Gen.37.31",
+    "Gen.37.32",
+    "Gen.37.33",
+    "Gen.37.34",
+    "Gen.37.35"
+   ],
+   "capStart": 5.5,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/jo-b6.mp3",
+     "vol": 0.42
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "bloom",
+     "x": 0.2,
+     "y": 0.5,
+     "r": 0.18,
+     "color": "#ffb070",
+     "intensity": 0.2,
+     "pulse": 0.15
+    },
+    {
+     "kit": "mist",
+     "count": 6,
+     "color": "#c8b8a0",
+     "alpha": 0.05
+    }
+   ],
+   "subject": [
+    13.5,
+    1.9,
+    69.6,
+    25.0
+   ],
+   "fitWidth": true,
+   "subjectFallback": [
+    11.9,
+    6.4,
+    76.3,
+    88.6
+   ]
+  },
+  {
+   "id": "b7",
+   "label": "Over All the Land of Egypt",
+   "sub": "Genesis 41:41–43",
+   "art": "art/joseph/jo7-ruler.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.04
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.55,
+     "z": 1.12
+    }
+   },
+   "captions": [
+    "Gen.41.41",
+    "Gen.41.42",
+    "Gen.41.43"
+   ],
+   "capStart": 5.5,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/jo-b7.mp3",
+     "vol": 0.42
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "rays",
+     "x": 0.45,
+     "y": 0,
+     "color": "#fff2c8",
+     "intensity": 0.15,
+     "count": 10,
+     "grow": 3
+    },
+    {
+     "kit": "bloom",
+     "x": 0.42,
+     "y": 0.25,
+     "r": 0.22,
+     "color": "#ffe8b0",
+     "intensity": 0.25,
+     "pulse": 0.1
+    }
+   ],
+   "subject": [
+    0.0,
+    7.2,
+    99.9,
+    92.7
+   ],
+   "fitWidth": true
+  },
+  {
+   "id": "b8",
+   "label": "They Bowed Down before Him",
+   "sub": "Genesis 42:3–9",
+   "art": "art/joseph/jo8-bowed.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.04
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.55,
+     "z": 1.12
+    }
+   },
+   "captions": [
+    "Gen.42.3",
+    "Gen.42.6",
+    "Gen.42.7",
+    "Gen.42.8",
+    "Gen.42.9"
+   ],
+   "capStart": 5.5,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/jo-b8.mp3",
+     "vol": 0.42
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "bloom",
+     "x": 0.3,
+     "y": 0.25,
+     "r": 0.22,
+     "color": "#ffe0a8",
+     "intensity": 0.25,
+     "pulse": 0.1
+    },
+    {
+     "kit": "dust",
+     "count": 6,
+     "color": "#f0d8b0"
+    }
+   ],
+   "subject": [
+    0.0,
+    0.0,
+    99.9,
+    99.9
+   ],
+   "fitWidth": true
+  },
+  {
+   "id": "b9",
+   "label": "I Am Joseph",
+   "sub": "Genesis 45:1–4",
+   "art": "art/joseph/jo9-iamjoseph.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.04
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.55,
+     "z": 1.12
+    }
+   },
+   "captions": [
+    "Gen.45.1",
+    "Gen.45.2",
+    "Gen.45.3",
+    "Gen.45.4"
+   ],
+   "capStart": 5.5,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/jo-b9.mp3",
+     "vol": 0.42
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "rays",
+     "x": 0.76,
+     "y": 0,
+     "color": "#fff2c8",
+     "intensity": 0.15,
+     "count": 8,
+     "grow": 3
+    },
+    {
+     "kit": "bloom",
+     "x": 0.62,
+     "y": 0.3,
+     "r": 0.22,
+     "color": "#ffe0a8",
+     "intensity": 0.25,
+     "pulse": 0.1
+    }
+   ],
+   "subject": [
+    0.0,
+    13.9,
+    99.9,
+    86.0
+   ],
+   "fitWidth": true
+  },
+  {
+   "id": "b10",
+   "label": "He Fell upon Benjamin’s Neck",
+   "sub": "Genesis 45:14–15",
+   "art": "art/joseph/jo10-embrace.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.04
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.55,
+     "z": 1.12
+    }
+   },
+   "captions": [
+    "Gen.45.14",
+    "Gen.45.15"
+   ],
+   "capStart": 5.5,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/jo-b10.mp3",
+     "vol": 0.42
+    }
+   ],
+   "layers": [
+    {
+     "kit": "image"
+    },
+    {
+     "kit": "bloom",
+     "x": 0.48,
+     "y": 0.25,
+     "r": 0.25,
+     "color": "#ffd8a0",
+     "intensity": 0.3,
+     "pulse": 0.1
+    },
+    {
+     "kit": "dust",
+     "count": 4,
+     "color": "#f0d8b0"
+    }
+   ],
+   "subject": [
+    4.2,
+    5.0,
+    84.9,
+    94.9
+   ],
+   "fitWidth": true
+  }
+ ]
 }

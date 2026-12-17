@@ -224,6 +224,7 @@
   "dugup.image.pilate-stone": true,
   "dugup.image.pool-of-bethesda": true,
   "feature.readerPlaceLinks": true,
+  "feature.watch": false,
   "scene.1sam-17-david-goliath.b8": true,
   "scene.1sam-17-david-goliath.b9": true,
   "scene.gen-22-abraham-isaac.b5": true,
@@ -232,7 +233,8 @@
   "portrait.benjamin": true,
   "scene.exod-7-12-plagues-passover.b3": true,
   "scene.exod-7-12-plagues-passover.b11": true,
-  "scene.exod-19-32-sinai-golden-calf.b12": false
+  "scene.exod-19-32-sinai-golden-calf.b11": false,
+  "scene.gen-18-19-sodom.b9": false
  },
  "captions": {
   "angel.cherubim": "A painted interpretation of Ezekiel 1:5–11 and 10:14: four faces (a man, a lion, an ox and an eagle), four wings, the hands of a man under the wings, straight legs and feet like a calf’s, gleaming like burnished brass, amid fire and burning coals. The faces are drawn together so all four can be seen; the text sets them on the four sides.",

@@ -80,6 +80,70 @@
   "file": "data/scenes/gen-11-babel.json"
  },
  {
+  "id": "gen-12-call-of-abram",
+  "title": "The Call of Abram",
+  "status": "ready",
+  "file": "data/scenes/gen-12-call-of-abram.json",
+  "ranges": [
+   [
+    "Gen",
+    11,
+    27,
+    12,
+    9
+   ]
+  ],
+  "deepLink": "#/scene/gen-12-call-of-abram"
+ },
+ {
+  "id": "gen-18-19-sodom",
+  "title": "Sodom and Gomorrah",
+  "status": "ready",
+  "file": "data/scenes/gen-18-19-sodom.json",
+  "ranges": [
+   [
+    "Gen",
+    18,
+    1,
+    19,
+    29
+   ]
+  ],
+  "deepLink": "#/scene/gen-18-19-sodom"
+ },
+ {
+  "id": "gen-28-jacobs-ladder",
+  "title": "Jacob's Ladder",
+  "status": "ready",
+  "file": "data/scenes/gen-28-jacobs-ladder.json",
+  "ranges": [
+   [
+    "Gen",
+    28,
+    10,
+    28,
+    22
+   ]
+  ],
+  "deepLink": "#/scene/gen-28-jacobs-ladder"
+ },
+ {
+  "id": "gen-32-jacob-wrestles",
+  "title": "Peniel: Jacob Wrestles",
+  "status": "ready",
+  "file": "data/scenes/gen-32-jacob-wrestles.json",
+  "ranges": [
+   [
+    "Gen",
+    32,
+    22,
+    32,
+    32
+   ]
+  ],
+  "deepLink": "#/scene/gen-32-jacob-wrestles"
+ },
+ {
   "id": "exod-3-burning-bush",
   "title": "The Burning Bush",
   "status": "ready",
