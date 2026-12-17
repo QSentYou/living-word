@@ -83,6 +83,21 @@
    "try": "#/people"
   },
   {
+   "id": "fear-not",
+   "title": "Fear Not",
+   "icon": "book",
+   "routes": [
+    "fear-not"
+   ],
+   "line": "2 Timothy 1:7, the story of Timothy, and twelve Fear Not moments in Scripture.",
+   "steps": [
+    "Open Explore and tap Fear Not, then switch between KJV and BSB.",
+    "Tap a verse reference to read it in the Reader; the gold X or Back returns to the same spot.",
+    "Tap a person chip to open their profile."
+   ],
+   "try": "#/fear-not"
+  },
+  {
    "id": "plans",
    "title": "Plans",
    "icon": "plan",
