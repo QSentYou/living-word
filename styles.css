@@ -1125,3 +1125,6 @@ body.bugon #bugbtn{opacity:0;pointer-events:none}
 #bugpanel .bugacts{display:flex;gap:6px;flex:none}
 
 #bugpanel .x{background:none;border:0;border-radius:0;box-shadow:none;width:44px;height:44px}#bugpanel .x svg{width:20px;height:20px;stroke:#d9b56a;stroke-width:1.5}#bugpanel .x:active svg{filter:drop-shadow(0 0 4px #d9b56a99)}
+
+/* 0.1.67: the place opened from a link is highlighted in red so it stands out from the other pins */
+.plin .pin.hi i,.pin.hi i{width:18px!important;height:18px!important;background:#e02020!important;border:2px solid #fff!important;box-shadow:0 0 0 4px rgba(224,32,32,.55),0 0 16px rgba(224,32,32,.95)!important;animation:plhired 1.8s ease-in-out infinite!important}.plin .pin.hi span,.pin.hi span{color:#fff!important;border-color:#e02020!important}.plcl.hi{background:#e02020!important;color:#fff!important;border-color:#fff!important;box-shadow:0 0 0 4px rgba(224,32,32,.55),0 0 16px rgba(224,32,32,.95)!important}.plcl.hi .plcl-lb{color:#fff;border-color:#e02020}@keyframes plhired{0%,100%{box-shadow:0 0 0 4px rgba(224,32,32,.55),0 0 14px rgba(224,32,32,.9)}50%{box-shadow:0 0 0 10px rgba(224,32,32,.15),0 0 20px rgba(224,32,32,1)}}

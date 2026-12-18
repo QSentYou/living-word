@@ -1,4 +1,5 @@
-/* 0.1.66: Subtle scarab bug-report button and local-first report panel.
+/* 0.1.67: Subtle scarab bug-report button, local-first report panel, and Combine reports export.
+   0.1.66: Subtle scarab bug-report button and local-first report panel.
    Uses Bezalel's scarab graphic, icons/scarab.svg. */
 const SCARAB_IMG='<img src="icons/scarab.svg" alt="" width="20" height="20" decoding="async">';
 const CATS=['Historical accuracy','Graphic','UI','Other'];
@@ -283,13 +284,52 @@ export function initBug({I,toast,pushPanel,dropPanel,build,scene}){
     toast('Saved on device & downloaded');
   };
 
+  const REPORT_EMAIL='sicbot+livingword@mail.grokbot.com';
+
+  const exportAll=async()=>{
+    const rows=await listReports();
+    if(!rows.length){toast('No saved reports to combine');return}
+    const ordered=rows.slice().sort((a,b)=>(a.ts||0)-(b.ts||0));
+    const parts=ordered.map((r,i)=>{
+      const when=r.createdAt||new Date(r.ts||Date.now()).toISOString();
+      return '<section class="rep"><h2>'+(i+1)+'. '+esc(r.category||'Other')+'</h2>'+
+        '<p><b>When:</b> '+esc(when)+'<br><b>Build:</b> '+esc(r.build||'unknown')+'<br><b>Screen:</b> '+esc(r.route||'')+' ('+esc(r.viewport||'')+')<br><b>Page:</b> '+esc(r.title||'')+'</p>'+
+        '<p><b>Note:</b> '+(r.note?esc(r.note):'(no note)')+'</p>'+
+        (r.screenshot?'<img src="'+esc(r.screenshot)+'" alt="Screenshot for report '+(i+1)+'">':'<p>(no screenshot)</p>')+
+      '</section>';
+    }).join('');
+    const html='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Living Word bug reports ('+ordered.length+')</title>'+
+      '<style>body{font-family:Georgia,serif;max-width:900px;margin:24px auto;padding:0 16px;background:#161310;color:#f7e4b2}h1,h2{color:#f0cc7a}.rep{border-top:1px solid #5a4d2c;padding:16px 0}img{max-width:100%;height:auto;border:1px solid #5a4d2c}</style></head><body>'+
+      '<h1>Living Word bug reports</h1><p>'+ordered.length+' report'+(ordered.length===1?'':'s')+' saved on this device. Combined '+esc(new Date().toISOString())+'.</p>'+
+      '<p>Send this file to '+esc(REPORT_EMAIL)+'.</p>'+parts+'</body></html>';
+    const stamp=new Date().toISOString().replace(/[:.]/g,'-').slice(0,19);
+    const name='living-word-bug-reports-'+stamp+'.html';
+    const blob=new Blob([html],{type:'text/html'});
+    if(canShareFiles()){
+      const f=new File([blob],name,{type:'text/html'});
+      try{
+        if(navigator.canShare({files:[f]})){
+          await navigator.share({title:'Living Word bug reports',text:'Combined Living Word bug reports. Please send to '+REPORT_EMAIL,files:[f]});
+          toast('Combined '+ordered.length+' reports');
+          return;
+        }
+      }catch(e){
+        if(e&&e.name==='AbortError'){toast('Combined file was not shared');return}
+      }
+    }
+    triggerDownload(blob,name);
+    toast('Saved '+ordered.length+' reports in one file');
+  };
+
   const renderSaved=async()=>{
     const box=panel.querySelector('#bugsaved');
     if(!box)return;
     const rows=await listReports();
     if(!rows.length){box.innerHTML='';return}
-    box.innerHTML='<details class="buglist"><summary>Saved on this device ('+rows.length+')</summary>'+
-      rows.slice(0,12).map(r=>'<div class="bugrow"><div><strong>'+esc(r.category)+'</strong> <span class="dim tiny">'+esc(r.route)+' · '+new Date(r.ts).toLocaleString()+'</span>'+(r.note?'<p class="tiny">'+esc(r.note.slice(0,120))+'</p>':'')+'</div><div class="bugacts"><button type="button" class="btn sm" data-bug="dl" data-id="'+esc(r.id)+'">Export</button><button type="button" class="btn sm" data-bug="del" data-id="'+esc(r.id)+'">Delete</button></div></div>').join('')+
+    box.innerHTML='<details class="buglist" open><summary>Saved on this device ('+rows.length+')</summary>'+
+      '<div class="row bugbtns"><button type="button" class="btn gold" data-bug="all">Combine reports</button></div>'+
+      '<p class="dim tiny bugdest">Save all '+rows.length+' saved report'+(rows.length===1?'':'s')+' as one file, then email it to <a href="mailto:'+REPORT_EMAIL+'?subject='+encodeURIComponent('Living Word bug reports')+'">'+REPORT_EMAIL+'</a>.</p>'+
+      rows.map(r=>'<div class="bugrow"><div><strong>'+esc(r.category)+'</strong> <span class="dim tiny">'+esc(r.route)+' · '+new Date(r.ts).toLocaleString()+'</span>'+(r.note?'<p class="tiny">'+esc(r.note.slice(0,120))+'</p>':'')+'</div><div class="bugacts"><button type="button" class="btn sm" data-bug="dl" data-id="'+esc(r.id)+'">Export</button><button type="button" class="btn sm" data-bug="del" data-id="'+esc(r.id)+'">Delete</button></div></div>').join('')+
     '</details>';
   };
 
@@ -356,6 +396,7 @@ export function initBug({I,toast,pushPanel,dropPanel,build,scene}){
       renderSaved();
       return;
     }
+    if(act==='all'){await exportAll();return}
     if(act==='dl'||act==='del'){
       const rows=await listReports();
       const rec=rows.find(r=>r.id===b.dataset.id);
