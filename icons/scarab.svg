@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <!-- Muted antique gold gradients suited for subtle low-contrast dark/gold UI -->
+    <linearGradient id="goldMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e3c785"/>
+      <stop offset="45%" stop-color="#c49e56"/>
+      <stop offset="100%" stop-color="#876630"/>
+    </linearGradient>
+    <linearGradient id="goldSubtle" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#d4b36d"/>
+      <stop offset="100%" stop-color="#7c5d2a"/>
+    </linearGradient>
+    <linearGradient id="shellDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3a301f"/>
+      <stop offset="50%" stop-color="#231c13"/>
+      <stop offset="100%" stop-color="#14110d"/>
+    </linearGradient>
+    <linearGradient id="shellWing" x1="15%" y1="5%" x2="85%" y2="95%">
+      <stop offset="0%" stop-color="#4a3c24"/>
+      <stop offset="40%" stop-color="#292116"/>
+      <stop offset="100%" stop-color="#16130e"/>
+    </linearGradient>
+    <radialGradient id="orbGrad" cx="38%" cy="34%" r="62%">
+      <stop offset="0%" stop-color="#f0d79a"/>
+      <stop offset="55%" stop-color="#b89048"/>
+      <stop offset="100%" stop-color="#6e5022"/>
+    </radialGradient>
+    <radialGradient id="sheen" cx="35%" cy="25%" r="60%">
+      <stop offset="0%" stop-color="#f3dca6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#f3dca6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Tiny sacred sun-orb held aloft between front legs (classic Egyptian khepri motif) -->
+  <circle cx="256" cy="76" r="34" fill="url(#orbGrad)" stroke="#d9b56a" stroke-width="5"/>
+  <circle cx="246" cy="66" r="10" fill="#f7e6bd" opacity="0.45"/>
+
+  <!-- === SIX JOINTED SCARAB LEGS (symmetrical, crisp at small sizes) === -->
+  <g fill="none" stroke="url(#goldMain)" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Front legs cradling the sun-orb -->
+    <path d="M 200 185 C 155 160, 145 112, 184 88 C 198 79, 212 78, 222 80" stroke-width="16"/>
+    <path d="M 312 185 C 357 160, 367 112, 328 88 C 314 79, 300 78, 290 80" stroke-width="16"/>
+    <!-- Front tibial spurs (authentic scarab detail) -->
+    <path d="M 162 126 L 142 118 M 169 106 L 152 94" stroke-width="8"/>
+    <path d="M 350 126 L 370 118 M 343 106 L 360 94" stroke-width="8"/>
+
+    <!-- Middle legs -->
+    <path d="M 162 278 C 110 268, 86 244, 72 214 C 66 202, 62 192, 60 184" stroke-width="16"/>
+    <path d="M 350 278 C 402 268, 426 244, 440 214 C 446 202, 450 192, 452 184" stroke-width="16"/>
+
+    <!-- Hind legs -->
+    <path d="M 176 374 C 122 394, 98 424, 96 462" stroke-width="16"/>
+    <path d="M 336 374 C 390 394, 414 424, 416 462" stroke-width="16"/>
+  </g>
+
+  <!-- === HEAD & SCALLOPED CLYPEUS CROWN === -->
+  <!-- Scalloped Egyptian scarab clypeus (head crest) -->
+  <path d="M 206 164
+           C 206 132, 224 118, 240 126
+           C 246 114, 266 114, 272 126
+           C 288 118, 306 132, 306 164
+           Z"
+        fill="url(#shellDark)" stroke="url(#goldMain)" stroke-width="9" stroke-linejoin="round"/>
+
+  <!-- Cute short antennae -->
+  <path d="M 218 134 C 204 120, 198 112, 192 108" fill="none" stroke="#c49e56" stroke-width="7" stroke-linecap="round"/>
+  <path d="M 294 134 C 308 120, 314 112, 320 108" fill="none" stroke="#c49e56" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- Lightly funny touch: subtly wide, curious side-glancing eyes peeking out -->
+  <g>
+    <!-- Left eye -->
+    <circle cx="232" cy="147" r="13.5" fill="#e8d39c" stroke="#9e7a3b" stroke-width="3.5"/>
+    <circle cx="236" cy="145" r="6.2" fill="#12100d"/>
+    <circle cx="238" cy="143" r="2.2" fill="#fff6df"/>
+    <!-- Right eye (slightly smaller/quirky glance) -->
+    <circle cx="280" cy="147" r="12.5" fill="#e8d39c" stroke="#9e7a3b" stroke-width="3.5"/>
+    <circle cx="284" cy="145" r="5.8" fill="#12100d"/>
+    <circle cx="286" cy="143" r="2.0" fill="#fff6df"/>
+  </g>
+
+  <!-- === PRONOTUM (THORAX SHIELD) === -->
+  <path d="M 160 250
+           C 162 182, 200 158, 256 158
+           C 312 158, 350 182, 352 250
+           C 316 264, 196 264, 160 250 Z"
+        fill="url(#shellDark)" stroke="url(#goldMain)" stroke-width="11" stroke-linejoin="round"/>
+  <!-- Egyptian collar / chevron engraving on pronotum -->
+  <path d="M 188 214 C 216 232, 296 232, 324 214" fill="none" stroke="#b8944f" stroke-width="5.5" stroke-linecap="round" opacity="0.8"/>
+  <path d="M 212 190 C 232 202, 280 202, 300 190" fill="none" stroke="#9c7a3d" stroke-width="4" stroke-linecap="round" opacity="0.65"/>
+
+  <!-- === ELYTRA (WING CASES) === -->
+  <path d="M 156 266
+           C 150 374, 192 454, 256 462
+           C 320 454, 362 374, 356 266
+           C 318 280, 194 280, 156 266 Z"
+        fill="url(#shellWing)" stroke="url(#goldMain)" stroke-width="11" stroke-linejoin="round"/>
+
+  <!-- Subtle specular gold sheen on upper left wing -->
+  <ellipse cx="222" cy="336" rx="56" ry="86" fill="url(#sheen)"/>
+
+  <!-- Scutellum triangle at top center of wing cases -->
+  <polygon points="236,274 276,274 256,304" fill="url(#goldMain)"/>
+
+  <!-- Center elytra seam -->
+  <line x1="256" y1="298" x2="256" y2="458" stroke="url(#goldMain)" stroke-width="9" stroke-linecap="round"/>
+
+  <!-- Engraved longitudinal Egyptian striations on left & right wing cases -->
+  <g fill="none" stroke="#b8944f" stroke-width="5" stroke-linecap="round" opacity="0.65">
+    <path d="M 224 294 C 216 350, 220 406, 232 442"/>
+    <path d="M 192 288 C 182 348, 188 400, 208 432"/>
+    <path d="M 288 294 C 296 350, 292 406, 280 442"/>
+    <path d="M 320 288 C 330 348, 324 400, 304 432"/>
+  </g>
+</svg>

@@ -1095,3 +1095,33 @@ body.shon #bnav{display:none}
 
 /* 0.1.64: highlighted map place pin & cluster */
 .pin.hi{z-index:9}.pin.hi i{width:14px;height:14px;background:#f0cc7a;border:2px solid #161310;box-shadow:0 0 0 4px rgba(240,204,122,.45),0 0 14px rgba(240,204,122,.85);animation:plhi 1.8s ease-in-out infinite}.pin.hi span{display:block!important;background:rgba(20,17,13,.92);color:#f7e4b2;border:1px solid #d9b56a;padding:2px 7px;border-radius:6px;font-weight:600;box-shadow:0 2px 8px rgba(0,0,0,.45)}.plcl.hi{z-index:9;box-shadow:0 0 0 4px rgba(240,204,122,.5),0 0 14px rgba(240,204,122,.85);border-color:#f0cc7a}.plcl-lb{position:absolute;left:50%;bottom:calc(100% + 5px);transform:translateX(-50%);white-space:nowrap;background:rgba(20,17,13,.92);color:#f7e4b2;border:1px solid #d9b56a;padding:2px 7px;border-radius:6px;font-size:11px;font-weight:600;pointer-events:none}@keyframes plhi{0%,100%{box-shadow:0 0 0 4px rgba(240,204,122,.45),0 0 12px rgba(240,204,122,.8)}50%{box-shadow:0 0 0 9px rgba(240,204,122,.15),0 0 18px rgba(240,204,122,.95)}}
+
+/* 0.1.66: subtle scarab bug-report button and local-first report panel */
+#bugbtn{position:fixed;right:calc(4px + env(safe-area-inset-right));bottom:calc(8px + env(safe-area-inset-bottom));z-index:48;width:44px;height:44px;padding:0;border:0;background:transparent;display:grid;place-items:center;cursor:pointer;-webkit-tap-highlight-color:transparent}
+body.hasbnav #bugbtn{bottom:calc(58px + env(safe-area-inset-bottom))}
+body.playing #bugbtn{top:calc(8px + env(safe-area-inset-top));left:calc(6px + env(safe-area-inset-left));right:auto;bottom:auto;z-index:60}
+#bugbtn img{width:20px;height:20px;display:block;pointer-events:none;opacity:.34;transition:opacity .2s,filter .2s}
+body.playing #bugbtn img{opacity:.26}
+#bugbtn:hover img,#bugbtn:focus-visible img,#bugbtn:active img{opacity:.92;filter:drop-shadow(0 0 6px #d9b56a99)}
+body.bugon #bugbtn{opacity:0;pointer-events:none}
+#bugpanel{position:fixed;left:0;right:0;top:var(--vvt,0px);height:var(--vvh,100dvh);z-index:75;display:grid;place-items:end center}
+#bugpanel[hidden]{display:none}
+#bugpanel .scrim{position:absolute;inset:0;background:#050403cc;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+#bugpanel .bugcard{position:relative;z-index:1;width:min(540px,100%);max-height:calc(var(--vvh,100dvh) - 20px);overflow-y:auto;background:#12100c;border:1px solid #d9b56a44;border-bottom:0;border-radius:18px 18px 0 0;padding:18px 18px calc(18px + env(safe-area-inset-bottom));box-shadow:0 -8px 40px #000c}
+@media (min-width:640px){#bugpanel{place-items:center}#bugpanel .bugcard{border-bottom:1px solid #d9b56a44;border-radius:18px;max-height:calc(var(--vvh,100dvh) - 36px)}}
+#bugpanel .bugcard h3{margin:4px 36px 6px 0;font-family:var(--serif);font-size:1.35rem;color:#f4e6c8}
+#bugpanel .bugsub{margin:0 0 12px;font-size:.9rem}
+#bugpanel .bugshot{margin:0 0 12px;padding:8px;border:1px solid #d9b56a28;border-radius:12px;background:#0a0907;display:flex;flex-direction:column;gap:6px;align-items:center}
+#bugpanel .bugshot img{max-width:100%;max-height:170px;border-radius:8px;object-fit:contain;border:1px solid #d9b56a22}
+#bugpanel .buglbl{display:block;margin:10px 0 6px}
+#bugpanel .bugcats{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}
+#bugpanel .bugnote{width:100%;box-sizing:border-box;padding:10px 12px;border-radius:10px;border:1px solid #d9b56a38;background:#0b0a08;color:#f1e8d6;font:inherit;font-size:.92rem;resize:vertical}
+#bugpanel .bugnote:focus{outline:none;border-color:#d9b56a99}
+#bugpanel .bugdest{margin:10px 0 12px;line-height:1.4}
+#bugpanel .bugbtns{display:flex;flex-wrap:wrap;gap:10px;margin:0}
+#bugpanel .buglist{margin-top:14px;border-top:1px solid #d9b56a24;padding-top:10px}
+#bugpanel .buglist summary{cursor:pointer;color:#d9b56a;font-size:.86rem}
+#bugpanel .bugrow{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;padding:8px 0;border-bottom:1px solid #d9b56a18}
+#bugpanel .bugacts{display:flex;gap:6px;flex:none}
+
+#bugpanel .x{background:none;border:0;border-radius:0;box-shadow:none;width:44px;height:44px}#bugpanel .x svg{width:20px;height:20px;stroke:#d9b56a;stroke-width:1.5}#bugpanel .x:active svg{filter:drop-shadow(0 0 4px #d9b56a99)}
