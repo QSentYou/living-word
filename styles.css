@@ -1128,3 +1128,34 @@ body.bugon #bugbtn{opacity:0;pointer-events:none}
 
 /* 0.1.67: the place opened from a link is highlighted in red so it stands out from the other pins */
 .plin .pin.hi i,.pin.hi i{width:18px!important;height:18px!important;background:#e02020!important;border:2px solid #fff!important;box-shadow:0 0 0 4px rgba(224,32,32,.55),0 0 16px rgba(224,32,32,.95)!important;animation:plhired 1.8s ease-in-out infinite!important}.plin .pin.hi span,.pin.hi span{color:#fff!important;border-color:#e02020!important}.plcl.hi{background:#e02020!important;color:#fff!important;border-color:#fff!important;box-shadow:0 0 0 4px rgba(224,32,32,.55),0 0 16px rgba(224,32,32,.95)!important}.plcl.hi .plcl-lb{color:#fff;border-color:#e02020}@keyframes plhired{0%,100%{box-shadow:0 0 0 4px rgba(224,32,32,.55),0 0 14px rgba(224,32,32,.9)}50%{box-shadow:0 0 0 10px rgba(224,32,32,.15),0 0 20px rgba(224,32,32,1)}}
+
+/* 0.1.68: Home theme preview. Classic (default) is unchanged; Living Scenes paints scene art behind Home. */
+.htsw{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;font-family:var(--sans)}
+.htswl{display:inline-flex;align-items:center;gap:5px;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#c9b98f;opacity:.85}
+.htswl svg{width:14px;height:14px;stroke:#d9b56a;stroke-width:1.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.htswb{display:inline-flex;padding:2px;border-radius:999px;border:1px solid #d9b56a3d;background:#0b0a08a6}
+.htswb button{min-height:30px;padding:4px 12px;border-radius:999px;font-size:12px;letter-spacing:.04em;color:#cfc4ad;transition:color .25s,background .25s,box-shadow .25s}
+.htswb button.on{color:#1a1408;background:linear-gradient(180deg,#f0d79a,#c9a45a);box-shadow:0 0 10px #d9b56a33}
+.htswb button:focus-visible{outline:1px solid #f0d79a;outline-offset:2px}
+.htsw-home{margin:22px auto 4px;opacity:.9}
+.htsw-set .htswl{display:none}
+.htsrow{flex-wrap:wrap}
+#htbg{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;opacity:0;visibility:hidden;transition:opacity 1.2s ease,visibility 0s linear 1.2s;background:#07060a}
+html.ht-scenes #htbg{opacity:1;visibility:visible;transition:opacity 1.2s ease}
+html.ht-scenes #view{position:relative;z-index:1}
+.htlay{position:absolute;inset:-3%;background-position:center 38%;background-size:cover;background-repeat:no-repeat;opacity:0;transition:opacity 2.6s ease-in-out;transform:scale(1.04);will-change:opacity,transform}
+.htlay.on{opacity:1}
+.htlay.kb.kba{animation:htkbA 30s ease-in-out infinite alternate}
+.htlay.kb.kbb{animation:htkbB 30s ease-in-out infinite alternate}
+#htbg:not(.live) .htlay{animation-play-state:paused}
+@keyframes htkbA{from{transform:scale(1.04) translate3d(0,0,0)}to{transform:scale(1.13) translate3d(-1.6%,-1.2%,0)}}
+@keyframes htkbB{from{transform:scale(1.12) translate3d(1.4%,1%,0)}to{transform:scale(1.04) translate3d(0,0,0)}}
+.htscrim{position:absolute;inset:0;background:radial-gradient(ellipse 130% 90% at 50% 45%,#07060a1f 0%,#07060a40 75%,#07060a80 100%),linear-gradient(180deg,#07060a8c 0%,#07060a2e 20%,#07060a33 62%,#07060ab3 100%)}
+html.ht-scenes .hh2{background:none}
+html.ht-scenes .hh2 .eyebrow,html.ht-scenes .htswl{text-shadow:0 1px 3px #000,0 0 10px #000d,0 0 22px #000b}
+html.ht-scenes .hht{text-shadow:0 1px 2px #000,0 2px 8px #000e,0 0 26px #000c,0 0 40px #ffe2a050!important}
+html.ht-scenes .votd{background:#0d0a07e0;border-color:#d9b56a77;box-shadow:0 6px 28px #0009}
+html.ht-scenes .hubs a,html.ht-scenes .hubs button{background:#0d0a07e0;border-color:#d9b56a66;box-shadow:0 4px 18px #0008;backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
+html.ht-scenes .hh2 .hcont .btn:not(.gold){background:#0d0a07d6}
+html.ht-scenes .htsw-home .htswb{background:#0b0a08cc}
+@media (prefers-reduced-motion:reduce){.htlay{transition:opacity 1.2s ease;transform:none!important;animation:none!important}}

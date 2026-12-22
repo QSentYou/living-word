@@ -1,5 +1,5 @@
 
-import {qrSvg} from './qr.js?v=0.1.67-5932f064';
+import {qrSvg} from './qr.js?v=0.1.68-681ebc54';import {settingsRow as homeThemeRow} from './hometheme.js?v=0.1.68-681ebc54';
 let C=null;
 let ED={edition:'standard',salt:'',codeHash:''};
 export async function loadEdition(){try{const d=await (await fetch('data/edition.json',{cache:'no-store'})).json();if(d&&typeof d==='object'&&(d.edition==='standard'||d.edition==='teaching'))ED={edition:d.edition,salt:typeof d.salt==='string'?d.salt.slice(0,128):'',codeHash:typeof d.codeHash==='string'?d.codeHash.toLowerCase():''}}catch(e){}}
@@ -87,7 +87,7 @@ async function settings(){await loadEdition();const on=teachOn(),ed=ED.edition==
  +'<div class="setrow"><div><b>Teaching tools</b><p class="dim">'+(on?(ed?'Present, Preach, follow-along QR codes and teaching templates are included in this edition.':'Present, Preach, follow-along QR codes and teaching templates are unlocked on this device.'):'Present, Preach, follow-along QR codes and teaching templates. Locked until a code is entered.')+'</p></div><span class="ttstate'+(on?' on':'')+'">'+(on?'Unlocked':'Locked')+'</span></div>'
  +(on?'<div class="row ttlinks"><a class="btn gold" href="#/split">Split view</a><a class="btn gold" href="#/outlines">Study Builder</a>'+(ed?'':'<button class="btn" data-tt="lock">Lock again</button>')+'</div>':'<div class="row ttlinks"><a class="btn gold" href="#/settings/code">Enter code</a></div>')
  +'<div class="setrow"><div><b>Show landscape hint</b><p class="dim">In portrait, scenes suggest turning the phone sideways, the first 3 times only.</p></div><button class="btn" data-tt="landhint" role="switch" aria-checked="'+((()=>{try{return localStorage.getItem('lw.landHint')!=='off'}catch(e){return true}})()?'true':'false')+'">'+((()=>{try{return localStorage.getItem('lw.landHint')!=='off'}catch(e){return true}})()?'On':'Off')+'</button></div>'
- +'<p class="dim tiny">About: Hebrew letters in Strong\'s Hebrew entries are from the Open Scriptures Hebrew Bible Project (HebrewLexicon, HebrewStrong.xml), CC BY 4.0. Verse previews: tap any verse reference to see its text. Follow-along links open for everyone.</p><details class="credl" id="credl"><summary>Credits &amp; Licenses</summary><div class="credbody"></div></details></section>'}
+ +homeThemeRow()+'<p class="dim tiny">About: Hebrew letters in Strong\'s Hebrew entries are from the Open Scriptures Hebrew Bible Project (HebrewLexicon, HebrewStrong.xml), CC BY 4.0. Verse previews: tap any verse reference to see its text. Follow-along links open for everyone.</p><details class="credl" id="credl"><summary>Credits &amp; Licenses</summary><div class="credbody"></div></details></section>'}
 
 /* ---- split view (0.1.61 rework) ---- */
 const SP={a:'kjv',b:'kjv',sync:false,pick:null};
