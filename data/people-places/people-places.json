@@ -3687,7 +3687,24 @@
   {
    "personId": "abimelech",
    "name": "Abimelech",
-   "places": []
+   "places": [
+    {
+     "placeId": "ophrah-gideon",
+     "role": "event",
+     "refs": [
+      "Judg.9.5"
+     ],
+     "certainty": "stated"
+    },
+    {
+     "placeId": "shechem",
+     "role": "event",
+     "refs": [
+      "Judg.9.6"
+     ],
+     "certainty": "stated"
+    }
+   ]
   },
   {
    "personId": "abishai",
@@ -5014,28 +5031,6 @@
      "role": "ruled",
      "refs": [
       "Judg.4.2"
-     ],
-     "certainty": "stated"
-    }
-   ]
-  },
-  {
-   "personId": "abimelech-shechem",
-   "name": "Abimelech",
-   "places": [
-    {
-     "placeId": "ophrah-gideon",
-     "role": "event",
-     "refs": [
-      "Judg.9.5"
-     ],
-     "certainty": "stated"
-    },
-    {
-     "placeId": "shechem",
-     "role": "event",
-     "refs": [
-      "Judg.9.6"
      ],
      "certainty": "stated"
     }
@@ -8056,14 +8051,14 @@
   ],
   "Judg.9.5": [
    {
-    "person": "abimelech-shechem",
+    "person": "abimelech",
     "place": "ophrah-gideon",
     "role": "event"
    }
   ],
   "Judg.9.6": [
    {
-    "person": "abimelech-shechem",
+    "person": "abimelech",
     "place": "shechem",
     "role": "event"
    }
@@ -12248,7 +12243,7 @@
    "joseph"
   ],
   "ophrah-gideon": [
-   "abimelech-shechem",
+   "abimelech",
    "gideon"
   ],
   "paddan-aram": [
@@ -12338,7 +12333,7 @@
    "tola"
   ],
   "shechem": [
-   "abimelech-shechem",
+   "abimelech",
    "abraham",
    "jacob",
    "jeroboam",

@@ -1,0 +1,121 @@
+{
+ "scenes": [
+  "matt-26-27-crucifixion"
+ ],
+ "id": "judas",
+ "name": "Judas Iscariot",
+ "names": [
+  "Judas Iscariot",
+  "Judas"
+ ],
+ "title": "Apostle",
+ "meaning": "Jude, same as Judah",
+ "summary": "Apostle who betrayed Jesus.",
+ "label": "",
+ "notes": "Scripture gives no complete physical description. Where the text is silent, this look is a reverent reconstruction from the approved scene art and identity sheet; it is the one canonical look scenes use.",
+ "keyVerses": [
+  "John.6.71",
+  "John.13.2",
+  "John.13.26"
+ ],
+ "lifeStages": [
+  {
+   "id": "disciple",
+   "label": "With the twelve",
+   "age": "A grown man; age not stated",
+   "build": "Lean",
+   "heightCm": 173,
+   "hair": "Short black curls",
+   "beard": "Close-trimmed dark beard",
+   "skin": "Olive",
+   "clothing": "Taupe-cream robe, dark mantle over the shoulder",
+   "props": [
+    "Money bag (John 12:6)"
+   ],
+   "palette": "Taupe, cream, dark brown",
+   "marks": "Bare the bag (John 12:6)",
+   "face": "Narrow face, dark eyes under straight brows",
+   "portrait": "art/stages/judas-disciple.webp",
+   "promptTag": "Judas Iscariot, With the twelve, A grown man, Lean, Short black curls hair, Close-trimmed dark beard, Narrow face, dark eyes under straight brows, Taupe-cream robe, dark mantle over the shoulder"
+  },
+  {
+   "id": "betrayer",
+   "label": "The betrayal",
+   "age": "A grown man; age not stated",
+   "build": "Lean",
+   "heightCm": 173,
+   "hair": "Short black curls",
+   "beard": "Close-trimmed dark beard",
+   "skin": "Olive",
+   "clothing": "Taupe-cream robe, dark mantle, hood drawn up",
+   "props": [
+    "Money bag (John 12:6)"
+   ],
+   "palette": "Taupe, cream, dark brown",
+   "marks": "Came with a great multitude to betray Jesus (Matt 26:47)",
+   "face": "Narrow face, troubled look",
+   "portrait": "art/stages/judas-betrayer.webp",
+   "promptTag": "Judas Iscariot, The betrayal, A grown man, Lean, Short black curls hair, Close-trimmed dark beard, Narrow face, troubled look, Taupe-cream robe, dark mantle, hood drawn up"
+  }
+ ],
+ "timeline": [
+  {
+   "ref": "John.6.71",
+   "label": "He spake of Judas Iscariot the son of Simon…",
+   "stage": "disciple"
+  },
+  {
+   "ref": "John.13.2",
+   "label": "Supper being ended, the devil having now put into the heart…",
+   "stage": "disciple"
+  },
+  {
+   "ref": "John.13.26",
+   "label": "When he had dipped the sop…",
+   "stage": "disciple"
+  },
+  {
+   "ref": "John.13.27",
+   "label": "After the sop Satan entered into him. Then said Jesus unto him…",
+   "stage": "disciple"
+  }
+ ],
+ "related": [],
+ "verses": [
+  "Matt.10.4",
+  "Matt.26.14",
+  "John.6.71",
+  "John.12.4",
+  "John.13.2",
+  "John.13.26"
+ ],
+ "nameVerses": [
+  "Matt.10.4",
+  "Matt.26.14",
+  "John.6.71",
+  "John.12.4",
+  "John.13.2",
+  "John.13.26",
+  "Matt.26.25",
+  "Matt.26.47",
+  "Matt.27.3",
+  "Mark.14.10",
+  "Mark.14.43",
+  "Luke.22.3",
+  "Luke.22.47",
+  "Luke.22.48",
+  "John.18.2",
+  "John.18.3",
+  "John.18.5"
+ ],
+ "portrait": "art/stages/judas-disciple.webp",
+ "stub": false,
+ "family": [],
+ "easton": "Judas",
+ "eastonSense": null,
+ "nave": "Judas (Jude)",
+ "quoteRef": "Matt.26.14",
+ "sceneStages": {
+  "matt-26-27-crucifixion": "betrayer"
+ }
+}

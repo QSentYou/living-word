@@ -1,1 +1,2908 @@
-{"sarah":{"id":"sarah","name":"Sarah","title":"Matriarch","names":["Sarah"],"aliases":[],"role":"matriarch","meaning":"Lady; princess; princess of the multitude","summary":"Matriarch.","testament":"OT","era":"Patriarchs","books":["Gen","Gal","Heb"],"family":[{"rel":"Spouse","id":"abraham"},{"rel":"Child","id":"isaac"},{"rel":"Servant","id":"hagar"}],"timeline":[{"ref":"Gal.4.22","label":"It is written, that Abraham had two sons…"},{"ref":"Heb.11.11","label":"Through faith also Sara herself received strength to conceive seed…"},{"ref":"Gen.11.29","label":"Abram and Nahor took them wives…"},{"ref":"Gen.20.12","label":"Yet indeed she is my sister…"}],"easton":"Sarah","eastonSense":null,"nave":"Sarah","keyRefs":["Gen.11.29","Gen.20.12","Gal.4.22","Heb.11.11"],"label":"","verses":["Gen.17.15","Gen.17.17","Gen.17.19","Gen.17.21","Gen.18.6","Gen.18.9","Gen.18.10","Gen.18.11","Gen.18.12","Gen.18.13","Gen.18.14","Gen.18.15","Gen.20.2","Gen.20.13","Gen.20.14","Gen.20.16","Gen.20.18","Gen.21.1","Gen.21.2","Gen.21.3","Gen.21.6","Gen.21.7","Gen.21.9","Gen.21.12","Gen.23.1","Gen.23.2","Gen.23.19","Gen.24.36","Gen.24.67","Gen.25.10","Gen.25.12","Gen.49.31","Heb.11.11"],"nameVerses":["Gen.17.15","Gen.17.17","Gen.17.19","Gen.17.21","Gen.18.6","Gen.18.9","Gen.18.10","Gen.18.11","Gen.18.12","Gen.18.13","Gen.18.14","Gen.18.15","Gen.20.2","Gen.20.13","Gen.20.14","Gen.20.16","Gen.20.18","Gen.21.1","Gen.21.2","Gen.21.3","Gen.21.6","Gen.21.7","Gen.21.9","Gen.21.12","Gen.23.1","Gen.23.2","Gen.23.19","Gen.24.36","Gen.24.67","Gen.25.10","Gen.25.12","Gen.49.31","Heb.11.11"]},"solomon":{"id":"solomon","name":"Solomon","title":"King","names":["Solomon"],"aliases":[],"role":"king","meaning":"Peaceable; perfect; one who recompenses","summary":"Son of David who built the temple.","testament":"OT","era":"United Kingdom","books":["1Kgs","2Chr","1Chr","Eccl","Song","Prov","Judg","2Sam"],"family":[{"rel":"Parent","id":"david"},{"rel":"Parent","id":"bathsheba"},{"rel":"Child","id":"rehoboam"}],"timeline":[{"ref":"1Kgs.1.5","label":"Adonijah the son of Haggith exalted himself…","stage":"young"},{"ref":"1Kgs.4.22","label":"Solomon’s provision for one day was thirty measures of fine flour…","stage":"young"},{"ref":"1Kgs.10.1","label":"When the queen of Sheba heard of the fame of Solomon…","stage":"young"},{"ref":"1Kgs.11.1","label":"King Solomon loved many strange women…","stage":"elder"},{"ref":"1Kgs.11.23","label":"God stirred him up another adversary…","stage":"elder"},{"ref":"1Chr.22.5","label":"David said, Solomon my son is young and tender…","stage":"young"},{"ref":"1Chr.29.1","label":"Furthermore David the king said unto all the congregation…","stage":"young"},{"ref":"1Chr.29.6","label":"The chief of the fathers and princes of the tribes of Israel…","stage":"young"}],"easton":"Solomon","eastonSense":null,"nave":"Solomon","keyRefs":["1Chr.22.5","1Chr.29.1","1Kgs.1.5","1Kgs.11.1","1Kgs.4.22","1Kgs.10.1"],"label":"","lifeStages":[{"id":"young","label":"Young king","portrait":"art/stages/solomon-young.webp"},{"id":"elder","label":"Old Solomon","portrait":"art/stages/solomon-elder.webp"}],"verses":["2Sam.5.14","2Sam.12.24","1Kgs.1.10","1Kgs.1.11","1Kgs.1.12","1Kgs.1.13","1Kgs.1.17","1Kgs.1.19","1Kgs.1.21","1Kgs.1.26","1Kgs.1.30","1Kgs.1.33","1Kgs.1.34","1Kgs.1.37","1Kgs.1.38","1Kgs.1.39","1Kgs.1.43","1Kgs.1.44","1Kgs.1.46","1Kgs.1.47","1Kgs.1.50","1Kgs.1.51","1Kgs.1.52","1Kgs.1.53","1Kgs.2.1","1Kgs.2.12","1Kgs.2.13","1Kgs.2.17","1Kgs.2.19","1Kgs.2.22","1Kgs.2.23","1Kgs.2.25","1Kgs.2.27","1Kgs.2.29","1Kgs.2.41","1Kgs.2.45","1Kgs.2.46","1Kgs.3.1","1Kgs.3.3","1Kgs.3.4","1Kgs.3.5","1Kgs.3.6","1Kgs.3.10","1Kgs.3.15","1Kgs.4.1","1Kgs.4.7","1Kgs.4.11","1Kgs.4.15","1Kgs.4.21","1Kgs.4.22","1Kgs.4.24","1Kgs.4.25","1Kgs.4.26","1Kgs.4.27","1Kgs.4.29","1Kgs.4.30","1Kgs.4.32","1Kgs.4.34","1Kgs.5.1","1Kgs.5.2","1Kgs.5.7","1Kgs.5.8","1Kgs.5.10","1Kgs.5.11","1Kgs.5.12","1Kgs.5.13","1Kgs.5.15","1Kgs.5.16","1Kgs.5.18","1Kgs.6.1","1Kgs.6.2","1Kgs.6.5","1Kgs.6.9","1Kgs.6.11","1Kgs.6.14","1Kgs.6.19","1Kgs.6.21","1Kgs.6.31","1Kgs.6.36","1Kgs.6.37","1Kgs.7.1","1Kgs.7.6","1Kgs.7.8","1Kgs.7.13","1Kgs.7.14","1Kgs.7.40","1Kgs.7.45","1Kgs.7.47","1Kgs.7.48","1Kgs.7.51","1Kgs.8.1","1Kgs.8.2","1Kgs.8.5","1Kgs.8.12","1Kgs.8.22","1Kgs.8.54","1Kgs.8.63","1Kgs.8.65","1Kgs.8.66","1Kgs.9.1","1Kgs.9.2","1Kgs.9.10","1Kgs.9.11","1Kgs.9.12","1Kgs.9.15","1Kgs.9.16","1Kgs.9.17","1Kgs.9.19","1Kgs.9.21","1Kgs.9.22","1Kgs.9.23","1Kgs.9.24","1Kgs.9.25","1Kgs.9.26","1Kgs.9.27","1Kgs.9.28","1Kgs.10.1","1Kgs.10.2","1Kgs.10.3","1Kgs.10.4","1Kgs.10.10","1Kgs.10.13","1Kgs.10.14","1Kgs.10.16","1Kgs.10.21","1Kgs.10.23","1Kgs.10.24","1Kgs.10.26","1Kgs.10.28","1Kgs.11.1","1Kgs.11.2","1Kgs.11.4","1Kgs.11.5","1Kgs.11.6","1Kgs.11.7","1Kgs.11.9","1Kgs.11.10","1Kgs.11.11","1Kgs.11.14","1Kgs.11.23","1Kgs.11.25","1Kgs.11.26","1Kgs.11.27","1Kgs.11.28","1Kgs.11.31","1Kgs.11.33","1Kgs.11.34","1Kgs.11.40","1Kgs.11.41","1Kgs.11.42","1Kgs.11.43","1Kgs.12.2","1Kgs.12.6","1Kgs.12.21","1Kgs.12.23","1Kgs.14.21","1Kgs.14.26","1Chr.3.5","1Chr.3.10","1Chr.6.10","1Chr.6.32","1Chr.14.4","1Chr.18.8","1Chr.22.5","1Chr.22.6","1Chr.22.7","1Chr.22.9","1Chr.22.17","1Chr.23.1","1Chr.28.5","1Chr.28.6","1Chr.28.9","1Chr.28.11","1Chr.28.20","1Chr.29.1","1Chr.29.19","1Chr.29.22","1Chr.29.23","1Chr.29.24","1Chr.29.25","1Chr.29.28","2Chr.1.1","2Chr.1.2","2Chr.1.3","2Chr.1.5","2Chr.1.6","2Chr.1.7","2Chr.1.8","2Chr.1.11","2Chr.1.13","2Chr.1.14","2Chr.1.16","2Chr.2.1","2Chr.2.2","2Chr.2.3","2Chr.2.11","2Chr.2.17","2Chr.2.18","2Chr.3.1","2Chr.3.2","2Chr.3.3","2Chr.4.11","2Chr.4.16","2Chr.4.18","2Chr.4.19","2Chr.5.1","2Chr.5.2","2Chr.5.6","2Chr.6.1","2Chr.6.12","2Chr.6.13","2Chr.7.1","2Chr.7.5","2Chr.7.7","2Chr.7.8","2Chr.7.10","2Chr.7.11","2Chr.7.12","2Chr.8.1","2Chr.8.2","2Chr.8.3","2Chr.8.6","2Chr.8.8","2Chr.8.9","2Chr.8.10","2Chr.8.11","2Chr.8.12","2Chr.8.14","2Chr.8.16","2Chr.8.17","2Chr.8.18","2Chr.9.1","2Chr.9.2","2Chr.9.3","2Chr.9.9","2Chr.9.10","2Chr.9.12","2Chr.9.13","2Chr.9.14","2Chr.9.15","2Chr.9.20","2Chr.9.22","2Chr.9.23","2Chr.9.25","2Chr.9.28","2Chr.9.29","2Chr.9.30","2Chr.9.31","2Chr.10.2","2Chr.10.6","2Chr.11.3","2Chr.11.17","2Chr.12.9","2Chr.13.6","2Chr.13.7","2Chr.30.26","2Chr.33.7","2Chr.35.3","2Chr.35.4","Prov.1.1","Prov.10.1","Prov.25.1","Song.1.1","Song.1.5","Song.3.7","Song.3.9","Song.3.11","Song.8.11","Song.8.12"],"nameVerses":["2Sam.5.14","2Sam.12.24","1Kgs.1.10","1Kgs.1.11","1Kgs.1.12","1Kgs.1.13","1Kgs.1.17","1Kgs.1.19","1Kgs.1.21","1Kgs.1.26","1Kgs.1.30","1Kgs.1.33","1Kgs.1.34","1Kgs.1.37","1Kgs.1.38","1Kgs.1.39","1Kgs.1.43","1Kgs.1.44","1Kgs.1.46","1Kgs.1.47","1Kgs.1.50","1Kgs.1.51","1Kgs.1.52","1Kgs.1.53","1Kgs.2.1","1Kgs.2.12","1Kgs.2.13","1Kgs.2.17","1Kgs.2.19","1Kgs.2.22","1Kgs.2.23","1Kgs.2.25","1Kgs.2.27","1Kgs.2.29","1Kgs.2.41","1Kgs.2.45","1Kgs.2.46","1Kgs.3.1","1Kgs.3.3","1Kgs.3.4","1Kgs.3.5","1Kgs.3.6","1Kgs.3.10","1Kgs.3.15","1Kgs.4.1","1Kgs.4.7","1Kgs.4.11","1Kgs.4.15","1Kgs.4.21","1Kgs.4.22","1Kgs.4.24","1Kgs.4.25","1Kgs.4.26","1Kgs.4.27","1Kgs.4.29","1Kgs.4.30","1Kgs.4.32","1Kgs.4.34","1Kgs.5.1","1Kgs.5.2","1Kgs.5.7","1Kgs.5.8","1Kgs.5.10","1Kgs.5.11","1Kgs.5.12","1Kgs.5.13","1Kgs.5.15","1Kgs.5.16","1Kgs.5.18","1Kgs.6.1","1Kgs.6.2","1Kgs.6.5","1Kgs.6.9","1Kgs.6.11","1Kgs.6.14","1Kgs.6.19","1Kgs.6.21","1Kgs.6.31","1Kgs.6.36","1Kgs.6.37","1Kgs.7.1","1Kgs.7.6","1Kgs.7.8","1Kgs.7.13","1Kgs.7.14","1Kgs.7.40","1Kgs.7.45","1Kgs.7.47","1Kgs.7.48","1Kgs.7.51","1Kgs.8.1","1Kgs.8.2","1Kgs.8.5","1Kgs.8.12","1Kgs.8.22","1Kgs.8.54","1Kgs.8.63","1Kgs.8.65","1Kgs.8.66","1Kgs.9.1","1Kgs.9.2","1Kgs.9.10","1Kgs.9.11","1Kgs.9.12","1Kgs.9.15","1Kgs.9.16","1Kgs.9.17","1Kgs.9.19","1Kgs.9.21","1Kgs.9.22","1Kgs.9.23","1Kgs.9.24","1Kgs.9.25","1Kgs.9.26","1Kgs.9.27","1Kgs.9.28","1Kgs.10.1","1Kgs.10.2","1Kgs.10.3","1Kgs.10.4","1Kgs.10.10","1Kgs.10.13","1Kgs.10.14","1Kgs.10.16","1Kgs.10.21","1Kgs.10.23","1Kgs.10.24","1Kgs.10.26","1Kgs.10.28","1Kgs.11.1","1Kgs.11.2","1Kgs.11.4","1Kgs.11.5","1Kgs.11.6","1Kgs.11.7","1Kgs.11.9","1Kgs.11.10","1Kgs.11.11","1Kgs.11.14","1Kgs.11.23","1Kgs.11.25","1Kgs.11.26","1Kgs.11.27","1Kgs.11.28","1Kgs.11.31","1Kgs.11.33","1Kgs.11.34","1Kgs.11.40","1Kgs.11.41","1Kgs.11.42","1Kgs.11.43","1Kgs.12.2","1Kgs.12.6","1Kgs.12.21","1Kgs.12.23","1Kgs.14.21","1Kgs.14.26","1Chr.3.5","1Chr.3.10","1Chr.6.10","1Chr.6.32","1Chr.14.4","1Chr.18.8","1Chr.22.5","1Chr.22.6","1Chr.22.7","1Chr.22.9","1Chr.22.17","1Chr.23.1","1Chr.28.5","1Chr.28.6","1Chr.28.9","1Chr.28.11","1Chr.28.20","1Chr.29.1","1Chr.29.19","1Chr.29.22","1Chr.29.23","1Chr.29.24","1Chr.29.25","1Chr.29.28","2Chr.1.1","2Chr.1.2","2Chr.1.3","2Chr.1.5","2Chr.1.6","2Chr.1.7","2Chr.1.8","2Chr.1.11","2Chr.1.13","2Chr.1.14","2Chr.1.16","2Chr.2.1","2Chr.2.2","2Chr.2.3","2Chr.2.11","2Chr.2.17","2Chr.2.18","2Chr.3.1","2Chr.3.2","2Chr.3.3","2Chr.4.11","2Chr.4.16","2Chr.4.18","2Chr.4.19","2Chr.5.1","2Chr.5.2","2Chr.5.6","2Chr.6.1","2Chr.6.12","2Chr.6.13","2Chr.7.1","2Chr.7.5","2Chr.7.7","2Chr.7.8","2Chr.7.10","2Chr.7.11","2Chr.7.12","2Chr.8.1","2Chr.8.2","2Chr.8.3","2Chr.8.6","2Chr.8.8","2Chr.8.9","2Chr.8.10","2Chr.8.11","2Chr.8.12","2Chr.8.14","2Chr.8.16","2Chr.8.17","2Chr.8.18","2Chr.9.1","2Chr.9.2","2Chr.9.3","2Chr.9.9","2Chr.9.10","2Chr.9.12","2Chr.9.13","2Chr.9.14","2Chr.9.15","2Chr.9.20","2Chr.9.22","2Chr.9.23","2Chr.9.25","2Chr.9.28","2Chr.9.29","2Chr.9.30","2Chr.9.31","2Chr.10.2","2Chr.10.6","2Chr.11.3","2Chr.11.17","2Chr.12.9","2Chr.13.6","2Chr.13.7","2Chr.30.26","2Chr.33.7","2Chr.35.3","2Chr.35.4","Prov.1.1","Prov.10.1","Prov.25.1","Song.1.1","Song.1.5","Song.3.7","Song.3.9","Song.3.11","Song.8.11","Song.8.12"]},"samuel":{"id":"samuel","name":"Samuel","title":"Prophet","names":["Samuel"],"aliases":[],"role":"prophet","meaning":"Heard of God; asked of God","summary":"Prophet who anointed Saul and David.","testament":"OT","era":"Judges and Kingdom","books":["1Sam","Jer","Ps","Luke","Judg","2Kgs"],"family":[{"rel":"Parent","id":"hannah"}],"timeline":[{"ref":"1Sam.1.20","label":"It came to pass, when the time was come about after…","stage":"boy"},{"ref":"1Sam.2.12","label":"The sons of Eli were sons of Belial…","stage":"boy"},{"ref":"1Sam.2.22","label":"Eli was very old, and heard all that his sons did…","stage":"boy"},{"ref":"1Sam.4.1","label":"The word of Samuel came to all Israel. Now Israel went…","stage":"elder"},{"ref":"1Sam.7.14","label":"The cities which the Philistines had taken from Israel were restored…","stage":"elder"},{"ref":"1Sam.10.5","label":"After that thou shalt come to the hill of God…","stage":"elder"},{"ref":"1Sam.13.3","label":"Jonathan smote the garrison of the Philistines that was in Geba…","stage":"elder"}],"easton":"Samuel","eastonSense":null,"nave":"Samuel","keyRefs":["1Sam.1.20","1Sam.2.12","1Sam.2.22","1Sam.10.5","1Sam.4.1","1Sam.7.14"],"label":"","lifeStages":[{"id":"boy","label":"Boy at Shiloh","portrait":"art/stages/samuel-boy.webp"},{"id":"elder","label":"Years of ministry","portrait":"art/stages/samuel-elder.webp"}],"verses":["1Sam.1.20","1Sam.2.18","1Sam.2.21","1Sam.2.26","1Sam.3.1","1Sam.3.3","1Sam.3.4","1Sam.3.6","1Sam.3.7","1Sam.3.8","1Sam.3.9","1Sam.3.10","1Sam.3.11","1Sam.3.15","1Sam.3.16","1Sam.3.18","1Sam.3.19","1Sam.3.20","1Sam.3.21","1Sam.4.1","1Sam.7.3","1Sam.7.5","1Sam.7.6","1Sam.7.8","1Sam.7.9","1Sam.7.10","1Sam.7.12","1Sam.7.13","1Sam.7.15","1Sam.8.1","1Sam.8.4","1Sam.8.6","1Sam.8.7","1Sam.8.10","1Sam.8.19","1Sam.8.21","1Sam.8.22","1Sam.9.14","1Sam.9.15","1Sam.9.17","1Sam.9.18","1Sam.9.19","1Sam.9.22","1Sam.9.23","1Sam.9.24","1Sam.9.25","1Sam.9.26","1Sam.9.27","1Sam.10.1","1Sam.10.9","1Sam.10.14","1Sam.10.15","1Sam.10.16","1Sam.10.17","1Sam.10.20","1Sam.10.24","1Sam.10.25","1Sam.11.7","1Sam.11.12","1Sam.11.14","1Sam.12.1","1Sam.12.5","1Sam.12.6","1Sam.12.11","1Sam.12.18","1Sam.12.19","1Sam.12.20","1Sam.13.8","1Sam.13.10","1Sam.13.11","1Sam.13.13","1Sam.13.15","1Sam.15.1","1Sam.15.10","1Sam.15.11","1Sam.15.12","1Sam.15.13","1Sam.15.14","1Sam.15.16","1Sam.15.17","1Sam.15.20","1Sam.15.22","1Sam.15.24","1Sam.15.26","1Sam.15.27","1Sam.15.28","1Sam.15.31","1Sam.15.32","1Sam.15.33","1Sam.15.34","1Sam.15.35","1Sam.16.1","1Sam.16.2","1Sam.16.4","1Sam.16.6","1Sam.16.7","1Sam.16.8","1Sam.16.9","1Sam.16.10","1Sam.16.11","1Sam.16.13","1Sam.19.18","1Sam.19.20","1Sam.19.22","1Sam.19.24","1Sam.25.1","1Sam.28.3","1Sam.28.11","1Sam.28.12","1Sam.28.14","1Sam.28.15","1Sam.28.16","1Sam.28.20","Ps.99.6","Jer.15.1"],"nameVerses":["1Sam.1.20","1Sam.2.18","1Sam.2.21","1Sam.2.26","1Sam.3.1","1Sam.3.3","1Sam.3.4","1Sam.3.6","1Sam.3.7","1Sam.3.8","1Sam.3.9","1Sam.3.10","1Sam.3.11","1Sam.3.15","1Sam.3.16","1Sam.3.18","1Sam.3.19","1Sam.3.20","1Sam.3.21","1Sam.4.1","1Sam.7.3","1Sam.7.5","1Sam.7.6","1Sam.7.8","1Sam.7.9","1Sam.7.10","1Sam.7.12","1Sam.7.13","1Sam.7.15","1Sam.8.1","1Sam.8.4","1Sam.8.6","1Sam.8.7","1Sam.8.10","1Sam.8.19","1Sam.8.21","1Sam.8.22","1Sam.9.14","1Sam.9.15","1Sam.9.17","1Sam.9.18","1Sam.9.19","1Sam.9.22","1Sam.9.23","1Sam.9.24","1Sam.9.25","1Sam.9.26","1Sam.9.27","1Sam.10.1","1Sam.10.9","1Sam.10.14","1Sam.10.15","1Sam.10.16","1Sam.10.17","1Sam.10.20","1Sam.10.24","1Sam.10.25","1Sam.11.7","1Sam.11.12","1Sam.11.14","1Sam.12.1","1Sam.12.5","1Sam.12.6","1Sam.12.11","1Sam.12.18","1Sam.12.19","1Sam.12.20","1Sam.13.8","1Sam.13.10","1Sam.13.11","1Sam.13.13","1Sam.13.15","1Sam.15.1","1Sam.15.10","1Sam.15.11","1Sam.15.12","1Sam.15.13","1Sam.15.14","1Sam.15.16","1Sam.15.17","1Sam.15.20","1Sam.15.22","1Sam.15.24","1Sam.15.26","1Sam.15.27","1Sam.15.28","1Sam.15.31","1Sam.15.32","1Sam.15.33","1Sam.15.34","1Sam.15.35","1Sam.16.1","1Sam.16.2","1Sam.16.4","1Sam.16.6","1Sam.16.7","1Sam.16.8","1Sam.16.9","1Sam.16.10","1Sam.16.11","1Sam.16.13","1Sam.19.18","1Sam.19.20","1Sam.19.22","1Sam.19.24","1Sam.25.1","1Sam.28.3","1Sam.28.11","1Sam.28.12","1Sam.28.14","1Sam.28.15","1Sam.28.16","1Sam.28.20","Ps.99.6","Jer.15.1"]},"saul-king":{"id":"saul-king","name":"Saul","title":"King","names":["Saul"],"aliases":[],"role":"king","meaning":"Demanded; lent; ditch; death","summary":"First king of Israel.","testament":"OT","era":"Kingdom","books":["1Sam","2Sam","Exod","Num","Deut"],"family":[{"rel":"Child","id":"jonathan"}],"timeline":[{"ref":"1Sam.13.1","label":"Saul reigned one year; and when he had reigned two years…","stage":"young"},{"ref":"1Sam.13.2","label":"Saul chose him three thousand men of Israel…","stage":"young"},{"ref":"1Sam.14.24","label":"Saul had adjured the people…","stage":"young"},{"ref":"1Sam.16.16","label":"Let our lord now command thy servants…","stage":"elder"},{"ref":"1Sam.28.3","label":"Saul had put away those that had familiar spirits…","stage":"elder"}],"easton":"Saul","eastonSense":2,"nave":"Saul","keyRefs":["1Sam.13.1","1Sam.13.2","1Sam.14.24","1Sam.16.16","1Sam.28.3"],"label":"","lifeStages":[{"id":"young","label":"Newly anointed king","portrait":"art/stages/saul-king-young.webp"},{"id":"elder","label":"Troubled later reign","portrait":"art/stages/saul-king-elder.webp"}],"verses":["1Sam.9.2","1Sam.9.3","1Sam.9.4","1Sam.9.5","1Sam.9.7","1Sam.9.8","1Sam.9.10","1Sam.9.14","1Sam.9.15","1Sam.9.17","1Sam.9.18","1Sam.9.19","1Sam.9.21","1Sam.9.22","1Sam.9.24","1Sam.9.25","1Sam.9.26","1Sam.9.27","1Sam.10.1","1Sam.10.9","1Sam.10.10","1Sam.10.11","1Sam.10.12","1Sam.10.13","1Sam.10.14","1Sam.10.15","1Sam.10.16","1Sam.10.21","1Sam.10.23","1Sam.10.26","1Sam.10.27","1Sam.11.4","1Sam.11.5","1Sam.11.6","1Sam.11.7","1Sam.11.8","1Sam.11.11","1Sam.11.12","1Sam.11.13","1Sam.11.15","1Sam.13.1","1Sam.13.2","1Sam.13.3","1Sam.13.4","1Sam.13.7","1Sam.13.8","1Sam.13.9","1Sam.13.10","1Sam.13.11","1Sam.13.13","1Sam.13.15","1Sam.13.16","1Sam.13.22","1Sam.14.1","1Sam.14.2","1Sam.14.16","1Sam.14.17","1Sam.14.18","1Sam.14.19","1Sam.14.20","1Sam.14.21","1Sam.14.24","1Sam.14.33","1Sam.14.34","1Sam.14.35","1Sam.14.36","1Sam.14.37","1Sam.14.38","1Sam.14.40","1Sam.14.41","1Sam.14.42","1Sam.14.43","1Sam.14.44","1Sam.14.45","1Sam.14.46","1Sam.14.47","1Sam.14.49","1Sam.14.50","1Sam.14.51","1Sam.14.52","1Sam.15.1","1Sam.15.4","1Sam.15.5","1Sam.15.6","1Sam.15.7","1Sam.15.9","1Sam.15.11","1Sam.15.12","1Sam.15.13","1Sam.15.15","1Sam.15.16","1Sam.15.20","1Sam.15.24","1Sam.15.26","1Sam.15.27","1Sam.15.30","1Sam.15.31","1Sam.15.34","1Sam.15.35","1Sam.16.1","1Sam.16.2","1Sam.16.14","1Sam.16.15","1Sam.16.17","1Sam.16.19","1Sam.16.20","1Sam.16.21","1Sam.16.22","1Sam.16.23","1Sam.17.2","1Sam.17.8","1Sam.17.11","1Sam.17.12","1Sam.17.13","1Sam.17.14","1Sam.17.15","1Sam.17.19","1Sam.17.31","1Sam.17.32","1Sam.17.33","1Sam.17.34","1Sam.17.37","1Sam.17.38","1Sam.17.39","1Sam.17.55","1Sam.17.57","1Sam.17.58","1Sam.18.1","1Sam.18.2","1Sam.18.5","1Sam.18.6","1Sam.18.7","1Sam.18.8","1Sam.18.9","1Sam.18.10","1Sam.18.11","1Sam.18.12","1Sam.18.13","1Sam.18.15","1Sam.18.17","1Sam.18.18","1Sam.18.19","1Sam.18.20","1Sam.18.21","1Sam.18.22","1Sam.18.23","1Sam.18.24","1Sam.18.25","1Sam.18.27","1Sam.18.28","1Sam.18.29","1Sam.18.30","1Sam.19.1","1Sam.19.2","1Sam.19.4","1Sam.19.6","1Sam.19.7","1Sam.19.9","1Sam.19.10","1Sam.19.11","1Sam.19.14","1Sam.19.15","1Sam.19.17","1Sam.19.18","1Sam.19.19","1Sam.19.20","1Sam.19.21","1Sam.19.22","1Sam.19.23","1Sam.19.24","1Sam.20.25","1Sam.20.26","1Sam.20.27","1Sam.20.28","1Sam.20.30","1Sam.20.32","1Sam.20.33","1Sam.21.7","1Sam.21.10","1Sam.21.11","1Sam.22.6","1Sam.22.7","1Sam.22.9","1Sam.22.12","1Sam.22.13","1Sam.22.21","1Sam.22.22","1Sam.23.7","1Sam.23.8","1Sam.23.9","1Sam.23.10","1Sam.23.11","1Sam.23.12","1Sam.23.13","1Sam.23.14","1Sam.23.15","1Sam.23.16","1Sam.23.17","1Sam.23.19","1Sam.23.21","1Sam.23.24","1Sam.23.25","1Sam.23.26","1Sam.23.27","1Sam.23.28","1Sam.24.1","1Sam.24.2","1Sam.24.3","1Sam.24.4","1Sam.24.5","1Sam.24.7","1Sam.24.8","1Sam.24.9","1Sam.24.16","1Sam.24.22","1Sam.25.44","1Sam.26.1","1Sam.26.2","1Sam.26.3","1Sam.26.4","1Sam.26.5","1Sam.26.6","1Sam.26.7","1Sam.26.12","1Sam.26.17","1Sam.26.21","1Sam.26.25","1Sam.27.1","1Sam.27.4","1Sam.28.3","1Sam.28.4","1Sam.28.5","1Sam.28.6","1Sam.28.7","1Sam.28.8","1Sam.28.9","1Sam.28.10","1Sam.28.12","1Sam.28.13","1Sam.28.14","1Sam.28.15","1Sam.28.20","1Sam.28.21","1Sam.28.23","1Sam.28.25","1Sam.29.3","1Sam.29.5","1Sam.31.2","1Sam.31.3","1Sam.31.4","1Sam.31.5","1Sam.31.6","1Sam.31.7","1Sam.31.8","1Sam.31.9","1Sam.31.11","1Sam.31.12","2Sam.1.1","2Sam.1.2","2Sam.1.4","2Sam.1.5","2Sam.1.6","2Sam.1.12","2Sam.1.17","2Sam.1.21","2Sam.1.22","2Sam.1.23","2Sam.1.24","2Sam.2.4","2Sam.2.5","2Sam.2.7","2Sam.2.8","2Sam.2.10","2Sam.2.12","2Sam.2.15","2Sam.3.1","2Sam.3.6","2Sam.3.7","2Sam.3.8","2Sam.3.10","2Sam.3.13","2Sam.3.14","2Sam.4.1","2Sam.4.2","2Sam.4.4","2Sam.4.8","2Sam.4.10","2Sam.5.2","2Sam.6.16","2Sam.6.20","2Sam.6.23","2Sam.7.15","2Sam.9.1","2Sam.9.2","2Sam.9.3","2Sam.9.6","2Sam.9.7","2Sam.9.9","2Sam.12.7","2Sam.16.5","2Sam.16.8","2Sam.19.17","2Sam.19.24","2Sam.21.1","2Sam.21.2","2Sam.21.4","2Sam.21.6","2Sam.21.7","2Sam.21.8","2Sam.21.11","2Sam.21.12","2Sam.21.13","2Sam.21.14","2Sam.22.1"],"nameVerses":["1Sam.9.2","1Sam.9.3","1Sam.9.4","1Sam.9.5","1Sam.9.7","1Sam.9.8","1Sam.9.10","1Sam.9.14","1Sam.9.15","1Sam.9.17","1Sam.9.18","1Sam.9.19","1Sam.9.21","1Sam.9.22","1Sam.9.24","1Sam.9.25","1Sam.9.26","1Sam.9.27","1Sam.10.1","1Sam.10.9","1Sam.10.10","1Sam.10.11","1Sam.10.12","1Sam.10.13","1Sam.10.14","1Sam.10.15","1Sam.10.16","1Sam.10.21","1Sam.10.23","1Sam.10.26","1Sam.10.27","1Sam.11.4","1Sam.11.5","1Sam.11.6","1Sam.11.7","1Sam.11.8","1Sam.11.11","1Sam.11.12","1Sam.11.13","1Sam.11.15","1Sam.13.1","1Sam.13.2","1Sam.13.3","1Sam.13.4","1Sam.13.7","1Sam.13.8","1Sam.13.9","1Sam.13.10","1Sam.13.11","1Sam.13.13","1Sam.13.15","1Sam.13.16","1Sam.13.22","1Sam.14.1","1Sam.14.2","1Sam.14.16","1Sam.14.17","1Sam.14.18","1Sam.14.19","1Sam.14.20","1Sam.14.21","1Sam.14.24","1Sam.14.33","1Sam.14.34","1Sam.14.35","1Sam.14.36","1Sam.14.37","1Sam.14.38","1Sam.14.40","1Sam.14.41","1Sam.14.42","1Sam.14.43","1Sam.14.44","1Sam.14.45","1Sam.14.46","1Sam.14.47","1Sam.14.49","1Sam.14.50","1Sam.14.51","1Sam.14.52","1Sam.15.1","1Sam.15.4","1Sam.15.5","1Sam.15.6","1Sam.15.7","1Sam.15.9","1Sam.15.11","1Sam.15.12","1Sam.15.13","1Sam.15.15","1Sam.15.16","1Sam.15.20","1Sam.15.24","1Sam.15.26","1Sam.15.27","1Sam.15.30","1Sam.15.31","1Sam.15.34","1Sam.15.35","1Sam.16.1","1Sam.16.2","1Sam.16.14","1Sam.16.15","1Sam.16.17","1Sam.16.19","1Sam.16.20","1Sam.16.21","1Sam.16.22","1Sam.16.23","1Sam.17.2","1Sam.17.8","1Sam.17.11","1Sam.17.12","1Sam.17.13","1Sam.17.14","1Sam.17.15","1Sam.17.19","1Sam.17.31","1Sam.17.32","1Sam.17.33","1Sam.17.34","1Sam.17.37","1Sam.17.38","1Sam.17.39","1Sam.17.55","1Sam.17.57","1Sam.17.58","1Sam.18.1","1Sam.18.2","1Sam.18.5","1Sam.18.6","1Sam.18.7","1Sam.18.8","1Sam.18.9","1Sam.18.10","1Sam.18.11","1Sam.18.12","1Sam.18.13","1Sam.18.15","1Sam.18.17","1Sam.18.18","1Sam.18.19","1Sam.18.20","1Sam.18.21","1Sam.18.22","1Sam.18.23","1Sam.18.24","1Sam.18.25","1Sam.18.27","1Sam.18.28","1Sam.18.29","1Sam.18.30","1Sam.19.1","1Sam.19.2","1Sam.19.4","1Sam.19.6","1Sam.19.7","1Sam.19.9","1Sam.19.10","1Sam.19.11","1Sam.19.14","1Sam.19.15","1Sam.19.17","1Sam.19.18","1Sam.19.19","1Sam.19.20","1Sam.19.21","1Sam.19.22","1Sam.19.23","1Sam.19.24","1Sam.20.25","1Sam.20.26","1Sam.20.27","1Sam.20.28","1Sam.20.30","1Sam.20.32","1Sam.20.33","1Sam.21.7","1Sam.21.10","1Sam.21.11","1Sam.22.6","1Sam.22.7","1Sam.22.9","1Sam.22.12","1Sam.22.13","1Sam.22.21","1Sam.22.22","1Sam.23.7","1Sam.23.8","1Sam.23.9","1Sam.23.10","1Sam.23.11","1Sam.23.12","1Sam.23.13","1Sam.23.14","1Sam.23.15","1Sam.23.16","1Sam.23.17","1Sam.23.19","1Sam.23.21","1Sam.23.24","1Sam.23.25","1Sam.23.26","1Sam.23.27","1Sam.23.28","1Sam.24.1","1Sam.24.2","1Sam.24.3","1Sam.24.4","1Sam.24.5","1Sam.24.7","1Sam.24.8","1Sam.24.9","1Sam.24.16","1Sam.24.22","1Sam.25.44","1Sam.26.1","1Sam.26.2","1Sam.26.3","1Sam.26.4","1Sam.26.5","1Sam.26.6","1Sam.26.7","1Sam.26.12","1Sam.26.17","1Sam.26.21","1Sam.26.25","1Sam.27.1","1Sam.27.4","1Sam.28.3","1Sam.28.4","1Sam.28.5","1Sam.28.6","1Sam.28.7","1Sam.28.8","1Sam.28.9","1Sam.28.10","1Sam.28.12","1Sam.28.13","1Sam.28.14","1Sam.28.15","1Sam.28.20","1Sam.28.21","1Sam.28.23","1Sam.28.25","1Sam.29.3","1Sam.29.5","1Sam.31.2","1Sam.31.3","1Sam.31.4","1Sam.31.5","1Sam.31.6","1Sam.31.7","1Sam.31.8","1Sam.31.9","1Sam.31.11","1Sam.31.12","2Sam.1.1","2Sam.1.2","2Sam.1.4","2Sam.1.5","2Sam.1.6","2Sam.1.12","2Sam.1.17","2Sam.1.21","2Sam.1.22","2Sam.1.23","2Sam.1.24","2Sam.2.4","2Sam.2.5","2Sam.2.7","2Sam.2.8","2Sam.2.10","2Sam.2.12","2Sam.2.15","2Sam.3.1","2Sam.3.6","2Sam.3.7","2Sam.3.8","2Sam.3.10","2Sam.3.13","2Sam.3.14","2Sam.4.1","2Sam.4.2","2Sam.4.4","2Sam.4.8","2Sam.4.10","2Sam.5.2","2Sam.6.16","2Sam.6.20","2Sam.6.23","2Sam.7.15","2Sam.9.1","2Sam.9.2","2Sam.9.3","2Sam.9.6","2Sam.9.7","2Sam.9.9","2Sam.12.7","2Sam.16.5","2Sam.16.8","2Sam.19.17","2Sam.19.24","2Sam.21.1","2Sam.21.2","2Sam.21.4","2Sam.21.6","2Sam.21.7","2Sam.21.8","2Sam.21.11","2Sam.21.12","2Sam.21.13","2Sam.21.14","2Sam.22.1"]},"samson":{"id":"samson","name":"Samson","title":"Judge","names":["Samson"],"aliases":[],"role":"judge","meaning":"His sun; his service; there the second time","summary":"Judge of great strength.","testament":"OT","era":"Judges","books":["Judg","Num","Exod","Deut"],"family":[],"timeline":[{"ref":"Judg.13.3","label":"The angel of the Lord appeared unto the woman…","stage":"young"},{"ref":"Judg.14.1","label":"Samson went down to Timnath…","stage":"young"},{"ref":"Judg.14.20","label":"Samson’s wife was given to his companion…","stage":"young"}],"easton":"Samson","eastonSense":null,"nave":"Samson","keyRefs":["Judg.13.3","Judg.14.1","Judg.14.20"],"label":"","lifeStages":[{"id":"young","label":"Young Nazirite judge","portrait":"art/stages/samson-young.webp"},{"id":"captive","label":"Captive, hair shorn","portrait":"art/stages/samson-captive.webp"}],"verses":["Judg.13.24","Judg.14.1","Judg.14.3","Judg.14.5","Judg.14.7","Judg.14.8","Judg.14.10","Judg.14.12","Judg.14.15","Judg.14.16","Judg.14.18","Judg.14.19","Judg.14.20","Judg.15.1","Judg.15.3","Judg.15.4","Judg.15.6","Judg.15.7","Judg.15.10","Judg.15.11","Judg.15.12","Judg.15.14","Judg.15.16","Judg.15.17","Judg.15.18","Judg.15.19","Judg.15.20","Judg.16.1","Judg.16.2","Judg.16.3","Judg.16.4","Judg.16.6","Judg.16.7","Judg.16.9","Judg.16.10","Judg.16.12","Judg.16.13","Judg.16.14","Judg.16.17","Judg.16.20","Judg.16.23","Judg.16.25","Judg.16.26","Judg.16.27","Judg.16.28","Judg.16.29","Judg.16.30","Judg.16.31"],"nameVerses":["Judg.13.24","Judg.14.1","Judg.14.3","Judg.14.5","Judg.14.7","Judg.14.8","Judg.14.10","Judg.14.12","Judg.14.15","Judg.14.16","Judg.14.18","Judg.14.19","Judg.14.20","Judg.15.1","Judg.15.3","Judg.15.4","Judg.15.6","Judg.15.7","Judg.15.10","Judg.15.11","Judg.15.12","Judg.15.14","Judg.15.16","Judg.15.17","Judg.15.18","Judg.15.19","Judg.15.20","Judg.16.1","Judg.16.2","Judg.16.3","Judg.16.4","Judg.16.6","Judg.16.7","Judg.16.9","Judg.16.10","Judg.16.12","Judg.16.13","Judg.16.14","Judg.16.17","Judg.16.20","Judg.16.23","Judg.16.25","Judg.16.26","Judg.16.27","Judg.16.28","Judg.16.29","Judg.16.30","Judg.16.31"]},"stephen":{"id":"stephen","name":"Stephen","title":"Deacon and martyr","names":["Stephen"],"aliases":[],"role":"deacon and martyr","meaning":"Same as Stephanas","summary":"First Christian martyr.","testament":"NT","era":"Church","books":["Acts","Deut"],"family":[],"timeline":[{"ref":"Deut.17.5","label":"Shalt thou bring forth that man or that woman…","stage":"servant"},{"ref":"Acts.22.19","label":"I said, Lord, they know that I imprisoned and beat in…","stage":"servant"},{"ref":"Acts.22.20","label":"When the blood of thy martyr Stephen was shed…","stage":"servant"}],"easton":"Stephen","eastonSense":null,"nave":"Stephen","keyRefs":["Acts.22.19","Acts.22.20","Deut.17.5"],"label":"","lifeStages":[{"id":"servant","label":"At Jerusalem","portrait":"art/stages/stephen-young.webp"}],"verses":["Acts.6.5","Acts.6.8","Acts.6.9","Acts.6.11","Acts.6.12","Acts.6.15","Acts.7.1","Acts.7.2","Acts.7.55","Acts.7.59","Acts.8.1","Acts.8.2","Acts.11.19","Acts.22.20"],"nameVerses":["Acts.6.5","Acts.6.8","Acts.6.9","Acts.6.11","Acts.6.12","Acts.6.15","Acts.7.1","Acts.7.2","Acts.7.55","Acts.7.59","Acts.8.1","Acts.8.2","Acts.11.19","Acts.22.20"]},"silas":{"id":"silas","name":"Silas","title":"Missionary","names":["Silas"],"aliases":[],"role":"missionary","meaning":"Three, or the third","summary":"Paul's companion.","testament":"NT","era":"Church","books":["Acts","2Cor","1Thess","2Thess","1Pet"],"family":[],"timeline":[{"ref":"2Thess.1.1","label":"Paul, and Silvanus, and Timotheus…"},{"ref":"1Thess.1.1","label":"Paul, and Silvanus, and Timotheus…"},{"ref":"2Cor.1.19","label":"The Son of God, Jesus Christ…"},{"ref":"1Pet.5.12","label":"By Silvanus, a faithful brother unto you…"},{"ref":"Acts.15.22","label":"Namely, Judas surnamed Barsabas, and Silas…"},{"ref":"Acts.16.19","label":"When her masters saw that the hope of their gains was gone…"}],"easton":"Silas","eastonSense":null,"nave":"Silas","keyRefs":["Acts.15.22","Acts.16.19","2Cor.1.19","1Thess.1.1","2Thess.1.1","1Pet.5.12"],"label":"","verses":["Acts.15.22","Acts.15.27","Acts.15.32","Acts.15.34","Acts.15.40","Acts.16.19","Acts.16.22","Acts.16.25","Acts.16.29","Acts.16.32","Acts.16.38","Acts.16.40","Acts.17.4","Acts.17.5","Acts.17.10","Acts.17.14","Acts.17.15","Acts.18.5"],"nameVerses":["Acts.15.22","Acts.15.27","Acts.15.32","Acts.15.34","Acts.15.40","Acts.16.19","Acts.16.22","Acts.16.25","Acts.16.29","Acts.16.32","Acts.16.38","Acts.16.40","Acts.17.4","Acts.17.5","Acts.17.10","Acts.17.14","Acts.17.15","Acts.18.5"]},"simeon-patriarch":{"id":"simeon-patriarch","name":"Simeon","title":"Patriarch","names":["Simeon"],"aliases":[],"role":"patriarch","meaning":"That hears or obeys; that is heard","summary":"Son of Jacob.","testament":"OT","era":"Patriarchs","books":["Gen"],"family":[],"timeline":[{"ref":"Gen.29.33","label":"She called his name Simeon"}],"easton":"Simeon","eastonSense":1,"nave":"Simeon","keyRefs":["Gen.29.33"],"label":"patriarch","verses":["Gen.29.33","Gen.34.25","Gen.34.30","Gen.35.23","Gen.42.24","Gen.42.36","Gen.43.23","Gen.46.10","Gen.48.5","Gen.49.5"],"nameVerses":["Gen.29.33","Gen.34.25","Gen.34.30","Gen.35.23","Gen.42.24","Gen.42.36","Gen.43.23","Gen.46.10","Gen.48.5","Gen.49.5"]},"shadrach":{"id":"shadrach","name":"Shadrach","title":"Exile","names":["Shadrach","Hananiah"],"aliases":["Hananiah"],"role":"exile","meaning":"Tender, nipple","summary":"Friend of Daniel saved from the furnace.","testament":"OT","era":"Exile","books":["Dan"],"family":[{"rel":"Companion","id":"meshach"},{"rel":"Companion","id":"abednego"},{"rel":"Companion","id":"daniel"}],"timeline":[{"ref":"Dan.1.6","label":"Among these were of the children of Judah…"},{"ref":"Dan.1.7","label":"To Hananiah, of Shadrach; and to Mishael…"}],"easton":"Shadrach","eastonSense":null,"nave":"Shadrach","keyRefs":["Dan.1.6","Dan.1.7"],"label":"","verses":["Dan.1.6","Dan.1.7","Dan.1.11","Dan.1.19","Dan.2.17","Dan.2.49","Dan.3.12","Dan.3.13","Dan.3.14","Dan.3.16","Dan.3.19","Dan.3.20","Dan.3.22","Dan.3.23","Dan.3.26","Dan.3.28","Dan.3.29","Dan.3.30"],"nameVerses":["Dan.1.6","Dan.1.7","Dan.1.11","Dan.1.19","Dan.2.17","Dan.2.49","Dan.3.12","Dan.3.13","Dan.3.14","Dan.3.16","Dan.3.19","Dan.3.20","Dan.3.22","Dan.3.23","Dan.3.26","Dan.3.28","Dan.3.29","Dan.3.30"]},"simeon-temple":{"id":"simeon-temple","name":"Simeon","title":"Devout man","names":["Simeon"],"aliases":[],"role":"devout man","meaning":"That hears or obeys; that is heard","summary":"Righteous man who blessed the infant Jesus.","testament":"NT","era":"Gospels","books":["Luke","Acts","Gen"],"family":[],"timeline":[{"ref":"Luke.2.25","label":"And, behold, there was a man in Jerusalem, whose name…"},{"ref":"Luke.2.29","label":"Lord, now lettest thou thy servant depart in peace, according…"},{"ref":"Luke.2.34","label":"And Simeon blessed them, and said unto Mary his mother,…"}],"easton":"Simeon","eastonSense":2,"nave":"Simeon","keyRefs":["Luke.2.25","Luke.2.29","Luke.2.34"],"label":"devout man","verses":["Luke.2.25","Luke.2.34"],"nameVerses":["Luke.2.25","Luke.2.34"],"scenes":["luke-2-nativity"]},"sapphira":{"id":"sapphira","name":"Sapphira","title":"Woman","names":["Sapphira"],"aliases":[],"role":"woman","meaning":"That relates or tells","summary":"Wife of Ananias, judged for lying.","testament":"NT","era":"Church","books":["Acts"],"family":[{"rel":"Spouse","id":"ananias-jerusalem"}],"timeline":[{"ref":"Acts.5.1","label":"A certain man named Ananias…"}],"easton":"Sapphira","eastonSense":null,"nave":"Sapphira","keyRefs":["Acts.5.1"],"label":"","verses":["Acts.5.1"],"nameVerses":["Acts.5.1"]},"sisera":{"id":"sisera","name":"Sisera","title":"Canaanite commander","names":["Sisera"],"aliases":[],"role":"Canaanite commander","meaning":"That sees a horse or a swallow","summary":"Commander of Jabin's army, defeated by Barak and killed by Jael in her tent (Judg 4).","testament":"OT","era":"Judges","books":["Judg","Ezra","Neh"],"family":[{"id":"jael","rel":"Killed by"},{"id":"barak","rel":"Defeated by"},{"id":"deborah","rel":"Defeated by"}],"timeline":[{"ref":"Judg.4.1","label":"The children of Israel again did evil in the sight of…"},{"ref":"Judg.4.2","label":"The captain of whose host was Sisera…"},{"ref":"Judg.5.20","label":"The stars in their courses fought against Sisera"},{"ref":"Judg.5.24","label":"Blessed above women shall Jael the wife of Heber the Kenite be…"},{"ref":"Ezra.2.53","label":"The children of Barkos, the children of Sisera…"}],"easton":"Sisera","eastonSense":null,"nave":"Sisera","keyRefs":["Judg.4.1","Judg.4.2","Judg.5.24","Judg.5.20"],"label":"","verses":["Judg.4.2","Judg.4.7","Judg.4.9","Judg.4.12","Judg.4.13","Judg.4.14","Judg.4.15","Judg.4.16","Judg.4.17","Judg.4.18","Judg.4.19","Judg.4.21","Judg.4.22","Judg.5.20","Judg.5.26","Judg.5.28","Judg.5.30","Ezra.2.53","Neh.7.55"],"nameVerses":["Judg.4.2","Judg.4.7","Judg.4.9","Judg.4.12","Judg.4.13","Judg.4.14","Judg.4.15","Judg.4.16","Judg.4.17","Judg.4.18","Judg.4.19","Judg.4.21","Judg.4.22","Judg.5.20","Judg.5.26","Judg.5.28","Judg.5.30","Ezra.2.53","Neh.7.55"]},"salome":{"id":"salome","name":"Salome","title":"Follower of Jesus","names":["Salome"],"aliases":[],"role":"Follower of Jesus","meaning":"Same as Salmon","summary":"Woman who followed Jesus, stood near the cross, and came to anoint his body on the resurrection morning (Mark 15:40, 16:1).","testament":"NT","era":"Gospels","books":["Mark","Matt","John"],"family":[],"timeline":[{"ref":"Matt.20.20","label":"Came to him the mother of Zebedee’s children with her sons…"},{"ref":"Matt.20.21","label":"He said unto her, What wilt thou? She saith unto him…"},{"ref":"Matt.27.56","label":"Among which was Mary Magdalene…"},{"ref":"Mark.6.14","label":"King Herod heard of him…"},{"ref":"Mark.15.40","label":"Among whom was Mary Magdalene…"},{"ref":"Mark.16.1","label":"When the sabbath was past…"},{"ref":"Mark.16.2","label":"Very early in the morning the first day of the week…"}],"easton":"Salome","eastonSense":null,"nave":"Salome","keyRefs":["Mark.15.40","Mark.16.1","Mark.6.14","Mark.16.2"],"label":"","verses":["Mark.15.40","Mark.16.1"],"nameVerses":["Mark.15.40","Mark.16.1"]},"simon-zealot":{"id":"simon-zealot","name":"Simon the Zealot","title":"Apostle","names":["Simon the Zealot"],"aliases":[],"role":"Apostle","meaning":"That hears; that obeys","summary":"One of the twelve apostles, called the Canaanite or Zelotes (Matt 10:4).","testament":"NT","era":"Gospels","books":["Matt","Luke"],"family":[],"timeline":[{"ref":"Matt.10.4","label":"Simon the Canaanite, and Judas Iscariot…"},{"ref":"Luke.6.15","label":"Matthew and Thomas, James the son of Alpheus…"}],"easton":"Zelotes","eastonSense":1,"nave":null,"keyRefs":["Matt.10.4","Luke.6.15"],"label":"","verses":["Matt.10.4"],"nameVerses":["Matt.10.4"]},"simon-cyrenian":{"id":"simon-cyrenian","name":"Simon of Cyrene","title":"Carried Jesus' cross","names":["Simon of Cyrene"],"aliases":[],"role":"Carried Jesus' cross","meaning":"That hears; that obeys","summary":"Man from Cyrene compelled to carry the cross of Jesus on the way to Golgotha (Mark 15:21).","testament":"NT","era":"Gospels","books":["Mark","Matt","Acts"],"family":[],"timeline":[{"ref":"Matt.27.32","label":"As they came out, they found a man of Cyrene…"},{"ref":"Mark.15.21","label":"They compel one Simon a Cyrenian…"}],"easton":"Simon","eastonSense":6,"nave":"Simon","keyRefs":["Mark.15.21","Matt.27.32","Acts.11.20"],"label":"","verses":["Mark.15.21"],"nameVerses":["Mark.15.21"]},"simon-leper":{"id":"simon-leper","name":"Simon the leper","title":"Host in Bethany","names":["Simon the leper"],"aliases":[],"role":"Host in Bethany","meaning":"That hears; that obeys","summary":"Man in Bethany in whose house a woman anointed Jesus with costly ointment (Matt 26:6).","testament":"NT","era":"Gospels","books":["Matt","Mark"],"family":[],"timeline":[{"ref":"Matt.26.6","label":"When Jesus was in Bethany…"},{"ref":"Mark.14.3","label":"Being in Bethany in the house of Simon the leper…"}],"easton":"Simon","eastonSense":5,"nave":"Simon","keyRefs":["Matt.26.6","Mark.14.3"],"label":"","verses":["Matt.26.6","Mark.14.3"],"nameVerses":["Matt.26.6","Mark.14.3"]},"simon-pharisee":{"id":"simon-pharisee","name":"Simon the Pharisee","title":"Pharisee who hosted Jesus","names":["Simon the Pharisee"],"aliases":[],"role":"Pharisee who hosted Jesus","meaning":"That hears; that obeys","summary":"Pharisee who invited Jesus to eat, where a sinful woman washed his feet with her tears (Luke 7:36–50).","testament":"NT","era":"Gospels","books":["Luke"],"family":[],"timeline":[{"ref":"Luke.7.36","label":"One of the Pharisees desired him that he would eat with…"}],"easton":"Simon","eastonSense":4,"nave":"Simon","keyRefs":["Luke.7.36"],"label":"","verses":[],"nameVerses":[]},"simon-magus":{"id":"simon-magus","name":"Simon the sorcerer","title":"Sorcerer of Samaria","names":["Simon the sorcerer"],"aliases":[],"role":"Sorcerer of Samaria","meaning":"That hears; that obeys","summary":"Sorcerer in Samaria who believed and was baptized, then tried to buy the gift of the Spirit from the apostles (Acts 8:9–24).","testament":"NT","era":"Church","books":["Acts"],"family":[],"timeline":[{"ref":"Acts.8.9","label":"There was a certain man…"}],"easton":"Simon","eastonSense":7,"nave":"Simon","keyRefs":["Acts.8.9"],"label":"","verses":[],"nameVerses":[]},"shiphrah":{"id":"shiphrah","name":"Shiphrah","title":"Hebrew midwife","names":["Shiphrah"],"aliases":[],"role":"Hebrew midwife","meaning":"Handsome; trumpet; that does good","summary":"One of the Hebrew midwives who feared God and refused Pharaoh's order to kill the newborn boys (Exod 1:15–21).","testament":"OT","era":"Exodus","books":["Exod"],"family":[],"timeline":[{"ref":"Exod.1.15","label":"The king of Egypt spake to the Hebrew midwives…"}],"easton":"Shiphrah","eastonSense":null,"nave":"Shiphrah","keyRefs":["Exod.1.15"],"label":"","verses":["Exod.1.15"],"nameVerses":["Exod.1.15"]},"sihon":{"id":"sihon","name":"Sihon","title":"King of the Amorites","names":["Sihon"],"aliases":[],"role":"King of the Amorites","meaning":"Rooting out; conclusion","summary":"Amorite king of Heshbon who refused Israel passage and was defeated (Num 21:21–31).","testament":"OT","era":"Wilderness","books":["Deut","Num"],"family":[{"id":"moses","rel":"Defeated by"}],"timeline":[{"ref":"Num.21.21","label":"Israel sent messengers unto Sihon king of the Amorites…"},{"ref":"Num.21.26","label":"Heshbon was the city of Sihon the king of the Amorites…"},{"ref":"Num.21.33","label":"They turned and went up by the way of Bashan…"},{"ref":"Deut.2.24","label":"Behold, I have given into thine hand Sihon the Amorite…"},{"ref":"Deut.3.1","label":"We turned, and went up the way to Bashan…"},{"ref":"Deut.3.2","label":"Thou shalt do unto him as thou didst unto Sihon king…"},{"ref":"Deut.3.6","label":"We utterly destroyed them, as we did unto Sihon king of Heshbon…"},{"ref":"Deut.3.8","label":"We took at that time out of the hand of the…"}],"easton":"Sihon","eastonSense":null,"nave":"Sihon","keyRefs":["Num.21.21","Deut.2.24","Deut.3.1","Deut.3.2","Deut.3.6","Deut.3.8"],"label":"","verses":["Num.21.21","Num.21.23","Num.21.26","Num.21.27","Num.21.28","Num.21.29","Num.21.34","Num.32.33","Deut.1.4","Deut.2.24","Deut.2.26","Deut.2.30","Deut.2.31","Deut.2.32","Deut.3.2","Deut.3.6","Deut.4.46","Deut.4.47","Deut.29.7","Deut.31.4"],"nameVerses":["Num.21.21","Num.21.23","Num.21.26","Num.21.27","Num.21.28","Num.21.29","Num.21.34","Num.32.33","Deut.1.4","Deut.2.24","Deut.2.26","Deut.2.30","Deut.2.31","Deut.2.32","Deut.3.2","Deut.3.6","Deut.4.46","Deut.4.47","Deut.29.7","Deut.31.4"]},"shammah":{"id":"shammah","name":"Shammah","title":"Brother of David","names":["Shammah"],"aliases":[],"role":"Brother of David","meaning":"Loss; desolation; astonishment","summary":"Third son of Jesse, who stood before Samuel (1Sam 16:9).","testament":"OT","era":"Kingdom","books":["2Sam","1Chr","1Sam"],"family":[{"id":"david","rel":"Brother"},{"id":"jesse","rel":"Father"}],"timeline":[{"ref":"1Sam.16.9","label":"Jesse made Shammah to pass by. And he said…"},{"ref":"2Sam.13.3","label":"Amnon had a friend, whose name was Jonadab…"},{"ref":"2Sam.21.21","label":"When he defied Israel, Jonathan the son of Shimea the brother…"},{"ref":"2Sam.23.11","label":"After him was Shammah the son of Agee the Hararite. And…"},{"ref":"2Sam.23.25","label":"Shammah the Harodite, Elika the Harodite…"},{"ref":"2Sam.23.33","label":"Shammah the Hararite, Ahiam the son of Sharar the Hararite…"},{"ref":"1Chr.2.13","label":"Jesse begat his firstborn Eliab…"},{"ref":"1Chr.11.27","label":"Shammoth the Harorite, Helez the Pelonite…"}],"easton":"Shammah","eastonSense":null,"nave":"Shammah","keyRefs":["1Sam.16.9","2Sam.13.3","2Sam.23.11","2Sam.23.12","2Sam.23.25","2Sam.13.32"],"label":"","verses":["1Sam.16.9","1Sam.17.13","2Sam.23.11","2Sam.23.12","2Sam.23.25","2Sam.23.33","1Chr.1.37"],"nameVerses":["1Sam.16.9","1Sam.17.13","2Sam.23.11","2Sam.23.12","2Sam.23.25","2Sam.23.33","1Chr.1.37"]},"shimei":{"id":"shimei","name":"Shimei","title":"Cursed David","names":["Shimei"],"aliases":[],"role":"Cursed David","meaning":"Shimi, that hears or obeys; my reputation; my fame","summary":"Benjamite who cursed David as he fled from Absalom (2Sam 16:5–13).","testament":"OT","era":"Kingdom","books":["1Chr","1Kgs","2Chr"],"family":[{"id":"david","rel":"Cursed"}],"timeline":[{"ref":"2Sam.16.5","label":"When king David came to Bahurim…"},{"ref":"1Kgs.2.8","label":"Behold, thou hast with thee Shimei the son of Gera…"},{"ref":"1Kgs.2.36","label":"The king sent and called for Shimei…"},{"ref":"1Chr.4.26","label":"Hamuel his son, Zacchur his son…"},{"ref":"1Chr.5.4","label":"Shemaiah his son, Gog his son…"},{"ref":"1Chr.6.29","label":"Mahli, Libni his son, Shimei his son…"},{"ref":"1Chr.23.7","label":"Of the Gershonites were, Laadan…"},{"ref":"1Chr.23.10","label":"The sons of Shimei were…"}],"easton":"Shimei","eastonSense":null,"nave":"Shimei","keyRefs":["2Sam.16.5","1Chr.6.17","1Chr.6.29","1Chr.3.19","1Chr.4.26","1Chr.4.27"],"label":"","verses":["1Kgs.1.8","1Kgs.2.8","1Kgs.2.36","1Kgs.2.38","1Kgs.2.39","1Kgs.2.40","1Kgs.2.41","1Kgs.2.42","1Kgs.2.44","1Kgs.2.46","1Kgs.4.18","1Chr.3.19","1Chr.4.26","1Chr.4.27","1Chr.5.4","1Chr.6.17","1Chr.6.29","1Chr.6.42","1Chr.8.21","1Chr.20.7","1Chr.23.7","1Chr.23.9","1Chr.23.10","1Chr.25.3","1Chr.25.17","1Chr.27.27","2Chr.29.14","2Chr.31.12","2Chr.31.13"],"nameVerses":["1Kgs.1.8","1Kgs.2.8","1Kgs.2.36","1Kgs.2.38","1Kgs.2.39","1Kgs.2.40","1Kgs.2.41","1Kgs.2.42","1Kgs.2.44","1Kgs.2.46","1Kgs.4.18","1Chr.3.19","1Chr.4.26","1Chr.4.27","1Chr.5.4","1Chr.6.17","1Chr.6.29","1Chr.6.42","1Chr.8.21","1Chr.20.7","1Chr.23.7","1Chr.23.9","1Chr.23.10","1Chr.25.3","1Chr.25.17","1Chr.27.27","2Chr.29.14","2Chr.31.12","2Chr.31.13"]},"sennacherib":{"id":"sennacherib","name":"Sennacherib","title":"King of Assyria","names":["Sennacherib"],"aliases":[],"role":"King of Assyria","meaning":"Bramble of destruction","summary":"Assyrian king who invaded Judah and threatened Jerusalem in Hezekiah's day, until the LORD struck his army (2Kgs 18–19).","testament":"OT","era":"Kingdom","books":["2Kgs","Isa","2Chr"],"family":[{"id":"hezekiah","rel":"Threatened"}],"timeline":[{"ref":"2Kgs.18.1","label":"It came to pass in the third year of Hoshea son…"},{"ref":"2Kgs.18.13","label":"In the fourteenth year of king Hezekiah did Sennacherib king of…"},{"ref":"2Kgs.18.20","label":"Thou sayest, (but they are but vain words,) I have counsel…"},{"ref":"2Kgs.18.37","label":"Came Eliakim the son of Hilkiah…"},{"ref":"2Kgs.19.10","label":"Thus shall ye speak to Hezekiah king of Judah…"},{"ref":"2Kgs.19.35","label":"It came to pass that night…"},{"ref":"Isa.22.1","label":"The burden of the valley of vision. What aileth thee now…"},{"ref":"Isa.37.25","label":"I have digged, and drunk water…"}],"easton":"Sennacherib","eastonSense":null,"nave":"Sennacherib","keyRefs":["2Kgs.18.1","2Kgs.18.13","2Kgs.18.20","2Kgs.18.17","2Kgs.18.37","2Kgs.19.10"],"label":"","verses":["2Kgs.18.13","2Kgs.19.9","2Kgs.19.16","2Kgs.19.20","2Kgs.19.36","2Chr.32.1","2Chr.32.2","2Chr.32.9","2Chr.32.10","2Chr.32.16","2Chr.32.22","Isa.36.1","Isa.37.9","Isa.37.17","Isa.37.21","Isa.37.37"],"nameVerses":["2Kgs.18.13","2Kgs.19.9","2Kgs.19.16","2Kgs.19.20","2Kgs.19.36","2Chr.32.1","2Chr.32.2","2Chr.32.9","2Chr.32.10","2Chr.32.16","2Chr.32.22","Isa.36.1","Isa.37.9","Isa.37.17","Isa.37.21","Isa.37.37"]},"sanballat":{"id":"sanballat","name":"Sanballat","title":"Enemy of Nehemiah","names":["Sanballat"],"aliases":[],"role":"Enemy of Nehemiah","meaning":"Bramble-bush; enemy in secret","summary":"Horonite who mocked and plotted against Nehemiah's rebuilding of Jerusalem's wall (Neh 4, 6).","testament":"OT","era":"Return","books":["Neh"],"family":[{"id":"nehemiah","rel":"Enemy"}],"timeline":[{"ref":"Neh.2.10","label":"When Sanballat the Horonite, and Tobiah the servant…"},{"ref":"Neh.2.19","label":"When Sanballat the Horonite, and Tobiah the servant…"},{"ref":"Neh.4.1","label":"It came to pass, that when Sanballat heard that we builded…"},{"ref":"Neh.6.1","label":"It came to pass, when Sanballat…"},{"ref":"Neh.13.28","label":"One of the sons of Joiada…"}],"easton":"Sanballat","eastonSense":null,"nave":"Sanballat","keyRefs":["Neh.4.1","Neh.6.1","Neh.2.10","Neh.2.19","Neh.13.28"],"label":"","verses":["Neh.2.10","Neh.2.19","Neh.4.1","Neh.4.7","Neh.6.1","Neh.6.2","Neh.6.5","Neh.6.12","Neh.6.14","Neh.13.28"],"nameVerses":["Neh.2.10","Neh.2.19","Neh.4.1","Neh.4.7","Neh.6.1","Neh.6.2","Neh.6.5","Neh.6.12","Neh.6.14","Neh.13.28"]},"shunammite":{"id":"shunammite","name":"Shunammite woman","title":"Host of Elisha","names":[],"aliases":[],"role":"Host of Elisha","meaning":"","summary":"Woman of Shunem who made a room for Elisha, and whose son Elisha raised from death (2Kgs 4:8–37).","testament":"OT","era":"Kingdom","books":["2Kgs","1Kgs"],"family":[{"id":"elisha","rel":"Hosted"}],"timeline":[{"ref":"1Kgs.1.3","label":"They sought for a fair damsel throughout all the coasts of Israel…"},{"ref":"2Kgs.4.8","label":"It fell on a day…"},{"ref":"2Kgs.4.12","label":"He said to Gehazi his servant…"}],"easton":"Shunammite","eastonSense":null,"nave":null,"keyRefs":["2Kgs.4.8","2Kgs.4.12"],"label":"","verses":["2Kgs.4.12","2Kgs.4.25","2Kgs.4.36"],"nameVerses":["2Kgs.4.12","2Kgs.4.25","2Kgs.4.36"]},"shechem":{"id":"shechem","name":"Shechem","title":"Son of Hamor","names":["Shechem"],"aliases":[],"role":"Son of Hamor","meaning":"Part; portion; back early in the morning","summary":"Son of Hamor who violated Dinah, leading Simeon and Levi to attack the city (Gen 34).","testament":"OT","era":"Patriarchs","books":["Gen","Josh","Judg"],"family":[{"id":"hamor","rel":"Father"},{"id":"dinah","rel":"Wronged"}],"timeline":[{"ref":"Gen.12.6","label":"Abram passed through the land unto the place of Sichem…"},{"ref":"Gen.28.18","label":"Jacob rose up early in the morning…"},{"ref":"Gen.33.19","label":"He bought a parcel of a field…"},{"ref":"Gen.34.1","label":"Dinah the daughter of Leah…"},{"ref":"Gen.35.4","label":"Jacob hid them under the oak which was by Shechem"},{"ref":"Josh.4.3","label":"Command ye them, saying, Take you hence out of the midst…"},{"ref":"Josh.4.9","label":"Joshua set up twelve stones in the midst of Jordan…"},{"ref":"Josh.21.21","label":"They gave them Shechem with her suburbs in mount Ephraim…"},{"ref":"Josh.24.25","label":"Joshua made a covenant with the people that day…"}],"easton":"Shechem","eastonSense":null,"nave":"Shechem","keyRefs":["Gen.34.1","Gen.33.19","Gen.33.18","Gen.12.6","Gen.12.7","Gen.35.4"],"label":"","verses":["Gen.12.6","Gen.33.18","Gen.33.19","Gen.34.2","Gen.34.4","Gen.34.5","Gen.34.6","Gen.34.7","Gen.34.8","Gen.34.11","Gen.34.13","Gen.34.18","Gen.34.20","Gen.34.24","Gen.34.26","Gen.35.4","Gen.37.12","Gen.37.13","Gen.37.14","Josh.17.2","Josh.17.7","Josh.20.7","Josh.21.21","Josh.24.1","Josh.24.25","Josh.24.32","Judg.8.31","Judg.9.1","Judg.9.2","Judg.9.3","Judg.9.6","Judg.9.7","Judg.9.18","Judg.9.20","Judg.9.23","Judg.9.24","Judg.9.25","Judg.9.26","Judg.9.28","Judg.9.31","Judg.9.34","Judg.9.39","Judg.9.41","Judg.9.42","Judg.9.46","Judg.9.47","Judg.9.49","Judg.9.57","Judg.21.19"],"nameVerses":["Gen.12.6","Gen.33.18","Gen.33.19","Gen.34.2","Gen.34.4","Gen.34.5","Gen.34.6","Gen.34.7","Gen.34.8","Gen.34.11","Gen.34.13","Gen.34.18","Gen.34.20","Gen.34.24","Gen.34.26","Gen.35.4","Gen.37.12","Gen.37.13","Gen.37.14","Josh.17.2","Josh.17.7","Josh.20.7","Josh.21.21","Josh.24.1","Josh.24.25","Josh.24.32","Judg.8.31","Judg.9.1","Judg.9.2","Judg.9.3","Judg.9.6","Judg.9.7","Judg.9.18","Judg.9.20","Judg.9.23","Judg.9.24","Judg.9.25","Judg.9.26","Judg.9.28","Judg.9.31","Judg.9.34","Judg.9.39","Judg.9.41","Judg.9.42","Judg.9.46","Judg.9.47","Judg.9.49","Judg.9.57","Judg.21.19"]},"sergius":{"id":"sergius","name":"Sergius Paulus","title":"Proconsul of Cyprus","names":["Sergius Paulus"],"aliases":[],"role":"Proconsul of Cyprus","meaning":"Net","summary":"Prudent proconsul of Cyprus who believed when he saw Elymas struck blind (Acts 13:7–12).","testament":"NT","era":"Church","books":["Acts"],"family":[{"id":"paul","rel":"Heard"}],"timeline":[{"ref":"Acts.13.6","label":"When they had gone through the isle unto Paphos…"},{"ref":"Acts.13.7","label":"Which was with the deputy of the country…"}],"easton":"Sergius Paulus","eastonSense":null,"nave":"Sergius Paulus","keyRefs":["Acts.13.7","Acts.13.6"],"label":"","verses":["Acts.13.7"],"nameVerses":["Acts.13.7"]},"sosthenes":{"id":"sosthenes","name":"Sosthenes","title":"Ruler of the synagogue","names":["Sosthenes"],"aliases":[],"role":"Ruler of the synagogue","meaning":"Savior; strong; powerful","summary":"Chief ruler of the synagogue at Corinth, beaten before Gallio; later named with Paul (Acts 18:17, 1Cor 1:1).","testament":"NT","era":"Church","books":["Acts","1Cor"],"family":[{"id":"paul","rel":"Wrote with"}],"timeline":[{"ref":"Acts.18.12","label":"When Gallio was the deputy of Achaia…"},{"ref":"Acts.18.17","label":"All the Greeks took Sosthenes…"},{"ref":"1Cor.1.1","label":"Paul, called to be an apostle of Jesus Christ through the…"}],"easton":"Sosthenes","eastonSense":null,"nave":"Sosthenes","keyRefs":["Acts.18.17","1Cor.1.1","Acts.18.12"],"label":"","verses":["Acts.18.17","1Cor.1.1"],"nameVerses":["Acts.18.17","1Cor.1.1"]},"sceva":{"scenes":["acts-19-ephesus"],"id":"sceva","name":"Sceva","title":"Jewish chief priest","names":["Sceva"],"aliases":[],"role":"Jewish chief priest","meaning":"Disposed; prepared","summary":"Jewish chief priest whose seven sons tried to use Jesus' name and were overcome by an evil spirit (Acts 19:14).","testament":"NT","era":"Church","books":["Acts"],"family":[],"timeline":[{"ref":"Acts.19.13","label":"Certain of the vagabond Jews…"},{"ref":"Acts.19.14","label":"There were seven sons of one Sceva…"}],"easton":"Sceva","eastonSense":null,"nave":"Sceva","keyRefs":["Acts.19.14","Acts.19.13"],"label":"","verses":["Acts.19.14"],"nameVerses":["Acts.19.14"]},"stephanas":{"id":"stephanas","name":"Stephanas","title":"First convert in Achaia","names":["Stephanas"],"aliases":[],"role":"First convert in Achaia","meaning":"Crown; crowned","summary":"Head of the first household to believe in Achaia, devoted to serving the saints (1Cor 16:15).","testament":"NT","era":"Church","books":["1Cor","Acts"],"family":[],"timeline":[{"ref":"Acts.16.33","label":"He took them the same hour of the night…"},{"ref":"1Cor.1.16","label":"I baptized also the household of Stephanas…"},{"ref":"1Cor.16.15","label":"I beseech you, brethren, (ye know the house of Stephanas…"},{"ref":"1Cor.16.17","label":"I am glad of the coming of Stephanas and Fortunatus and Achaicus…"}],"easton":"Stephanas","eastonSense":null,"nave":"Stephanas","keyRefs":["1Cor.16.15","1Cor.1.16","1Cor.16.17"],"label":"","verses":["1Cor.1.16","1Cor.16.15","1Cor.16.17","1Cor.16.24"],"nameVerses":["1Cor.1.16","1Cor.16.15","1Cor.16.17","1Cor.16.24"]},"syntyche":{"id":"syntyche","name":"Syntyche","title":"Woman of Philippi","names":["Syntyche"],"aliases":[],"role":"Woman of Philippi","meaning":"That speaks or discourses","summary":"Woman at Philippi whom Paul urged to be of the same mind with Euodias (Phil 4:3).","testament":"NT","era":"Church","books":["Phil"],"family":[{"id":"euodia","rel":"Urged with"}],"timeline":[{"ref":"Phil.4.2","label":"I beseech Euodias, and beseech Syntyche…"},{"ref":"Phil.4.3","label":"I intreat thee also, true yokefellow…"}],"easton":"Syntyche","eastonSense":null,"nave":"Syntyche","keyRefs":["Phil.4.3","Phil.4.2"],"label":"","verses":["Phil.4.2"],"nameVerses":["Phil.4.2"]},"simeon-niger":{"id":"simeon-niger","name":"Simeon","title":"Called Niger","names":["Simeon"],"aliases":[],"role":"Called Niger","meaning":"That hears or obeys; that is heard","summary":"Prophet and teacher at Antioch, called Niger (Acts 13:1).","testament":"NT","era":"Church","books":["Gen","Num","Luke"],"family":[],"timeline":[{"ref":"Acts.13.1","label":"Now there were in the church that was at Antioch…"}],"easton":"Simeon","eastonSense":4,"nave":"Simeon","keyRefs":["Acts.13.1"],"label":"Called Niger","verses":["Acts.13.1"],"nameVerses":["Acts.13.1"]}}
+{
+ "solomon": {
+  "id": "solomon",
+  "name": "Solomon",
+  "title": "King",
+  "names": [
+   "Solomon"
+  ],
+  "aliases": [],
+  "role": "king",
+  "meaning": "Peaceable; perfect; one who recompenses",
+  "summary": "Son of David who built the temple.",
+  "testament": "OT",
+  "era": "United Kingdom",
+  "books": [
+   "1Kgs",
+   "2Chr",
+   "1Chr",
+   "Eccl",
+   "Song",
+   "Prov",
+   "Judg",
+   "2Sam"
+  ],
+  "family": [
+   {
+    "rel": "Parent",
+    "id": "david"
+   },
+   {
+    "rel": "Parent",
+    "id": "bathsheba"
+   },
+   {
+    "rel": "Child",
+    "id": "rehoboam"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "1Kgs.1.5",
+    "label": "Adonijah the son of Haggith exalted himself…",
+    "stage": "young"
+   },
+   {
+    "ref": "1Kgs.4.22",
+    "label": "Solomon’s provision for one day was thirty measures of fine flour…",
+    "stage": "young"
+   },
+   {
+    "ref": "1Kgs.10.1",
+    "label": "When the queen of Sheba heard of the fame of Solomon…",
+    "stage": "young"
+   },
+   {
+    "ref": "1Kgs.11.1",
+    "label": "King Solomon loved many strange women…",
+    "stage": "elder"
+   },
+   {
+    "ref": "1Kgs.11.23",
+    "label": "God stirred him up another adversary…",
+    "stage": "elder"
+   },
+   {
+    "ref": "1Chr.22.5",
+    "label": "David said, Solomon my son is young and tender…",
+    "stage": "young"
+   },
+   {
+    "ref": "1Chr.29.1",
+    "label": "Furthermore David the king said unto all the congregation…",
+    "stage": "young"
+   },
+   {
+    "ref": "1Chr.29.6",
+    "label": "The chief of the fathers and princes of the tribes of Israel…",
+    "stage": "young"
+   }
+  ],
+  "easton": "Solomon",
+  "eastonSense": null,
+  "nave": "Solomon",
+  "keyRefs": [
+   "1Chr.22.5",
+   "1Chr.29.1",
+   "1Kgs.1.5",
+   "1Kgs.11.1",
+   "1Kgs.4.22",
+   "1Kgs.10.1"
+  ],
+  "label": "",
+  "lifeStages": [
+   {
+    "id": "young",
+    "label": "Young king",
+    "portrait": "art/stages/solomon-young.webp",
+    "marks": "“Furthermore David the king said unto all the congregation, Solomon my son, whom alone God hath chosen, is yet young and tender, and the work is…” (1 Chr 29:1)"
+   },
+   {
+    "id": "elder",
+    "label": "Old Solomon",
+    "portrait": "art/stages/solomon-elder.webp",
+    "marks": "“For it came to pass, when Solomon was old, that his wives turned away his heart after other gods: and his heart was not perfect with the Lord his…” (1 Kgs 11:4)"
+   }
+  ],
+  "verses": [
+   "2Sam.5.14",
+   "2Sam.12.24",
+   "1Kgs.1.10",
+   "1Kgs.1.11",
+   "1Kgs.1.12",
+   "1Kgs.1.13",
+   "1Kgs.1.17",
+   "1Kgs.1.19",
+   "1Kgs.1.21",
+   "1Kgs.1.26",
+   "1Kgs.1.30",
+   "1Kgs.1.33",
+   "1Kgs.1.34",
+   "1Kgs.1.37",
+   "1Kgs.1.38",
+   "1Kgs.1.39",
+   "1Kgs.1.43",
+   "1Kgs.1.44",
+   "1Kgs.1.46",
+   "1Kgs.1.47",
+   "1Kgs.1.50",
+   "1Kgs.1.51",
+   "1Kgs.1.52",
+   "1Kgs.1.53",
+   "1Kgs.2.1",
+   "1Kgs.2.12",
+   "1Kgs.2.13",
+   "1Kgs.2.17",
+   "1Kgs.2.19",
+   "1Kgs.2.22",
+   "1Kgs.2.23",
+   "1Kgs.2.25",
+   "1Kgs.2.27",
+   "1Kgs.2.29",
+   "1Kgs.2.41",
+   "1Kgs.2.45",
+   "1Kgs.2.46",
+   "1Kgs.3.1",
+   "1Kgs.3.3",
+   "1Kgs.3.4",
+   "1Kgs.3.5",
+   "1Kgs.3.6",
+   "1Kgs.3.10",
+   "1Kgs.3.15",
+   "1Kgs.4.1",
+   "1Kgs.4.7",
+   "1Kgs.4.11",
+   "1Kgs.4.15",
+   "1Kgs.4.21",
+   "1Kgs.4.22",
+   "1Kgs.4.24",
+   "1Kgs.4.25",
+   "1Kgs.4.26",
+   "1Kgs.4.27",
+   "1Kgs.4.29",
+   "1Kgs.4.30",
+   "1Kgs.4.32",
+   "1Kgs.4.34",
+   "1Kgs.5.1",
+   "1Kgs.5.2",
+   "1Kgs.5.7",
+   "1Kgs.5.8",
+   "1Kgs.5.10",
+   "1Kgs.5.11",
+   "1Kgs.5.12",
+   "1Kgs.5.13",
+   "1Kgs.5.15",
+   "1Kgs.5.16",
+   "1Kgs.5.18",
+   "1Kgs.6.1",
+   "1Kgs.6.2",
+   "1Kgs.6.5",
+   "1Kgs.6.9",
+   "1Kgs.6.11",
+   "1Kgs.6.14",
+   "1Kgs.6.19",
+   "1Kgs.6.21",
+   "1Kgs.6.31",
+   "1Kgs.6.36",
+   "1Kgs.6.37",
+   "1Kgs.7.1",
+   "1Kgs.7.6",
+   "1Kgs.7.8",
+   "1Kgs.7.13",
+   "1Kgs.7.14",
+   "1Kgs.7.40",
+   "1Kgs.7.45",
+   "1Kgs.7.47",
+   "1Kgs.7.48",
+   "1Kgs.7.51",
+   "1Kgs.8.1",
+   "1Kgs.8.2",
+   "1Kgs.8.5",
+   "1Kgs.8.12",
+   "1Kgs.8.22",
+   "1Kgs.8.54",
+   "1Kgs.8.63",
+   "1Kgs.8.65",
+   "1Kgs.8.66",
+   "1Kgs.9.1",
+   "1Kgs.9.2",
+   "1Kgs.9.10",
+   "1Kgs.9.11",
+   "1Kgs.9.12",
+   "1Kgs.9.15",
+   "1Kgs.9.16",
+   "1Kgs.9.17",
+   "1Kgs.9.19",
+   "1Kgs.9.21",
+   "1Kgs.9.22",
+   "1Kgs.9.23",
+   "1Kgs.9.24",
+   "1Kgs.9.25",
+   "1Kgs.9.26",
+   "1Kgs.9.27",
+   "1Kgs.9.28",
+   "1Kgs.10.1",
+   "1Kgs.10.2",
+   "1Kgs.10.3",
+   "1Kgs.10.4",
+   "1Kgs.10.10",
+   "1Kgs.10.13",
+   "1Kgs.10.14",
+   "1Kgs.10.16",
+   "1Kgs.10.21",
+   "1Kgs.10.23",
+   "1Kgs.10.24",
+   "1Kgs.10.26",
+   "1Kgs.10.28",
+   "1Kgs.11.1",
+   "1Kgs.11.2",
+   "1Kgs.11.4",
+   "1Kgs.11.5",
+   "1Kgs.11.6",
+   "1Kgs.11.7",
+   "1Kgs.11.9",
+   "1Kgs.11.10",
+   "1Kgs.11.11",
+   "1Kgs.11.14",
+   "1Kgs.11.23",
+   "1Kgs.11.25",
+   "1Kgs.11.26",
+   "1Kgs.11.27",
+   "1Kgs.11.28",
+   "1Kgs.11.31",
+   "1Kgs.11.33",
+   "1Kgs.11.34",
+   "1Kgs.11.40",
+   "1Kgs.11.41",
+   "1Kgs.11.42",
+   "1Kgs.11.43",
+   "1Kgs.12.2",
+   "1Kgs.12.6",
+   "1Kgs.12.21",
+   "1Kgs.12.23",
+   "1Kgs.14.21",
+   "1Kgs.14.26",
+   "1Chr.3.5",
+   "1Chr.3.10",
+   "1Chr.6.10",
+   "1Chr.6.32",
+   "1Chr.14.4",
+   "1Chr.18.8",
+   "1Chr.22.5",
+   "1Chr.22.6",
+   "1Chr.22.7",
+   "1Chr.22.9",
+   "1Chr.22.17",
+   "1Chr.23.1",
+   "1Chr.28.5",
+   "1Chr.28.6",
+   "1Chr.28.9",
+   "1Chr.28.11",
+   "1Chr.28.20",
+   "1Chr.29.1",
+   "1Chr.29.19",
+   "1Chr.29.22",
+   "1Chr.29.23",
+   "1Chr.29.24",
+   "1Chr.29.25",
+   "1Chr.29.28",
+   "2Chr.1.1",
+   "2Chr.1.2",
+   "2Chr.1.3",
+   "2Chr.1.5",
+   "2Chr.1.6",
+   "2Chr.1.7",
+   "2Chr.1.8",
+   "2Chr.1.11",
+   "2Chr.1.13",
+   "2Chr.1.14",
+   "2Chr.1.16",
+   "2Chr.2.1",
+   "2Chr.2.2",
+   "2Chr.2.3",
+   "2Chr.2.11",
+   "2Chr.2.17",
+   "2Chr.2.18",
+   "2Chr.3.1",
+   "2Chr.3.2",
+   "2Chr.3.3",
+   "2Chr.4.11",
+   "2Chr.4.16",
+   "2Chr.4.18",
+   "2Chr.4.19",
+   "2Chr.5.1",
+   "2Chr.5.2",
+   "2Chr.5.6",
+   "2Chr.6.1",
+   "2Chr.6.12",
+   "2Chr.6.13",
+   "2Chr.7.1",
+   "2Chr.7.5",
+   "2Chr.7.7",
+   "2Chr.7.8",
+   "2Chr.7.10",
+   "2Chr.7.11",
+   "2Chr.7.12",
+   "2Chr.8.1",
+   "2Chr.8.2",
+   "2Chr.8.3",
+   "2Chr.8.6",
+   "2Chr.8.8",
+   "2Chr.8.9",
+   "2Chr.8.10",
+   "2Chr.8.11",
+   "2Chr.8.12",
+   "2Chr.8.14",
+   "2Chr.8.16",
+   "2Chr.8.17",
+   "2Chr.8.18",
+   "2Chr.9.1",
+   "2Chr.9.2",
+   "2Chr.9.3",
+   "2Chr.9.9",
+   "2Chr.9.10",
+   "2Chr.9.12",
+   "2Chr.9.13",
+   "2Chr.9.14",
+   "2Chr.9.15",
+   "2Chr.9.20",
+   "2Chr.9.22",
+   "2Chr.9.23",
+   "2Chr.9.25",
+   "2Chr.9.28",
+   "2Chr.9.29",
+   "2Chr.9.30",
+   "2Chr.9.31",
+   "2Chr.10.2",
+   "2Chr.10.6",
+   "2Chr.11.3",
+   "2Chr.11.17",
+   "2Chr.12.9",
+   "2Chr.13.6",
+   "2Chr.13.7",
+   "2Chr.30.26",
+   "2Chr.33.7",
+   "2Chr.35.3",
+   "2Chr.35.4",
+   "Prov.1.1",
+   "Prov.10.1",
+   "Prov.25.1",
+   "Song.1.1",
+   "Song.1.5",
+   "Song.3.7",
+   "Song.3.9",
+   "Song.3.11",
+   "Song.8.11",
+   "Song.8.12"
+  ],
+  "nameVerses": [
+   "2Sam.5.14",
+   "2Sam.12.24",
+   "1Kgs.1.10",
+   "1Kgs.1.11",
+   "1Kgs.1.12",
+   "1Kgs.1.13",
+   "1Kgs.1.17",
+   "1Kgs.1.19",
+   "1Kgs.1.21",
+   "1Kgs.1.26",
+   "1Kgs.1.30",
+   "1Kgs.1.33",
+   "1Kgs.1.34",
+   "1Kgs.1.37",
+   "1Kgs.1.38",
+   "1Kgs.1.39",
+   "1Kgs.1.43",
+   "1Kgs.1.44",
+   "1Kgs.1.46",
+   "1Kgs.1.47",
+   "1Kgs.1.50",
+   "1Kgs.1.51",
+   "1Kgs.1.52",
+   "1Kgs.1.53",
+   "1Kgs.2.1",
+   "1Kgs.2.12",
+   "1Kgs.2.13",
+   "1Kgs.2.17",
+   "1Kgs.2.19",
+   "1Kgs.2.22",
+   "1Kgs.2.23",
+   "1Kgs.2.25",
+   "1Kgs.2.27",
+   "1Kgs.2.29",
+   "1Kgs.2.41",
+   "1Kgs.2.45",
+   "1Kgs.2.46",
+   "1Kgs.3.1",
+   "1Kgs.3.3",
+   "1Kgs.3.4",
+   "1Kgs.3.5",
+   "1Kgs.3.6",
+   "1Kgs.3.10",
+   "1Kgs.3.15",
+   "1Kgs.4.1",
+   "1Kgs.4.7",
+   "1Kgs.4.11",
+   "1Kgs.4.15",
+   "1Kgs.4.21",
+   "1Kgs.4.22",
+   "1Kgs.4.24",
+   "1Kgs.4.25",
+   "1Kgs.4.26",
+   "1Kgs.4.27",
+   "1Kgs.4.29",
+   "1Kgs.4.30",
+   "1Kgs.4.32",
+   "1Kgs.4.34",
+   "1Kgs.5.1",
+   "1Kgs.5.2",
+   "1Kgs.5.7",
+   "1Kgs.5.8",
+   "1Kgs.5.10",
+   "1Kgs.5.11",
+   "1Kgs.5.12",
+   "1Kgs.5.13",
+   "1Kgs.5.15",
+   "1Kgs.5.16",
+   "1Kgs.5.18",
+   "1Kgs.6.1",
+   "1Kgs.6.2",
+   "1Kgs.6.5",
+   "1Kgs.6.9",
+   "1Kgs.6.11",
+   "1Kgs.6.14",
+   "1Kgs.6.19",
+   "1Kgs.6.21",
+   "1Kgs.6.31",
+   "1Kgs.6.36",
+   "1Kgs.6.37",
+   "1Kgs.7.1",
+   "1Kgs.7.6",
+   "1Kgs.7.8",
+   "1Kgs.7.13",
+   "1Kgs.7.14",
+   "1Kgs.7.40",
+   "1Kgs.7.45",
+   "1Kgs.7.47",
+   "1Kgs.7.48",
+   "1Kgs.7.51",
+   "1Kgs.8.1",
+   "1Kgs.8.2",
+   "1Kgs.8.5",
+   "1Kgs.8.12",
+   "1Kgs.8.22",
+   "1Kgs.8.54",
+   "1Kgs.8.63",
+   "1Kgs.8.65",
+   "1Kgs.8.66",
+   "1Kgs.9.1",
+   "1Kgs.9.2",
+   "1Kgs.9.10",
+   "1Kgs.9.11",
+   "1Kgs.9.12",
+   "1Kgs.9.15",
+   "1Kgs.9.16",
+   "1Kgs.9.17",
+   "1Kgs.9.19",
+   "1Kgs.9.21",
+   "1Kgs.9.22",
+   "1Kgs.9.23",
+   "1Kgs.9.24",
+   "1Kgs.9.25",
+   "1Kgs.9.26",
+   "1Kgs.9.27",
+   "1Kgs.9.28",
+   "1Kgs.10.1",
+   "1Kgs.10.2",
+   "1Kgs.10.3",
+   "1Kgs.10.4",
+   "1Kgs.10.10",
+   "1Kgs.10.13",
+   "1Kgs.10.14",
+   "1Kgs.10.16",
+   "1Kgs.10.21",
+   "1Kgs.10.23",
+   "1Kgs.10.24",
+   "1Kgs.10.26",
+   "1Kgs.10.28",
+   "1Kgs.11.1",
+   "1Kgs.11.2",
+   "1Kgs.11.4",
+   "1Kgs.11.5",
+   "1Kgs.11.6",
+   "1Kgs.11.7",
+   "1Kgs.11.9",
+   "1Kgs.11.10",
+   "1Kgs.11.11",
+   "1Kgs.11.14",
+   "1Kgs.11.23",
+   "1Kgs.11.25",
+   "1Kgs.11.26",
+   "1Kgs.11.27",
+   "1Kgs.11.28",
+   "1Kgs.11.31",
+   "1Kgs.11.33",
+   "1Kgs.11.34",
+   "1Kgs.11.40",
+   "1Kgs.11.41",
+   "1Kgs.11.42",
+   "1Kgs.11.43",
+   "1Kgs.12.2",
+   "1Kgs.12.6",
+   "1Kgs.12.21",
+   "1Kgs.12.23",
+   "1Kgs.14.21",
+   "1Kgs.14.26",
+   "1Chr.3.5",
+   "1Chr.3.10",
+   "1Chr.6.10",
+   "1Chr.6.32",
+   "1Chr.14.4",
+   "1Chr.18.8",
+   "1Chr.22.5",
+   "1Chr.22.6",
+   "1Chr.22.7",
+   "1Chr.22.9",
+   "1Chr.22.17",
+   "1Chr.23.1",
+   "1Chr.28.5",
+   "1Chr.28.6",
+   "1Chr.28.9",
+   "1Chr.28.11",
+   "1Chr.28.20",
+   "1Chr.29.1",
+   "1Chr.29.19",
+   "1Chr.29.22",
+   "1Chr.29.23",
+   "1Chr.29.24",
+   "1Chr.29.25",
+   "1Chr.29.28",
+   "2Chr.1.1",
+   "2Chr.1.2",
+   "2Chr.1.3",
+   "2Chr.1.5",
+   "2Chr.1.6",
+   "2Chr.1.7",
+   "2Chr.1.8",
+   "2Chr.1.11",
+   "2Chr.1.13",
+   "2Chr.1.14",
+   "2Chr.1.16",
+   "2Chr.2.1",
+   "2Chr.2.2",
+   "2Chr.2.3",
+   "2Chr.2.11",
+   "2Chr.2.17",
+   "2Chr.2.18",
+   "2Chr.3.1",
+   "2Chr.3.2",
+   "2Chr.3.3",
+   "2Chr.4.11",
+   "2Chr.4.16",
+   "2Chr.4.18",
+   "2Chr.4.19",
+   "2Chr.5.1",
+   "2Chr.5.2",
+   "2Chr.5.6",
+   "2Chr.6.1",
+   "2Chr.6.12",
+   "2Chr.6.13",
+   "2Chr.7.1",
+   "2Chr.7.5",
+   "2Chr.7.7",
+   "2Chr.7.8",
+   "2Chr.7.10",
+   "2Chr.7.11",
+   "2Chr.7.12",
+   "2Chr.8.1",
+   "2Chr.8.2",
+   "2Chr.8.3",
+   "2Chr.8.6",
+   "2Chr.8.8",
+   "2Chr.8.9",
+   "2Chr.8.10",
+   "2Chr.8.11",
+   "2Chr.8.12",
+   "2Chr.8.14",
+   "2Chr.8.16",
+   "2Chr.8.17",
+   "2Chr.8.18",
+   "2Chr.9.1",
+   "2Chr.9.2",
+   "2Chr.9.3",
+   "2Chr.9.9",
+   "2Chr.9.10",
+   "2Chr.9.12",
+   "2Chr.9.13",
+   "2Chr.9.14",
+   "2Chr.9.15",
+   "2Chr.9.20",
+   "2Chr.9.22",
+   "2Chr.9.23",
+   "2Chr.9.25",
+   "2Chr.9.28",
+   "2Chr.9.29",
+   "2Chr.9.30",
+   "2Chr.9.31",
+   "2Chr.10.2",
+   "2Chr.10.6",
+   "2Chr.11.3",
+   "2Chr.11.17",
+   "2Chr.12.9",
+   "2Chr.13.6",
+   "2Chr.13.7",
+   "2Chr.30.26",
+   "2Chr.33.7",
+   "2Chr.35.3",
+   "2Chr.35.4",
+   "Prov.1.1",
+   "Prov.10.1",
+   "Prov.25.1",
+   "Song.1.1",
+   "Song.1.5",
+   "Song.3.7",
+   "Song.3.9",
+   "Song.3.11",
+   "Song.8.11",
+   "Song.8.12"
+  ],
+  "quoteRef": "1Kgs.1.39",
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "samuel": {
+  "id": "samuel",
+  "name": "Samuel",
+  "title": "Prophet",
+  "names": [
+   "Samuel"
+  ],
+  "aliases": [],
+  "role": "prophet",
+  "meaning": "Heard of God; asked of God",
+  "summary": "Prophet who anointed Saul and David.",
+  "testament": "OT",
+  "era": "Judges and Kingdom",
+  "books": [
+   "1Sam",
+   "Jer",
+   "Ps",
+   "Luke",
+   "Judg",
+   "2Kgs"
+  ],
+  "family": [
+   {
+    "rel": "Parent",
+    "id": "hannah"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "1Sam.1.20",
+    "label": "It came to pass, when the time was come about after…",
+    "stage": "boy"
+   },
+   {
+    "ref": "1Sam.2.12",
+    "label": "The sons of Eli were sons of Belial…",
+    "stage": "boy"
+   },
+   {
+    "ref": "1Sam.2.22",
+    "label": "Eli was very old, and heard all that his sons did…",
+    "stage": "boy"
+   },
+   {
+    "ref": "1Sam.4.1",
+    "label": "The word of Samuel came to all Israel. Now Israel went…",
+    "stage": "elder"
+   },
+   {
+    "ref": "1Sam.7.14",
+    "label": "The cities which the Philistines had taken from Israel were restored…",
+    "stage": "elder"
+   },
+   {
+    "ref": "1Sam.10.5",
+    "label": "After that thou shalt come to the hill of God…",
+    "stage": "elder"
+   },
+   {
+    "ref": "1Sam.13.3",
+    "label": "Jonathan smote the garrison of the Philistines that was in Geba…",
+    "stage": "elder"
+   }
+  ],
+  "easton": "Samuel",
+  "eastonSense": null,
+  "nave": "Samuel",
+  "keyRefs": [
+   "1Sam.1.20",
+   "1Sam.2.12",
+   "1Sam.2.22",
+   "1Sam.10.5",
+   "1Sam.4.1",
+   "1Sam.7.14"
+  ],
+  "label": "",
+  "lifeStages": [
+   {
+    "id": "boy",
+    "label": "Boy at Shiloh",
+    "portrait": "art/stages/samuel-boy.webp",
+    "marks": "“But Samuel ministered before the Lord, being a child, girded with a linen ephod.” (1 Sam 2:18); “And the child Samuel ministered unto the Lord before Eli. And the word of the Lord was precious in those days; there was no open vision.” (1 Sam 3:1)"
+   },
+   {
+    "id": "elder",
+    "label": "Years of ministry",
+    "portrait": "art/stages/samuel-elder.webp",
+    "marks": "“And Samuel judged Israel all the days of his life.” (1 Sam 7:15)"
+   }
+  ],
+  "verses": [
+   "1Sam.1.20",
+   "1Sam.2.18",
+   "1Sam.2.21",
+   "1Sam.2.26",
+   "1Sam.3.1",
+   "1Sam.3.3",
+   "1Sam.3.4",
+   "1Sam.3.6",
+   "1Sam.3.7",
+   "1Sam.3.8",
+   "1Sam.3.9",
+   "1Sam.3.10",
+   "1Sam.3.11",
+   "1Sam.3.15",
+   "1Sam.3.16",
+   "1Sam.3.18",
+   "1Sam.3.19",
+   "1Sam.3.20",
+   "1Sam.3.21",
+   "1Sam.4.1",
+   "1Sam.7.3",
+   "1Sam.7.5",
+   "1Sam.7.6",
+   "1Sam.7.8",
+   "1Sam.7.9",
+   "1Sam.7.10",
+   "1Sam.7.12",
+   "1Sam.7.13",
+   "1Sam.7.15",
+   "1Sam.8.1",
+   "1Sam.8.4",
+   "1Sam.8.6",
+   "1Sam.8.7",
+   "1Sam.8.10",
+   "1Sam.8.19",
+   "1Sam.8.21",
+   "1Sam.8.22",
+   "1Sam.9.14",
+   "1Sam.9.15",
+   "1Sam.9.17",
+   "1Sam.9.18",
+   "1Sam.9.19",
+   "1Sam.9.22",
+   "1Sam.9.23",
+   "1Sam.9.24",
+   "1Sam.9.25",
+   "1Sam.9.26",
+   "1Sam.9.27",
+   "1Sam.10.1",
+   "1Sam.10.9",
+   "1Sam.10.14",
+   "1Sam.10.15",
+   "1Sam.10.16",
+   "1Sam.10.17",
+   "1Sam.10.20",
+   "1Sam.10.24",
+   "1Sam.10.25",
+   "1Sam.11.7",
+   "1Sam.11.12",
+   "1Sam.11.14",
+   "1Sam.12.1",
+   "1Sam.12.5",
+   "1Sam.12.6",
+   "1Sam.12.11",
+   "1Sam.12.18",
+   "1Sam.12.19",
+   "1Sam.12.20",
+   "1Sam.13.8",
+   "1Sam.13.10",
+   "1Sam.13.11",
+   "1Sam.13.13",
+   "1Sam.13.15",
+   "1Sam.15.1",
+   "1Sam.15.10",
+   "1Sam.15.11",
+   "1Sam.15.12",
+   "1Sam.15.13",
+   "1Sam.15.14",
+   "1Sam.15.16",
+   "1Sam.15.17",
+   "1Sam.15.20",
+   "1Sam.15.22",
+   "1Sam.15.24",
+   "1Sam.15.26",
+   "1Sam.15.27",
+   "1Sam.15.28",
+   "1Sam.15.31",
+   "1Sam.15.32",
+   "1Sam.15.33",
+   "1Sam.15.34",
+   "1Sam.15.35",
+   "1Sam.16.1",
+   "1Sam.16.2",
+   "1Sam.16.4",
+   "1Sam.16.6",
+   "1Sam.16.7",
+   "1Sam.16.8",
+   "1Sam.16.9",
+   "1Sam.16.10",
+   "1Sam.16.11",
+   "1Sam.16.13",
+   "1Sam.19.18",
+   "1Sam.19.20",
+   "1Sam.19.22",
+   "1Sam.19.24",
+   "1Sam.25.1",
+   "1Sam.28.3",
+   "1Sam.28.11",
+   "1Sam.28.12",
+   "1Sam.28.14",
+   "1Sam.28.15",
+   "1Sam.28.16",
+   "1Sam.28.20",
+   "Ps.99.6",
+   "Jer.15.1"
+  ],
+  "nameVerses": [
+   "1Sam.1.20",
+   "1Sam.2.18",
+   "1Sam.2.21",
+   "1Sam.2.26",
+   "1Sam.3.1",
+   "1Sam.3.3",
+   "1Sam.3.4",
+   "1Sam.3.6",
+   "1Sam.3.7",
+   "1Sam.3.8",
+   "1Sam.3.9",
+   "1Sam.3.10",
+   "1Sam.3.11",
+   "1Sam.3.15",
+   "1Sam.3.16",
+   "1Sam.3.18",
+   "1Sam.3.19",
+   "1Sam.3.20",
+   "1Sam.3.21",
+   "1Sam.4.1",
+   "1Sam.7.3",
+   "1Sam.7.5",
+   "1Sam.7.6",
+   "1Sam.7.8",
+   "1Sam.7.9",
+   "1Sam.7.10",
+   "1Sam.7.12",
+   "1Sam.7.13",
+   "1Sam.7.15",
+   "1Sam.8.1",
+   "1Sam.8.4",
+   "1Sam.8.6",
+   "1Sam.8.7",
+   "1Sam.8.10",
+   "1Sam.8.19",
+   "1Sam.8.21",
+   "1Sam.8.22",
+   "1Sam.9.14",
+   "1Sam.9.15",
+   "1Sam.9.17",
+   "1Sam.9.18",
+   "1Sam.9.19",
+   "1Sam.9.22",
+   "1Sam.9.23",
+   "1Sam.9.24",
+   "1Sam.9.25",
+   "1Sam.9.26",
+   "1Sam.9.27",
+   "1Sam.10.1",
+   "1Sam.10.9",
+   "1Sam.10.14",
+   "1Sam.10.15",
+   "1Sam.10.16",
+   "1Sam.10.17",
+   "1Sam.10.20",
+   "1Sam.10.24",
+   "1Sam.10.25",
+   "1Sam.11.7",
+   "1Sam.11.12",
+   "1Sam.11.14",
+   "1Sam.12.1",
+   "1Sam.12.5",
+   "1Sam.12.6",
+   "1Sam.12.11",
+   "1Sam.12.18",
+   "1Sam.12.19",
+   "1Sam.12.20",
+   "1Sam.13.8",
+   "1Sam.13.10",
+   "1Sam.13.11",
+   "1Sam.13.13",
+   "1Sam.13.15",
+   "1Sam.15.1",
+   "1Sam.15.10",
+   "1Sam.15.11",
+   "1Sam.15.12",
+   "1Sam.15.13",
+   "1Sam.15.14",
+   "1Sam.15.16",
+   "1Sam.15.17",
+   "1Sam.15.20",
+   "1Sam.15.22",
+   "1Sam.15.24",
+   "1Sam.15.26",
+   "1Sam.15.27",
+   "1Sam.15.28",
+   "1Sam.15.31",
+   "1Sam.15.32",
+   "1Sam.15.33",
+   "1Sam.15.34",
+   "1Sam.15.35",
+   "1Sam.16.1",
+   "1Sam.16.2",
+   "1Sam.16.4",
+   "1Sam.16.6",
+   "1Sam.16.7",
+   "1Sam.16.8",
+   "1Sam.16.9",
+   "1Sam.16.10",
+   "1Sam.16.11",
+   "1Sam.16.13",
+   "1Sam.19.18",
+   "1Sam.19.20",
+   "1Sam.19.22",
+   "1Sam.19.24",
+   "1Sam.25.1",
+   "1Sam.28.3",
+   "1Sam.28.11",
+   "1Sam.28.12",
+   "1Sam.28.14",
+   "1Sam.28.15",
+   "1Sam.28.16",
+   "1Sam.28.20",
+   "Ps.99.6",
+   "Jer.15.1"
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "samson": {
+  "id": "samson",
+  "name": "Samson",
+  "title": "Judge",
+  "names": [
+   "Samson"
+  ],
+  "aliases": [],
+  "role": "judge",
+  "meaning": "His sun; his service; there the second time",
+  "summary": "Judge of great strength.",
+  "testament": "OT",
+  "era": "Judges",
+  "books": [
+   "Judg",
+   "Num",
+   "Exod",
+   "Deut"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "Judg.13.3",
+    "label": "The angel of the Lord appeared unto the woman…",
+    "stage": "young"
+   },
+   {
+    "ref": "Judg.14.1",
+    "label": "Samson went down to Timnath…",
+    "stage": "young"
+   },
+   {
+    "ref": "Judg.14.20",
+    "label": "Samson’s wife was given to his companion…",
+    "stage": "young"
+   }
+  ],
+  "easton": "Samson",
+  "eastonSense": null,
+  "nave": "Samson",
+  "keyRefs": [
+   "Judg.13.3",
+   "Judg.14.1",
+   "Judg.14.20"
+  ],
+  "label": "",
+  "lifeStages": [
+   {
+    "id": "young",
+    "label": "Young Nazirite judge",
+    "portrait": "art/stages/samson-young.webp",
+    "marks": "“Then went Samson down, and his father and his mother, to Timnath, and came to the vineyards of Timnath: and, behold, a young lion roared against him.” (Judg 14:5); “And the Spirit of the Lord came mightily upon him, and he rent him as he would have rent a kid, and he had nothing in his hand: but he told not his…” (Judg 14:6)"
+   },
+   {
+    "id": "captive",
+    "label": "Captive, hair shorn",
+    "portrait": "art/stages/samson-captive.webp",
+    "marks": "“But the Philistines took him, and put out his eyes, and brought him down to Gaza, and bound him with fetters of brass; and he did grind in the prison…” (Judg 16:21); “Howbeit the hair of his head began to grow again after he was shaven.” (Judg 16:22)"
+   }
+  ],
+  "verses": [
+   "Judg.13.24",
+   "Judg.14.1",
+   "Judg.14.3",
+   "Judg.14.5",
+   "Judg.14.7",
+   "Judg.14.8",
+   "Judg.14.10",
+   "Judg.14.12",
+   "Judg.14.15",
+   "Judg.14.16",
+   "Judg.14.18",
+   "Judg.14.19",
+   "Judg.14.20",
+   "Judg.15.1",
+   "Judg.15.3",
+   "Judg.15.4",
+   "Judg.15.6",
+   "Judg.15.7",
+   "Judg.15.10",
+   "Judg.15.11",
+   "Judg.15.12",
+   "Judg.15.14",
+   "Judg.15.16",
+   "Judg.15.17",
+   "Judg.15.18",
+   "Judg.15.19",
+   "Judg.15.20",
+   "Judg.16.1",
+   "Judg.16.2",
+   "Judg.16.3",
+   "Judg.16.4",
+   "Judg.16.6",
+   "Judg.16.7",
+   "Judg.16.9",
+   "Judg.16.10",
+   "Judg.16.12",
+   "Judg.16.13",
+   "Judg.16.14",
+   "Judg.16.17",
+   "Judg.16.20",
+   "Judg.16.23",
+   "Judg.16.25",
+   "Judg.16.26",
+   "Judg.16.27",
+   "Judg.16.28",
+   "Judg.16.29",
+   "Judg.16.30",
+   "Judg.16.31"
+  ],
+  "nameVerses": [
+   "Judg.13.24",
+   "Judg.14.1",
+   "Judg.14.3",
+   "Judg.14.5",
+   "Judg.14.7",
+   "Judg.14.8",
+   "Judg.14.10",
+   "Judg.14.12",
+   "Judg.14.15",
+   "Judg.14.16",
+   "Judg.14.18",
+   "Judg.14.19",
+   "Judg.14.20",
+   "Judg.15.1",
+   "Judg.15.3",
+   "Judg.15.4",
+   "Judg.15.6",
+   "Judg.15.7",
+   "Judg.15.10",
+   "Judg.15.11",
+   "Judg.15.12",
+   "Judg.15.14",
+   "Judg.15.16",
+   "Judg.15.17",
+   "Judg.15.18",
+   "Judg.15.19",
+   "Judg.15.20",
+   "Judg.16.1",
+   "Judg.16.2",
+   "Judg.16.3",
+   "Judg.16.4",
+   "Judg.16.6",
+   "Judg.16.7",
+   "Judg.16.9",
+   "Judg.16.10",
+   "Judg.16.12",
+   "Judg.16.13",
+   "Judg.16.14",
+   "Judg.16.17",
+   "Judg.16.20",
+   "Judg.16.23",
+   "Judg.16.25",
+   "Judg.16.26",
+   "Judg.16.27",
+   "Judg.16.28",
+   "Judg.16.29",
+   "Judg.16.30",
+   "Judg.16.31"
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "stephen": {
+  "id": "stephen",
+  "name": "Stephen",
+  "title": "Deacon and martyr",
+  "names": [
+   "Stephen"
+  ],
+  "aliases": [],
+  "role": "deacon and martyr",
+  "meaning": "Same as Stephanas",
+  "summary": "First Christian martyr.",
+  "testament": "NT",
+  "era": "Church",
+  "books": [
+   "Acts",
+   "Deut"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "Acts.22.19",
+    "label": "I said, Lord, they know that I imprisoned and beat in…",
+    "stage": "servant"
+   },
+   {
+    "ref": "Acts.22.20",
+    "label": "When the blood of thy martyr Stephen was shed…",
+    "stage": "servant"
+   }
+  ],
+  "easton": "Stephen",
+  "eastonSense": null,
+  "nave": "Stephen",
+  "keyRefs": [
+   "Acts.22.19",
+   "Acts.22.20"
+  ],
+  "label": "",
+  "lifeStages": [
+   {
+    "id": "servant",
+    "label": "At Jerusalem",
+    "portrait": "art/stages/stephen-young.webp",
+    "marks": "“And when the blood of thy martyr Stephen was shed, I also was standing by, and consenting unto his death, and kept the raiment of them that slew him.” (Acts 22:20); “And the saying pleased the whole multitude: and they chose Stephen, a man full of faith and of the Holy Ghost, and Philip, and Prochorus, and…” (Acts 6:5)"
+   }
+  ],
+  "verses": [
+   "Acts.6.5",
+   "Acts.6.8",
+   "Acts.6.9",
+   "Acts.6.11",
+   "Acts.6.12",
+   "Acts.6.15",
+   "Acts.7.1",
+   "Acts.7.2",
+   "Acts.7.55",
+   "Acts.7.59",
+   "Acts.8.1",
+   "Acts.8.2",
+   "Acts.11.19",
+   "Acts.22.20"
+  ],
+  "nameVerses": [
+   "Acts.6.5",
+   "Acts.6.8",
+   "Acts.6.9",
+   "Acts.6.11",
+   "Acts.6.12",
+   "Acts.6.15",
+   "Acts.7.1",
+   "Acts.7.2",
+   "Acts.7.55",
+   "Acts.7.59",
+   "Acts.8.1",
+   "Acts.8.2",
+   "Acts.11.19",
+   "Acts.22.20"
+  ],
+  "quoteRef": "Acts.6.5",
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "silas": {
+  "id": "silas",
+  "name": "Silas",
+  "title": "Missionary",
+  "names": [
+   "Silas"
+  ],
+  "aliases": [],
+  "role": "missionary",
+  "meaning": "Three, or the third",
+  "summary": "Paul's companion.",
+  "testament": "NT",
+  "era": "Church",
+  "books": [
+   "Acts",
+   "2Cor",
+   "1Thess",
+   "2Thess",
+   "1Pet"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "2Thess.1.1",
+    "label": "Paul, and Silvanus, and Timotheus…"
+   },
+   {
+    "ref": "1Thess.1.1",
+    "label": "Paul, and Silvanus, and Timotheus…"
+   },
+   {
+    "ref": "2Cor.1.19",
+    "label": "The Son of God, Jesus Christ…"
+   },
+   {
+    "ref": "1Pet.5.12",
+    "label": "By Silvanus, a faithful brother unto you…"
+   },
+   {
+    "ref": "Acts.15.22",
+    "label": "Namely, Judas surnamed Barsabas, and Silas…"
+   },
+   {
+    "ref": "Acts.16.19",
+    "label": "When her masters saw that the hope of their gains was gone…"
+   }
+  ],
+  "easton": "Silas",
+  "eastonSense": null,
+  "nave": "Silas",
+  "keyRefs": [
+   "Acts.15.22",
+   "Acts.16.19",
+   "2Cor.1.19",
+   "1Thess.1.1",
+   "2Thess.1.1",
+   "1Pet.5.12"
+  ],
+  "label": "",
+  "verses": [
+   "Acts.15.22",
+   "Acts.15.27",
+   "Acts.15.32",
+   "Acts.15.34",
+   "Acts.15.40",
+   "Acts.16.19",
+   "Acts.16.22",
+   "Acts.16.25",
+   "Acts.16.29",
+   "Acts.16.32",
+   "Acts.16.38",
+   "Acts.16.40",
+   "Acts.17.4",
+   "Acts.17.5",
+   "Acts.17.10",
+   "Acts.17.14",
+   "Acts.17.15",
+   "Acts.18.5"
+  ],
+  "nameVerses": [
+   "Acts.15.22",
+   "Acts.15.27",
+   "Acts.15.32",
+   "Acts.15.34",
+   "Acts.15.40",
+   "Acts.16.19",
+   "Acts.16.22",
+   "Acts.16.25",
+   "Acts.16.29",
+   "Acts.16.32",
+   "Acts.16.38",
+   "Acts.16.40",
+   "Acts.17.4",
+   "Acts.17.5",
+   "Acts.17.10",
+   "Acts.17.14",
+   "Acts.17.15",
+   "Acts.18.5"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“Then pleased it the apostles and elders, with the whole church, to send chosen men of their own company to Antioch with Paul and Barnabas; namely…” (Acts 15:22); “And when her masters saw that the hope of their gains was gone, they caught Paul and Silas, and drew them into the marketplace unto the rulers,” (Acts 16:19)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "simeon-patriarch": {
+  "id": "simeon-patriarch",
+  "name": "Simeon",
+  "title": "Patriarch",
+  "names": [
+   "Simeon"
+  ],
+  "aliases": [],
+  "role": "patriarch",
+  "meaning": "That hears or obeys; that is heard",
+  "summary": "Son of Jacob.",
+  "testament": "OT",
+  "era": "Patriarchs",
+  "books": [
+   "Gen"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "Gen.29.33",
+    "label": "She called his name Simeon"
+   }
+  ],
+  "easton": "Simeon",
+  "eastonSense": 1,
+  "nave": "Simeon",
+  "keyRefs": [
+   "Gen.29.33"
+  ],
+  "label": "patriarch",
+  "verses": [
+   "Gen.29.33",
+   "Gen.34.25",
+   "Gen.34.30",
+   "Gen.35.23",
+   "Gen.42.24",
+   "Gen.42.36",
+   "Gen.43.23",
+   "Gen.46.10",
+   "Gen.48.5",
+   "Gen.49.5"
+  ],
+  "nameVerses": [
+   "Gen.29.33",
+   "Gen.34.25",
+   "Gen.34.30",
+   "Gen.35.23",
+   "Gen.42.24",
+   "Gen.42.36",
+   "Gen.43.23",
+   "Gen.46.10",
+   "Gen.48.5",
+   "Gen.49.5"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And she conceived again, and bare a son; and said, Because the Lord hath heard that I was hated, he hath therefore given me this son also: and she…” (Gen 29:33); “And it came to pass on the third day, when they were sore, that two of the sons of Jacob, Simeon and Levi, Dinah’s brethren, took each man his sword…” (Gen 34:25)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "shadrach": {
+  "id": "shadrach",
+  "name": "Shadrach",
+  "title": "Exile",
+  "names": [
+   "Shadrach",
+   "Hananiah"
+  ],
+  "aliases": [
+   "Hananiah"
+  ],
+  "role": "exile",
+  "meaning": "Tender, nipple",
+  "summary": "Friend of Daniel saved from the furnace.",
+  "testament": "OT",
+  "era": "Exile",
+  "books": [
+   "Dan"
+  ],
+  "family": [
+   {
+    "rel": "Companion",
+    "id": "meshach"
+   },
+   {
+    "rel": "Companion",
+    "id": "abednego"
+   },
+   {
+    "rel": "Companion",
+    "id": "daniel"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Dan.1.6",
+    "label": "Among these were of the children of Judah…"
+   },
+   {
+    "ref": "Dan.1.7",
+    "label": "To Hananiah, of Shadrach; and to Mishael…"
+   }
+  ],
+  "easton": "Shadrach",
+  "eastonSense": null,
+  "nave": "Shadrach",
+  "keyRefs": [
+   "Dan.1.6",
+   "Dan.1.7"
+  ],
+  "label": "",
+  "verses": [
+   "Dan.1.6",
+   "Dan.1.7",
+   "Dan.1.11",
+   "Dan.1.19",
+   "Dan.2.17",
+   "Dan.2.49",
+   "Dan.3.12",
+   "Dan.3.13",
+   "Dan.3.14",
+   "Dan.3.16",
+   "Dan.3.19",
+   "Dan.3.20",
+   "Dan.3.22",
+   "Dan.3.23",
+   "Dan.3.26",
+   "Dan.3.28",
+   "Dan.3.29",
+   "Dan.3.30"
+  ],
+  "nameVerses": [
+   "Dan.1.6",
+   "Dan.1.7",
+   "Dan.1.11",
+   "Dan.1.19",
+   "Dan.2.17",
+   "Dan.2.49",
+   "Dan.3.12",
+   "Dan.3.13",
+   "Dan.3.14",
+   "Dan.3.16",
+   "Dan.3.19",
+   "Dan.3.20",
+   "Dan.3.22",
+   "Dan.3.23",
+   "Dan.3.26",
+   "Dan.3.28",
+   "Dan.3.29",
+   "Dan.3.30"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“Now among these were of the children of Judah, Daniel, Hananiah, Mishael, and Azariah:” (Dan 1:6); “Unto whom the prince of the eunuchs gave names: for he gave unto Daniel the name of Belteshazzar; and to Hananiah, of Shadrach; and to Mishael, of…” (Dan 1:7)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "sapphira": {
+  "id": "sapphira",
+  "name": "Sapphira",
+  "title": "Woman",
+  "names": [
+   "Sapphira"
+  ],
+  "aliases": [],
+  "role": "woman",
+  "meaning": "That relates or tells",
+  "summary": "Wife of Ananias, judged for lying.",
+  "testament": "NT",
+  "era": "Church",
+  "books": [
+   "Acts"
+  ],
+  "family": [
+   {
+    "rel": "Spouse",
+    "id": "ananias-jerusalem"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Acts.5.1",
+    "label": "A certain man named Ananias…"
+   }
+  ],
+  "easton": "Sapphira",
+  "eastonSense": null,
+  "nave": "Sapphira",
+  "keyRefs": [
+   "Acts.5.1"
+  ],
+  "label": "",
+  "verses": [
+   "Acts.5.1"
+  ],
+  "nameVerses": [
+   "Acts.5.1"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“But a certain man named Ananias, with Sapphira his wife, sold a possession,” (Acts 5:1)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "sisera": {
+  "id": "sisera",
+  "name": "Sisera",
+  "title": "Canaanite commander",
+  "names": [
+   "Sisera"
+  ],
+  "aliases": [],
+  "role": "Canaanite commander",
+  "meaning": "That sees a horse or a swallow",
+  "summary": "Commander of Jabin's army, defeated by Barak and killed by Jael in her tent (Judg 4).",
+  "testament": "OT",
+  "era": "Judges",
+  "books": [
+   "Judg",
+   "Ezra",
+   "Neh"
+  ],
+  "family": [
+   {
+    "id": "jael",
+    "rel": "Killed by"
+   },
+   {
+    "id": "barak",
+    "rel": "Defeated by"
+   },
+   {
+    "id": "deborah",
+    "rel": "Defeated by"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Judg.4.1",
+    "label": "The children of Israel again did evil in the sight of…"
+   },
+   {
+    "ref": "Judg.4.2",
+    "label": "The captain of whose host was Sisera…"
+   },
+   {
+    "ref": "Judg.5.20",
+    "label": "The stars in their courses fought against Sisera"
+   },
+   {
+    "ref": "Judg.5.24",
+    "label": "Blessed above women shall Jael the wife of Heber the Kenite be…"
+   },
+   {
+    "ref": "Ezra.2.53",
+    "label": "The children of Barkos, the children of Sisera…"
+   }
+  ],
+  "easton": "Sisera",
+  "eastonSense": null,
+  "nave": "Sisera",
+  "keyRefs": [
+   "Judg.4.1",
+   "Judg.4.2",
+   "Judg.5.24",
+   "Judg.5.20"
+  ],
+  "label": "",
+  "verses": [
+   "Judg.4.2",
+   "Judg.4.7",
+   "Judg.4.9",
+   "Judg.4.12",
+   "Judg.4.13",
+   "Judg.4.14",
+   "Judg.4.15",
+   "Judg.4.16",
+   "Judg.4.17",
+   "Judg.4.18",
+   "Judg.4.19",
+   "Judg.4.21",
+   "Judg.4.22",
+   "Judg.5.20",
+   "Judg.5.26",
+   "Judg.5.28",
+   "Judg.5.30",
+   "Ezra.2.53",
+   "Neh.7.55"
+  ],
+  "nameVerses": [
+   "Judg.4.2",
+   "Judg.4.7",
+   "Judg.4.9",
+   "Judg.4.12",
+   "Judg.4.13",
+   "Judg.4.14",
+   "Judg.4.15",
+   "Judg.4.16",
+   "Judg.4.17",
+   "Judg.4.18",
+   "Judg.4.19",
+   "Judg.4.21",
+   "Judg.4.22",
+   "Judg.5.20",
+   "Judg.5.26",
+   "Judg.5.28",
+   "Judg.5.30",
+   "Ezra.2.53",
+   "Neh.7.55"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And the Lord sold them into the hand of Jabin king of Canaan, that reigned in Hazor; the captain of whose host was Sisera, which dwelt in Harosheth…” (Judg 4:2); “They fought from heaven; the stars in their courses fought against Sisera.” (Judg 5:20)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "simon-zealot": {
+  "id": "simon-zealot",
+  "name": "Simon the Zealot",
+  "title": "Apostle",
+  "names": [
+   "Simon the Zealot"
+  ],
+  "aliases": [],
+  "role": "Apostle",
+  "meaning": "That hears; that obeys",
+  "summary": "One of the twelve apostles, called the Canaanite or Zelotes (Matt 10:4).",
+  "testament": "NT",
+  "era": "Gospels",
+  "books": [
+   "Matt",
+   "Luke"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "Matt.10.4",
+    "label": "Simon the Canaanite, and Judas Iscariot…"
+   },
+   {
+    "ref": "Luke.6.15",
+    "label": "Matthew and Thomas, James the son of Alpheus…"
+   }
+  ],
+  "easton": "Zelotes",
+  "eastonSense": 1,
+  "nave": null,
+  "keyRefs": [
+   "Matt.10.4",
+   "Luke.6.15"
+  ],
+  "label": "",
+  "verses": [
+   "Matt.10.4"
+  ],
+  "nameVerses": [
+   "Matt.10.4"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“Simon the Canaanite, and Judas Iscariot, who also betrayed him.” (Matt 10:4); “Matthew and Thomas, James the son of Alpheus, and Simon called Zelotes,” (Luke 6:15)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "simon-leper": {
+  "id": "simon-leper",
+  "name": "Simon the leper",
+  "title": "Host in Bethany",
+  "names": [
+   "Simon the leper"
+  ],
+  "aliases": [],
+  "role": "Host in Bethany",
+  "meaning": "That hears; that obeys",
+  "summary": "Man in Bethany in whose house a woman anointed Jesus with costly ointment (Matt 26:6).",
+  "testament": "NT",
+  "era": "Gospels",
+  "books": [
+   "Matt",
+   "Mark"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "Matt.26.6",
+    "label": "When Jesus was in Bethany…"
+   },
+   {
+    "ref": "Mark.14.3",
+    "label": "Being in Bethany in the house of Simon the leper…"
+   }
+  ],
+  "easton": "Simon",
+  "eastonSense": 5,
+  "nave": "Simon",
+  "keyRefs": [
+   "Matt.26.6",
+   "Mark.14.3"
+  ],
+  "label": "",
+  "verses": [
+   "Matt.26.6",
+   "Mark.14.3"
+  ],
+  "nameVerses": [
+   "Matt.26.6",
+   "Mark.14.3"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“Now when Jesus was in Bethany, in the house of Simon the leper,” (Matt 26:6); “And being in Bethany in the house of Simon the leper, as he sat at meat, there came a woman having an alabaster box of ointment of spikenard very…” (Mark 14:3)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "simon-pharisee": {
+  "id": "simon-pharisee",
+  "name": "Simon the Pharisee",
+  "title": "Pharisee who hosted Jesus",
+  "names": [
+   "Simon the Pharisee"
+  ],
+  "aliases": [],
+  "role": "Pharisee who hosted Jesus",
+  "meaning": "That hears; that obeys",
+  "summary": "Pharisee who invited Jesus to eat, where a sinful woman washed his feet with her tears (Luke 7:36–50).",
+  "testament": "NT",
+  "era": "Gospels",
+  "books": [
+   "Luke"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "Luke.7.36",
+    "label": "One of the Pharisees desired him that he would eat with…"
+   }
+  ],
+  "easton": "Simon",
+  "eastonSense": 4,
+  "nave": "Simon",
+  "keyRefs": [
+   "Luke.7.36"
+  ],
+  "label": "",
+  "verses": [
+   "Luke.7.36",
+   "Luke.7.39",
+   "Luke.7.40",
+   "Luke.7.43",
+   "Luke.7.44"
+  ],
+  "nameVerses": [
+   "Luke.7.40",
+   "Luke.7.43",
+   "Luke.7.44"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And one of the Pharisees desired him that he would eat with him. And he went into the Pharisee’s house, and sat down to meat.” (Luke 7:36); “Now when the Pharisee which had bidden him saw it, he spake within himself, saying, This man, if he were a prophet, would have known who and what…” (Luke 7:39)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "simon-magus": {
+  "id": "simon-magus",
+  "name": "Simon the sorcerer",
+  "title": "Sorcerer of Samaria",
+  "names": [
+   "Simon the sorcerer"
+  ],
+  "aliases": [],
+  "role": "Sorcerer of Samaria",
+  "meaning": "That hears; that obeys",
+  "summary": "Sorcerer in Samaria who believed and was baptized, then tried to buy the gift of the Spirit from the apostles (Acts 8:9–24).",
+  "testament": "NT",
+  "era": "Church",
+  "books": [
+   "Acts"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "Acts.8.9",
+    "label": "There was a certain man…"
+   }
+  ],
+  "easton": "Simon",
+  "eastonSense": 7,
+  "nave": "Simon",
+  "keyRefs": [
+   "Acts.8.9"
+  ],
+  "label": "",
+  "verses": [
+   "Acts.8.9",
+   "Acts.8.13",
+   "Acts.8.18",
+   "Acts.8.24"
+  ],
+  "nameVerses": [
+   "Acts.8.9",
+   "Acts.8.13",
+   "Acts.8.18",
+   "Acts.8.24"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“But there was a certain man, called Simon, which beforetime in the same city used sorcery, and bewitched the people of Samaria, giving out that…” (Acts 8:9); “Then Simon himself believed also: and when he was baptized, he continued with Philip, and wondered, beholding the miracles and signs which were done.” (Acts 8:13)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "shiphrah": {
+  "id": "shiphrah",
+  "name": "Shiphrah",
+  "title": "Hebrew midwife",
+  "names": [
+   "Shiphrah"
+  ],
+  "aliases": [],
+  "role": "Hebrew midwife",
+  "meaning": "Handsome; trumpet; that does good",
+  "summary": "One of the Hebrew midwives who feared God and refused Pharaoh's order to kill the newborn boys (Exod 1:15–21).",
+  "testament": "OT",
+  "era": "Exodus",
+  "books": [
+   "Exod"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "Exod.1.15",
+    "label": "The king of Egypt spake to the Hebrew midwives…"
+   }
+  ],
+  "easton": "Shiphrah",
+  "eastonSense": null,
+  "nave": "Shiphrah",
+  "keyRefs": [
+   "Exod.1.15"
+  ],
+  "label": "",
+  "verses": [
+   "Exod.1.15"
+  ],
+  "nameVerses": [
+   "Exod.1.15"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And the king of Egypt spake to the Hebrew midwives, of which the name of the one was Shiphrah, and the name of the other Puah:” (Exod 1:15)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "sihon": {
+  "id": "sihon",
+  "name": "Sihon",
+  "title": "King of the Amorites",
+  "names": [
+   "Sihon"
+  ],
+  "aliases": [],
+  "role": "King of the Amorites",
+  "meaning": "Rooting out; conclusion",
+  "summary": "Amorite king of Heshbon who refused Israel passage and was defeated (Num 21:21–31).",
+  "testament": "OT",
+  "era": "Wilderness",
+  "books": [
+   "Deut",
+   "Num"
+  ],
+  "family": [
+   {
+    "id": "moses",
+    "rel": "Defeated by"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Num.21.21",
+    "label": "Israel sent messengers unto Sihon king of the Amorites…"
+   },
+   {
+    "ref": "Num.21.26",
+    "label": "Heshbon was the city of Sihon the king of the Amorites…"
+   },
+   {
+    "ref": "Num.21.33",
+    "label": "They turned and went up by the way of Bashan…"
+   },
+   {
+    "ref": "Deut.2.24",
+    "label": "Behold, I have given into thine hand Sihon the Amorite…"
+   },
+   {
+    "ref": "Deut.3.1",
+    "label": "We turned, and went up the way to Bashan…"
+   },
+   {
+    "ref": "Deut.3.2",
+    "label": "Thou shalt do unto him as thou didst unto Sihon king…"
+   },
+   {
+    "ref": "Deut.3.6",
+    "label": "We utterly destroyed them, as we did unto Sihon king of Heshbon…"
+   },
+   {
+    "ref": "Deut.3.8",
+    "label": "We took at that time out of the hand of the…"
+   }
+  ],
+  "easton": "Sihon",
+  "eastonSense": null,
+  "nave": "Sihon",
+  "keyRefs": [
+   "Num.21.21",
+   "Deut.2.24",
+   "Deut.3.1",
+   "Deut.3.2",
+   "Deut.3.6",
+   "Deut.3.8"
+  ],
+  "label": "",
+  "verses": [
+   "Num.21.21",
+   "Num.21.23",
+   "Num.21.26",
+   "Num.21.27",
+   "Num.21.28",
+   "Num.21.29",
+   "Num.21.34",
+   "Num.32.33",
+   "Deut.1.4",
+   "Deut.2.24",
+   "Deut.2.26",
+   "Deut.2.30",
+   "Deut.2.31",
+   "Deut.2.32",
+   "Deut.3.2",
+   "Deut.3.6",
+   "Deut.4.46",
+   "Deut.4.47",
+   "Deut.29.7",
+   "Deut.31.4"
+  ],
+  "nameVerses": [
+   "Num.21.21",
+   "Num.21.23",
+   "Num.21.26",
+   "Num.21.27",
+   "Num.21.28",
+   "Num.21.29",
+   "Num.21.34",
+   "Num.32.33",
+   "Deut.1.4",
+   "Deut.2.24",
+   "Deut.2.26",
+   "Deut.2.30",
+   "Deut.2.31",
+   "Deut.2.32",
+   "Deut.3.2",
+   "Deut.3.6",
+   "Deut.4.46",
+   "Deut.4.47",
+   "Deut.29.7",
+   "Deut.31.4"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And Israel sent messengers unto Sihon king of the Amorites, saying,” (Num 21:21); “For Heshbon was the city of Sihon the king of the Amorites, who had fought against the former king of Moab, and taken all his land out of his hand…” (Num 21:26)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "shammah": {
+  "id": "shammah",
+  "name": "Shammah",
+  "title": "Brother of David",
+  "names": [
+   "Shammah"
+  ],
+  "aliases": [],
+  "role": "Brother of David",
+  "meaning": "Loss; desolation; astonishment",
+  "summary": "Third son of Jesse, who stood before Samuel (1Sam 16:9).",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "2Sam",
+   "1Chr",
+   "1Sam"
+  ],
+  "family": [
+   {
+    "id": "david",
+    "rel": "Brother"
+   },
+   {
+    "id": "jesse",
+    "rel": "Father"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "1Sam.16.9",
+    "label": "Jesse made Shammah to pass by. And he said…"
+   },
+   {
+    "ref": "2Sam.13.3",
+    "label": "Amnon had a friend, whose name was Jonadab…"
+   },
+   {
+    "ref": "2Sam.21.21",
+    "label": "When he defied Israel, Jonathan the son of Shimea the brother…"
+   },
+   {
+    "ref": "2Sam.23.11",
+    "label": "After him was Shammah the son of Agee the Hararite. And…"
+   },
+   {
+    "ref": "2Sam.23.25",
+    "label": "Shammah the Harodite, Elika the Harodite…"
+   },
+   {
+    "ref": "2Sam.23.33",
+    "label": "Shammah the Hararite, Ahiam the son of Sharar the Hararite…"
+   },
+   {
+    "ref": "1Chr.2.13",
+    "label": "Jesse begat his firstborn Eliab…"
+   },
+   {
+    "ref": "1Chr.11.27",
+    "label": "Shammoth the Harorite, Helez the Pelonite…"
+   }
+  ],
+  "easton": "Shammah",
+  "eastonSense": null,
+  "nave": "Shammah",
+  "keyRefs": [
+   "1Sam.16.9",
+   "2Sam.13.3",
+   "2Sam.23.11",
+   "2Sam.23.12",
+   "2Sam.23.25",
+   "2Sam.13.32"
+  ],
+  "label": "",
+  "verses": [
+   "1Sam.16.9",
+   "1Sam.17.13",
+   "2Sam.23.11",
+   "2Sam.23.12",
+   "2Sam.23.25",
+   "2Sam.23.33",
+   "1Chr.1.37"
+  ],
+  "nameVerses": [
+   "1Sam.16.9",
+   "1Sam.17.13",
+   "2Sam.23.11",
+   "2Sam.23.12",
+   "2Sam.23.25",
+   "2Sam.23.33",
+   "1Chr.1.37"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“Then Jesse made Shammah to pass by. And he said, Neither hath the Lord chosen this.” (1 Sam 16:9); “And after him was Shammah the son of Agee the Hararite. And the Philistines were gathered together into a troop, where was a piece of ground full of…” (2 Sam 23:11)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "shimei": {
+  "id": "shimei",
+  "name": "Shimei",
+  "title": "Cursed David",
+  "names": [
+   "Shimei"
+  ],
+  "aliases": [],
+  "role": "Cursed David",
+  "meaning": "Shimi, that hears or obeys; my reputation; my fame",
+  "summary": "Benjamite who cursed David as he fled from Absalom (2Sam 16:5–13).",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "1Chr",
+   "1Kgs",
+   "2Chr"
+  ],
+  "family": [
+   {
+    "id": "david",
+    "rel": "Cursed"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "2Sam.16.5",
+    "label": "When king David came to Bahurim…"
+   },
+   {
+    "ref": "1Kgs.2.8",
+    "label": "Behold, thou hast with thee Shimei the son of Gera…"
+   },
+   {
+    "ref": "1Kgs.2.36",
+    "label": "The king sent and called for Shimei…"
+   },
+   {
+    "ref": "1Chr.4.26",
+    "label": "Hamuel his son, Zacchur his son…"
+   },
+   {
+    "ref": "1Chr.5.4",
+    "label": "Shemaiah his son, Gog his son…"
+   },
+   {
+    "ref": "1Chr.6.29",
+    "label": "Mahli, Libni his son, Shimei his son…"
+   },
+   {
+    "ref": "1Chr.23.7",
+    "label": "Of the Gershonites were, Laadan…"
+   },
+   {
+    "ref": "1Chr.23.10",
+    "label": "The sons of Shimei were…"
+   }
+  ],
+  "easton": "Shimei",
+  "eastonSense": null,
+  "nave": "Shimei",
+  "keyRefs": [
+   "2Sam.16.5",
+   "1Chr.6.17",
+   "1Chr.6.29",
+   "1Chr.3.19",
+   "1Chr.4.26",
+   "1Chr.4.27"
+  ],
+  "label": "",
+  "verses": [
+   "1Kgs.1.8",
+   "1Kgs.2.8",
+   "1Kgs.2.36",
+   "1Kgs.2.38",
+   "1Kgs.2.39",
+   "1Kgs.2.40",
+   "1Kgs.2.41",
+   "1Kgs.2.42",
+   "1Kgs.2.44",
+   "1Kgs.2.46",
+   "1Kgs.4.18",
+   "1Chr.3.19",
+   "1Chr.4.26",
+   "1Chr.4.27",
+   "1Chr.5.4",
+   "1Chr.6.17",
+   "1Chr.6.29",
+   "1Chr.6.42",
+   "1Chr.8.21",
+   "1Chr.20.7",
+   "1Chr.23.7",
+   "1Chr.23.9",
+   "1Chr.23.10",
+   "1Chr.25.3",
+   "1Chr.25.17",
+   "1Chr.27.27",
+   "2Chr.29.14",
+   "2Chr.31.12",
+   "2Chr.31.13"
+  ],
+  "nameVerses": [
+   "1Kgs.1.8",
+   "1Kgs.2.8",
+   "1Kgs.2.36",
+   "1Kgs.2.38",
+   "1Kgs.2.39",
+   "1Kgs.2.40",
+   "1Kgs.2.41",
+   "1Kgs.2.42",
+   "1Kgs.2.44",
+   "1Kgs.2.46",
+   "1Kgs.4.18",
+   "1Chr.3.19",
+   "1Chr.4.26",
+   "1Chr.4.27",
+   "1Chr.5.4",
+   "1Chr.6.17",
+   "1Chr.6.29",
+   "1Chr.6.42",
+   "1Chr.8.21",
+   "1Chr.20.7",
+   "1Chr.23.7",
+   "1Chr.23.9",
+   "1Chr.23.10",
+   "1Chr.25.3",
+   "1Chr.25.17",
+   "1Chr.27.27",
+   "2Chr.29.14",
+   "2Chr.31.12",
+   "2Chr.31.13"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And when king David came to Bahurim, behold, thence came out a man of the family of the house of Saul, whose name was Shimei, the son of Gera: he…” (2 Sam 16:5); “And, behold, thou hast with thee Shimei the son of Gera, a Benjamite of Bahurim, which cursed me with a grievous curse in the day when I went to…” (1 Kgs 2:8)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "sennacherib": {
+  "id": "sennacherib",
+  "name": "Sennacherib",
+  "title": "King of Assyria",
+  "names": [
+   "Sennacherib"
+  ],
+  "aliases": [],
+  "role": "King of Assyria",
+  "meaning": "Bramble of destruction",
+  "summary": "Assyrian king who invaded Judah and threatened Jerusalem in Hezekiah's day, until the LORD struck his army (2Kgs 18–19).",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "2Kgs",
+   "Isa",
+   "2Chr"
+  ],
+  "family": [
+   {
+    "id": "hezekiah",
+    "rel": "Threatened"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "2Kgs.18.1",
+    "label": "It came to pass in the third year of Hoshea son…"
+   },
+   {
+    "ref": "2Kgs.18.13",
+    "label": "In the fourteenth year of king Hezekiah did Sennacherib king of…"
+   },
+   {
+    "ref": "2Kgs.18.20",
+    "label": "Thou sayest, (but they are but vain words,) I have counsel…"
+   },
+   {
+    "ref": "2Kgs.18.37",
+    "label": "Came Eliakim the son of Hilkiah…"
+   },
+   {
+    "ref": "2Kgs.19.10",
+    "label": "Thus shall ye speak to Hezekiah king of Judah…"
+   },
+   {
+    "ref": "2Kgs.19.35",
+    "label": "It came to pass that night…"
+   },
+   {
+    "ref": "Isa.22.1",
+    "label": "The burden of the valley of vision. What aileth thee now…"
+   },
+   {
+    "ref": "Isa.37.25",
+    "label": "I have digged, and drunk water…"
+   }
+  ],
+  "easton": "Sennacherib",
+  "eastonSense": null,
+  "nave": "Sennacherib",
+  "keyRefs": [
+   "2Kgs.18.1",
+   "2Kgs.18.13",
+   "2Kgs.18.20",
+   "2Kgs.18.17",
+   "2Kgs.18.37",
+   "2Kgs.19.10"
+  ],
+  "label": "",
+  "verses": [
+   "2Kgs.18.13",
+   "2Kgs.19.9",
+   "2Kgs.19.16",
+   "2Kgs.19.20",
+   "2Kgs.19.36",
+   "2Chr.32.1",
+   "2Chr.32.2",
+   "2Chr.32.9",
+   "2Chr.32.10",
+   "2Chr.32.16",
+   "2Chr.32.22",
+   "Isa.36.1",
+   "Isa.37.9",
+   "Isa.37.17",
+   "Isa.37.21",
+   "Isa.37.37"
+  ],
+  "nameVerses": [
+   "2Kgs.18.13",
+   "2Kgs.19.9",
+   "2Kgs.19.16",
+   "2Kgs.19.20",
+   "2Kgs.19.36",
+   "2Chr.32.1",
+   "2Chr.32.2",
+   "2Chr.32.9",
+   "2Chr.32.10",
+   "2Chr.32.16",
+   "2Chr.32.22",
+   "Isa.36.1",
+   "Isa.37.9",
+   "Isa.37.17",
+   "Isa.37.21",
+   "Isa.37.37"
+  ],
+  "quoteRef": "2Kgs.18.13",
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“Now in the fourteenth year of king Hezekiah did Sennacherib king of Assyria come up against all the fenced cities of Judah, and took them.” (2 Kgs 18:13); “Lord, bow down thine ear, and hear: open, Lord, thine eyes, and see: and hear the words of Sennacherib, which hath sent him to reproach the living…” (2 Kgs 19:16)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "sanballat": {
+  "id": "sanballat",
+  "name": "Sanballat",
+  "title": "Enemy of Nehemiah",
+  "names": [
+   "Sanballat"
+  ],
+  "aliases": [],
+  "role": "Enemy of Nehemiah",
+  "meaning": "Bramble-bush; enemy in secret",
+  "summary": "Horonite who mocked and plotted against Nehemiah's rebuilding of Jerusalem's wall (Neh 4, 6).",
+  "testament": "OT",
+  "era": "Return",
+  "books": [
+   "Neh"
+  ],
+  "family": [
+   {
+    "id": "nehemiah",
+    "rel": "Enemy"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Neh.2.10",
+    "label": "When Sanballat the Horonite, and Tobiah the servant…"
+   },
+   {
+    "ref": "Neh.2.19",
+    "label": "When Sanballat the Horonite, and Tobiah the servant…"
+   },
+   {
+    "ref": "Neh.4.1",
+    "label": "It came to pass, that when Sanballat heard that we builded…"
+   },
+   {
+    "ref": "Neh.6.1",
+    "label": "It came to pass, when Sanballat…"
+   },
+   {
+    "ref": "Neh.13.28",
+    "label": "One of the sons of Joiada…"
+   }
+  ],
+  "easton": "Sanballat",
+  "eastonSense": null,
+  "nave": "Sanballat",
+  "keyRefs": [
+   "Neh.4.1",
+   "Neh.6.1",
+   "Neh.2.10",
+   "Neh.2.19",
+   "Neh.13.28"
+  ],
+  "label": "",
+  "verses": [
+   "Neh.2.10",
+   "Neh.2.19",
+   "Neh.4.1",
+   "Neh.4.7",
+   "Neh.6.1",
+   "Neh.6.2",
+   "Neh.6.5",
+   "Neh.6.12",
+   "Neh.6.14",
+   "Neh.13.28"
+  ],
+  "nameVerses": [
+   "Neh.2.10",
+   "Neh.2.19",
+   "Neh.4.1",
+   "Neh.4.7",
+   "Neh.6.1",
+   "Neh.6.2",
+   "Neh.6.5",
+   "Neh.6.12",
+   "Neh.6.14",
+   "Neh.13.28"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“When Sanballat the Horonite, and Tobiah the servant, the Ammonite, heard of it, it grieved them exceedingly that there was come a man to seek the…” (Neh 2:10); “But when Sanballat the Horonite, and Tobiah the servant, the Ammonite, and Geshem the Arabian, heard it, they laughed us to scorn, and despised us…” (Neh 2:19)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "shunammite": {
+  "id": "shunammite",
+  "name": "Shunammite woman",
+  "title": "Host of Elisha",
+  "names": [],
+  "aliases": [],
+  "role": "Host of Elisha",
+  "meaning": "",
+  "summary": "Woman of Shunem who made a room for Elisha, and whose son Elisha raised from death (2Kgs 4:8–37).",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "2Kgs",
+   "1Kgs"
+  ],
+  "family": [
+   {
+    "id": "elisha",
+    "rel": "Hosted"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "1Kgs.1.3",
+    "label": "They sought for a fair damsel throughout all the coasts of Israel…"
+   },
+   {
+    "ref": "2Kgs.4.8",
+    "label": "It fell on a day…"
+   },
+   {
+    "ref": "2Kgs.4.12",
+    "label": "He said to Gehazi his servant…"
+   }
+  ],
+  "easton": "Shunammite",
+  "eastonSense": null,
+  "nave": null,
+  "keyRefs": [
+   "2Kgs.4.8",
+   "2Kgs.4.12"
+  ],
+  "label": "",
+  "verses": [
+   "2Kgs.4.12",
+   "2Kgs.4.25",
+   "2Kgs.4.36"
+  ],
+  "nameVerses": [
+   "2Kgs.4.12",
+   "2Kgs.4.25",
+   "2Kgs.4.36"
+  ],
+  "quoteRef": "2Kgs.4.8",
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“So they sought for a fair damsel throughout all the coasts of Israel, and found Abishag a Shunammite, and brought her to the king.” (1 Kgs 1:3); “And it fell on a day, that Elisha passed to Shunem, where was a great woman; and she constrained him to eat bread. And so it was, that as oft as he…” (2 Kgs 4:8)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "shechem": {
+  "id": "shechem",
+  "name": "Shechem",
+  "title": "Son of Hamor",
+  "names": [
+   "Shechem"
+  ],
+  "aliases": [],
+  "role": "Son of Hamor",
+  "meaning": "Part; portion; back early in the morning",
+  "summary": "Son of Hamor who violated Dinah, leading Simeon and Levi to attack the city (Gen 34).",
+  "testament": "OT",
+  "era": "Patriarchs",
+  "books": [
+   "Gen",
+   "Josh",
+   "Judg"
+  ],
+  "family": [
+   {
+    "id": "hamor",
+    "rel": "Father"
+   },
+   {
+    "id": "dinah",
+    "rel": "Wronged"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Gen.34.1",
+    "label": "Dinah the daughter of Leah…"
+   }
+  ],
+  "easton": "Shechem",
+  "eastonSense": null,
+  "nave": "Shechem",
+  "keyRefs": [
+   "Gen.34.1"
+  ],
+  "label": "",
+  "verses": [
+   "Gen.34.2",
+   "Gen.34.4",
+   "Gen.34.5",
+   "Gen.34.6",
+   "Gen.34.7",
+   "Gen.34.8",
+   "Gen.34.11",
+   "Gen.34.13",
+   "Gen.34.18",
+   "Gen.34.20",
+   "Gen.34.24",
+   "Gen.34.26"
+  ],
+  "nameVerses": [
+   "Gen.34.2",
+   "Gen.34.4",
+   "Gen.34.5",
+   "Gen.34.6",
+   "Gen.34.7",
+   "Gen.34.8",
+   "Gen.34.11",
+   "Gen.34.13",
+   "Gen.34.18",
+   "Gen.34.20",
+   "Gen.34.24",
+   "Gen.34.26",
+   "Judg.9.28"
+  ],
+  "quoteRef": "Gen.34.2",
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And when Shechem the son of Hamor the Hivite, prince of the country, saw her, he took her, and lay with her, and defiled her.” (Gen 34:2); “And Shechem spake unto his father Hamor, saying, Get me this damsel to wife.” (Gen 34:4)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "sergius": {
+  "id": "sergius",
+  "name": "Sergius Paulus",
+  "title": "Proconsul of Cyprus",
+  "names": [
+   "Sergius Paulus"
+  ],
+  "aliases": [],
+  "role": "Proconsul of Cyprus",
+  "meaning": "Net",
+  "summary": "Prudent proconsul of Cyprus who believed when he saw Elymas struck blind (Acts 13:7–12).",
+  "testament": "NT",
+  "era": "Church",
+  "books": [
+   "Acts"
+  ],
+  "family": [
+   {
+    "id": "paul",
+    "rel": "Heard"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Acts.13.6",
+    "label": "When they had gone through the isle unto Paphos…"
+   },
+   {
+    "ref": "Acts.13.7",
+    "label": "Which was with the deputy of the country…"
+   }
+  ],
+  "easton": "Sergius Paulus",
+  "eastonSense": null,
+  "nave": "Sergius Paulus",
+  "keyRefs": [
+   "Acts.13.7",
+   "Acts.13.6"
+  ],
+  "label": "",
+  "verses": [
+   "Acts.13.7"
+  ],
+  "nameVerses": [
+   "Acts.13.7"
+  ],
+  "quoteRef": "Acts.13.7",
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“Which was with the deputy of the country, Sergius Paulus, a prudent man; who called for Barnabas and Saul, and desired to hear the word of God.” (Acts 13:7)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "sosthenes": {
+  "id": "sosthenes",
+  "name": "Sosthenes",
+  "title": "Ruler of the synagogue",
+  "names": [
+   "Sosthenes"
+  ],
+  "aliases": [],
+  "role": "Ruler of the synagogue",
+  "meaning": "Savior; strong; powerful",
+  "summary": "Chief ruler of the synagogue at Corinth, beaten before Gallio; later named with Paul (Acts 18:17, 1Cor 1:1).",
+  "testament": "NT",
+  "era": "Church",
+  "books": [
+   "Acts",
+   "1Cor"
+  ],
+  "family": [
+   {
+    "id": "paul",
+    "rel": "Wrote with"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Acts.18.12",
+    "label": "When Gallio was the deputy of Achaia…"
+   },
+   {
+    "ref": "Acts.18.17",
+    "label": "All the Greeks took Sosthenes…"
+   },
+   {
+    "ref": "1Cor.1.1",
+    "label": "Paul, called to be an apostle of Jesus Christ through the…"
+   }
+  ],
+  "easton": "Sosthenes",
+  "eastonSense": null,
+  "nave": "Sosthenes",
+  "keyRefs": [
+   "Acts.18.17",
+   "1Cor.1.1",
+   "Acts.18.12"
+  ],
+  "label": "",
+  "verses": [
+   "Acts.18.17",
+   "1Cor.1.1"
+  ],
+  "nameVerses": [
+   "Acts.18.17",
+   "1Cor.1.1"
+  ],
+  "quoteRef": "Acts.18.17",
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“Then all the Greeks took Sosthenes, the chief ruler of the synagogue, and beat him before the judgment seat. And Gallio cared for none of those…” (Acts 18:17); “Paul, called to be an apostle of Jesus Christ through the will of God, and Sosthenes our brother,” (1 Cor 1:1)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "stephanas": {
+  "id": "stephanas",
+  "name": "Stephanas",
+  "title": "First convert in Achaia",
+  "names": [
+   "Stephanas"
+  ],
+  "aliases": [],
+  "role": "First convert in Achaia",
+  "meaning": "Crown; crowned",
+  "summary": "Head of the first household to believe in Achaia, devoted to serving the saints (1Cor 16:15).",
+  "testament": "NT",
+  "era": "Church",
+  "books": [
+   "1Cor",
+   "Acts"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "Acts.16.33",
+    "label": "He took them the same hour of the night…"
+   },
+   {
+    "ref": "1Cor.1.16",
+    "label": "I baptized also the household of Stephanas…"
+   },
+   {
+    "ref": "1Cor.16.15",
+    "label": "I beseech you, brethren, (ye know the house of Stephanas…"
+   },
+   {
+    "ref": "1Cor.16.17",
+    "label": "I am glad of the coming of Stephanas and Fortunatus and Achaicus…"
+   }
+  ],
+  "easton": "Stephanas",
+  "eastonSense": null,
+  "nave": "Stephanas",
+  "keyRefs": [
+   "1Cor.16.15",
+   "1Cor.1.16",
+   "1Cor.16.17"
+  ],
+  "label": "",
+  "verses": [
+   "1Cor.1.16",
+   "1Cor.16.15",
+   "1Cor.16.17",
+   "1Cor.16.24"
+  ],
+  "nameVerses": [
+   "1Cor.1.16",
+   "1Cor.16.15",
+   "1Cor.16.17",
+   "1Cor.16.24"
+  ],
+  "quoteRef": "1Cor.16.15",
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And I baptized also the household of Stephanas: besides, I know not whether I baptized any other.” (1 Cor 1:16); “I beseech you, brethren, (ye know the house of Stephanas, that it is the firstfruits of Achaia, and that they have addicted themselves to the…” (1 Cor 16:15)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "syntyche": {
+  "id": "syntyche",
+  "name": "Syntyche",
+  "title": "Woman of Philippi",
+  "names": [
+   "Syntyche"
+  ],
+  "aliases": [],
+  "role": "Woman of Philippi",
+  "meaning": "That speaks or discourses",
+  "summary": "Woman at Philippi whom Paul urged to be of the same mind with Euodias (Phil 4:3).",
+  "testament": "NT",
+  "era": "Church",
+  "books": [
+   "Phil"
+  ],
+  "family": [
+   {
+    "id": "euodia",
+    "rel": "Urged with"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Phil.4.2",
+    "label": "I beseech Euodias, and beseech Syntyche…"
+   },
+   {
+    "ref": "Phil.4.3",
+    "label": "I intreat thee also, true yokefellow…"
+   }
+  ],
+  "easton": "Syntyche",
+  "eastonSense": null,
+  "nave": "Syntyche",
+  "keyRefs": [
+   "Phil.4.3",
+   "Phil.4.2"
+  ],
+  "label": "",
+  "verses": [
+   "Phil.4.2"
+  ],
+  "nameVerses": [
+   "Phil.4.2"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“I beseech Euodias, and beseech Syntyche, that they be of the same mind in the Lord.” (Phil 4:2)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "simeon-niger": {
+  "id": "simeon-niger",
+  "name": "Simeon",
+  "title": "Called Niger",
+  "names": [
+   "Simeon"
+  ],
+  "aliases": [],
+  "role": "Called Niger",
+  "meaning": "That hears or obeys; that is heard",
+  "summary": "Prophet and teacher at Antioch, called Niger (Acts 13:1).",
+  "testament": "NT",
+  "era": "Church",
+  "books": [
+   "Gen",
+   "Num",
+   "Luke"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "Acts.13.1",
+    "label": "Now there were in the church that was at Antioch…"
+   }
+  ],
+  "easton": "Simeon",
+  "eastonSense": 4,
+  "nave": "Simeon",
+  "keyRefs": [
+   "Acts.13.1"
+  ],
+  "label": "Called Niger",
+  "verses": [
+   "Acts.13.1"
+  ],
+  "nameVerses": [
+   "Acts.13.1"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“Now there were in the church that was at Antioch certain prophets and teachers; as Barnabas, and Simeon that was called Niger, and Lucius of Cyrene…” (Acts 13:1)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ }
+}

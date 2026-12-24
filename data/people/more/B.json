@@ -1,1 +1,2162 @@
-{"barnabas":{"id":"barnabas","name":"Barnabas","title":"Apostle","names":["Barnabas"],"aliases":[],"role":"apostle","meaning":"Son of the prophet, or of consolation","summary":"Encourager and Paul's companion.","testament":"NT","era":"Church","books":["Acts","Gal"],"family":[{"rel":"Companion","id":"paul"},{"rel":"Cousin","id":"mark"}],"timeline":[{"ref":"Acts.4.36","label":"Joses, who by the apostles was surnamed Barnabas…","stage":"apostle"},{"ref":"Acts.4.37","label":"Having land, sold it, and brought the money…","stage":"apostle"},{"ref":"Acts.11.25","label":"Departed Barnabas to Tarsus, for to seek Saul…","stage":"apostle"},{"ref":"Acts.11.26","label":"When he had found him…","stage":"apostle"},{"ref":"Acts.13.14","label":"When they departed from Perga…","stage":"apostle"},{"ref":"Acts.14.11","label":"When the people saw what Paul had done…","stage":"apostle"},{"ref":"Acts.14.12","label":"They called Barnabas, Jupiter; and Paul…","stage":"apostle"},{"ref":"Acts.15.2","label":"When therefore Paul and Barnabas had no small dissension and disputation…","stage":"elder"}],"easton":"Barnabas","eastonSense":null,"nave":"Barnabas","keyRefs":["Acts.4.36","Acts.4.37","Acts.14.11","Acts.14.12","Acts.11.25","Acts.11.26"],"label":"","lifeStages":[{"id":"apostle","label":"Early ministry","portrait":"art/stages/barnabas-apostle.webp"},{"id":"elder","label":"Later journeys","portrait":"art/stages/barnabas-elder.webp"}],"verses":["Acts.4.36","Acts.9.27","Acts.11.22","Acts.11.24","Acts.11.25","Acts.11.30","Acts.12.25","Acts.13.1","Acts.13.2","Acts.13.4","Acts.13.7","Acts.13.42","Acts.13.43","Acts.13.46","Acts.13.50","Acts.14.1","Acts.14.3","Acts.14.12","Acts.14.14","Acts.14.18","Acts.14.20","Acts.14.23","Acts.15.2","Acts.15.12","Acts.15.22","Acts.15.25","Acts.15.35","Acts.15.36","Acts.15.37","Acts.15.39","Gal.2.1","Gal.2.9","Gal.2.13"],"nameVerses":["Acts.4.36","Acts.9.27","Acts.11.22","Acts.11.24","Acts.11.25","Acts.11.30","Acts.12.25","Acts.13.1","Acts.13.2","Acts.13.4","Acts.13.7","Acts.13.42","Acts.13.43","Acts.13.46","Acts.13.50","Acts.14.1","Acts.14.3","Acts.14.12","Acts.14.14","Acts.14.18","Acts.14.20","Acts.14.23","Acts.15.2","Acts.15.12","Acts.15.22","Acts.15.25","Acts.15.35","Acts.15.36","Acts.15.37","Acts.15.39","Gal.2.1","Gal.2.9","Gal.2.13"]},"benjamin":{"id":"benjamin","name":"Benjamin","title":"Patriarch","names":["Benjamin"],"aliases":[],"role":"patriarch","meaning":"Son of the right hand","summary":"Youngest son of Jacob.","testament":"OT","era":"Patriarchs","books":["2Sam","Gen","Num","Judg","1Kgs","Ezra"],"family":[{"rel":"Parent","id":"jacob"},{"rel":"Parent","id":"rachel"},{"rel":"Sibling","id":"joseph"}],"timeline":[{"ref":"2Sam.1.22","label":"From the blood of the slain…"},{"ref":"Num.1.36","label":"Of the children of Benjamin…"},{"ref":"Num.1.37","label":"Those that were numbered of them…"},{"ref":"Phil.3.5","label":"Circumcised the eighth day, of the stock of Israel…"},{"ref":"2Kgs.14.13","label":"Jehoash king of Israel took Amaziah king of Judah…"},{"ref":"Josh.18.21","label":"The cities of the tribe of the children of Benjamin according…"},{"ref":"Deut.33.12","label":"Of Benjamin he said, The beloved of the Lord shall dwell…"},{"ref":"Gen.35.18","label":"His father called him Benjamin"}],"easton":"Benjamin","eastonSense":null,"nave":"Benjamin","keyRefs":["Gen.35.18","Gen.49.27","Deut.33.12","Josh.18.21","Num.1.36","Num.1.37"],"label":"","verses":["Gen.35.18","Gen.35.24","Gen.42.4","Gen.42.36","Gen.43.14","Gen.43.15","Gen.43.16","Gen.43.29","Gen.43.34","Gen.44.12","Gen.45.12","Gen.45.14","Gen.45.22","Gen.46.19","Gen.46.21","Gen.49.27","Num.1.11","Num.1.36","Num.1.37","Num.2.22","Num.7.60","Num.10.24","Num.13.9","Num.26.38","Num.26.41","Num.34.21","Judg.1.21","Judg.5.14","Judg.10.9","Judg.19.14","Judg.20.3","Judg.20.4","Judg.20.10","Judg.20.12","Judg.20.13","Judg.20.14","Judg.20.15","Judg.20.17","Judg.20.18","Judg.20.20","Judg.20.21","Judg.20.23","Judg.20.24","Judg.20.25","Judg.20.28","Judg.20.30","Judg.20.31","Judg.20.32","Judg.20.35","Judg.20.36","Judg.20.39","Judg.20.41","Judg.20.44","Judg.20.46","Judg.20.48","Judg.21.1","Judg.21.6","Judg.21.13","Judg.21.14","Judg.21.15","Judg.21.16","Judg.21.17","Judg.21.18","Judg.21.20","Judg.21.21","Judg.21.23","2Sam.2.9","2Sam.2.15","2Sam.2.25","2Sam.2.31","2Sam.3.19","2Sam.4.2","2Sam.19.17","2Sam.21.14","2Sam.23.29","1Kgs.4.18","1Kgs.12.21","1Kgs.12.23","1Kgs.15.22","Ezra.1.5","Ezra.4.1","Ezra.10.9","Ezra.10.32"],"nameVerses":["Gen.35.18","Gen.35.24","Gen.42.4","Gen.42.36","Gen.43.14","Gen.43.15","Gen.43.16","Gen.43.29","Gen.43.34","Gen.44.12","Gen.45.12","Gen.45.14","Gen.45.22","Gen.46.19","Gen.46.21","Gen.49.27","Num.1.11","Num.1.36","Num.1.37","Num.2.22","Num.7.60","Num.10.24","Num.13.9","Num.26.38","Num.26.41","Num.34.21","Judg.1.21","Judg.5.14","Judg.10.9","Judg.19.14","Judg.20.3","Judg.20.4","Judg.20.10","Judg.20.12","Judg.20.13","Judg.20.14","Judg.20.15","Judg.20.17","Judg.20.18","Judg.20.20","Judg.20.21","Judg.20.23","Judg.20.24","Judg.20.25","Judg.20.28","Judg.20.30","Judg.20.31","Judg.20.32","Judg.20.35","Judg.20.36","Judg.20.39","Judg.20.41","Judg.20.44","Judg.20.46","Judg.20.48","Judg.21.1","Judg.21.6","Judg.21.13","Judg.21.14","Judg.21.15","Judg.21.16","Judg.21.17","Judg.21.18","Judg.21.20","Judg.21.21","Judg.21.23","2Sam.2.9","2Sam.2.15","2Sam.2.25","2Sam.2.31","2Sam.3.19","2Sam.4.2","2Sam.19.17","2Sam.21.14","2Sam.23.29","1Kgs.4.18","1Kgs.12.21","1Kgs.12.23","1Kgs.15.22","Ezra.1.5","Ezra.4.1","Ezra.10.9","Ezra.10.32"]},"balaam":{"id":"balaam","name":"Balaam","title":"Prophet","names":["Balaam"],"aliases":[],"role":"prophet","meaning":"The ancient of the people; the destruction of the people","summary":"Prophet hired to curse Israel.","testament":"OT","era":"Wilderness","books":["Num","Deut","2Pet","Mic","Rev"],"family":[],"timeline":[{"ref":"Num.23.7","label":"He took up his parable…","stage":"prophet"},{"ref":"Num.24.5","label":"How goodly are thy tents…","stage":"prophet"},{"ref":"Num.31.8","label":"Balaam also the son of Beor they slew with the sword","stage":"elder"}],"easton":"Balaam","eastonSense":null,"nave":"Balaam","keyRefs":["Num.31.8","Num.23.7","Num.24.5"],"label":"","lifeStages":[{"id":"prophet","label":"Seer hired to curse","portrait":"art/stages/balaam-prophet.webp"},{"id":"elder","label":"Blessing Israel","portrait":"art/stages/balaam-elder.webp"}],"verses":["Num.22.5","Num.22.7","Num.22.8","Num.22.9","Num.22.10","Num.22.12","Num.22.13","Num.22.14","Num.22.16","Num.22.18","Num.22.20","Num.22.21","Num.22.22","Num.22.23","Num.22.25","Num.22.27","Num.22.28","Num.22.29","Num.22.30","Num.22.31","Num.22.34","Num.22.35","Num.22.36","Num.22.37","Num.22.38","Num.22.39","Num.22.40","Num.22.41","Num.23.1","Num.23.2","Num.23.3","Num.23.4","Num.23.5","Num.23.7","Num.23.11","Num.23.12","Num.23.15","Num.23.16","Num.23.18","Num.23.25","Num.23.26","Num.23.27","Num.23.28","Num.23.29","Num.23.30","Num.24.1","Num.24.2","Num.24.3","Num.24.10","Num.24.12","Num.24.15","Num.24.20","Num.24.23","Num.24.25","Num.31.8","Num.31.16","Deut.23.4","Deut.23.5","Mic.6.5","2Pet.2.15","Rev.2.14"],"nameVerses":["Num.22.5","Num.22.7","Num.22.8","Num.22.9","Num.22.10","Num.22.12","Num.22.13","Num.22.14","Num.22.16","Num.22.18","Num.22.20","Num.22.21","Num.22.22","Num.22.23","Num.22.25","Num.22.27","Num.22.28","Num.22.29","Num.22.30","Num.22.31","Num.22.34","Num.22.35","Num.22.36","Num.22.37","Num.22.38","Num.22.39","Num.22.40","Num.22.41","Num.23.1","Num.23.2","Num.23.3","Num.23.4","Num.23.5","Num.23.7","Num.23.11","Num.23.12","Num.23.15","Num.23.16","Num.23.18","Num.23.25","Num.23.26","Num.23.27","Num.23.28","Num.23.29","Num.23.30","Num.24.1","Num.24.2","Num.24.3","Num.24.10","Num.24.12","Num.24.15","Num.24.20","Num.24.23","Num.24.25","Num.31.8","Num.31.16","Deut.23.4","Deut.23.5","Mic.6.5","2Pet.2.15","Rev.2.14"]},"bathsheba":{"id":"bathsheba","name":"Bathsheba","title":"Queen","names":["Bathsheba"],"aliases":[],"role":"queen","meaning":"The seventh daughter; the daughter of satiety","summary":"Wife of David, mother of Solomon.","testament":"OT","era":"Kingdom","books":["2Sam","1Kgs"],"family":[{"rel":"Spouse","id":"david"},{"rel":"Spouse","id":"uriah"},{"rel":"Child","id":"solomon"}],"timeline":[{"ref":"1Kgs.1.11","label":"Nathan spake unto Bath–sheba the mother of Solomon…","stage":"queen"},{"ref":"2Sam.11.3","label":"David sent and enquired after the woman. And one said…","stage":"young"},{"ref":"2Sam.12.24","label":"David comforted Bath–sheba his wife…","stage":"young"}],"easton":null,"eastonSense":null,"nave":null,"keyRefs":["2Sam.11.3","2Sam.12.24","1Kgs.1.11"],"label":"","lifeStages":[{"id":"young","label":"Wife of Uriah","portrait":"art/stages/bathsheba-young.webp"},{"id":"queen","label":"Queen mother","portrait":"art/stages/bathsheba-queen.webp"}],"verses":["2Sam.11.3","2Sam.12.24","1Kgs.1.11","1Kgs.1.15","1Kgs.1.16","1Kgs.1.22","1Kgs.1.28","1Kgs.1.31","1Kgs.2.13","1Kgs.2.18","1Kgs.2.19","1Kgs.2.21"],"nameVerses":["2Sam.11.3","2Sam.12.24","1Kgs.1.11","1Kgs.1.15","1Kgs.1.16","1Kgs.1.22","1Kgs.1.28","1Kgs.1.31","1Kgs.2.13","1Kgs.2.18","1Kgs.2.19","1Kgs.2.21"]},"boaz":{"id":"boaz","name":"Boaz","title":"Kinsman-redeemer","names":["Boaz"],"aliases":[],"role":"kinsman-redeemer","meaning":"Or Booz, in strength","summary":"Kinsman who married Ruth.","testament":"OT","era":"Judges","books":["Ruth","1Kgs","2Chr"],"family":[{"rel":"Spouse","id":"ruth"}],"timeline":[{"ref":"2Chr.3.17","label":"Called the name of that on the right hand Jachin…"},{"ref":"Ruth.4.1","label":"Went Boaz up to the gate…"},{"ref":"1Kgs.7.21","label":"He set up the left pillar…"}],"easton":"Boaz","eastonSense":null,"nave":"Boaz","keyRefs":["Ruth.4.1","1Kgs.7.21","2Chr.3.17"],"label":"","verses":["Ruth.2.1","Ruth.2.3","Ruth.2.4","Ruth.2.5","Ruth.2.8","Ruth.2.11","Ruth.2.14","Ruth.2.15","Ruth.2.19","Ruth.2.23","Ruth.3.2","Ruth.3.7","Ruth.3.8","Ruth.3.10","Ruth.3.14","Ruth.3.16","Ruth.4.1","Ruth.4.2","Ruth.4.5","Ruth.4.8","Ruth.4.9","Ruth.4.13","Ruth.4.21","1Kgs.7.21","2Chr.3.17"],"nameVerses":["Ruth.2.1","Ruth.2.3","Ruth.2.4","Ruth.2.5","Ruth.2.8","Ruth.2.11","Ruth.2.14","Ruth.2.15","Ruth.2.19","Ruth.2.23","Ruth.3.2","Ruth.3.7","Ruth.3.8","Ruth.3.10","Ruth.3.14","Ruth.3.16","Ruth.4.1","Ruth.4.2","Ruth.4.5","Ruth.4.8","Ruth.4.9","Ruth.4.13","Ruth.4.21","1Kgs.7.21","2Chr.3.17"]},"bartimaeus":{"id":"bartimaeus","name":"Bartimaeus","title":"Blind man","names":["Bartimaeus"],"aliases":[],"role":"blind man","meaning":"Son of Timaeus","summary":"Blind beggar healed by Jesus.","testament":"NT","era":"Gospels","books":["Mark","Matt"],"family":[],"timeline":[{"ref":"Mark.10.46","label":"They came to Jericho: and as he went out of Jericho…"},{"ref":"Matt.20.30","label":"Behold, two blind men sitting by the way side…"}],"easton":"Bartimaeus","eastonSense":null,"nave":null,"keyRefs":["Mark.10.46","Matt.20.30"],"label":"","verses":["Mark.10.46","Mark.10.50"],"nameVerses":["Mark.10.46","Mark.10.50"]},"bezalel":{"id":"bezalel","name":"Bezaleel","title":"Craftsman","names":["Bezaleel","Bezalel"],"aliases":["Bezalel"],"role":"craftsman","meaning":"In the shadow of God","summary":"Craftsman of the tabernacle.","testament":"OT","era":"Wilderness","books":["Exod","Ezra"],"family":[],"timeline":[{"ref":"Ezra.10.30","label":"Adna, and Chelal, Benaiah, Maaseiah…"},{"ref":"Exod.31.2","label":"See, I have called by name Bezaleel the son of Uri…"},{"ref":"Exod.35.30","label":"Moses said unto the children of Israel…"}],"easton":"Bezaleel","eastonSense":null,"nave":"Bezalel","keyRefs":["Exod.31.2","Exod.35.30","Ezra.10.30"],"label":"","verses":["Exod.31.2","Exod.35.30","Exod.36.1","Exod.36.2","Exod.37.1","Exod.38.1","Exod.38.22","Exod.39.2","Ezra.10.30"],"nameVerses":["Exod.31.2","Exod.35.30","Exod.36.1","Exod.36.2","Exod.37.1","Exod.38.1","Exod.38.22","Exod.39.2","Ezra.10.30"]},"barak":{"id":"barak","name":"Barak","title":"Judge and commander of Israel","names":["Barak"],"aliases":[],"role":"Judge and commander of Israel","meaning":"Thunder, or in vain","summary":"Called by Deborah, he led Israel's army against Sisera and the Canaanites and saw the LORD give the victory (Judg 4).","testament":"OT","era":"Judges","books":["Judg","Heb"],"family":[{"id":"deborah","rel":"Fought with"}],"timeline":[{"ref":"Judg.4.1","label":"The children of Israel again did evil in the sight of…"},{"ref":"Judg.4.6","label":"She sent and called Barak the son of Abinoam out of Kedesh–naphtali…"},{"ref":"Judg.4.16","label":"Barak pursued after the chariots…"},{"ref":"Heb.11.32","label":"What shall I more say? for the time would fail me…"},{"ref":"Heb.11.34","label":"Quenched the violence of fire…"}],"easton":"Barak","eastonSense":null,"nave":"Barak","keyRefs":["Judg.4.1","Judg.4.6","Judg.4.16"],"label":"","verses":["Judg.4.6","Judg.4.8","Judg.4.9","Judg.4.10","Judg.4.12","Judg.4.14","Judg.4.15","Judg.4.16","Judg.4.22","Judg.5.1","Judg.5.12","Judg.5.15","Heb.11.32"],"nameVerses":["Judg.4.6","Judg.4.8","Judg.4.9","Judg.4.10","Judg.4.12","Judg.4.14","Judg.4.15","Judg.4.16","Judg.4.22","Judg.5.1","Judg.5.12","Judg.5.15","Heb.11.32"]},"balak":{"id":"balak","name":"Balak","title":"King of Moab","names":["Balak"],"aliases":[],"role":"King of Moab","meaning":"Who lays waste or destroys","summary":"King of Moab who hired Balaam to curse Israel, but God turned the curse into blessing (Num 22–24).","testament":"OT","era":"Wilderness","books":["Num","Josh","Judg"],"family":[{"id":"balaam","rel":"Hired"}],"timeline":[{"ref":"Num.22.1","label":"The children of Israel set forward…"},{"ref":"Num.22.2","label":"Balak the son of Zippor saw all that Israel had done…"},{"ref":"Num.22.4","label":"Balak the son of Zippor was king of the Moabites at…"},{"ref":"Num.22.5","label":"He sent messengers therefore unto Balaam the son of Beor to Pethor…"},{"ref":"Num.22.15","label":"Balak sent yet again princes…"},{"ref":"Josh.24.9","label":"Balak the son of Zippor…"}],"easton":"Balak","eastonSense":null,"nave":"Balak","keyRefs":["Num.22.1","Num.22.2","Num.22.4","Num.22.5","Num.22.15"],"label":"","verses":["Num.22.2","Num.22.4","Num.22.5","Num.22.7","Num.22.10","Num.22.13","Num.22.14","Num.22.15","Num.22.16","Num.22.18","Num.22.35","Num.22.36","Num.22.37","Num.22.38","Num.22.39","Num.22.40","Num.22.41","Num.23.1","Num.23.2","Num.23.3","Num.23.5","Num.23.6","Num.23.7","Num.23.11","Num.23.13","Num.23.14","Num.23.15","Num.23.16","Num.23.17","Num.23.18","Num.23.25","Num.23.26","Num.23.27","Num.23.28","Num.23.29","Num.23.30","Num.24.10","Num.24.12","Num.24.13","Num.24.25","Josh.24.9","Judg.11.25"],"nameVerses":["Num.22.2","Num.22.4","Num.22.5","Num.22.7","Num.22.10","Num.22.13","Num.22.14","Num.22.15","Num.22.16","Num.22.18","Num.22.35","Num.22.36","Num.22.37","Num.22.38","Num.22.39","Num.22.40","Num.22.41","Num.23.1","Num.23.2","Num.23.3","Num.23.5","Num.23.6","Num.23.7","Num.23.11","Num.23.13","Num.23.14","Num.23.15","Num.23.16","Num.23.17","Num.23.18","Num.23.25","Num.23.26","Num.23.27","Num.23.28","Num.23.29","Num.23.30","Num.24.10","Num.24.12","Num.24.13","Num.24.25","Josh.24.9","Judg.11.25"]},"bartholomew":{"id":"bartholomew","name":"Bartholomew","title":"Apostle","names":["Bartholomew"],"aliases":[],"role":"Apostle","meaning":"A son that suspends the waters","summary":"One of the twelve apostles, often thought to be the Nathanael of John's Gospel (Matt 10:3).","testament":"NT","era":"Gospels","books":["Acts","John","Matt"],"family":[],"timeline":[{"ref":"Matt.10.3","label":"Philip, and Bartholomew; Thomas, and Matthew the publican…"},{"ref":"John.1.47","label":"Jesus saw Nathanael coming to him…"},{"ref":"John.21.2","label":"There were together Simon Peter…"},{"ref":"Acts.1.4","label":"Being assembled together with them…"},{"ref":"Acts.1.12","label":"Returned they unto Jerusalem from the mount called Olivet…"},{"ref":"Acts.1.13","label":"When they were come in…"}],"easton":"Bartholomew","eastonSense":null,"nave":"Bartholomew","keyRefs":["Matt.10.3","Acts.1.13","Acts.1.4","Acts.1.12"],"label":"","verses":["Matt.10.3","Acts.1.13"],"nameVerses":["Matt.10.3","Acts.1.13"]},"barabbas":{"id":"barabbas","name":"Barabbas","title":"Prisoner released instead of Jesus","names":["Barabbas"],"aliases":[],"role":"Prisoner released instead of Jesus","meaning":"Son of shame, confusion","summary":"Robber held by the Romans whom the crowd asked Pilate to release in place of Jesus (Matt 27:16–26).","testament":"NT","era":"Gospels","books":["Luke","Matt","John"],"family":[],"timeline":[{"ref":"Matt.27.16","label":"They had then a notable prisoner…"},{"ref":"Luke.23.18","label":"They cried out all at once…"},{"ref":"Luke.23.19","label":"(Who for a certain sedition made in the city…"}],"easton":"Barabbas","eastonSense":null,"nave":"Barabbas","keyRefs":["Matt.27.16","Luke.23.19","Luke.23.18"],"label":"","verses":["Matt.27.16","Matt.27.17","Matt.27.20","Matt.27.21","Matt.27.26","Luke.23.18","Luke.23.19","John.18.40"],"nameVerses":["Matt.27.16","Matt.27.17","Matt.27.20","Matt.27.21","Matt.27.26","Luke.23.18","Luke.23.19","John.18.40"]},"bethuel":{"id":"bethuel","name":"Bethuel","title":"Father of Rebekah","names":["Bethuel"],"aliases":[],"role":"Father of Rebekah","meaning":"Filiation of God","summary":"Son of Nahor and father of Rebekah and Laban (Gen 22:23, 24:50).","testament":"OT","era":"Patriarchs","books":["Gen","1Chr","Josh"],"family":[{"id":"rebekah","rel":"Father"},{"id":"laban","rel":"Son"},{"id":"nahor","rel":"Father"}],"timeline":[{"ref":"Gen.22.22","label":"Chesed, and Hazo, and Pildash…"},{"ref":"Gen.22.23","label":"Bethuel begat Rebekah: these eight Milcah did bear to Nahor…"},{"ref":"Gen.24.15","label":"It came to pass, before he had done speaking…"},{"ref":"Gen.24.24","label":"She said unto him, I am the daughter of Bethuel the…"},{"ref":"Gen.24.50","label":"Laban and Bethuel answered and said…"},{"ref":"Gen.25.20","label":"Isaac was forty years old when he took Rebekah to wife…"},{"ref":"Gen.28.2","label":"Arise, go to Padan–aram, to the house of Bethuel thy mother’s father…"},{"ref":"Gen.28.5","label":"He went to Padan–aram unto Laban…"}],"easton":"Bethuel","eastonSense":null,"nave":"Bethuel","keyRefs":["Gen.22.23","Gen.24.50","Gen.22.22","Gen.24.15","Gen.24.24","Gen.24.47"],"label":"","verses":["Gen.22.22","Gen.22.23","Gen.24.15","Gen.24.24","Gen.24.47","Gen.24.50","Gen.25.20","Gen.28.2","Gen.28.5","1Chr.4.30"],"nameVerses":["Gen.22.22","Gen.22.23","Gen.24.15","Gen.24.24","Gen.24.47","Gen.24.50","Gen.25.20","Gen.28.2","Gen.28.5","1Chr.4.30"]},"bilhah":{"id":"bilhah","name":"Bilhah","title":"Rachel's maid","names":["Bilhah"],"aliases":[],"role":"Rachel's maid","meaning":"Bilhan, who is old or confused","summary":"Rachel's maid, given to Jacob, mother of Dan and Naphtali (Gen 30:3–8).","testament":"OT","era":"Patriarchs","books":["Gen","Josh","1Chr"],"family":[{"id":"rachel","rel":"Maid of"},{"id":"dan","rel":"Son"},{"id":"naphtali","rel":"Son"}],"timeline":[{"ref":"Gen.29.29","label":"Laban gave to Rachel his daughter Bilhah his handmaid to be…"},{"ref":"Gen.30.1","label":"When Rachel saw that she bare Jacob no children…"},{"ref":"Gen.30.3","label":"She said, Behold my maid Bilhah…"},{"ref":"Gen.35.22","label":"It came to pass, when Israel dwelt in that land…"},{"ref":"Gen.35.25","label":"The sons of Bilhah, Rachel’s handmaid…"},{"ref":"Gen.37.2","label":"The lad was with the sons of Bilhah…"},{"ref":"Gen.49.4","label":"Unstable as water, thou shalt not excel…"},{"ref":"Josh.15.29","label":"Baalah, and Iim, and Azem…"}],"easton":"Bilhah","eastonSense":null,"nave":"Bilhah","keyRefs":["Gen.30.3","Gen.29.29","Gen.30.4","Gen.37.2","Gen.30.1","Gen.35.25"],"label":"","verses":["Gen.29.29","Gen.30.3","Gen.30.4","Gen.30.5","Gen.30.7","Gen.35.22","Gen.35.25","Gen.37.2","Gen.46.25","1Chr.4.29","1Chr.7.13"],"nameVerses":["Gen.29.29","Gen.30.3","Gen.30.4","Gen.30.5","Gen.30.7","Gen.35.22","Gen.35.25","Gen.37.2","Gen.46.25","1Chr.4.29","1Chr.7.13"]},"benaiah":{"id":"benaiah","name":"Benaiah","title":"Commander under Solomon","names":["Benaiah"],"aliases":[],"role":"Commander under Solomon","meaning":"Son of the Lord","summary":"Mighty man of David who became commander of Solomon's army (2Sam 23:20, 1Kgs 2:35).","testament":"OT","era":"Kingdom","books":["1Kgs","1Chr","2Sam"],"family":[{"id":"david","rel":"Served"},{"id":"solomon","rel":"Served"}],"timeline":[{"ref":"2Sam.23.20","label":"Benaiah the son of Jehoiada…"},{"ref":"1Kgs.1.10","label":"Nathan the prophet, and Benaiah…"},{"ref":"1Kgs.1.38","label":"Zadok the priest, and Nathan the prophet…"},{"ref":"1Kgs.2.30","label":"Benaiah came to the tabernacle of the Lord…"},{"ref":"1Kgs.2.35","label":"The king put Benaiah the son of Jehoiada in his room…"},{"ref":"1Kgs.4.4","label":"Benaiah the son of Jehoiada was over the host…"},{"ref":"1Chr.11.31","label":"Ithai the son of Ribai of Gibeah…"},{"ref":"1Chr.15.24","label":"Shebaniah, and Jehoshaphat, and Nethaneel…"},{"ref":"1Chr.18.17","label":"Benaiah the son of Jehoiada was over the Cherethites and the Pelethites…"}],"easton":"Benaiah","eastonSense":null,"nave":"Benaiah","keyRefs":["2Sam.23.20","1Kgs.2.35","1Kgs.1.32","1Kgs.1.8","1Kgs.1.10","1Kgs.1.26"],"label":"","verses":["2Sam.8.18","2Sam.20.23","2Sam.23.20","2Sam.23.21","2Sam.23.22","2Sam.23.30","1Kgs.1.8","1Kgs.1.10","1Kgs.1.26","1Kgs.1.32","1Kgs.1.36","1Kgs.1.38","1Kgs.1.44","1Kgs.2.25","1Kgs.2.29","1Kgs.2.30","1Kgs.2.34","1Kgs.2.35","1Kgs.2.46","1Kgs.4.4","1Chr.4.36","1Chr.11.22","1Chr.11.23","1Chr.11.24","1Chr.11.31","1Chr.15.18","1Chr.15.20","1Chr.15.24","1Chr.16.5","1Chr.16.6","1Chr.18.17","1Chr.27.5","1Chr.27.6","1Chr.27.14","1Chr.27.34"],"nameVerses":["2Sam.8.18","2Sam.20.23","2Sam.23.20","2Sam.23.21","2Sam.23.22","2Sam.23.30","1Kgs.1.8","1Kgs.1.10","1Kgs.1.26","1Kgs.1.32","1Kgs.1.36","1Kgs.1.38","1Kgs.1.44","1Kgs.2.25","1Kgs.2.29","1Kgs.2.30","1Kgs.2.34","1Kgs.2.35","1Kgs.2.46","1Kgs.4.4","1Chr.4.36","1Chr.11.22","1Chr.11.23","1Chr.11.24","1Chr.11.31","1Chr.15.18","1Chr.15.20","1Chr.15.24","1Chr.16.5","1Chr.16.6","1Chr.18.17","1Chr.27.5","1Chr.27.6","1Chr.27.14","1Chr.27.34"]},"baasha":{"id":"baasha","name":"Baasha","title":"King of Israel","names":["Baasha"],"aliases":[],"role":"King of Israel","meaning":"He that seeks, or lays waste","summary":"King of Israel who killed Nadab and reigned twenty-four years (1Kgs 15:27–33).","testament":"OT","era":"Kingdom","books":["1Kgs","2Chr","2Kgs"],"family":[],"timeline":[{"ref":"1Kgs.15.16","label":"There was war between Asa and Baasha king of Israel all…"},{"ref":"1Kgs.15.27","label":"Baasha the son of Ahijah…"},{"ref":"1Kgs.15.33","label":"In the third year of Asa king of Judah began Baasha…"},{"ref":"1Kgs.16.1","label":"The word of the Lord came to Jehu the son of…"},{"ref":"1Kgs.16.3","label":"I will take away the posterity of Baasha…"},{"ref":"1Kgs.16.4","label":"Him that dieth of Baasha in the city shall the dogs eat…"},{"ref":"1Kgs.16.10","label":"Zimri went in and smote him…"},{"ref":"1Kgs.21.22","label":"Will make thine house like the house of Jeroboam the son…"}],"easton":"Baasha","eastonSense":null,"nave":"Baasha","keyRefs":["1Kgs.15.27","1Kgs.15.33","1Kgs.16.3","1Kgs.16.4","1Kgs.16.10","1Kgs.15.16"],"label":"","verses":["1Kgs.15.16","1Kgs.15.17","1Kgs.15.19","1Kgs.15.21","1Kgs.15.22","1Kgs.15.27","1Kgs.15.28","1Kgs.15.29","1Kgs.15.32","1Kgs.15.33","1Kgs.15.34","1Kgs.16.1","1Kgs.16.3","1Kgs.16.4","1Kgs.16.5","1Kgs.16.6","1Kgs.16.7","1Kgs.16.8","1Kgs.16.11","1Kgs.16.12","1Kgs.16.13","1Kgs.21.22","2Kgs.9.9","2Chr.16.1","2Chr.16.3","2Chr.16.5","2Chr.16.6"],"nameVerses":["1Kgs.15.16","1Kgs.15.17","1Kgs.15.19","1Kgs.15.21","1Kgs.15.22","1Kgs.15.27","1Kgs.15.28","1Kgs.15.29","1Kgs.15.32","1Kgs.15.33","1Kgs.15.34","1Kgs.16.1","1Kgs.16.3","1Kgs.16.4","1Kgs.16.5","1Kgs.16.6","1Kgs.16.7","1Kgs.16.8","1Kgs.16.11","1Kgs.16.12","1Kgs.16.13","1Kgs.21.22","2Kgs.9.9","2Chr.16.1","2Chr.16.3","2Chr.16.5","2Chr.16.6"]},"baruch":{"id":"baruch","name":"Baruch","title":"Jeremiah's scribe","names":["Baruch"],"aliases":[],"role":"Jeremiah's scribe","meaning":"Who is blessed","summary":"Scribe who wrote Jeremiah's words on a scroll and read them in the temple (Jer 36).","testament":"OT","era":"Exile","books":["Jer","Neh"],"family":[{"id":"jeremiah","rel":"Scribe of"}],"timeline":[{"ref":"Neh.3.20","label":"After him Baruch the son of Zabbai earnestly repaired the other piece…"},{"ref":"Neh.10.6","label":"Daniel, Ginnethon, Baruch"},{"ref":"Neh.11.5","label":"Maaseiah the son of Baruch…"},{"ref":"Jer.32.12","label":"I gave the evidence of the purchase unto Baruch the son…"},{"ref":"Jer.36.1","label":"It came to pass in the fourth year of Jehoiakim the…"},{"ref":"Jer.36.4","label":"Jeremiah called Baruch the son of Neriah…"},{"ref":"Jer.43.3","label":"Baruch the son of Neriah setteth thee on against us…"},{"ref":"Jer.45.1","label":"The word that Jeremiah the prophet spake unto Baruch the son…"}],"easton":"Baruch","eastonSense":null,"nave":"Baruch","keyRefs":["Jer.36.1","Jer.32.12","Jer.36.4","Jer.43.3","Jer.45.1","Jer.45.2"],"label":"","verses":["Neh.3.20","Neh.10.6","Neh.11.5","Jer.32.12","Jer.32.13","Jer.32.16","Jer.36.4","Jer.36.5","Jer.36.8","Jer.36.10","Jer.36.13","Jer.36.14","Jer.36.15","Jer.36.16","Jer.36.17","Jer.36.18","Jer.36.19","Jer.36.26","Jer.36.27","Jer.36.32","Jer.43.3","Jer.43.6","Jer.45.1","Jer.45.2","Jer.45.4"],"nameVerses":["Neh.3.20","Neh.10.6","Neh.11.5","Jer.32.12","Jer.32.13","Jer.32.16","Jer.36.4","Jer.36.5","Jer.36.8","Jer.36.10","Jer.36.13","Jer.36.14","Jer.36.15","Jer.36.16","Jer.36.17","Jer.36.18","Jer.36.19","Jer.36.26","Jer.36.27","Jer.36.32","Jer.43.3","Jer.43.6","Jer.45.1","Jer.45.2","Jer.45.4"]},"belshazzar":{"id":"belshazzar","name":"Belshazzar","title":"King of Babylon","names":["Belshazzar"],"aliases":[],"role":"King of Babylon","meaning":"Master of the treasure","summary":"King of Babylon who feasted with the temple vessels and saw the writing on the wall (Dan 5).","testament":"OT","era":"Exile","books":["Dan"],"family":[{"id":"daniel","rel":"Interpreted for"}],"timeline":[{"ref":"Dan.5.1","label":"Belshazzar the king made a great feast to a thousand of…"},{"ref":"Dan.5.2","label":"Belshazzar, whiles he tasted the wine…"},{"ref":"Dan.5.30","label":"In that night was Belshazzar the king of the Chaldeans slain"}],"easton":"Belshazzar","eastonSense":null,"nave":"Belshazzar","keyRefs":["Dan.5.1","Dan.5.2","Dan.5.30"],"label":"","verses":["Dan.5.1","Dan.5.2","Dan.5.9","Dan.5.22","Dan.5.29","Dan.5.30","Dan.7.1","Dan.8.1"],"nameVerses":["Dan.5.1","Dan.5.2","Dan.5.9","Dan.5.22","Dan.5.29","Dan.5.30","Dan.7.1","Dan.8.1"]},"benhadad":{"id":"benhadad","name":"Ben-hadad","title":"King of Syria","names":["Ben-hadad"],"aliases":[],"role":"King of Syria","meaning":"Son of Hadad, or noise","summary":"Name of Syrian kings who fought against Israel (1Kgs 20).","testament":"OT","era":"Kingdom","books":["2Kgs","1Kgs","2Chr"],"family":[],"timeline":[{"ref":"1Kgs.15.18","label":"Asa took all the silver and the gold that were left…"},{"ref":"1Kgs.20.1","label":"Ben–hadad the king of Syria gathered all his host together…"},{"ref":"2Kgs.8.7","label":"Elisha came to Damascus; and Ben–hadad the king of Syria was sick…"},{"ref":"2Kgs.13.3","label":"The anger of the Lord was kindled against Israel…"},{"ref":"2Kgs.13.4","label":"Jehoahaz besought the Lord, and the Lord hearkened unto him…"},{"ref":"2Kgs.13.24","label":"Hazael king of Syria died…"},{"ref":"2Kgs.13.25","label":"Jehoash the son of Jehoahaz took again out of the hand…"}],"easton":"Ben-hadad","eastonSense":null,"nave":"Ben-Hadad","keyRefs":["1Kgs.20.1","2Kgs.8.7","2Kgs.13.3","2Kgs.13.4","2Kgs.13.24","2Kgs.13.25"],"label":"","verses":["1Kgs.15.18","1Kgs.15.20","1Kgs.20.1","1Kgs.20.2","1Kgs.20.3","1Kgs.20.5","1Kgs.20.9","1Kgs.20.10","1Kgs.20.12","1Kgs.20.16","1Kgs.20.17","1Kgs.20.20","1Kgs.20.26","1Kgs.20.30","1Kgs.20.31","1Kgs.20.32","1Kgs.20.33","1Kgs.20.34","2Kgs.6.24","2Kgs.8.7","2Kgs.8.9","2Kgs.8.15","2Kgs.13.3","2Kgs.13.24","2Kgs.13.25","2Chr.16.2","2Chr.16.4"],"nameVerses":["1Kgs.15.18","1Kgs.15.20","1Kgs.20.1","1Kgs.20.2","1Kgs.20.3","1Kgs.20.5","1Kgs.20.9","1Kgs.20.10","1Kgs.20.12","1Kgs.20.16","1Kgs.20.17","1Kgs.20.20","1Kgs.20.26","1Kgs.20.30","1Kgs.20.31","1Kgs.20.32","1Kgs.20.33","1Kgs.20.34","2Kgs.6.24","2Kgs.8.7","2Kgs.8.9","2Kgs.8.15","2Kgs.13.3","2Kgs.13.24","2Kgs.13.25","2Chr.16.2","2Chr.16.4"]},"bildad":{"id":"bildad","name":"Bildad","title":"Friend of Job","names":["Bildad"],"aliases":[],"role":"Friend of Job","meaning":"Old friendship","summary":"Shuhite friend of Job who insisted God does not pervert justice (Job 8).","testament":"OT","era":"Patriarchs","books":["Job","Gen"],"family":[{"id":"job","rel":"Friend"}],"timeline":[{"ref":"Gen.25.2","label":"She bare him Zimran, and Jokshan…"},{"ref":"Job.2.11","label":"Eliphaz the Temanite, and Bildad the Shuhite…"},{"ref":"Job.8.1","label":"Answered Bildad the Shuhite, and said…"},{"ref":"Job.18.1","label":"Answered Bildad the Shuhite, and said…"},{"ref":"Job.25.1","label":"Answered Bildad the Shuhite, and said…"}],"easton":"Bildad","eastonSense":null,"nave":"Bildad","keyRefs":["Job.8.1","Job.18.1","Job.25.1","Job.2.11"],"label":"","verses":["Job.2.11","Job.8.1","Job.18.1","Job.25.1","Job.42.9"],"nameVerses":["Job.2.11","Job.8.1","Job.18.1","Job.25.1","Job.42.9"]},"elymas":{"id":"elymas","name":"Bar-jesus","title":"Sorcerer on Cyprus","names":["Bar-jesus"],"aliases":[],"role":"Sorcerer on Cyprus","meaning":"Son of Jesus or Joshua","summary":"Jewish sorcerer, also called Elymas, struck blind for opposing Paul and Barnabas (Acts 13:6–11).","testament":"NT","era":"Church","books":["Acts"],"family":[{"id":"paul","rel":"Opposed"}],"timeline":[{"ref":"Acts.13.6","label":"When they had gone through the isle unto Paphos…"}],"easton":"Bar-jesus","eastonSense":null,"nave":"Bar-Jesus","keyRefs":["Acts.13.6"],"label":"","verses":["Acts.13.6"],"nameVerses":["Acts.13.6"]},"bern":{"id":"bern","name":"Bernice","title":"Sister of Agrippa","names":["Bernice"],"aliases":[],"role":"Sister of Agrippa","meaning":"One that brings victory","summary":"Sister of King Agrippa who heard Paul's defense (Acts 25:13).","testament":"NT","era":"Church","books":["Acts"],"family":[{"id":"agrippa","rel":"Brother"},{"id":"paul","rel":"Heard"}],"timeline":[{"ref":"Acts.2.5","label":"There were dwelling at Jerusalem Jews…"},{"ref":"Acts.2.13","label":"Others mocking said, These men are full of new wine"},{"ref":"Acts.2.23","label":"Him, being delivered by the determinate counsel and foreknowledge of God…"},{"ref":"Acts.12.20","label":"Herod was highly displeased with them of Tyre and Sidon…"},{"ref":"Acts.25.13","label":"After certain days king Agrippa and Bernice came unto Cesarea to…"},{"ref":"Acts.25.23","label":"On the morrow, when Agrippa was come…"},{"ref":"Acts.26.30","label":"When he had thus spoken…"}],"easton":"Bernice","eastonSense":null,"nave":"Bernice","keyRefs":["Acts.25.13","Acts.12.20","Acts.25.23","Acts.2.5","Acts.2.13","Acts.2.23"],"label":"","verses":["Acts.25.13","Acts.25.23","Acts.26.30"],"nameVerses":["Acts.25.13","Acts.25.23","Acts.26.30"]}}
+{
+ "barnabas": {
+  "id": "barnabas",
+  "name": "Barnabas",
+  "title": "Apostle",
+  "names": [
+   "Barnabas"
+  ],
+  "aliases": [],
+  "role": "apostle",
+  "meaning": "Son of the prophet, or of consolation",
+  "summary": "Encourager and Paul's companion.",
+  "testament": "NT",
+  "era": "Church",
+  "books": [
+   "Acts",
+   "Gal"
+  ],
+  "family": [
+   {
+    "rel": "Companion",
+    "id": "paul"
+   },
+   {
+    "rel": "Cousin",
+    "id": "mark"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Acts.4.36",
+    "label": "Joses, who by the apostles was surnamed Barnabas…",
+    "stage": "apostle"
+   },
+   {
+    "ref": "Acts.4.37",
+    "label": "Having land, sold it, and brought the money…",
+    "stage": "apostle"
+   },
+   {
+    "ref": "Acts.11.25",
+    "label": "Departed Barnabas to Tarsus, for to seek Saul…",
+    "stage": "apostle"
+   },
+   {
+    "ref": "Acts.11.26",
+    "label": "When he had found him…",
+    "stage": "apostle"
+   },
+   {
+    "ref": "Acts.13.14",
+    "label": "When they departed from Perga…",
+    "stage": "apostle"
+   },
+   {
+    "ref": "Acts.14.11",
+    "label": "When the people saw what Paul had done…",
+    "stage": "apostle"
+   },
+   {
+    "ref": "Acts.14.12",
+    "label": "They called Barnabas, Jupiter; and Paul…",
+    "stage": "apostle"
+   },
+   {
+    "ref": "Acts.15.2",
+    "label": "When therefore Paul and Barnabas had no small dissension and disputation…",
+    "stage": "elder"
+   }
+  ],
+  "easton": "Barnabas",
+  "eastonSense": null,
+  "nave": "Barnabas",
+  "keyRefs": [
+   "Acts.4.36",
+   "Acts.4.37",
+   "Acts.14.11",
+   "Acts.14.12",
+   "Acts.11.25",
+   "Acts.11.26"
+  ],
+  "label": "",
+  "lifeStages": [
+   {
+    "id": "apostle",
+    "label": "Early ministry",
+    "portrait": "art/stages/barnabas-apostle.webp",
+    "marks": "“And Joses, who by the apostles was surnamed Barnabas, (which is, being interpreted, The son of consolation,) a Levite, and of the country of Cyprus,” (Acts 4:36)"
+   },
+   {
+    "id": "elder",
+    "label": "Later journeys",
+    "portrait": "art/stages/barnabas-elder.webp",
+    "marks": "“And the contention was so sharp between them, that they departed asunder one from the other: and so Barnabas took Mark, and sailed unto Cyprus;” (Acts 15:39)"
+   }
+  ],
+  "verses": [
+   "Acts.4.36",
+   "Acts.9.27",
+   "Acts.11.22",
+   "Acts.11.24",
+   "Acts.11.25",
+   "Acts.11.30",
+   "Acts.12.25",
+   "Acts.13.1",
+   "Acts.13.2",
+   "Acts.13.4",
+   "Acts.13.7",
+   "Acts.13.42",
+   "Acts.13.43",
+   "Acts.13.46",
+   "Acts.13.50",
+   "Acts.14.1",
+   "Acts.14.3",
+   "Acts.14.12",
+   "Acts.14.14",
+   "Acts.14.18",
+   "Acts.14.20",
+   "Acts.14.23",
+   "Acts.15.2",
+   "Acts.15.12",
+   "Acts.15.22",
+   "Acts.15.25",
+   "Acts.15.35",
+   "Acts.15.36",
+   "Acts.15.37",
+   "Acts.15.39",
+   "Gal.2.1",
+   "Gal.2.9",
+   "Gal.2.13"
+  ],
+  "nameVerses": [
+   "Acts.4.36",
+   "Acts.9.27",
+   "Acts.11.22",
+   "Acts.11.24",
+   "Acts.11.25",
+   "Acts.11.30",
+   "Acts.12.25",
+   "Acts.13.1",
+   "Acts.13.2",
+   "Acts.13.4",
+   "Acts.13.7",
+   "Acts.13.42",
+   "Acts.13.43",
+   "Acts.13.46",
+   "Acts.13.50",
+   "Acts.14.1",
+   "Acts.14.3",
+   "Acts.14.12",
+   "Acts.14.14",
+   "Acts.14.18",
+   "Acts.14.20",
+   "Acts.14.23",
+   "Acts.15.2",
+   "Acts.15.12",
+   "Acts.15.22",
+   "Acts.15.25",
+   "Acts.15.35",
+   "Acts.15.36",
+   "Acts.15.37",
+   "Acts.15.39",
+   "Gal.2.1",
+   "Gal.2.9",
+   "Gal.2.13"
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "balaam": {
+  "id": "balaam",
+  "name": "Balaam",
+  "title": "Prophet",
+  "names": [
+   "Balaam"
+  ],
+  "aliases": [],
+  "role": "prophet",
+  "meaning": "The ancient of the people; the destruction of the people",
+  "summary": "Prophet hired to curse Israel.",
+  "testament": "OT",
+  "era": "Wilderness",
+  "books": [
+   "Num",
+   "Deut",
+   "2Pet",
+   "Mic",
+   "Rev"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "Num.23.7",
+    "label": "He took up his parable…",
+    "stage": "prophet"
+   },
+   {
+    "ref": "Num.24.5",
+    "label": "How goodly are thy tents…",
+    "stage": "prophet"
+   },
+   {
+    "ref": "Num.31.8",
+    "label": "Balaam also the son of Beor they slew with the sword",
+    "stage": "elder"
+   }
+  ],
+  "easton": "Balaam",
+  "eastonSense": null,
+  "nave": "Balaam",
+  "keyRefs": [
+   "Num.31.8",
+   "Num.23.7",
+   "Num.24.5"
+  ],
+  "label": "",
+  "lifeStages": [
+   {
+    "id": "prophet",
+    "label": "Seer hired to curse",
+    "portrait": "art/stages/balaam-prophet.webp",
+    "marks": "“He sent messengers therefore unto Balaam the son of Beor to Pethor, which is by the river of the land of the children of his people, to call him…” (Num 22:5)"
+   },
+   {
+    "id": "elder",
+    "label": "Blessing Israel",
+    "portrait": "art/stages/balaam-elder.webp",
+    "marks": "“And Balaam lifted up his eyes, and he saw Israel abiding in his tents according to their tribes; and the spirit of God came upon him.” (Num 24:2)"
+   }
+  ],
+  "verses": [
+   "Num.22.5",
+   "Num.22.7",
+   "Num.22.8",
+   "Num.22.9",
+   "Num.22.10",
+   "Num.22.12",
+   "Num.22.13",
+   "Num.22.14",
+   "Num.22.16",
+   "Num.22.18",
+   "Num.22.20",
+   "Num.22.21",
+   "Num.22.22",
+   "Num.22.23",
+   "Num.22.25",
+   "Num.22.27",
+   "Num.22.28",
+   "Num.22.29",
+   "Num.22.30",
+   "Num.22.31",
+   "Num.22.34",
+   "Num.22.35",
+   "Num.22.36",
+   "Num.22.37",
+   "Num.22.38",
+   "Num.22.39",
+   "Num.22.40",
+   "Num.22.41",
+   "Num.23.1",
+   "Num.23.2",
+   "Num.23.3",
+   "Num.23.4",
+   "Num.23.5",
+   "Num.23.7",
+   "Num.23.11",
+   "Num.23.12",
+   "Num.23.15",
+   "Num.23.16",
+   "Num.23.18",
+   "Num.23.25",
+   "Num.23.26",
+   "Num.23.27",
+   "Num.23.28",
+   "Num.23.29",
+   "Num.23.30",
+   "Num.24.1",
+   "Num.24.2",
+   "Num.24.3",
+   "Num.24.10",
+   "Num.24.12",
+   "Num.24.15",
+   "Num.24.20",
+   "Num.24.23",
+   "Num.24.25",
+   "Num.31.8",
+   "Num.31.16",
+   "Deut.23.4",
+   "Deut.23.5",
+   "Mic.6.5",
+   "2Pet.2.15",
+   "Rev.2.14"
+  ],
+  "nameVerses": [
+   "Num.22.5",
+   "Num.22.7",
+   "Num.22.8",
+   "Num.22.9",
+   "Num.22.10",
+   "Num.22.12",
+   "Num.22.13",
+   "Num.22.14",
+   "Num.22.16",
+   "Num.22.18",
+   "Num.22.20",
+   "Num.22.21",
+   "Num.22.22",
+   "Num.22.23",
+   "Num.22.25",
+   "Num.22.27",
+   "Num.22.28",
+   "Num.22.29",
+   "Num.22.30",
+   "Num.22.31",
+   "Num.22.34",
+   "Num.22.35",
+   "Num.22.36",
+   "Num.22.37",
+   "Num.22.38",
+   "Num.22.39",
+   "Num.22.40",
+   "Num.22.41",
+   "Num.23.1",
+   "Num.23.2",
+   "Num.23.3",
+   "Num.23.4",
+   "Num.23.5",
+   "Num.23.7",
+   "Num.23.11",
+   "Num.23.12",
+   "Num.23.15",
+   "Num.23.16",
+   "Num.23.18",
+   "Num.23.25",
+   "Num.23.26",
+   "Num.23.27",
+   "Num.23.28",
+   "Num.23.29",
+   "Num.23.30",
+   "Num.24.1",
+   "Num.24.2",
+   "Num.24.3",
+   "Num.24.10",
+   "Num.24.12",
+   "Num.24.15",
+   "Num.24.20",
+   "Num.24.23",
+   "Num.24.25",
+   "Num.31.8",
+   "Num.31.16",
+   "Deut.23.4",
+   "Deut.23.5",
+   "Mic.6.5",
+   "2Pet.2.15",
+   "Rev.2.14"
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "bathsheba": {
+  "id": "bathsheba",
+  "name": "Bathsheba",
+  "title": "Queen",
+  "names": [
+   "Bathsheba"
+  ],
+  "aliases": [],
+  "role": "queen",
+  "meaning": "The seventh daughter; the daughter of satiety",
+  "summary": "Wife of David, mother of Solomon.",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "2Sam",
+   "1Kgs"
+  ],
+  "family": [
+   {
+    "rel": "Spouse",
+    "id": "david"
+   },
+   {
+    "rel": "Spouse",
+    "id": "uriah"
+   },
+   {
+    "rel": "Child",
+    "id": "solomon"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "1Kgs.1.11",
+    "label": "Nathan spake unto Bath–sheba the mother of Solomon…",
+    "stage": "queen"
+   },
+   {
+    "ref": "2Sam.11.3",
+    "label": "David sent and enquired after the woman. And one said…",
+    "stage": "young"
+   },
+   {
+    "ref": "2Sam.12.24",
+    "label": "David comforted Bath–sheba his wife…",
+    "stage": "young"
+   }
+  ],
+  "easton": null,
+  "eastonSense": null,
+  "nave": null,
+  "keyRefs": [
+   "2Sam.11.3",
+   "2Sam.12.24",
+   "1Kgs.1.11"
+  ],
+  "label": "",
+  "lifeStages": [
+   {
+    "id": "young",
+    "label": "Wife of Uriah",
+    "portrait": "art/stages/bathsheba-young.webp",
+    "marks": "“And David sent and enquired after the woman. And one said, Is not this Bath–sheba, the daughter of Eliam, the wife of Uriah the Hittite?” (2 Sam 11:3)"
+   },
+   {
+    "id": "queen",
+    "label": "Queen mother",
+    "portrait": "art/stages/bathsheba-queen.webp",
+    "marks": "“Wherefore Nathan spake unto Bath–sheba the mother of Solomon, saying, Hast thou not heard that Adonijah the son of Haggith doth reign, and David our…” (1 Kgs 1:11)"
+   }
+  ],
+  "verses": [
+   "2Sam.11.3",
+   "2Sam.12.24",
+   "1Kgs.1.11",
+   "1Kgs.1.15",
+   "1Kgs.1.16",
+   "1Kgs.1.22",
+   "1Kgs.1.28",
+   "1Kgs.1.31",
+   "1Kgs.2.13",
+   "1Kgs.2.18",
+   "1Kgs.2.19",
+   "1Kgs.2.21"
+  ],
+  "nameVerses": [
+   "2Sam.11.3",
+   "2Sam.12.24",
+   "1Kgs.1.11",
+   "1Kgs.1.15",
+   "1Kgs.1.16",
+   "1Kgs.1.22",
+   "1Kgs.1.28",
+   "1Kgs.1.31",
+   "1Kgs.2.13",
+   "1Kgs.2.18",
+   "1Kgs.2.19",
+   "1Kgs.2.21"
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "boaz": {
+  "id": "boaz",
+  "name": "Boaz",
+  "title": "Kinsman-redeemer",
+  "names": [
+   "Boaz"
+  ],
+  "aliases": [],
+  "role": "kinsman-redeemer",
+  "meaning": "Or Booz, in strength",
+  "summary": "Kinsman who married Ruth.",
+  "testament": "OT",
+  "era": "Judges",
+  "books": [
+   "Ruth",
+   "1Kgs",
+   "2Chr"
+  ],
+  "family": [
+   {
+    "rel": "Spouse",
+    "id": "ruth"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "2Chr.3.17",
+    "label": "Called the name of that on the right hand Jachin…"
+   },
+   {
+    "ref": "Ruth.4.1",
+    "label": "Went Boaz up to the gate…"
+   },
+   {
+    "ref": "1Kgs.7.21",
+    "label": "He set up the left pillar…"
+   }
+  ],
+  "easton": "Boaz",
+  "eastonSense": null,
+  "nave": "Boaz",
+  "keyRefs": [
+   "Ruth.4.1",
+   "1Kgs.7.21",
+   "2Chr.3.17"
+  ],
+  "label": "",
+  "verses": [
+   "Ruth.2.1",
+   "Ruth.2.3",
+   "Ruth.2.4",
+   "Ruth.2.5",
+   "Ruth.2.8",
+   "Ruth.2.11",
+   "Ruth.2.14",
+   "Ruth.2.15",
+   "Ruth.2.19",
+   "Ruth.2.23",
+   "Ruth.3.2",
+   "Ruth.3.7",
+   "Ruth.3.8",
+   "Ruth.3.10",
+   "Ruth.3.14",
+   "Ruth.3.16",
+   "Ruth.4.1",
+   "Ruth.4.2",
+   "Ruth.4.5",
+   "Ruth.4.8",
+   "Ruth.4.9",
+   "Ruth.4.13",
+   "Ruth.4.21",
+   "1Kgs.7.21",
+   "2Chr.3.17"
+  ],
+  "nameVerses": [
+   "Ruth.2.1",
+   "Ruth.2.3",
+   "Ruth.2.4",
+   "Ruth.2.5",
+   "Ruth.2.8",
+   "Ruth.2.11",
+   "Ruth.2.14",
+   "Ruth.2.15",
+   "Ruth.2.19",
+   "Ruth.2.23",
+   "Ruth.3.2",
+   "Ruth.3.7",
+   "Ruth.3.8",
+   "Ruth.3.10",
+   "Ruth.3.14",
+   "Ruth.3.16",
+   "Ruth.4.1",
+   "Ruth.4.2",
+   "Ruth.4.5",
+   "Ruth.4.8",
+   "Ruth.4.9",
+   "Ruth.4.13",
+   "Ruth.4.21",
+   "1Kgs.7.21",
+   "2Chr.3.17"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And he reared up the pillars before the temple, one on the right hand, and the other on the left; and called the name of that on the right hand…” (2 Chr 3:17); “Then went Boaz up to the gate, and sat him down there: and, behold, the kinsman of whom Boaz spake came by; unto whom he said, Ho, such a one! turn…” (Ruth 4:1)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "bartimaeus": {
+  "id": "bartimaeus",
+  "name": "Bartimaeus",
+  "title": "Blind man",
+  "names": [
+   "Bartimaeus"
+  ],
+  "aliases": [],
+  "role": "blind man",
+  "meaning": "Son of Timaeus",
+  "summary": "Blind beggar healed by Jesus.",
+  "testament": "NT",
+  "era": "Gospels",
+  "books": [
+   "Mark",
+   "Matt"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "Mark.10.46",
+    "label": "They came to Jericho: and as he went out of Jericho…"
+   },
+   {
+    "ref": "Matt.20.30",
+    "label": "Behold, two blind men sitting by the way side…"
+   }
+  ],
+  "easton": "Bartimaeus",
+  "eastonSense": null,
+  "nave": null,
+  "keyRefs": [
+   "Mark.10.46",
+   "Matt.20.30"
+  ],
+  "label": "",
+  "verses": [
+   "Mark.10.46",
+   "Mark.10.50"
+  ],
+  "nameVerses": [
+   "Mark.10.46",
+   "Mark.10.50"
+  ],
+  "quoteRef": "Mark.10.46",
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And they came to Jericho: and as he went out of Jericho with his disciples and a great number of people, blind Bartimeus, the son of Timeus, sat by…” (Mark 10:46); “And, behold, two blind men sitting by the way side, when they heard that Jesus passed by, cried out, saying, Have mercy on us, O Lord, thou Son of…” (Matt 20:30)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "bezalel": {
+  "id": "bezalel",
+  "name": "Bezaleel",
+  "title": "Craftsman",
+  "names": [
+   "Bezaleel",
+   "Bezalel"
+  ],
+  "aliases": [
+   "Bezalel"
+  ],
+  "role": "craftsman",
+  "meaning": "In the shadow of God",
+  "summary": "Craftsman of the tabernacle.",
+  "testament": "OT",
+  "era": "Wilderness",
+  "books": [
+   "Exod",
+   "Ezra"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "Ezra.10.30",
+    "label": "Adna, and Chelal, Benaiah, Maaseiah…"
+   },
+   {
+    "ref": "Exod.31.2",
+    "label": "See, I have called by name Bezaleel the son of Uri…"
+   },
+   {
+    "ref": "Exod.35.30",
+    "label": "Moses said unto the children of Israel…"
+   }
+  ],
+  "easton": "Bezaleel",
+  "eastonSense": null,
+  "nave": "Bezalel",
+  "keyRefs": [
+   "Exod.31.2",
+   "Exod.35.30",
+   "Ezra.10.30"
+  ],
+  "label": "",
+  "verses": [
+   "Exod.31.2",
+   "Exod.35.30",
+   "Exod.36.1",
+   "Exod.36.2",
+   "Exod.37.1",
+   "Exod.38.1",
+   "Exod.38.22",
+   "Exod.39.2",
+   "Ezra.10.30"
+  ],
+  "nameVerses": [
+   "Exod.31.2",
+   "Exod.35.30",
+   "Exod.36.1",
+   "Exod.36.2",
+   "Exod.37.1",
+   "Exod.38.1",
+   "Exod.38.22",
+   "Exod.39.2",
+   "Ezra.10.30"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And of the sons of Pahath–moab; Adna, and Chelal, Benaiah, Maaseiah, Mattaniah, Bezaleel, and Binnui, and Manasseh.” (Ezra 10:30); “See, I have called by name Bezaleel the son of Uri, the son of Hur, of the tribe of Judah:” (Exod 31:2)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "barak": {
+  "id": "barak",
+  "name": "Barak",
+  "title": "Judge and commander of Israel",
+  "names": [
+   "Barak"
+  ],
+  "aliases": [],
+  "role": "Judge and commander of Israel",
+  "meaning": "Thunder, or in vain",
+  "summary": "Called by Deborah, he led Israel's army against Sisera and the Canaanites and saw the LORD give the victory (Judg 4).",
+  "testament": "OT",
+  "era": "Judges",
+  "books": [
+   "Judg",
+   "Heb"
+  ],
+  "family": [
+   {
+    "id": "deborah",
+    "rel": "Fought with"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Judg.4.1",
+    "label": "The children of Israel again did evil in the sight of…"
+   },
+   {
+    "ref": "Judg.4.6",
+    "label": "She sent and called Barak the son of Abinoam out of Kedesh–naphtali…"
+   },
+   {
+    "ref": "Judg.4.16",
+    "label": "Barak pursued after the chariots…"
+   },
+   {
+    "ref": "Heb.11.32",
+    "label": "What shall I more say? for the time would fail me…"
+   },
+   {
+    "ref": "Heb.11.34",
+    "label": "Quenched the violence of fire…"
+   }
+  ],
+  "easton": "Barak",
+  "eastonSense": null,
+  "nave": "Barak",
+  "keyRefs": [
+   "Judg.4.1",
+   "Judg.4.6",
+   "Judg.4.16"
+  ],
+  "label": "",
+  "verses": [
+   "Judg.4.6",
+   "Judg.4.8",
+   "Judg.4.9",
+   "Judg.4.10",
+   "Judg.4.12",
+   "Judg.4.14",
+   "Judg.4.15",
+   "Judg.4.16",
+   "Judg.4.22",
+   "Judg.5.1",
+   "Judg.5.12",
+   "Judg.5.15",
+   "Heb.11.32"
+  ],
+  "nameVerses": [
+   "Judg.4.6",
+   "Judg.4.8",
+   "Judg.4.9",
+   "Judg.4.10",
+   "Judg.4.12",
+   "Judg.4.14",
+   "Judg.4.15",
+   "Judg.4.16",
+   "Judg.4.22",
+   "Judg.5.1",
+   "Judg.5.12",
+   "Judg.5.15",
+   "Heb.11.32"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And she sent and called Barak the son of Abinoam out of Kedesh–naphtali, and said unto him, Hath not the Lord God of Israel commanded, saying, Go and…” (Judg 4:6); “But Barak pursued after the chariots, and after the host, unto Harosheth of the Gentiles: and all the host of Sisera fell upon the edge of the sword…” (Judg 4:16)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "balak": {
+  "id": "balak",
+  "name": "Balak",
+  "title": "King of Moab",
+  "names": [
+   "Balak"
+  ],
+  "aliases": [],
+  "role": "King of Moab",
+  "meaning": "Who lays waste or destroys",
+  "summary": "King of Moab who hired Balaam to curse Israel, but God turned the curse into blessing (Num 22–24).",
+  "testament": "OT",
+  "era": "Wilderness",
+  "books": [
+   "Num",
+   "Josh",
+   "Judg"
+  ],
+  "family": [
+   {
+    "id": "balaam",
+    "rel": "Hired"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Num.22.1",
+    "label": "The children of Israel set forward…"
+   },
+   {
+    "ref": "Num.22.2",
+    "label": "Balak the son of Zippor saw all that Israel had done…"
+   },
+   {
+    "ref": "Num.22.4",
+    "label": "Balak the son of Zippor was king of the Moabites at…"
+   },
+   {
+    "ref": "Num.22.5",
+    "label": "He sent messengers therefore unto Balaam the son of Beor to Pethor…"
+   },
+   {
+    "ref": "Num.22.15",
+    "label": "Balak sent yet again princes…"
+   },
+   {
+    "ref": "Josh.24.9",
+    "label": "Balak the son of Zippor…"
+   }
+  ],
+  "easton": "Balak",
+  "eastonSense": null,
+  "nave": "Balak",
+  "keyRefs": [
+   "Num.22.1",
+   "Num.22.2",
+   "Num.22.4",
+   "Num.22.5",
+   "Num.22.15"
+  ],
+  "label": "",
+  "verses": [
+   "Num.22.2",
+   "Num.22.4",
+   "Num.22.5",
+   "Num.22.7",
+   "Num.22.10",
+   "Num.22.13",
+   "Num.22.14",
+   "Num.22.15",
+   "Num.22.16",
+   "Num.22.18",
+   "Num.22.35",
+   "Num.22.36",
+   "Num.22.37",
+   "Num.22.38",
+   "Num.22.39",
+   "Num.22.40",
+   "Num.22.41",
+   "Num.23.1",
+   "Num.23.2",
+   "Num.23.3",
+   "Num.23.5",
+   "Num.23.6",
+   "Num.23.7",
+   "Num.23.11",
+   "Num.23.13",
+   "Num.23.14",
+   "Num.23.15",
+   "Num.23.16",
+   "Num.23.17",
+   "Num.23.18",
+   "Num.23.25",
+   "Num.23.26",
+   "Num.23.27",
+   "Num.23.28",
+   "Num.23.29",
+   "Num.23.30",
+   "Num.24.10",
+   "Num.24.12",
+   "Num.24.13",
+   "Num.24.25",
+   "Josh.24.9",
+   "Judg.11.25"
+  ],
+  "nameVerses": [
+   "Num.22.2",
+   "Num.22.4",
+   "Num.22.5",
+   "Num.22.7",
+   "Num.22.10",
+   "Num.22.13",
+   "Num.22.14",
+   "Num.22.15",
+   "Num.22.16",
+   "Num.22.18",
+   "Num.22.35",
+   "Num.22.36",
+   "Num.22.37",
+   "Num.22.38",
+   "Num.22.39",
+   "Num.22.40",
+   "Num.22.41",
+   "Num.23.1",
+   "Num.23.2",
+   "Num.23.3",
+   "Num.23.5",
+   "Num.23.6",
+   "Num.23.7",
+   "Num.23.11",
+   "Num.23.13",
+   "Num.23.14",
+   "Num.23.15",
+   "Num.23.16",
+   "Num.23.17",
+   "Num.23.18",
+   "Num.23.25",
+   "Num.23.26",
+   "Num.23.27",
+   "Num.23.28",
+   "Num.23.29",
+   "Num.23.30",
+   "Num.24.10",
+   "Num.24.12",
+   "Num.24.13",
+   "Num.24.25",
+   "Josh.24.9",
+   "Judg.11.25"
+  ],
+  "quoteRef": "Num.22.2",
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And Balak the son of Zippor saw all that Israel had done to the Amorites.” (Num 22:2); “And Moab said unto the elders of Midian, Now shall this company lick up all that are round about us, as the ox licketh up the grass of the field. And…” (Num 22:4)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "bartholomew": {
+  "id": "bartholomew",
+  "name": "Bartholomew",
+  "title": "Apostle",
+  "names": [
+   "Bartholomew"
+  ],
+  "aliases": [],
+  "role": "Apostle",
+  "meaning": "A son that suspends the waters",
+  "summary": "One of the twelve apostles, often thought to be the Nathanael of John's Gospel (Matt 10:3).",
+  "testament": "NT",
+  "era": "Gospels",
+  "books": [
+   "Acts",
+   "John",
+   "Matt"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "Matt.10.3",
+    "label": "Philip, and Bartholomew; Thomas, and Matthew the publican…"
+   },
+   {
+    "ref": "John.1.47",
+    "label": "Jesus saw Nathanael coming to him…"
+   },
+   {
+    "ref": "John.21.2",
+    "label": "There were together Simon Peter…"
+   },
+   {
+    "ref": "Acts.1.4",
+    "label": "Being assembled together with them…"
+   },
+   {
+    "ref": "Acts.1.12",
+    "label": "Returned they unto Jerusalem from the mount called Olivet…"
+   },
+   {
+    "ref": "Acts.1.13",
+    "label": "When they were come in…"
+   }
+  ],
+  "easton": "Bartholomew",
+  "eastonSense": null,
+  "nave": "Bartholomew",
+  "keyRefs": [
+   "Matt.10.3",
+   "Acts.1.13",
+   "Acts.1.4",
+   "Acts.1.12"
+  ],
+  "label": "",
+  "verses": [
+   "Matt.10.3",
+   "Acts.1.13"
+  ],
+  "nameVerses": [
+   "Matt.10.3",
+   "Acts.1.13"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“Philip, and Bartholomew; Thomas, and Matthew the publican; James the son of Alpheus, and Lebbeus, whose surname was Thaddeus;” (Matt 10:3); “And when they were come in, they went up into an upper room, where abode both Peter, and James, and John, and Andrew, Philip, and Thomas…” (Acts 1:13)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "barabbas": {
+  "id": "barabbas",
+  "name": "Barabbas",
+  "title": "Prisoner released instead of Jesus",
+  "names": [
+   "Barabbas"
+  ],
+  "aliases": [],
+  "role": "Prisoner released instead of Jesus",
+  "meaning": "Son of shame, confusion",
+  "summary": "Robber held by the Romans whom the crowd asked Pilate to release in place of Jesus (Matt 27:16–26).",
+  "testament": "NT",
+  "era": "Gospels",
+  "books": [
+   "Luke",
+   "Matt",
+   "John"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "Matt.27.16",
+    "label": "They had then a notable prisoner…"
+   },
+   {
+    "ref": "Luke.23.18",
+    "label": "They cried out all at once…"
+   },
+   {
+    "ref": "Luke.23.19",
+    "label": "(Who for a certain sedition made in the city…"
+   }
+  ],
+  "easton": "Barabbas",
+  "eastonSense": null,
+  "nave": "Barabbas",
+  "keyRefs": [
+   "Matt.27.16",
+   "Luke.23.19",
+   "Luke.23.18"
+  ],
+  "label": "",
+  "verses": [
+   "Matt.27.16",
+   "Matt.27.17",
+   "Matt.27.20",
+   "Matt.27.21",
+   "Matt.27.26",
+   "Luke.23.18",
+   "Luke.23.19",
+   "John.18.40"
+  ],
+  "nameVerses": [
+   "Matt.27.16",
+   "Matt.27.17",
+   "Matt.27.20",
+   "Matt.27.21",
+   "Matt.27.26",
+   "Luke.23.18",
+   "Luke.23.19",
+   "John.18.40"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And they had then a notable prisoner, called Barabbas.” (Matt 27:16); “And they cried out all at once, saying, Away with this man, and release unto us Barabbas:” (Luke 23:18)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "bethuel": {
+  "id": "bethuel",
+  "name": "Bethuel",
+  "title": "Father of Rebekah",
+  "names": [
+   "Bethuel"
+  ],
+  "aliases": [],
+  "role": "Father of Rebekah",
+  "meaning": "Filiation of God",
+  "summary": "Son of Nahor and father of Rebekah and Laban (Gen 22:23, 24:50).",
+  "testament": "OT",
+  "era": "Patriarchs",
+  "books": [
+   "Gen",
+   "1Chr",
+   "Josh"
+  ],
+  "family": [
+   {
+    "id": "rebekah",
+    "rel": "Daughter"
+   },
+   {
+    "id": "laban",
+    "rel": "Son"
+   },
+   {
+    "id": "nahor",
+    "rel": "Father"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Gen.22.22",
+    "label": "Chesed, and Hazo, and Pildash…"
+   },
+   {
+    "ref": "Gen.22.23",
+    "label": "Bethuel begat Rebekah: these eight Milcah did bear to Nahor…"
+   },
+   {
+    "ref": "Gen.24.15",
+    "label": "It came to pass, before he had done speaking…"
+   },
+   {
+    "ref": "Gen.24.24",
+    "label": "She said unto him, I am the daughter of Bethuel the…"
+   },
+   {
+    "ref": "Gen.24.50",
+    "label": "Laban and Bethuel answered and said…"
+   },
+   {
+    "ref": "Gen.25.20",
+    "label": "Isaac was forty years old when he took Rebekah to wife…"
+   },
+   {
+    "ref": "Gen.28.2",
+    "label": "Arise, go to Padan–aram, to the house of Bethuel thy mother’s father…"
+   },
+   {
+    "ref": "Gen.28.5",
+    "label": "He went to Padan–aram unto Laban…"
+   }
+  ],
+  "easton": "Bethuel",
+  "eastonSense": null,
+  "nave": "Bethuel",
+  "keyRefs": [
+   "Gen.22.23",
+   "Gen.24.50",
+   "Gen.22.22",
+   "Gen.24.15",
+   "Gen.24.24",
+   "Gen.24.47"
+  ],
+  "label": "",
+  "verses": [
+   "Gen.22.22",
+   "Gen.22.23",
+   "Gen.24.15",
+   "Gen.24.24",
+   "Gen.24.47",
+   "Gen.24.50",
+   "Gen.25.20",
+   "Gen.28.2",
+   "Gen.28.5",
+   "1Chr.4.30"
+  ],
+  "nameVerses": [
+   "Gen.22.22",
+   "Gen.22.23",
+   "Gen.24.15",
+   "Gen.24.24",
+   "Gen.24.47",
+   "Gen.24.50",
+   "Gen.25.20",
+   "Gen.28.2",
+   "Gen.28.5",
+   "1Chr.4.30"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And Chesed, and Hazo, and Pildash, and Jidlaph, and Bethuel.” (Gen 22:22); “And Bethuel begat Rebekah: these eight Milcah did bear to Nahor, Abraham’s brother.” (Gen 22:23)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "bilhah": {
+  "id": "bilhah",
+  "name": "Bilhah",
+  "title": "Rachel's maid",
+  "names": [
+   "Bilhah"
+  ],
+  "aliases": [],
+  "role": "Rachel's maid",
+  "meaning": "Bilhan, who is old or confused",
+  "summary": "Rachel's maid, given to Jacob, mother of Dan and Naphtali (Gen 30:3–8).",
+  "testament": "OT",
+  "era": "Patriarchs",
+  "books": [
+   "Gen",
+   "Josh",
+   "1Chr"
+  ],
+  "family": [
+   {
+    "id": "rachel",
+    "rel": "Maid of"
+   },
+   {
+    "id": "dan",
+    "rel": "Son"
+   },
+   {
+    "id": "naphtali",
+    "rel": "Son"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Gen.29.29",
+    "label": "Laban gave to Rachel his daughter Bilhah his handmaid to be…"
+   },
+   {
+    "ref": "Gen.30.1",
+    "label": "When Rachel saw that she bare Jacob no children…"
+   },
+   {
+    "ref": "Gen.30.3",
+    "label": "She said, Behold my maid Bilhah…"
+   },
+   {
+    "ref": "Gen.35.22",
+    "label": "It came to pass, when Israel dwelt in that land…"
+   },
+   {
+    "ref": "Gen.35.25",
+    "label": "The sons of Bilhah, Rachel’s handmaid…"
+   },
+   {
+    "ref": "Gen.37.2",
+    "label": "The lad was with the sons of Bilhah…"
+   },
+   {
+    "ref": "Gen.49.4",
+    "label": "Unstable as water, thou shalt not excel…"
+   },
+   {
+    "ref": "Josh.15.29",
+    "label": "Baalah, and Iim, and Azem…"
+   }
+  ],
+  "easton": "Bilhah",
+  "eastonSense": null,
+  "nave": "Bilhah",
+  "keyRefs": [
+   "Gen.30.3",
+   "Gen.29.29",
+   "Gen.30.4",
+   "Gen.37.2",
+   "Gen.30.1",
+   "Gen.35.25"
+  ],
+  "label": "",
+  "verses": [
+   "Gen.29.29",
+   "Gen.30.3",
+   "Gen.30.4",
+   "Gen.30.5",
+   "Gen.30.7",
+   "Gen.35.22",
+   "Gen.35.25",
+   "Gen.37.2",
+   "Gen.46.25",
+   "1Chr.4.29",
+   "1Chr.7.13"
+  ],
+  "nameVerses": [
+   "Gen.29.29",
+   "Gen.30.3",
+   "Gen.30.4",
+   "Gen.30.5",
+   "Gen.30.7",
+   "Gen.35.22",
+   "Gen.35.25",
+   "Gen.37.2",
+   "Gen.46.25",
+   "1Chr.4.29",
+   "1Chr.7.13"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And Laban gave to Rachel his daughter Bilhah his handmaid to be her maid.” (Gen 29:29); “And she said, Behold my maid Bilhah, go in unto her; and she shall bear upon my knees, that I may also have children by her.” (Gen 30:3)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "benaiah": {
+  "id": "benaiah",
+  "name": "Benaiah",
+  "title": "Commander under Solomon",
+  "names": [
+   "Benaiah"
+  ],
+  "aliases": [],
+  "role": "Commander under Solomon",
+  "meaning": "Son of the Lord",
+  "summary": "Mighty man of David who became commander of Solomon's army (2Sam 23:20, 1Kgs 2:35).",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "1Kgs",
+   "1Chr",
+   "2Sam"
+  ],
+  "family": [
+   {
+    "id": "david",
+    "rel": "Served"
+   },
+   {
+    "id": "solomon",
+    "rel": "Served"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "2Sam.23.20",
+    "label": "Benaiah the son of Jehoiada…"
+   },
+   {
+    "ref": "1Kgs.1.10",
+    "label": "Nathan the prophet, and Benaiah…"
+   },
+   {
+    "ref": "1Kgs.1.38",
+    "label": "Zadok the priest, and Nathan the prophet…"
+   },
+   {
+    "ref": "1Kgs.2.30",
+    "label": "Benaiah came to the tabernacle of the Lord…"
+   },
+   {
+    "ref": "1Kgs.2.35",
+    "label": "The king put Benaiah the son of Jehoiada in his room…"
+   },
+   {
+    "ref": "1Kgs.4.4",
+    "label": "Benaiah the son of Jehoiada was over the host…"
+   },
+   {
+    "ref": "1Chr.11.31",
+    "label": "Ithai the son of Ribai of Gibeah…"
+   },
+   {
+    "ref": "1Chr.15.24",
+    "label": "Shebaniah, and Jehoshaphat, and Nethaneel…"
+   },
+   {
+    "ref": "1Chr.18.17",
+    "label": "Benaiah the son of Jehoiada was over the Cherethites and the Pelethites…"
+   }
+  ],
+  "easton": "Benaiah",
+  "eastonSense": null,
+  "nave": "Benaiah",
+  "keyRefs": [
+   "2Sam.23.20",
+   "1Kgs.2.35",
+   "1Kgs.1.32",
+   "1Kgs.1.8",
+   "1Kgs.1.10",
+   "1Kgs.1.26"
+  ],
+  "label": "",
+  "verses": [
+   "2Sam.8.18",
+   "2Sam.20.23",
+   "2Sam.23.20",
+   "2Sam.23.21",
+   "2Sam.23.22",
+   "2Sam.23.30",
+   "1Kgs.1.8",
+   "1Kgs.1.10",
+   "1Kgs.1.26",
+   "1Kgs.1.32",
+   "1Kgs.1.36",
+   "1Kgs.1.38",
+   "1Kgs.1.44",
+   "1Kgs.2.25",
+   "1Kgs.2.29",
+   "1Kgs.2.30",
+   "1Kgs.2.34",
+   "1Kgs.2.35",
+   "1Kgs.2.46",
+   "1Kgs.4.4",
+   "1Chr.4.36",
+   "1Chr.11.22",
+   "1Chr.11.23",
+   "1Chr.11.24",
+   "1Chr.11.31",
+   "1Chr.15.18",
+   "1Chr.15.20",
+   "1Chr.15.24",
+   "1Chr.16.5",
+   "1Chr.16.6",
+   "1Chr.18.17",
+   "1Chr.27.5",
+   "1Chr.27.6",
+   "1Chr.27.14",
+   "1Chr.27.34"
+  ],
+  "nameVerses": [
+   "2Sam.8.18",
+   "2Sam.20.23",
+   "2Sam.23.20",
+   "2Sam.23.21",
+   "2Sam.23.22",
+   "2Sam.23.30",
+   "1Kgs.1.8",
+   "1Kgs.1.10",
+   "1Kgs.1.26",
+   "1Kgs.1.32",
+   "1Kgs.1.36",
+   "1Kgs.1.38",
+   "1Kgs.1.44",
+   "1Kgs.2.25",
+   "1Kgs.2.29",
+   "1Kgs.2.30",
+   "1Kgs.2.34",
+   "1Kgs.2.35",
+   "1Kgs.2.46",
+   "1Kgs.4.4",
+   "1Chr.4.36",
+   "1Chr.11.22",
+   "1Chr.11.23",
+   "1Chr.11.24",
+   "1Chr.11.31",
+   "1Chr.15.18",
+   "1Chr.15.20",
+   "1Chr.15.24",
+   "1Chr.16.5",
+   "1Chr.16.6",
+   "1Chr.18.17",
+   "1Chr.27.5",
+   "1Chr.27.6",
+   "1Chr.27.14",
+   "1Chr.27.34"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And Benaiah the son of Jehoiada, the son of a valiant man, of Kabzeel, who had done many acts, he slew two lionlike men of Moab: he went down also…” (2 Sam 23:20); “But Nathan the prophet, and Benaiah, and the mighty men, and Solomon his brother, he called not.” (1 Kgs 1:10)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "baasha": {
+  "id": "baasha",
+  "name": "Baasha",
+  "title": "King of Israel",
+  "names": [
+   "Baasha"
+  ],
+  "aliases": [],
+  "role": "King of Israel",
+  "meaning": "He that seeks, or lays waste",
+  "summary": "King of Israel who killed Nadab and reigned twenty-four years (1Kgs 15:27–33).",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "1Kgs",
+   "2Chr",
+   "2Kgs"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "1Kgs.15.16",
+    "label": "There was war between Asa and Baasha king of Israel all…"
+   },
+   {
+    "ref": "1Kgs.15.27",
+    "label": "Baasha the son of Ahijah…"
+   },
+   {
+    "ref": "1Kgs.15.33",
+    "label": "In the third year of Asa king of Judah began Baasha…"
+   },
+   {
+    "ref": "1Kgs.16.1",
+    "label": "The word of the Lord came to Jehu the son of…"
+   },
+   {
+    "ref": "1Kgs.16.3",
+    "label": "I will take away the posterity of Baasha…"
+   },
+   {
+    "ref": "1Kgs.16.4",
+    "label": "Him that dieth of Baasha in the city shall the dogs eat…"
+   },
+   {
+    "ref": "1Kgs.16.10",
+    "label": "Zimri went in and smote him…"
+   },
+   {
+    "ref": "1Kgs.21.22",
+    "label": "Will make thine house like the house of Jeroboam the son…"
+   }
+  ],
+  "easton": "Baasha",
+  "eastonSense": null,
+  "nave": "Baasha",
+  "keyRefs": [
+   "1Kgs.15.27",
+   "1Kgs.15.33",
+   "1Kgs.16.3",
+   "1Kgs.16.4",
+   "1Kgs.16.10",
+   "1Kgs.15.16"
+  ],
+  "label": "",
+  "verses": [
+   "1Kgs.15.16",
+   "1Kgs.15.17",
+   "1Kgs.15.19",
+   "1Kgs.15.21",
+   "1Kgs.15.22",
+   "1Kgs.15.27",
+   "1Kgs.15.28",
+   "1Kgs.15.29",
+   "1Kgs.15.32",
+   "1Kgs.15.33",
+   "1Kgs.15.34",
+   "1Kgs.16.1",
+   "1Kgs.16.3",
+   "1Kgs.16.4",
+   "1Kgs.16.5",
+   "1Kgs.16.6",
+   "1Kgs.16.7",
+   "1Kgs.16.8",
+   "1Kgs.16.11",
+   "1Kgs.16.12",
+   "1Kgs.16.13",
+   "1Kgs.21.22",
+   "2Kgs.9.9",
+   "2Chr.16.1",
+   "2Chr.16.3",
+   "2Chr.16.5",
+   "2Chr.16.6"
+  ],
+  "nameVerses": [
+   "1Kgs.15.16",
+   "1Kgs.15.17",
+   "1Kgs.15.19",
+   "1Kgs.15.21",
+   "1Kgs.15.22",
+   "1Kgs.15.27",
+   "1Kgs.15.28",
+   "1Kgs.15.29",
+   "1Kgs.15.32",
+   "1Kgs.15.33",
+   "1Kgs.15.34",
+   "1Kgs.16.1",
+   "1Kgs.16.3",
+   "1Kgs.16.4",
+   "1Kgs.16.5",
+   "1Kgs.16.6",
+   "1Kgs.16.7",
+   "1Kgs.16.8",
+   "1Kgs.16.11",
+   "1Kgs.16.12",
+   "1Kgs.16.13",
+   "1Kgs.21.22",
+   "2Kgs.9.9",
+   "2Chr.16.1",
+   "2Chr.16.3",
+   "2Chr.16.5",
+   "2Chr.16.6"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And there was war between Asa and Baasha king of Israel all their days.” (1 Kgs 15:16); “And Baasha the son of Ahijah, of the house of Issachar, conspired against him; and Baasha smote him at Gibbethon, which belonged to the Philistines…” (1 Kgs 15:27)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "baruch": {
+  "id": "baruch",
+  "name": "Baruch",
+  "title": "Jeremiah's scribe",
+  "names": [
+   "Baruch"
+  ],
+  "aliases": [],
+  "role": "Jeremiah's scribe",
+  "meaning": "Who is blessed",
+  "summary": "Scribe who wrote Jeremiah's words on a scroll and read them in the temple (Jer 36).",
+  "testament": "OT",
+  "era": "Exile",
+  "books": [
+   "Jer",
+   "Neh"
+  ],
+  "family": [
+   {
+    "id": "jeremiah",
+    "rel": "Scribe of"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Neh.3.20",
+    "label": "After him Baruch the son of Zabbai earnestly repaired the other piece…"
+   },
+   {
+    "ref": "Neh.10.6",
+    "label": "Daniel, Ginnethon, Baruch"
+   },
+   {
+    "ref": "Neh.11.5",
+    "label": "Maaseiah the son of Baruch…"
+   },
+   {
+    "ref": "Jer.32.12",
+    "label": "I gave the evidence of the purchase unto Baruch the son…"
+   },
+   {
+    "ref": "Jer.36.1",
+    "label": "It came to pass in the fourth year of Jehoiakim the…"
+   },
+   {
+    "ref": "Jer.36.4",
+    "label": "Jeremiah called Baruch the son of Neriah…"
+   },
+   {
+    "ref": "Jer.43.3",
+    "label": "Baruch the son of Neriah setteth thee on against us…"
+   },
+   {
+    "ref": "Jer.45.1",
+    "label": "The word that Jeremiah the prophet spake unto Baruch the son…"
+   }
+  ],
+  "easton": "Baruch",
+  "eastonSense": null,
+  "nave": "Baruch",
+  "keyRefs": [
+   "Jer.36.1",
+   "Jer.32.12",
+   "Jer.36.4",
+   "Jer.43.3",
+   "Jer.45.1",
+   "Jer.45.2"
+  ],
+  "label": "",
+  "verses": [
+   "Neh.3.20",
+   "Neh.10.6",
+   "Neh.11.5",
+   "Jer.32.12",
+   "Jer.32.13",
+   "Jer.32.16",
+   "Jer.36.4",
+   "Jer.36.5",
+   "Jer.36.8",
+   "Jer.36.10",
+   "Jer.36.13",
+   "Jer.36.14",
+   "Jer.36.15",
+   "Jer.36.16",
+   "Jer.36.17",
+   "Jer.36.18",
+   "Jer.36.19",
+   "Jer.36.26",
+   "Jer.36.27",
+   "Jer.36.32",
+   "Jer.43.3",
+   "Jer.43.6",
+   "Jer.45.1",
+   "Jer.45.2",
+   "Jer.45.4"
+  ],
+  "nameVerses": [
+   "Neh.3.20",
+   "Neh.10.6",
+   "Neh.11.5",
+   "Jer.32.12",
+   "Jer.32.13",
+   "Jer.32.16",
+   "Jer.36.4",
+   "Jer.36.5",
+   "Jer.36.8",
+   "Jer.36.10",
+   "Jer.36.13",
+   "Jer.36.14",
+   "Jer.36.15",
+   "Jer.36.16",
+   "Jer.36.17",
+   "Jer.36.18",
+   "Jer.36.19",
+   "Jer.36.26",
+   "Jer.36.27",
+   "Jer.36.32",
+   "Jer.43.3",
+   "Jer.43.6",
+   "Jer.45.1",
+   "Jer.45.2",
+   "Jer.45.4"
+  ],
+  "quoteRef": "Jer.36.4",
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“After him Baruch the son of Zabbai earnestly repaired the other piece, from the turning of the wall unto the door of the house of Eliashib the high…” (Neh 3:20); “Daniel, Ginnethon, Baruch,” (Neh 10:6)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "belshazzar": {
+  "id": "belshazzar",
+  "name": "Belshazzar",
+  "title": "King of Babylon",
+  "names": [
+   "Belshazzar"
+  ],
+  "aliases": [],
+  "role": "King of Babylon",
+  "meaning": "Master of the treasure",
+  "summary": "King of Babylon who feasted with the temple vessels and saw the writing on the wall (Dan 5).",
+  "testament": "OT",
+  "era": "Exile",
+  "books": [
+   "Dan"
+  ],
+  "family": [
+   {
+    "id": "daniel",
+    "rel": "Interpreted for"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Dan.5.1",
+    "label": "Belshazzar the king made a great feast to a thousand of…"
+   },
+   {
+    "ref": "Dan.5.2",
+    "label": "Belshazzar, whiles he tasted the wine…"
+   },
+   {
+    "ref": "Dan.5.30",
+    "label": "In that night was Belshazzar the king of the Chaldeans slain"
+   }
+  ],
+  "easton": "Belshazzar",
+  "eastonSense": null,
+  "nave": "Belshazzar",
+  "keyRefs": [
+   "Dan.5.1",
+   "Dan.5.2",
+   "Dan.5.30"
+  ],
+  "label": "",
+  "verses": [
+   "Dan.5.1",
+   "Dan.5.2",
+   "Dan.5.9",
+   "Dan.5.22",
+   "Dan.5.29",
+   "Dan.5.30",
+   "Dan.7.1",
+   "Dan.8.1"
+  ],
+  "nameVerses": [
+   "Dan.5.1",
+   "Dan.5.2",
+   "Dan.5.9",
+   "Dan.5.22",
+   "Dan.5.29",
+   "Dan.5.30",
+   "Dan.7.1",
+   "Dan.8.1"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“Belshazzar the king made a great feast to a thousand of his lords, and drank wine before the thousand.” (Dan 5:1); “Belshazzar, whiles he tasted the wine, commanded to bring the golden and silver vessels which his father Nebuchadnezzar had taken out of the temple…” (Dan 5:2)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "benhadad": {
+  "id": "benhadad",
+  "name": "Ben-hadad",
+  "title": "King of Syria",
+  "names": [
+   "Ben-hadad"
+  ],
+  "aliases": [],
+  "role": "King of Syria",
+  "meaning": "Son of Hadad, or noise",
+  "summary": "Name of Syrian kings who fought against Israel (1Kgs 20).",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "2Kgs",
+   "1Kgs",
+   "2Chr"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "1Kgs.15.18",
+    "label": "Asa took all the silver and the gold that were left…"
+   },
+   {
+    "ref": "1Kgs.20.1",
+    "label": "Ben–hadad the king of Syria gathered all his host together…"
+   },
+   {
+    "ref": "2Kgs.8.7",
+    "label": "Elisha came to Damascus; and Ben–hadad the king of Syria was sick…"
+   },
+   {
+    "ref": "2Kgs.13.3",
+    "label": "The anger of the Lord was kindled against Israel…"
+   },
+   {
+    "ref": "2Kgs.13.4",
+    "label": "Jehoahaz besought the Lord, and the Lord hearkened unto him…"
+   },
+   {
+    "ref": "2Kgs.13.24",
+    "label": "Hazael king of Syria died…"
+   },
+   {
+    "ref": "2Kgs.13.25",
+    "label": "Jehoash the son of Jehoahaz took again out of the hand…"
+   }
+  ],
+  "easton": "Ben-hadad",
+  "eastonSense": null,
+  "nave": "Ben-Hadad",
+  "keyRefs": [
+   "1Kgs.20.1",
+   "2Kgs.8.7",
+   "2Kgs.13.3",
+   "2Kgs.13.4",
+   "2Kgs.13.24",
+   "2Kgs.13.25"
+  ],
+  "label": "",
+  "verses": [
+   "1Kgs.15.18",
+   "1Kgs.15.20",
+   "1Kgs.20.1",
+   "1Kgs.20.2",
+   "1Kgs.20.3",
+   "1Kgs.20.5",
+   "1Kgs.20.9",
+   "1Kgs.20.10",
+   "1Kgs.20.12",
+   "1Kgs.20.16",
+   "1Kgs.20.17",
+   "1Kgs.20.20",
+   "1Kgs.20.26",
+   "1Kgs.20.30",
+   "1Kgs.20.31",
+   "1Kgs.20.32",
+   "1Kgs.20.33",
+   "1Kgs.20.34",
+   "2Kgs.6.24",
+   "2Kgs.8.7",
+   "2Kgs.8.9",
+   "2Kgs.8.15",
+   "2Kgs.13.3",
+   "2Kgs.13.24",
+   "2Kgs.13.25",
+   "2Chr.16.2",
+   "2Chr.16.4"
+  ],
+  "nameVerses": [
+   "1Kgs.15.18",
+   "1Kgs.15.20",
+   "1Kgs.20.1",
+   "1Kgs.20.2",
+   "1Kgs.20.3",
+   "1Kgs.20.5",
+   "1Kgs.20.9",
+   "1Kgs.20.10",
+   "1Kgs.20.12",
+   "1Kgs.20.16",
+   "1Kgs.20.17",
+   "1Kgs.20.20",
+   "1Kgs.20.26",
+   "1Kgs.20.30",
+   "1Kgs.20.31",
+   "1Kgs.20.32",
+   "1Kgs.20.33",
+   "1Kgs.20.34",
+   "2Kgs.6.24",
+   "2Kgs.8.7",
+   "2Kgs.8.9",
+   "2Kgs.8.15",
+   "2Kgs.13.3",
+   "2Kgs.13.24",
+   "2Kgs.13.25",
+   "2Chr.16.2",
+   "2Chr.16.4"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“Then Asa took all the silver and the gold that were left in the treasures of the house of the Lord, and the treasures of the king’s house, and…” (1 Kgs 15:18); “And Ben–hadad the king of Syria gathered all his host together: and there were thirty and two kings with him, and horses, and chariots: and he went…” (1 Kgs 20:1)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "bildad": {
+  "id": "bildad",
+  "name": "Bildad",
+  "title": "Friend of Job",
+  "names": [
+   "Bildad"
+  ],
+  "aliases": [],
+  "role": "Friend of Job",
+  "meaning": "Old friendship",
+  "summary": "Shuhite friend of Job who insisted God does not pervert justice (Job 8).",
+  "testament": "OT",
+  "era": "Patriarchs",
+  "books": [
+   "Job",
+   "Gen"
+  ],
+  "family": [
+   {
+    "id": "job",
+    "rel": "Friend"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Gen.25.2",
+    "label": "She bare him Zimran, and Jokshan…"
+   },
+   {
+    "ref": "Job.2.11",
+    "label": "Eliphaz the Temanite, and Bildad the Shuhite…"
+   },
+   {
+    "ref": "Job.8.1",
+    "label": "Answered Bildad the Shuhite, and said…"
+   },
+   {
+    "ref": "Job.18.1",
+    "label": "Answered Bildad the Shuhite, and said…"
+   },
+   {
+    "ref": "Job.25.1",
+    "label": "Answered Bildad the Shuhite, and said…"
+   }
+  ],
+  "easton": "Bildad",
+  "eastonSense": null,
+  "nave": "Bildad",
+  "keyRefs": [
+   "Job.8.1",
+   "Job.18.1",
+   "Job.25.1",
+   "Job.2.11"
+  ],
+  "label": "",
+  "verses": [
+   "Job.2.11",
+   "Job.8.1",
+   "Job.18.1",
+   "Job.25.1",
+   "Job.42.9"
+  ],
+  "nameVerses": [
+   "Job.2.11",
+   "Job.8.1",
+   "Job.18.1",
+   "Job.25.1",
+   "Job.42.9"
+  ],
+  "quoteRef": "Job.2.11",
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“Now when Job’s three friends heard of all this evil that was come upon him, they came every one from his own place; Eliphaz the Temanite, and Bildad…” (Job 2:11); “Then answered Bildad the Shuhite, and said,” (Job 8:1)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "elymas": {
+  "id": "elymas",
+  "name": "Bar-jesus",
+  "title": "Sorcerer on Cyprus",
+  "names": [
+   "Bar-jesus"
+  ],
+  "aliases": [],
+  "role": "Sorcerer on Cyprus",
+  "meaning": "Son of Jesus or Joshua",
+  "summary": "Jewish sorcerer, also called Elymas, struck blind for opposing Paul and Barnabas (Acts 13:6–11).",
+  "testament": "NT",
+  "era": "Church",
+  "books": [
+   "Acts"
+  ],
+  "family": [
+   {
+    "id": "paul",
+    "rel": "Opposed"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Acts.13.6",
+    "label": "When they had gone through the isle unto Paphos…"
+   }
+  ],
+  "easton": "Bar-jesus",
+  "eastonSense": null,
+  "nave": "Bar-Jesus",
+  "keyRefs": [
+   "Acts.13.6"
+  ],
+  "label": "",
+  "verses": [
+   "Acts.13.6"
+  ],
+  "nameVerses": [
+   "Acts.13.6"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And when they had gone through the isle unto Paphos, they found a certain sorcerer, a false prophet, a Jew, whose name was Bar–jesus:” (Acts 13:6)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "bern": {
+  "id": "bern",
+  "name": "Bernice",
+  "title": "Sister of Agrippa",
+  "names": [
+   "Bernice"
+  ],
+  "aliases": [],
+  "role": "Sister of Agrippa",
+  "meaning": "One that brings victory",
+  "summary": "Sister of King Agrippa who heard Paul's defense (Acts 25:13).",
+  "testament": "NT",
+  "era": "Church",
+  "books": [
+   "Acts"
+  ],
+  "family": [
+   {
+    "id": "agrippa",
+    "rel": "Brother"
+   },
+   {
+    "id": "paul",
+    "rel": "Heard"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Acts.2.5",
+    "label": "There were dwelling at Jerusalem Jews…"
+   },
+   {
+    "ref": "Acts.2.13",
+    "label": "Others mocking said, These men are full of new wine"
+   },
+   {
+    "ref": "Acts.2.23",
+    "label": "Him, being delivered by the determinate counsel and foreknowledge of God…"
+   },
+   {
+    "ref": "Acts.12.20",
+    "label": "Herod was highly displeased with them of Tyre and Sidon…"
+   },
+   {
+    "ref": "Acts.25.13",
+    "label": "After certain days king Agrippa and Bernice came unto Cesarea to…"
+   },
+   {
+    "ref": "Acts.25.23",
+    "label": "On the morrow, when Agrippa was come…"
+   },
+   {
+    "ref": "Acts.26.30",
+    "label": "When he had thus spoken…"
+   }
+  ],
+  "easton": "Bernice",
+  "eastonSense": null,
+  "nave": "Bernice",
+  "keyRefs": [
+   "Acts.25.13",
+   "Acts.12.20",
+   "Acts.25.23",
+   "Acts.2.5",
+   "Acts.2.13",
+   "Acts.2.23"
+  ],
+  "label": "",
+  "verses": [
+   "Acts.25.13",
+   "Acts.25.23",
+   "Acts.26.30"
+  ],
+  "nameVerses": [
+   "Acts.25.13",
+   "Acts.25.23",
+   "Acts.26.30"
+  ],
+  "quoteRef": "Acts.25.13",
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And after certain days king Agrippa and Bernice came unto Cesarea to salute Festus.” (Acts 25:13); “And on the morrow, when Agrippa was come, and Bernice, with great pomp, and was entered into the place of hearing, with the chief captains, and…” (Acts 25:23)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ }
+}

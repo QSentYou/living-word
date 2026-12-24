@@ -1,1 +1,718 @@
-{"ishmael":{"id":"ishmael","name":"Ishmael","title":"Son of Abraham","names":["Ishmael"],"aliases":[],"role":"son of Abraham","meaning":"God that hears","summary":"Son of Abraham and Hagar.","testament":"OT","era":"Patriarchs","books":["Gen","Jer"],"family":[{"rel":"Parent","id":"abraham"},{"rel":"Parent","id":"hagar"}],"timeline":[{"ref":"Gen.16.15","label":"Abram called his son’s name…"},{"ref":"Gen.17.23","label":"Abraham took Ishmael his son…"},{"ref":"Gen.21.9","label":"Sarah saw the son of Hagar the Egyptian…"},{"ref":"Gen.21.14","label":"Abraham rose up early in the morning…"},{"ref":"Gen.25.9","label":"His sons Isaac and Ishmael buried him in the cave of Machpelah…"},{"ref":"Gen.37.25","label":"They sat down to eat bread…"},{"ref":"Gen.37.28","label":"There passed by Midianites merchantmen…"},{"ref":"Jer.40.15","label":"Johanan the son of Kareah spake to Gedaliah in Mizpah secretly…"}],"easton":"Ishmael","eastonSense":null,"nave":"Ishmael","keyRefs":["Gen.16.15","Gen.17.23","Gen.21.14","Gen.21.9","Gen.25.9","Gen.37.25"],"label":"","verses":["Gen.16.11","Gen.16.15","Gen.16.16","Gen.17.18","Gen.17.20","Gen.17.23","Gen.17.25","Gen.17.26","Gen.21.11","Gen.25.9","Gen.25.12","Gen.25.13","Gen.25.16","Gen.25.17","Gen.25.18","Gen.28.9","Gen.36.3","Jer.40.8","Jer.40.14","Jer.40.15","Jer.40.16","Jer.41.1","Jer.41.2","Jer.41.3","Jer.41.6","Jer.41.7","Jer.41.8","Jer.41.9","Jer.41.10","Jer.41.11","Jer.41.12","Jer.41.13","Jer.41.14","Jer.41.15","Jer.41.16","Jer.41.18"],"nameVerses":["Gen.16.11","Gen.16.15","Gen.16.16","Gen.17.18","Gen.17.20","Gen.17.23","Gen.17.25","Gen.17.26","Gen.21.11","Gen.25.9","Gen.25.12","Gen.25.13","Gen.25.16","Gen.25.17","Gen.25.18","Gen.28.9","Gen.36.3","Jer.40.8","Jer.40.14","Jer.40.15","Jer.40.16","Jer.41.1","Jer.41.2","Jer.41.3","Jer.41.6","Jer.41.7","Jer.41.8","Jer.41.9","Jer.41.10","Jer.41.11","Jer.41.12","Jer.41.13","Jer.41.14","Jer.41.15","Jer.41.16","Jer.41.18"]},"issachar":{"id":"issachar","name":"Issachar","title":"Patriarch","names":["Issachar"],"aliases":[],"role":"patriarch","meaning":"Reward; recompense","summary":"Son of Jacob.","testament":"OT","era":"Patriarchs","books":["Gen","Num","Deut","Josh","1Chr"],"family":[],"timeline":[{"ref":"Num.2.5","label":"Those that do pitch next unto him shall be the tribe…"},{"ref":"1Chr.12.40","label":"They that were nigh them…"},{"ref":"Josh.19.17","label":"The fourth lot came out to Issachar…"},{"ref":"Num.26.23","label":"Of the sons of Issachar after their families…"},{"ref":"Num.26.25","label":"These are the families of Issachar according to those that were…"},{"ref":"Deut.27.12","label":"Simeon, and Levi, and Judah…"},{"ref":"Gen.30.18","label":"She called his name Issachar"},{"ref":"Deut.33.19","label":"They shall call the people unto the mountain…"}],"easton":"Issachar","eastonSense":null,"nave":"Issachar","keyRefs":["Gen.30.18","Num.26.23","Num.26.25","Num.2.5","Deut.27.12","Josh.19.17"],"label":"","verses":["Gen.30.18","Gen.35.23","Gen.46.13","Gen.49.14","Num.1.8","Num.1.28","Num.1.29","Num.2.5","Num.7.18","Num.10.15","Num.13.7","Num.26.23","Num.26.25","Num.34.26","Deut.27.12","Deut.33.18","Josh.17.10","Josh.17.11","Josh.19.17","Josh.19.23","Josh.21.6","Josh.21.28","1Chr.2.1","1Chr.6.62","1Chr.6.72","1Chr.7.1","1Chr.7.5","1Chr.12.32","1Chr.12.40","1Chr.26.5","1Chr.27.18"],"nameVerses":["Gen.30.18","Gen.35.23","Gen.46.13","Gen.49.14","Num.1.8","Num.1.28","Num.1.29","Num.2.5","Num.7.18","Num.10.15","Num.13.7","Num.26.23","Num.26.25","Num.34.26","Deut.27.12","Deut.33.18","Josh.17.10","Josh.17.11","Josh.19.17","Josh.19.23","Josh.21.6","Josh.21.28","1Chr.2.1","1Chr.6.62","1Chr.6.72","1Chr.7.1","1Chr.7.5","1Chr.12.32","1Chr.12.40","1Chr.26.5","1Chr.27.18"]},"ish-bosheth":{"id":"ish-bosheth","name":"Ish-bosheth","title":"Son of Saul","names":["Ish-bosheth"],"aliases":[],"role":"Son of Saul","meaning":"A man of shame","summary":"Son of Saul made king over Israel by Abner; he reigned two years before he was murdered (2Sam 2–4).","testament":"OT","era":"Kingdom","books":["2Sam","1Chr"],"family":[{"id":"saul-king","rel":"Father"},{"id":"abner","rel":"Commander"}],"timeline":[{"ref":"2Sam.2.1","label":"It came to pass after this…"},{"ref":"2Sam.2.8","label":"Abner the son of Ner…"},{"ref":"2Sam.2.9","label":"Made him king over Gilead…"},{"ref":"2Sam.3.6","label":"It came to pass, while there was war between the house…"},{"ref":"2Sam.3.14","label":"David sent messengers to Ish–bosheth Saul’s son…"},{"ref":"2Sam.4.5","label":"The sons of Rimmon the Beerothite…"},{"ref":"2Sam.4.9","label":"David answered Rechab and Baanah his brother…"},{"ref":"1Chr.8.33","label":"Ner begat Kish, and Kish begat Saul…"}],"easton":"Ish-bosheth","eastonSense":null,"nave":"Ish-Bosheth","keyRefs":["2Sam.2.1","2Sam.2.9","2Sam.4.5","2Sam.2.8","2Sam.3.6","2Sam.3.14"],"label":"","verses":["2Sam.2.8","2Sam.2.10","2Sam.2.12","2Sam.2.15","2Sam.3.7","2Sam.3.8","2Sam.3.11","2Sam.3.14","2Sam.3.15","2Sam.4.1","2Sam.4.5","2Sam.4.7","2Sam.4.8","2Sam.4.12"],"nameVerses":["2Sam.2.8","2Sam.2.10","2Sam.2.12","2Sam.2.15","2Sam.3.7","2Sam.3.8","2Sam.3.11","2Sam.3.14","2Sam.3.15","2Sam.4.1","2Sam.4.5","2Sam.4.7","2Sam.4.8","2Sam.4.12"]},"ithamar":{"id":"ithamar","name":"Ithamar","title":"Son of Aaron","names":["Ithamar"],"aliases":[],"role":"Son of Aaron","meaning":"Island of the palm-tree","summary":"Youngest son of Aaron, who oversaw the Levites' tabernacle work (Exod 38:21).","testament":"OT","era":"Wilderness","books":["Exod","Lev","Num"],"family":[{"id":"aaron","rel":"Father"}],"timeline":[{"ref":"Exod.6.23","label":"She bare him Nadab, and Abihu…"},{"ref":"Exod.28.1","label":"Take thou unto thee Aaron thy brother…"},{"ref":"Exod.38.21","label":"This is the sum of the tabernacle…"},{"ref":"Lev.10.6","label":"Moses said unto Aaron, and unto Eleazar and unto Ithamar…"},{"ref":"Lev.10.7","label":"Ye shall not go out from the door of the tabernacle…"},{"ref":"Lev.10.12","label":"Moses spake unto Aaron, and unto Eleazar and unto Ithamar…"}],"easton":"Ithamar","eastonSense":null,"nave":"Ithamar","keyRefs":["Exod.38.21","Exod.6.23","Exod.28.1"],"label":"","verses":["Exod.6.23","Exod.28.1","Exod.38.21","Lev.10.6","Lev.10.12","Lev.10.16","Num.3.2","Num.3.4","Num.4.28","Num.4.33","Num.7.8","Num.26.60"],"nameVerses":["Exod.6.23","Exod.28.1","Exod.38.21","Lev.10.6","Lev.10.12","Lev.10.16","Num.3.2","Num.3.4","Num.4.28","Num.4.33","Num.7.8","Num.26.60"]},"ibzan":{"id":"ibzan","name":"Ibzan","title":"Judge of Israel","names":["Ibzan"],"aliases":[],"role":"Judge of Israel","meaning":"Father of a target; father of coldness","summary":"Judge of Bethlehem who judged Israel seven years (Judg 12:8–10).","testament":"OT","era":"Judges","books":["Judg"],"family":[],"timeline":[{"ref":"Judg.12.8","label":"After him Ibzan of Beth–lehem judged Israel"}],"easton":"Ibzan","eastonSense":null,"nave":"Ibzan","keyRefs":["Judg.12.8"],"label":"","verses":["Judg.12.8","Judg.12.9","Judg.12.10","Judg.12.11"],"nameVerses":["Judg.12.8","Judg.12.9","Judg.12.10","Judg.12.11"]},"ittai":{"id":"ittai","name":"Ittai","title":"Gittite loyal to David","names":["Ittai"],"aliases":[],"role":"Gittite loyal to David","meaning":"With me; near","summary":"Gittite who stayed loyal to David during Absalom's revolt (2Sam 15:19–22).","testament":"OT","era":"Kingdom","books":["2Sam","1Sam","1Chr"],"family":[{"id":"david","rel":"Loyal to"}],"timeline":[{"ref":"1Sam.23.13","label":"David and his men, which were about six hundred…"},{"ref":"1Sam.27.2","label":"David arose, and he passed over with the six hundred men…"},{"ref":"1Sam.30.9","label":"David went, he and the six hundred men that were with him…"},{"ref":"1Sam.30.10","label":"David pursued, he and four hundred men…"},{"ref":"2Sam.15.19","label":"Said the king to Ittai the Gittite…"},{"ref":"2Sam.18.2","label":"David sent forth a third part of the people under the…"},{"ref":"2Sam.18.5","label":"The king commanded Joab and Abishai and Ittai…"},{"ref":"2Sam.18.12","label":"In our hearing the king charged thee and Abishai and Ittai…"}],"easton":"Ittai","eastonSense":null,"nave":"Ittai","keyRefs":["2Sam.15.19","2Sam.23.29","2Sam.18.2","2Sam.18.5","2Sam.18.12"],"label":"","verses":["2Sam.15.19","2Sam.15.21","2Sam.15.22","2Sam.18.2","2Sam.18.5","2Sam.18.12","2Sam.23.29"],"nameVerses":["2Sam.15.19","2Sam.15.21","2Sam.15.22","2Sam.18.2","2Sam.18.5","2Sam.18.12","2Sam.23.29"]},"ichabod":{"id":"ichabod","name":"Ichabod","title":"Son of Phinehas","names":["Ichabod"],"aliases":[],"role":"Son of Phinehas","meaning":"Where is the glory? or, no glory","summary":"Son of Phinehas, named at his birth when the ark was taken: \"the glory is departed\" (1Sam 4:21).","testament":"OT","era":"Kingdom","books":["1Sam"],"family":[{"id":"phinehas-eli","rel":"Father"}],"timeline":[{"ref":"1Sam.4.19","label":"His daughter in law, Phinehas’ wife…"},{"ref":"1Sam.4.21","label":"She named the child I–chabod…"}],"easton":"Ichabod","eastonSense":null,"nave":null,"keyRefs":["1Sam.4.21","1Sam.4.19"],"label":"","verses":["1Sam.4.21","1Sam.14.3"],"nameVerses":["1Sam.4.21","1Sam.14.3"]}}
+{
+ "ishmael": {
+  "id": "ishmael",
+  "name": "Ishmael",
+  "title": "Son of Abraham",
+  "names": [
+   "Ishmael"
+  ],
+  "aliases": [],
+  "role": "son of Abraham",
+  "meaning": "God that hears",
+  "summary": "Son of Abraham and Hagar.",
+  "testament": "OT",
+  "era": "Patriarchs",
+  "books": [
+   "Gen",
+   "Jer"
+  ],
+  "family": [
+   {
+    "rel": "Parent",
+    "id": "abraham"
+   },
+   {
+    "rel": "Parent",
+    "id": "hagar"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Gen.16.15",
+    "label": "Abram called his son’s name…"
+   },
+   {
+    "ref": "Gen.17.23",
+    "label": "Abraham took Ishmael his son…"
+   },
+   {
+    "ref": "Gen.21.9",
+    "label": "Sarah saw the son of Hagar the Egyptian…"
+   },
+   {
+    "ref": "Gen.21.14",
+    "label": "Abraham rose up early in the morning…"
+   },
+   {
+    "ref": "Gen.25.9",
+    "label": "His sons Isaac and Ishmael buried him in the cave of Machpelah…"
+   },
+   {
+    "ref": "Gen.37.25",
+    "label": "They sat down to eat bread…"
+   },
+   {
+    "ref": "Gen.37.28",
+    "label": "There passed by Midianites merchantmen…"
+   },
+   {
+    "ref": "Jer.40.15",
+    "label": "Johanan the son of Kareah spake to Gedaliah in Mizpah secretly…"
+   }
+  ],
+  "easton": "Ishmael",
+  "eastonSense": null,
+  "nave": "Ishmael",
+  "keyRefs": [
+   "Gen.16.15",
+   "Gen.17.23",
+   "Gen.21.14",
+   "Gen.21.9",
+   "Gen.25.9",
+   "Gen.37.25"
+  ],
+  "label": "",
+  "verses": [
+   "Gen.16.11",
+   "Gen.16.15",
+   "Gen.16.16",
+   "Gen.17.18",
+   "Gen.17.20",
+   "Gen.17.23",
+   "Gen.17.25",
+   "Gen.17.26",
+   "Gen.21.11",
+   "Gen.25.9",
+   "Gen.25.12",
+   "Gen.25.13",
+   "Gen.25.16",
+   "Gen.25.17",
+   "Gen.25.18",
+   "Gen.28.9",
+   "Gen.36.3",
+   "Jer.40.8",
+   "Jer.40.14",
+   "Jer.40.15",
+   "Jer.40.16",
+   "Jer.41.1",
+   "Jer.41.2",
+   "Jer.41.3",
+   "Jer.41.6",
+   "Jer.41.7",
+   "Jer.41.8",
+   "Jer.41.9",
+   "Jer.41.10",
+   "Jer.41.11",
+   "Jer.41.12",
+   "Jer.41.13",
+   "Jer.41.14",
+   "Jer.41.15",
+   "Jer.41.16",
+   "Jer.41.18"
+  ],
+  "nameVerses": [
+   "Gen.16.11",
+   "Gen.16.15",
+   "Gen.16.16",
+   "Gen.17.18",
+   "Gen.17.20",
+   "Gen.17.23",
+   "Gen.17.25",
+   "Gen.17.26",
+   "Gen.21.11",
+   "Gen.25.9",
+   "Gen.25.12",
+   "Gen.25.13",
+   "Gen.25.16",
+   "Gen.25.17",
+   "Gen.25.18",
+   "Gen.28.9",
+   "Gen.36.3",
+   "Jer.40.8",
+   "Jer.40.14",
+   "Jer.40.15",
+   "Jer.40.16",
+   "Jer.41.1",
+   "Jer.41.2",
+   "Jer.41.3",
+   "Jer.41.6",
+   "Jer.41.7",
+   "Jer.41.8",
+   "Jer.41.9",
+   "Jer.41.10",
+   "Jer.41.11",
+   "Jer.41.12",
+   "Jer.41.13",
+   "Jer.41.14",
+   "Jer.41.15",
+   "Jer.41.16",
+   "Jer.41.18"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And Hagar bare Abram a son: and Abram called his son’s name, which Hagar bare, Ishmael.” (Gen 16:15); “And Abraham took Ishmael his son, and all that were born in his house, and all that were bought with his money, every male among the men of Abraham’s…” (Gen 17:23)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "issachar": {
+  "id": "issachar",
+  "name": "Issachar",
+  "title": "Patriarch",
+  "names": [
+   "Issachar"
+  ],
+  "aliases": [],
+  "role": "patriarch",
+  "meaning": "Reward; recompense",
+  "summary": "Son of Jacob.",
+  "testament": "OT",
+  "era": "Patriarchs",
+  "books": [
+   "Gen",
+   "Num",
+   "Deut",
+   "Josh",
+   "1Chr"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "Num.2.5",
+    "label": "Those that do pitch next unto him shall be the tribe…"
+   },
+   {
+    "ref": "1Chr.12.40",
+    "label": "They that were nigh them…"
+   },
+   {
+    "ref": "Josh.19.17",
+    "label": "The fourth lot came out to Issachar…"
+   },
+   {
+    "ref": "Num.26.23",
+    "label": "Of the sons of Issachar after their families…"
+   },
+   {
+    "ref": "Num.26.25",
+    "label": "These are the families of Issachar according to those that were…"
+   },
+   {
+    "ref": "Deut.27.12",
+    "label": "Simeon, and Levi, and Judah…"
+   },
+   {
+    "ref": "Gen.30.18",
+    "label": "She called his name Issachar"
+   },
+   {
+    "ref": "Deut.33.19",
+    "label": "They shall call the people unto the mountain…"
+   }
+  ],
+  "easton": "Issachar",
+  "eastonSense": null,
+  "nave": "Issachar",
+  "keyRefs": [
+   "Gen.30.18",
+   "Num.26.23",
+   "Num.26.25",
+   "Num.2.5",
+   "Deut.27.12",
+   "Josh.19.17"
+  ],
+  "label": "",
+  "verses": [
+   "Gen.30.18",
+   "Gen.35.23",
+   "Gen.46.13",
+   "Gen.49.14",
+   "Num.1.8",
+   "Num.1.28",
+   "Num.1.29",
+   "Num.2.5",
+   "Num.7.18",
+   "Num.10.15",
+   "Num.13.7",
+   "Num.26.23",
+   "Num.26.25",
+   "Num.34.26",
+   "Deut.27.12",
+   "Deut.33.18",
+   "Josh.17.10",
+   "Josh.17.11",
+   "Josh.19.17",
+   "Josh.19.23",
+   "Josh.21.6",
+   "Josh.21.28",
+   "1Chr.2.1",
+   "1Chr.6.62",
+   "1Chr.6.72",
+   "1Chr.7.1",
+   "1Chr.7.5",
+   "1Chr.12.32",
+   "1Chr.12.40",
+   "1Chr.26.5",
+   "1Chr.27.18"
+  ],
+  "nameVerses": [
+   "Gen.30.18",
+   "Gen.35.23",
+   "Gen.46.13",
+   "Gen.49.14",
+   "Num.1.8",
+   "Num.1.28",
+   "Num.1.29",
+   "Num.2.5",
+   "Num.7.18",
+   "Num.10.15",
+   "Num.13.7",
+   "Num.26.23",
+   "Num.26.25",
+   "Num.34.26",
+   "Deut.27.12",
+   "Deut.33.18",
+   "Josh.17.10",
+   "Josh.17.11",
+   "Josh.19.17",
+   "Josh.19.23",
+   "Josh.21.6",
+   "Josh.21.28",
+   "1Chr.2.1",
+   "1Chr.6.62",
+   "1Chr.6.72",
+   "1Chr.7.1",
+   "1Chr.7.5",
+   "1Chr.12.32",
+   "1Chr.12.40",
+   "1Chr.26.5",
+   "1Chr.27.18"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And those that do pitch next unto him shall be the tribe of Issachar: and Nethaneel the son of Zuar shall be captain of the children of Issachar.” (Num 2:5); “Moreover they that were nigh them, even unto Issachar and Zebulun and Naphtali, brought bread on asses, and on camels, and on mules, and on oxen, and…” (1 Chr 12:40)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "ish-bosheth": {
+  "id": "ish-bosheth",
+  "name": "Ish-bosheth",
+  "title": "Son of Saul",
+  "names": [
+   "Ish-bosheth"
+  ],
+  "aliases": [],
+  "role": "Son of Saul",
+  "meaning": "A man of shame",
+  "summary": "Son of Saul made king over Israel by Abner; he reigned two years before he was murdered (2Sam 2–4).",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "2Sam",
+   "1Chr"
+  ],
+  "family": [
+   {
+    "id": "saul-king",
+    "rel": "Father"
+   },
+   {
+    "id": "abner",
+    "rel": "Commander"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "2Sam.2.1",
+    "label": "It came to pass after this…"
+   },
+   {
+    "ref": "2Sam.2.8",
+    "label": "Abner the son of Ner…"
+   },
+   {
+    "ref": "2Sam.2.9",
+    "label": "Made him king over Gilead…"
+   },
+   {
+    "ref": "2Sam.3.6",
+    "label": "It came to pass, while there was war between the house…"
+   },
+   {
+    "ref": "2Sam.3.14",
+    "label": "David sent messengers to Ish–bosheth Saul’s son…"
+   },
+   {
+    "ref": "2Sam.4.5",
+    "label": "The sons of Rimmon the Beerothite…"
+   },
+   {
+    "ref": "2Sam.4.9",
+    "label": "David answered Rechab and Baanah his brother…"
+   },
+   {
+    "ref": "1Chr.8.33",
+    "label": "Ner begat Kish, and Kish begat Saul…"
+   }
+  ],
+  "easton": "Ish-bosheth",
+  "eastonSense": null,
+  "nave": "Ish-Bosheth",
+  "keyRefs": [
+   "2Sam.2.1",
+   "2Sam.2.9",
+   "2Sam.4.5",
+   "2Sam.2.8",
+   "2Sam.3.6",
+   "2Sam.3.14"
+  ],
+  "label": "",
+  "verses": [
+   "2Sam.2.8",
+   "2Sam.2.10",
+   "2Sam.2.12",
+   "2Sam.2.15",
+   "2Sam.3.7",
+   "2Sam.3.8",
+   "2Sam.3.11",
+   "2Sam.3.14",
+   "2Sam.3.15",
+   "2Sam.4.1",
+   "2Sam.4.5",
+   "2Sam.4.7",
+   "2Sam.4.8",
+   "2Sam.4.12"
+  ],
+  "nameVerses": [
+   "2Sam.2.8",
+   "2Sam.2.10",
+   "2Sam.2.12",
+   "2Sam.2.15",
+   "2Sam.3.7",
+   "2Sam.3.8",
+   "2Sam.3.11",
+   "2Sam.3.14",
+   "2Sam.3.15",
+   "2Sam.4.1",
+   "2Sam.4.5",
+   "2Sam.4.7",
+   "2Sam.4.8",
+   "2Sam.4.12"
+  ],
+  "quoteRef": "2Sam.2.8",
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And it came to pass after this, that David enquired of the Lord, saying, Shall I go up into any of the cities of Judah? And the Lord said unto him…” (2 Sam 2:1); “But Abner the son of Ner, captain of Saul’s host, took Ish–bosheth the son of Saul, and brought him over to Mahanaim;” (2 Sam 2:8)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "ithamar": {
+  "id": "ithamar",
+  "name": "Ithamar",
+  "title": "Son of Aaron",
+  "names": [
+   "Ithamar"
+  ],
+  "aliases": [],
+  "role": "Son of Aaron",
+  "meaning": "Island of the palm-tree",
+  "summary": "Youngest son of Aaron, who oversaw the Levites' tabernacle work (Exod 38:21).",
+  "testament": "OT",
+  "era": "Wilderness",
+  "books": [
+   "Exod",
+   "Lev",
+   "Num"
+  ],
+  "family": [
+   {
+    "id": "aaron",
+    "rel": "Father"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Exod.6.23",
+    "label": "She bare him Nadab, and Abihu…"
+   },
+   {
+    "ref": "Exod.28.1",
+    "label": "Take thou unto thee Aaron thy brother…"
+   },
+   {
+    "ref": "Exod.38.21",
+    "label": "This is the sum of the tabernacle…"
+   },
+   {
+    "ref": "Lev.10.6",
+    "label": "Moses said unto Aaron, and unto Eleazar and unto Ithamar…"
+   },
+   {
+    "ref": "Lev.10.7",
+    "label": "Ye shall not go out from the door of the tabernacle…"
+   },
+   {
+    "ref": "Lev.10.12",
+    "label": "Moses spake unto Aaron, and unto Eleazar and unto Ithamar…"
+   }
+  ],
+  "easton": "Ithamar",
+  "eastonSense": null,
+  "nave": "Ithamar",
+  "keyRefs": [
+   "Exod.38.21",
+   "Exod.6.23",
+   "Exod.28.1"
+  ],
+  "label": "",
+  "verses": [
+   "Exod.6.23",
+   "Exod.28.1",
+   "Exod.38.21",
+   "Lev.10.6",
+   "Lev.10.12",
+   "Lev.10.16",
+   "Num.3.2",
+   "Num.3.4",
+   "Num.4.28",
+   "Num.4.33",
+   "Num.7.8",
+   "Num.26.60"
+  ],
+  "nameVerses": [
+   "Exod.6.23",
+   "Exod.28.1",
+   "Exod.38.21",
+   "Lev.10.6",
+   "Lev.10.12",
+   "Lev.10.16",
+   "Num.3.2",
+   "Num.3.4",
+   "Num.4.28",
+   "Num.4.33",
+   "Num.7.8",
+   "Num.26.60"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And Aaron took him Elisheba, daughter of Amminadab, sister of Naashon, to wife; and she bare him Nadab, and Abihu, Eleazar, and Ithamar.” (Exod 6:23); “And take thou unto thee Aaron thy brother, and his sons with him, from among the children of Israel, that he may minister unto me in the priest’s…” (Exod 28:1)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "ibzan": {
+  "id": "ibzan",
+  "name": "Ibzan",
+  "title": "Judge of Israel",
+  "names": [
+   "Ibzan"
+  ],
+  "aliases": [],
+  "role": "Judge of Israel",
+  "meaning": "Father of a target; father of coldness",
+  "summary": "Judge of Bethlehem who judged Israel seven years (Judg 12:8–10).",
+  "testament": "OT",
+  "era": "Judges",
+  "books": [
+   "Judg"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "Judg.12.8",
+    "label": "After him Ibzan of Beth–lehem judged Israel"
+   }
+  ],
+  "easton": "Ibzan",
+  "eastonSense": null,
+  "nave": "Ibzan",
+  "keyRefs": [
+   "Judg.12.8"
+  ],
+  "label": "",
+  "verses": [
+   "Judg.12.8",
+   "Judg.12.9",
+   "Judg.12.10",
+   "Judg.12.11"
+  ],
+  "nameVerses": [
+   "Judg.12.8",
+   "Judg.12.9",
+   "Judg.12.10",
+   "Judg.12.11"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And after him Ibzan of Beth–lehem judged Israel.” (Judg 12:8); “Then died Ibzan, and was buried at Beth–lehem.” (Judg 12:10)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "ittai": {
+  "id": "ittai",
+  "name": "Ittai",
+  "title": "Gittite loyal to David",
+  "names": [
+   "Ittai"
+  ],
+  "aliases": [],
+  "role": "Gittite loyal to David",
+  "meaning": "With me; near",
+  "summary": "Gittite who stayed loyal to David during Absalom's revolt (2Sam 15:19–22).",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "2Sam",
+   "1Sam",
+   "1Chr"
+  ],
+  "family": [
+   {
+    "id": "david",
+    "rel": "Loyal to"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "1Sam.23.13",
+    "label": "David and his men, which were about six hundred…"
+   },
+   {
+    "ref": "1Sam.27.2",
+    "label": "David arose, and he passed over with the six hundred men…"
+   },
+   {
+    "ref": "1Sam.30.9",
+    "label": "David went, he and the six hundred men that were with him…"
+   },
+   {
+    "ref": "1Sam.30.10",
+    "label": "David pursued, he and four hundred men…"
+   },
+   {
+    "ref": "2Sam.15.19",
+    "label": "Said the king to Ittai the Gittite…"
+   },
+   {
+    "ref": "2Sam.18.2",
+    "label": "David sent forth a third part of the people under the…"
+   },
+   {
+    "ref": "2Sam.18.5",
+    "label": "The king commanded Joab and Abishai and Ittai…"
+   },
+   {
+    "ref": "2Sam.18.12",
+    "label": "In our hearing the king charged thee and Abishai and Ittai…"
+   }
+  ],
+  "easton": "Ittai",
+  "eastonSense": null,
+  "nave": "Ittai",
+  "keyRefs": [
+   "2Sam.15.19",
+   "2Sam.23.29",
+   "2Sam.18.2",
+   "2Sam.18.5",
+   "2Sam.18.12"
+  ],
+  "label": "",
+  "verses": [
+   "2Sam.15.19",
+   "2Sam.15.21",
+   "2Sam.15.22",
+   "2Sam.18.2",
+   "2Sam.18.5",
+   "2Sam.18.12",
+   "2Sam.23.29"
+  ],
+  "nameVerses": [
+   "2Sam.15.19",
+   "2Sam.15.21",
+   "2Sam.15.22",
+   "2Sam.18.2",
+   "2Sam.18.5",
+   "2Sam.18.12",
+   "2Sam.23.29"
+  ],
+  "quoteRef": "2Sam.15.19",
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“Then said the king to Ittai the Gittite, Wherefore goest thou also with us? return to thy place, and abide with the king: for thou art a stranger…” (2 Sam 15:19); “And David sent forth a third part of the people under the hand of Joab, and a third part under the hand of Abishai the son of Zeruiah, Joab’s…” (2 Sam 18:2)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "ichabod": {
+  "id": "ichabod",
+  "name": "Ichabod",
+  "title": "Son of Phinehas",
+  "names": [
+   "Ichabod"
+  ],
+  "aliases": [],
+  "role": "Son of Phinehas",
+  "meaning": "Where is the glory? or, no glory",
+  "summary": "Son of Phinehas, named at his birth when the ark was taken: \"the glory is departed\" (1Sam 4:21).",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "1Sam"
+  ],
+  "family": [
+   {
+    "id": "phinehas-eli",
+    "rel": "Father"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "1Sam.4.19",
+    "label": "His daughter in law, Phinehas’ wife…"
+   },
+   {
+    "ref": "1Sam.4.21",
+    "label": "She named the child I–chabod…"
+   }
+  ],
+  "easton": "Ichabod",
+  "eastonSense": null,
+  "nave": null,
+  "keyRefs": [
+   "1Sam.4.21",
+   "1Sam.4.19"
+  ],
+  "label": "",
+  "verses": [
+   "1Sam.4.21",
+   "1Sam.14.3"
+  ],
+  "nameVerses": [
+   "1Sam.4.21",
+   "1Sam.14.3"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And his daughter in law, Phinehas’ wife, was with child, near to be delivered: and when she heard the tidings that the ark of God was taken, and that…” (1 Sam 4:19); “And she named the child I–chabod, saying, The glory is departed from Israel: because the ark of God was taken, and because of her father in law and…” (1 Sam 4:21)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ }
+}

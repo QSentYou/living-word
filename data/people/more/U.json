@@ -1,1 +1,230 @@
-{"uriah":{"id":"uriah","name":"Uriah","title":"Soldier","names":["Uriah"],"aliases":[],"role":"soldier","meaning":"Or Urijah, the Lord is my light or fire","summary":"Hittite husband of Bathsheba.","testament":"OT","era":"Kingdom","books":["2Sam","Isa","Ezra"],"family":[{"rel":"Spouse","id":"bathsheba"}],"timeline":[{"ref":"Isa.8.2","label":"I took unto me faithful witnesses to record…"},{"ref":"Ezra.8.33","label":"On the fourth day was the silver and the gold and…"},{"ref":"2Sam.11.2","label":"It came to pass in an eveningtide…"}],"easton":"Uriah","eastonSense":null,"nave":"Uriah","keyRefs":["2Sam.11.2","Isa.8.2","Ezra.8.33"],"label":"","verses":["2Sam.11.3","2Sam.11.6","2Sam.11.7","2Sam.11.8","2Sam.11.9","2Sam.11.10","2Sam.11.11","2Sam.11.12","2Sam.11.13","2Sam.11.14","2Sam.11.15","2Sam.11.16","2Sam.11.17","2Sam.11.21","2Sam.11.24","2Sam.11.26","2Sam.12.9","2Sam.12.10","2Sam.12.15","2Sam.23.39","Ezra.8.33","Isa.8.2"],"nameVerses":["2Sam.11.3","2Sam.11.6","2Sam.11.7","2Sam.11.8","2Sam.11.9","2Sam.11.10","2Sam.11.11","2Sam.11.12","2Sam.11.13","2Sam.11.14","2Sam.11.15","2Sam.11.16","2Sam.11.17","2Sam.11.21","2Sam.11.24","2Sam.11.26","2Sam.12.9","2Sam.12.10","2Sam.12.15","2Sam.23.39","Ezra.8.33","Isa.8.2"]},"uzziah":{"id":"uzziah","name":"Uzziah","title":"King of Judah","names":["Uzziah"],"aliases":[],"role":"King of Judah","meaning":"Uzziel, the strength, or kid, of the Lord","summary":"King of Judah who prospered while he sought the LORD, then entered the temple to burn incense and was struck with leprosy (2Chr 26).","testament":"OT","era":"Kingdom","books":["2Chr","2Kgs","1Chr"],"family":[],"timeline":[{"ref":"2Kgs.14.21","label":"All the people of Judah took Azariah…"},{"ref":"2Kgs.15.2","label":"Sixteen years old was he when he began to reign…"},{"ref":"2Kgs.15.7","label":"Azariah slept with his fathers…"},{"ref":"2Chr.26.1","label":"All the people of Judah took Uzziah…"},{"ref":"2Chr.26.2","label":"He built Eloth, and restored it to Judah…"},{"ref":"2Chr.26.5","label":"He sought God in the days of Zechariah…"},{"ref":"2Chr.26.8","label":"The Ammonites gave gifts to Uzziah…"},{"ref":"2Chr.26.11","label":"Uzziah had an host of fighting men…"},{"ref":"2Chr.26.17","label":"Azariah the priest went in after him…"}],"easton":"Uzziah","eastonSense":null,"nave":"Uzziah","keyRefs":["2Chr.26.1","2Chr.26.8","2Chr.26.14","2Chr.26.4","2Chr.26.5","2Chr.26.16"],"label":"","verses":["2Kgs.15.13","2Kgs.15.30","2Kgs.15.32","2Kgs.15.34","1Chr.6.24","1Chr.27.25","2Chr.26.1","2Chr.26.2","2Chr.26.3","2Chr.26.6","2Chr.26.8","2Chr.26.9","2Chr.26.11","2Chr.26.14","2Chr.26.16","2Chr.26.18","2Chr.26.19","2Chr.26.21","2Chr.26.22","2Chr.26.23","2Chr.27.2"],"nameVerses":["2Kgs.15.13","2Kgs.15.30","2Kgs.15.32","2Kgs.15.34","1Chr.6.24","1Chr.27.25","2Chr.26.1","2Chr.26.2","2Chr.26.3","2Chr.26.6","2Chr.26.8","2Chr.26.9","2Chr.26.11","2Chr.26.14","2Chr.26.16","2Chr.26.18","2Chr.26.19","2Chr.26.21","2Chr.26.22","2Chr.26.23","2Chr.27.2"]}}
+{
+ "uriah": {
+  "id": "uriah",
+  "name": "Uriah",
+  "title": "Soldier",
+  "names": [
+   "Uriah"
+  ],
+  "aliases": [],
+  "role": "soldier",
+  "meaning": "Or Urijah, the Lord is my light or fire",
+  "summary": "Hittite husband of Bathsheba.",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "2Sam",
+   "Isa",
+   "Ezra"
+  ],
+  "family": [
+   {
+    "rel": "Spouse",
+    "id": "bathsheba"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Isa.8.2",
+    "label": "I took unto me faithful witnesses to record…"
+   },
+   {
+    "ref": "Ezra.8.33",
+    "label": "On the fourth day was the silver and the gold and…"
+   },
+   {
+    "ref": "2Sam.11.2",
+    "label": "It came to pass in an eveningtide…"
+   }
+  ],
+  "easton": "Uriah",
+  "eastonSense": null,
+  "nave": "Uriah",
+  "keyRefs": [
+   "2Sam.11.2",
+   "Isa.8.2",
+   "Ezra.8.33"
+  ],
+  "label": "",
+  "verses": [
+   "2Sam.11.3",
+   "2Sam.11.6",
+   "2Sam.11.7",
+   "2Sam.11.8",
+   "2Sam.11.9",
+   "2Sam.11.10",
+   "2Sam.11.11",
+   "2Sam.11.12",
+   "2Sam.11.13",
+   "2Sam.11.14",
+   "2Sam.11.15",
+   "2Sam.11.16",
+   "2Sam.11.17",
+   "2Sam.11.21",
+   "2Sam.11.24",
+   "2Sam.11.26",
+   "2Sam.12.9",
+   "2Sam.12.10",
+   "2Sam.12.15",
+   "2Sam.23.39",
+   "Ezra.8.33",
+   "Isa.8.2"
+  ],
+  "nameVerses": [
+   "2Sam.11.3",
+   "2Sam.11.6",
+   "2Sam.11.7",
+   "2Sam.11.8",
+   "2Sam.11.9",
+   "2Sam.11.10",
+   "2Sam.11.11",
+   "2Sam.11.12",
+   "2Sam.11.13",
+   "2Sam.11.14",
+   "2Sam.11.15",
+   "2Sam.11.16",
+   "2Sam.11.17",
+   "2Sam.11.21",
+   "2Sam.11.24",
+   "2Sam.11.26",
+   "2Sam.12.9",
+   "2Sam.12.10",
+   "2Sam.12.15",
+   "2Sam.23.39",
+   "Ezra.8.33",
+   "Isa.8.2"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And I took unto me faithful witnesses to record, Uriah the priest, and Zechariah the son of Jeberechiah.” (Isa 8:2); “Now on the fourth day was the silver and the gold and the vessels weighed in the house of our God by the hand of Meremoth the son of Uriah the…” (Ezra 8:33)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "uzziah": {
+  "id": "uzziah",
+  "name": "Uzziah",
+  "title": "King of Judah",
+  "names": [
+   "Uzziah"
+  ],
+  "aliases": [],
+  "role": "King of Judah",
+  "meaning": "Uzziel, the strength, or kid, of the Lord",
+  "summary": "King of Judah who prospered while he sought the LORD, then entered the temple to burn incense and was struck with leprosy (2Chr 26).",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "2Chr",
+   "2Kgs",
+   "1Chr"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "2Kgs.14.21",
+    "label": "All the people of Judah took Azariah…"
+   },
+   {
+    "ref": "2Kgs.15.2",
+    "label": "Sixteen years old was he when he began to reign…"
+   },
+   {
+    "ref": "2Kgs.15.7",
+    "label": "Azariah slept with his fathers…"
+   },
+   {
+    "ref": "2Chr.26.1",
+    "label": "All the people of Judah took Uzziah…"
+   },
+   {
+    "ref": "2Chr.26.2",
+    "label": "He built Eloth, and restored it to Judah…"
+   },
+   {
+    "ref": "2Chr.26.5",
+    "label": "He sought God in the days of Zechariah…"
+   },
+   {
+    "ref": "2Chr.26.8",
+    "label": "The Ammonites gave gifts to Uzziah…"
+   },
+   {
+    "ref": "2Chr.26.11",
+    "label": "Uzziah had an host of fighting men…"
+   },
+   {
+    "ref": "2Chr.26.17",
+    "label": "Azariah the priest went in after him…"
+   }
+  ],
+  "easton": "Uzziah",
+  "eastonSense": null,
+  "nave": "Uzziah",
+  "keyRefs": [
+   "2Chr.26.1",
+   "2Chr.26.8",
+   "2Chr.26.14",
+   "2Chr.26.4",
+   "2Chr.26.5",
+   "2Chr.26.16"
+  ],
+  "label": "",
+  "verses": [
+   "2Kgs.15.13",
+   "2Kgs.15.30",
+   "2Kgs.15.32",
+   "2Kgs.15.34",
+   "1Chr.6.24",
+   "1Chr.27.25",
+   "2Chr.26.1",
+   "2Chr.26.2",
+   "2Chr.26.3",
+   "2Chr.26.6",
+   "2Chr.26.8",
+   "2Chr.26.9",
+   "2Chr.26.11",
+   "2Chr.26.14",
+   "2Chr.26.16",
+   "2Chr.26.18",
+   "2Chr.26.19",
+   "2Chr.26.21",
+   "2Chr.26.22",
+   "2Chr.26.23",
+   "2Chr.27.2"
+  ],
+  "nameVerses": [
+   "2Kgs.15.13",
+   "2Kgs.15.30",
+   "2Kgs.15.32",
+   "2Kgs.15.34",
+   "1Chr.6.24",
+   "1Chr.27.25",
+   "2Chr.26.1",
+   "2Chr.26.2",
+   "2Chr.26.3",
+   "2Chr.26.6",
+   "2Chr.26.8",
+   "2Chr.26.9",
+   "2Chr.26.11",
+   "2Chr.26.14",
+   "2Chr.26.16",
+   "2Chr.26.18",
+   "2Chr.26.19",
+   "2Chr.26.21",
+   "2Chr.26.22",
+   "2Chr.26.23",
+   "2Chr.27.2"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“Then all the people of Judah took Uzziah, who was sixteen years old, and made him king in the room of his father Amaziah.” (2 Chr 26:1); “And the Ammonites gave gifts to Uzziah: and his name spread abroad even to the entering in of Egypt; for he strengthened himself exceedingly.” (2 Chr 26:8)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ }
+}

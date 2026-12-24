@@ -263,7 +263,7 @@
   {
     "id": "dan-6-daniel",
     "title": "Daniel in the Lions’ Den",
-    "status": "coming",
+    "status": "ready",
     "ranges": [
       [
         "Dan",
@@ -273,21 +273,23 @@
         999
       ]
     ],
+    "file": "data/scenes/dan-6-daniel.json",
     "deepLink": "#/scene/dan-6-daniel"
   },
   {
     "id": "jonah-1-jonah",
     "title": "Jonah",
-    "status": "coming",
+    "status": "ready",
     "ranges": [
       [
         "Jonah",
         1,
         1,
-        1,
-        999
+        4,
+        11
       ]
     ],
+    "file": "data/scenes/jonah-1-jonah.json",
     "deepLink": "#/scene/jonah-1-jonah"
   },
   {

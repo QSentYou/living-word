@@ -1,0 +1,147 @@
+{
+ "scenes": [
+  "matt-26-27-crucifixion"
+ ],
+ "id": "pilate",
+ "name": "Pontius Pilate",
+ "names": [
+  "Pontius Pilate",
+  "Pilate"
+ ],
+ "title": "Governor",
+ "meaning": "Latin Pilatus: armed with a javelin",
+ "summary": "Roman governor who sentenced Jesus.",
+ "label": "",
+ "notes": "Scripture gives no complete physical description. Where the text is silent, this look is a reverent reconstruction from the approved scene art and identity sheet; it is the one canonical look scenes use.",
+ "keyVerses": [
+  "Luke.23.2",
+  "John.18.33",
+  "Luke.23.4",
+  "Matt.27.19",
+  "Matt.27.28",
+  "John.19.2"
+ ],
+ "lifeStages": [
+  {
+   "id": "governor",
+   "label": "Before the judgment seat",
+   "age": "A man in his 50s (artist estimate; not stated)",
+   "build": "Solid, upright",
+   "heightCm": 176,
+   "hair": "Cropped grey hair",
+   "beard": "Clean-shaven",
+   "skin": "Olive, Roman",
+   "clothing": "White toga with a narrow purple stripe (reverent reconstruction)",
+   "props": [
+    "Basin of water (Matt 27:24)"
+   ],
+   "palette": "White, grey, purple",
+   "marks": "Governor of Judaea (Matt 27:2); washed his hands before the multitude (Matt 27:24)",
+   "face": "Long stern face, lined brow, thin lips",
+   "portrait": "art/stages/pilate.webp",
+   "promptTag": "Pontius Pilate, Before the judgment seat, A man in his 50s, Solid, upright, Cropped grey hair, Clean-shaven, Long stern face, lined brow, thin lips, White toga with a narrow purple stripe"
+  }
+ ],
+ "timeline": [
+  {
+   "ref": "John.18.33",
+   "label": "Pilate entered into the judgment hall again…",
+   "stage": "governor"
+  },
+  {
+   "ref": "John.19.2",
+   "label": "The soldiers platted a crown of thorns…",
+   "stage": "governor"
+  },
+  {
+   "ref": "Luke.23.2",
+   "label": "They began to accuse him…",
+   "stage": "governor"
+  },
+  {
+   "ref": "Luke.23.4",
+   "label": "Said Pilate to the chief priests and to the people…",
+   "stage": "governor"
+  },
+  {
+   "ref": "Matt.27.19",
+   "label": "When he was set down on the judgment seat…",
+   "stage": "governor"
+  },
+  {
+   "ref": "Matt.27.27",
+   "label": "The soldiers of the governor took Jesus into the common hall…",
+   "stage": "governor"
+  },
+  {
+   "ref": "Matt.27.28",
+   "label": "They stripped him, and put on him a scarlet robe",
+   "stage": "governor"
+  }
+ ],
+ "related": [],
+ "verses": [
+  "Matt.27.2",
+  "Luke.3.1",
+  "1Tim.6.13"
+ ],
+ "nameVerses": [
+  "Matt.27.2",
+  "Luke.3.1",
+  "1Tim.6.13",
+  "Matt.27.13",
+  "Matt.27.17",
+  "Matt.27.22",
+  "Matt.27.24",
+  "Matt.27.58",
+  "Matt.27.62",
+  "Matt.27.65",
+  "Mark.15.1",
+  "Mark.15.2",
+  "Mark.15.4",
+  "Mark.15.5",
+  "Mark.15.9",
+  "Mark.15.12",
+  "Mark.15.14",
+  "Mark.15.15",
+  "Mark.15.43",
+  "Mark.15.44",
+  "Luke.23.1",
+  "Luke.23.3",
+  "Luke.23.4",
+  "Luke.23.6",
+  "Luke.23.11",
+  "Luke.23.12",
+  "Luke.23.13",
+  "Luke.23.20",
+  "Luke.23.24",
+  "Luke.23.52",
+  "John.18.29",
+  "John.18.31",
+  "John.18.33",
+  "John.18.35",
+  "John.18.37",
+  "John.18.38",
+  "John.19.1",
+  "John.19.4",
+  "John.19.5",
+  "John.19.6",
+  "John.19.8",
+  "John.19.10",
+  "John.19.12",
+  "John.19.13",
+  "John.19.15",
+  "John.19.19",
+  "John.19.21",
+  "John.19.22",
+  "John.19.31",
+  "John.19.38"
+ ],
+ "portrait": "art/stages/pilate.webp",
+ "stub": false,
+ "family": [],
+ "easton": "Pilate, Pontius",
+ "eastonSense": null,
+ "nave": "Pilate, Pontius",
+ "quoteRef": "Matt.27.2"
+}

@@ -1,12 +1,12 @@
 {
- "stub": true,
+ "stub": false,
  "scenes": [
   "exod-14-red-sea",
   "exod-3-burning-bush",
   "exod-7-12-plagues-passover",
   "exod-19-32-sinai-golden-calf"
  ],
- "notes": "Stub record. Appearance details will be expanded with each new scene. Grounded in Late Bronze Age Egyptian and Semitic dress.",
+ "notes": "Scripture gives no complete physical description beyond what is cited. Where the text is silent, this look is a reverent reconstruction, grounded in Late Bronze Age Egyptian and Semitic dress. It is the one canonical look scenes use.",
  "id": "moses",
  "name": "Moses",
  "names": [
@@ -26,7 +26,7 @@
    "build": "Infant",
    "heightCm": 60,
    "hair": "Dark",
-   "beard": "",
+   "beard": "None",
    "skin": "Medium brown",
    "clothing": "Linen swaddling",
    "props": [
@@ -43,7 +43,11 @@
     "hairColor": "#1d140e",
     "garmentColor": "#d9cdb4"
    },
-   "portrait": "art/stages/moses-infant.webp"
+   "portrait": "art/stages/moses-infant.webp",
+   "palette": "Linen, papyrus",
+   "marks": "“A goodly child” (Exod 2:2)",
+   "face": "Infant face (reverent reconstruction)",
+   "promptTag": "Moses, Infant in the basket, 3 months, Infant, Dark hair, no beard, Linen swaddling, Papyrus basket sealed with bitumen and pitch"
   },
   {
    "id": "prince",
@@ -55,7 +59,7 @@
    "beard": "Clean-shaven in Egyptian court style",
    "skin": "Medium brown",
    "clothing": "White pleated linen kilt and shirt, broad collar",
-   "props": [],
+   "props": ["None named in Scripture"],
    "rig": {
     "shoulder": 0.26,
     "waist": 0.165,
@@ -68,7 +72,11 @@
     "hairColor": "#1d140e",
     "garmentColor": "#e9e2cf"
    },
-   "portrait": "art/stages/moses-prince.webp"
+   "portrait": "art/stages/moses-prince.webp",
+   "palette": "White linen, gold",
+   "marks": "Raised as Pharaoh’s daughter’s son (Exod 2:10)",
+   "face": "Young, clean-shaven face; long narrow oval with high cheekbones",
+   "promptTag": "Moses, Prince of Egypt, About 20–40, Tall, athletic, Short dark hair, Clean-shaven in Egyptian court style, White pleated linen kilt and shirt, broad collar"
   },
   {
    "id": "shepherd",
@@ -76,8 +84,8 @@
    "age": "40–80",
    "build": "Lean, weathered",
    "heightCm": 180,
-   "hair": "Dark, shoulder length, greying",
-   "beard": "Full beard",
+   "hair": "Long white hair, as in his portrait and the Red Sea scene (reverent reconstruction)",
+   "beard": "Long white beard, as in his portrait (reverent reconstruction)",
    "skin": "Sun-darkened brown",
    "clothing": "Undyed wool tunic, mantle, head covering, sandals",
    "props": [
@@ -98,7 +106,10 @@
     "garmentColor": "#9b8463"
    },
    "portrait": "art/stages/moses-shepherd.webp",
-   "marks": "At the burning bush (age 80, Exod 7:7) scenes show him with long white hair and a long white beard, as in his portrait and the Red Sea scene; striped dark-brown and tan mantle, cream head covering."
+   "marks": "At the burning bush (age 80, Exod 7:7) scenes show him with long white hair and a long white beard, as in his portrait and the Red Sea scene; striped dark-brown and tan mantle, cream head covering.",
+   "palette": "Undyed wool, earth brown",
+   "face": "Long narrow oval face with high cheekbones, gaunt and wind-worn; long straight nose with a slight hook; deep-set intense eyes under heavy brows",
+   "promptTag": "Moses, Shepherd in Midian, 40–80, Lean, weathered, Long white hair, as in his portrait and the Red Sea scene, Long white beard, as in his portrait, Long narrow oval face with high cheekbones, gaunt and wind-worn, Undyed wool tunic, mantle, head covering, sandals, Shepherd’s staff"
   },
   {
    "id": "leader",
@@ -129,7 +140,10 @@
     "garmentColor": "#8f7a5c"
    },
    "portrait": "art/stages/moses-main.webp",
-   "marks": "At Sinai (age about 80, Exod 7:7; Deut 34:7) scenes show him elderly but vigorous: long white hair and beard as in his portrait, cream head covering, dark-brown and tan striped mantle; he carries the two tables of stone, written on both sides (Exod 32:15). No shining face until Exod 34:29."
+   "marks": "At Sinai (age about 80, Exod 7:7; Deut 34:7) scenes show him elderly but vigorous: long white hair and beard as in his portrait, cream head covering, dark-brown and tan striped mantle; he carries the two tables of stone, written on both sides (Exod 32:15). No shining face until Exod 34:29.",
+   "palette": "Wool, cream",
+   "face": "Long narrow oval face with high cheekbones, gaunt and wind-worn; long straight nose with a slight hook; deep-set intense eyes under heavy brows",
+   "promptTag": "Moses, Leader of Israel, 80–120, Strong, unbowed, Long white hair, Long white beard, Long narrow oval face with high cheekbones, gaunt and wind-worn, Wool tunic and fringed mantle, head covering, The staff of God, Tablets of the covenant"
   }
  ],
  "timeline": [

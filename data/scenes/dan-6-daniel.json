@@ -1,0 +1,397 @@
+{
+ "id": "dan-6-daniel",
+ "version": 1,
+ "title": "Daniel in the Lions’ Den",
+ "ref": "Daniel 6",
+ "deepLink": "#/scene/dan-6-daniel",
+ "picker": "beats",
+ "end": {
+  "eyebrow": "Daniel 6",
+  "title": "He delivereth and rescueth",
+  "read": "Read Daniel 6"
+ },
+ "book": "Dan",
+ "bookName": "Daniel",
+ "shots": [
+  {
+   "id": "b1",
+   "label": "Daniel Preferred Above the Presidents and Princes",
+   "sub": "Daniel 6:1–3",
+   "art": "art/daniel/dan-6-daniel-b1.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Dan.6.1",
+    "Dan.6.2",
+    "Dan.6.3"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    5,
+    5,
+    92,
+    85
+   ]
+  },
+  {
+   "id": "b2",
+   "label": "No Occasion nor Fault Found in Him",
+   "sub": "Daniel 6:4–5",
+   "art": "art/daniel/dan-6-daniel-b2.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Dan.6.4",
+    "Dan.6.5"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    30,
+    8,
+    40,
+    85
+   ]
+  },
+  {
+   "id": "b3",
+   "label": "The Decree Signed",
+   "sub": "Daniel 6:6–9",
+   "art": "art/daniel/dan-6-daniel-b3.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Dan.6.6",
+    "Dan.6.7",
+    "Dan.6.8",
+    "Dan.6.9"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    15,
+    8,
+    75,
+    82
+   ]
+  },
+  {
+   "id": "b4",
+   "label": "His Windows Open toward Jerusalem",
+   "sub": "Daniel 6:10–11",
+   "art": "art/daniel/dan-6-daniel-b4.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Dan.6.10",
+    "Dan.6.11"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    30,
+    8,
+    62,
+    85
+   ]
+  },
+  {
+   "id": "b5",
+   "label": "He Regardeth Not Thee, O King",
+   "sub": "Daniel 6:12–13",
+   "art": "art/daniel/dan-6-daniel-b5.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Dan.6.12",
+    "Dan.6.13"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    15,
+    8,
+    75,
+    82
+   ]
+  },
+  {
+   "id": "b6",
+   "label": "Till the Going Down of the Sun",
+   "sub": "Daniel 6:14–15",
+   "art": "art/daniel/dan-6-daniel-b6.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Dan.6.14",
+    "Dan.6.15"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    15,
+    8,
+    75,
+    82
+   ]
+  },
+  {
+   "id": "b7",
+   "label": "Cast Him into the Den of Lions",
+   "sub": "Daniel 6:16–17",
+   "art": "art/daniel/dan-6-daniel-b7.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Dan.6.16",
+    "Dan.6.17"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    20,
+    10,
+    65,
+    85
+   ]
+  },
+  {
+   "id": "b8",
+   "label": "His Sleep Went from Him",
+   "sub": "Daniel 6:18",
+   "art": "art/daniel/dan-6-daniel-b8.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Dan.6.18"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    25,
+    10,
+    55,
+    85
+   ]
+  },
+  {
+   "id": "b9",
+   "label": "O Daniel, Servant of the Living God",
+   "sub": "Daniel 6:19–23",
+   "art": "art/daniel/dan-6-daniel-b9.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Dan.6.19",
+    "Dan.6.20",
+    "Dan.6.21",
+    "Dan.6.22",
+    "Dan.6.23"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    15,
+    15,
+    75,
+    80
+   ]
+  },
+  {
+   "id": "b10",
+   "label": "The Lions Had the Mastery of Them",
+   "sub": "Daniel 6:24",
+   "art": "art/daniel/dan-6-daniel-b10.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Dan.6.24"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    10,
+    15,
+    85,
+    80
+   ]
+  },
+  {
+   "id": "b11",
+   "label": "He Delivereth and Rescueth",
+   "sub": "Daniel 6:25–28",
+   "art": "art/daniel/dan-6-daniel-b11.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Dan.6.25",
+    "Dan.6.26",
+    "Dan.6.27",
+    "Dan.6.28"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    20,
+    5,
+    65,
+    90
+   ]
+  }
+ ]
+}

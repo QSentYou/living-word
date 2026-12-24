@@ -1,0 +1,449 @@
+{
+ "id": "jonah-1-jonah",
+ "version": 1,
+ "title": "Jonah",
+ "ref": "Jonah 1 – 4",
+ "deepLink": "#/scene/jonah-1-jonah",
+ "picker": "beats",
+ "end": {
+  "eyebrow": "Jonah 1 – 4",
+  "title": "Should not I spare Nineveh?",
+  "read": "Read Jonah 4"
+ },
+ "book": "Jonah",
+ "bookName": "Jonah",
+ "shots": [
+  {
+   "id": "b1",
+   "label": "Flee unto Tarshish",
+   "sub": "Jonah 1:1–3",
+   "art": "art/jonah/jonah-1-jonah-b1.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Jonah.1.1",
+    "Jonah.1.2",
+    "Jonah.1.3"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    5,
+    5,
+    90,
+    85
+   ]
+  },
+  {
+   "id": "b2",
+   "label": "A Mighty Tempest in the Sea",
+   "sub": "Jonah 1:4–6",
+   "art": "art/jonah/jonah-1-jonah-b2.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Jonah.1.4",
+    "Jonah.1.5",
+    "Jonah.1.6"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    10,
+    10,
+    80,
+    80
+   ]
+  },
+  {
+   "id": "b3",
+   "label": "The Lot Fell upon Jonah",
+   "sub": "Jonah 1:7–10",
+   "art": "art/jonah/jonah-1-jonah-b3.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Jonah.1.7",
+    "Jonah.1.8",
+    "Jonah.1.9",
+    "Jonah.1.10"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    15,
+    10,
+    75,
+    80
+   ]
+  },
+  {
+   "id": "b4",
+   "label": "Cast Me Forth into the Sea",
+   "sub": "Jonah 1:11–13",
+   "art": "art/jonah/jonah-1-jonah-b4.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Jonah.1.11",
+    "Jonah.1.12",
+    "Jonah.1.13"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    15,
+    10,
+    75,
+    80
+   ]
+  },
+  {
+   "id": "b5",
+   "label": "The Sea Ceased from Her Raging",
+   "sub": "Jonah 1:14–16",
+   "art": "art/jonah/jonah-1-jonah-b5.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Jonah.1.14",
+    "Jonah.1.15",
+    "Jonah.1.16"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    5,
+    15,
+    90,
+    75
+   ]
+  },
+  {
+   "id": "b6",
+   "label": "Out of the Fish's Belly",
+   "sub": "Jonah 1:17 · Jonah 2:1–9",
+   "art": "art/jonah/jonah-1-jonah-b6.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Jonah.1.17",
+    "Jonah.2.1",
+    "Jonah.2.2",
+    "Jonah.2.3",
+    "Jonah.2.4",
+    "Jonah.2.5",
+    "Jonah.2.6",
+    "Jonah.2.7",
+    "Jonah.2.8",
+    "Jonah.2.9"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    25,
+    10,
+    50,
+    85
+   ]
+  },
+  {
+   "id": "b7",
+   "label": "Vomited Out upon the Dry Land",
+   "sub": "Jonah 2:10 · Jonah 3:1–3",
+   "art": "art/jonah/jonah-1-jonah-b7.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Jonah.2.10",
+    "Jonah.3.1",
+    "Jonah.3.2",
+    "Jonah.3.3"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    25,
+    15,
+    65,
+    75
+   ]
+  },
+  {
+   "id": "b8",
+   "label": "Yet Forty Days",
+   "sub": "Jonah 3:4–5",
+   "art": "art/jonah/jonah-1-jonah-b8.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Jonah.3.4",
+    "Jonah.3.5"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    15,
+    10,
+    75,
+    85
+   ]
+  },
+  {
+   "id": "b9",
+   "label": "Covered Him with Sackcloth, and Sat in Ashes",
+   "sub": "Jonah 3:6–9",
+   "art": "art/jonah/jonah-1-jonah-b9.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Jonah.3.6",
+    "Jonah.3.7",
+    "Jonah.3.8",
+    "Jonah.3.9"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    10,
+    15,
+    80,
+    80
+   ]
+  },
+  {
+   "id": "b10",
+   "label": "God Saw Their Works",
+   "sub": "Jonah 3:10 · Jonah 4:1–4",
+   "art": "art/jonah/jonah-1-jonah-b10.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Jonah.3.10",
+    "Jonah.4.1",
+    "Jonah.4.2",
+    "Jonah.4.3",
+    "Jonah.4.4"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    25,
+    10,
+    55,
+    85
+   ]
+  },
+  {
+   "id": "b11",
+   "label": "A Booth on the East Side of the City",
+   "sub": "Jonah 4:5–7",
+   "art": "art/jonah/jonah-1-jonah-b11.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Jonah.4.5",
+    "Jonah.4.6",
+    "Jonah.4.7"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    20,
+    10,
+    65,
+    85
+   ]
+  },
+  {
+   "id": "b12",
+   "label": "Should Not I Spare Nineveh?",
+   "sub": "Jonah 4:8–11",
+   "art": "art/jonah/jonah-1-jonah-b12.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Jonah.4.8",
+    "Jonah.4.9",
+    "Jonah.4.10",
+    "Jonah.4.11"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    20,
+    10,
+    65,
+    85
+   ]
+  }
+ ]
+}

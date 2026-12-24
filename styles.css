@@ -951,6 +951,7 @@ body.shon #bnav{display:none}
 
 /* 0.1.57: the landscape side panel, stepper and play bar step aside while the end card shows */
 .pendon .p-side,.pendon .p-days,.pendon .p-bot,.pendon .p-title,.pendon .p-cap{visibility:hidden!important}
+.pendon .p-text{pointer-events:none}
 
 /* 0.1.57: Map legend anchored inside the map frame; open panel scrolls inside the frame and never reaches the list */
 .plwrap{position:relative}
@@ -1159,3 +1160,166 @@ html.ht-scenes .hubs a,html.ht-scenes .hubs button{background:#0d0a07e0;border-c
 html.ht-scenes .hh2 .hcont .btn:not(.gold){background:#0d0a07d6}
 html.ht-scenes .htsw-home .htswb{background:#0b0a08cc}
 @media (prefers-reduced-motion:reduce){.htlay{transition:opacity 1.2s ease;transform:none!important;animation:none!important}}
+
+/* 0.1.72 profile hair reference */
+.stage .hairref{grid-column:1/-1;margin:6px 0 0;max-width:240px}.stage .hairref img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:14px;border:1px solid #d9b56a55}.stage .hairref figcaption{margin-top:6px;line-height:1.4}
+
+/* Profile card layout (approved mock, local) */
+.pcprof .pchart{position:relative;border:1px solid #d9b56a61;border-radius:18px;overflow:hidden;padding:16px;background:#14100c}
+.pcprof .phero.pchart{display:grid;gap:12px}
+.pcprof .pchart .portrait{border-radius:12px;border:1px solid #d9b56a55}
+.pcprof .pcquote,.pcprof .mpq{margin:12px 0 0;padding:14px 16px;border-radius:14px;background:linear-gradient(180deg,#241c12,#17130e);border:1px solid #d9b56a61;color:#f0d9a0;font-style:italic;line-height:1.45}
+.pcprof .pcquote cite{display:block;margin-top:8px;font-style:normal;text-align:center;letter-spacing:.1em;font-size:12px}
+.pcprof .pcscene{margin-top:16px}
+.pcprof .pcstill{display:block;position:relative;border-radius:16px;overflow:hidden;border:1px solid #d9b56a61;background:#14100c}
+.pcprof .pcstill img{display:block;width:100%;max-height:420px;object-fit:cover}
+.pcprof .pcstill span{display:block;padding:8px 12px;color:#f0d9a0;background:linear-gradient(180deg,#221b12,#14110d)}
+.pcprof .pcplaces{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.pcprof a.pcplace{position:relative;display:block;padding:0;border-radius:12px;overflow:hidden;border:1px solid #d9b56a61;min-height:86px;background:#14100c}
+.pcprof a.pcplace img{display:block;width:100%;height:92px;object-fit:cover}
+.pcprof a.pcplace span{position:absolute;left:0;right:0;bottom:0;padding:16px 8px 7px;color:#f0d9a0;background:linear-gradient(180deg,transparent,#0c0a08e6)}
+.pcprof a.pcplace small{display:block;color:#d9b56a;letter-spacing:.1em;font-size:10px;text-transform:uppercase}
+.pcprof .pcrels{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.pcprof .pcrels a.rel{display:flex;align-items:center;gap:8px;padding:6px;border-radius:14px;background:#120f0c;border:1px solid #d9b56a61}
+.pcprof .pcface{width:48px;height:60px;object-fit:cover;border-radius:8px;flex:0 0 auto}
+.pcprof .pcmono{display:grid;place-items:center;background:#241c12;color:#d9b56a;border:1px solid #d9b56a55;font-size:20px}
+.pcprof .pcspec{display:grid;gap:8px;width:100%}
+.pcprof .pcgrp{background:linear-gradient(180deg,#241c12,#15110d);border:1px solid #d9b56a61;border-radius:14px;padding:8px 12px}
+.pcprof .pcgrp-h{margin:2px 0 4px;color:#d9b56a;letter-spacing:.14em;font-size:11px;text-transform:uppercase}
+.pcprof .pcgrp dl{display:block;margin:0}
+.pcprof .pcrow{display:grid;grid-template-columns:78px 1fr;gap:8px;padding:6px 0;border-bottom:1px solid #d9b56a24}
+.pcprof .pcrow:last-child{border-bottom:0}
+.pcprof .pcrow dt{color:#d9b56a;font-size:11px;letter-spacing:.1em;padding-top:3px}
+.pcprof .pcrow dd{margin:0;color:#f3e6c8;line-height:1.4}
+.pcprof .pcsurf{background:linear-gradient(180deg,#221b12,#14110d);border:1px solid #d9b56a4d;border-radius:16px;padding:10px 12px}
+.pcprof ol.timeline.pcsurf{padding-left:28px}
+@media (min-width:820px){
+ .pcprof .pcspec{grid-template-columns:1fr 1fr}
+ .pcprof .pcplaces,.pcprof .pcrels{grid-template-columns:repeat(3,1fr)}
+}
+
+/* themed name plate for stages with no painted portrait */
+.stage > .portrait.emblem.nameplate{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;aspect-ratio:3/4;width:100%;max-width:340px;margin:0 auto;padding:22px 18px;box-sizing:border-box;border-radius:18px;overflow:hidden;border:1px solid rgba(217,181,106,.55);background-color:#14100b;background-size:cover;background-position:center;box-shadow:0 0 0 1px rgba(0,0,0,.6) inset,0 10px 30px rgba(0,0,0,.45);text-align:center}
+.stage > .portrait.emblem.nameplate::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,rgba(20,16,11,.55),rgba(10,8,6,.9) 80%),linear-gradient(180deg,rgba(0,0,0,.25),rgba(0,0,0,.6));pointer-events:none}
+.stage > .portrait.emblem.nameplate::after{content:"";position:absolute;inset:8px;border:1px solid rgba(217,181,106,.28);border-radius:12px;pointer-events:none}
+.stage > .portrait.emblem.nameplate > *{position:relative;z-index:1}
+.nameplate .np-em{display:block;width:34px;height:34px;opacity:.9;filter:drop-shadow(0 0 6px rgba(217,181,106,.35))}
+.nameplate .np-em svg{width:100%;height:100%;display:block}
+.nameplate .np-name{font-family:var(--serif,Georgia,'Times New Roman',serif);font-weight:600;font-size:clamp(22px,6vw,32px);line-height:1.15;color:#f1d79a;letter-spacing:.01em;text-shadow:0 2px 10px rgba(0,0,0,.7)}
+.nameplate .np-stage{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#d9b56a;opacity:.9}
+.nameplate .np-rule{display:block;width:64px;height:1px;background:linear-gradient(90deg,transparent,#d9b56a,transparent)}
+.nameplate .np-cite{font-family:var(--serif,Georgia,serif);font-style:italic;font-size:13px;color:#e8dcc2;opacity:.9}
+/* name plate: tighten to content, show the dimmed role backdrop */
+.stage > .portrait.emblem.nameplate{aspect-ratio:auto;min-height:0;height:auto;padding:26px 20px 24px;gap:7px;background-color:#14100b;background-size:cover;background-position:center 35%}
+.stage > .portrait.emblem.nameplate::before{background:linear-gradient(180deg,rgba(12,9,6,.62),rgba(12,9,6,.8))}
+@media (min-width:760px){.stage > .portrait.emblem.nameplate{max-width:420px;padding:30px 26px 28px}}
+.stage > .portrait.emblem.nameplate.rb-angel{background-image:url('art/roles/angel.jpg')}
+.stage > .portrait.emblem.nameplate.rb-apostle{background-image:url('art/roles/apostle.jpg')}
+.stage > .portrait.emblem.nameplate.rb-artisan{background-image:url('art/roles/artisan.jpg')}
+.stage > .portrait.emblem.nameplate.rb-church{background-image:url('art/roles/church.jpg')}
+.stage > .portrait.emblem.nameplate.rb-disciple{background-image:url('art/roles/disciple.jpg')}
+.stage > .portrait.emblem.nameplate.rb-household{background-image:url('art/roles/household.jpg')}
+.stage > .portrait.emblem.nameplate.rb-judge{background-image:url('art/roles/judge.jpg')}
+.stage > .portrait.emblem.nameplate.rb-king{background-image:url('art/roles/king.jpg')}
+.stage > .portrait.emblem.nameplate.rb-patriarch{background-image:url('art/roles/patriarch.jpg')}
+.stage > .portrait.emblem.nameplate.rb-priest{background-image:url('art/roles/priest.jpg')}
+.stage > .portrait.emblem.nameplate.rb-prophet{background-image:url('art/roles/prophet.jpg')}
+.stage > .portrait.emblem.nameplate.rb-ruler{background-image:url('art/roles/ruler.jpg')}
+.stage > .portrait.emblem.nameplate.rb-scribe{background-image:url('art/roles/scribe.jpg')}
+.stage > .portrait.emblem.nameplate.rb-shepherd{background-image:url('art/roles/shepherd.jpg')}
+.stage > .portrait.emblem.nameplate.rb-soldier{background-image:url('art/roles/soldier.jpg')}
+.stage > .portrait.emblem.nameplate.rb-woman{background-image:url('art/roles/woman.jpg')}
+/* name plate stages on wide: plate left, marks beside, same columns as portrait stages */
+@media (min-width:601px){.stage.nocv:has(> .nameplate){grid-template-columns:240px 1fr}.stage.nocv > .portrait.emblem.nameplate{max-width:none;width:100%;margin:0;aspect-ratio:3/4;padding:22px 14px}}
+
+/* letter chips: small name-plate style */
+.pcmono.pcnp{position:relative;overflow:hidden;background-color:#14100b;background-size:cover;background-position:center 30%;border:1px solid rgba(217,181,106,.6);border-radius:8px;font-family:var(--serif,Georgia,'Times New Roman',serif);font-weight:600;font-size:24px;color:#f1d79a;text-shadow:0 1px 6px rgba(0,0,0,.85)}
+.pcmono.pcnp::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,9,6,.5),rgba(12,9,6,.72))}
+.pcmono.pcnp{isolation:isolate}
+.pcmono.pcnp::before{z-index:-1}
+.pcmono.pcnp.rb-angel{background-image:url('art/roles/angel.jpg')}
+.pcmono.pcnp.rb-apostle{background-image:url('art/roles/apostle.jpg')}
+.pcmono.pcnp.rb-artisan{background-image:url('art/roles/artisan.jpg')}
+.pcmono.pcnp.rb-church{background-image:url('art/roles/church.jpg')}
+.pcmono.pcnp.rb-disciple{background-image:url('art/roles/disciple.jpg')}
+.pcmono.pcnp.rb-household{background-image:url('art/roles/household.jpg')}
+.pcmono.pcnp.rb-judge{background-image:url('art/roles/judge.jpg')}
+.pcmono.pcnp.rb-king{background-image:url('art/roles/king.jpg')}
+.pcmono.pcnp.rb-patriarch{background-image:url('art/roles/patriarch.jpg')}
+.pcmono.pcnp.rb-priest{background-image:url('art/roles/priest.jpg')}
+.pcmono.pcnp.rb-prophet{background-image:url('art/roles/prophet.jpg')}
+.pcmono.pcnp.rb-ruler{background-image:url('art/roles/ruler.jpg')}
+.pcmono.pcnp.rb-scribe{background-image:url('art/roles/scribe.jpg')}
+.pcmono.pcnp.rb-shepherd{background-image:url('art/roles/shepherd.jpg')}
+.pcmono.pcnp.rb-soldier{background-image:url('art/roles/soldier.jpg')}
+.pcmono.pcnp.rb-woman{background-image:url('art/roles/woman.jpg')}
+/* teaching P0 */
+.oplist{display:flex;flex-direction:column;gap:10px}
+.opass{border:1px solid rgba(217,181,106,.28);border-radius:12px;padding:8px 10px;background:rgba(217,181,106,.04)}
+.opass .oph{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.opass .oplink{color:#e6c987;font-weight:600;text-decoration:none}
+.opass .osp{flex:1}
+.otr{font-size:11px;letter-spacing:.08em;border:1px solid rgba(217,181,106,.5);color:#d9b56a;border-radius:6px;padding:1px 5px}
+.otru{opacity:.55}
+.oprev{margin:6px 0 2px;font-size:14px;line-height:1.45}
+.oexc{margin:4px 0;font-style:italic;color:#e6c987}
+.oxr{margin:6px 0 2px 14px;padding-left:10px;border-left:2px solid rgba(217,181,106,.35);display:flex;flex-direction:column;gap:4px}
+.oxi a{color:#d9b56a}
+.oxi button{background:none;border:0;color:#d9b56a;margin-left:6px}
+.oxa{flex-wrap:wrap;gap:6px}
+.oxa .otin{min-width:0;flex:1 1 140px}
+.omv{flex:0 1 auto}
+.opt .btn[disabled]{opacity:.35}
+#tsheet{position:fixed;inset:0;z-index:120}
+#tsheet .tscrim{position:absolute;inset:0;background:rgba(0,0,0,.6)}
+#tsheet .tcard{position:absolute;left:0;right:0;bottom:0;max-height:85vh;overflow:auto;background:#14100b;border-top:1px solid rgba(217,181,106,.4);border-radius:18px 18px 0 0;padding:22px 18px calc(22px + env(safe-area-inset-bottom))}
+@media(min-width:700px){#tsheet .tcard{left:50%;right:auto;bottom:auto;top:50%;transform:translate(-50%,-50%);width:min(560px,92vw);border-radius:18px;border:1px solid rgba(217,181,106,.4)}}
+#tsheet .tx{position:absolute;top:6px;right:6px;width:44px;height:44px;background:none;border:0;display:grid;place-items:center;cursor:pointer}
+#tsheet .tx svg{width:20px;height:20px;fill:none;stroke:#d9b56a;stroke-width:1.4;stroke-linecap:round}
+#tsheet .tx:active svg{filter:drop-shadow(0 0 6px rgba(217,181,106,.8))}
+#tsheet .tpick{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 10px}
+#tsheet .tl{margin:8px 0 2px;color:#d9b56a;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+#tsheet .trange{display:flex;gap:12px;margin:8px 0}
+.tbar{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(72px + env(safe-area-inset-bottom));z-index:40;max-width:calc(100vw - 24px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:8px 16px;border-radius:999px;background:#1a140c;border:1px solid #d9b56a;color:#e6c987;text-decoration:none;font-size:14px;box-shadow:0 2px 12px rgba(0,0,0,.5)}
+body.tbaron #view{padding-bottom:60px}
+#view .v.thl{background:rgba(217,181,106,.14);border-radius:6px;box-shadow:inset 3px 0 0 #d9b56a}
+#tselbar{position:fixed;z-index:110}
+.tdrag{touch-action:none;cursor:grab}
+.tdragging{opacity:.5}
+.tdrop{outline:2px dashed #d9b56a;outline-offset:2px}
+.txr{margin:2px 0 6px;display:inline-block}
+
+/* N6: related chips wrap instead of running past the edge */
+.rels,.pcprof .pcrels{grid-template-columns:repeat(auto-fill,minmax(min(180px,100%),1fr))}
+.rels .rel,.pcprof .pcrels a.rel{min-width:0;max-width:100%}
+.rels .rel b,.pcprof .pcrels a.rel b{overflow-wrap:normal;word-break:normal;hyphens:manual}/* R3 NEW-1: keep words whole */
+.pcprof .pcrels a.rel{flex-wrap:wrap}.pcprof .pcrels a.rel b{flex:1 1 60px;min-width:min-content}.pcprof .pcrels a.rel small{flex:0 1 auto;min-width:0;overflow-wrap:break-word}/* R3 NEW-1: name keeps its full-word width; relation text wraps below instead of squeezing the name */
+@media(min-width:900px){.pcprof .pcplaces,.pcprof .pcrels{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* map transform layer + gold selection */
+.plmap{overflow:hidden!important}
+.plmap .plspace{position:absolute;left:0;top:0;pointer-events:none;visibility:hidden}
+.plin{transform-origin:0 0;will-change:transform;backface-visibility:hidden}
+.plin .pin{transform:scale(calc(1 / var(--zs,1)))!important}/* pins are already centered by margin -14px; the extra translate shifted them by 14*zs px */
+.plin .plreg{transform:translate(-50%,-50%) scale(calc(1 / var(--zs,1)))}
+.plin .pin.hi,.plin .plcl{z-index:9}
+.plin .pin.hi{z-index:12!important}
+.plin .pin.hi i,.pin.hi i{width:20px!important;height:20px!important;background:radial-gradient(circle at 35% 30%,#fff1bf,#f6cf6a 45%,#d9a63a)!important;border:2px solid #fff3cf!important;box-shadow:0 0 0 5px rgba(246,207,106,.35),0 0 18px 6px rgba(246,196,90,.75)!important;animation:plhigold 1.8s ease-in-out infinite!important}
+@keyframes plhigold{0%,100%{box-shadow:0 0 0 5px rgba(246,207,106,.35),0 0 18px 6px rgba(246,196,90,.7)}50%{box-shadow:0 0 0 9px rgba(246,207,106,.18),0 0 26px 10px rgba(246,196,90,.9)}}
+.plin .pin.hi span,.pin.hi span{display:block!important;background:rgba(18,13,7,.94)!important;color:#f8e3a6!important;border:1px solid #e6c06a!important;padding:2px 8px!important;border-radius:999px!important;font-weight:600;box-shadow:0 2px 10px rgba(0,0,0,.6)!important}
+.plin .pin.dim,.plin .plcl.dim{opacity:.45}
+.plcl.hi{background:#3a2a10!important;color:#f8e3a6!important;border-color:#e6c06a!important}
+@media (prefers-reduced-motion:reduce){.plin .pin.hi i{animation:none!important}}
+.plmap{overflow:hidden!important}
+.plin .pin.hi i,.plin .pin.ppl.hi i,.plin .pin.psc.hi i{border-radius:50%!important;background:radial-gradient(circle at 35% 30%,#fff1bf,#f6cf6a 45%,#d9a63a)!important;transform:translate(-50%,-50%)!important;width:20px!important;height:20px!important}
+
+.connwrap .connh{color:#d9b56a;letter-spacing:.08em;text-transform:uppercase;font-size:13px}
+.conns{display:flex;flex-wrap:wrap;gap:6px}
+/* review 3a93928: a hidden label stays hidden even on the selected pin */
+.plin .pin.hi.nl span,.pin.hi.nl span{display:none!important}
+
+/* review a3cd184 smoothness: native scroll pan, layout-sized zoom; pins and region labels are not counter-scaled */
+.plin{will-change:auto}
+.plin .pin{transform:none!important}
+.plin .plreg{transform:translate(-50%,-50%)}
+.plmap{overflow:auto!important;scrollbar-width:none}
+.plmap::-webkit-scrollbar{display:none}

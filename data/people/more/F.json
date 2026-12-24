@@ -1,1 +1,144 @@
-{"felix":{"id":"felix","name":"Felix","title":"Governor","names":["Felix"],"aliases":[],"role":"governor","meaning":"Happy, prosperous","summary":"Governor who heard Paul.","testament":"NT","era":"Church","books":["Acts"],"family":[],"timeline":[{"ref":"Acts.24.25","label":"As he reasoned of righteousness…"}],"easton":"Felix","eastonSense":null,"nave":"Felix","keyRefs":["Acts.24.25"],"label":"","verses":["Acts.23.24","Acts.23.26","Acts.24.3","Acts.24.22","Acts.24.24","Acts.24.25","Acts.24.27","Acts.25.14"],"nameVerses":["Acts.23.24","Acts.23.26","Acts.24.3","Acts.24.22","Acts.24.24","Acts.24.25","Acts.24.27","Acts.25.14"]},"festus":{"id":"festus","name":"Festus","title":"Governor","names":["Festus"],"aliases":[],"role":"governor","meaning":"Festive, joyful","summary":"Governor before whom Paul appealed to Caesar.","testament":"NT","era":"Church","books":["Acts"],"family":[],"timeline":[{"ref":"Acts.24.27","label":"After two years Porcius Festus came into Felix’ room…"},{"ref":"Acts.25.11","label":"If I be an offender…"},{"ref":"Acts.25.12","label":"Festus, when he had conferred with the council…"}],"easton":"Festus, Porcius","eastonSense":null,"nave":"Festus","keyRefs":["Acts.24.27","Acts.25.11","Acts.25.12"],"label":"","verses":["Acts.24.27","Acts.25.1","Acts.25.2","Acts.25.4","Acts.25.6","Acts.25.9","Acts.25.12","Acts.25.13","Acts.25.14","Acts.25.22","Acts.25.23","Acts.25.24","Acts.26.24","Acts.26.25","Acts.26.32"],"nameVerses":["Acts.24.27","Acts.25.1","Acts.25.2","Acts.25.4","Acts.25.6","Acts.25.9","Acts.25.12","Acts.25.13","Acts.25.14","Acts.25.22","Acts.25.23","Acts.25.24","Acts.26.24","Acts.26.25","Acts.26.32"]}}
+{
+ "felix": {
+  "id": "felix",
+  "name": "Felix",
+  "title": "Governor",
+  "names": [
+   "Felix"
+  ],
+  "aliases": [],
+  "role": "governor",
+  "meaning": "Happy, prosperous",
+  "summary": "Governor who heard Paul.",
+  "testament": "NT",
+  "era": "Church",
+  "books": [
+   "Acts"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "Acts.24.25",
+    "label": "As he reasoned of righteousness…"
+   }
+  ],
+  "easton": "Felix",
+  "eastonSense": null,
+  "nave": "Felix",
+  "keyRefs": [
+   "Acts.24.25"
+  ],
+  "label": "",
+  "verses": [
+   "Acts.23.24",
+   "Acts.23.26",
+   "Acts.24.3",
+   "Acts.24.22",
+   "Acts.24.24",
+   "Acts.24.25",
+   "Acts.24.27",
+   "Acts.25.14"
+  ],
+  "nameVerses": [
+   "Acts.23.24",
+   "Acts.23.26",
+   "Acts.24.3",
+   "Acts.24.22",
+   "Acts.24.24",
+   "Acts.24.25",
+   "Acts.24.27",
+   "Acts.25.14"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And as he reasoned of righteousness, temperance, and judgment to come, Felix trembled, and answered, Go thy way for this time; when I have a…” (Acts 24:25); “And provide them beasts, that they may set Paul on, and bring him safe unto Felix the governor.” (Acts 23:24)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "festus": {
+  "id": "festus",
+  "name": "Festus",
+  "title": "Governor",
+  "names": [
+   "Festus"
+  ],
+  "aliases": [],
+  "role": "governor",
+  "meaning": "Festive, joyful",
+  "summary": "Governor before whom Paul appealed to Caesar.",
+  "testament": "NT",
+  "era": "Church",
+  "books": [
+   "Acts"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "Acts.24.27",
+    "label": "After two years Porcius Festus came into Felix’ room…"
+   },
+   {
+    "ref": "Acts.25.11",
+    "label": "If I be an offender…"
+   },
+   {
+    "ref": "Acts.25.12",
+    "label": "Festus, when he had conferred with the council…"
+   }
+  ],
+  "easton": "Festus, Porcius",
+  "eastonSense": null,
+  "nave": "Festus",
+  "keyRefs": [
+   "Acts.24.27",
+   "Acts.25.11",
+   "Acts.25.12"
+  ],
+  "label": "",
+  "verses": [
+   "Acts.24.27",
+   "Acts.25.1",
+   "Acts.25.2",
+   "Acts.25.4",
+   "Acts.25.6",
+   "Acts.25.9",
+   "Acts.25.12",
+   "Acts.25.13",
+   "Acts.25.14",
+   "Acts.25.22",
+   "Acts.25.23",
+   "Acts.25.24",
+   "Acts.26.24",
+   "Acts.26.25",
+   "Acts.26.32"
+  ],
+  "nameVerses": [
+   "Acts.24.27",
+   "Acts.25.1",
+   "Acts.25.2",
+   "Acts.25.4",
+   "Acts.25.6",
+   "Acts.25.9",
+   "Acts.25.12",
+   "Acts.25.13",
+   "Acts.25.14",
+   "Acts.25.22",
+   "Acts.25.23",
+   "Acts.25.24",
+   "Acts.26.24",
+   "Acts.26.25",
+   "Acts.26.32"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“But after two years Porcius Festus came into Felix’ room: and Felix, willing to shew the Jews a pleasure, left Paul bound.” (Acts 24:27); “Then Festus, when he had conferred with the council, answered, Hast thou appealed unto Cesar? unto Cesar shalt thou go.” (Acts 25:12)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ }
+}

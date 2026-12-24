@@ -1722,7 +1722,6 @@
    "name": "Dorcas",
    "era": "early-church",
    "eraRefs": [
-    "Acts.9.36",
     "Acts.9.36"
    ],
    "basis": "narrative",
@@ -3007,18 +3006,6 @@
    "alsoEras": [],
    "flag": null,
    "note": "Jabin king of Canaan in Hazor (Judg 4:2); Josh 11:1 names a Jabin king of Hazor at the conquest."
-  },
-  {
-   "personId": "abimelech-shechem",
-   "name": "Abimelech",
-   "era": "judges",
-   "eraRefs": [
-    "Judg.9.1"
-   ],
-   "basis": "narrative",
-   "alsoEras": [],
-   "flag": null,
-   "note": null
   },
   {
    "personId": "tola",
@@ -5055,7 +5042,6 @@
    "achan",
    "adonizedek",
    "jabin",
-   "abimelech-shechem",
    "tola",
    "jair",
    "ibzan",
@@ -5706,8 +5692,7 @@
    "gideon"
   ],
   "Judg.9.1": [
-   "abimelech",
-   "abimelech-shechem"
+   "abimelech"
   ],
   "Judg.10.1": [
    "tola"

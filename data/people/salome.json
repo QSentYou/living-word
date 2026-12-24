@@ -1,0 +1,89 @@
+{
+ "scenes": [
+  "john-20-resurrection"
+ ],
+ "id": "salome",
+ "name": "Salome",
+ "names": [
+  "Salome"
+ ],
+ "title": "Follower of Jesus",
+ "meaning": "Same as Salmon",
+ "summary": "Woman who followed Jesus, stood near the cross, and came to anoint his body on the resurrection morning (Mark 15:40, 16:1).",
+ "label": "",
+ "notes": "Scripture gives no complete physical description. Where the text is silent, this look is a reverent reconstruction from the approved scene art and identity sheet; it is the one canonical look scenes use.",
+ "keyVerses": [
+  "Mark.15.40",
+  "Mark.16.1",
+  "Mark.16.2"
+ ],
+ "lifeStages": [
+  {
+   "id": "tomb",
+   "label": "At the empty tomb",
+   "age": "A grown woman, about 50 (artist estimate; not stated)",
+   "build": "Slim and tall",
+   "heightCm": 165,
+   "hair": "Covered by an undyed cream veil",
+   "beard": "None",
+   "skin": "Olive",
+   "clothing": "Olive-green mantle, undyed cream veil (reverent reconstruction)",
+   "props": [
+    "Sweet spices (Mark 16:1)"
+   ],
+   "palette": "Olive green, cream",
+   "marks": "Named among the women at the cross (Mark 15:40) and the tomb (Mark 16:1)",
+   "face": "Long oval face, straight nose",
+   "portrait": "art/stages/salome.webp",
+   "promptTag": "Salome, At the empty tomb, A grown woman, about 50, Slim and tall, Covered by an undyed cream veil hair, no beard, Long oval face, straight nose, Olive-green mantle, undyed cream veil"
+  }
+ ],
+ "timeline": [
+  {
+   "ref": "Matt.20.20",
+   "label": "The mother of Zebedee’s children (traditional identification with Salome, not stated)",
+   "stage": "tomb"
+  },
+  {
+   "ref": "Matt.20.21",
+   "label": "The mother of Zebedee’s children (traditional identification with Salome, not stated)",
+   "stage": "tomb"
+  },
+  {
+   "ref": "Matt.27.56",
+   "label": "The mother of Zebedee’s children (traditional identification with Salome, not stated)",
+   "stage": "tomb"
+  },
+  {
+   "ref": "Mark.15.40",
+   "label": "Among whom was Mary Magdalene…",
+   "stage": "tomb"
+  },
+  {
+   "ref": "Mark.16.1",
+   "label": "When the sabbath was past…",
+   "stage": "tomb"
+  },
+  {
+   "ref": "Mark.16.2",
+   "label": "Very early in the morning the first day of the week…",
+   "stage": "tomb"
+  }
+ ],
+ "related": [],
+ "verses": [
+  "Mark.15.40",
+  "Mark.16.1"
+ ],
+ "nameVerses": [
+  "Mark.15.40",
+  "Mark.16.1"
+ ],
+ "portrait": "art/stages/salome.webp",
+ "stub": false,
+ "family": [],
+ "easton": "Salome",
+ "eastonSense": null,
+ "nave": "Salome",
+ "quoteRef": "Mark.15.40"
+}

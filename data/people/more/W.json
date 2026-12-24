@@ -1,1 +1,123 @@
-{"widow-zarephath":{"id":"widow-zarephath","name":"Widow of Zarephath","title":"Widow who fed Elijah","names":[],"aliases":[],"role":"Widow who fed Elijah","meaning":"","summary":"Widow of Zarephath who shared her last meal with Elijah, and whose flour and oil did not run out (1Kgs 17:9–16).","testament":"OT","era":"Kingdom","books":["1Kgs","Luke"],"family":[{"id":"elijah","rel":"Hosted"}],"timeline":[{"ref":"1Kgs.17.9","label":"Arise, get thee to Zarephath…"},{"ref":"1Kgs.17.10","label":"He arose and went to Zarephath. And when he came to…"},{"ref":"Luke.4.26","label":"Unto none of them was Elias sent…"}],"easton":"Zarephath","eastonSense":null,"nave":null,"keyRefs":["1Kgs.17.9","1Kgs.17.10"],"label":"","verses":[],"nameVerses":[]},"witch-endor":{"id":"witch-endor","name":"Woman of Endor","title":"Medium consulted by Saul","names":[],"aliases":[],"role":"Medium consulted by Saul","meaning":"","summary":"Medium at Endor whom Saul consulted the night before his death (1Sam 28:7–25).","testament":"OT","era":"Kingdom","books":["Ps","1Sam","Josh"],"family":[{"id":"saul-king","rel":"Consulted by"}],"timeline":[{"ref":"1Sam.28.7","label":"Said Saul unto his servants…"},{"ref":"Ps.83.9","label":"Do unto them as unto the Midianites…"},{"ref":"Ps.83.10","label":"Which perished at En–dor: they became as dung for the earth"}],"easton":"Endor","eastonSense":null,"nave":null,"keyRefs":["1Sam.28.7","Ps.83.9","Ps.83.10"],"label":"","verses":[],"nameVerses":[]}}
+{
+ "widow-zarephath": {
+  "id": "widow-zarephath",
+  "name": "Widow of Zarephath",
+  "title": "Widow who fed Elijah",
+  "names": [],
+  "aliases": [],
+  "role": "Widow who fed Elijah",
+  "meaning": "",
+  "summary": "Widow of Zarephath who shared her last meal with Elijah, and whose flour and oil did not run out (1Kgs 17:9–16).",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "1Kgs",
+   "Luke"
+  ],
+  "family": [
+   {
+    "id": "elijah",
+    "rel": "Hosted"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "1Kgs.17.9",
+    "label": "Arise, get thee to Zarephath…"
+   },
+   {
+    "ref": "1Kgs.17.10",
+    "label": "He arose and went to Zarephath. And when he came to…"
+   },
+   {
+    "ref": "Luke.4.26",
+    "label": "Unto none of them was Elias sent…"
+   }
+  ],
+  "easton": "Zarephath",
+  "eastonSense": null,
+  "nave": null,
+  "keyRefs": [
+   "1Kgs.17.9",
+   "1Kgs.17.10"
+  ],
+  "label": "",
+  "verses": [
+   "1Kgs.17.9",
+   "1Kgs.17.10",
+   "1Kgs.17.12",
+   "1Kgs.17.24",
+   "Luke.4.26"
+  ],
+  "nameVerses": [],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“Arise, get thee to Zarephath, which belongeth to Zidon, and dwell there: behold, I have commanded a widow woman there to sustain thee.” (1 Kgs 17:9); “So he arose and went to Zarephath. And when he came to the gate of the city, behold, the widow woman was there gathering of sticks: and he called to…” (1 Kgs 17:10)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "witch-endor": {
+  "id": "witch-endor",
+  "name": "Woman of Endor",
+  "title": "Medium consulted by Saul",
+  "names": [],
+  "aliases": [],
+  "role": "Medium consulted by Saul",
+  "meaning": "",
+  "summary": "Medium at Endor whom Saul consulted the night before his death (1Sam 28:7–25).",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "Ps",
+   "1Sam",
+   "Josh"
+  ],
+  "family": [
+   {
+    "id": "saul-king",
+    "rel": "Consulted by"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "1Sam.28.7",
+    "label": "Said Saul unto his servants…"
+   },
+   {
+    "ref": "Ps.83.9",
+    "label": "Do unto them as unto the Midianites…"
+   },
+   {
+    "ref": "Ps.83.10",
+    "label": "Which perished at En–dor: they became as dung for the earth"
+   }
+  ],
+  "easton": "Endor",
+  "eastonSense": null,
+  "nave": null,
+  "keyRefs": [
+   "1Sam.28.7",
+   "Ps.83.9",
+   "Ps.83.10"
+  ],
+  "label": "",
+  "verses": [
+   "1Sam.28.7",
+   "1Sam.28.8",
+   "1Sam.28.12",
+   "1Sam.28.21"
+  ],
+  "nameVerses": [],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“Then said Saul unto his servants, Seek me a woman that hath a familiar spirit, that I may go to her, and enquire of her. And his servants said to…” (1 Sam 28:7); “Do unto them as unto the Midianites; as to Sisera, as to Jabin, at the brook of Kison:” (Ps 83:9)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ }
+}

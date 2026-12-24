@@ -1,1 +1,5290 @@
-{"absalom":{"id":"absalom","name":"Absalom","title":"Prince","names":["Absalom"],"aliases":[],"role":"prince","meaning":"Father of peace","summary":"Son of David who rebelled.","testament":"OT","era":"Kingdom","books":["2Sam","1Kgs","Exod","Rom"],"family":[{"rel":"Parent","id":"david"}],"timeline":[{"ref":"2Sam.3.3","label":"The third, Absalom the son of Maacah the daughter of Talmai…","stage":"prince"},{"ref":"2Sam.13.23","label":"It came to pass after two full years…","stage":"prince"},{"ref":"2Sam.14.25","label":"In all Israel there was none to be so much praised…","stage":"prince"},{"ref":"2Sam.14.26","label":"When he polled his head…","stage":"prince"},{"ref":"2Sam.14.28","label":"Absalom dwelt two full years in Jerusalem…","stage":"prince"},{"ref":"2Sam.18.33","label":"As he went, thus he said…","stage":"rebel"}],"easton":"Absalom","eastonSense":null,"nave":"Absalom","keyRefs":["2Sam.3.3","2Sam.14.25","2Sam.14.26","2Sam.13.23","2Sam.14.28","2Sam.18.33"],"label":"","lifeStages":[{"id":"prince","label":"Handsome prince","portrait":"art/stages/absalom-prince.webp"},{"id":"rebel","label":"Rebellion","portrait":"art/stages/absalom-rebel.webp"}],"verses":["2Sam.3.3","2Sam.13.1","2Sam.13.4","2Sam.13.20","2Sam.13.22","2Sam.13.23","2Sam.13.24","2Sam.13.25","2Sam.13.26","2Sam.13.27","2Sam.13.28","2Sam.13.29","2Sam.13.30","2Sam.13.32","2Sam.13.34","2Sam.13.37","2Sam.13.38","2Sam.13.39","2Sam.14.1","2Sam.14.21","2Sam.14.23","2Sam.14.24","2Sam.14.25","2Sam.14.27","2Sam.14.28","2Sam.14.29","2Sam.14.30","2Sam.14.31","2Sam.14.32","2Sam.14.33","2Sam.15.1","2Sam.15.2","2Sam.15.3","2Sam.15.4","2Sam.15.5","2Sam.15.6","2Sam.15.7","2Sam.15.9","2Sam.15.10","2Sam.15.11","2Sam.15.12","2Sam.15.13","2Sam.15.14","2Sam.15.31","2Sam.15.34","2Sam.15.37","2Sam.16.8","2Sam.16.15","2Sam.16.16","2Sam.16.17","2Sam.16.18","2Sam.16.20","2Sam.16.21","2Sam.16.22","2Sam.16.23","2Sam.17.1","2Sam.17.4","2Sam.17.5","2Sam.17.6","2Sam.17.7","2Sam.17.9","2Sam.17.14","2Sam.17.15","2Sam.17.18","2Sam.17.20","2Sam.17.24","2Sam.17.25","2Sam.17.26","2Sam.18.5","2Sam.18.9","2Sam.18.10","2Sam.18.12","2Sam.18.14","2Sam.18.15","2Sam.18.17","2Sam.18.18","2Sam.18.29","2Sam.18.32","2Sam.18.33","2Sam.19.1","2Sam.19.4","2Sam.19.6","2Sam.19.9","2Sam.19.10","2Sam.20.6","1Kgs.1.6","1Kgs.2.7","1Kgs.2.28"],"nameVerses":["2Sam.3.3","2Sam.13.1","2Sam.13.4","2Sam.13.20","2Sam.13.22","2Sam.13.23","2Sam.13.24","2Sam.13.25","2Sam.13.26","2Sam.13.27","2Sam.13.28","2Sam.13.29","2Sam.13.30","2Sam.13.32","2Sam.13.34","2Sam.13.37","2Sam.13.38","2Sam.13.39","2Sam.14.1","2Sam.14.21","2Sam.14.23","2Sam.14.24","2Sam.14.25","2Sam.14.27","2Sam.14.28","2Sam.14.29","2Sam.14.30","2Sam.14.31","2Sam.14.32","2Sam.14.33","2Sam.15.1","2Sam.15.2","2Sam.15.3","2Sam.15.4","2Sam.15.5","2Sam.15.6","2Sam.15.7","2Sam.15.9","2Sam.15.10","2Sam.15.11","2Sam.15.12","2Sam.15.13","2Sam.15.14","2Sam.15.31","2Sam.15.34","2Sam.15.37","2Sam.16.8","2Sam.16.15","2Sam.16.16","2Sam.16.17","2Sam.16.18","2Sam.16.20","2Sam.16.21","2Sam.16.22","2Sam.16.23","2Sam.17.1","2Sam.17.4","2Sam.17.5","2Sam.17.6","2Sam.17.7","2Sam.17.9","2Sam.17.14","2Sam.17.15","2Sam.17.18","2Sam.17.20","2Sam.17.24","2Sam.17.25","2Sam.17.26","2Sam.18.5","2Sam.18.9","2Sam.18.10","2Sam.18.12","2Sam.18.14","2Sam.18.15","2Sam.18.17","2Sam.18.18","2Sam.18.29","2Sam.18.32","2Sam.18.33","2Sam.19.1","2Sam.19.4","2Sam.19.6","2Sam.19.9","2Sam.19.10","2Sam.20.6","1Kgs.1.6","1Kgs.2.7","1Kgs.2.28"]},"abigail":{"id":"abigail","name":"Abigail","title":"Wife of David","names":["Abigail"],"aliases":[],"role":"wife of David","meaning":"The father's joy","summary":"Wise wife of David.","testament":"OT","era":"Kingdom","books":["1Sam","1Chr","2Sam"],"family":[{"rel":"Spouse","id":"david"}],"timeline":[{"ref":"1Sam.25.3","label":"The name of his wife Abigail…"},{"ref":"1Sam.25.14","label":"One of the young men told Abigail…"},{"ref":"1Sam.27.3","label":"David dwelt with Achish at Gath…"}],"easton":"Abigail","eastonSense":null,"nave":"Abigail","keyRefs":["1Sam.25.3","1Sam.25.14","1Sam.27.3"],"label":"","verses":["1Sam.25.3","1Sam.25.14","1Sam.25.18","1Sam.25.20","1Sam.25.23","1Sam.25.32","1Sam.25.36","1Sam.25.39","1Sam.25.40","1Sam.25.42","1Sam.25.43","1Sam.27.3","1Sam.30.5","2Sam.2.2","2Sam.3.3","2Sam.17.25","1Chr.2.16","1Chr.2.17","1Chr.3.1"],"nameVerses":["1Sam.25.3","1Sam.25.14","1Sam.25.18","1Sam.25.20","1Sam.25.23","1Sam.25.32","1Sam.25.36","1Sam.25.39","1Sam.25.40","1Sam.25.42","1Sam.25.43","1Sam.27.3","1Sam.30.5","2Sam.2.2","2Sam.3.3","2Sam.17.25","1Chr.2.16","1Chr.2.17","1Chr.3.1"]},"ahab":{"id":"ahab","name":"Ahab","title":"King","names":["Ahab"],"aliases":[],"role":"king","meaning":"Uncle, or father's brother","summary":"King of Israel opposed by Elijah.","testament":"OT","era":"Kingdom","books":["1Kgs","2Kgs","2Chr","Mic","Jer"],"family":[{"rel":"Spouse","id":"jezebel"},{"rel":"Opponent","id":"elijah"}],"timeline":[{"ref":"Mic.6.16","label":"The statutes of Omri are kept…"},{"ref":"2Kgs.8.18","label":"He walked in the way of the kings of Israel…"},{"ref":"1Kgs.21.19","label":"Thou shalt speak unto him…"},{"ref":"1Kgs.22.3","label":"The king of Israel said unto his servants…"},{"ref":"2Chr.22.3","label":"He also walked in the ways of the house of Ahab…"},{"ref":"Jer.29.21","label":"Thus saith the Lord of hosts…"}],"easton":"Ahab","eastonSense":null,"nave":"Ahab","keyRefs":["1Kgs.22.3","1Kgs.21.19","2Kgs.8.18","2Chr.22.3","Mic.6.16","Jer.29.21"],"label":"","verses":["1Kgs.16.28","1Kgs.16.29","1Kgs.16.30","1Kgs.16.32","1Kgs.16.33","1Kgs.16.34","1Kgs.17.1","1Kgs.18.1","1Kgs.18.2","1Kgs.18.3","1Kgs.18.5","1Kgs.18.6","1Kgs.18.9","1Kgs.18.12","1Kgs.18.15","1Kgs.18.16","1Kgs.18.17","1Kgs.18.20","1Kgs.18.41","1Kgs.18.42","1Kgs.18.44","1Kgs.18.45","1Kgs.18.46","1Kgs.19.1","1Kgs.20.2","1Kgs.20.9","1Kgs.20.10","1Kgs.20.13","1Kgs.20.14","1Kgs.20.15","1Kgs.20.33","1Kgs.20.34","1Kgs.21.1","1Kgs.21.2","1Kgs.21.3","1Kgs.21.4","1Kgs.21.6","1Kgs.21.8","1Kgs.21.15","1Kgs.21.16","1Kgs.21.18","1Kgs.21.20","1Kgs.21.21","1Kgs.21.24","1Kgs.21.25","1Kgs.21.27","1Kgs.21.29","1Kgs.22.20","1Kgs.22.38","1Kgs.22.39","1Kgs.22.40","1Kgs.22.41","1Kgs.22.49","1Kgs.22.51","2Kgs.1.1","2Kgs.3.1","2Kgs.3.5","2Kgs.8.16","2Kgs.8.18","2Kgs.8.25","2Kgs.8.27","2Kgs.8.28","2Kgs.8.29","2Kgs.9.7","2Kgs.9.8","2Kgs.9.9","2Kgs.9.25","2Kgs.9.29","2Kgs.10.1","2Kgs.10.10","2Kgs.10.11","2Kgs.10.17","2Kgs.10.18","2Kgs.10.30","2Kgs.21.3","2Kgs.21.13","2Chr.18.1","2Chr.18.2","2Chr.18.3","2Chr.18.19","2Chr.21.6","2Chr.21.13","2Chr.22.3","2Chr.22.4","2Chr.22.5","2Chr.22.6","2Chr.22.7","2Chr.22.8","Jer.29.21","Jer.29.22","Mic.6.16"],"nameVerses":["1Kgs.16.28","1Kgs.16.29","1Kgs.16.30","1Kgs.16.32","1Kgs.16.33","1Kgs.16.34","1Kgs.17.1","1Kgs.18.1","1Kgs.18.2","1Kgs.18.3","1Kgs.18.5","1Kgs.18.6","1Kgs.18.9","1Kgs.18.12","1Kgs.18.15","1Kgs.18.16","1Kgs.18.17","1Kgs.18.20","1Kgs.18.41","1Kgs.18.42","1Kgs.18.44","1Kgs.18.45","1Kgs.18.46","1Kgs.19.1","1Kgs.20.2","1Kgs.20.9","1Kgs.20.10","1Kgs.20.13","1Kgs.20.14","1Kgs.20.15","1Kgs.20.33","1Kgs.20.34","1Kgs.21.1","1Kgs.21.2","1Kgs.21.3","1Kgs.21.4","1Kgs.21.6","1Kgs.21.8","1Kgs.21.15","1Kgs.21.16","1Kgs.21.18","1Kgs.21.20","1Kgs.21.21","1Kgs.21.24","1Kgs.21.25","1Kgs.21.27","1Kgs.21.29","1Kgs.22.20","1Kgs.22.38","1Kgs.22.39","1Kgs.22.40","1Kgs.22.41","1Kgs.22.49","1Kgs.22.51","2Kgs.1.1","2Kgs.3.1","2Kgs.3.5","2Kgs.8.16","2Kgs.8.18","2Kgs.8.25","2Kgs.8.27","2Kgs.8.28","2Kgs.8.29","2Kgs.9.7","2Kgs.9.8","2Kgs.9.9","2Kgs.9.25","2Kgs.9.29","2Kgs.10.1","2Kgs.10.10","2Kgs.10.11","2Kgs.10.17","2Kgs.10.18","2Kgs.10.30","2Kgs.21.3","2Kgs.21.13","2Chr.18.1","2Chr.18.2","2Chr.18.3","2Chr.18.19","2Chr.21.6","2Chr.21.13","2Chr.22.3","2Chr.22.4","2Chr.22.5","2Chr.22.6","2Chr.22.7","2Chr.22.8","Jer.29.21","Jer.29.22","Mic.6.16"]},"andrew":{"id":"andrew","name":"Andrew","title":"Apostle","names":["Andrew"],"aliases":[],"role":"apostle","meaning":"A strong man","summary":"Brother of Peter.","testament":"NT","era":"Gospels","books":["John","Matt","Mark"],"family":[{"rel":"Sibling","id":"peter"}],"timeline":[{"ref":"Mark.1.16","label":"As he walked by the sea of Galilee…"},{"ref":"Mark.1.17","label":"Jesus said unto them, Come ye after me…"},{"ref":"John.1.40","label":"One of the two which heard John speak…"},{"ref":"John.1.44","label":"Philip was of Bethsaida, the city of Andrew and Peter"},{"ref":"Matt.4.18","label":"Jesus, walking by the sea of Galilee…"},{"ref":"Matt.4.19","label":"He saith unto them, Follow me…"},{"ref":"John.6.8","label":"One of his disciples, Andrew…"},{"ref":"Matt.10.2","label":"The first, Simon, who is called Peter…"}],"easton":"Andrew","eastonSense":null,"nave":"Andrew","keyRefs":["John.1.44","Matt.4.18","Matt.10.2","John.1.40","Matt.4.19","Mark.1.16"],"label":"","verses":["Matt.4.18","Matt.10.2","Mark.1.16","Mark.1.29","Mark.3.18","Mark.13.3","John.1.40","John.1.42","John.1.44","John.6.8","John.12.22"],"nameVerses":["Matt.4.18","Matt.10.2","Mark.1.16","Mark.1.29","Mark.3.18","Mark.13.3","John.1.40","John.1.42","John.1.44","John.6.8","John.12.22"]},"apollos":{"id":"apollos","name":"Apollos","title":"Teacher","names":["Apollos"],"aliases":[],"role":"teacher","meaning":"One who destroys; destroyer","summary":"Eloquent teacher instructed by Priscilla and Aquila.","testament":"NT","era":"Church","books":["Acts","1Cor"],"family":[],"timeline":[{"ref":"1Cor.1.12","label":"I of Apollos; and I of Cephas…"},{"ref":"1Cor.3.4","label":"Another, I am of Apollos…"},{"ref":"1Cor.3.22","label":"Whether Paul, or Apollos, or Cephas…"},{"ref":"Acts.18.24","label":"A certain Jew named Apollos…"},{"ref":"Acts.18.27","label":"When he was disposed to pass into Achaia…"},{"ref":"Acts.19.1","label":"It came to pass, that…"}],"easton":"Apollos","eastonSense":null,"nave":"Apollos","keyRefs":["Acts.18.24","Acts.18.27","Acts.19.1","1Cor.1.12","1Cor.3.4","1Cor.3.22"],"label":"","verses":["Acts.18.24","Acts.18.27","Acts.19.1","1Cor.1.12","1Cor.3.4","1Cor.3.5","1Cor.3.6","1Cor.3.22","1Cor.4.6","1Cor.16.12"],"nameVerses":["Acts.18.24","Acts.18.27","Acts.19.1","1Cor.1.12","1Cor.3.4","1Cor.3.5","1Cor.3.6","1Cor.3.22","1Cor.4.6","1Cor.16.12"]},"aquila":{"id":"aquila","name":"Aquila","title":"Tentmaker","names":["Aquila"],"aliases":[],"role":"tentmaker","meaning":"An eagle","summary":"Husband of Priscilla.","testament":"NT","era":"Church","books":["Acts","1Cor","Rom","2Tim"],"family":[{"rel":"Spouse","id":"priscilla"}],"timeline":[{"ref":"2Tim.4.19","label":"Salute Prisca and Aquila, and the household of Onesiphorus"},{"ref":"Rom.16.3","label":"Greet Priscilla and Aquila my helpers in Christ Jesus…"},{"ref":"1Cor.16.19","label":"Aquila and Priscilla salute you much in the Lord…"},{"ref":"Acts.18.2","label":"Found a certain Jew named Aquila…"},{"ref":"Acts.18.18","label":"Paul after this tarried there yet a good while…"},{"ref":"Acts.18.26","label":"Whom when Aquila and Priscilla had heard…"}],"easton":"Aquila","eastonSense":null,"nave":null,"keyRefs":["Acts.18.2","Acts.18.18","Acts.18.26","1Cor.16.19","Rom.16.3","2Tim.4.19"],"label":"","verses":["Acts.18.2","Acts.18.18","Acts.18.19","Acts.18.26","Rom.16.3","1Cor.16.19","2Tim.4.19"],"nameVerses":["Acts.18.2","Acts.18.18","Acts.18.19","Acts.18.26","Rom.16.3","1Cor.16.19","2Tim.4.19"]},"ananias-damascus":{"id":"ananias-damascus","name":"Ananias","title":"Disciple","names":["Ananias"],"aliases":[],"role":"disciple","meaning":"Or Ananiah, the cloud of the Lord","summary":"Disciple who baptized Saul in Damascus.","testament":"NT","era":"Church","books":["Acts"],"family":[],"timeline":[{"ref":"Acts.9.10","label":"There was a certain disciple at Damascus…"},{"ref":"Acts.9.17","label":"Ananias went his way, and entered into the house…"},{"ref":"Acts.22.12","label":"One Ananias, a devout man according to the law…"}],"easton":"Ananias","eastonSense":2,"nave":"Ananias","keyRefs":["Acts.9.10","Acts.9.17","Acts.22.12"],"label":"disciple","verses":["Acts.9.10","Acts.9.12","Acts.9.13","Acts.9.17","Acts.22.12"],"nameVerses":["Acts.9.10","Acts.9.12","Acts.9.13","Acts.9.17","Acts.22.12"]},"asher":{"id":"asher","name":"Asher","title":"Patriarch","names":["Asher"],"aliases":[],"role":"patriarch","meaning":"Happiness","summary":"Son of Jacob.","testament":"OT","era":"Patriarchs","books":["Judg","Gen","Exod","Num","Josh","Luke"],"family":[],"timeline":[{"ref":"Exod.1.4","label":"Dan, and Naphtali, Gad, and Asher"},{"ref":"Judg.1.31","label":"Neither did Asher drive out the inhabitants of Accho…"},{"ref":"Judg.1.32","label":"The Asherites dwelt among the Canaanites…"},{"ref":"Num.2.27","label":"Those that encamp by him shall be the tribe of Asher…"},{"ref":"Luke.2.36","label":"There was one Anna, a prophetess…"},{"ref":"Josh.19.24","label":"The fifth lot came out for the tribe of the children…"},{"ref":"Gen.30.13","label":"She called his name Asher"}],"easton":"Asher","eastonSense":null,"nave":"Asher","keyRefs":["Gen.30.13","Exod.1.4","Num.2.27","Josh.19.24","Judg.1.31","Judg.1.32"],"label":"","verses":["Gen.30.13","Gen.35.26","Gen.46.17","Gen.49.20","Exod.1.4","Num.1.13","Num.1.40","Num.1.41","Num.2.27","Num.7.72","Num.10.26","Num.13.13","Num.26.44","Num.26.46","Num.26.47","Num.34.27","Josh.17.7","Josh.17.10","Josh.17.11","Josh.19.24","Josh.19.31","Josh.19.34","Josh.21.6","Josh.21.30","Judg.1.31","Judg.5.17","Judg.6.35","Judg.7.23","Luke.2.36"],"nameVerses":["Gen.30.13","Gen.35.26","Gen.46.17","Gen.49.20","Exod.1.4","Num.1.13","Num.1.40","Num.1.41","Num.2.27","Num.7.72","Num.10.26","Num.13.13","Num.26.44","Num.26.46","Num.26.47","Num.34.27","Josh.17.7","Josh.17.10","Josh.17.11","Josh.19.24","Josh.19.31","Josh.19.34","Josh.21.6","Josh.21.30","Judg.1.31","Judg.5.17","Judg.6.35","Judg.7.23","Luke.2.36"]},"abner":{"id":"abner","name":"Abner","title":"Commander","names":["Abner"],"aliases":[],"role":"commander","meaning":"Father of light","summary":"Commander of Saul's army.","testament":"OT","era":"Kingdom","books":["2Sam","1Sam","1Kgs"],"family":[],"timeline":[{"ref":"2Sam.2.8","label":"Abner the son of Ner…"},{"ref":"2Sam.2.12","label":"Abner the son of Ner…"},{"ref":"1Kgs.2.32","label":"The Lord shall return his blood upon his own head…"},{"ref":"2Sam.3.27","label":"When Abner was returned to Hebron…"},{"ref":"2Sam.3.33","label":"The king lamented over Abner…"},{"ref":"1Sam.14.50","label":"The name of the captain of his host was Abner…"},{"ref":"1Sam.17.55","label":"When Saul saw David go forth against the Philistine…"},{"ref":"1Sam.17.57","label":"As David returned from the slaughter of the Philistine…"}],"easton":"Abner","eastonSense":null,"nave":"Abner","keyRefs":["1Sam.14.50","1Sam.17.55","1Sam.20.25","1Sam.17.57","2Sam.2.8","2Sam.2.12"],"label":"","verses":["1Sam.14.50","1Sam.14.51","1Sam.17.55","1Sam.17.57","1Sam.20.25","1Sam.26.5","1Sam.26.7","1Sam.26.14","1Sam.26.15","2Sam.2.8","2Sam.2.12","2Sam.2.14","2Sam.2.17","2Sam.2.19","2Sam.2.20","2Sam.2.21","2Sam.2.22","2Sam.2.23","2Sam.2.24","2Sam.2.25","2Sam.2.26","2Sam.2.29","2Sam.2.30","2Sam.2.31","2Sam.3.6","2Sam.3.7","2Sam.3.8","2Sam.3.9","2Sam.3.11","2Sam.3.12","2Sam.3.16","2Sam.3.17","2Sam.3.19","2Sam.3.20","2Sam.3.21","2Sam.3.22","2Sam.3.23","2Sam.3.24","2Sam.3.25","2Sam.3.26","2Sam.3.27","2Sam.3.28","2Sam.3.30","2Sam.3.31","2Sam.3.32","2Sam.3.33","2Sam.3.37","2Sam.4.1","2Sam.4.12","1Kgs.2.5","1Kgs.2.32"],"nameVerses":["1Sam.14.50","1Sam.14.51","1Sam.17.55","1Sam.17.57","1Sam.20.25","1Sam.26.5","1Sam.26.7","1Sam.26.14","1Sam.26.15","2Sam.2.8","2Sam.2.12","2Sam.2.14","2Sam.2.17","2Sam.2.19","2Sam.2.20","2Sam.2.21","2Sam.2.22","2Sam.2.23","2Sam.2.24","2Sam.2.25","2Sam.2.26","2Sam.2.29","2Sam.2.30","2Sam.2.31","2Sam.3.6","2Sam.3.7","2Sam.3.8","2Sam.3.9","2Sam.3.11","2Sam.3.12","2Sam.3.16","2Sam.3.17","2Sam.3.19","2Sam.3.20","2Sam.3.21","2Sam.3.22","2Sam.3.23","2Sam.3.24","2Sam.3.25","2Sam.3.26","2Sam.3.27","2Sam.3.28","2Sam.3.30","2Sam.3.31","2Sam.3.32","2Sam.3.33","2Sam.3.37","2Sam.4.1","2Sam.4.12","1Kgs.2.5","1Kgs.2.32"]},"abishai":{"id":"abishai","name":"Abishai","title":"Warrior","names":["Abishai"],"aliases":[],"role":"warrior","meaning":"The present of my father","summary":"Brother of Joab.","testament":"OT","era":"Kingdom","books":["2Sam","1Chr","1Sam"],"family":[],"timeline":[{"ref":"1Chr.2.16","label":"Abishai, and Joab, and Asahel…"},{"ref":"2Sam.2.18","label":"There were three sons of Zeruiah there…"},{"ref":"1Chr.11.21","label":"Of the three, he was more honourable than the two…"},{"ref":"2Sam.18.2","label":"David sent forth a third part of the people under the…"},{"ref":"2Sam.18.5","label":"The king commanded Joab and Abishai and Ittai…"},{"ref":"2Sam.18.12","label":"In our hearing the king charged thee and Abishai and Ittai…"},{"ref":"2Sam.23.18","label":"Abishai, the brother of Joab…"},{"ref":"1Sam.26.5","label":"David arose, and came to the place where Saul had pitched…"}],"easton":"Abishai","eastonSense":null,"nave":"Abishai","keyRefs":["2Sam.2.18","1Chr.2.16","1Sam.26.5","2Sam.18.2","2Sam.18.5","2Sam.18.12"],"label":"","verses":["1Sam.26.6","1Sam.26.7","1Sam.26.8","1Sam.26.9","2Sam.2.18","2Sam.2.24","2Sam.3.30","2Sam.10.10","2Sam.10.14","2Sam.16.9","2Sam.16.11","2Sam.18.2","2Sam.18.5","2Sam.18.12","2Sam.19.21","2Sam.20.6","2Sam.20.10","2Sam.21.17","2Sam.23.18","1Chr.2.16","1Chr.11.20","1Chr.18.12","1Chr.19.11","1Chr.19.15"],"nameVerses":["1Sam.26.6","1Sam.26.7","1Sam.26.8","1Sam.26.9","2Sam.2.18","2Sam.2.24","2Sam.3.30","2Sam.10.10","2Sam.10.14","2Sam.16.9","2Sam.16.11","2Sam.18.2","2Sam.18.5","2Sam.18.12","2Sam.19.21","2Sam.20.6","2Sam.20.10","2Sam.21.17","2Sam.23.18","1Chr.2.16","1Chr.11.20","1Chr.18.12","1Chr.19.11","1Chr.19.15"]},"asa":{"id":"asa","name":"Asa","title":"King","names":["Asa"],"aliases":[],"role":"king","meaning":"Physician; cure","summary":"King of Judah.","testament":"OT","era":"Kingdom","books":["1Kgs","Jer","2Chr"],"family":[],"timeline":[{"ref":"1Kgs.15.8","label":"Asa his son reigned in his stead"},{"ref":"2Chr.16.1","label":"In the six and thirtieth year of the reign of Asa…"},{"ref":"Jer.17.5","label":"Thus saith the Lord; Cursed be the man that trusteth in man…"}],"easton":"Asa","eastonSense":null,"nave":"Asa","keyRefs":["1Kgs.15.8","Jer.17.5","2Chr.16.1"],"label":"","verses":["1Kgs.15.8","1Kgs.15.9","1Kgs.15.11","1Kgs.15.13","1Kgs.15.14","1Kgs.15.16","1Kgs.15.17","1Kgs.15.18","1Kgs.15.20","1Kgs.15.22","1Kgs.15.23","1Kgs.15.24","1Kgs.15.25","1Kgs.15.28","1Kgs.15.32","1Kgs.15.33","1Kgs.16.8","1Kgs.16.10","1Kgs.16.15","1Kgs.16.23","1Kgs.16.29","1Kgs.22.41","1Kgs.22.43","1Kgs.22.46","2Chr.14.1","2Chr.14.2","2Chr.14.6","2Chr.14.8","2Chr.14.10","2Chr.14.11","2Chr.14.12","2Chr.14.13","2Chr.15.2","2Chr.15.8","2Chr.15.10","2Chr.15.16","2Chr.15.17","2Chr.15.19","2Chr.16.1","2Chr.16.2","2Chr.16.4","2Chr.16.6","2Chr.16.7","2Chr.16.10","2Chr.16.11","2Chr.16.12","2Chr.16.13","2Chr.17.1","2Chr.17.2","2Chr.20.32","2Chr.21.12","Jer.41.9"],"nameVerses":["1Kgs.15.8","1Kgs.15.9","1Kgs.15.11","1Kgs.15.13","1Kgs.15.14","1Kgs.15.16","1Kgs.15.17","1Kgs.15.18","1Kgs.15.20","1Kgs.15.22","1Kgs.15.23","1Kgs.15.24","1Kgs.15.25","1Kgs.15.28","1Kgs.15.32","1Kgs.15.33","1Kgs.16.8","1Kgs.16.10","1Kgs.16.15","1Kgs.16.23","1Kgs.16.29","1Kgs.22.41","1Kgs.22.43","1Kgs.22.46","2Chr.14.1","2Chr.14.2","2Chr.14.6","2Chr.14.8","2Chr.14.10","2Chr.14.11","2Chr.14.12","2Chr.14.13","2Chr.15.2","2Chr.15.8","2Chr.15.10","2Chr.15.16","2Chr.15.17","2Chr.15.19","2Chr.16.1","2Chr.16.2","2Chr.16.4","2Chr.16.6","2Chr.16.7","2Chr.16.10","2Chr.16.11","2Chr.16.12","2Chr.16.13","2Chr.17.1","2Chr.17.2","2Chr.20.32","2Chr.21.12","Jer.41.9"]},"amos":{"id":"amos","name":"Amos","title":"Prophet","names":["Amos"],"aliases":[],"role":"prophet","meaning":"Loading; weighty","summary":"Shepherd prophet of justice.","testament":"OT","era":"Kingdom","books":["Amos","Zech","Joel","Acts"],"family":[],"timeline":[{"ref":"Amos.1.1","label":"The words of Amos, who was among the herdmen of Tekoa…"},{"ref":"Joel.3.16","label":"The Lord also shall roar out of Zion…"},{"ref":"Amos.7.14","label":"Answered Amos, and said to Amaziah…"},{"ref":"Amos.7.15","label":"The Lord took me as I followed the flock…"},{"ref":"Acts.7.42","label":"God turned, and gave them up to worship the host of heaven…"},{"ref":"Zech.14.5","label":"Ye shall flee to the valley of the mountains…"}],"easton":"Amos","eastonSense":null,"nave":"Amos","keyRefs":["Amos.1.1","Amos.7.14","Amos.7.15","Zech.14.5","Joel.3.16","Acts.7.42"],"label":"","verses":["Amos.1.1","Amos.7.8","Amos.7.10","Amos.7.11","Amos.7.12","Amos.7.14","Amos.8.2"],"nameVerses":["Amos.1.1","Amos.7.8","Amos.7.10","Amos.7.11","Amos.7.12","Amos.7.14","Amos.8.2"]},"abednego":{"id":"abednego","name":"Abed-nego","title":"Exile","names":["Abed-nego","Azariah"],"aliases":["Azariah"],"role":"exile","meaning":"Servant of light; shining","summary":"Friend of Daniel saved from the furnace.","testament":"OT","era":"Exile","books":["Dan"],"family":[{"rel":"Companion","id":"shadrach"},{"rel":"Companion","id":"meshach"},{"rel":"Companion","id":"daniel"}],"timeline":[{"ref":"Dan.2.49","label":"Daniel requested of the king…"}],"easton":"Abednego","eastonSense":null,"nave":"Abed-Nego","keyRefs":["Dan.2.49"],"label":"","verses":["Dan.1.6","Dan.1.7","Dan.1.11","Dan.1.19","Dan.2.17","Dan.2.49","Dan.3.12","Dan.3.13","Dan.3.14","Dan.3.16","Dan.3.19","Dan.3.20","Dan.3.22","Dan.3.23","Dan.3.26","Dan.3.28","Dan.3.29","Dan.3.30"],"nameVerses":["Dan.1.6","Dan.1.7","Dan.1.11","Dan.1.19","Dan.2.17","Dan.2.49","Dan.3.12","Dan.3.13","Dan.3.14","Dan.3.16","Dan.3.19","Dan.3.20","Dan.3.22","Dan.3.23","Dan.3.26","Dan.3.28","Dan.3.29","Dan.3.30"]},"abimelech":{"id":"abimelech","name":"Abimelech","title":"King","names":["Abimelech"],"aliases":[],"role":"king","meaning":"Father of the king","summary":"Son of Gideon who killed his brothers.","testament":"OT","era":"Judges","books":["Gen","Judg","1Chr","2Sam","1Sam"],"family":[],"timeline":[{"ref":"Judg.8.31","label":"And his concubine that was in Shechem, she also bare…"},{"ref":"Judg.9.1","label":"And Abimelech the son of Jerubbaal went to Shechem unto…"},{"ref":"Judg.9.50","label":"Then went Abimelech to Thebez, and encamped against Thebez, and…"},{"ref":"2Sam.11.21","label":"Who smote Abimelech the son of Jerubbesheth? did not a…"}],"easton":"Abimelech","eastonSense":null,"nave":"Abimelech","keyRefs":["Judg.8.31","Judg.9.1","Judg.9.50","2Sam.11.21"],"label":"King","verses":["Judg.8.31","Judg.9.1","Judg.9.3","Judg.9.4","Judg.9.6","Judg.9.16","Judg.9.18","Judg.9.19","Judg.9.20","Judg.9.21","Judg.9.22","Judg.9.23","Judg.9.24","Judg.9.25","Judg.9.27","Judg.9.28","Judg.9.29","Judg.9.31","Judg.9.34","Judg.9.35","Judg.9.38","Judg.9.39","Judg.9.40","Judg.9.41","Judg.9.42","Judg.9.44","Judg.9.45","Judg.9.47","Judg.9.48","Judg.9.49","Judg.9.50","Judg.9.52","Judg.9.53","Judg.9.54","Judg.9.55","Judg.9.56","Judg.10.1"],"nameVerses":["Judg.8.31","Judg.9.1","Judg.9.3","Judg.9.4","Judg.9.6","Judg.9.16","Judg.9.18","Judg.9.19","Judg.9.20","Judg.9.21","Judg.9.22","Judg.9.23","Judg.9.24","Judg.9.25","Judg.9.27","Judg.9.28","Judg.9.29","Judg.9.31","Judg.9.34","Judg.9.35","Judg.9.38","Judg.9.39","Judg.9.40","Judg.9.41","Judg.9.42","Judg.9.44","Judg.9.45","Judg.9.47","Judg.9.48","Judg.9.49","Judg.9.50","Judg.9.52","Judg.9.53","Judg.9.54","Judg.9.55","Judg.9.56","Judg.10.1"]},"anna":{"id":"anna","name":"Anna","title":"Prophetess","names":["Anna"],"aliases":[],"role":"prophetess","meaning":"Gracious; one who gives","summary":"Prophetess who saw the infant Jesus.","testament":"NT","era":"Gospels","books":["Luke","2Chr"],"family":[],"timeline":[{"ref":"Luke.2.36","label":"There was one Anna, a prophetess…"},{"ref":"Luke.2.37","label":"She was a widow of about fourscore and four years…"},{"ref":"2Chr.34.22","label":"Hilkiah, and they that the king had appointed…"}],"easton":"Anna","eastonSense":null,"nave":"Anna","keyRefs":["2Chr.34.22","Luke.2.36","Luke.2.37"],"label":"","verses":["Luke.2.36"],"nameVerses":["Luke.2.36"],"scenes":["luke-2-nativity"]},"ananias-jerusalem":{"id":"ananias-jerusalem","name":"Ananias","title":"Man","names":["Ananias"],"aliases":[],"role":"man","meaning":"Or Ananiah, the cloud of the Lord","summary":"Husband of Sapphira.","testament":"NT","era":"Church","books":["Acts"],"family":[{"rel":"Spouse","id":"sapphira"}],"timeline":[{"ref":"Acts.5.1","label":"A certain man named Ananias…"},{"ref":"Acts.5.3","label":"Peter said, Ananias, why hath Satan filled thine heart to lie…"},{"ref":"Acts.5.5","label":"Ananias hearing these words fell down…"}],"easton":"Ananias","eastonSense":1,"nave":"Ananias","keyRefs":["Acts.5.1","Acts.5.3","Acts.5.5"],"label":"man","verses":["Acts.5.1","Acts.5.3","Acts.5.5"],"nameVerses":["Acts.5.1","Acts.5.3","Acts.5.5"]},"agrippa":{"id":"agrippa","name":"Agrippa","title":"King","names":["Agrippa"],"aliases":[],"role":"king","meaning":"One who causes great pain at his birth","summary":"King who heard Paul's defense.","testament":"NT","era":"Church","books":["Acts"],"family":[],"timeline":[{"ref":"Acts.12.1","label":"About that time Herod the king stretched forth his hands to…"},{"ref":"Acts.12.23","label":"Immediately the angel of the Lord smote him…"}],"easton":"Agrippa I.","eastonSense":null,"nave":"Agrippa","keyRefs":["Acts.12.1","Acts.12.23"],"label":"","verses":["Acts.25.13","Acts.25.22","Acts.25.23","Acts.25.24","Acts.25.26","Acts.26.1","Acts.26.2","Acts.26.7","Acts.26.19","Acts.26.27","Acts.26.28","Acts.26.32"],"nameVerses":["Acts.25.13","Acts.25.22","Acts.25.23","Acts.25.24","Acts.25.26","Acts.26.1","Acts.26.2","Acts.26.7","Acts.26.19","Acts.26.27","Acts.26.28","Acts.26.32"]},"ahithophel":{"id":"ahithophel","name":"Ahithophel","title":"David's counselor","names":["Ahithophel"],"aliases":[],"role":"David's counselor","meaning":"Brother of ruin or folly","summary":"David's trusted counselor who joined Absalom's revolt; when his advice was rejected he went home and hanged himself (2Sam 15–17).","testament":"OT","era":"Kingdom","books":["2Sam","Ps","1Chr"],"family":[{"id":"absalom","rel":"Counseled"},{"id":"david","rel":"Betrayed"}],"timeline":[{"ref":"2Sam.15.1","label":"It came to pass after this…"},{"ref":"2Sam.15.12","label":"Absalom sent for Ahithophel the Gilonite…"},{"ref":"2Sam.15.31","label":"One told David, saying, Ahithophel is among the conspirators with Absalom…"},{"ref":"2Sam.15.34","label":"Mayest thou for me defeat the counsel of Ahithophel"},{"ref":"2Sam.16.20","label":"Said Absalom to Ahithophel, Give counsel among you what we shall…"},{"ref":"2Sam.17.1","label":"Ahithophel said unto Absalom, Let me now choose out twelve thousand men…"},{"ref":"2Sam.17.23","label":"When Ahithophel saw that his counsel was not followed…"},{"ref":"Ps.41.9","label":"Mine own familiar friend, in whom I trusted…"}],"easton":"Ahithophel","eastonSense":null,"nave":"Ahithophel","keyRefs":["2Sam.15.1","2Sam.15.12","2Sam.15.31","2Sam.17.1","2Sam.15.34","2Sam.16.15"],"label":"","verses":["2Sam.15.12","2Sam.15.31","2Sam.15.34","2Sam.16.15","2Sam.16.20","2Sam.16.21","2Sam.16.23","2Sam.17.1","2Sam.17.6","2Sam.17.7","2Sam.17.14","2Sam.17.15","2Sam.17.21","2Sam.17.23","2Sam.23.34","1Chr.27.33","1Chr.27.34"],"nameVerses":["2Sam.15.12","2Sam.15.31","2Sam.15.34","2Sam.16.15","2Sam.16.20","2Sam.16.21","2Sam.16.23","2Sam.17.1","2Sam.17.6","2Sam.17.7","2Sam.17.14","2Sam.17.15","2Sam.17.21","2Sam.17.23","2Sam.23.34","1Chr.27.33","1Chr.27.34"]},"alphaeus":{"id":"alphaeus","name":"Alphaeus","title":"Father of James the apostle","names":["Alphaeus"],"aliases":[],"role":"Father of James the apostle","meaning":"Successor; chief","summary":"Father of James, one of the twelve, and perhaps of Levi (Matthew) (Matt 10:3, Mark 2:14).","testament":"NT","era":"Gospels","books":["Mark","Matt","Luke"],"family":[],"timeline":[{"ref":"Matt.10.3","label":"Philip, and Bartholomew; Thomas, and Matthew the publican…"},{"ref":"Mark.2.14","label":"As he passed by, he saw Levi the son of Alpheus…"},{"ref":"Mark.3.18","label":"Andrew, and Philip, and Bartholomew…"}],"easton":"Alphaeus","eastonSense":null,"nave":"Alpheus (Alphaeus)","keyRefs":["Matt.10.3","Mark.2.14","Mark.3.18"],"label":"","verses":["Matt.10.3","Mark.2.14","Mark.3.18","Luke.6.15"],"nameVerses":["Matt.10.3","Mark.2.14","Mark.3.18","Luke.6.15"]},"annas":{"id":"annas","name":"Annas","title":"Former high priest","names":["Annas"],"aliases":[],"role":"Former high priest","meaning":"One who answers; humble","summary":"Former high priest, father-in-law of Caiaphas, before whom Jesus was first brought after his arrest (John 18:13).","testament":"NT","era":"Gospels","books":["John","Luke","Num"],"family":[{"id":"caiaphas","rel":"Father-in-law"}],"timeline":[{"ref":"Luke.3.2","label":"Annas and Caiaphas being the high priests…"},{"ref":"John.18.13","label":"Led him away to Annas first…"},{"ref":"John.18.19","label":"The high priest then asked Jesus of his disciples…"},{"ref":"John.18.24","label":"Annas had sent him bound unto Caiaphas the high priest"}],"easton":"Annas","eastonSense":null,"nave":"Annas","keyRefs":["John.18.13","John.18.19","John.18.24"],"label":"","verses":["Luke.3.2","John.18.13","John.18.24"],"nameVerses":["Luke.3.2","John.18.13","John.18.24"]},"asenath":{"id":"asenath","name":"Asenath","title":"Wife of Joseph","names":["Asenath"],"aliases":[],"role":"Wife of Joseph","meaning":"Peril; misfortune","summary":"Daughter of Potipherah, priest of On, given to Joseph as his wife; mother of Manasseh and Ephraim (Gen 41:45).","testament":"OT","era":"Patriarchs","books":["Gen"],"family":[{"id":"joseph","rel":"Husband"}],"timeline":[{"ref":"Gen.41.45","label":"He gave him to wife Asenath the daughter of Poti–pherah priest…"},{"ref":"Gen.41.50","label":"Unto Joseph were born two sons before the years of famine came…"},{"ref":"Gen.46.20","label":"Unto Joseph in the land of Egypt were born Manasseh and Ephraim…"}],"easton":"Asenath","eastonSense":null,"nave":"Asenath","keyRefs":["Gen.41.45","Gen.41.50","Gen.46.20"],"label":"","verses":["Gen.41.45","Gen.41.50","Gen.46.20"],"nameVerses":["Gen.41.45","Gen.41.50","Gen.46.20"]},"achsah":{"id":"achsah","name":"Achsah","title":"Daughter of Caleb","names":["Achsah"],"aliases":[],"role":"Daughter of Caleb","meaning":"Adorned; bursting the veil","summary":"Caleb's daughter, given to Othniel, who asked her father for springs of water (Josh 15:16–19).","testament":"OT","era":"Conquest","books":["Josh","1Chr","Judg"],"family":[{"id":"caleb","rel":"Father"},{"id":"othniel","rel":"Husband"}],"timeline":[{"ref":"Josh.15.16","label":"Caleb said, He that smiteth Kirjath–sepher…"},{"ref":"1Chr.2.49","label":"The daughter of Caleb was Achsah"}],"easton":"Achsah","eastonSense":null,"nave":"Achsah","keyRefs":["Josh.15.16","1Chr.2.49","Judg.1.9"],"label":"","verses":["Josh.15.16","Josh.15.17","Judg.1.12","Judg.1.13","1Chr.2.49"],"nameVerses":["Josh.15.16","Josh.15.17","Judg.1.12","Judg.1.13","1Chr.2.49"]},"achan":{"id":"achan","name":"Achan","title":"Took devoted things at Jericho","names":["Achan"],"aliases":[],"role":"Took devoted things at Jericho","meaning":"Or Achar, he that troubleth","summary":"Man of Judah who took goods devoted to destruction at Jericho, bringing defeat at Ai (Josh 7).","testament":"OT","era":"Conquest","books":["Josh","1Chr"],"family":[{"id":"joshua","rel":"Judged by"}],"timeline":[{"ref":"Josh.7.1","label":"Achan, the son of Carmi…"},{"ref":"Josh.22.20","label":"Did not Achan the son of Zerah commit a trespass in…"},{"ref":"1Chr.2.7","label":"The sons of Carmi; Achar…"}],"easton":"Achan","eastonSense":null,"nave":"Achan","keyRefs":["Josh.7.1","Josh.22.20"],"label":"","verses":["Josh.7.1","Josh.7.18","Josh.7.19","Josh.7.20","Josh.7.24","Josh.7.26","Josh.22.20"],"nameVerses":["Josh.7.1","Josh.7.18","Josh.7.19","Josh.7.20","Josh.7.24","Josh.7.26","Josh.22.20"]},"adonizedek":{"id":"adonizedek","name":"Adoni-zedec","title":"King of Jerusalem","names":["Adoni-zedec"],"aliases":[],"role":"King of Jerusalem","meaning":"Lord of righteousness","summary":"Amorite king of Jerusalem who led five kings against Gibeon and was defeated by Joshua (Josh 10).","testament":"OT","era":"Conquest","books":["Josh","Deut"],"family":[],"timeline":[{"ref":"Deut.21.23","label":"His body shall not remain all night upon the tree…"},{"ref":"Josh.10.1","label":"It came to pass, when Adoni–zedek king of Jerusalem had heard…"},{"ref":"Josh.10.3","label":"Adoni–zedek king of Jerusalem sent unto Hoham king of Hebron…"}],"easton":"Adoni-zedec","eastonSense":null,"nave":"Adoni-Zedek","keyRefs":["Josh.10.1","Josh.10.3"],"label":"","verses":[],"nameVerses":[]},"abimelech-shechem":{"id":"abimelech-shechem","name":"Abimelech","title":"Son of Gideon","names":["Abimelech"],"aliases":[],"role":"Son of Gideon","meaning":"Father of the king","summary":"Gideon's son by a concubine who killed his brothers and ruled Shechem until a woman dropped a millstone on his head (Judg 9).","testament":"OT","era":"Judges","books":["Judg"],"family":[{"id":"gideon","rel":"Father"}],"timeline":[{"ref":"Judg.8.31","label":"And his concubine that was in Shechem, she also bare…"},{"ref":"Judg.9.1","label":"And Abimelech the son of Jerubbaal went to Shechem unto…"},{"ref":"Judg.9.50","label":"Then went Abimelech to Thebez, and encamped against Thebez, and…"},{"ref":"2Sam.11.21","label":"Who smote Abimelech the son of Jerubbesheth? did not a…"}],"easton":"Abimelech","eastonSense":3,"nave":"Abimelech","keyRefs":["Judg.8.31","Judg.9.1","Judg.9.50","2Sam.11.21"],"label":"Son of Gideon","verses":["Judg.8.31","Judg.9.1","Judg.9.3","Judg.9.4","Judg.9.6","Judg.9.16","Judg.9.18","Judg.9.19","Judg.9.20","Judg.9.21","Judg.9.22","Judg.9.23","Judg.9.24","Judg.9.25","Judg.9.27","Judg.9.28","Judg.9.29","Judg.9.31","Judg.9.34","Judg.9.35","Judg.9.38","Judg.9.39","Judg.9.40","Judg.9.41","Judg.9.42","Judg.9.44","Judg.9.45","Judg.9.47","Judg.9.48","Judg.9.49","Judg.9.50","Judg.9.52","Judg.9.53","Judg.9.54","Judg.9.55","Judg.9.56","Judg.10.1"],"nameVerses":["Judg.8.31","Judg.9.1","Judg.9.3","Judg.9.4","Judg.9.6","Judg.9.16","Judg.9.18","Judg.9.19","Judg.9.20","Judg.9.21","Judg.9.22","Judg.9.23","Judg.9.24","Judg.9.25","Judg.9.27","Judg.9.28","Judg.9.29","Judg.9.31","Judg.9.34","Judg.9.35","Judg.9.38","Judg.9.39","Judg.9.40","Judg.9.41","Judg.9.42","Judg.9.44","Judg.9.45","Judg.9.47","Judg.9.48","Judg.9.49","Judg.9.50","Judg.9.52","Judg.9.53","Judg.9.54","Judg.9.55","Judg.9.56","Judg.10.1"]},"abinadab":{"id":"abinadab","name":"Abinadab","title":"Brother of David","names":["Abinadab"],"aliases":[],"role":"Brother of David","meaning":"Father of a vow, or of willingness","summary":"Second son of Jesse, who went to Saul's army with his brothers (1Sam 16:8).","testament":"OT","era":"Kingdom","books":["1Sam","1Chr","2Sam"],"family":[{"id":"david","rel":"Brother"},{"id":"jesse","rel":"Father"}],"timeline":[{"ref":"1Sam.7.1","label":"The men of Kirjath–jearim came…"},{"ref":"1Sam.7.2","label":"It came to pass, while the ark abode in Kirjath–jearim…"},{"ref":"1Sam.14.49","label":"The sons of Saul were Jonathan…"},{"ref":"1Sam.16.8","label":"Jesse called Abinadab, and made him pass before Samuel. And he said…"},{"ref":"1Sam.17.13","label":"The names of his three sons that went to the battle…"},{"ref":"1Sam.31.2","label":"The Philistines slew Jonathan, and Abinadab…"},{"ref":"1Chr.10.2","label":"The Philistines slew Jonathan, and Abinadab…"},{"ref":"1Chr.13.7","label":"They carried the ark of God in a new cart out…"}],"easton":"Abinadab","eastonSense":null,"nave":"Abinadab","keyRefs":["1Sam.16.8","1Sam.7.1","1Sam.7.2","1Sam.17.13","1Sam.31.2","1Sam.14.49"],"label":"","verses":["1Sam.7.1","1Sam.16.8","1Sam.17.13","1Sam.31.2","2Sam.6.3","2Sam.6.4","1Chr.2.13","1Chr.8.33","1Chr.9.39","1Chr.10.2","1Chr.13.7"],"nameVerses":["1Sam.7.1","1Sam.16.8","1Sam.17.13","1Sam.31.2","2Sam.6.3","2Sam.6.4","1Chr.2.13","1Chr.8.33","1Chr.9.39","1Chr.10.2","1Chr.13.7"]},"ahinoam":{"id":"ahinoam","name":"Ahinoam","title":"Wife of David","names":["Ahinoam"],"aliases":[],"role":"Wife of David","meaning":"Beauty of the brother; brother of motion","summary":"Woman of Jezreel, wife of David and mother of Amnon (1Sam 25:43).","testament":"OT","era":"Kingdom","books":["1Sam","2Sam"],"family":[{"id":"david","rel":"Husband"}],"timeline":[{"ref":"1Sam.14.50","label":"The name of Saul’s wife was Ahinoam…"},{"ref":"1Sam.25.43","label":"David also took Ahinoam of Jezreel…"},{"ref":"1Sam.27.3","label":"David dwelt with Achish at Gath…"},{"ref":"1Sam.30.5","label":"David’s two wives were taken captives…"},{"ref":"1Sam.30.18","label":"David recovered all that the Amalekites had carried away…"},{"ref":"2Sam.2.2","label":"David went up thither, and his two wives also…"},{"ref":"2Sam.3.2","label":"His firstborn was Amnon, of Ahinoam the Jezreelitess…"}],"easton":"Ahinoam","eastonSense":null,"nave":"Ahinoam","keyRefs":["1Sam.25.43","1Sam.14.50","1Sam.27.3","1Sam.30.5","1Sam.30.18"],"label":"","verses":["1Sam.14.50","1Sam.25.43","1Sam.27.3","1Sam.30.5","2Sam.2.2","2Sam.3.2"],"nameVerses":["1Sam.14.50","1Sam.25.43","1Sam.27.3","1Sam.30.5","2Sam.2.2","2Sam.3.2"]},"abishag":{"id":"abishag","name":"Abishag","title":"Shunammite who cared for David","names":["Abishag"],"aliases":[],"role":"Shunammite who cared for David","meaning":"Ignorance of the father","summary":"Young Shunammite woman who cared for the aged king David (1Kgs 1:3).","testament":"OT","era":"Kingdom","books":["1Kgs"],"family":[{"id":"david","rel":"Cared for"}],"timeline":[{"ref":"1Kgs.1.1","label":"King David was old and stricken in years…"},{"ref":"1Kgs.1.3","label":"They sought for a fair damsel throughout all the coasts of Israel…"},{"ref":"1Kgs.1.4","label":"The damsel was very fair…"},{"ref":"1Kgs.1.15","label":"Abishag the Shunammite ministered unto the king"},{"ref":"1Kgs.2.13","label":"Adonijah the son of Haggith came to Bath–sheba the mother of…"},{"ref":"1Kgs.2.17","label":"He said, Speak, I pray thee…"}],"easton":"Abishag","eastonSense":null,"nave":"Abishag","keyRefs":["1Kgs.1.3","1Kgs.1.4","1Kgs.1.15","1Kgs.2.17","1Kgs.1.1","1Kgs.2.13"],"label":"","verses":["1Kgs.1.3","1Kgs.1.15","1Kgs.2.17","1Kgs.2.21","1Kgs.2.22"],"nameVerses":["1Kgs.1.3","1Kgs.1.15","1Kgs.2.17","1Kgs.2.21","1Kgs.2.22"]},"adonijah":{"id":"adonijah","name":"Adonijah","title":"Son of David","names":["Adonijah"],"aliases":[],"role":"Son of David","meaning":"The Lord is my master","summary":"Son of David who tried to seize the throne as David lay dying, and was later executed by Solomon (1Kgs 1–2).","testament":"OT","era":"Kingdom","books":["1Kgs","2Sam","2Chr"],"family":[{"id":"david","rel":"Father"},{"id":"solomon","rel":"Brother"}],"timeline":[{"ref":"2Sam.3.4","label":"The fourth, Adonijah the son of Haggith…"},{"ref":"1Kgs.1.1","label":"King David was old and stricken in years…"},{"ref":"1Kgs.1.5","label":"Adonijah the son of Haggith exalted himself…"},{"ref":"1Kgs.1.6","label":"His father had not displeased him at any time in saying…"},{"ref":"1Kgs.2.13","label":"Adonijah the son of Haggith came to Bath–sheba the mother of…"}],"easton":"Adonijah","eastonSense":null,"nave":"Adonijah","keyRefs":["1Kgs.1.1","1Kgs.1.5","1Kgs.2.13","1Kgs.1.6"],"label":"","verses":["2Sam.3.4","1Kgs.1.5","1Kgs.1.6","1Kgs.1.7","1Kgs.1.8","1Kgs.1.9","1Kgs.1.11","1Kgs.1.13","1Kgs.1.18","1Kgs.1.24","1Kgs.1.25","1Kgs.1.41","1Kgs.1.42","1Kgs.1.43","1Kgs.1.49","1Kgs.1.50","1Kgs.1.51","1Kgs.1.53","1Kgs.2.13","1Kgs.2.17","1Kgs.2.19","1Kgs.2.21","1Kgs.2.22","1Kgs.2.23","1Kgs.2.24","1Kgs.2.25","1Kgs.2.28","2Chr.17.8"],"nameVerses":["2Sam.3.4","1Kgs.1.5","1Kgs.1.6","1Kgs.1.7","1Kgs.1.8","1Kgs.1.9","1Kgs.1.11","1Kgs.1.13","1Kgs.1.18","1Kgs.1.24","1Kgs.1.25","1Kgs.1.41","1Kgs.1.42","1Kgs.1.43","1Kgs.1.49","1Kgs.1.50","1Kgs.1.51","1Kgs.1.53","1Kgs.2.13","1Kgs.2.17","1Kgs.2.19","1Kgs.2.21","1Kgs.2.22","1Kgs.2.23","1Kgs.2.24","1Kgs.2.25","1Kgs.2.28","2Chr.17.8"]},"abiathar":{"id":"abiathar","name":"Abiathar","title":"Priest","names":["Abiathar"],"aliases":[],"role":"Priest","meaning":"Excellent father; father of the remnant","summary":"Priest who escaped Saul's massacre at Nob, served David, and was later removed by Solomon (1Sam 22:20, 1Kgs 2:27).","testament":"OT","era":"Kingdom","books":["1Sam","1Chr","2Sam"],"family":[{"id":"david","rel":"Served"}],"timeline":[{"ref":"1Sam.2.30","label":"The Lord God of Israel saith…"},{"ref":"1Sam.2.31","label":"The days come, that I will cut off thine arm…"},{"ref":"1Sam.22.20","label":"One of the sons of Ahimelech the son of Ahitub…"},{"ref":"1Sam.30.7","label":"David said to Abiathar the priest…"},{"ref":"1Kgs.2.27","label":"Solomon thrust out Abiathar from being priest unto the Lord…"},{"ref":"1Chr.15.11","label":"David called for Zadok and Abiathar the priests…"},{"ref":"1Chr.24.3","label":"David distributed them, both Zadok of the sons of Eleazar…"},{"ref":"1Chr.24.31","label":"These likewise cast lots over against their brethren the sons of…"}],"easton":"Abiathar","eastonSense":null,"nave":"Abiathar","keyRefs":["1Sam.22.20","1Kgs.2.27","1Sam.23.6","1Sam.30.7","1Sam.2.30","1Sam.22.9"],"label":"","verses":["1Sam.22.20","1Sam.22.21","1Sam.22.22","1Sam.23.6","1Sam.23.9","1Sam.30.7","2Sam.8.17","2Sam.15.24","2Sam.15.27","2Sam.15.29","2Sam.15.35","2Sam.15.36","2Sam.17.15","2Sam.19.11","2Sam.20.25","1Chr.15.11","1Chr.18.16","1Chr.24.6","1Chr.27.34"],"nameVerses":["1Sam.22.20","1Sam.22.21","1Sam.22.22","1Sam.23.6","1Sam.23.9","1Sam.30.7","2Sam.8.17","2Sam.15.24","2Sam.15.27","2Sam.15.29","2Sam.15.35","2Sam.15.36","2Sam.17.15","2Sam.19.11","2Sam.20.25","1Chr.15.11","1Chr.18.16","1Chr.24.6","1Chr.27.34"]},"asahel":{"id":"asahel","name":"Asahel","title":"Brother of Joab","names":["Asahel"],"aliases":[],"role":"Brother of Joab","meaning":"Creature of God","summary":"Swift brother of Joab, killed by Abner while pursuing him (2Sam 2:18–23).","testament":"OT","era":"Kingdom","books":["2Sam","1Chr","2Chr"],"family":[{"id":"joab","rel":"Brother"},{"id":"abner","rel":"Killed by"}],"timeline":[{"ref":"2Sam.2.18","label":"There were three sons of Zeruiah there…"},{"ref":"2Sam.2.19","label":"Asahel pursued after Abner; and in going he turned not to…"},{"ref":"2Sam.2.32","label":"They took up Asahel, and buried him in the sepulchre of…"},{"ref":"2Sam.3.27","label":"When Abner was returned to Hebron…"},{"ref":"2Sam.23.24","label":"Asahel the brother of Joab was one of the thirty…"},{"ref":"1Chr.2.16","label":"Abishai, and Joab, and Asahel…"},{"ref":"1Chr.11.26","label":"The valiant men of the armies were…"},{"ref":"1Chr.27.7","label":"The fourth captain for the fourth month was Asahel the brother…"}],"easton":"Asahel","eastonSense":null,"nave":"Asahel","keyRefs":["2Sam.2.18","2Sam.2.19","2Sam.23.24","2Sam.2.32","2Sam.3.27"],"label":"","verses":["2Sam.2.18","2Sam.2.19","2Sam.2.20","2Sam.2.21","2Sam.2.22","2Sam.2.23","2Sam.2.30","2Sam.2.32","2Sam.3.27","2Sam.3.30","2Sam.23.24","1Chr.2.16","1Chr.11.26","1Chr.27.7","2Chr.17.8","2Chr.31.13"],"nameVerses":["2Sam.2.18","2Sam.2.19","2Sam.2.20","2Sam.2.21","2Sam.2.22","2Sam.2.23","2Sam.2.30","2Sam.2.32","2Sam.3.27","2Sam.3.30","2Sam.23.24","1Chr.2.16","1Chr.11.26","1Chr.27.7","2Chr.17.8","2Chr.31.13"]},"araunah":{"id":"araunah","name":"Araunah","title":"Jebusite","names":["Araunah"],"aliases":[],"role":"Jebusite","meaning":"Ark; song; joyful cry","summary":"Jebusite whose threshing floor David bought to build an altar, later the temple site (2Sam 24:18–25).","testament":"OT","era":"Kingdom","books":["2Sam","1Chr","2Chr"],"family":[{"id":"david","rel":"Sold to"}],"timeline":[{"ref":"2Sam.24.16","label":"The angel of the Lord was by the threshingplace of Araunah…"},{"ref":"2Sam.24.18","label":"Gad came that day to David…"},{"ref":"2Sam.24.24","label":"The king said unto Araunah…"},{"ref":"1Chr.21.15","label":"God sent an angel unto Jerusalem to destroy it…"},{"ref":"1Chr.21.24","label":"King David said to Ornan…"},{"ref":"1Chr.21.25","label":"David gave to Ornan for the place six hundred shekels of…"}],"easton":"Araunah","eastonSense":null,"nave":"Araunah","keyRefs":["2Sam.24.18","2Sam.24.24","2Sam.24.16"],"label":"","verses":["2Sam.24.16","2Sam.24.18","2Sam.24.20","2Sam.24.21","2Sam.24.22","2Sam.24.23","2Sam.24.24"],"nameVerses":["2Sam.24.16","2Sam.24.18","2Sam.24.20","2Sam.24.21","2Sam.24.22","2Sam.24.23","2Sam.24.24"]},"ahijah":{"id":"ahijah","name":"Ahijah","title":"Prophet of Shiloh","names":["Ahijah"],"aliases":[],"role":"Prophet of Shiloh","meaning":"Same with Ahiah","summary":"Prophet who foretold the division of the kingdom to Jeroboam (1Kgs 11:29–39).","testament":"OT","era":"Kingdom","books":["1Kgs","1Chr","1Sam"],"family":[{"id":"jeroboam","rel":"Prophesied to"}],"timeline":[{"ref":"1Kgs.4.3","label":"Elihoreph and Ahiah, the sons of Shisha…"},{"ref":"1Kgs.11.29","label":"It came to pass at that time when Jeroboam went out…"},{"ref":"1Kgs.14.2","label":"Behold, there is Ahijah the prophet…"},{"ref":"1Kgs.14.3","label":"Take with thee ten loaves…"},{"ref":"1Kgs.15.27","label":"Baasha the son of Ahijah…"},{"ref":"1Kgs.15.33","label":"In the third year of Asa king of Judah began Baasha…"},{"ref":"1Chr.8.7","label":"Naaman, and Ahiah, and Gera…"},{"ref":"1Chr.11.36","label":"Hepher the Mecherathite, Ahijah the Pelonite…"}],"easton":"Ahijah","eastonSense":null,"nave":"Ahijah","keyRefs":["1Kgs.11.29","1Kgs.4.3","1Kgs.14.2","1Kgs.11.31","1Kgs.14.6","1Kgs.14.3"],"label":"","verses":["1Sam.14.3","1Sam.14.18","1Kgs.4.3","1Kgs.11.29","1Kgs.11.30","1Kgs.12.15","1Kgs.14.2","1Kgs.14.4","1Kgs.14.5","1Kgs.14.6","1Kgs.14.18","1Kgs.15.27","1Kgs.15.29","1Kgs.15.33","1Kgs.21.22","1Chr.2.25","1Chr.8.7","1Chr.11.36","1Chr.26.20"],"nameVerses":["1Sam.14.3","1Sam.14.18","1Kgs.4.3","1Kgs.11.29","1Kgs.11.30","1Kgs.12.15","1Kgs.14.2","1Kgs.14.4","1Kgs.14.5","1Kgs.14.6","1Kgs.14.18","1Kgs.15.27","1Kgs.15.29","1Kgs.15.33","1Kgs.21.22","1Chr.2.25","1Chr.8.7","1Chr.11.36","1Chr.26.20"]},"athaliah":{"id":"athaliah","name":"Athaliah","title":"Queen of Judah","names":["Athaliah"],"aliases":[],"role":"Queen of Judah","meaning":"The time of the Lord","summary":"Daughter of Ahab and Jezebel who seized Judah's throne and killed the royal heirs, except the infant Joash (2Kgs 11).","testament":"OT","era":"Kingdom","books":["2Kgs","2Chr","Ezra"],"family":[{"id":"ahab","rel":"Father"},{"id":"jezebel","rel":"Mother"},{"id":"joash-judah","rel":"Grandson"}],"timeline":[{"ref":"2Kgs.8.18","label":"He walked in the way of the kings of Israel…"},{"ref":"2Kgs.8.26","label":"His mother’s name was Athaliah…"},{"ref":"2Kgs.11.1","label":"When Athaliah the mother of Ahaziah saw that her son was dead…"},{"ref":"2Kgs.11.12","label":"He brought forth the king’s son…"},{"ref":"2Kgs.11.20","label":"They slew Athaliah with the sword beside the king’s house"},{"ref":"2Chr.21.6","label":"He walked in the way of the kings of Israel…"},{"ref":"2Chr.23.12","label":"When Athaliah heard the noise of the people running and praising…"},{"ref":"2Chr.23.15","label":"They laid hands on her…"}],"easton":"Athaliah","eastonSense":null,"nave":"Athaliah","keyRefs":["2Kgs.11.1","2Kgs.8.18","2Kgs.8.26","2Kgs.11.2","2Kgs.11.20","2Kgs.11.12"],"label":"","verses":["2Kgs.8.26","2Kgs.11.1","2Kgs.11.2","2Kgs.11.3","2Kgs.11.13","2Kgs.11.14","2Kgs.11.16","2Kgs.11.20","2Chr.22.2","2Chr.22.10","2Chr.22.11","2Chr.22.12","2Chr.23.12","2Chr.23.13","2Chr.23.15","2Chr.23.21","2Chr.24.7","Ezra.8.7"],"nameVerses":["2Kgs.8.26","2Kgs.11.1","2Kgs.11.2","2Kgs.11.3","2Kgs.11.13","2Kgs.11.14","2Kgs.11.16","2Kgs.11.20","2Chr.22.2","2Chr.22.10","2Chr.22.11","2Chr.22.12","2Chr.23.12","2Chr.23.13","2Chr.23.15","2Chr.23.21","2Chr.24.7","Ezra.8.7"]},"amaziah":{"id":"amaziah","name":"Amaziah","title":"King of Judah","names":["Amaziah"],"aliases":[],"role":"King of Judah","meaning":"The strength of the Lord","summary":"King of Judah who defeated Edom but turned from the LORD and was defeated by Joash of Israel (2Kgs 14).","testament":"OT","era":"Kingdom","books":["2Chr","2Kgs","1Chr"],"family":[{"id":"joash-israel","rel":"Defeated by"}],"timeline":[{"ref":"2Kgs.14.1","label":"In the second year of Joash son of Jehoahaz king of…"},{"ref":"2Kgs.14.8","label":"Amaziah sent messengers to Jehoash…"},{"ref":"2Kgs.14.20","label":"They brought him on horses…"},{"ref":"2Chr.25.3","label":"It came to pass, when the kingdom was established to him…"},{"ref":"2Chr.25.6","label":"He hired also an hundred thousand mighty men of valour out…"},{"ref":"2Chr.25.7","label":"There came a man of God to him…"},{"ref":"2Chr.25.14","label":"It came to pass, after that Amaziah was come from the…"},{"ref":"2Chr.25.27","label":"After the time that Amaziah did turn away from following the…"}],"easton":"Amaziah","eastonSense":null,"nave":"Amaziah","keyRefs":["2Kgs.14.1","2Chr.25.3","2Chr.25.5","2Chr.25.6","2Chr.25.7","2Chr.25.13"],"label":"","verses":["2Kgs.12.21","2Kgs.13.12","2Kgs.14.1","2Kgs.14.5","2Kgs.14.7","2Kgs.14.8","2Kgs.14.9","2Kgs.14.11","2Kgs.14.13","2Kgs.14.15","2Kgs.14.17","2Kgs.14.18","2Kgs.14.19","2Kgs.14.21","2Kgs.14.22","2Kgs.14.23","2Kgs.15.1","2Kgs.15.3","1Chr.3.12","1Chr.4.34","1Chr.6.45","2Chr.24.27","2Chr.25.1","2Chr.25.3","2Chr.25.5","2Chr.25.9","2Chr.25.10","2Chr.25.11","2Chr.25.13","2Chr.25.14","2Chr.25.15","2Chr.25.17","2Chr.25.18","2Chr.25.20","2Chr.25.21","2Chr.25.23","2Chr.25.25","2Chr.25.26","2Chr.25.27","2Chr.26.1","2Chr.26.2","2Chr.26.4"],"nameVerses":["2Kgs.12.21","2Kgs.13.12","2Kgs.14.1","2Kgs.14.5","2Kgs.14.7","2Kgs.14.8","2Kgs.14.9","2Kgs.14.11","2Kgs.14.13","2Kgs.14.15","2Kgs.14.17","2Kgs.14.18","2Kgs.14.19","2Kgs.14.21","2Kgs.14.22","2Kgs.14.23","2Kgs.15.1","2Kgs.15.3","1Chr.3.12","1Chr.4.34","1Chr.6.45","2Chr.24.27","2Chr.25.1","2Chr.25.3","2Chr.25.5","2Chr.25.9","2Chr.25.10","2Chr.25.11","2Chr.25.13","2Chr.25.14","2Chr.25.15","2Chr.25.17","2Chr.25.18","2Chr.25.20","2Chr.25.21","2Chr.25.23","2Chr.25.25","2Chr.25.26","2Chr.25.27","2Chr.26.1","2Chr.26.2","2Chr.26.4"]},"ahaz":{"id":"ahaz","name":"Ahaz","title":"King of Judah","names":["Ahaz"],"aliases":[],"role":"King of Judah","meaning":"One that takes or possesses","summary":"Wicked king of Judah who refused Isaiah's sign and turned to Assyria (2Kgs 16, Isa 7).","testament":"OT","era":"Kingdom","books":["2Kgs","2Chr","Isa"],"family":[{"id":"isaiah","rel":"Prophet in his day"}],"timeline":[{"ref":"2Kgs.15.38","label":"Ahaz his son reigned in his stead"},{"ref":"2Kgs.16.1","label":"In the seventeenth year of Pekah the son of Remaliah Ahaz…"},{"ref":"2Kgs.16.3","label":"He walked in the way of the kings of Israel…"},{"ref":"2Kgs.16.6","label":"At that time Rezin king of Syria recovered Elath to Syria…"},{"ref":"2Kgs.16.9","label":"The king of Assyria hearkened unto him…"},{"ref":"2Kgs.16.18","label":"The covert for the sabbath that they had built in the house…"},{"ref":"2Kgs.23.12","label":"The altars that were on the top of the upper chamber…"},{"ref":"2Chr.28.1","label":"Ahaz was twenty years old when he began to reign…"},{"ref":"2Chr.28.21","label":"Ahaz took away a portion out of the house of the Lord…"}],"easton":"Ahaz","eastonSense":null,"nave":"Ahaz","keyRefs":["2Kgs.16.1","Isa.7.1","2Kgs.16.7","2Kgs.16.9","2Kgs.23.12","2Kgs.15.38"],"label":"","verses":["2Kgs.15.38","2Kgs.16.1","2Kgs.16.2","2Kgs.16.5","2Kgs.16.7","2Kgs.16.8","2Kgs.16.10","2Kgs.16.11","2Kgs.16.15","2Kgs.16.16","2Kgs.16.17","2Kgs.16.19","2Kgs.16.20","2Kgs.17.1","2Kgs.18.1","2Kgs.20.11","2Kgs.23.12","2Chr.27.9","2Chr.28.1","2Chr.28.3","2Chr.28.5","2Chr.28.16","2Chr.28.19","2Chr.28.20","2Chr.28.21","2Chr.28.22","2Chr.28.23","2Chr.28.24","2Chr.28.26","2Chr.28.27","2Chr.29.19","Isa.1.1","Isa.7.1","Isa.7.2","Isa.7.3","Isa.7.10","Isa.7.12","Isa.14.28","Isa.38.8"],"nameVerses":["2Kgs.15.38","2Kgs.16.1","2Kgs.16.2","2Kgs.16.5","2Kgs.16.7","2Kgs.16.8","2Kgs.16.10","2Kgs.16.11","2Kgs.16.15","2Kgs.16.16","2Kgs.16.17","2Kgs.16.19","2Kgs.16.20","2Kgs.17.1","2Kgs.18.1","2Kgs.20.11","2Kgs.23.12","2Chr.27.9","2Chr.28.1","2Chr.28.3","2Chr.28.5","2Chr.28.16","2Chr.28.19","2Chr.28.20","2Chr.28.21","2Chr.28.22","2Chr.28.23","2Chr.28.24","2Chr.28.26","2Chr.28.27","2Chr.29.19","Isa.1.1","Isa.7.1","Isa.7.2","Isa.7.3","Isa.7.10","Isa.7.12","Isa.14.28","Isa.38.8"]},"amon-king":{"id":"amon-king","name":"Amon","title":"King of Judah","names":["Amon"],"aliases":[],"role":"King of Judah","meaning":"Faithful; true","summary":"Son of Manasseh, a wicked king of Judah killed by his servants (2Kgs 21:19–26).","testament":"OT","era":"Kingdom","books":["2Chr","2Kgs","1Kgs"],"family":[],"timeline":[{"ref":"2Kgs.21.18","label":"Amon his son reigned in his stead"},{"ref":"2Kgs.21.19","label":"Amon was twenty and two years old when he began to reign…"},{"ref":"2Chr.18.25","label":"The king of Israel said…"},{"ref":"2Chr.33.20","label":"Amon his son reigned in his stead"},{"ref":"2Chr.33.21","label":"Amon was two and twenty years old when he began to reign…"}],"easton":"Amon","eastonSense":null,"nave":"Amon","keyRefs":["2Kgs.21.19","2Chr.18.25","2Chr.33.20","2Chr.33.21"],"label":"","verses":["1Kgs.22.26","2Kgs.21.18","2Kgs.21.19","2Kgs.21.23","2Kgs.21.24","2Kgs.21.25","2Chr.18.25","2Chr.33.20","2Chr.33.21","2Chr.33.22","2Chr.33.23","2Chr.33.24","2Chr.33.25"],"nameVerses":["1Kgs.22.26","2Kgs.21.18","2Kgs.21.19","2Kgs.21.23","2Kgs.21.24","2Kgs.21.25","2Chr.18.25","2Chr.33.20","2Chr.33.21","2Chr.33.22","2Chr.33.23","2Chr.33.24","2Chr.33.25"]},"artaxerxes":{"id":"artaxerxes","name":"Artaxerxes","title":"King of Persia","names":["Artaxerxes"],"aliases":[],"role":"King of Persia","meaning":"The silence of light; fervent to spoil","summary":"Persian king who allowed Ezra and later Nehemiah to return to Jerusalem (Ezra 7, Neh 2).","testament":"OT","era":"Return","books":["Ezra","Neh"],"family":[{"id":"ezra","rel":"Sent"},{"id":"nehemiah","rel":"Sent"}],"timeline":[{"ref":"Ezra.4.7","label":"In the days of Artaxerxes wrote Bishlam…"},{"ref":"Ezra.7.1","label":"After these things, in the reign of Artaxerxes king of Persia…"},{"ref":"Neh.2.1","label":"It came to pass in the month Nisan…"},{"ref":"Neh.5.14","label":"From the time that I was appointed to be their governor…"}],"easton":"Artaxerxes","eastonSense":null,"nave":"Artaxerxes","keyRefs":["Ezra.7.1","Neh.2.1","Ezra.4.7"],"label":"","verses":["Ezra.4.7","Ezra.4.8","Ezra.4.11","Ezra.4.23","Ezra.6.14","Ezra.7.1","Ezra.7.7","Ezra.7.11","Ezra.7.12","Ezra.7.21","Ezra.8.1","Neh.2.1","Neh.5.14","Neh.13.6"],"nameVerses":["Ezra.4.7","Ezra.4.8","Ezra.4.11","Ezra.4.23","Ezra.6.14","Ezra.7.1","Ezra.7.7","Ezra.7.11","Ezra.7.12","Ezra.7.21","Ezra.8.1","Neh.2.1","Neh.5.14","Neh.13.6"]},"agur":{"id":"agur","name":"Agur","title":"Son of Jakeh","names":["Agur"],"aliases":[],"role":"Son of Jakeh","meaning":"Stranger; gathered together","summary":"Son of Jakeh whose words are recorded in Proverbs 30.","testament":"OT","era":"Kingdom","books":["Prov"],"family":[],"timeline":[{"ref":"Prov.30.1","label":"The words of Agur the son of Jakeh…"}],"easton":"Agur","eastonSense":null,"nave":"Agur","keyRefs":["Prov.30.1"],"label":"","verses":["Prov.30.1"],"nameVerses":["Prov.30.1"]},"abimelech-gerar":{"id":"abimelech-gerar","name":"Abimelech","title":"King of Gerar","names":["Abimelech"],"aliases":[],"role":"King of Gerar","meaning":"Father of the king","summary":"King of Gerar who took Sarah, then restored her to Abraham after God warned him (Gen 20).","testament":"OT","era":"Patriarchs","books":["Gen"],"family":[],"timeline":[{"ref":"Gen.20.2","label":"And Abraham said of Sarah his wife, She is my…"},{"ref":"Gen.21.22","label":"And it came to pass at that time, that Abimelech…"},{"ref":"Gen.26.1","label":"And there was a famine in the land, beside the…"},{"ref":"Gen.26.26","label":"Then Abimelech went to him from Gerar, and Ahuzzath one…"}],"easton":"Abimelech","eastonSense":1,"nave":"Abimelech","keyRefs":["Gen.20.2","Gen.21.22","Gen.26.1","Gen.26.26"],"label":"King of Gerar","verses":["Gen.20.2","Gen.20.3","Gen.20.4","Gen.20.6","Gen.20.8","Gen.20.9","Gen.20.10","Gen.20.14","Gen.20.15","Gen.20.17","Gen.20.18","Gen.21.22","Gen.21.25","Gen.21.26","Gen.21.27","Gen.21.29","Gen.21.32","Gen.26.1","Gen.26.8","Gen.26.9","Gen.26.10","Gen.26.11","Gen.26.16","Gen.26.26"],"nameVerses":["Gen.20.2","Gen.20.3","Gen.20.4","Gen.20.6","Gen.20.8","Gen.20.9","Gen.20.10","Gen.20.14","Gen.20.15","Gen.20.17","Gen.20.18","Gen.21.22","Gen.21.25","Gen.21.26","Gen.21.27","Gen.21.29","Gen.21.32","Gen.26.1","Gen.26.8","Gen.26.9","Gen.26.10","Gen.26.11","Gen.26.16","Gen.26.26"]},"ahimelech":{"id":"ahimelech","name":"Ahimelech","title":"Priest of Nob","names":["Ahimelech"],"aliases":[],"role":"Priest of Nob","meaning":"My brother is a king; my king's brother","summary":"Priest of Nob who gave David the holy bread and Goliath's sword and was killed by Doeg (1Sam 21–22).","testament":"OT","era":"Kingdom","books":["1Sam","1Chr","2Sam"],"family":[{"id":"david","rel":"Helped"},{"id":"doeg","rel":"Killed by"}],"timeline":[{"ref":"1Sam.14.3","label":"Ahiah, the son of Ahitub…"},{"ref":"1Sam.14.18","label":"Saul said unto Ahiah, Bring hither the ark of God. For…"},{"ref":"1Sam.21.1","label":"Came David to Nob to Ahimelech the priest…"},{"ref":"1Sam.22.9","label":"Answered Doeg the Edomite, which was set over the servants of Saul…"},{"ref":"1Sam.22.20","label":"One of the sons of Ahimelech the son of Ahitub…"},{"ref":"1Sam.26.6","label":"Answered David and said to Ahimelech the Hittite…"},{"ref":"1Chr.18.16","label":"Zadok the son of Ahitub…"}],"easton":"Ahimelech","eastonSense":null,"nave":"Ahimelech","keyRefs":["1Sam.21.1","1Sam.22.20","1Sam.14.3","1Sam.14.18","1Sam.22.9","1Sam.26.6"],"label":"","verses":["1Sam.21.1","1Sam.21.2","1Sam.21.8","1Sam.22.9","1Sam.22.10","1Sam.22.11","1Sam.22.14","1Sam.22.16","1Sam.22.20","1Sam.23.6","1Sam.26.6","1Sam.30.7","2Sam.8.17","1Chr.18.16","1Chr.24.3","1Chr.24.6","1Chr.24.31"],"nameVerses":["1Sam.21.1","1Sam.21.2","1Sam.21.8","1Sam.22.9","1Sam.22.10","1Sam.22.11","1Sam.22.14","1Sam.22.16","1Sam.22.20","1Sam.23.6","1Sam.26.6","1Sam.30.7","2Sam.8.17","1Chr.18.16","1Chr.24.3","1Chr.24.6","1Chr.24.31"]},"agag":{"id":"agag","name":"Agag","title":"King of the Amalekites","names":["Agag"],"aliases":[],"role":"King of the Amalekites","meaning":"Roof; upper floor","summary":"Amalekite king spared by Saul and put to death by Samuel (1Sam 15).","testament":"OT","era":"Kingdom","books":["1Sam","Num","Exod"],"family":[{"id":"saul-king","rel":"Spared by"},{"id":"samuel","rel":"Killed by"}],"timeline":[{"ref":"Num.14.45","label":"The Amalekites came down, and the Canaanites which dwelt in that hill…"},{"ref":"Num.24.7","label":"He shall pour the water out of his buckets…"},{"ref":"1Sam.15.1","label":"Samuel also said unto Saul…"},{"ref":"1Sam.15.8","label":"He took Agag the king of the Amalekites alive…"},{"ref":"1Sam.15.33","label":"Samuel hewed Agag in pieces before the Lord in Gilgal"}],"easton":"Agag","eastonSense":null,"nave":"Agag","keyRefs":["1Sam.15.1","1Sam.15.8","1Sam.15.33"],"label":"","verses":["Num.24.7","1Sam.15.8","1Sam.15.9","1Sam.15.20","1Sam.15.32","1Sam.15.33"],"nameVerses":["Num.24.7","1Sam.15.8","1Sam.15.9","1Sam.15.20","1Sam.15.32","1Sam.15.33"]},"achish":{"id":"achish","name":"Achish","title":"King of Gath","names":["Achish"],"aliases":[],"role":"King of Gath","meaning":"Thus it is; how is this","summary":"Philistine king of Gath to whom David fled from Saul (1Sam 21:10, 27).","testament":"OT","era":"Kingdom","books":["1Sam","1Kgs"],"family":[{"id":"david","rel":"Sheltered"}],"timeline":[{"ref":"1Sam.21.10","label":"David arose, and fled that day for fear of Saul…"},{"ref":"1Sam.27.1","label":"David said in his heart…"},{"ref":"1Sam.27.5","label":"David said unto Achish, If I have now found grace in…"},{"ref":"1Sam.28.1","label":"Achish said unto David, Know thou assuredly…"},{"ref":"1Sam.28.2","label":"David said to Achish, Surely thou shalt know what thy servant…"},{"ref":"1Sam.29.2","label":"David and his men passed on in the rereward with Achish"},{"ref":"1Kgs.2.39","label":"It came to pass at the end of three years…"},{"ref":"1Kgs.2.40","label":"Shimei arose, and saddled his ass…"}],"easton":"Achish","eastonSense":null,"nave":"Achish","keyRefs":["1Sam.21.10","1Sam.27.1","1Sam.27.5","1Sam.28.1","1Sam.28.2","1Sam.29.2"],"label":"","verses":["1Sam.21.10","1Sam.21.11","1Sam.21.12","1Sam.21.14","1Sam.27.2","1Sam.27.3","1Sam.27.5","1Sam.27.6","1Sam.27.9","1Sam.27.10","1Sam.27.12","1Sam.28.1","1Sam.28.2","1Sam.29.2","1Sam.29.3","1Sam.29.4","1Sam.29.6","1Sam.29.8","1Sam.29.9","1Kgs.2.39","1Kgs.2.40"],"nameVerses":["1Sam.21.10","1Sam.21.11","1Sam.21.12","1Sam.21.14","1Sam.27.2","1Sam.27.3","1Sam.27.5","1Sam.27.6","1Sam.27.9","1Sam.27.10","1Sam.27.12","1Sam.28.1","1Sam.28.2","1Sam.29.2","1Sam.29.3","1Sam.29.4","1Sam.29.6","1Sam.29.8","1Sam.29.9","1Kgs.2.39","1Kgs.2.40"]},"amasa":{"id":"amasa","name":"Amasa","title":"Commander under Absalom","names":["Amasa"],"aliases":[],"role":"Commander under Absalom","meaning":"Sparing the people","summary":"Absalom's commander, later made David's commander, and killed by Joab (2Sam 17:25, 20:10).","testament":"OT","era":"Kingdom","books":["2Sam","1Kgs","1Chr"],"family":[{"id":"absalom","rel":"Served"},{"id":"joab","rel":"Killed by"}],"timeline":[{"ref":"2Sam.17.25","label":"Absalom made Amasa captain of the host instead of Joab…"},{"ref":"2Sam.19.13","label":"Say ye to Amasa, Art thou not of my bone…"},{"ref":"2Sam.20.4","label":"Said the king to Amasa…"},{"ref":"2Sam.20.8","label":"When they were at the great stone which is in Gibeon…"},{"ref":"2Sam.20.10","label":"Amasa took no heed to the sword that was in Joab’s hand…"},{"ref":"1Kgs.2.5","label":"Thou knowest also what Joab the son of Zeruiah did to me…"},{"ref":"1Kgs.2.32","label":"The Lord shall return his blood upon his own head…"}],"easton":"Amasa","eastonSense":null,"nave":"Amasa","keyRefs":["2Sam.17.25","2Sam.20.10","2Sam.19.13","2Sam.20.4","2Sam.20.8"],"label":"","verses":["2Sam.17.25","2Sam.19.13","2Sam.20.4","2Sam.20.5","2Sam.20.8","2Sam.20.9","2Sam.20.10","2Sam.20.11","2Sam.20.12","2Sam.20.13","1Kgs.2.5","1Kgs.2.32","1Chr.2.17"],"nameVerses":["2Sam.17.25","2Sam.19.13","2Sam.20.4","2Sam.20.5","2Sam.20.8","2Sam.20.9","2Sam.20.10","2Sam.20.11","2Sam.20.12","2Sam.20.13","1Kgs.2.5","1Kgs.2.32","1Chr.2.17"]},"amnon":{"id":"amnon","name":"Amnon","title":"Son of David","names":["Amnon"],"aliases":[],"role":"Son of David","meaning":"Faithful and true; tutor","summary":"Eldest son of David, killed by Absalom after he wronged his sister Tamar (2Sam 13).","testament":"OT","era":"Kingdom","books":["2Sam","1Chr"],"family":[{"id":"david","rel":"Father"},{"id":"absalom","rel":"Killed by"},{"id":"tamar-david","rel":"Sister"}],"timeline":[{"ref":"2Sam.3.2","label":"His firstborn was Amnon, of Ahinoam the Jezreelitess…"},{"ref":"2Sam.13.1","label":"Amnon the son of David loved her"},{"ref":"2Sam.13.28","label":"Absalom had commanded his servants…"},{"ref":"2Sam.13.29","label":"The servants of Absalom did unto Amnon as Absalom had commanded…"},{"ref":"1Chr.3.1","label":"The firstborn Amnon, of Ahinoam the Jezreelitess…"},{"ref":"1Chr.4.20","label":"The sons of Shimon were…"}],"easton":"Amnon","eastonSense":null,"nave":"Amnon","keyRefs":["2Sam.13.1","2Sam.3.2","2Sam.13.28","2Sam.13.29"],"label":"","verses":["2Sam.3.2","2Sam.13.1","2Sam.13.2","2Sam.13.3","2Sam.13.4","2Sam.13.6","2Sam.13.7","2Sam.13.8","2Sam.13.9","2Sam.13.10","2Sam.13.14","2Sam.13.15","2Sam.13.18","2Sam.13.20","2Sam.13.22","2Sam.13.26","2Sam.13.27","2Sam.13.28","2Sam.13.29","2Sam.13.32","2Sam.13.33","2Sam.13.39","1Chr.3.1","1Chr.4.20"],"nameVerses":["2Sam.3.2","2Sam.13.1","2Sam.13.2","2Sam.13.3","2Sam.13.4","2Sam.13.6","2Sam.13.7","2Sam.13.8","2Sam.13.9","2Sam.13.10","2Sam.13.14","2Sam.13.15","2Sam.13.18","2Sam.13.20","2Sam.13.22","2Sam.13.26","2Sam.13.27","2Sam.13.28","2Sam.13.29","2Sam.13.32","2Sam.13.33","2Sam.13.39","1Chr.3.1","1Chr.4.20"]},"ahaziah-israel":{"id":"ahaziah-israel","name":"Ahaziah","title":"King of Israel","names":["Ahaziah"],"aliases":[],"role":"King of Israel","meaning":"Seizure; vision of the Lord","summary":"Son of Ahab, king of Israel, who sought Baal-zebub and died as Elijah foretold (2Kgs 1).","testament":"OT","era":"Kingdom","books":["2Kgs","2Chr","1Kgs"],"family":[],"timeline":[{"ref":"2Kgs.1.1","label":"Moab rebelled against Israel after the death of Ahab"},{"ref":"2Kgs.1.18","label":"The rest of the acts of Ahaziah which he did…"},{"ref":"2Kgs.3.5","label":"It came to pass, when Ahab was dead…"},{"ref":"2Chr.20.35","label":"After this did Jehoshaphat king of Judah join himself with Ahaziah…"}],"easton":"Ahaziah","eastonSense":1,"nave":"Ahaziah","keyRefs":["2Kgs.1.1","2Kgs.3.5","2Kgs.1.18"],"label":"King of Israel","verses":["1Kgs.22.40","1Kgs.22.49","1Kgs.22.51","1Kgs.22.53","2Kgs.1.2","2Kgs.1.9","2Kgs.1.16","2Kgs.1.17","2Kgs.1.18","2Chr.20.35","2Chr.20.37"],"nameVerses":["1Kgs.22.40","1Kgs.22.49","1Kgs.22.51","1Kgs.22.53","2Kgs.1.2","2Kgs.1.9","2Kgs.1.16","2Kgs.1.17","2Kgs.1.18","2Chr.20.35","2Chr.20.37"]},"ahaziah-judah":{"id":"ahaziah-judah","name":"Ahaziah","title":"King of Judah","names":["Ahaziah"],"aliases":[],"role":"King of Judah","meaning":"Seizure; vision of the Lord","summary":"King of Judah, son of Jehoram, killed by Jehu (2Kgs 8:25–9:27).","testament":"OT","era":"Kingdom","books":["2Kgs","2Chr"],"family":[],"timeline":[{"ref":"2Kgs.8.24","label":"And Joram slept with his fathers, and was buried with…"},{"ref":"2Kgs.8.26","label":"Two and twenty years old was Ahaziah when he began…"},{"ref":"2Kgs.9.27","label":"But when Ahaziah the king of Judah saw this, he…"},{"ref":"2Chr.22.1","label":"And the inhabitants of Jerusalem made Ahaziah his youngest son…"}],"easton":"Ahaziah","eastonSense":2,"nave":"Ahaziah","keyRefs":["2Kgs.8.24","2Kgs.8.26","2Kgs.9.27","2Chr.22.1"],"label":"King of Judah","verses":["2Kgs.8.24","2Kgs.8.25","2Kgs.8.26","2Kgs.8.27","2Kgs.8.28","2Kgs.8.29","2Kgs.9.16","2Kgs.9.21","2Kgs.9.23","2Kgs.9.27","2Kgs.9.29","2Kgs.10.13","2Kgs.11.1","2Kgs.11.2","2Kgs.12.18","2Kgs.13.1","2Kgs.14.13","2Chr.22.1","2Chr.22.2","2Chr.22.3","2Chr.22.5","2Chr.22.6","2Chr.22.7","2Chr.22.8","2Chr.22.9","2Chr.22.10","2Chr.22.11"],"nameVerses":["2Kgs.8.24","2Kgs.8.25","2Kgs.8.26","2Kgs.8.27","2Kgs.8.28","2Kgs.8.29","2Kgs.9.16","2Kgs.9.21","2Kgs.9.23","2Kgs.9.27","2Kgs.9.29","2Kgs.10.13","2Kgs.11.1","2Kgs.11.2","2Kgs.12.18","2Kgs.13.1","2Kgs.14.13","2Chr.22.1","2Chr.22.2","2Chr.22.3","2Chr.22.5","2Chr.22.6","2Chr.22.7","2Chr.22.8","2Chr.22.9","2Chr.22.10","2Chr.22.11"]},"agabus":{"id":"agabus","name":"Agabus","title":"Prophet","names":["Agabus"],"aliases":[],"role":"Prophet","meaning":"A locust; the father's joy or feast","summary":"Prophet who foretold a famine and later bound himself with Paul's belt to show Paul would be bound (Acts 11:28, 21:10–11).","testament":"NT","era":"Church","books":["Acts"],"family":[{"id":"paul","rel":"Prophesied to"}],"timeline":[{"ref":"Acts.11.27","label":"In these days came prophets from Jerusalem unto Antioch"},{"ref":"Acts.11.28","label":"There stood up one of them named Agabus…"},{"ref":"Acts.21.10","label":"As we tarried there many days…"}],"easton":"Agabus","eastonSense":null,"nave":"Agabus","keyRefs":["Acts.11.28","Acts.21.10","Acts.11.27"],"label":"","verses":["Acts.11.28","Acts.21.10"],"nameVerses":["Acts.11.28","Acts.21.10"]},"aristarchus":{"scenes":["acts-19-ephesus"],"id":"aristarchus","name":"Aristarchus","title":"Companion of Paul","names":["Aristarchus"],"aliases":[],"role":"Companion of Paul","meaning":"The best prince","summary":"Macedonian from Thessalonica who traveled with Paul and shared his imprisonment (Acts 19:29, Col 4:10).","testament":"NT","era":"Church","books":["Acts","Col","Phlm"],"family":[{"id":"paul","rel":"Companion"}],"timeline":[{"ref":"Acts.19.29","label":"Having caught Gaius and Aristarchus…"},{"ref":"Acts.20.4","label":"Of the Thessalonians, Aristarchus and Secundus…"},{"ref":"Acts.27.2","label":"One Aristarchus, a Macedonian of Thessalonica…"},{"ref":"Col.4.10","label":"Aristarchus my fellowprisoner saluteth you…"}],"easton":"Aristarchus","eastonSense":null,"nave":"Aristarchus","keyRefs":["Acts.19.29","Col.4.10","Acts.20.4","Acts.27.2"],"label":"","verses":["Acts.19.29","Acts.20.4","Acts.27.2","Col.4.10","Phlm.1.24"],"nameVerses":["Acts.19.29","Acts.20.4","Acts.27.2","Col.4.10","Phlm.1.24"]},"andronicus":{"id":"andronicus","name":"Andronicus","title":"Relative of Paul","names":["Andronicus"],"aliases":[],"role":"Relative of Paul","meaning":"A man excelling others","summary":"Relative of Paul, in prison with him, in Christ before Paul (Rom 16:7).","testament":"NT","era":"Church","books":["Rom"],"family":[{"id":"junia","rel":"Named with"}],"timeline":[{"ref":"Rom.16.7","label":"Salute Andronicus and Junia, my kinsmen…"}],"easton":"Andronicus","eastonSense":null,"nave":"Andronicus","keyRefs":["Rom.16.7"],"label":"","verses":["Rom.16.7"],"nameVerses":["Rom.16.7"]},"archippus":{"id":"archippus","name":"Archippus","title":"Fellow soldier","names":["Archippus"],"aliases":[],"role":"Fellow soldier","meaning":"A master of horses","summary":"Fellow soldier greeted by Paul, told to fulfill his ministry (Col 4:17, Phlm 2).","testament":"NT","era":"Church","books":["Phlm","Col"],"family":[{"id":"philemon","rel":"Named with"}],"timeline":[{"ref":"Col.4.17","label":"Say to Archippus, Take heed to the ministry which thou hast…"},{"ref":"Phlm.1.1","label":"Paul, a prisoner of Jesus Christ…"},{"ref":"Phlm.1.2","label":""}],"easton":"Archippus","eastonSense":null,"nave":"Archippus","keyRefs":["Col.4.17","Phlm.1.2","Phlm.1.1"],"label":"","verses":["Col.4.17","Phlm.1.2"],"nameVerses":["Col.4.17","Phlm.1.2"]},"artemas":{"id":"artemas","name":"Artemas","title":"Helper of Paul","names":["Artemas"],"aliases":[],"role":"Helper of Paul","meaning":"Whole, sound","summary":"Helper Paul planned to send to Titus (Titus 3:12).","testament":"NT","era":"Church","books":["Titus"],"family":[],"timeline":[{"ref":"Titus.3.12","label":"When I shall send Artemas unto thee…"}],"easton":null,"eastonSense":null,"nave":"Artemas","keyRefs":["Titus.3.12"],"label":"","verses":["Titus.3.12"],"nameVerses":["Titus.3.12"]},"alexander-coppersmith":{"id":"alexander-coppersmith","name":"Alexander","title":"Coppersmith","names":["Alexander"],"aliases":[],"role":"Coppersmith","meaning":"One who assists men","summary":"Coppersmith who did Paul much harm (2Tim 4:14).","testament":"NT","era":"Church","books":["1Tim","2Tim","1Cor"],"family":[{"id":"paul","rel":"Harmed"}],"timeline":[{"ref":"1Tim.1.19","label":"Holding faith, and a good conscience…"},{"ref":"1Tim.1.20","label":"Of whom is Hymeneus and Alexander…"},{"ref":"2Tim.4.14","label":"Alexander the coppersmith did me much evil…"}],"easton":"Alexander","eastonSense":4,"nave":"Alexander","keyRefs":["2Tim.4.14","1Tim.1.19","1Tim.1.20"],"label":"","verses":["1Tim.1.20","2Tim.4.14"],"nameVerses":["1Tim.1.20","2Tim.4.14"]},"apphia":{"id":"apphia","name":"Apphia","title":"Believer greeted by Paul","names":["Apphia"],"aliases":[],"role":"Believer greeted by Paul","meaning":"Productive; fruitful","summary":"Believer greeted by Paul in his letter to Philemon (Phlm 2).","testament":"NT","era":"Church","books":["Phlm"],"family":[],"timeline":[{"ref":"Phlm.1.1","label":"Paul, a prisoner of Jesus Christ…"},{"ref":"Phlm.1.2","label":""}],"easton":"Apphia","eastonSense":null,"nave":"Apphia","keyRefs":["Phlm.1.2","Phlm.1.1"],"label":"","verses":["Phlm.1.2"],"nameVerses":["Phlm.1.2"]}}
+{
+ "absalom": {
+  "id": "absalom",
+  "name": "Absalom",
+  "title": "Prince",
+  "names": [
+   "Absalom"
+  ],
+  "aliases": [],
+  "role": "prince",
+  "meaning": "Father of peace",
+  "summary": "Son of David who rebelled.",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "2Sam",
+   "1Kgs",
+   "Exod",
+   "Rom"
+  ],
+  "family": [
+   {
+    "rel": "Parent",
+    "id": "david"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "2Sam.3.3",
+    "label": "The third, Absalom the son of Maacah the daughter of Talmai…",
+    "stage": "prince"
+   },
+   {
+    "ref": "2Sam.13.23",
+    "label": "It came to pass after two full years…",
+    "stage": "prince"
+   },
+   {
+    "ref": "2Sam.14.25",
+    "label": "In all Israel there was none to be so much praised…",
+    "stage": "prince"
+   },
+   {
+    "ref": "2Sam.14.26",
+    "label": "When he polled his head…",
+    "stage": "prince"
+   },
+   {
+    "ref": "2Sam.14.28",
+    "label": "Absalom dwelt two full years in Jerusalem…",
+    "stage": "prince"
+   },
+   {
+    "ref": "2Sam.18.33",
+    "label": "As he went, thus he said…",
+    "stage": "rebel"
+   }
+  ],
+  "easton": "Absalom",
+  "eastonSense": null,
+  "nave": "Absalom",
+  "keyRefs": [
+   "2Sam.3.3",
+   "2Sam.14.25",
+   "2Sam.14.26",
+   "2Sam.13.23",
+   "2Sam.14.28",
+   "2Sam.18.33"
+  ],
+  "label": "",
+  "lifeStages": [
+   {
+    "id": "prince",
+    "label": "Handsome prince",
+    "portrait": "art/stages/absalom-prince.webp",
+    "marks": "“But in all Israel there was none to be so much praised as Absalom for his beauty: from the sole of his foot even to the crown of his head there was…” (2 Sam 14:25)"
+   },
+   {
+    "id": "rebel",
+    "label": "Rebellion",
+    "portrait": "art/stages/absalom-rebel.webp",
+    "marks": "“But Absalom sent spies throughout all the tribes of Israel, saying, As soon as ye hear the sound of the trumpet, then ye shall say, Absalom reigneth…” (2 Sam 15:10)"
+   }
+  ],
+  "verses": [
+   "2Sam.3.3",
+   "2Sam.13.1",
+   "2Sam.13.4",
+   "2Sam.13.20",
+   "2Sam.13.22",
+   "2Sam.13.23",
+   "2Sam.13.24",
+   "2Sam.13.25",
+   "2Sam.13.26",
+   "2Sam.13.27",
+   "2Sam.13.28",
+   "2Sam.13.29",
+   "2Sam.13.30",
+   "2Sam.13.32",
+   "2Sam.13.34",
+   "2Sam.13.37",
+   "2Sam.13.38",
+   "2Sam.13.39",
+   "2Sam.14.1",
+   "2Sam.14.21",
+   "2Sam.14.23",
+   "2Sam.14.24",
+   "2Sam.14.25",
+   "2Sam.14.27",
+   "2Sam.14.28",
+   "2Sam.14.29",
+   "2Sam.14.30",
+   "2Sam.14.31",
+   "2Sam.14.32",
+   "2Sam.14.33",
+   "2Sam.15.1",
+   "2Sam.15.2",
+   "2Sam.15.3",
+   "2Sam.15.4",
+   "2Sam.15.5",
+   "2Sam.15.6",
+   "2Sam.15.7",
+   "2Sam.15.9",
+   "2Sam.15.10",
+   "2Sam.15.11",
+   "2Sam.15.12",
+   "2Sam.15.13",
+   "2Sam.15.14",
+   "2Sam.15.31",
+   "2Sam.15.34",
+   "2Sam.15.37",
+   "2Sam.16.8",
+   "2Sam.16.15",
+   "2Sam.16.16",
+   "2Sam.16.17",
+   "2Sam.16.18",
+   "2Sam.16.20",
+   "2Sam.16.21",
+   "2Sam.16.22",
+   "2Sam.16.23",
+   "2Sam.17.1",
+   "2Sam.17.4",
+   "2Sam.17.5",
+   "2Sam.17.6",
+   "2Sam.17.7",
+   "2Sam.17.9",
+   "2Sam.17.14",
+   "2Sam.17.15",
+   "2Sam.17.18",
+   "2Sam.17.20",
+   "2Sam.17.24",
+   "2Sam.17.25",
+   "2Sam.17.26",
+   "2Sam.18.5",
+   "2Sam.18.9",
+   "2Sam.18.10",
+   "2Sam.18.12",
+   "2Sam.18.14",
+   "2Sam.18.15",
+   "2Sam.18.17",
+   "2Sam.18.18",
+   "2Sam.18.29",
+   "2Sam.18.32",
+   "2Sam.18.33",
+   "2Sam.19.1",
+   "2Sam.19.4",
+   "2Sam.19.6",
+   "2Sam.19.9",
+   "2Sam.19.10",
+   "2Sam.20.6",
+   "1Kgs.1.6",
+   "1Kgs.2.7",
+   "1Kgs.2.28"
+  ],
+  "nameVerses": [
+   "2Sam.3.3",
+   "2Sam.13.1",
+   "2Sam.13.4",
+   "2Sam.13.20",
+   "2Sam.13.22",
+   "2Sam.13.23",
+   "2Sam.13.24",
+   "2Sam.13.25",
+   "2Sam.13.26",
+   "2Sam.13.27",
+   "2Sam.13.28",
+   "2Sam.13.29",
+   "2Sam.13.30",
+   "2Sam.13.32",
+   "2Sam.13.34",
+   "2Sam.13.37",
+   "2Sam.13.38",
+   "2Sam.13.39",
+   "2Sam.14.1",
+   "2Sam.14.21",
+   "2Sam.14.23",
+   "2Sam.14.24",
+   "2Sam.14.25",
+   "2Sam.14.27",
+   "2Sam.14.28",
+   "2Sam.14.29",
+   "2Sam.14.30",
+   "2Sam.14.31",
+   "2Sam.14.32",
+   "2Sam.14.33",
+   "2Sam.15.1",
+   "2Sam.15.2",
+   "2Sam.15.3",
+   "2Sam.15.4",
+   "2Sam.15.5",
+   "2Sam.15.6",
+   "2Sam.15.7",
+   "2Sam.15.9",
+   "2Sam.15.10",
+   "2Sam.15.11",
+   "2Sam.15.12",
+   "2Sam.15.13",
+   "2Sam.15.14",
+   "2Sam.15.31",
+   "2Sam.15.34",
+   "2Sam.15.37",
+   "2Sam.16.8",
+   "2Sam.16.15",
+   "2Sam.16.16",
+   "2Sam.16.17",
+   "2Sam.16.18",
+   "2Sam.16.20",
+   "2Sam.16.21",
+   "2Sam.16.22",
+   "2Sam.16.23",
+   "2Sam.17.1",
+   "2Sam.17.4",
+   "2Sam.17.5",
+   "2Sam.17.6",
+   "2Sam.17.7",
+   "2Sam.17.9",
+   "2Sam.17.14",
+   "2Sam.17.15",
+   "2Sam.17.18",
+   "2Sam.17.20",
+   "2Sam.17.24",
+   "2Sam.17.25",
+   "2Sam.17.26",
+   "2Sam.18.5",
+   "2Sam.18.9",
+   "2Sam.18.10",
+   "2Sam.18.12",
+   "2Sam.18.14",
+   "2Sam.18.15",
+   "2Sam.18.17",
+   "2Sam.18.18",
+   "2Sam.18.29",
+   "2Sam.18.32",
+   "2Sam.18.33",
+   "2Sam.19.1",
+   "2Sam.19.4",
+   "2Sam.19.6",
+   "2Sam.19.9",
+   "2Sam.19.10",
+   "2Sam.20.6",
+   "1Kgs.1.6",
+   "1Kgs.2.7",
+   "1Kgs.2.28"
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "abigail": {
+  "id": "abigail",
+  "name": "Abigail",
+  "title": "Wife of David",
+  "names": [
+   "Abigail"
+  ],
+  "aliases": [],
+  "role": "wife of David",
+  "meaning": "The father's joy",
+  "summary": "Wise wife of David.",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "1Sam",
+   "1Chr",
+   "2Sam"
+  ],
+  "family": [
+   {
+    "rel": "Spouse",
+    "id": "david"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "1Sam.25.3",
+    "label": "The name of his wife Abigail…"
+   },
+   {
+    "ref": "1Sam.25.14",
+    "label": "One of the young men told Abigail…"
+   },
+   {
+    "ref": "1Sam.27.3",
+    "label": "David dwelt with Achish at Gath…"
+   }
+  ],
+  "easton": "Abigail",
+  "eastonSense": null,
+  "nave": "Abigail",
+  "keyRefs": [
+   "1Sam.25.3",
+   "1Sam.25.14",
+   "1Sam.27.3"
+  ],
+  "label": "",
+  "verses": [
+   "1Sam.25.3",
+   "1Sam.25.14",
+   "1Sam.25.18",
+   "1Sam.25.20",
+   "1Sam.25.23",
+   "1Sam.25.32",
+   "1Sam.25.36",
+   "1Sam.25.39",
+   "1Sam.25.40",
+   "1Sam.25.42",
+   "1Sam.25.43",
+   "1Sam.27.3",
+   "1Sam.30.5",
+   "2Sam.2.2",
+   "2Sam.3.3",
+   "2Sam.17.25",
+   "1Chr.2.16",
+   "1Chr.2.17",
+   "1Chr.3.1"
+  ],
+  "nameVerses": [
+   "1Sam.25.3",
+   "1Sam.25.14",
+   "1Sam.25.18",
+   "1Sam.25.20",
+   "1Sam.25.23",
+   "1Sam.25.32",
+   "1Sam.25.36",
+   "1Sam.25.39",
+   "1Sam.25.40",
+   "1Sam.25.42",
+   "1Sam.25.43",
+   "1Sam.27.3",
+   "1Sam.30.5",
+   "2Sam.2.2",
+   "2Sam.3.3",
+   "2Sam.17.25",
+   "1Chr.2.16",
+   "1Chr.2.17",
+   "1Chr.3.1"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“Now the name of the man was Nabal; and the name of his wife Abigail: and she was a woman of good understanding, and of a beautiful countenance: but…” (1 Sam 25:3); “But one of the young men told Abigail, Nabal’s wife, saying, Behold, David sent messengers out of the wilderness to salute our master; and he railed…” (1 Sam 25:14)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "ahab": {
+  "id": "ahab",
+  "name": "Ahab",
+  "title": "King",
+  "names": [
+   "Ahab"
+  ],
+  "aliases": [],
+  "role": "king",
+  "meaning": "Uncle, or father's brother",
+  "summary": "King of Israel opposed by Elijah.",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "1Kgs",
+   "2Kgs",
+   "2Chr",
+   "Mic",
+   "Jer"
+  ],
+  "family": [
+   {
+    "rel": "Spouse",
+    "id": "jezebel"
+   },
+   {
+    "rel": "Opponent",
+    "id": "elijah"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Mic.6.16",
+    "label": "The statutes of Omri are kept…"
+   },
+   {
+    "ref": "2Kgs.8.18",
+    "label": "He walked in the way of the kings of Israel…"
+   },
+   {
+    "ref": "1Kgs.21.19",
+    "label": "Thou shalt speak unto him…"
+   },
+   {
+    "ref": "1Kgs.22.3",
+    "label": "The king of Israel said unto his servants…"
+   },
+   {
+    "ref": "2Chr.22.3",
+    "label": "He also walked in the ways of the house of Ahab…"
+   },
+   {
+    "ref": "Jer.29.21",
+    "label": "Thus saith the Lord of hosts…"
+   }
+  ],
+  "easton": "Ahab",
+  "eastonSense": null,
+  "nave": "Ahab",
+  "keyRefs": [
+   "1Kgs.22.3",
+   "1Kgs.21.19",
+   "2Kgs.8.18",
+   "2Chr.22.3",
+   "Mic.6.16",
+   "Jer.29.21"
+  ],
+  "label": "",
+  "verses": [
+   "1Kgs.16.28",
+   "1Kgs.16.29",
+   "1Kgs.16.30",
+   "1Kgs.16.32",
+   "1Kgs.16.33",
+   "1Kgs.16.34",
+   "1Kgs.17.1",
+   "1Kgs.18.1",
+   "1Kgs.18.2",
+   "1Kgs.18.3",
+   "1Kgs.18.5",
+   "1Kgs.18.6",
+   "1Kgs.18.9",
+   "1Kgs.18.12",
+   "1Kgs.18.15",
+   "1Kgs.18.16",
+   "1Kgs.18.17",
+   "1Kgs.18.20",
+   "1Kgs.18.41",
+   "1Kgs.18.42",
+   "1Kgs.18.44",
+   "1Kgs.18.45",
+   "1Kgs.18.46",
+   "1Kgs.19.1",
+   "1Kgs.20.2",
+   "1Kgs.20.9",
+   "1Kgs.20.10",
+   "1Kgs.20.13",
+   "1Kgs.20.14",
+   "1Kgs.20.15",
+   "1Kgs.20.33",
+   "1Kgs.20.34",
+   "1Kgs.21.1",
+   "1Kgs.21.2",
+   "1Kgs.21.3",
+   "1Kgs.21.4",
+   "1Kgs.21.6",
+   "1Kgs.21.8",
+   "1Kgs.21.15",
+   "1Kgs.21.16",
+   "1Kgs.21.18",
+   "1Kgs.21.20",
+   "1Kgs.21.21",
+   "1Kgs.21.24",
+   "1Kgs.21.25",
+   "1Kgs.21.27",
+   "1Kgs.21.29",
+   "1Kgs.22.20",
+   "1Kgs.22.38",
+   "1Kgs.22.39",
+   "1Kgs.22.40",
+   "1Kgs.22.41",
+   "1Kgs.22.49",
+   "1Kgs.22.51",
+   "2Kgs.1.1",
+   "2Kgs.3.1",
+   "2Kgs.3.5",
+   "2Kgs.8.16",
+   "2Kgs.8.18",
+   "2Kgs.8.25",
+   "2Kgs.8.27",
+   "2Kgs.8.28",
+   "2Kgs.8.29",
+   "2Kgs.9.7",
+   "2Kgs.9.8",
+   "2Kgs.9.9",
+   "2Kgs.9.25",
+   "2Kgs.9.29",
+   "2Kgs.10.1",
+   "2Kgs.10.10",
+   "2Kgs.10.11",
+   "2Kgs.10.17",
+   "2Kgs.10.18",
+   "2Kgs.10.30",
+   "2Kgs.21.3",
+   "2Kgs.21.13",
+   "2Chr.18.1",
+   "2Chr.18.2",
+   "2Chr.18.3",
+   "2Chr.18.19",
+   "2Chr.21.6",
+   "2Chr.21.13",
+   "2Chr.22.3",
+   "2Chr.22.4",
+   "2Chr.22.5",
+   "2Chr.22.6",
+   "2Chr.22.7",
+   "2Chr.22.8",
+   "Jer.29.21",
+   "Jer.29.22",
+   "Mic.6.16"
+  ],
+  "nameVerses": [
+   "1Kgs.16.28",
+   "1Kgs.16.29",
+   "1Kgs.16.30",
+   "1Kgs.16.32",
+   "1Kgs.16.33",
+   "1Kgs.16.34",
+   "1Kgs.17.1",
+   "1Kgs.18.1",
+   "1Kgs.18.2",
+   "1Kgs.18.3",
+   "1Kgs.18.5",
+   "1Kgs.18.6",
+   "1Kgs.18.9",
+   "1Kgs.18.12",
+   "1Kgs.18.15",
+   "1Kgs.18.16",
+   "1Kgs.18.17",
+   "1Kgs.18.20",
+   "1Kgs.18.41",
+   "1Kgs.18.42",
+   "1Kgs.18.44",
+   "1Kgs.18.45",
+   "1Kgs.18.46",
+   "1Kgs.19.1",
+   "1Kgs.20.2",
+   "1Kgs.20.9",
+   "1Kgs.20.10",
+   "1Kgs.20.13",
+   "1Kgs.20.14",
+   "1Kgs.20.15",
+   "1Kgs.20.33",
+   "1Kgs.20.34",
+   "1Kgs.21.1",
+   "1Kgs.21.2",
+   "1Kgs.21.3",
+   "1Kgs.21.4",
+   "1Kgs.21.6",
+   "1Kgs.21.8",
+   "1Kgs.21.15",
+   "1Kgs.21.16",
+   "1Kgs.21.18",
+   "1Kgs.21.20",
+   "1Kgs.21.21",
+   "1Kgs.21.24",
+   "1Kgs.21.25",
+   "1Kgs.21.27",
+   "1Kgs.21.29",
+   "1Kgs.22.20",
+   "1Kgs.22.38",
+   "1Kgs.22.39",
+   "1Kgs.22.40",
+   "1Kgs.22.41",
+   "1Kgs.22.49",
+   "1Kgs.22.51",
+   "2Kgs.1.1",
+   "2Kgs.3.1",
+   "2Kgs.3.5",
+   "2Kgs.8.16",
+   "2Kgs.8.18",
+   "2Kgs.8.25",
+   "2Kgs.8.27",
+   "2Kgs.8.28",
+   "2Kgs.8.29",
+   "2Kgs.9.7",
+   "2Kgs.9.8",
+   "2Kgs.9.9",
+   "2Kgs.9.25",
+   "2Kgs.9.29",
+   "2Kgs.10.1",
+   "2Kgs.10.10",
+   "2Kgs.10.11",
+   "2Kgs.10.17",
+   "2Kgs.10.18",
+   "2Kgs.10.30",
+   "2Kgs.21.3",
+   "2Kgs.21.13",
+   "2Chr.18.1",
+   "2Chr.18.2",
+   "2Chr.18.3",
+   "2Chr.18.19",
+   "2Chr.21.6",
+   "2Chr.21.13",
+   "2Chr.22.3",
+   "2Chr.22.4",
+   "2Chr.22.5",
+   "2Chr.22.6",
+   "2Chr.22.7",
+   "2Chr.22.8",
+   "Jer.29.21",
+   "Jer.29.22",
+   "Mic.6.16"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“For the statutes of Omri are kept, and all the works of the house of Ahab, and ye walk in their counsels; that I should make thee a desolation, and…” (Mic 6:16); “And he walked in the way of the kings of Israel, as did the house of Ahab: for the daughter of Ahab was his wife: and he did evil in the sight of the…” (2 Kgs 8:18)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "andrew": {
+  "id": "andrew",
+  "name": "Andrew",
+  "title": "Apostle",
+  "names": [
+   "Andrew"
+  ],
+  "aliases": [],
+  "role": "apostle",
+  "meaning": "A strong man",
+  "summary": "Brother of Peter.",
+  "testament": "NT",
+  "era": "Gospels",
+  "books": [
+   "John",
+   "Matt",
+   "Mark"
+  ],
+  "family": [
+   {
+    "rel": "Sibling",
+    "id": "peter"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Mark.1.16",
+    "label": "As he walked by the sea of Galilee…"
+   },
+   {
+    "ref": "Mark.1.17",
+    "label": "Jesus said unto them, Come ye after me…"
+   },
+   {
+    "ref": "John.1.40",
+    "label": "One of the two which heard John speak…"
+   },
+   {
+    "ref": "John.1.44",
+    "label": "Philip was of Bethsaida, the city of Andrew and Peter"
+   },
+   {
+    "ref": "Matt.4.18",
+    "label": "Jesus, walking by the sea of Galilee…"
+   },
+   {
+    "ref": "Matt.4.19",
+    "label": "He saith unto them, Follow me…"
+   },
+   {
+    "ref": "John.6.8",
+    "label": "One of his disciples, Andrew…"
+   },
+   {
+    "ref": "Matt.10.2",
+    "label": "The first, Simon, who is called Peter…"
+   }
+  ],
+  "easton": "Andrew",
+  "eastonSense": null,
+  "nave": "Andrew",
+  "keyRefs": [
+   "John.1.44",
+   "Matt.4.18",
+   "Matt.10.2",
+   "John.1.40",
+   "Matt.4.19",
+   "Mark.1.16"
+  ],
+  "label": "",
+  "verses": [
+   "Matt.4.18",
+   "Matt.10.2",
+   "Mark.1.16",
+   "Mark.1.29",
+   "Mark.3.18",
+   "Mark.13.3",
+   "John.1.40",
+   "John.1.42",
+   "John.1.44",
+   "John.6.8",
+   "John.12.22"
+  ],
+  "nameVerses": [
+   "Matt.4.18",
+   "Matt.10.2",
+   "Mark.1.16",
+   "Mark.1.29",
+   "Mark.3.18",
+   "Mark.13.3",
+   "John.1.40",
+   "John.1.42",
+   "John.1.44",
+   "John.6.8",
+   "John.12.22"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“Now as he walked by the sea of Galilee, he saw Simon and Andrew his brother casting a net into the sea: for they were fishers.” (Mark 1:16); “One of the two which heard John speak, and followed him, was Andrew, Simon Peter’s brother.” (John 1:40)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "apollos": {
+  "id": "apollos",
+  "name": "Apollos",
+  "title": "Teacher",
+  "names": [
+   "Apollos"
+  ],
+  "aliases": [],
+  "role": "teacher",
+  "meaning": "One who destroys; destroyer",
+  "summary": "Eloquent teacher instructed by Priscilla and Aquila.",
+  "testament": "NT",
+  "era": "Church",
+  "books": [
+   "Acts",
+   "1Cor"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "1Cor.1.12",
+    "label": "I of Apollos; and I of Cephas…"
+   },
+   {
+    "ref": "1Cor.3.4",
+    "label": "Another, I am of Apollos…"
+   },
+   {
+    "ref": "1Cor.3.22",
+    "label": "Whether Paul, or Apollos, or Cephas…"
+   },
+   {
+    "ref": "Acts.18.24",
+    "label": "A certain Jew named Apollos…"
+   },
+   {
+    "ref": "Acts.18.27",
+    "label": "When he was disposed to pass into Achaia…"
+   },
+   {
+    "ref": "Acts.19.1",
+    "label": "It came to pass, that…"
+   }
+  ],
+  "easton": "Apollos",
+  "eastonSense": null,
+  "nave": "Apollos",
+  "keyRefs": [
+   "Acts.18.24",
+   "Acts.18.27",
+   "Acts.19.1",
+   "1Cor.1.12",
+   "1Cor.3.4",
+   "1Cor.3.22"
+  ],
+  "label": "",
+  "verses": [
+   "Acts.18.24",
+   "Acts.18.27",
+   "Acts.19.1",
+   "1Cor.1.12",
+   "1Cor.3.4",
+   "1Cor.3.5",
+   "1Cor.3.6",
+   "1Cor.3.22",
+   "1Cor.4.6",
+   "1Cor.16.12"
+  ],
+  "nameVerses": [
+   "Acts.18.24",
+   "Acts.18.27",
+   "Acts.19.1",
+   "1Cor.1.12",
+   "1Cor.3.4",
+   "1Cor.3.5",
+   "1Cor.3.6",
+   "1Cor.3.22",
+   "1Cor.4.6",
+   "1Cor.16.12"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“Now this I say, that every one of you saith, I am of Paul; and I of Apollos; and I of Cephas; and I of Christ.” (1 Cor 1:12); “For while one saith, I am of Paul; and another, I am of Apollos; are ye not carnal?” (1 Cor 3:4)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "aquila": {
+  "id": "aquila",
+  "name": "Aquila",
+  "title": "Tentmaker",
+  "names": [
+   "Aquila"
+  ],
+  "aliases": [],
+  "role": "tentmaker",
+  "meaning": "An eagle",
+  "summary": "Husband of Priscilla.",
+  "testament": "NT",
+  "era": "Church",
+  "books": [
+   "Acts",
+   "1Cor",
+   "Rom",
+   "2Tim"
+  ],
+  "family": [
+   {
+    "rel": "Spouse",
+    "id": "priscilla"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "2Tim.4.19",
+    "label": "Salute Prisca and Aquila, and the household of Onesiphorus"
+   },
+   {
+    "ref": "Rom.16.3",
+    "label": "Greet Priscilla and Aquila my helpers in Christ Jesus…"
+   },
+   {
+    "ref": "1Cor.16.19",
+    "label": "Aquila and Priscilla salute you much in the Lord…"
+   },
+   {
+    "ref": "Acts.18.2",
+    "label": "Found a certain Jew named Aquila…"
+   },
+   {
+    "ref": "Acts.18.18",
+    "label": "Paul after this tarried there yet a good while…"
+   },
+   {
+    "ref": "Acts.18.26",
+    "label": "Whom when Aquila and Priscilla had heard…"
+   }
+  ],
+  "easton": "Aquila",
+  "eastonSense": null,
+  "nave": null,
+  "keyRefs": [
+   "Acts.18.2",
+   "Acts.18.18",
+   "Acts.18.26",
+   "1Cor.16.19",
+   "Rom.16.3",
+   "2Tim.4.19"
+  ],
+  "label": "",
+  "verses": [
+   "Acts.18.2",
+   "Acts.18.18",
+   "Acts.18.19",
+   "Acts.18.26",
+   "Rom.16.3",
+   "1Cor.16.19",
+   "2Tim.4.19"
+  ],
+  "nameVerses": [
+   "Acts.18.2",
+   "Acts.18.18",
+   "Acts.18.19",
+   "Acts.18.26",
+   "Rom.16.3",
+   "1Cor.16.19",
+   "2Tim.4.19"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“Salute Prisca and Aquila, and the household of Onesiphorus.” (2 Tim 4:19); “Greet Priscilla and Aquila my helpers in Christ Jesus:” (Rom 16:3)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "ananias-damascus": {
+  "id": "ananias-damascus",
+  "name": "Ananias",
+  "title": "Disciple",
+  "names": [
+   "Ananias"
+  ],
+  "aliases": [],
+  "role": "disciple",
+  "meaning": "Or Ananiah, the cloud of the Lord",
+  "summary": "Disciple who baptized Saul in Damascus.",
+  "testament": "NT",
+  "era": "Church",
+  "books": [
+   "Acts"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "Acts.9.10",
+    "label": "There was a certain disciple at Damascus…"
+   },
+   {
+    "ref": "Acts.9.17",
+    "label": "Ananias went his way, and entered into the house…"
+   },
+   {
+    "ref": "Acts.22.12",
+    "label": "One Ananias, a devout man according to the law…"
+   }
+  ],
+  "easton": "Ananias",
+  "eastonSense": 2,
+  "nave": "Ananias",
+  "keyRefs": [
+   "Acts.9.10",
+   "Acts.9.17",
+   "Acts.22.12"
+  ],
+  "label": "disciple",
+  "verses": [
+   "Acts.9.10",
+   "Acts.9.12",
+   "Acts.9.13",
+   "Acts.9.17",
+   "Acts.22.12"
+  ],
+  "nameVerses": [
+   "Acts.9.10",
+   "Acts.9.12",
+   "Acts.9.13",
+   "Acts.9.17",
+   "Acts.22.12"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And there was a certain disciple at Damascus, named Ananias; and to him said the Lord in a vision, Ananias. And he said, Behold, I am here, Lord.” (Acts 9:10); “And Ananias went his way, and entered into the house; and putting his hands on him said, Brother Saul, the Lord, even Jesus, that appeared unto thee…” (Acts 9:17)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "asher": {
+  "id": "asher",
+  "name": "Asher",
+  "title": "Patriarch",
+  "names": [
+   "Asher"
+  ],
+  "aliases": [],
+  "role": "patriarch",
+  "meaning": "Happiness",
+  "summary": "Son of Jacob.",
+  "testament": "OT",
+  "era": "Patriarchs",
+  "books": [
+   "Judg",
+   "Gen",
+   "Exod",
+   "Num",
+   "Josh",
+   "Luke"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "Exod.1.4",
+    "label": "Dan, and Naphtali, Gad, and Asher"
+   },
+   {
+    "ref": "Judg.1.31",
+    "label": "Neither did Asher drive out the inhabitants of Accho…"
+   },
+   {
+    "ref": "Judg.1.32",
+    "label": "The Asherites dwelt among the Canaanites…"
+   },
+   {
+    "ref": "Num.2.27",
+    "label": "Those that encamp by him shall be the tribe of Asher…"
+   },
+   {
+    "ref": "Luke.2.36",
+    "label": "There was one Anna, a prophetess…"
+   },
+   {
+    "ref": "Josh.19.24",
+    "label": "The fifth lot came out for the tribe of the children…"
+   },
+   {
+    "ref": "Gen.30.13",
+    "label": "She called his name Asher"
+   }
+  ],
+  "easton": "Asher",
+  "eastonSense": null,
+  "nave": "Asher",
+  "keyRefs": [
+   "Gen.30.13",
+   "Exod.1.4",
+   "Num.2.27",
+   "Josh.19.24",
+   "Judg.1.31",
+   "Judg.1.32"
+  ],
+  "label": "",
+  "verses": [
+   "Gen.30.13",
+   "Gen.35.26",
+   "Gen.46.17",
+   "Gen.49.20",
+   "Exod.1.4",
+   "Num.1.13",
+   "Num.1.40",
+   "Num.1.41",
+   "Num.2.27",
+   "Num.7.72",
+   "Num.10.26",
+   "Num.13.13",
+   "Num.26.44",
+   "Num.26.46",
+   "Num.26.47",
+   "Num.34.27",
+   "Josh.17.7",
+   "Josh.17.10",
+   "Josh.17.11",
+   "Josh.19.24",
+   "Josh.19.31",
+   "Josh.19.34",
+   "Josh.21.6",
+   "Josh.21.30",
+   "Judg.1.31",
+   "Judg.5.17",
+   "Judg.6.35",
+   "Judg.7.23",
+   "Luke.2.36"
+  ],
+  "nameVerses": [
+   "Gen.30.13",
+   "Gen.35.26",
+   "Gen.46.17",
+   "Gen.49.20",
+   "Exod.1.4",
+   "Num.1.13",
+   "Num.1.40",
+   "Num.1.41",
+   "Num.2.27",
+   "Num.7.72",
+   "Num.10.26",
+   "Num.13.13",
+   "Num.26.44",
+   "Num.26.46",
+   "Num.26.47",
+   "Num.34.27",
+   "Josh.17.7",
+   "Josh.17.10",
+   "Josh.17.11",
+   "Josh.19.24",
+   "Josh.19.31",
+   "Josh.19.34",
+   "Josh.21.6",
+   "Josh.21.30",
+   "Judg.1.31",
+   "Judg.5.17",
+   "Judg.6.35",
+   "Judg.7.23",
+   "Luke.2.36"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“Dan, and Naphtali, Gad, and Asher.” (Exod 1:4); “Neither did Asher drive out the inhabitants of Accho, nor the inhabitants of Zidon, nor of Ahlab, nor of Achzib, nor of Helbah, nor of Aphik, nor of…” (Judg 1:31)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "abner": {
+  "id": "abner",
+  "name": "Abner",
+  "title": "Commander",
+  "names": [
+   "Abner"
+  ],
+  "aliases": [],
+  "role": "commander",
+  "meaning": "Father of light",
+  "summary": "Commander of Saul's army.",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "2Sam",
+   "1Sam",
+   "1Kgs"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "2Sam.2.8",
+    "label": "Abner the son of Ner…"
+   },
+   {
+    "ref": "2Sam.2.12",
+    "label": "Abner the son of Ner…"
+   },
+   {
+    "ref": "1Kgs.2.32",
+    "label": "The Lord shall return his blood upon his own head…"
+   },
+   {
+    "ref": "2Sam.3.27",
+    "label": "When Abner was returned to Hebron…"
+   },
+   {
+    "ref": "2Sam.3.33",
+    "label": "The king lamented over Abner…"
+   },
+   {
+    "ref": "1Sam.14.50",
+    "label": "The name of the captain of his host was Abner…"
+   },
+   {
+    "ref": "1Sam.17.55",
+    "label": "When Saul saw David go forth against the Philistine…"
+   },
+   {
+    "ref": "1Sam.17.57",
+    "label": "As David returned from the slaughter of the Philistine…"
+   }
+  ],
+  "easton": "Abner",
+  "eastonSense": null,
+  "nave": "Abner",
+  "keyRefs": [
+   "1Sam.14.50",
+   "1Sam.17.55",
+   "1Sam.20.25",
+   "1Sam.17.57",
+   "2Sam.2.8",
+   "2Sam.2.12"
+  ],
+  "label": "",
+  "verses": [
+   "1Sam.14.50",
+   "1Sam.14.51",
+   "1Sam.17.55",
+   "1Sam.17.57",
+   "1Sam.20.25",
+   "1Sam.26.5",
+   "1Sam.26.7",
+   "1Sam.26.14",
+   "1Sam.26.15",
+   "2Sam.2.8",
+   "2Sam.2.12",
+   "2Sam.2.14",
+   "2Sam.2.17",
+   "2Sam.2.19",
+   "2Sam.2.20",
+   "2Sam.2.21",
+   "2Sam.2.22",
+   "2Sam.2.23",
+   "2Sam.2.24",
+   "2Sam.2.25",
+   "2Sam.2.26",
+   "2Sam.2.29",
+   "2Sam.2.30",
+   "2Sam.2.31",
+   "2Sam.3.6",
+   "2Sam.3.7",
+   "2Sam.3.8",
+   "2Sam.3.9",
+   "2Sam.3.11",
+   "2Sam.3.12",
+   "2Sam.3.16",
+   "2Sam.3.17",
+   "2Sam.3.19",
+   "2Sam.3.20",
+   "2Sam.3.21",
+   "2Sam.3.22",
+   "2Sam.3.23",
+   "2Sam.3.24",
+   "2Sam.3.25",
+   "2Sam.3.26",
+   "2Sam.3.27",
+   "2Sam.3.28",
+   "2Sam.3.30",
+   "2Sam.3.31",
+   "2Sam.3.32",
+   "2Sam.3.33",
+   "2Sam.3.37",
+   "2Sam.4.1",
+   "2Sam.4.12",
+   "1Kgs.2.5",
+   "1Kgs.2.32"
+  ],
+  "nameVerses": [
+   "1Sam.14.50",
+   "1Sam.14.51",
+   "1Sam.17.55",
+   "1Sam.17.57",
+   "1Sam.20.25",
+   "1Sam.26.5",
+   "1Sam.26.7",
+   "1Sam.26.14",
+   "1Sam.26.15",
+   "2Sam.2.8",
+   "2Sam.2.12",
+   "2Sam.2.14",
+   "2Sam.2.17",
+   "2Sam.2.19",
+   "2Sam.2.20",
+   "2Sam.2.21",
+   "2Sam.2.22",
+   "2Sam.2.23",
+   "2Sam.2.24",
+   "2Sam.2.25",
+   "2Sam.2.26",
+   "2Sam.2.29",
+   "2Sam.2.30",
+   "2Sam.2.31",
+   "2Sam.3.6",
+   "2Sam.3.7",
+   "2Sam.3.8",
+   "2Sam.3.9",
+   "2Sam.3.11",
+   "2Sam.3.12",
+   "2Sam.3.16",
+   "2Sam.3.17",
+   "2Sam.3.19",
+   "2Sam.3.20",
+   "2Sam.3.21",
+   "2Sam.3.22",
+   "2Sam.3.23",
+   "2Sam.3.24",
+   "2Sam.3.25",
+   "2Sam.3.26",
+   "2Sam.3.27",
+   "2Sam.3.28",
+   "2Sam.3.30",
+   "2Sam.3.31",
+   "2Sam.3.32",
+   "2Sam.3.33",
+   "2Sam.3.37",
+   "2Sam.4.1",
+   "2Sam.4.12",
+   "1Kgs.2.5",
+   "1Kgs.2.32"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“But Abner the son of Ner, captain of Saul’s host, took Ish–bosheth the son of Saul, and brought him over to Mahanaim;” (2 Sam 2:8); “And Abner the son of Ner, and the servants of Ish–bosheth the son of Saul, went out from Mahanaim to Gibeon.” (2 Sam 2:12)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "abishai": {
+  "id": "abishai",
+  "name": "Abishai",
+  "title": "Warrior",
+  "names": [
+   "Abishai"
+  ],
+  "aliases": [],
+  "role": "warrior",
+  "meaning": "The present of my father",
+  "summary": "Brother of Joab.",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "2Sam",
+   "1Chr",
+   "1Sam"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "1Chr.2.16",
+    "label": "Abishai, and Joab, and Asahel…"
+   },
+   {
+    "ref": "2Sam.2.18",
+    "label": "There were three sons of Zeruiah there…"
+   },
+   {
+    "ref": "1Chr.11.21",
+    "label": "Of the three, he was more honourable than the two…"
+   },
+   {
+    "ref": "2Sam.18.2",
+    "label": "David sent forth a third part of the people under the…"
+   },
+   {
+    "ref": "2Sam.18.5",
+    "label": "The king commanded Joab and Abishai and Ittai…"
+   },
+   {
+    "ref": "2Sam.18.12",
+    "label": "In our hearing the king charged thee and Abishai and Ittai…"
+   },
+   {
+    "ref": "2Sam.23.18",
+    "label": "Abishai, the brother of Joab…"
+   },
+   {
+    "ref": "1Sam.26.5",
+    "label": "David arose, and came to the place where Saul had pitched…"
+   }
+  ],
+  "easton": "Abishai",
+  "eastonSense": null,
+  "nave": "Abishai",
+  "keyRefs": [
+   "2Sam.2.18",
+   "1Chr.2.16",
+   "1Sam.26.5",
+   "2Sam.18.2",
+   "2Sam.18.5",
+   "2Sam.18.12"
+  ],
+  "label": "",
+  "verses": [
+   "1Sam.26.6",
+   "1Sam.26.7",
+   "1Sam.26.8",
+   "1Sam.26.9",
+   "2Sam.2.18",
+   "2Sam.2.24",
+   "2Sam.3.30",
+   "2Sam.10.10",
+   "2Sam.10.14",
+   "2Sam.16.9",
+   "2Sam.16.11",
+   "2Sam.18.2",
+   "2Sam.18.5",
+   "2Sam.18.12",
+   "2Sam.19.21",
+   "2Sam.20.6",
+   "2Sam.20.10",
+   "2Sam.21.17",
+   "2Sam.23.18",
+   "1Chr.2.16",
+   "1Chr.11.20",
+   "1Chr.18.12",
+   "1Chr.19.11",
+   "1Chr.19.15"
+  ],
+  "nameVerses": [
+   "1Sam.26.6",
+   "1Sam.26.7",
+   "1Sam.26.8",
+   "1Sam.26.9",
+   "2Sam.2.18",
+   "2Sam.2.24",
+   "2Sam.3.30",
+   "2Sam.10.10",
+   "2Sam.10.14",
+   "2Sam.16.9",
+   "2Sam.16.11",
+   "2Sam.18.2",
+   "2Sam.18.5",
+   "2Sam.18.12",
+   "2Sam.19.21",
+   "2Sam.20.6",
+   "2Sam.20.10",
+   "2Sam.21.17",
+   "2Sam.23.18",
+   "1Chr.2.16",
+   "1Chr.11.20",
+   "1Chr.18.12",
+   "1Chr.19.11",
+   "1Chr.19.15"
+  ],
+  "quoteRef": "1Sam.26.6",
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“Whose sisters were Zeruiah, and Abigail. And the sons of Zeruiah; Abishai, and Joab, and Asahel, three.” (1 Chr 2:16); “And there were three sons of Zeruiah there, Joab, and Abishai, and Asahel: and Asahel was as light of foot as a wild roe.” (2 Sam 2:18)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "asa": {
+  "id": "asa",
+  "name": "Asa",
+  "title": "King",
+  "names": [
+   "Asa"
+  ],
+  "aliases": [],
+  "role": "king",
+  "meaning": "Physician; cure",
+  "summary": "King of Judah.",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "1Kgs",
+   "Jer",
+   "2Chr"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "1Kgs.15.8",
+    "label": "Asa his son reigned in his stead"
+   },
+   {
+    "ref": "2Chr.16.1",
+    "label": "In the six and thirtieth year of the reign of Asa…"
+   },
+   {
+    "ref": "Jer.17.5",
+    "label": "Thus saith the Lord; Cursed be the man that trusteth in man…"
+   }
+  ],
+  "easton": "Asa",
+  "eastonSense": null,
+  "nave": "Asa",
+  "keyRefs": [
+   "1Kgs.15.8",
+   "Jer.17.5",
+   "2Chr.16.1"
+  ],
+  "label": "",
+  "verses": [
+   "1Kgs.15.8",
+   "1Kgs.15.9",
+   "1Kgs.15.11",
+   "1Kgs.15.13",
+   "1Kgs.15.14",
+   "1Kgs.15.16",
+   "1Kgs.15.17",
+   "1Kgs.15.18",
+   "1Kgs.15.20",
+   "1Kgs.15.22",
+   "1Kgs.15.23",
+   "1Kgs.15.24",
+   "1Kgs.15.25",
+   "1Kgs.15.28",
+   "1Kgs.15.32",
+   "1Kgs.15.33",
+   "1Kgs.16.8",
+   "1Kgs.16.10",
+   "1Kgs.16.15",
+   "1Kgs.16.23",
+   "1Kgs.16.29",
+   "1Kgs.22.41",
+   "1Kgs.22.43",
+   "1Kgs.22.46",
+   "2Chr.14.1",
+   "2Chr.14.2",
+   "2Chr.14.6",
+   "2Chr.14.8",
+   "2Chr.14.10",
+   "2Chr.14.11",
+   "2Chr.14.12",
+   "2Chr.14.13",
+   "2Chr.15.2",
+   "2Chr.15.8",
+   "2Chr.15.10",
+   "2Chr.15.16",
+   "2Chr.15.17",
+   "2Chr.15.19",
+   "2Chr.16.1",
+   "2Chr.16.2",
+   "2Chr.16.4",
+   "2Chr.16.6",
+   "2Chr.16.7",
+   "2Chr.16.10",
+   "2Chr.16.11",
+   "2Chr.16.12",
+   "2Chr.16.13",
+   "2Chr.17.1",
+   "2Chr.17.2",
+   "2Chr.20.32",
+   "2Chr.21.12",
+   "Jer.41.9"
+  ],
+  "nameVerses": [
+   "1Kgs.15.8",
+   "1Kgs.15.9",
+   "1Kgs.15.11",
+   "1Kgs.15.13",
+   "1Kgs.15.14",
+   "1Kgs.15.16",
+   "1Kgs.15.17",
+   "1Kgs.15.18",
+   "1Kgs.15.20",
+   "1Kgs.15.22",
+   "1Kgs.15.23",
+   "1Kgs.15.24",
+   "1Kgs.15.25",
+   "1Kgs.15.28",
+   "1Kgs.15.32",
+   "1Kgs.15.33",
+   "1Kgs.16.8",
+   "1Kgs.16.10",
+   "1Kgs.16.15",
+   "1Kgs.16.23",
+   "1Kgs.16.29",
+   "1Kgs.22.41",
+   "1Kgs.22.43",
+   "1Kgs.22.46",
+   "2Chr.14.1",
+   "2Chr.14.2",
+   "2Chr.14.6",
+   "2Chr.14.8",
+   "2Chr.14.10",
+   "2Chr.14.11",
+   "2Chr.14.12",
+   "2Chr.14.13",
+   "2Chr.15.2",
+   "2Chr.15.8",
+   "2Chr.15.10",
+   "2Chr.15.16",
+   "2Chr.15.17",
+   "2Chr.15.19",
+   "2Chr.16.1",
+   "2Chr.16.2",
+   "2Chr.16.4",
+   "2Chr.16.6",
+   "2Chr.16.7",
+   "2Chr.16.10",
+   "2Chr.16.11",
+   "2Chr.16.12",
+   "2Chr.16.13",
+   "2Chr.17.1",
+   "2Chr.17.2",
+   "2Chr.20.32",
+   "2Chr.21.12",
+   "Jer.41.9"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And Abijam slept with his fathers; and they buried him in the city of David: and Asa his son reigned in his stead.” (1 Kgs 15:8); “In the six and thirtieth year of the reign of Asa Baasha king of Israel came up against Judah, and built Ramah, to the intent that he might let none…” (2 Chr 16:1)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "amos": {
+  "id": "amos",
+  "name": "Amos",
+  "title": "Prophet",
+  "names": [
+   "Amos"
+  ],
+  "aliases": [],
+  "role": "prophet",
+  "meaning": "Loading; weighty",
+  "summary": "Shepherd prophet of justice.",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "Amos",
+   "Zech",
+   "Joel",
+   "Acts"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "Amos.1.1",
+    "label": "The words of Amos, who was among the herdmen of Tekoa…"
+   },
+   {
+    "ref": "Joel.3.16",
+    "label": "The Lord also shall roar out of Zion…"
+   },
+   {
+    "ref": "Amos.7.14",
+    "label": "Answered Amos, and said to Amaziah…"
+   },
+   {
+    "ref": "Amos.7.15",
+    "label": "The Lord took me as I followed the flock…"
+   },
+   {
+    "ref": "Acts.7.42",
+    "label": "God turned, and gave them up to worship the host of heaven…"
+   },
+   {
+    "ref": "Zech.14.5",
+    "label": "Ye shall flee to the valley of the mountains…"
+   }
+  ],
+  "easton": "Amos",
+  "eastonSense": null,
+  "nave": "Amos",
+  "keyRefs": [
+   "Amos.1.1",
+   "Amos.7.14",
+   "Amos.7.15",
+   "Zech.14.5",
+   "Joel.3.16",
+   "Acts.7.42"
+  ],
+  "label": "",
+  "verses": [
+   "Amos.1.1",
+   "Amos.7.8",
+   "Amos.7.10",
+   "Amos.7.11",
+   "Amos.7.12",
+   "Amos.7.14",
+   "Amos.8.2"
+  ],
+  "nameVerses": [
+   "Amos.1.1",
+   "Amos.7.8",
+   "Amos.7.10",
+   "Amos.7.11",
+   "Amos.7.12",
+   "Amos.7.14",
+   "Amos.8.2"
+  ],
+  "quoteRef": "Amos.1.1",
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“The words of Amos, who was among the herdmen of Tekoa, which he saw concerning Israel in the days of Uzziah king of Judah, and in the days of…” (Amos 1:1); “Then answered Amos, and said to Amaziah, I was no prophet, neither was I a prophet’s son; but I was an herdman, and a gatherer of sycomore fruit:” (Amos 7:14)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "abednego": {
+  "id": "abednego",
+  "name": "Abed-nego",
+  "title": "Exile",
+  "names": [
+   "Abed-nego",
+   "Azariah"
+  ],
+  "aliases": [
+   "Azariah"
+  ],
+  "role": "exile",
+  "meaning": "Servant of light; shining",
+  "summary": "Friend of Daniel saved from the furnace.",
+  "testament": "OT",
+  "era": "Exile",
+  "books": [
+   "Dan"
+  ],
+  "family": [
+   {
+    "rel": "Companion",
+    "id": "shadrach"
+   },
+   {
+    "rel": "Companion",
+    "id": "meshach"
+   },
+   {
+    "rel": "Companion",
+    "id": "daniel"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Dan.2.49",
+    "label": "Daniel requested of the king…"
+   }
+  ],
+  "easton": "Abednego",
+  "eastonSense": null,
+  "nave": "Abed-Nego",
+  "keyRefs": [
+   "Dan.2.49"
+  ],
+  "label": "",
+  "verses": [
+   "Dan.1.6",
+   "Dan.1.7",
+   "Dan.1.11",
+   "Dan.1.19",
+   "Dan.2.17",
+   "Dan.2.49",
+   "Dan.3.12",
+   "Dan.3.13",
+   "Dan.3.14",
+   "Dan.3.16",
+   "Dan.3.19",
+   "Dan.3.20",
+   "Dan.3.22",
+   "Dan.3.23",
+   "Dan.3.26",
+   "Dan.3.28",
+   "Dan.3.29",
+   "Dan.3.30"
+  ],
+  "nameVerses": [
+   "Dan.1.6",
+   "Dan.1.7",
+   "Dan.1.11",
+   "Dan.1.19",
+   "Dan.2.17",
+   "Dan.2.49",
+   "Dan.3.12",
+   "Dan.3.13",
+   "Dan.3.14",
+   "Dan.3.16",
+   "Dan.3.19",
+   "Dan.3.20",
+   "Dan.3.22",
+   "Dan.3.23",
+   "Dan.3.26",
+   "Dan.3.28",
+   "Dan.3.29",
+   "Dan.3.30"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“Now among these were of the children of Judah, Daniel, Hananiah, Mishael, and Azariah:” (Dan 1:6); “Unto whom the prince of the eunuchs gave names: for he gave unto Daniel the name of Belteshazzar; and to Hananiah, of Shadrach; and to Mishael, of…” (Dan 1:7)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "abimelech": {
+  "id": "abimelech",
+  "name": "Abimelech",
+  "title": "Son of Gideon",
+  "names": [
+   "Abimelech"
+  ],
+  "aliases": [],
+  "role": "Son of Gideon",
+  "meaning": "Father of the king",
+  "summary": "Gideon's son by a concubine who killed his brothers and ruled Shechem until a woman dropped a millstone on his head (Judg 9).",
+  "testament": "OT",
+  "era": "Judges",
+  "books": [
+   "Judg",
+   "2Sam"
+  ],
+  "family": [
+   {
+    "id": "gideon",
+    "rel": "Father"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Judg.8.31",
+    "label": "And his concubine that was in Shechem, she also bare…"
+   },
+   {
+    "ref": "Judg.9.1",
+    "label": "And Abimelech the son of Jerubbaal went to Shechem unto…"
+   },
+   {
+    "ref": "Judg.9.50",
+    "label": "Then went Abimelech to Thebez, and encamped against Thebez, and…"
+   },
+   {
+    "ref": "2Sam.11.21",
+    "label": "Who smote Abimelech the son of Jerubbesheth? did not a…"
+   }
+  ],
+  "easton": "Abimelech",
+  "eastonSense": 3,
+  "nave": "Abimelech",
+  "keyRefs": [
+   "Judg.8.31",
+   "Judg.9.1",
+   "Judg.9.50",
+   "2Sam.11.21"
+  ],
+  "label": "Son of Gideon",
+  "verses": [
+   "Judg.8.31",
+   "Judg.9.1",
+   "Judg.9.3",
+   "Judg.9.4",
+   "Judg.9.6",
+   "Judg.9.16",
+   "Judg.9.18",
+   "Judg.9.19",
+   "Judg.9.20",
+   "Judg.9.21",
+   "Judg.9.22",
+   "Judg.9.23",
+   "Judg.9.24",
+   "Judg.9.25",
+   "Judg.9.27",
+   "Judg.9.28",
+   "Judg.9.29",
+   "Judg.9.31",
+   "Judg.9.34",
+   "Judg.9.35",
+   "Judg.9.38",
+   "Judg.9.39",
+   "Judg.9.40",
+   "Judg.9.41",
+   "Judg.9.42",
+   "Judg.9.44",
+   "Judg.9.45",
+   "Judg.9.47",
+   "Judg.9.48",
+   "Judg.9.49",
+   "Judg.9.50",
+   "Judg.9.52",
+   "Judg.9.53",
+   "Judg.9.54",
+   "Judg.9.55",
+   "Judg.9.56",
+   "Judg.10.1"
+  ],
+  "nameVerses": [
+   "Judg.8.31",
+   "Judg.9.1",
+   "Judg.9.3",
+   "Judg.9.4",
+   "Judg.9.6",
+   "Judg.9.16",
+   "Judg.9.18",
+   "Judg.9.19",
+   "Judg.9.20",
+   "Judg.9.21",
+   "Judg.9.22",
+   "Judg.9.23",
+   "Judg.9.24",
+   "Judg.9.25",
+   "Judg.9.27",
+   "Judg.9.28",
+   "Judg.9.29",
+   "Judg.9.31",
+   "Judg.9.34",
+   "Judg.9.35",
+   "Judg.9.38",
+   "Judg.9.39",
+   "Judg.9.40",
+   "Judg.9.41",
+   "Judg.9.42",
+   "Judg.9.44",
+   "Judg.9.45",
+   "Judg.9.47",
+   "Judg.9.48",
+   "Judg.9.49",
+   "Judg.9.50",
+   "Judg.9.52",
+   "Judg.9.53",
+   "Judg.9.54",
+   "Judg.9.55",
+   "Judg.9.56",
+   "Judg.10.1"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And his concubine that was in Shechem, she also bare him a son, whose name he called Abimelech.” (Judg 8:31); “And Abimelech the son of Jerubbaal went to Shechem unto his mother’s brethren, and communed with them, and with all the family of the house of his…” (Judg 9:1)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "ananias-jerusalem": {
+  "id": "ananias-jerusalem",
+  "name": "Ananias",
+  "title": "Man",
+  "names": [
+   "Ananias"
+  ],
+  "aliases": [],
+  "role": "man",
+  "meaning": "Or Ananiah, the cloud of the Lord",
+  "summary": "Husband of Sapphira.",
+  "testament": "NT",
+  "era": "Church",
+  "books": [
+   "Acts"
+  ],
+  "family": [
+   {
+    "rel": "Spouse",
+    "id": "sapphira"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Acts.5.1",
+    "label": "A certain man named Ananias…"
+   },
+   {
+    "ref": "Acts.5.3",
+    "label": "Peter said, Ananias, why hath Satan filled thine heart to lie…"
+   },
+   {
+    "ref": "Acts.5.5",
+    "label": "Ananias hearing these words fell down…"
+   }
+  ],
+  "easton": "Ananias",
+  "eastonSense": 1,
+  "nave": "Ananias",
+  "keyRefs": [
+   "Acts.5.1",
+   "Acts.5.3",
+   "Acts.5.5"
+  ],
+  "label": "man",
+  "verses": [
+   "Acts.5.1",
+   "Acts.5.3",
+   "Acts.5.5"
+  ],
+  "nameVerses": [
+   "Acts.5.1",
+   "Acts.5.3",
+   "Acts.5.5"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“But a certain man named Ananias, with Sapphira his wife, sold a possession,” (Acts 5:1); “But Peter said, Ananias, why hath Satan filled thine heart to lie to the Holy Ghost, and to keep back part of the price of the land?” (Acts 5:3)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "agrippa": {
+  "id": "agrippa",
+  "name": "Agrippa",
+  "title": "King",
+  "names": [
+   "Agrippa"
+  ],
+  "aliases": [],
+  "role": "king",
+  "meaning": "One who causes great pain at his birth",
+  "summary": "King who heard Paul's defense.",
+  "testament": "NT",
+  "era": "Church",
+  "books": [
+   "Acts"
+  ],
+  "family": [],
+  "timeline": [],
+  "easton": "Agrippa I.",
+  "eastonSense": null,
+  "nave": "Agrippa",
+  "keyRefs": [],
+  "label": "",
+  "verses": [
+   "Acts.25.13",
+   "Acts.25.22",
+   "Acts.25.23",
+   "Acts.25.24",
+   "Acts.25.26",
+   "Acts.26.1",
+   "Acts.26.2",
+   "Acts.26.7",
+   "Acts.26.19",
+   "Acts.26.27",
+   "Acts.26.28",
+   "Acts.26.32"
+  ],
+  "nameVerses": [
+   "Acts.25.13",
+   "Acts.25.22",
+   "Acts.25.23",
+   "Acts.25.24",
+   "Acts.25.26",
+   "Acts.26.1",
+   "Acts.26.2",
+   "Acts.26.7",
+   "Acts.26.19",
+   "Acts.26.27",
+   "Acts.26.28",
+   "Acts.26.32"
+  ],
+  "quoteRef": "Acts.25.13",
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And after certain days king Agrippa and Bernice came unto Cesarea to salute Festus.” (Acts 25:13); “Then Agrippa said unto Festus, I would also hear the man myself. To morrow, said he, thou shalt hear him.” (Acts 25:22)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "ahithophel": {
+  "id": "ahithophel",
+  "name": "Ahithophel",
+  "title": "David's counselor",
+  "names": [
+   "Ahithophel"
+  ],
+  "aliases": [],
+  "role": "David's counselor",
+  "meaning": "Brother of ruin or folly",
+  "summary": "David's trusted counselor who joined Absalom's revolt; when his advice was rejected he went home and hanged himself (2Sam 15–17).",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "2Sam",
+   "Ps",
+   "1Chr"
+  ],
+  "family": [
+   {
+    "id": "absalom",
+    "rel": "Counseled"
+   },
+   {
+    "id": "david",
+    "rel": "Betrayed"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "2Sam.15.1",
+    "label": "It came to pass after this…"
+   },
+   {
+    "ref": "2Sam.15.12",
+    "label": "Absalom sent for Ahithophel the Gilonite…"
+   },
+   {
+    "ref": "2Sam.15.31",
+    "label": "One told David, saying, Ahithophel is among the conspirators with Absalom…"
+   },
+   {
+    "ref": "2Sam.15.34",
+    "label": "Mayest thou for me defeat the counsel of Ahithophel"
+   },
+   {
+    "ref": "2Sam.16.20",
+    "label": "Said Absalom to Ahithophel, Give counsel among you what we shall…"
+   },
+   {
+    "ref": "2Sam.17.1",
+    "label": "Ahithophel said unto Absalom, Let me now choose out twelve thousand men…"
+   },
+   {
+    "ref": "2Sam.17.23",
+    "label": "When Ahithophel saw that his counsel was not followed…"
+   },
+   {
+    "ref": "Ps.41.9",
+    "label": "Mine own familiar friend, in whom I trusted…"
+   }
+  ],
+  "easton": "Ahithophel",
+  "eastonSense": null,
+  "nave": "Ahithophel",
+  "keyRefs": [
+   "2Sam.15.1",
+   "2Sam.15.12",
+   "2Sam.15.31",
+   "2Sam.17.1",
+   "2Sam.15.34",
+   "2Sam.16.15"
+  ],
+  "label": "",
+  "verses": [
+   "2Sam.15.12",
+   "2Sam.15.31",
+   "2Sam.15.34",
+   "2Sam.16.15",
+   "2Sam.16.20",
+   "2Sam.16.21",
+   "2Sam.16.23",
+   "2Sam.17.1",
+   "2Sam.17.6",
+   "2Sam.17.7",
+   "2Sam.17.14",
+   "2Sam.17.15",
+   "2Sam.17.21",
+   "2Sam.17.23",
+   "2Sam.23.34",
+   "1Chr.27.33",
+   "1Chr.27.34"
+  ],
+  "nameVerses": [
+   "2Sam.15.12",
+   "2Sam.15.31",
+   "2Sam.15.34",
+   "2Sam.16.15",
+   "2Sam.16.20",
+   "2Sam.16.21",
+   "2Sam.16.23",
+   "2Sam.17.1",
+   "2Sam.17.6",
+   "2Sam.17.7",
+   "2Sam.17.14",
+   "2Sam.17.15",
+   "2Sam.17.21",
+   "2Sam.17.23",
+   "2Sam.23.34",
+   "1Chr.27.33",
+   "1Chr.27.34"
+  ],
+  "quoteRef": "2Sam.15.12",
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And Absalom sent for Ahithophel the Gilonite, David’s counsellor, from his city, even from Giloh, while he offered sacrifices. And the conspiracy was…” (2 Sam 15:12); “And one told David, saying, Ahithophel is among the conspirators with Absalom. And David said, O Lord, I pray thee, turn the counsel of Ahithophel…” (2 Sam 15:31)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "alphaeus": {
+  "id": "alphaeus",
+  "name": "Alphaeus",
+  "title": "Father of James the apostle",
+  "names": [
+   "Alphaeus"
+  ],
+  "aliases": [],
+  "role": "Father of James the apostle",
+  "meaning": "Successor; chief",
+  "summary": "Father of James, one of the twelve, and perhaps of Levi (Matthew) (Matt 10:3, Mark 2:14).",
+  "testament": "NT",
+  "era": "Gospels",
+  "books": [
+   "Mark",
+   "Matt",
+   "Luke"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "Matt.10.3",
+    "label": "Philip, and Bartholomew; Thomas, and Matthew the publican…"
+   },
+   {
+    "ref": "Mark.2.14",
+    "label": "As he passed by, he saw Levi the son of Alpheus…"
+   },
+   {
+    "ref": "Mark.3.18",
+    "label": "Andrew, and Philip, and Bartholomew…"
+   }
+  ],
+  "easton": "Alphaeus",
+  "eastonSense": null,
+  "nave": "Alpheus (Alphaeus)",
+  "keyRefs": [
+   "Matt.10.3",
+   "Mark.2.14",
+   "Mark.3.18"
+  ],
+  "label": "",
+  "verses": [
+   "Matt.10.3",
+   "Mark.2.14",
+   "Mark.3.18",
+   "Luke.6.15"
+  ],
+  "nameVerses": [
+   "Matt.10.3",
+   "Mark.2.14",
+   "Mark.3.18",
+   "Luke.6.15"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“Philip, and Bartholomew; Thomas, and Matthew the publican; James the son of Alpheus, and Lebbeus, whose surname was Thaddeus;” (Matt 10:3); “And as he passed by, he saw Levi the son of Alpheus sitting at the receipt of custom, and said unto him, Follow me. And he arose and followed him.” (Mark 2:14)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "annas": {
+  "id": "annas",
+  "name": "Annas",
+  "title": "Former high priest",
+  "names": [
+   "Annas"
+  ],
+  "aliases": [],
+  "role": "Former high priest",
+  "meaning": "One who answers; humble",
+  "summary": "Former high priest, father-in-law of Caiaphas, before whom Jesus was first brought after his arrest (John 18:13).",
+  "testament": "NT",
+  "era": "Gospels",
+  "books": [
+   "John",
+   "Luke",
+   "Num"
+  ],
+  "family": [
+   {
+    "id": "caiaphas",
+    "rel": "Father-in-law"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Luke.3.2",
+    "label": "Annas and Caiaphas being the high priests…"
+   },
+   {
+    "ref": "John.18.13",
+    "label": "Led him away to Annas first…"
+   },
+   {
+    "ref": "John.18.19",
+    "label": "The high priest then asked Jesus of his disciples…"
+   },
+   {
+    "ref": "John.18.24",
+    "label": "Annas had sent him bound unto Caiaphas the high priest"
+   }
+  ],
+  "easton": "Annas",
+  "eastonSense": null,
+  "nave": "Annas",
+  "keyRefs": [
+   "John.18.13",
+   "John.18.19",
+   "John.18.24"
+  ],
+  "label": "",
+  "verses": [
+   "Luke.3.2",
+   "John.18.13",
+   "John.18.24"
+  ],
+  "nameVerses": [
+   "Luke.3.2",
+   "John.18.13",
+   "John.18.24"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“Annas and Caiaphas being the high priests, the word of God came unto John the son of Zacharias in the wilderness.” (Luke 3:2); “And led him away to Annas first; for he was father in law to Caiaphas, which was the high priest that same year.” (John 18:13)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "asenath": {
+  "id": "asenath",
+  "name": "Asenath",
+  "title": "Wife of Joseph",
+  "names": [
+   "Asenath"
+  ],
+  "aliases": [],
+  "role": "Wife of Joseph",
+  "meaning": "Peril; misfortune",
+  "summary": "Daughter of Potipherah, priest of On, given to Joseph as his wife; mother of Manasseh and Ephraim (Gen 41:45).",
+  "testament": "OT",
+  "era": "Patriarchs",
+  "books": [
+   "Gen"
+  ],
+  "family": [
+   {
+    "id": "joseph",
+    "rel": "Husband"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Gen.41.45",
+    "label": "He gave him to wife Asenath the daughter of Poti–pherah priest…"
+   },
+   {
+    "ref": "Gen.41.50",
+    "label": "Unto Joseph were born two sons before the years of famine came…"
+   },
+   {
+    "ref": "Gen.46.20",
+    "label": "Unto Joseph in the land of Egypt were born Manasseh and Ephraim…"
+   }
+  ],
+  "easton": "Asenath",
+  "eastonSense": null,
+  "nave": "Asenath",
+  "keyRefs": [
+   "Gen.41.45",
+   "Gen.41.50",
+   "Gen.46.20"
+  ],
+  "label": "",
+  "verses": [
+   "Gen.41.45",
+   "Gen.41.50",
+   "Gen.46.20"
+  ],
+  "nameVerses": [
+   "Gen.41.45",
+   "Gen.41.50",
+   "Gen.46.20"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And Pharaoh called Joseph’s name Zaphnath–paaneah; and he gave him to wife Asenath the daughter of Poti–pherah priest of On. And Joseph went out over…” (Gen 41:45); “And unto Joseph were born two sons before the years of famine came, which Asenath the daughter of Poti–pherah priest of On bare unto him.” (Gen 41:50)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "achsah": {
+  "id": "achsah",
+  "name": "Achsah",
+  "title": "Daughter of Caleb",
+  "names": [
+   "Achsah"
+  ],
+  "aliases": [],
+  "role": "Daughter of Caleb",
+  "meaning": "Adorned; bursting the veil",
+  "summary": "Caleb's daughter, given to Othniel, who asked her father for springs of water (Josh 15:16–19).",
+  "testament": "OT",
+  "era": "Conquest",
+  "books": [
+   "Josh",
+   "1Chr",
+   "Judg"
+  ],
+  "family": [
+   {
+    "id": "caleb",
+    "rel": "Father"
+   },
+   {
+    "id": "othniel",
+    "rel": "Husband"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Josh.15.16",
+    "label": "Caleb said, He that smiteth Kirjath–sepher…"
+   },
+   {
+    "ref": "1Chr.2.49",
+    "label": "The daughter of Caleb was Achsah"
+   }
+  ],
+  "easton": "Achsah",
+  "eastonSense": null,
+  "nave": "Achsah",
+  "keyRefs": [
+   "Josh.15.16",
+   "1Chr.2.49",
+   "Judg.1.9"
+  ],
+  "label": "",
+  "verses": [
+   "Josh.15.16",
+   "Josh.15.17",
+   "Judg.1.12",
+   "Judg.1.13",
+   "1Chr.2.49"
+  ],
+  "nameVerses": [
+   "Josh.15.16",
+   "Josh.15.17",
+   "Judg.1.12",
+   "Judg.1.13",
+   "1Chr.2.49"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And Caleb said, He that smiteth Kirjath–sepher, and taketh it, to him will I give Achsah my daughter to wife.” (Josh 15:16); “She bare also Shaaph the father of Madmannah, Sheva the father of Machbenah, and the father of Gibea: and the daughter of Caleb was Achsah.” (1 Chr 2:49)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "achan": {
+  "id": "achan",
+  "name": "Achan",
+  "title": "Took devoted things at Jericho",
+  "names": [
+   "Achan"
+  ],
+  "aliases": [],
+  "role": "Took devoted things at Jericho",
+  "meaning": "Or Achar, he that troubleth",
+  "summary": "Man of Judah who took goods devoted to destruction at Jericho, bringing defeat at Ai (Josh 7).",
+  "testament": "OT",
+  "era": "Conquest",
+  "books": [
+   "Josh",
+   "1Chr"
+  ],
+  "family": [
+   {
+    "id": "joshua",
+    "rel": "Judged by"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Josh.7.1",
+    "label": "Achan, the son of Carmi…"
+   },
+   {
+    "ref": "Josh.22.20",
+    "label": "Did not Achan the son of Zerah commit a trespass in…"
+   },
+   {
+    "ref": "1Chr.2.7",
+    "label": "The sons of Carmi; Achar…"
+   }
+  ],
+  "easton": "Achan",
+  "eastonSense": null,
+  "nave": "Achan",
+  "keyRefs": [
+   "Josh.7.1",
+   "Josh.22.20"
+  ],
+  "label": "",
+  "verses": [
+   "Josh.7.1",
+   "Josh.7.18",
+   "Josh.7.19",
+   "Josh.7.20",
+   "Josh.7.24",
+   "Josh.7.26",
+   "Josh.22.20"
+  ],
+  "nameVerses": [
+   "Josh.7.1",
+   "Josh.7.18",
+   "Josh.7.19",
+   "Josh.7.20",
+   "Josh.7.24",
+   "Josh.7.26",
+   "Josh.22.20"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“But the children of Israel committed a trespass in the accursed thing: for Achan, the son of Carmi, the son of Zabdi, the son of Zerah, of the tribe…” (Josh 7:1); “Did not Achan the son of Zerah commit a trespass in the accursed thing, and wrath fell on all the congregation of Israel? and that man perished not…” (Josh 22:20)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "adonizedek": {
+  "id": "adonizedek",
+  "name": "Adoni-zedec",
+  "title": "King of Jerusalem",
+  "names": [
+   "Adoni-zedec"
+  ],
+  "aliases": [],
+  "role": "King of Jerusalem",
+  "meaning": "Lord of righteousness",
+  "summary": "Amorite king of Jerusalem who led five kings against Gibeon and was defeated by Joshua (Josh 10).",
+  "testament": "OT",
+  "era": "Conquest",
+  "books": [
+   "Josh",
+   "Deut"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "Deut.21.23",
+    "label": "His body shall not remain all night upon the tree…"
+   },
+   {
+    "ref": "Josh.10.1",
+    "label": "It came to pass, when Adoni–zedek king of Jerusalem had heard…"
+   },
+   {
+    "ref": "Josh.10.3",
+    "label": "Adoni–zedek king of Jerusalem sent unto Hoham king of Hebron…"
+   }
+  ],
+  "easton": "Adoni-zedec",
+  "eastonSense": null,
+  "nave": "Adoni-Zedek",
+  "keyRefs": [
+   "Josh.10.1",
+   "Josh.10.3"
+  ],
+  "label": "",
+  "verses": [
+   "Josh.10.1",
+   "Josh.10.3"
+  ],
+  "nameVerses": [
+   "Josh.10.1",
+   "Josh.10.3"
+  ],
+  "quoteRef": "Josh.10.1",
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“His body shall not remain all night upon the tree, but thou shalt in any wise bury him that day; (for he that is hanged is accursed of God;) that thy…” (Deut 21:23); “Now it came to pass, when Adoni–zedek king of Jerusalem had heard how Joshua had taken Ai, and had utterly destroyed it; as he had done to Jericho…” (Josh 10:1)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "abinadab": {
+  "id": "abinadab",
+  "name": "Abinadab",
+  "title": "Brother of David",
+  "names": [
+   "Abinadab"
+  ],
+  "aliases": [],
+  "role": "Brother of David",
+  "meaning": "Father of a vow, or of willingness",
+  "summary": "Second son of Jesse, who went to Saul's army with his brothers (1Sam 16:8).",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "1Sam",
+   "1Chr",
+   "2Sam"
+  ],
+  "family": [
+   {
+    "id": "david",
+    "rel": "Brother"
+   },
+   {
+    "id": "jesse",
+    "rel": "Father"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "1Sam.7.1",
+    "label": "The men of Kirjath–jearim came…"
+   },
+   {
+    "ref": "1Sam.7.2",
+    "label": "It came to pass, while the ark abode in Kirjath–jearim…"
+   },
+   {
+    "ref": "1Sam.14.49",
+    "label": "The sons of Saul were Jonathan…"
+   },
+   {
+    "ref": "1Sam.16.8",
+    "label": "Jesse called Abinadab, and made him pass before Samuel. And he said…"
+   },
+   {
+    "ref": "1Sam.17.13",
+    "label": "The names of his three sons that went to the battle…"
+   },
+   {
+    "ref": "1Sam.31.2",
+    "label": "The Philistines slew Jonathan, and Abinadab…"
+   },
+   {
+    "ref": "1Chr.10.2",
+    "label": "The Philistines slew Jonathan, and Abinadab…"
+   },
+   {
+    "ref": "1Chr.13.7",
+    "label": "They carried the ark of God in a new cart out…"
+   }
+  ],
+  "easton": "Abinadab",
+  "eastonSense": null,
+  "nave": "Abinadab",
+  "keyRefs": [
+   "1Sam.16.8",
+   "1Sam.7.1",
+   "1Sam.7.2",
+   "1Sam.17.13",
+   "1Sam.31.2",
+   "1Sam.14.49"
+  ],
+  "label": "",
+  "verses": [
+   "1Sam.7.1",
+   "1Sam.16.8",
+   "1Sam.17.13",
+   "1Sam.31.2",
+   "2Sam.6.3",
+   "2Sam.6.4",
+   "1Chr.2.13",
+   "1Chr.8.33",
+   "1Chr.9.39",
+   "1Chr.10.2",
+   "1Chr.13.7"
+  ],
+  "nameVerses": [
+   "1Sam.7.1",
+   "1Sam.16.8",
+   "1Sam.17.13",
+   "1Sam.31.2",
+   "2Sam.6.3",
+   "2Sam.6.4",
+   "1Chr.2.13",
+   "1Chr.8.33",
+   "1Chr.9.39",
+   "1Chr.10.2",
+   "1Chr.13.7"
+  ],
+  "quoteRef": "1Sam.16.8",
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And the men of Kirjath–jearim came, and fetched up the ark of the Lord, and brought it into the house of Abinadab in the hill, and sanctified Eleazar…” (1 Sam 7:1); “Then Jesse called Abinadab, and made him pass before Samuel. And he said, Neither hath the Lord chosen this.” (1 Sam 16:8)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "ahinoam": {
+  "id": "ahinoam",
+  "name": "Ahinoam",
+  "title": "Wife of David",
+  "names": [
+   "Ahinoam"
+  ],
+  "aliases": [],
+  "role": "Wife of David",
+  "meaning": "Beauty of the brother; brother of motion",
+  "summary": "Woman of Jezreel, wife of David and mother of Amnon (1Sam 25:43).",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "1Sam",
+   "2Sam"
+  ],
+  "family": [
+   {
+    "id": "david",
+    "rel": "Husband"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "1Sam.14.50",
+    "label": "The name of Saul’s wife was Ahinoam…"
+   },
+   {
+    "ref": "1Sam.25.43",
+    "label": "David also took Ahinoam of Jezreel…"
+   },
+   {
+    "ref": "1Sam.27.3",
+    "label": "David dwelt with Achish at Gath…"
+   },
+   {
+    "ref": "1Sam.30.5",
+    "label": "David’s two wives were taken captives…"
+   },
+   {
+    "ref": "1Sam.30.18",
+    "label": "David recovered all that the Amalekites had carried away…"
+   },
+   {
+    "ref": "2Sam.2.2",
+    "label": "David went up thither, and his two wives also…"
+   },
+   {
+    "ref": "2Sam.3.2",
+    "label": "His firstborn was Amnon, of Ahinoam the Jezreelitess…"
+   }
+  ],
+  "easton": "Ahinoam",
+  "eastonSense": null,
+  "nave": "Ahinoam",
+  "keyRefs": [
+   "1Sam.25.43",
+   "1Sam.14.50",
+   "1Sam.27.3",
+   "1Sam.30.5",
+   "1Sam.30.18"
+  ],
+  "label": "",
+  "verses": [
+   "1Sam.14.50",
+   "1Sam.25.43",
+   "1Sam.27.3",
+   "1Sam.30.5",
+   "2Sam.2.2",
+   "2Sam.3.2"
+  ],
+  "nameVerses": [
+   "1Sam.14.50",
+   "1Sam.25.43",
+   "1Sam.27.3",
+   "1Sam.30.5",
+   "2Sam.2.2",
+   "2Sam.3.2"
+  ],
+  "quoteRef": "1Sam.25.43",
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And the name of Saul’s wife was Ahinoam, the daughter of Ahimaaz: and the name of the captain of his host was Abner, the son of Ner, Saul’s uncle.” (1 Sam 14:50); “David also took Ahinoam of Jezreel; and they were also both of them his wives.” (1 Sam 25:43)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "abishag": {
+  "id": "abishag",
+  "name": "Abishag",
+  "title": "Shunammite who cared for David",
+  "names": [
+   "Abishag"
+  ],
+  "aliases": [],
+  "role": "Shunammite who cared for David",
+  "meaning": "Ignorance of the father",
+  "summary": "Young Shunammite woman who cared for the aged king David (1Kgs 1:3).",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "1Kgs"
+  ],
+  "family": [
+   {
+    "id": "david",
+    "rel": "Cared for"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "1Kgs.1.1",
+    "label": "King David was old and stricken in years…"
+   },
+   {
+    "ref": "1Kgs.1.3",
+    "label": "They sought for a fair damsel throughout all the coasts of Israel…"
+   },
+   {
+    "ref": "1Kgs.1.4",
+    "label": "The damsel was very fair…"
+   },
+   {
+    "ref": "1Kgs.1.15",
+    "label": "Abishag the Shunammite ministered unto the king"
+   },
+   {
+    "ref": "1Kgs.2.13",
+    "label": "Adonijah the son of Haggith came to Bath–sheba the mother of…"
+   },
+   {
+    "ref": "1Kgs.2.17",
+    "label": "He said, Speak, I pray thee…"
+   }
+  ],
+  "easton": "Abishag",
+  "eastonSense": null,
+  "nave": "Abishag",
+  "keyRefs": [
+   "1Kgs.1.3",
+   "1Kgs.1.4",
+   "1Kgs.1.15",
+   "1Kgs.2.17",
+   "1Kgs.1.1",
+   "1Kgs.2.13"
+  ],
+  "label": "",
+  "verses": [
+   "1Kgs.1.3",
+   "1Kgs.1.15",
+   "1Kgs.2.17",
+   "1Kgs.2.21",
+   "1Kgs.2.22"
+  ],
+  "nameVerses": [
+   "1Kgs.1.3",
+   "1Kgs.1.15",
+   "1Kgs.2.17",
+   "1Kgs.2.21",
+   "1Kgs.2.22"
+  ],
+  "quoteRef": "1Kgs.1.3",
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“So they sought for a fair damsel throughout all the coasts of Israel, and found Abishag a Shunammite, and brought her to the king.” (1 Kgs 1:3); “And Bath–sheba went in unto the king into the chamber: and the king was very old; and Abishag the Shunammite ministered unto the king.” (1 Kgs 1:15)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "adonijah": {
+  "id": "adonijah",
+  "name": "Adonijah",
+  "title": "Son of David",
+  "names": [
+   "Adonijah"
+  ],
+  "aliases": [],
+  "role": "Son of David",
+  "meaning": "The Lord is my master",
+  "summary": "Son of David who tried to seize the throne as David lay dying, and was later executed by Solomon (1Kgs 1–2).",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "1Kgs",
+   "2Sam",
+   "2Chr"
+  ],
+  "family": [
+   {
+    "id": "david",
+    "rel": "Father"
+   },
+   {
+    "id": "solomon",
+    "rel": "Brother"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "2Sam.3.4",
+    "label": "The fourth, Adonijah the son of Haggith…"
+   },
+   {
+    "ref": "1Kgs.1.1",
+    "label": "King David was old and stricken in years…"
+   },
+   {
+    "ref": "1Kgs.1.5",
+    "label": "Adonijah the son of Haggith exalted himself…"
+   },
+   {
+    "ref": "1Kgs.1.6",
+    "label": "His father had not displeased him at any time in saying…"
+   },
+   {
+    "ref": "1Kgs.2.13",
+    "label": "Adonijah the son of Haggith came to Bath–sheba the mother of…"
+   }
+  ],
+  "easton": "Adonijah",
+  "eastonSense": null,
+  "nave": "Adonijah",
+  "keyRefs": [
+   "1Kgs.1.1",
+   "1Kgs.1.5",
+   "1Kgs.2.13",
+   "1Kgs.1.6"
+  ],
+  "label": "",
+  "verses": [
+   "2Sam.3.4",
+   "1Kgs.1.5",
+   "1Kgs.1.6",
+   "1Kgs.1.7",
+   "1Kgs.1.8",
+   "1Kgs.1.9",
+   "1Kgs.1.11",
+   "1Kgs.1.13",
+   "1Kgs.1.18",
+   "1Kgs.1.24",
+   "1Kgs.1.25",
+   "1Kgs.1.41",
+   "1Kgs.1.42",
+   "1Kgs.1.43",
+   "1Kgs.1.49",
+   "1Kgs.1.50",
+   "1Kgs.1.51",
+   "1Kgs.1.53",
+   "1Kgs.2.13",
+   "1Kgs.2.17",
+   "1Kgs.2.19",
+   "1Kgs.2.21",
+   "1Kgs.2.22",
+   "1Kgs.2.23",
+   "1Kgs.2.24",
+   "1Kgs.2.25",
+   "1Kgs.2.28",
+   "2Chr.17.8"
+  ],
+  "nameVerses": [
+   "2Sam.3.4",
+   "1Kgs.1.5",
+   "1Kgs.1.6",
+   "1Kgs.1.7",
+   "1Kgs.1.8",
+   "1Kgs.1.9",
+   "1Kgs.1.11",
+   "1Kgs.1.13",
+   "1Kgs.1.18",
+   "1Kgs.1.24",
+   "1Kgs.1.25",
+   "1Kgs.1.41",
+   "1Kgs.1.42",
+   "1Kgs.1.43",
+   "1Kgs.1.49",
+   "1Kgs.1.50",
+   "1Kgs.1.51",
+   "1Kgs.1.53",
+   "1Kgs.2.13",
+   "1Kgs.2.17",
+   "1Kgs.2.19",
+   "1Kgs.2.21",
+   "1Kgs.2.22",
+   "1Kgs.2.23",
+   "1Kgs.2.24",
+   "1Kgs.2.25",
+   "1Kgs.2.28",
+   "2Chr.17.8"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And the fourth, Adonijah the son of Haggith; and the fifth, Shephatiah the son of Abital;” (2 Sam 3:4); “Then Adonijah the son of Haggith exalted himself, saying, I will be king: and he prepared him chariots and horsemen, and fifty men to run before him.” (1 Kgs 1:5)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "abiathar": {
+  "id": "abiathar",
+  "name": "Abiathar",
+  "title": "Priest",
+  "names": [
+   "Abiathar"
+  ],
+  "aliases": [],
+  "role": "Priest",
+  "meaning": "Excellent father; father of the remnant",
+  "summary": "Priest who escaped Saul's massacre at Nob, served David, and was later removed by Solomon (1Sam 22:20, 1Kgs 2:27).",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "1Sam",
+   "1Chr",
+   "2Sam"
+  ],
+  "family": [
+   {
+    "id": "david",
+    "rel": "Served"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "1Sam.2.30",
+    "label": "The Lord God of Israel saith…"
+   },
+   {
+    "ref": "1Sam.2.31",
+    "label": "The days come, that I will cut off thine arm…"
+   },
+   {
+    "ref": "1Sam.22.20",
+    "label": "One of the sons of Ahimelech the son of Ahitub…"
+   },
+   {
+    "ref": "1Sam.30.7",
+    "label": "David said to Abiathar the priest…"
+   },
+   {
+    "ref": "1Kgs.2.27",
+    "label": "Solomon thrust out Abiathar from being priest unto the Lord…"
+   },
+   {
+    "ref": "1Chr.15.11",
+    "label": "David called for Zadok and Abiathar the priests…"
+   },
+   {
+    "ref": "1Chr.24.3",
+    "label": "David distributed them, both Zadok of the sons of Eleazar…"
+   },
+   {
+    "ref": "1Chr.24.31",
+    "label": "These likewise cast lots over against their brethren the sons of…"
+   }
+  ],
+  "easton": "Abiathar",
+  "eastonSense": null,
+  "nave": "Abiathar",
+  "keyRefs": [
+   "1Sam.22.20",
+   "1Kgs.2.27",
+   "1Sam.23.6",
+   "1Sam.30.7",
+   "1Sam.2.30",
+   "1Sam.22.9"
+  ],
+  "label": "",
+  "verses": [
+   "1Sam.22.20",
+   "1Sam.22.21",
+   "1Sam.22.22",
+   "1Sam.23.6",
+   "1Sam.23.9",
+   "1Sam.30.7",
+   "2Sam.8.17",
+   "2Sam.15.24",
+   "2Sam.15.27",
+   "2Sam.15.29",
+   "2Sam.15.35",
+   "2Sam.15.36",
+   "2Sam.17.15",
+   "2Sam.19.11",
+   "2Sam.20.25",
+   "1Chr.15.11",
+   "1Chr.18.16",
+   "1Chr.24.6",
+   "1Chr.27.34"
+  ],
+  "nameVerses": [
+   "1Sam.22.20",
+   "1Sam.22.21",
+   "1Sam.22.22",
+   "1Sam.23.6",
+   "1Sam.23.9",
+   "1Sam.30.7",
+   "2Sam.8.17",
+   "2Sam.15.24",
+   "2Sam.15.27",
+   "2Sam.15.29",
+   "2Sam.15.35",
+   "2Sam.15.36",
+   "2Sam.17.15",
+   "2Sam.19.11",
+   "2Sam.20.25",
+   "1Chr.15.11",
+   "1Chr.18.16",
+   "1Chr.24.6",
+   "1Chr.27.34"
+  ],
+  "quoteRef": "1Sam.22.20",
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And one of the sons of Ahimelech the son of Ahitub, named Abiathar, escaped, and fled after David.” (1 Sam 22:20); “And David said to Abiathar the priest, Ahimelech’s son, I pray thee, bring me hither the ephod. And Abiathar brought thither the ephod to David.” (1 Sam 30:7)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "asahel": {
+  "id": "asahel",
+  "name": "Asahel",
+  "title": "Brother of Joab",
+  "names": [
+   "Asahel"
+  ],
+  "aliases": [],
+  "role": "Brother of Joab",
+  "meaning": "Creature of God",
+  "summary": "Swift brother of Joab, killed by Abner while pursuing him (2Sam 2:18–23).",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "2Sam",
+   "1Chr",
+   "2Chr"
+  ],
+  "family": [
+   {
+    "id": "joab",
+    "rel": "Brother"
+   },
+   {
+    "id": "abner",
+    "rel": "Killed by"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "2Sam.2.18",
+    "label": "There were three sons of Zeruiah there…"
+   },
+   {
+    "ref": "2Sam.2.19",
+    "label": "Asahel pursued after Abner; and in going he turned not to…"
+   },
+   {
+    "ref": "2Sam.2.32",
+    "label": "They took up Asahel, and buried him in the sepulchre of…"
+   },
+   {
+    "ref": "2Sam.3.27",
+    "label": "When Abner was returned to Hebron…"
+   },
+   {
+    "ref": "2Sam.23.24",
+    "label": "Asahel the brother of Joab was one of the thirty…"
+   },
+   {
+    "ref": "1Chr.2.16",
+    "label": "Abishai, and Joab, and Asahel…"
+   },
+   {
+    "ref": "1Chr.11.26",
+    "label": "The valiant men of the armies were…"
+   },
+   {
+    "ref": "1Chr.27.7",
+    "label": "The fourth captain for the fourth month was Asahel the brother…"
+   }
+  ],
+  "easton": "Asahel",
+  "eastonSense": null,
+  "nave": "Asahel",
+  "keyRefs": [
+   "2Sam.2.18",
+   "2Sam.2.19",
+   "2Sam.23.24",
+   "2Sam.2.32",
+   "2Sam.3.27"
+  ],
+  "label": "",
+  "verses": [
+   "2Sam.2.18",
+   "2Sam.2.19",
+   "2Sam.2.20",
+   "2Sam.2.21",
+   "2Sam.2.22",
+   "2Sam.2.23",
+   "2Sam.2.30",
+   "2Sam.2.32",
+   "2Sam.3.27",
+   "2Sam.3.30",
+   "2Sam.23.24",
+   "1Chr.2.16",
+   "1Chr.11.26",
+   "1Chr.27.7",
+   "2Chr.17.8",
+   "2Chr.31.13"
+  ],
+  "nameVerses": [
+   "2Sam.2.18",
+   "2Sam.2.19",
+   "2Sam.2.20",
+   "2Sam.2.21",
+   "2Sam.2.22",
+   "2Sam.2.23",
+   "2Sam.2.30",
+   "2Sam.2.32",
+   "2Sam.3.27",
+   "2Sam.3.30",
+   "2Sam.23.24",
+   "1Chr.2.16",
+   "1Chr.11.26",
+   "1Chr.27.7",
+   "2Chr.17.8",
+   "2Chr.31.13"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And there were three sons of Zeruiah there, Joab, and Abishai, and Asahel: and Asahel was as light of foot as a wild roe.” (2 Sam 2:18); “And Asahel pursued after Abner; and in going he turned not to the right hand nor to the left from following Abner.” (2 Sam 2:19)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "araunah": {
+  "id": "araunah",
+  "name": "Araunah",
+  "title": "Jebusite",
+  "names": [
+   "Araunah"
+  ],
+  "aliases": [],
+  "role": "Jebusite",
+  "meaning": "Ark; song; joyful cry",
+  "summary": "Jebusite whose threshing floor David bought to build an altar, later the temple site (2Sam 24:18–25).",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "2Sam",
+   "1Chr",
+   "2Chr"
+  ],
+  "family": [
+   {
+    "id": "david",
+    "rel": "Sold to"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "2Sam.24.16",
+    "label": "The angel of the Lord was by the threshingplace of Araunah…"
+   },
+   {
+    "ref": "2Sam.24.18",
+    "label": "Gad came that day to David…"
+   },
+   {
+    "ref": "2Sam.24.24",
+    "label": "The king said unto Araunah…"
+   },
+   {
+    "ref": "1Chr.21.15",
+    "label": "God sent an angel unto Jerusalem to destroy it…"
+   },
+   {
+    "ref": "1Chr.21.24",
+    "label": "King David said to Ornan…"
+   },
+   {
+    "ref": "1Chr.21.25",
+    "label": "David gave to Ornan for the place six hundred shekels of…"
+   }
+  ],
+  "easton": "Araunah",
+  "eastonSense": null,
+  "nave": "Araunah",
+  "keyRefs": [
+   "2Sam.24.18",
+   "2Sam.24.24",
+   "2Sam.24.16"
+  ],
+  "label": "",
+  "verses": [
+   "2Sam.24.16",
+   "2Sam.24.18",
+   "2Sam.24.20",
+   "2Sam.24.21",
+   "2Sam.24.22",
+   "2Sam.24.23",
+   "2Sam.24.24"
+  ],
+  "nameVerses": [
+   "2Sam.24.16",
+   "2Sam.24.18",
+   "2Sam.24.20",
+   "2Sam.24.21",
+   "2Sam.24.22",
+   "2Sam.24.23",
+   "2Sam.24.24"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And when the angel stretched out his hand upon Jerusalem to destroy it, the Lord repented him of the evil, and said to the angel that destroyed the…” (2 Sam 24:16); “And Gad came that day to David, and said unto him, Go up, rear an altar unto the Lord in the threshingfloor of Araunah the Jebusite.” (2 Sam 24:18)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "ahijah": {
+  "id": "ahijah",
+  "name": "Ahijah",
+  "title": "Prophet of Shiloh",
+  "names": [
+   "Ahijah"
+  ],
+  "aliases": [],
+  "role": "Prophet of Shiloh",
+  "meaning": "Same with Ahiah",
+  "summary": "Prophet who foretold the division of the kingdom to Jeroboam (1Kgs 11:29–39).",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "1Kgs",
+   "1Chr",
+   "1Sam"
+  ],
+  "family": [
+   {
+    "id": "jeroboam",
+    "rel": "Prophesied to"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "1Kgs.4.3",
+    "label": "Elihoreph and Ahiah, the sons of Shisha…"
+   },
+   {
+    "ref": "1Kgs.11.29",
+    "label": "It came to pass at that time when Jeroboam went out…"
+   },
+   {
+    "ref": "1Kgs.14.2",
+    "label": "Behold, there is Ahijah the prophet…"
+   },
+   {
+    "ref": "1Kgs.14.3",
+    "label": "Take with thee ten loaves…"
+   },
+   {
+    "ref": "1Kgs.15.27",
+    "label": "Baasha the son of Ahijah…"
+   },
+   {
+    "ref": "1Kgs.15.33",
+    "label": "In the third year of Asa king of Judah began Baasha…"
+   },
+   {
+    "ref": "1Chr.8.7",
+    "label": "Naaman, and Ahiah, and Gera…"
+   },
+   {
+    "ref": "1Chr.11.36",
+    "label": "Hepher the Mecherathite, Ahijah the Pelonite…"
+   }
+  ],
+  "easton": "Ahijah",
+  "eastonSense": null,
+  "nave": "Ahijah",
+  "keyRefs": [
+   "1Kgs.11.29",
+   "1Kgs.4.3",
+   "1Kgs.14.2",
+   "1Kgs.11.31",
+   "1Kgs.14.6",
+   "1Kgs.14.3"
+  ],
+  "label": "",
+  "verses": [
+   "1Sam.14.3",
+   "1Sam.14.18",
+   "1Kgs.4.3",
+   "1Kgs.11.29",
+   "1Kgs.11.30",
+   "1Kgs.12.15",
+   "1Kgs.14.2",
+   "1Kgs.14.4",
+   "1Kgs.14.5",
+   "1Kgs.14.6",
+   "1Kgs.14.18",
+   "1Kgs.15.27",
+   "1Kgs.15.29",
+   "1Kgs.15.33",
+   "1Kgs.21.22",
+   "1Chr.2.25",
+   "1Chr.8.7",
+   "1Chr.11.36",
+   "1Chr.26.20"
+  ],
+  "nameVerses": [
+   "1Sam.14.3",
+   "1Sam.14.18",
+   "1Kgs.4.3",
+   "1Kgs.11.29",
+   "1Kgs.11.30",
+   "1Kgs.12.15",
+   "1Kgs.14.2",
+   "1Kgs.14.4",
+   "1Kgs.14.5",
+   "1Kgs.14.6",
+   "1Kgs.14.18",
+   "1Kgs.15.27",
+   "1Kgs.15.29",
+   "1Kgs.15.33",
+   "1Kgs.21.22",
+   "1Chr.2.25",
+   "1Chr.8.7",
+   "1Chr.11.36",
+   "1Chr.26.20"
+  ],
+  "quoteRef": "1Kgs.11.29",
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And it came to pass at that time when Jeroboam went out of Jerusalem, that the prophet Ahijah the Shilonite found him in the way; and he had clad…” (1 Kgs 11:29); “And Jeroboam said to his wife, Arise, I pray thee, and disguise thyself, that thou be not known to be the wife of Jeroboam; and get thee to Shiloh…” (1 Kgs 14:2)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "athaliah": {
+  "id": "athaliah",
+  "name": "Athaliah",
+  "title": "Queen of Judah",
+  "names": [
+   "Athaliah"
+  ],
+  "aliases": [],
+  "role": "Queen of Judah",
+  "meaning": "The time of the Lord",
+  "summary": "Daughter of Ahab and Jezebel who seized Judah's throne and killed the royal heirs, except the infant Joash (2Kgs 11).",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "2Kgs",
+   "2Chr",
+   "Ezra"
+  ],
+  "family": [
+   {
+    "id": "ahab",
+    "rel": "Father"
+   },
+   {
+    "id": "jezebel",
+    "rel": "Mother"
+   },
+   {
+    "id": "joash-judah",
+    "rel": "Grandson"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "2Kgs.8.18",
+    "label": "He walked in the way of the kings of Israel…"
+   },
+   {
+    "ref": "2Kgs.8.26",
+    "label": "His mother’s name was Athaliah…"
+   },
+   {
+    "ref": "2Kgs.11.1",
+    "label": "When Athaliah the mother of Ahaziah saw that her son was dead…"
+   },
+   {
+    "ref": "2Kgs.11.12",
+    "label": "He brought forth the king’s son…"
+   },
+   {
+    "ref": "2Kgs.11.20",
+    "label": "They slew Athaliah with the sword beside the king’s house"
+   },
+   {
+    "ref": "2Chr.21.6",
+    "label": "He walked in the way of the kings of Israel…"
+   },
+   {
+    "ref": "2Chr.23.12",
+    "label": "When Athaliah heard the noise of the people running and praising…"
+   },
+   {
+    "ref": "2Chr.23.15",
+    "label": "They laid hands on her…"
+   }
+  ],
+  "easton": "Athaliah",
+  "eastonSense": null,
+  "nave": "Athaliah",
+  "keyRefs": [
+   "2Kgs.11.1",
+   "2Kgs.8.18",
+   "2Kgs.8.26",
+   "2Kgs.11.2",
+   "2Kgs.11.20",
+   "2Kgs.11.12"
+  ],
+  "label": "",
+  "verses": [
+   "2Kgs.8.26",
+   "2Kgs.11.1",
+   "2Kgs.11.2",
+   "2Kgs.11.3",
+   "2Kgs.11.13",
+   "2Kgs.11.14",
+   "2Kgs.11.16",
+   "2Kgs.11.20",
+   "2Chr.22.2",
+   "2Chr.22.10",
+   "2Chr.22.11",
+   "2Chr.22.12",
+   "2Chr.23.12",
+   "2Chr.23.13",
+   "2Chr.23.15",
+   "2Chr.23.21",
+   "2Chr.24.7",
+   "Ezra.8.7"
+  ],
+  "nameVerses": [
+   "2Kgs.8.26",
+   "2Kgs.11.1",
+   "2Kgs.11.2",
+   "2Kgs.11.3",
+   "2Kgs.11.13",
+   "2Kgs.11.14",
+   "2Kgs.11.16",
+   "2Kgs.11.20",
+   "2Chr.22.2",
+   "2Chr.22.10",
+   "2Chr.22.11",
+   "2Chr.22.12",
+   "2Chr.23.12",
+   "2Chr.23.13",
+   "2Chr.23.15",
+   "2Chr.23.21",
+   "2Chr.24.7",
+   "Ezra.8.7"
+  ],
+  "quoteRef": "2Kgs.11.1",
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“Two and twenty years old was Ahaziah when he began to reign; and he reigned one year in Jerusalem. And his mother’s name was Athaliah, the daughter…” (2 Kgs 8:26); “And when Athaliah the mother of Ahaziah saw that her son was dead, she arose and destroyed all the seed royal.” (2 Kgs 11:1)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "amaziah": {
+  "id": "amaziah",
+  "name": "Amaziah",
+  "title": "King of Judah",
+  "names": [
+   "Amaziah"
+  ],
+  "aliases": [],
+  "role": "King of Judah",
+  "meaning": "The strength of the Lord",
+  "summary": "King of Judah who defeated Edom but turned from the LORD and was defeated by Joash of Israel (2Kgs 14).",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "2Chr",
+   "2Kgs",
+   "1Chr"
+  ],
+  "family": [
+   {
+    "id": "joash-israel",
+    "rel": "Defeated by"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "2Kgs.14.1",
+    "label": "In the second year of Joash son of Jehoahaz king of…"
+   },
+   {
+    "ref": "2Kgs.14.8",
+    "label": "Amaziah sent messengers to Jehoash…"
+   },
+   {
+    "ref": "2Kgs.14.20",
+    "label": "They brought him on horses…"
+   },
+   {
+    "ref": "2Chr.25.3",
+    "label": "It came to pass, when the kingdom was established to him…"
+   },
+   {
+    "ref": "2Chr.25.6",
+    "label": "He hired also an hundred thousand mighty men of valour out…"
+   },
+   {
+    "ref": "2Chr.25.7",
+    "label": "There came a man of God to him…"
+   },
+   {
+    "ref": "2Chr.25.14",
+    "label": "It came to pass, after that Amaziah was come from the…"
+   },
+   {
+    "ref": "2Chr.25.27",
+    "label": "After the time that Amaziah did turn away from following the…"
+   }
+  ],
+  "easton": "Amaziah",
+  "eastonSense": null,
+  "nave": "Amaziah",
+  "keyRefs": [
+   "2Kgs.14.1",
+   "2Chr.25.3",
+   "2Chr.25.5",
+   "2Chr.25.6",
+   "2Chr.25.7",
+   "2Chr.25.13"
+  ],
+  "label": "",
+  "verses": [
+   "2Kgs.12.21",
+   "2Kgs.13.12",
+   "2Kgs.14.1",
+   "2Kgs.14.5",
+   "2Kgs.14.7",
+   "2Kgs.14.8",
+   "2Kgs.14.9",
+   "2Kgs.14.11",
+   "2Kgs.14.13",
+   "2Kgs.14.15",
+   "2Kgs.14.17",
+   "2Kgs.14.18",
+   "2Kgs.14.19",
+   "2Kgs.14.21",
+   "2Kgs.14.22",
+   "2Kgs.14.23",
+   "2Kgs.15.1",
+   "2Kgs.15.3",
+   "1Chr.3.12",
+   "1Chr.4.34",
+   "1Chr.6.45",
+   "2Chr.24.27",
+   "2Chr.25.1",
+   "2Chr.25.3",
+   "2Chr.25.5",
+   "2Chr.25.9",
+   "2Chr.25.10",
+   "2Chr.25.11",
+   "2Chr.25.13",
+   "2Chr.25.14",
+   "2Chr.25.15",
+   "2Chr.25.17",
+   "2Chr.25.18",
+   "2Chr.25.20",
+   "2Chr.25.21",
+   "2Chr.25.23",
+   "2Chr.25.25",
+   "2Chr.25.26",
+   "2Chr.25.27",
+   "2Chr.26.1",
+   "2Chr.26.2",
+   "2Chr.26.4"
+  ],
+  "nameVerses": [
+   "2Kgs.12.21",
+   "2Kgs.13.12",
+   "2Kgs.14.1",
+   "2Kgs.14.5",
+   "2Kgs.14.7",
+   "2Kgs.14.8",
+   "2Kgs.14.9",
+   "2Kgs.14.11",
+   "2Kgs.14.13",
+   "2Kgs.14.15",
+   "2Kgs.14.17",
+   "2Kgs.14.18",
+   "2Kgs.14.19",
+   "2Kgs.14.21",
+   "2Kgs.14.22",
+   "2Kgs.14.23",
+   "2Kgs.15.1",
+   "2Kgs.15.3",
+   "1Chr.3.12",
+   "1Chr.4.34",
+   "1Chr.6.45",
+   "2Chr.24.27",
+   "2Chr.25.1",
+   "2Chr.25.3",
+   "2Chr.25.5",
+   "2Chr.25.9",
+   "2Chr.25.10",
+   "2Chr.25.11",
+   "2Chr.25.13",
+   "2Chr.25.14",
+   "2Chr.25.15",
+   "2Chr.25.17",
+   "2Chr.25.18",
+   "2Chr.25.20",
+   "2Chr.25.21",
+   "2Chr.25.23",
+   "2Chr.25.25",
+   "2Chr.25.26",
+   "2Chr.25.27",
+   "2Chr.26.1",
+   "2Chr.26.2",
+   "2Chr.26.4"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“In the second year of Joash son of Jehoahaz king of Israel reigned Amaziah the son of Joash king of Judah.” (2 Kgs 14:1); “Then Amaziah sent messengers to Jehoash, the son of Jehoahaz son of Jehu, king of Israel, saying, Come, let us look one another in the face.” (2 Kgs 14:8)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "ahaz": {
+  "id": "ahaz",
+  "name": "Ahaz",
+  "title": "King of Judah",
+  "names": [
+   "Ahaz"
+  ],
+  "aliases": [],
+  "role": "King of Judah",
+  "meaning": "One that takes or possesses",
+  "summary": "Wicked king of Judah who refused Isaiah's sign and turned to Assyria (2Kgs 16, Isa 7).",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "2Kgs",
+   "2Chr",
+   "Isa"
+  ],
+  "family": [
+   {
+    "id": "isaiah",
+    "rel": "Prophet in his day"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "2Kgs.15.38",
+    "label": "Ahaz his son reigned in his stead"
+   },
+   {
+    "ref": "2Kgs.16.1",
+    "label": "In the seventeenth year of Pekah the son of Remaliah Ahaz…"
+   },
+   {
+    "ref": "2Kgs.16.3",
+    "label": "He walked in the way of the kings of Israel…"
+   },
+   {
+    "ref": "2Kgs.16.6",
+    "label": "At that time Rezin king of Syria recovered Elath to Syria…"
+   },
+   {
+    "ref": "2Kgs.16.9",
+    "label": "The king of Assyria hearkened unto him…"
+   },
+   {
+    "ref": "2Kgs.16.18",
+    "label": "The covert for the sabbath that they had built in the house…"
+   },
+   {
+    "ref": "2Kgs.23.12",
+    "label": "The altars that were on the top of the upper chamber…"
+   },
+   {
+    "ref": "2Chr.28.1",
+    "label": "Ahaz was twenty years old when he began to reign…"
+   },
+   {
+    "ref": "2Chr.28.21",
+    "label": "Ahaz took away a portion out of the house of the Lord…"
+   }
+  ],
+  "easton": "Ahaz",
+  "eastonSense": null,
+  "nave": "Ahaz",
+  "keyRefs": [
+   "2Kgs.16.1",
+   "Isa.7.1",
+   "2Kgs.16.7",
+   "2Kgs.16.9",
+   "2Kgs.23.12",
+   "2Kgs.15.38"
+  ],
+  "label": "",
+  "verses": [
+   "2Kgs.15.38",
+   "2Kgs.16.1",
+   "2Kgs.16.2",
+   "2Kgs.16.5",
+   "2Kgs.16.7",
+   "2Kgs.16.8",
+   "2Kgs.16.10",
+   "2Kgs.16.11",
+   "2Kgs.16.15",
+   "2Kgs.16.16",
+   "2Kgs.16.17",
+   "2Kgs.16.19",
+   "2Kgs.16.20",
+   "2Kgs.17.1",
+   "2Kgs.18.1",
+   "2Kgs.20.11",
+   "2Kgs.23.12",
+   "2Chr.27.9",
+   "2Chr.28.1",
+   "2Chr.28.3",
+   "2Chr.28.5",
+   "2Chr.28.16",
+   "2Chr.28.19",
+   "2Chr.28.20",
+   "2Chr.28.21",
+   "2Chr.28.22",
+   "2Chr.28.23",
+   "2Chr.28.24",
+   "2Chr.28.26",
+   "2Chr.28.27",
+   "2Chr.29.19",
+   "Isa.1.1",
+   "Isa.7.1",
+   "Isa.7.2",
+   "Isa.7.3",
+   "Isa.7.10",
+   "Isa.7.12",
+   "Isa.14.28",
+   "Isa.38.8"
+  ],
+  "nameVerses": [
+   "2Kgs.15.38",
+   "2Kgs.16.1",
+   "2Kgs.16.2",
+   "2Kgs.16.5",
+   "2Kgs.16.7",
+   "2Kgs.16.8",
+   "2Kgs.16.10",
+   "2Kgs.16.11",
+   "2Kgs.16.15",
+   "2Kgs.16.16",
+   "2Kgs.16.17",
+   "2Kgs.16.19",
+   "2Kgs.16.20",
+   "2Kgs.17.1",
+   "2Kgs.18.1",
+   "2Kgs.20.11",
+   "2Kgs.23.12",
+   "2Chr.27.9",
+   "2Chr.28.1",
+   "2Chr.28.3",
+   "2Chr.28.5",
+   "2Chr.28.16",
+   "2Chr.28.19",
+   "2Chr.28.20",
+   "2Chr.28.21",
+   "2Chr.28.22",
+   "2Chr.28.23",
+   "2Chr.28.24",
+   "2Chr.28.26",
+   "2Chr.28.27",
+   "2Chr.29.19",
+   "Isa.1.1",
+   "Isa.7.1",
+   "Isa.7.2",
+   "Isa.7.3",
+   "Isa.7.10",
+   "Isa.7.12",
+   "Isa.14.28",
+   "Isa.38.8"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And Jotham slept with his fathers, and was buried with his fathers in the city of David his father: and Ahaz his son reigned in his stead.” (2 Kgs 15:38); “In the seventeenth year of Pekah the son of Remaliah Ahaz the son of Jotham king of Judah began to reign.” (2 Kgs 16:1)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "amon-king": {
+  "id": "amon-king",
+  "name": "Amon",
+  "title": "King of Judah",
+  "names": [
+   "Amon"
+  ],
+  "aliases": [],
+  "role": "King of Judah",
+  "meaning": "Faithful; true",
+  "summary": "Son of Manasseh, a wicked king of Judah killed by his servants (2Kgs 21:19–26).",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "2Chr",
+   "2Kgs",
+   "1Kgs"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "2Kgs.21.18",
+    "label": "Amon his son reigned in his stead"
+   },
+   {
+    "ref": "2Kgs.21.19",
+    "label": "Amon was twenty and two years old when he began to reign…"
+   },
+   {
+    "ref": "2Chr.18.25",
+    "label": "The king of Israel said…"
+   },
+   {
+    "ref": "2Chr.33.20",
+    "label": "Amon his son reigned in his stead"
+   },
+   {
+    "ref": "2Chr.33.21",
+    "label": "Amon was two and twenty years old when he began to reign…"
+   }
+  ],
+  "easton": "Amon",
+  "eastonSense": null,
+  "nave": "Amon",
+  "keyRefs": [
+   "2Kgs.21.19",
+   "2Chr.18.25",
+   "2Chr.33.20",
+   "2Chr.33.21"
+  ],
+  "label": "",
+  "verses": [
+   "1Kgs.22.26",
+   "2Kgs.21.18",
+   "2Kgs.21.19",
+   "2Kgs.21.23",
+   "2Kgs.21.24",
+   "2Kgs.21.25",
+   "2Chr.18.25",
+   "2Chr.33.20",
+   "2Chr.33.21",
+   "2Chr.33.22",
+   "2Chr.33.23",
+   "2Chr.33.24",
+   "2Chr.33.25"
+  ],
+  "nameVerses": [
+   "1Kgs.22.26",
+   "2Kgs.21.18",
+   "2Kgs.21.19",
+   "2Kgs.21.23",
+   "2Kgs.21.24",
+   "2Kgs.21.25",
+   "2Chr.18.25",
+   "2Chr.33.20",
+   "2Chr.33.21",
+   "2Chr.33.22",
+   "2Chr.33.23",
+   "2Chr.33.24",
+   "2Chr.33.25"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And Manasseh slept with his fathers, and was buried in the garden of his own house, in the garden of Uzza: and Amon his son reigned in his stead.” (2 Kgs 21:18); “Amon was twenty and two years old when he began to reign, and he reigned two years in Jerusalem. And his mother’s name was Meshullemeth, the daughter…” (2 Kgs 21:19)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "artaxerxes": {
+  "id": "artaxerxes",
+  "name": "Artaxerxes",
+  "title": "King of Persia",
+  "names": [
+   "Artaxerxes"
+  ],
+  "aliases": [],
+  "role": "King of Persia",
+  "meaning": "The silence of light; fervent to spoil",
+  "summary": "Persian king who allowed Ezra and later Nehemiah to return to Jerusalem (Ezra 7, Neh 2).",
+  "testament": "OT",
+  "era": "Return",
+  "books": [
+   "Ezra",
+   "Neh"
+  ],
+  "family": [
+   {
+    "id": "ezra",
+    "rel": "Sent"
+   },
+   {
+    "id": "nehemiah",
+    "rel": "Sent"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Ezra.4.7",
+    "label": "In the days of Artaxerxes wrote Bishlam…"
+   },
+   {
+    "ref": "Ezra.7.1",
+    "label": "After these things, in the reign of Artaxerxes king of Persia…"
+   },
+   {
+    "ref": "Neh.2.1",
+    "label": "It came to pass in the month Nisan…"
+   },
+   {
+    "ref": "Neh.5.14",
+    "label": "From the time that I was appointed to be their governor…"
+   }
+  ],
+  "easton": "Artaxerxes",
+  "eastonSense": null,
+  "nave": "Artaxerxes",
+  "keyRefs": [
+   "Ezra.7.1",
+   "Neh.2.1",
+   "Ezra.4.7"
+  ],
+  "label": "",
+  "verses": [
+   "Ezra.4.7",
+   "Ezra.4.8",
+   "Ezra.4.11",
+   "Ezra.4.23",
+   "Ezra.6.14",
+   "Ezra.7.1",
+   "Ezra.7.7",
+   "Ezra.7.11",
+   "Ezra.7.12",
+   "Ezra.7.21",
+   "Ezra.8.1",
+   "Neh.2.1",
+   "Neh.5.14",
+   "Neh.13.6"
+  ],
+  "nameVerses": [
+   "Ezra.4.7",
+   "Ezra.4.8",
+   "Ezra.4.11",
+   "Ezra.4.23",
+   "Ezra.6.14",
+   "Ezra.7.1",
+   "Ezra.7.7",
+   "Ezra.7.11",
+   "Ezra.7.12",
+   "Ezra.7.21",
+   "Ezra.8.1",
+   "Neh.2.1",
+   "Neh.5.14",
+   "Neh.13.6"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And in the days of Artaxerxes wrote Bishlam, Mithredath, Tabeel, and the rest of their companions, unto Artaxerxes king of Persia; and the writing of…” (Ezra 4:7); “Now after these things, in the reign of Artaxerxes king of Persia, Ezra the son of Seraiah, the son of Azariah, the son of Hilkiah,” (Ezra 7:1)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "agur": {
+  "id": "agur",
+  "name": "Agur",
+  "title": "Son of Jakeh",
+  "names": [
+   "Agur"
+  ],
+  "aliases": [],
+  "role": "Son of Jakeh",
+  "meaning": "Stranger; gathered together",
+  "summary": "Son of Jakeh whose words are recorded in Proverbs 30.",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "Prov"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "Prov.30.1",
+    "label": "The words of Agur the son of Jakeh…"
+   }
+  ],
+  "easton": "Agur",
+  "eastonSense": null,
+  "nave": "Agur",
+  "keyRefs": [
+   "Prov.30.1"
+  ],
+  "label": "",
+  "verses": [
+   "Prov.30.1"
+  ],
+  "nameVerses": [
+   "Prov.30.1"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“The words of Agur the son of Jakeh, even the prophecy: the man spake unto Ithiel, even unto Ithiel and Ucal,” (Prov 30:1)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "abimelech-gerar": {
+  "id": "abimelech-gerar",
+  "name": "Abimelech",
+  "title": "King of Gerar",
+  "names": [
+   "Abimelech"
+  ],
+  "aliases": [],
+  "role": "King of Gerar",
+  "meaning": "Father of the king",
+  "summary": "King of Gerar who took Sarah, then restored her to Abraham after God warned him (Gen 20).",
+  "testament": "OT",
+  "era": "Patriarchs",
+  "books": [
+   "Gen"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "Gen.20.2",
+    "label": "And Abraham said of Sarah his wife, She is my…"
+   },
+   {
+    "ref": "Gen.21.22",
+    "label": "And it came to pass at that time, that Abimelech…"
+   },
+   {
+    "ref": "Gen.26.1",
+    "label": "And there was a famine in the land, beside the…"
+   },
+   {
+    "ref": "Gen.26.26",
+    "label": "Then Abimelech went to him from Gerar, and Ahuzzath one…"
+   }
+  ],
+  "easton": "Abimelech",
+  "eastonSense": 1,
+  "nave": "Abimelech",
+  "keyRefs": [
+   "Gen.20.2",
+   "Gen.21.22",
+   "Gen.26.1",
+   "Gen.26.26"
+  ],
+  "label": "King of Gerar",
+  "verses": [
+   "Gen.20.2",
+   "Gen.20.3",
+   "Gen.20.4",
+   "Gen.20.6",
+   "Gen.20.8",
+   "Gen.20.9",
+   "Gen.20.10",
+   "Gen.20.14",
+   "Gen.20.15",
+   "Gen.20.17",
+   "Gen.20.18",
+   "Gen.21.22",
+   "Gen.21.25",
+   "Gen.21.26",
+   "Gen.21.27",
+   "Gen.21.29",
+   "Gen.21.32",
+   "Gen.26.1",
+   "Gen.26.8",
+   "Gen.26.9",
+   "Gen.26.10",
+   "Gen.26.11",
+   "Gen.26.16",
+   "Gen.26.26"
+  ],
+  "nameVerses": [
+   "Gen.20.2",
+   "Gen.20.3",
+   "Gen.20.4",
+   "Gen.20.6",
+   "Gen.20.8",
+   "Gen.20.9",
+   "Gen.20.10",
+   "Gen.20.14",
+   "Gen.20.15",
+   "Gen.20.17",
+   "Gen.20.18",
+   "Gen.21.22",
+   "Gen.21.25",
+   "Gen.21.26",
+   "Gen.21.27",
+   "Gen.21.29",
+   "Gen.21.32",
+   "Gen.26.1",
+   "Gen.26.8",
+   "Gen.26.9",
+   "Gen.26.10",
+   "Gen.26.11",
+   "Gen.26.16",
+   "Gen.26.26"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And Abraham said of Sarah his wife, She is my sister: and Abimelech king of Gerar sent, and took Sarah.” (Gen 20:2); “And it came to pass at that time, that Abimelech and Phichol the chief captain of his host spake unto Abraham, saying, God is with thee in all that…” (Gen 21:22)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "ahimelech": {
+  "id": "ahimelech",
+  "name": "Ahimelech",
+  "title": "Priest of Nob",
+  "names": [
+   "Ahimelech"
+  ],
+  "aliases": [],
+  "role": "Priest of Nob",
+  "meaning": "My brother is a king; my king's brother",
+  "summary": "Priest of Nob who gave David the holy bread and Goliath's sword and was killed by Doeg (1Sam 21–22).",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "1Sam",
+   "1Chr",
+   "2Sam"
+  ],
+  "family": [
+   {
+    "id": "david",
+    "rel": "Helped"
+   },
+   {
+    "id": "doeg",
+    "rel": "Killed by"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "1Sam.14.3",
+    "label": "Ahiah, the son of Ahitub…"
+   },
+   {
+    "ref": "1Sam.14.18",
+    "label": "Saul said unto Ahiah, Bring hither the ark of God. For…"
+   },
+   {
+    "ref": "1Sam.21.1",
+    "label": "Came David to Nob to Ahimelech the priest…"
+   },
+   {
+    "ref": "1Sam.22.9",
+    "label": "Answered Doeg the Edomite, which was set over the servants of Saul…"
+   },
+   {
+    "ref": "1Sam.22.20",
+    "label": "One of the sons of Ahimelech the son of Ahitub…"
+   },
+   {
+    "ref": "1Sam.26.6",
+    "label": "Answered David and said to Ahimelech the Hittite…"
+   },
+   {
+    "ref": "1Chr.18.16",
+    "label": "Zadok the son of Ahitub…"
+   }
+  ],
+  "easton": "Ahimelech",
+  "eastonSense": null,
+  "nave": "Ahimelech",
+  "keyRefs": [
+   "1Sam.21.1",
+   "1Sam.22.20",
+   "1Sam.14.3",
+   "1Sam.14.18",
+   "1Sam.22.9",
+   "1Sam.26.6"
+  ],
+  "label": "",
+  "verses": [
+   "1Sam.21.1",
+   "1Sam.21.2",
+   "1Sam.21.8",
+   "1Sam.22.9",
+   "1Sam.22.10",
+   "1Sam.22.11",
+   "1Sam.22.14",
+   "1Sam.22.16",
+   "1Sam.22.20",
+   "1Sam.23.6",
+   "1Sam.26.6",
+   "1Sam.30.7",
+   "2Sam.8.17",
+   "1Chr.18.16",
+   "1Chr.24.3",
+   "1Chr.24.6",
+   "1Chr.24.31"
+  ],
+  "nameVerses": [
+   "1Sam.21.1",
+   "1Sam.21.2",
+   "1Sam.21.8",
+   "1Sam.22.9",
+   "1Sam.22.10",
+   "1Sam.22.11",
+   "1Sam.22.14",
+   "1Sam.22.16",
+   "1Sam.22.20",
+   "1Sam.23.6",
+   "1Sam.26.6",
+   "1Sam.30.7",
+   "2Sam.8.17",
+   "1Chr.18.16",
+   "1Chr.24.3",
+   "1Chr.24.6",
+   "1Chr.24.31"
+  ],
+  "quoteRef": "1Sam.21.1",
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“Then came David to Nob to Ahimelech the priest: and Ahimelech was afraid at the meeting of David, and said unto him, Why art thou alone, and no man…” (1 Sam 21:1); “Then answered Doeg the Edomite, which was set over the servants of Saul, and said, I saw the son of Jesse coming to Nob, to Ahimelech the son of…” (1 Sam 22:9)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "agag": {
+  "id": "agag",
+  "name": "Agag",
+  "title": "King of the Amalekites",
+  "names": [
+   "Agag"
+  ],
+  "aliases": [],
+  "role": "King of the Amalekites",
+  "meaning": "Roof; upper floor",
+  "summary": "Amalekite king spared by Saul and put to death by Samuel (1Sam 15).",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "1Sam",
+   "Num",
+   "Exod"
+  ],
+  "family": [
+   {
+    "id": "saul-king",
+    "rel": "Spared by"
+   },
+   {
+    "id": "samuel",
+    "rel": "Killed by"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Num.14.45",
+    "label": "The Amalekites came down, and the Canaanites which dwelt in that hill…"
+   },
+   {
+    "ref": "Num.24.7",
+    "label": "He shall pour the water out of his buckets…"
+   },
+   {
+    "ref": "1Sam.15.1",
+    "label": "Samuel also said unto Saul…"
+   },
+   {
+    "ref": "1Sam.15.8",
+    "label": "He took Agag the king of the Amalekites alive…"
+   },
+   {
+    "ref": "1Sam.15.33",
+    "label": "Samuel hewed Agag in pieces before the Lord in Gilgal"
+   }
+  ],
+  "easton": "Agag",
+  "eastonSense": null,
+  "nave": "Agag",
+  "keyRefs": [
+   "1Sam.15.1",
+   "1Sam.15.8",
+   "1Sam.15.33"
+  ],
+  "label": "",
+  "verses": [
+   "Num.24.7",
+   "1Sam.15.8",
+   "1Sam.15.9",
+   "1Sam.15.20",
+   "1Sam.15.32",
+   "1Sam.15.33"
+  ],
+  "nameVerses": [
+   "Num.24.7",
+   "1Sam.15.8",
+   "1Sam.15.9",
+   "1Sam.15.20",
+   "1Sam.15.32",
+   "1Sam.15.33"
+  ],
+  "quoteRef": "1Sam.15.8",
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“He shall pour the water out of his buckets, and his seed shall be in many waters, and his king shall be higher than Agag, and his kingdom shall be…” (Num 24:7); “And he took Agag the king of the Amalekites alive, and utterly destroyed all the people with the edge of the sword.” (1 Sam 15:8)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "achish": {
+  "id": "achish",
+  "name": "Achish",
+  "title": "King of Gath",
+  "names": [
+   "Achish"
+  ],
+  "aliases": [],
+  "role": "King of Gath",
+  "meaning": "Thus it is; how is this",
+  "summary": "Philistine king of Gath to whom David fled from Saul (1Sam 21:10, 27).",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "1Sam",
+   "1Kgs"
+  ],
+  "family": [
+   {
+    "id": "david",
+    "rel": "Sheltered"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "1Sam.21.10",
+    "label": "David arose, and fled that day for fear of Saul…"
+   },
+   {
+    "ref": "1Sam.27.1",
+    "label": "David said in his heart…"
+   },
+   {
+    "ref": "1Sam.27.5",
+    "label": "David said unto Achish, If I have now found grace in…"
+   },
+   {
+    "ref": "1Sam.28.1",
+    "label": "Achish said unto David, Know thou assuredly…"
+   },
+   {
+    "ref": "1Sam.28.2",
+    "label": "David said to Achish, Surely thou shalt know what thy servant…"
+   },
+   {
+    "ref": "1Sam.29.2",
+    "label": "David and his men passed on in the rereward with Achish"
+   },
+   {
+    "ref": "1Kgs.2.39",
+    "label": "It came to pass at the end of three years…"
+   },
+   {
+    "ref": "1Kgs.2.40",
+    "label": "Shimei arose, and saddled his ass…"
+   }
+  ],
+  "easton": "Achish",
+  "eastonSense": null,
+  "nave": "Achish",
+  "keyRefs": [
+   "1Sam.21.10",
+   "1Sam.27.1",
+   "1Sam.27.5",
+   "1Sam.28.1",
+   "1Sam.28.2",
+   "1Sam.29.2"
+  ],
+  "label": "",
+  "verses": [
+   "1Sam.21.10",
+   "1Sam.21.11",
+   "1Sam.21.12",
+   "1Sam.21.14",
+   "1Sam.27.2",
+   "1Sam.27.3",
+   "1Sam.27.5",
+   "1Sam.27.6",
+   "1Sam.27.9",
+   "1Sam.27.10",
+   "1Sam.27.12",
+   "1Sam.28.1",
+   "1Sam.28.2",
+   "1Sam.29.2",
+   "1Sam.29.3",
+   "1Sam.29.4",
+   "1Sam.29.6",
+   "1Sam.29.8",
+   "1Sam.29.9",
+   "1Kgs.2.39",
+   "1Kgs.2.40"
+  ],
+  "nameVerses": [
+   "1Sam.21.10",
+   "1Sam.21.11",
+   "1Sam.21.12",
+   "1Sam.21.14",
+   "1Sam.27.2",
+   "1Sam.27.3",
+   "1Sam.27.5",
+   "1Sam.27.6",
+   "1Sam.27.9",
+   "1Sam.27.10",
+   "1Sam.27.12",
+   "1Sam.28.1",
+   "1Sam.28.2",
+   "1Sam.29.2",
+   "1Sam.29.3",
+   "1Sam.29.4",
+   "1Sam.29.6",
+   "1Sam.29.8",
+   "1Sam.29.9",
+   "1Kgs.2.39",
+   "1Kgs.2.40"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And David arose, and fled that day for fear of Saul, and went to Achish the king of Gath.” (1 Sam 21:10); “And David said unto Achish, If I have now found grace in thine eyes, let them give me a place in some town in the country, that I may dwell there…” (1 Sam 27:5)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "amasa": {
+  "id": "amasa",
+  "name": "Amasa",
+  "title": "Commander under Absalom",
+  "names": [
+   "Amasa"
+  ],
+  "aliases": [],
+  "role": "Commander under Absalom",
+  "meaning": "Sparing the people",
+  "summary": "Absalom's commander, later made David's commander, and killed by Joab (2Sam 17:25, 20:10).",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "2Sam",
+   "1Kgs",
+   "1Chr"
+  ],
+  "family": [
+   {
+    "id": "absalom",
+    "rel": "Served"
+   },
+   {
+    "id": "joab",
+    "rel": "Killed by"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "2Sam.17.25",
+    "label": "Absalom made Amasa captain of the host instead of Joab…"
+   },
+   {
+    "ref": "2Sam.19.13",
+    "label": "Say ye to Amasa, Art thou not of my bone…"
+   },
+   {
+    "ref": "2Sam.20.4",
+    "label": "Said the king to Amasa…"
+   },
+   {
+    "ref": "2Sam.20.8",
+    "label": "When they were at the great stone which is in Gibeon…"
+   },
+   {
+    "ref": "2Sam.20.10",
+    "label": "Amasa took no heed to the sword that was in Joab’s hand…"
+   },
+   {
+    "ref": "1Kgs.2.5",
+    "label": "Thou knowest also what Joab the son of Zeruiah did to me…"
+   },
+   {
+    "ref": "1Kgs.2.32",
+    "label": "The Lord shall return his blood upon his own head…"
+   }
+  ],
+  "easton": "Amasa",
+  "eastonSense": null,
+  "nave": "Amasa",
+  "keyRefs": [
+   "2Sam.17.25",
+   "2Sam.20.10",
+   "2Sam.19.13",
+   "2Sam.20.4",
+   "2Sam.20.8"
+  ],
+  "label": "",
+  "verses": [
+   "2Sam.17.25",
+   "2Sam.19.13",
+   "2Sam.20.4",
+   "2Sam.20.5",
+   "2Sam.20.8",
+   "2Sam.20.9",
+   "2Sam.20.10",
+   "2Sam.20.11",
+   "2Sam.20.12",
+   "2Sam.20.13",
+   "1Kgs.2.5",
+   "1Kgs.2.32",
+   "1Chr.2.17"
+  ],
+  "nameVerses": [
+   "2Sam.17.25",
+   "2Sam.19.13",
+   "2Sam.20.4",
+   "2Sam.20.5",
+   "2Sam.20.8",
+   "2Sam.20.9",
+   "2Sam.20.10",
+   "2Sam.20.11",
+   "2Sam.20.12",
+   "2Sam.20.13",
+   "1Kgs.2.5",
+   "1Kgs.2.32",
+   "1Chr.2.17"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And Absalom made Amasa captain of the host instead of Joab: which Amasa was a man’s son, whose name was Ithra an Israelite, that went in to Abigail…” (2 Sam 17:25); “And say ye to Amasa, Art thou not of my bone, and of my flesh? God do so to me, and more also, if thou be not captain of the host before me…” (2 Sam 19:13)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "amnon": {
+  "id": "amnon",
+  "name": "Amnon",
+  "title": "Son of David",
+  "names": [
+   "Amnon"
+  ],
+  "aliases": [],
+  "role": "Son of David",
+  "meaning": "Faithful and true; tutor",
+  "summary": "Eldest son of David, killed by Absalom after he wronged his sister Tamar (2Sam 13).",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "2Sam",
+   "1Chr"
+  ],
+  "family": [
+   {
+    "id": "david",
+    "rel": "Father"
+   },
+   {
+    "id": "absalom",
+    "rel": "Killed by"
+   },
+   {
+    "id": "tamar-david",
+    "rel": "Sister"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "2Sam.3.2",
+    "label": "His firstborn was Amnon, of Ahinoam the Jezreelitess…"
+   },
+   {
+    "ref": "2Sam.13.1",
+    "label": "Amnon the son of David loved her"
+   },
+   {
+    "ref": "2Sam.13.28",
+    "label": "Absalom had commanded his servants…"
+   },
+   {
+    "ref": "2Sam.13.29",
+    "label": "The servants of Absalom did unto Amnon as Absalom had commanded…"
+   },
+   {
+    "ref": "1Chr.3.1",
+    "label": "The firstborn Amnon, of Ahinoam the Jezreelitess…"
+   },
+   {
+    "ref": "1Chr.4.20",
+    "label": "The sons of Shimon were…"
+   }
+  ],
+  "easton": "Amnon",
+  "eastonSense": null,
+  "nave": "Amnon",
+  "keyRefs": [
+   "2Sam.13.1",
+   "2Sam.3.2",
+   "2Sam.13.28",
+   "2Sam.13.29"
+  ],
+  "label": "",
+  "verses": [
+   "2Sam.3.2",
+   "2Sam.13.1",
+   "2Sam.13.2",
+   "2Sam.13.3",
+   "2Sam.13.4",
+   "2Sam.13.6",
+   "2Sam.13.7",
+   "2Sam.13.8",
+   "2Sam.13.9",
+   "2Sam.13.10",
+   "2Sam.13.14",
+   "2Sam.13.15",
+   "2Sam.13.18",
+   "2Sam.13.20",
+   "2Sam.13.22",
+   "2Sam.13.26",
+   "2Sam.13.27",
+   "2Sam.13.28",
+   "2Sam.13.29",
+   "2Sam.13.32",
+   "2Sam.13.33",
+   "2Sam.13.39",
+   "1Chr.3.1",
+   "1Chr.4.20"
+  ],
+  "nameVerses": [
+   "2Sam.3.2",
+   "2Sam.13.1",
+   "2Sam.13.2",
+   "2Sam.13.3",
+   "2Sam.13.4",
+   "2Sam.13.6",
+   "2Sam.13.7",
+   "2Sam.13.8",
+   "2Sam.13.9",
+   "2Sam.13.10",
+   "2Sam.13.14",
+   "2Sam.13.15",
+   "2Sam.13.18",
+   "2Sam.13.20",
+   "2Sam.13.22",
+   "2Sam.13.26",
+   "2Sam.13.27",
+   "2Sam.13.28",
+   "2Sam.13.29",
+   "2Sam.13.32",
+   "2Sam.13.33",
+   "2Sam.13.39",
+   "1Chr.3.1",
+   "1Chr.4.20"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And unto David were sons born in Hebron: and his firstborn was Amnon, of Ahinoam the Jezreelitess;” (2 Sam 3:2); “And it came to pass after this, that Absalom the son of David had a fair sister, whose name was Tamar; and Amnon the son of David loved her.” (2 Sam 13:1)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "ahaziah-israel": {
+  "id": "ahaziah-israel",
+  "name": "Ahaziah",
+  "title": "King of Israel",
+  "names": [
+   "Ahaziah"
+  ],
+  "aliases": [],
+  "role": "King of Israel",
+  "meaning": "Seizure; vision of the Lord",
+  "summary": "Son of Ahab, king of Israel, who sought Baal-zebub and died as Elijah foretold (2Kgs 1).",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "2Kgs",
+   "2Chr",
+   "1Kgs"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "2Kgs.1.1",
+    "label": "Moab rebelled against Israel after the death of Ahab"
+   },
+   {
+    "ref": "2Kgs.1.18",
+    "label": "The rest of the acts of Ahaziah which he did…"
+   },
+   {
+    "ref": "2Kgs.3.5",
+    "label": "It came to pass, when Ahab was dead…"
+   },
+   {
+    "ref": "2Chr.20.35",
+    "label": "After this did Jehoshaphat king of Judah join himself with Ahaziah…"
+   }
+  ],
+  "easton": "Ahaziah",
+  "eastonSense": 1,
+  "nave": "Ahaziah",
+  "keyRefs": [
+   "2Kgs.1.1",
+   "2Kgs.3.5",
+   "2Kgs.1.18"
+  ],
+  "label": "King of Israel",
+  "verses": [
+   "1Kgs.22.40",
+   "1Kgs.22.49",
+   "1Kgs.22.51",
+   "1Kgs.22.53",
+   "2Kgs.1.2",
+   "2Kgs.1.9",
+   "2Kgs.1.16",
+   "2Kgs.1.17",
+   "2Kgs.1.18",
+   "2Chr.20.35",
+   "2Chr.20.37"
+  ],
+  "nameVerses": [
+   "1Kgs.22.40",
+   "1Kgs.22.49",
+   "1Kgs.22.51",
+   "1Kgs.22.53",
+   "2Kgs.1.2",
+   "2Kgs.1.9",
+   "2Kgs.1.16",
+   "2Kgs.1.17",
+   "2Kgs.1.18",
+   "2Chr.20.35",
+   "2Chr.20.37"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“Now the rest of the acts of Ahaziah which he did, are they not written in the book of the chronicles of the kings of Israel?” (2 Kgs 1:18); “And after this did Jehoshaphat king of Judah join himself with Ahaziah king of Israel, who did very wickedly:” (2 Chr 20:35)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "ahaziah-judah": {
+  "id": "ahaziah-judah",
+  "name": "Ahaziah",
+  "title": "King of Judah",
+  "names": [
+   "Ahaziah"
+  ],
+  "aliases": [],
+  "role": "King of Judah",
+  "meaning": "Seizure; vision of the Lord",
+  "summary": "King of Judah, son of Jehoram, killed by Jehu (2Kgs 8:25–9:27).",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "2Kgs",
+   "2Chr"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "2Kgs.8.24",
+    "label": "And Joram slept with his fathers, and was buried with…"
+   },
+   {
+    "ref": "2Kgs.8.26",
+    "label": "Two and twenty years old was Ahaziah when he began…"
+   },
+   {
+    "ref": "2Kgs.9.27",
+    "label": "But when Ahaziah the king of Judah saw this, he…"
+   },
+   {
+    "ref": "2Chr.22.1",
+    "label": "And the inhabitants of Jerusalem made Ahaziah his youngest son…"
+   }
+  ],
+  "easton": "Ahaziah",
+  "eastonSense": 2,
+  "nave": "Ahaziah",
+  "keyRefs": [
+   "2Kgs.8.24",
+   "2Kgs.8.26",
+   "2Kgs.9.27",
+   "2Chr.22.1"
+  ],
+  "label": "King of Judah",
+  "verses": [
+   "2Kgs.8.24",
+   "2Kgs.8.25",
+   "2Kgs.8.26",
+   "2Kgs.8.27",
+   "2Kgs.8.28",
+   "2Kgs.8.29",
+   "2Kgs.9.16",
+   "2Kgs.9.21",
+   "2Kgs.9.23",
+   "2Kgs.9.27",
+   "2Kgs.9.29",
+   "2Kgs.10.13",
+   "2Kgs.11.1",
+   "2Kgs.11.2",
+   "2Kgs.12.18",
+   "2Kgs.13.1",
+   "2Kgs.14.13",
+   "2Chr.22.1",
+   "2Chr.22.2",
+   "2Chr.22.3",
+   "2Chr.22.5",
+   "2Chr.22.6",
+   "2Chr.22.7",
+   "2Chr.22.8",
+   "2Chr.22.9",
+   "2Chr.22.10",
+   "2Chr.22.11"
+  ],
+  "nameVerses": [
+   "2Kgs.8.24",
+   "2Kgs.8.25",
+   "2Kgs.8.26",
+   "2Kgs.8.27",
+   "2Kgs.8.28",
+   "2Kgs.8.29",
+   "2Kgs.9.16",
+   "2Kgs.9.21",
+   "2Kgs.9.23",
+   "2Kgs.9.27",
+   "2Kgs.9.29",
+   "2Kgs.10.13",
+   "2Kgs.11.1",
+   "2Kgs.11.2",
+   "2Kgs.12.18",
+   "2Kgs.13.1",
+   "2Kgs.14.13",
+   "2Chr.22.1",
+   "2Chr.22.2",
+   "2Chr.22.3",
+   "2Chr.22.5",
+   "2Chr.22.6",
+   "2Chr.22.7",
+   "2Chr.22.8",
+   "2Chr.22.9",
+   "2Chr.22.10",
+   "2Chr.22.11"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And Joram slept with his fathers, and was buried with his fathers in the city of David: and Ahaziah his son reigned in his stead.” (2 Kgs 8:24); “Two and twenty years old was Ahaziah when he began to reign; and he reigned one year in Jerusalem. And his mother’s name was Athaliah, the daughter…” (2 Kgs 8:26)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "agabus": {
+  "id": "agabus",
+  "name": "Agabus",
+  "title": "Prophet",
+  "names": [
+   "Agabus"
+  ],
+  "aliases": [],
+  "role": "Prophet",
+  "meaning": "A locust; the father's joy or feast",
+  "summary": "Prophet who foretold a famine and later bound himself with Paul's belt to show Paul would be bound (Acts 11:28, 21:10–11).",
+  "testament": "NT",
+  "era": "Church",
+  "books": [
+   "Acts"
+  ],
+  "family": [
+   {
+    "id": "paul",
+    "rel": "Prophesied to"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Acts.11.27",
+    "label": "In these days came prophets from Jerusalem unto Antioch"
+   },
+   {
+    "ref": "Acts.11.28",
+    "label": "There stood up one of them named Agabus…"
+   },
+   {
+    "ref": "Acts.21.10",
+    "label": "As we tarried there many days…"
+   }
+  ],
+  "easton": "Agabus",
+  "eastonSense": null,
+  "nave": "Agabus",
+  "keyRefs": [
+   "Acts.11.28",
+   "Acts.21.10",
+   "Acts.11.27"
+  ],
+  "label": "",
+  "verses": [
+   "Acts.11.28",
+   "Acts.21.10"
+  ],
+  "nameVerses": [
+   "Acts.11.28",
+   "Acts.21.10"
+  ],
+  "quoteRef": "Acts.11.28",
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And there stood up one of them named Agabus, and signified by the spirit that there should be great dearth throughout all the world: which came to…” (Acts 11:28); “And as we tarried there many days, there came down from Judea a certain prophet, named Agabus.” (Acts 21:10)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "andronicus": {
+  "id": "andronicus",
+  "name": "Andronicus",
+  "title": "Relative of Paul",
+  "names": [
+   "Andronicus"
+  ],
+  "aliases": [],
+  "role": "Relative of Paul",
+  "meaning": "A man excelling others",
+  "summary": "Relative of Paul, in prison with him, in Christ before Paul (Rom 16:7).",
+  "testament": "NT",
+  "era": "Church",
+  "books": [
+   "Rom"
+  ],
+  "family": [
+   {
+    "id": "junia",
+    "rel": "Named with"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Rom.16.7",
+    "label": "Salute Andronicus and Junia, my kinsmen…"
+   }
+  ],
+  "easton": "Andronicus",
+  "eastonSense": null,
+  "nave": "Andronicus",
+  "keyRefs": [
+   "Rom.16.7"
+  ],
+  "label": "",
+  "verses": [
+   "Rom.16.7"
+  ],
+  "nameVerses": [
+   "Rom.16.7"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“Salute Andronicus and Junia, my kinsmen, and my fellowprisoners, who are of note among the apostles, who also were in Christ before me.” (Rom 16:7)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "archippus": {
+  "id": "archippus",
+  "name": "Archippus",
+  "title": "Fellow soldier",
+  "names": [
+   "Archippus"
+  ],
+  "aliases": [],
+  "role": "Fellow soldier",
+  "meaning": "A master of horses",
+  "summary": "Fellow soldier greeted by Paul, told to fulfill his ministry (Col 4:17, Phlm 2).",
+  "testament": "NT",
+  "era": "Church",
+  "books": [
+   "Phlm",
+   "Col"
+  ],
+  "family": [
+   {
+    "id": "philemon",
+    "rel": "Named with"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Col.4.17",
+    "label": "Say to Archippus, Take heed to the ministry which thou hast…"
+   },
+   {
+    "ref": "Phlm.1.1",
+    "label": "Paul, a prisoner of Jesus Christ…"
+   },
+   {
+    "ref": "Phlm.1.2",
+    "label": ""
+   }
+  ],
+  "easton": "Archippus",
+  "eastonSense": null,
+  "nave": "Archippus",
+  "keyRefs": [
+   "Col.4.17",
+   "Phlm.1.2",
+   "Phlm.1.1"
+  ],
+  "label": "",
+  "verses": [
+   "Col.4.17",
+   "Phlm.1.2"
+  ],
+  "nameVerses": [
+   "Col.4.17",
+   "Phlm.1.2"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And say to Archippus, Take heed to the ministry which thou hast received in the Lord, that thou fulfil it.” (Col 4:17); “And to our beloved Apphia, and Archippus our fellowsoldier, and to the church in thy house:” (Phlm 1:2)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "artemas": {
+  "id": "artemas",
+  "name": "Artemas",
+  "title": "Helper of Paul",
+  "names": [
+   "Artemas"
+  ],
+  "aliases": [],
+  "role": "Helper of Paul",
+  "meaning": "Whole, sound",
+  "summary": "Helper Paul planned to send to Titus (Titus 3:12).",
+  "testament": "NT",
+  "era": "Church",
+  "books": [
+   "Titus"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "Titus.3.12",
+    "label": "When I shall send Artemas unto thee…"
+   }
+  ],
+  "easton": null,
+  "eastonSense": null,
+  "nave": "Artemas",
+  "keyRefs": [
+   "Titus.3.12"
+  ],
+  "label": "",
+  "verses": [
+   "Titus.3.12"
+  ],
+  "nameVerses": [
+   "Titus.3.12"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“When I shall send Artemas unto thee, or Tychicus, be diligent to come unto me to Nicopolis: for I have determined there to winter.” (Titus 3:12)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "alexander-coppersmith": {
+  "id": "alexander-coppersmith",
+  "name": "Alexander",
+  "title": "Coppersmith",
+  "names": [
+   "Alexander"
+  ],
+  "aliases": [],
+  "role": "Coppersmith",
+  "meaning": "One who assists men",
+  "summary": "Coppersmith who did Paul much harm (2Tim 4:14).",
+  "testament": "NT",
+  "era": "Church",
+  "books": [
+   "1Tim",
+   "2Tim",
+   "1Cor"
+  ],
+  "family": [
+   {
+    "id": "paul",
+    "rel": "Harmed"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "1Tim.1.19",
+    "label": "Holding faith, and a good conscience…"
+   },
+   {
+    "ref": "1Tim.1.20",
+    "label": "Of whom is Hymeneus and Alexander…"
+   },
+   {
+    "ref": "2Tim.4.14",
+    "label": "Alexander the coppersmith did me much evil…"
+   }
+  ],
+  "easton": "Alexander",
+  "eastonSense": 4,
+  "nave": "Alexander",
+  "keyRefs": [
+   "2Tim.4.14",
+   "1Tim.1.19",
+   "1Tim.1.20"
+  ],
+  "label": "",
+  "verses": [
+   "1Tim.1.20",
+   "2Tim.4.14"
+  ],
+  "nameVerses": [
+   "1Tim.1.20",
+   "2Tim.4.14"
+  ],
+  "quoteRef": "2Tim.4.14",
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“Of whom is Hymeneus and Alexander; whom I have delivered unto Satan, that they may learn not to blaspheme.” (1 Tim 1:20); “Alexander the coppersmith did me much evil: the Lord reward him according to his works:” (2 Tim 4:14)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "apphia": {
+  "id": "apphia",
+  "name": "Apphia",
+  "title": "Believer greeted by Paul",
+  "names": [
+   "Apphia"
+  ],
+  "aliases": [],
+  "role": "Believer greeted by Paul",
+  "meaning": "Productive; fruitful",
+  "summary": "Believer greeted by Paul in his letter to Philemon (Phlm 2).",
+  "testament": "NT",
+  "era": "Church",
+  "books": [
+   "Phlm"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "Phlm.1.1",
+    "label": "Paul, a prisoner of Jesus Christ…"
+   },
+   {
+    "ref": "Phlm.1.2",
+    "label": ""
+   }
+  ],
+  "easton": "Apphia",
+  "eastonSense": null,
+  "nave": "Apphia",
+  "keyRefs": [
+   "Phlm.1.2",
+   "Phlm.1.1"
+  ],
+  "label": "",
+  "verses": [
+   "Phlm.1.2"
+  ],
+  "nameVerses": [
+   "Phlm.1.2"
+  ],
+  "quoteRef": "Phlm.1.2",
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And to our beloved Apphia, and Archippus our fellowsoldier, and to the church in thy house:” (Phlm 1:2)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ }
+}

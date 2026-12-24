@@ -1,1 +1,2059 @@
-{"hagar":{"id":"hagar","name":"Hagar","title":"Servant","names":["Hagar"],"aliases":[],"role":"servant","meaning":"A stranger; one that fears","summary":"Sarah's servant, mother of Ishmael.","testament":"OT","era":"Patriarchs","books":["Gen","Gal"],"family":[{"rel":"Child","id":"ishmael"}],"timeline":[{"ref":"Gal.4.24","label":"Which things are an allegory…","stage":"wilderness"},{"ref":"Gen.16.1","label":"She had an handmaid, an Egyptian…","stage":"servant"},{"ref":"Gen.21.9","label":"Sarah saw the son of Hagar the Egyptian…","stage":"wilderness"},{"ref":"Gen.21.10","label":"She said unto Abraham, Cast out this bondwoman and her son…","stage":"wilderness"},{"ref":"Gen.21.14","label":"Abraham rose up early in the morning…","stage":"wilderness"},{"ref":"Gen.21.18","label":"Arise, lift up the lad…","stage":"wilderness"},{"ref":"Gen.21.19","label":"God opened her eyes, and she saw a well of water…","stage":"wilderness"},{"ref":"Gen.21.20","label":"God was with the lad…","stage":"wilderness"}],"easton":"Hagar","eastonSense":null,"nave":"Hagar","keyRefs":["Gen.16.1","Gen.21.9","Gen.21.10","Gen.21.14","Gen.21.18","Gen.21.19"],"label":"","lifeStages":[{"id":"servant","label":"Servant of Sarah","portrait":"art/stages/hagar-servant.webp"},{"id":"wilderness","label":"Mother in the wilderness","portrait":"art/stages/hagar-wilderness.webp"}],"verses":["Gen.16.1","Gen.16.3","Gen.16.4","Gen.16.6","Gen.16.7","Gen.16.8","Gen.16.13","Gen.16.15","Gen.16.16","Gen.21.9","Gen.21.14","Gen.21.17","Gen.25.12","Gal.4.24","Gal.4.25"],"nameVerses":["Gen.16.1","Gen.16.3","Gen.16.4","Gen.16.6","Gen.16.7","Gen.16.8","Gen.16.13","Gen.16.15","Gen.16.16","Gen.21.9","Gen.21.14","Gen.21.17","Gen.25.12","Gal.4.24","Gal.4.25"]},"hannah":{"id":"hannah","name":"Hannah","title":"Mother of Samuel","names":["Hannah"],"aliases":[],"role":"mother of Samuel","meaning":"Gracious; merciful; he that gives","summary":"Mother who prayed for a son.","testament":"OT","era":"Judges","books":["1Sam","Exod","Deut","Luke","1Chr","Job"],"family":[{"rel":"Child","id":"samuel"}],"timeline":[{"ref":"1Sam.1.14","label":"Eli said unto her, How long wilt thou be drunken? put…"},{"ref":"1Sam.1.27","label":"This child I prayed; and the Lord hath given me my…"},{"ref":"1Sam.2.10","label":"The adversaries of the Lord shall be broken to pieces…"},{"ref":"1Sam.15.27","label":"As Samuel turned about to go away…"}],"easton":"Hannah","eastonSense":null,"nave":"Hannah","keyRefs":["1Sam.1.14","1Sam.1.27","1Sam.2.10","1Sam.15.27"],"label":"","verses":["1Sam.1.2","1Sam.1.5","1Sam.1.6","1Sam.1.7","1Sam.1.8","1Sam.1.9","1Sam.1.10","1Sam.1.12","1Sam.1.13","1Sam.1.15","1Sam.1.18","1Sam.1.19","1Sam.1.20","1Sam.1.22","1Sam.1.23","1Sam.1.24","1Sam.1.26","1Sam.2.1","1Sam.2.21"],"nameVerses":["1Sam.1.2","1Sam.1.5","1Sam.1.6","1Sam.1.7","1Sam.1.8","1Sam.1.9","1Sam.1.10","1Sam.1.12","1Sam.1.13","1Sam.1.15","1Sam.1.18","1Sam.1.19","1Sam.1.20","1Sam.1.22","1Sam.1.23","1Sam.1.24","1Sam.1.26","1Sam.2.1","1Sam.2.21"]},"hezekiah":{"id":"hezekiah","name":"Hezekiah","title":"King","names":["Hezekiah"],"aliases":[],"role":"king","meaning":"Strength of the Lord","summary":"Godly king of Judah.","testament":"OT","era":"Kingdom","books":["2Kgs","2Chr","Isa","Num"],"family":[],"timeline":[{"ref":"2Kgs.18.1","label":"It came to pass in the third year of Hoshea son…","stage":"king"},{"ref":"2Kgs.18.4","label":"He removed the high places…","stage":"king"},{"ref":"2Kgs.18.13","label":"In the fourteenth year of king Hezekiah did Sennacherib king of…","stage":"elder"},{"ref":"2Kgs.18.20","label":"Thou sayest, (but they are but vain words,) I have counsel…","stage":"elder"},{"ref":"2Kgs.19.37","label":"It came to pass, as he was worshipping in the house…","stage":"elder"},{"ref":"Num.21.9","label":"Moses made a serpent of brass…","stage":"king"},{"ref":"2Chr.29.1","label":"Hezekiah began to reign when he was five and twenty years old…","stage":"king"},{"ref":"2Chr.29.3","label":"He in the first year of his reign…","stage":"king"}],"easton":"Hezekiah","eastonSense":null,"nave":"Hezekiah","keyRefs":["2Kgs.18.1","2Chr.29.1","2Kgs.18.20","Num.21.9","2Kgs.18.4","2Chr.29.3"],"label":"","lifeStages":[{"id":"king","label":"Early reign","portrait":"art/stages/hezekiah-king.webp"},{"id":"elder","label":"Later reign and illness","portrait":"art/stages/hezekiah-elder.webp"}],"verses":["2Kgs.16.20","2Kgs.18.1","2Kgs.18.5","2Kgs.18.7","2Kgs.18.9","2Kgs.18.10","2Kgs.18.13","2Kgs.18.14","2Kgs.18.15","2Kgs.18.16","2Kgs.18.17","2Kgs.18.19","2Kgs.18.22","2Kgs.18.29","2Kgs.18.30","2Kgs.18.31","2Kgs.18.32","2Kgs.18.36","2Kgs.18.37","2Kgs.19.1","2Kgs.19.3","2Kgs.19.5","2Kgs.19.9","2Kgs.19.10","2Kgs.19.14","2Kgs.19.15","2Kgs.19.20","2Kgs.19.29","2Kgs.20.1","2Kgs.20.2","2Kgs.20.3","2Kgs.20.5","2Kgs.20.7","2Kgs.20.8","2Kgs.20.10","2Kgs.20.12","2Kgs.20.13","2Kgs.20.14","2Kgs.20.15","2Kgs.20.16","2Kgs.20.19","2Kgs.20.20","2Kgs.20.21","2Kgs.21.3","2Chr.28.27","2Chr.29.1","2Chr.29.3","2Chr.29.18","2Chr.29.20","2Chr.29.25","2Chr.29.27","2Chr.29.30","2Chr.29.31","2Chr.29.36","2Chr.30.1","2Chr.30.18","2Chr.30.20","2Chr.30.22","2Chr.30.24","2Chr.31.2","2Chr.31.8","2Chr.31.9","2Chr.31.11","2Chr.31.13","2Chr.31.20","2Chr.32.2","2Chr.32.5","2Chr.32.6","2Chr.32.8","2Chr.32.9","2Chr.32.11","2Chr.32.12","2Chr.32.15","2Chr.32.16","2Chr.32.17","2Chr.32.20","2Chr.32.22","2Chr.32.23","2Chr.32.24","2Chr.32.25","2Chr.32.26","2Chr.32.27","2Chr.32.30","2Chr.32.31","2Chr.32.32","2Chr.32.33","2Chr.33.3","Isa.1.1","Isa.36.1","Isa.36.2","Isa.36.4","Isa.36.7","Isa.36.14","Isa.36.15","Isa.36.16","Isa.36.18","Isa.36.21","Isa.36.22","Isa.37.1","Isa.37.3","Isa.37.5","Isa.37.9","Isa.37.10","Isa.37.14","Isa.37.15","Isa.37.21","Isa.37.30","Isa.38.1","Isa.38.2","Isa.38.3","Isa.38.5","Isa.38.9","Isa.38.22","Isa.39.1","Isa.39.2","Isa.39.3","Isa.39.4","Isa.39.5","Isa.39.8"],"nameVerses":["2Kgs.16.20","2Kgs.18.1","2Kgs.18.5","2Kgs.18.7","2Kgs.18.9","2Kgs.18.10","2Kgs.18.13","2Kgs.18.14","2Kgs.18.15","2Kgs.18.16","2Kgs.18.17","2Kgs.18.19","2Kgs.18.22","2Kgs.18.29","2Kgs.18.30","2Kgs.18.31","2Kgs.18.32","2Kgs.18.36","2Kgs.18.37","2Kgs.19.1","2Kgs.19.3","2Kgs.19.5","2Kgs.19.9","2Kgs.19.10","2Kgs.19.14","2Kgs.19.15","2Kgs.19.20","2Kgs.19.29","2Kgs.20.1","2Kgs.20.2","2Kgs.20.3","2Kgs.20.5","2Kgs.20.7","2Kgs.20.8","2Kgs.20.10","2Kgs.20.12","2Kgs.20.13","2Kgs.20.14","2Kgs.20.15","2Kgs.20.16","2Kgs.20.19","2Kgs.20.20","2Kgs.20.21","2Kgs.21.3","2Chr.28.27","2Chr.29.1","2Chr.29.3","2Chr.29.18","2Chr.29.20","2Chr.29.25","2Chr.29.27","2Chr.29.30","2Chr.29.31","2Chr.29.36","2Chr.30.1","2Chr.30.18","2Chr.30.20","2Chr.30.22","2Chr.30.24","2Chr.31.2","2Chr.31.8","2Chr.31.9","2Chr.31.11","2Chr.31.13","2Chr.31.20","2Chr.32.2","2Chr.32.5","2Chr.32.6","2Chr.32.8","2Chr.32.9","2Chr.32.11","2Chr.32.12","2Chr.32.15","2Chr.32.16","2Chr.32.17","2Chr.32.20","2Chr.32.22","2Chr.32.23","2Chr.32.24","2Chr.32.25","2Chr.32.26","2Chr.32.27","2Chr.32.30","2Chr.32.31","2Chr.32.32","2Chr.32.33","2Chr.33.3","Isa.1.1","Isa.36.1","Isa.36.2","Isa.36.4","Isa.36.7","Isa.36.14","Isa.36.15","Isa.36.16","Isa.36.18","Isa.36.21","Isa.36.22","Isa.37.1","Isa.37.3","Isa.37.5","Isa.37.9","Isa.37.10","Isa.37.14","Isa.37.15","Isa.37.21","Isa.37.30","Isa.38.1","Isa.38.2","Isa.38.3","Isa.38.5","Isa.38.9","Isa.38.22","Isa.39.1","Isa.39.2","Isa.39.3","Isa.39.4","Isa.39.5","Isa.39.8"]},"herod-great":{"id":"herod-great","name":"Herod the Great","title":"King","names":["Herod the Great","Herod"],"aliases":["Herod"],"role":"king","meaning":"Heroic","summary":"King who sought to kill the infant Jesus.","testament":"NT","era":"Gospels","books":["Matt","Luke","Acts","John"],"family":[],"timeline":[{"ref":"Luke.1.5","label":"There was in the days of Herod…"},{"ref":"Matt.2.1","label":"When Jesus was born in Bethlehem of Judea in the days…"},{"ref":"Matt.2.16","label":"Herod, when he saw that he was mocked of the wise men…"},{"ref":"John.2.20","label":"Said the Jews, Forty and six years was this temple in building…"},{"ref":"Acts.23.35","label":"He commanded him to be kept in Herod’s judgment hall"}],"easton":"Herod the Great","eastonSense":null,"nave":"Herod","keyRefs":["Matt.2.1","Luke.1.5","Acts.23.35","Matt.2.16","John.2.20"],"label":"","verses":["Matt.2.1","Matt.2.3","Matt.2.7","Matt.2.12","Matt.2.13","Matt.2.15","Matt.2.16","Matt.2.19","Matt.2.22","Luke.1.5"],"nameVerses":["Matt.2.1","Matt.2.3","Matt.2.7","Matt.2.12","Matt.2.13","Matt.2.15","Matt.2.16","Matt.2.19","Matt.2.22","Luke.1.5"]},"herod-antipas":{"id":"herod-antipas","name":"Herod Antipas","title":"Tetrarch","names":["Herod Antipas","Herod"],"aliases":["Herod"],"role":"tetrarch","meaning":"Heroic","summary":"Ruler who beheaded John the Baptist.","testament":"NT","era":"Gospels","books":["Luke","Matt","Acts"],"family":[],"timeline":[{"ref":"Luke.3.1","label":"In the fifteenth year of the reign of Tiberius Cesar…"},{"ref":"Luke.3.19","label":"Herod the tetrarch, being reproved by him for Herodias his brother…"},{"ref":"Acts.13.1","label":"As Barnabas, and Simeon that was called Niger…"},{"ref":"Matt.14.1","label":"At that time Herod the tetrarch heard of the fame of Jesus…"}],"easton":"Herod Antipas","eastonSense":null,"nave":"Herod","keyRefs":["Matt.14.1","Luke.3.1","Luke.3.19","Acts.13.1"],"label":"","verses":["Matt.14.1","Matt.14.3","Matt.14.5","Matt.14.6","Luke.3.1","Luke.3.19","Luke.3.20","Luke.8.3","Luke.9.7","Luke.9.9","Luke.13.31","Luke.23.7","Luke.23.8","Luke.23.9","Luke.23.11","Luke.23.12","Luke.23.15","Acts.4.27","Acts.13.1"],"nameVerses":["Matt.14.1","Matt.14.3","Matt.14.5","Matt.14.6","Luke.3.1","Luke.3.19","Luke.3.20","Luke.8.3","Luke.9.7","Luke.9.9","Luke.13.31","Luke.23.7","Luke.23.8","Luke.23.9","Luke.23.11","Luke.23.12","Luke.23.15","Acts.4.27","Acts.13.1"]},"haggai":{"id":"haggai","name":"Haggai","title":"Prophet","names":["Haggai"],"aliases":[],"role":"prophet","meaning":"Feast; solemnity","summary":"Prophet who urged rebuilding the temple.","testament":"OT","era":"Return","books":["Ezra"],"family":[],"timeline":[{"ref":"Ezra.6.14","label":"The elders of the Jews builded…"}],"easton":"Haggai","eastonSense":null,"nave":"Haggai","keyRefs":["Ezra.6.14"],"label":"","verses":["Ezra.5.1","Ezra.6.14"],"nameVerses":["Ezra.5.1","Ezra.6.14"]},"hosea":{"id":"hosea","name":"Hosea","title":"Prophet","names":["Hosea"],"aliases":[],"role":"prophet","meaning":"Hoshea, savior; safety","summary":"Prophet whose marriage pictured God's love.","testament":"OT","era":"Kingdom","books":["Hos"],"family":[],"timeline":[{"ref":"Hos.1.1","label":"The word of the Lord that came unto Hosea…"},{"ref":"Hos.1.2","label":"The beginning of the word of the Lord by Hosea. And…"}],"easton":"Hosea","eastonSense":null,"nave":"Hosea","keyRefs":["Hos.1.1","Hos.1.2"],"label":"","verses":["Hos.1.1","Hos.1.2","Hos.1.3","Hos.1.4","Hos.1.6"],"nameVerses":["Hos.1.1","Hos.1.2","Hos.1.3","Hos.1.4","Hos.1.6"]},"habakkuk":{"id":"habakkuk","name":"Habakkuk","title":"Prophet","names":["Habakkuk"],"aliases":[],"role":"prophet","meaning":"He that embraces; a wrestler","summary":"Prophet who questioned God.","testament":"OT","era":"Kingdom","books":["Hab"],"family":[],"timeline":[{"ref":"Hab.1.1","label":"The burden which Habakkuk the prophet did see"},{"ref":"Hab.3.1","label":"A prayer of Habakkuk the prophet upon Shigionoth"}],"easton":"Habakkuk","eastonSense":null,"nave":"Habakkuk","keyRefs":["Hab.1.1","Hab.3.1"],"label":"","verses":["Hab.1.1","Hab.3.1"],"nameVerses":["Hab.1.1","Hab.3.1"]},"haman":{"id":"haman","name":"Haman","title":"Official","names":["Haman"],"aliases":[],"role":"official","meaning":"Noise; tumult","summary":"Enemy of the Jews in Esther.","testament":"OT","era":"Exile","books":["Esth"],"family":[{"rel":"Opponent","id":"mordecai"}],"timeline":[{"ref":"Esth.3.1","label":"After these things did king Ahasuerus promote Haman the son of…"},{"ref":"Esth.7.10","label":"They hanged Haman on the gallows that he had prepared for…"}],"easton":"Haman","eastonSense":null,"nave":"Haman","keyRefs":["Esth.3.1","Esth.7.10"],"label":"","verses":["Esth.3.1","Esth.3.2","Esth.3.4","Esth.3.5","Esth.3.6","Esth.3.7","Esth.3.8","Esth.3.10","Esth.3.11","Esth.3.12","Esth.3.15","Esth.4.7","Esth.5.4","Esth.5.5","Esth.5.8","Esth.5.9","Esth.5.10","Esth.5.11","Esth.5.12","Esth.5.14","Esth.6.4","Esth.6.5","Esth.6.6","Esth.6.7","Esth.6.10","Esth.6.11","Esth.6.12","Esth.6.13","Esth.6.14","Esth.7.1","Esth.7.6","Esth.7.7","Esth.7.8","Esth.7.9","Esth.7.10","Esth.8.1","Esth.8.2","Esth.8.3","Esth.8.5","Esth.8.7","Esth.9.10","Esth.9.12","Esth.9.13","Esth.9.14","Esth.9.24","Esth.9.25"],"nameVerses":["Esth.3.1","Esth.3.2","Esth.3.4","Esth.3.5","Esth.3.6","Esth.3.7","Esth.3.8","Esth.3.10","Esth.3.11","Esth.3.12","Esth.3.15","Esth.4.7","Esth.5.4","Esth.5.5","Esth.5.8","Esth.5.9","Esth.5.10","Esth.5.11","Esth.5.12","Esth.5.14","Esth.6.4","Esth.6.5","Esth.6.6","Esth.6.7","Esth.6.10","Esth.6.11","Esth.6.12","Esth.6.13","Esth.6.14","Esth.7.1","Esth.7.6","Esth.7.7","Esth.7.8","Esth.7.9","Esth.7.10","Esth.8.1","Esth.8.2","Esth.8.3","Esth.8.5","Esth.8.7","Esth.9.10","Esth.9.12","Esth.9.13","Esth.9.14","Esth.9.24","Esth.9.25"]},"hushai":{"id":"hushai","name":"Hushai","title":"David's friend","names":["Hushai"],"aliases":[],"role":"David's friend","meaning":"Their haste; their sensuality; their silence","summary":"David's friend who stayed in Jerusalem and defeated Ahithophel's counsel, helping save David from Absalom (2Sam 15–17).","testament":"OT","era":"Kingdom","books":["2Sam","1Chr"],"family":[{"id":"david","rel":"Friend"}],"timeline":[{"ref":"2Sam.15.1","label":"It came to pass after this…"},{"ref":"2Sam.15.32","label":"It came to pass, that when David was come to the…"},{"ref":"2Sam.15.37","label":"Hushai David’s friend came into the city…"},{"ref":"2Sam.16.16","label":"It came to pass, when Hushai the Archite…"},{"ref":"1Chr.27.33","label":"Hushai the Archite was the king’s companion…"}],"easton":"Hushai","eastonSense":null,"nave":"Hushai","keyRefs":["2Sam.15.1","2Sam.15.32","2Sam.15.37","2Sam.16.16"],"label":"","verses":["2Sam.15.32","2Sam.15.37","2Sam.16.16","2Sam.16.17","2Sam.16.18","2Sam.17.5","2Sam.17.6","2Sam.17.7","2Sam.17.8","2Sam.17.14","2Sam.17.15","1Chr.27.33"],"nameVerses":["2Sam.15.32","2Sam.15.37","2Sam.16.16","2Sam.16.17","2Sam.16.18","2Sam.17.5","2Sam.17.6","2Sam.17.7","2Sam.17.8","2Sam.17.14","2Sam.17.15","1Chr.27.33"]},"herodias":{"id":"herodias","name":"Herodias","title":"Wife of Herod Antipas","names":["Herodias"],"aliases":[],"role":"Wife of Herod Antipas","meaning":"Heroic","summary":"Wife of Herod Antipas who held a grudge against John the Baptist and had her daughter ask for his head (Mark 6:17–28).","testament":"NT","era":"Gospels","books":["Mark","Matt","Luke"],"family":[{"id":"herod-antipas","rel":"Wife of"},{"id":"john-baptist","rel":"Enemy of"}],"timeline":[{"ref":"Matt.14.3","label":"Herod had laid hold on John…"},{"ref":"Matt.14.6","label":"When Herod’s birthday was kept…"},{"ref":"Mark.6.17","label":"Herod himself had sent forth and laid hold upon John…"},{"ref":"Mark.6.19","label":"Herodias had a quarrel against him…"},{"ref":"Mark.6.22","label":"When the daughter of the said Herodias came in…"}],"easton":"Herodias","eastonSense":null,"nave":"Herodias","keyRefs":["Mark.6.17","Mark.6.19","Mark.6.22"],"label":"","verses":["Matt.14.3","Matt.14.6","Mark.6.17","Mark.6.19","Mark.6.22","Luke.3.19"],"nameVerses":["Matt.14.3","Matt.14.6","Mark.6.17","Mark.6.19","Mark.6.22","Luke.3.19"]},"hur":{"id":"hur","name":"Hur","title":"Helper of Moses","names":["Hur"],"aliases":[],"role":"Helper of Moses","meaning":"Liberty; whiteness; hole","summary":"Man who with Aaron held up Moses' hands during the battle with Amalek (Exod 17:10–12).","testament":"OT","era":"Exodus","books":["Exod","1Chr","2Chr"],"family":[{"id":"moses","rel":"Helped"},{"id":"aaron","rel":"Helped"}],"timeline":[{"ref":"Exod.17.10","label":"Moses, Aaron, and Hur went up to the top of the…"},{"ref":"Exod.17.12","label":"Aaron and Hur stayed up his hands…"},{"ref":"Exod.24.14","label":"Behold, Aaron and Hur are with you…"},{"ref":"Exod.35.30","label":"Moses said unto the children of Israel…"},{"ref":"Exod.38.22","label":"Bezaleel the son of Uri…"},{"ref":"1Chr.2.19","label":"When Azubah was dead, Caleb took unto him Ephrath…"},{"ref":"1Chr.2.50","label":"These were the sons of Caleb the son of Hur…"},{"ref":"1Chr.4.1","label":"Pharez, Hezron, and Carmi, and Hur…"}],"easton":"Hur","eastonSense":null,"nave":"Hur","keyRefs":["Exod.17.10","Exod.24.14","Exod.31.2","Exod.35.30","Exod.17.12","Exod.38.22"],"label":"","verses":["Exod.17.10","Exod.17.12","Exod.24.14","Exod.31.2","Exod.35.30","Exod.38.22","1Chr.2.19","1Chr.2.20","1Chr.2.50","1Chr.4.1","1Chr.4.4","2Chr.1.5"],"nameVerses":["Exod.17.10","Exod.17.12","Exod.24.14","Exod.31.2","Exod.35.30","Exod.38.22","1Chr.2.19","1Chr.2.20","1Chr.2.50","1Chr.4.1","1Chr.4.4","2Chr.1.5"]},"hazael":{"id":"hazael","name":"Hazael","title":"King of Syria","names":["Hazael"],"aliases":[],"role":"King of Syria","meaning":"That sees God","summary":"King of Syria who oppressed Israel, as Elisha had foreseen with tears (2Kgs 8:12–15).","testament":"OT","era":"Kingdom","books":["2Kgs","2Chr","1Kgs"],"family":[{"id":"elisha","rel":"Foreseen by"}],"timeline":[{"ref":"2Kgs.8.8","label":"The king said unto Hazael…"},{"ref":"2Kgs.8.12","label":"Hazael said, Why weepeth my lord? And he answered…"},{"ref":"2Kgs.8.15","label":"Hazael reigned in his stead"},{"ref":"2Kgs.8.29","label":"King Joram went back to be healed in Jezreel of the…"},{"ref":"2Kgs.10.32","label":"Hazael smote them in all the coasts of Israel…"},{"ref":"2Kgs.12.17","label":"Hazael king of Syria went up…"},{"ref":"2Kgs.13.3","label":"The anger of the Lord was kindled against Israel…"},{"ref":"2Kgs.13.24","label":"Hazael king of Syria died…"},{"ref":"2Chr.22.6","label":"He returned to be healed in Jezreel because of the wounds…"}],"easton":"Hazael","eastonSense":null,"nave":"Hazael","keyRefs":["2Kgs.8.12","2Kgs.8.15","2Kgs.10.33","2Kgs.12.18","2Kgs.13.22","2Kgs.8.28"],"label":"","verses":["1Kgs.19.15","1Kgs.19.17","2Kgs.8.8","2Kgs.8.9","2Kgs.8.11","2Kgs.8.12","2Kgs.8.13","2Kgs.8.14","2Kgs.8.15","2Kgs.8.28","2Kgs.8.29","2Kgs.9.14","2Kgs.9.15","2Kgs.10.32","2Kgs.12.17","2Kgs.12.18","2Kgs.13.3","2Kgs.13.22","2Kgs.13.24","2Kgs.13.25","2Chr.22.5","2Chr.22.6"],"nameVerses":["1Kgs.19.15","1Kgs.19.17","2Kgs.8.8","2Kgs.8.9","2Kgs.8.11","2Kgs.8.12","2Kgs.8.13","2Kgs.8.14","2Kgs.8.15","2Kgs.8.28","2Kgs.8.29","2Kgs.9.14","2Kgs.9.15","2Kgs.10.32","2Kgs.12.17","2Kgs.12.18","2Kgs.13.3","2Kgs.13.22","2Kgs.13.24","2Kgs.13.25","2Chr.22.5","2Chr.22.6"]},"hamor":{"id":"hamor","name":"Hamor","title":"Father of Shechem","names":["Hamor"],"aliases":[],"role":"Father of Shechem","meaning":"An ass; clay; dirt","summary":"Hivite prince, father of Shechem, who spoke with Jacob about Dinah (Gen 34).","testament":"OT","era":"Patriarchs","books":["Gen","Acts","Josh"],"family":[{"id":"shechem","rel":"Son"},{"id":"dinah","rel":"Father of Shechem"}],"timeline":[{"ref":"Gen.33.19","label":"He bought a parcel of a field…"},{"ref":"Gen.34.1","label":"Dinah the daughter of Leah…"},{"ref":"Gen.34.20","label":"Hamor and Shechem his son came unto the gate of their city…"},{"ref":"Gen.34.26","label":"They slew Hamor and Shechem his son with the edge of…"},{"ref":"Gen.49.6","label":"O my soul, come not thou into their secret…"},{"ref":"Acts.7.16","label":"Were carried over into Sychem…"}],"easton":"Hamor","eastonSense":null,"nave":"Hamor","keyRefs":["Gen.34.1","Gen.33.19","Gen.34.20","Gen.34.26","Gen.49.6"],"label":"","verses":["Gen.33.19","Gen.34.2","Gen.34.4","Gen.34.6","Gen.34.8","Gen.34.13","Gen.34.18","Gen.34.20","Gen.34.24","Gen.34.26","Josh.24.32","Acts.7.16"],"nameVerses":["Gen.33.19","Gen.34.2","Gen.34.4","Gen.34.6","Gen.34.8","Gen.34.13","Gen.34.18","Gen.34.20","Gen.34.24","Gen.34.26","Josh.24.32","Acts.7.16"]},"hophni":{"id":"hophni","name":"Hophni","title":"Son of Eli","names":["Hophni"],"aliases":[],"role":"Son of Eli","meaning":"My fist; my pugilist","summary":"Wicked son of Eli the priest, killed in battle with the Philistines (1Sam 2:34, 4:11).","testament":"OT","era":"Kingdom","books":["1Sam"],"family":[{"id":"eli","rel":"Father"},{"id":"phinehas-eli","rel":"Brother"}],"timeline":[{"ref":"1Sam.1.3","label":"The two sons of Eli…"},{"ref":"1Sam.2.12","label":"The sons of Eli were sons of Belial…"},{"ref":"1Sam.2.34","label":"This shall be a sign unto thee…"},{"ref":"1Sam.3.11","label":"The Lord said to Samuel…"},{"ref":"1Sam.4.4","label":"The two sons of Eli…"},{"ref":"1Sam.4.11","label":"The two sons of Eli…"},{"ref":"1Sam.4.17","label":"The messenger answered and said…"}],"easton":"Hophni","eastonSense":null,"nave":"Hophni","keyRefs":["1Sam.2.34","1Sam.4.11","1Sam.1.3","1Sam.2.12","1Sam.3.11","1Sam.4.4"],"label":"","verses":["1Sam.1.3","1Sam.2.34","1Sam.4.4","1Sam.4.11","1Sam.4.17"],"nameVerses":["1Sam.1.3","1Sam.2.34","1Sam.4.4","1Sam.4.11","1Sam.4.17"]},"hiram":{"id":"hiram","name":"Hiram","title":"King of Tyre","names":["Hiram"],"aliases":[],"role":"King of Tyre","meaning":"Exaltation of life; a destroyer","summary":"King of Tyre who sent cedar and craftsmen to David and Solomon for the temple (2Sam 5:11, 1Kgs 5).","testament":"OT","era":"Kingdom","books":["1Kgs","2Chr","1Chr"],"family":[{"id":"david","rel":"Ally"},{"id":"solomon","rel":"Ally"}],"timeline":[{"ref":"2Sam.5.11","label":"Hiram king of Tyre sent messengers to David…"},{"ref":"1Kgs.5.1","label":"Hiram king of Tyre sent his servants unto Solomon…"},{"ref":"1Kgs.7.14","label":"He was a widow’s son of the tribe of Naphtali…"},{"ref":"1Kgs.9.14","label":"Hiram sent to the king sixscore talents of gold"},{"ref":"1Kgs.9.27","label":"Hiram sent in the navy his servants…"},{"ref":"2Chr.2.3","label":"Solomon sent to Huram the king of Tyre…"},{"ref":"2Chr.4.11","label":"Huram made the pots, and the shovels…"},{"ref":"2Chr.8.18","label":"Huram sent him by the hands of his servants ships…"}],"easton":"Hiram","eastonSense":null,"nave":"Hiram","keyRefs":["2Sam.5.11","1Kgs.5.1","1Kgs.9.11","1Kgs.9.27","1Kgs.10.11","1Kgs.7.14"],"label":"","verses":["1Kgs.5.1","1Kgs.5.2","1Kgs.5.7","1Kgs.5.8","1Kgs.5.10","1Kgs.5.11","1Kgs.5.12","1Kgs.5.18","1Kgs.7.13","1Kgs.7.40","1Kgs.7.45","1Kgs.9.11","1Kgs.9.12","1Kgs.9.13","1Kgs.9.14","1Kgs.9.27","1Kgs.10.11","1Kgs.10.22","1Chr.14.1","2Chr.2.3","2Chr.2.11","2Chr.2.12","2Chr.8.2","2Chr.8.18","2Chr.9.10","2Chr.9.21"],"nameVerses":["1Kgs.5.1","1Kgs.5.2","1Kgs.5.7","1Kgs.5.8","1Kgs.5.10","1Kgs.5.11","1Kgs.5.12","1Kgs.5.18","1Kgs.7.13","1Kgs.7.40","1Kgs.7.45","1Kgs.9.11","1Kgs.9.12","1Kgs.9.13","1Kgs.9.14","1Kgs.9.27","1Kgs.10.11","1Kgs.10.22","1Chr.14.1","2Chr.2.3","2Chr.2.11","2Chr.2.12","2Chr.8.2","2Chr.8.18","2Chr.9.10","2Chr.9.21"]},"hadad":{"id":"hadad","name":"Hadad","title":"Adversary of Solomon","names":["Hadad"],"aliases":[],"role":"Adversary of Solomon","meaning":"Joy; noise; clamor","summary":"Edomite prince whom the LORD raised up as an adversary to Solomon (1Kgs 11:14).","testament":"OT","era":"Kingdom","books":["1Chr","Gen","1Kgs"],"family":[],"timeline":[{"ref":"Gen.25.15","label":"Hadar, and Tema, Jetur, Naphish…"},{"ref":"Gen.36.35","label":"Husham died, and Hadad the son of Bedad…"},{"ref":"Gen.36.39","label":"Baal–hanan the son of Achbor died…"},{"ref":"1Kgs.11.14","label":"The Lord stirred up an adversary unto Solomon…"},{"ref":"1Chr.1.30","label":"Mishma, and Dumah, Massa, Hadad…"},{"ref":"1Chr.1.46","label":"When Husham was dead, Hadad the son of Bedad…"},{"ref":"1Chr.1.50","label":"When Baal–hanan was dead, Hadad reigned in his stead…"},{"ref":"1Chr.1.51","label":"Hadad died also. And the dukes of Edom were…"}],"easton":"Hadad","eastonSense":null,"nave":"Hadad","keyRefs":["1Kgs.11.14","1Chr.1.46","1Chr.1.50","1Chr.1.51","1Chr.1.30"],"label":"","verses":["Gen.25.15","Gen.36.35","Gen.36.36","Gen.36.39","1Kgs.11.14","1Kgs.11.17","1Kgs.11.18","1Kgs.11.19","1Kgs.11.20","1Kgs.11.21","1Kgs.11.22","1Kgs.11.25","1Chr.1.30","1Chr.1.46","1Chr.1.47","1Chr.1.50","1Chr.1.51"],"nameVerses":["Gen.25.15","Gen.36.35","Gen.36.36","Gen.36.39","1Kgs.11.14","1Kgs.11.17","1Kgs.11.18","1Kgs.11.19","1Kgs.11.20","1Kgs.11.21","1Kgs.11.22","1Kgs.11.25","1Chr.1.30","1Chr.1.46","1Chr.1.47","1Chr.1.50","1Chr.1.51"]},"herod-agrippa":{"id":"herod-agrippa","name":"Herod","title":"King who killed James","names":["Herod"],"aliases":[],"role":"King who killed James","meaning":"Son of a hero","summary":"King Herod Agrippa I, who killed James the brother of John and imprisoned Peter (Acts 12:1–4).","testament":"NT","era":"Church","books":["Luke","Acts","Matt"],"family":[{"id":"peter","rel":"Imprisoned"},{"id":"james-zebedee","rel":"Killed"}],"timeline":[{"ref":"Acts.12.1","label":"Now about that time Herod the king stretched forth his…"},{"ref":"Acts.12.2","label":"And he killed James the brother of John with the…"},{"ref":"Acts.12.21","label":"And upon a set day Herod, arrayed in royal apparel,…"},{"ref":"Acts.12.23","label":"And immediately the angel of the Lord smote him, because…"}],"easton":"Herod Agrippa I.","eastonSense":null,"nave":"Herod","keyRefs":["Acts.12.1","Acts.12.2","Acts.12.21","Acts.12.23"],"label":"","verses":["Acts.12.1","Acts.12.3","Acts.12.4","Acts.12.6","Acts.12.11","Acts.12.19","Acts.12.20","Acts.12.21","Acts.12.23"],"nameVerses":["Acts.12.1","Acts.12.3","Acts.12.4","Acts.12.6","Acts.12.11","Acts.12.19","Acts.12.20","Acts.12.21","Acts.12.23"]},"hymenaeus":{"id":"hymenaeus","name":"Hymenaeus","title":"False teacher","names":["Hymenaeus"],"aliases":[],"role":"False teacher","meaning":"Belonging to marriage","summary":"Man who, with Philetus, taught that the resurrection was already past (2Tim 2:17).","testament":"NT","era":"Church","books":["2Tim","1Tim"],"family":[{"id":"paul","rel":"Named by"}],"timeline":[{"ref":"1Tim.1.20","label":"Of whom is Hymeneus and Alexander…"},{"ref":"2Tim.2.17","label":"Their word will eat as doth a canker…"}],"easton":null,"eastonSense":null,"nave":"Hymenaeus","keyRefs":["2Tim.2.17","1Tim.1.20"],"label":"","verses":["1Tim.1.20","2Tim.2.17"],"nameVerses":["1Tim.1.20","2Tim.2.17"]}}
+{
+ "hagar": {
+  "id": "hagar",
+  "name": "Hagar",
+  "title": "Servant",
+  "names": [
+   "Hagar"
+  ],
+  "aliases": [],
+  "role": "servant",
+  "meaning": "A stranger; one that fears",
+  "summary": "Sarah's servant, mother of Ishmael.",
+  "testament": "OT",
+  "era": "Patriarchs",
+  "books": [
+   "Gen",
+   "Gal"
+  ],
+  "family": [
+   {
+    "rel": "Child",
+    "id": "ishmael"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Gal.4.24",
+    "label": "Which things are an allegory…",
+    "stage": "wilderness"
+   },
+   {
+    "ref": "Gen.16.1",
+    "label": "She had an handmaid, an Egyptian…",
+    "stage": "servant"
+   },
+   {
+    "ref": "Gen.21.9",
+    "label": "Sarah saw the son of Hagar the Egyptian…",
+    "stage": "wilderness"
+   },
+   {
+    "ref": "Gen.21.10",
+    "label": "She said unto Abraham, Cast out this bondwoman and her son…",
+    "stage": "wilderness"
+   },
+   {
+    "ref": "Gen.21.14",
+    "label": "Abraham rose up early in the morning…",
+    "stage": "wilderness"
+   },
+   {
+    "ref": "Gen.21.18",
+    "label": "Arise, lift up the lad…",
+    "stage": "wilderness"
+   },
+   {
+    "ref": "Gen.21.19",
+    "label": "God opened her eyes, and she saw a well of water…",
+    "stage": "wilderness"
+   },
+   {
+    "ref": "Gen.21.20",
+    "label": "God was with the lad…",
+    "stage": "wilderness"
+   }
+  ],
+  "easton": "Hagar",
+  "eastonSense": null,
+  "nave": "Hagar",
+  "keyRefs": [
+   "Gen.16.1",
+   "Gen.21.9",
+   "Gen.21.10",
+   "Gen.21.14",
+   "Gen.21.18",
+   "Gen.21.19"
+  ],
+  "label": "",
+  "lifeStages": [
+   {
+    "id": "servant",
+    "label": "Servant of Sarah",
+    "portrait": "art/stages/hagar-servant.webp",
+    "marks": "“Now Sarai Abram’s wife bare him no children: and she had an handmaid, an Egyptian, whose name was Hagar.” (Gen 16:1)"
+   },
+   {
+    "id": "wilderness",
+    "label": "Mother in the wilderness",
+    "portrait": "art/stages/hagar-wilderness.webp",
+    "marks": "“And Abraham rose up early in the morning, and took bread, and a bottle of water, and gave it unto Hagar, putting it on her shoulder, and the child…” (Gen 21:14)"
+   }
+  ],
+  "verses": [
+   "Gen.16.1",
+   "Gen.16.3",
+   "Gen.16.4",
+   "Gen.16.6",
+   "Gen.16.7",
+   "Gen.16.8",
+   "Gen.16.13",
+   "Gen.16.15",
+   "Gen.16.16",
+   "Gen.21.9",
+   "Gen.21.14",
+   "Gen.21.17",
+   "Gen.25.12",
+   "Gal.4.24",
+   "Gal.4.25"
+  ],
+  "nameVerses": [
+   "Gen.16.1",
+   "Gen.16.3",
+   "Gen.16.4",
+   "Gen.16.6",
+   "Gen.16.7",
+   "Gen.16.8",
+   "Gen.16.13",
+   "Gen.16.15",
+   "Gen.16.16",
+   "Gen.21.9",
+   "Gen.21.14",
+   "Gen.21.17",
+   "Gen.25.12",
+   "Gal.4.24",
+   "Gal.4.25"
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "hannah": {
+  "id": "hannah",
+  "name": "Hannah",
+  "title": "Mother of Samuel",
+  "names": [
+   "Hannah"
+  ],
+  "aliases": [],
+  "role": "mother of Samuel",
+  "meaning": "Gracious; merciful; he that gives",
+  "summary": "Mother who prayed for a son.",
+  "testament": "OT",
+  "era": "Judges",
+  "books": [
+   "1Sam",
+   "Exod",
+   "Deut",
+   "Luke",
+   "1Chr",
+   "Job"
+  ],
+  "family": [
+   {
+    "rel": "Child",
+    "id": "samuel"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "1Sam.1.14",
+    "label": "Eli said unto her, How long wilt thou be drunken? put…"
+   },
+   {
+    "ref": "1Sam.1.27",
+    "label": "This child I prayed; and the Lord hath given me my…"
+   },
+   {
+    "ref": "1Sam.2.10",
+    "label": "The adversaries of the Lord shall be broken to pieces…"
+   },
+   {
+    "ref": "1Sam.15.27",
+    "label": "As Samuel turned about to go away…"
+   }
+  ],
+  "easton": "Hannah",
+  "eastonSense": null,
+  "nave": "Hannah",
+  "keyRefs": [
+   "1Sam.1.14",
+   "1Sam.1.27",
+   "1Sam.2.10",
+   "1Sam.15.27"
+  ],
+  "label": "",
+  "verses": [
+   "1Sam.1.2",
+   "1Sam.1.5",
+   "1Sam.1.6",
+   "1Sam.1.7",
+   "1Sam.1.8",
+   "1Sam.1.9",
+   "1Sam.1.10",
+   "1Sam.1.12",
+   "1Sam.1.13",
+   "1Sam.1.15",
+   "1Sam.1.18",
+   "1Sam.1.19",
+   "1Sam.1.20",
+   "1Sam.1.22",
+   "1Sam.1.23",
+   "1Sam.1.24",
+   "1Sam.1.26",
+   "1Sam.2.1",
+   "1Sam.2.21"
+  ],
+  "nameVerses": [
+   "1Sam.1.2",
+   "1Sam.1.5",
+   "1Sam.1.6",
+   "1Sam.1.7",
+   "1Sam.1.8",
+   "1Sam.1.9",
+   "1Sam.1.10",
+   "1Sam.1.12",
+   "1Sam.1.13",
+   "1Sam.1.15",
+   "1Sam.1.18",
+   "1Sam.1.19",
+   "1Sam.1.20",
+   "1Sam.1.22",
+   "1Sam.1.23",
+   "1Sam.1.24",
+   "1Sam.1.26",
+   "1Sam.2.1",
+   "1Sam.2.21"
+  ],
+  "quoteRef": "1Sam.1.2",
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And he had two wives; the name of the one was Hannah, and the name of the other Peninnah: and Peninnah had children, but Hannah had no children.” (1 Sam 1:2); “But unto Hannah he gave a worthy portion; for he loved Hannah: but the Lord had shut up her womb.” (1 Sam 1:5)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "hezekiah": {
+  "id": "hezekiah",
+  "name": "Hezekiah",
+  "title": "King",
+  "names": [
+   "Hezekiah"
+  ],
+  "aliases": [],
+  "role": "king",
+  "meaning": "Strength of the Lord",
+  "summary": "Godly king of Judah.",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "2Kgs",
+   "2Chr",
+   "Isa",
+   "Num"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "2Kgs.18.1",
+    "label": "It came to pass in the third year of Hoshea son…",
+    "stage": "king"
+   },
+   {
+    "ref": "2Kgs.18.4",
+    "label": "He removed the high places…",
+    "stage": "king"
+   },
+   {
+    "ref": "2Kgs.18.13",
+    "label": "In the fourteenth year of king Hezekiah did Sennacherib king of…",
+    "stage": "elder"
+   },
+   {
+    "ref": "2Kgs.18.20",
+    "label": "Thou sayest, (but they are but vain words,) I have counsel…",
+    "stage": "elder"
+   },
+   {
+    "ref": "2Kgs.19.37",
+    "label": "It came to pass, as he was worshipping in the house…",
+    "stage": "elder"
+   },
+   {
+    "ref": "2Chr.29.1",
+    "label": "Hezekiah began to reign when he was five and twenty years old…",
+    "stage": "king"
+   },
+   {
+    "ref": "2Chr.29.3",
+    "label": "He in the first year of his reign…",
+    "stage": "king"
+   }
+  ],
+  "easton": "Hezekiah",
+  "eastonSense": null,
+  "nave": "Hezekiah",
+  "keyRefs": [
+   "2Kgs.18.1",
+   "2Chr.29.1",
+   "2Kgs.18.20",
+   "2Kgs.18.4",
+   "2Chr.29.3"
+  ],
+  "label": "",
+  "lifeStages": [
+   {
+    "id": "king",
+    "label": "Early reign",
+    "portrait": "art/stages/hezekiah-king.webp",
+    "marks": "“And he did that which was right in the sight of the Lord, according to all that David his father did.” (2 Kgs 18:3)"
+   },
+   {
+    "id": "elder",
+    "label": "Later reign and illness",
+    "portrait": "art/stages/hezekiah-elder.webp",
+    "marks": "“In those days was Hezekiah sick unto death. And the prophet Isaiah the son of Amoz came to him, and said unto him, Thus saith the Lord, Set thine…” (2 Kgs 20:1)"
+   }
+  ],
+  "verses": [
+   "2Kgs.16.20",
+   "2Kgs.18.1",
+   "2Kgs.18.5",
+   "2Kgs.18.7",
+   "2Kgs.18.9",
+   "2Kgs.18.10",
+   "2Kgs.18.13",
+   "2Kgs.18.14",
+   "2Kgs.18.15",
+   "2Kgs.18.16",
+   "2Kgs.18.17",
+   "2Kgs.18.19",
+   "2Kgs.18.22",
+   "2Kgs.18.29",
+   "2Kgs.18.30",
+   "2Kgs.18.31",
+   "2Kgs.18.32",
+   "2Kgs.18.36",
+   "2Kgs.18.37",
+   "2Kgs.19.1",
+   "2Kgs.19.3",
+   "2Kgs.19.5",
+   "2Kgs.19.9",
+   "2Kgs.19.10",
+   "2Kgs.19.14",
+   "2Kgs.19.15",
+   "2Kgs.19.20",
+   "2Kgs.19.29",
+   "2Kgs.20.1",
+   "2Kgs.20.2",
+   "2Kgs.20.3",
+   "2Kgs.20.5",
+   "2Kgs.20.7",
+   "2Kgs.20.8",
+   "2Kgs.20.10",
+   "2Kgs.20.12",
+   "2Kgs.20.13",
+   "2Kgs.20.14",
+   "2Kgs.20.15",
+   "2Kgs.20.16",
+   "2Kgs.20.19",
+   "2Kgs.20.20",
+   "2Kgs.20.21",
+   "2Kgs.21.3",
+   "2Chr.28.27",
+   "2Chr.29.1",
+   "2Chr.29.3",
+   "2Chr.29.18",
+   "2Chr.29.20",
+   "2Chr.29.25",
+   "2Chr.29.27",
+   "2Chr.29.30",
+   "2Chr.29.31",
+   "2Chr.29.36",
+   "2Chr.30.1",
+   "2Chr.30.18",
+   "2Chr.30.20",
+   "2Chr.30.22",
+   "2Chr.30.24",
+   "2Chr.31.2",
+   "2Chr.31.8",
+   "2Chr.31.9",
+   "2Chr.31.11",
+   "2Chr.31.13",
+   "2Chr.31.20",
+   "2Chr.32.2",
+   "2Chr.32.5",
+   "2Chr.32.6",
+   "2Chr.32.8",
+   "2Chr.32.9",
+   "2Chr.32.11",
+   "2Chr.32.12",
+   "2Chr.32.15",
+   "2Chr.32.16",
+   "2Chr.32.17",
+   "2Chr.32.20",
+   "2Chr.32.22",
+   "2Chr.32.23",
+   "2Chr.32.24",
+   "2Chr.32.25",
+   "2Chr.32.26",
+   "2Chr.32.27",
+   "2Chr.32.30",
+   "2Chr.32.31",
+   "2Chr.32.32",
+   "2Chr.32.33",
+   "2Chr.33.3",
+   "Isa.1.1",
+   "Isa.36.1",
+   "Isa.36.2",
+   "Isa.36.4",
+   "Isa.36.7",
+   "Isa.36.14",
+   "Isa.36.15",
+   "Isa.36.16",
+   "Isa.36.18",
+   "Isa.36.21",
+   "Isa.36.22",
+   "Isa.37.1",
+   "Isa.37.3",
+   "Isa.37.5",
+   "Isa.37.9",
+   "Isa.37.10",
+   "Isa.37.14",
+   "Isa.37.15",
+   "Isa.37.21",
+   "Isa.37.30",
+   "Isa.38.1",
+   "Isa.38.2",
+   "Isa.38.3",
+   "Isa.38.5",
+   "Isa.38.9",
+   "Isa.38.22",
+   "Isa.39.1",
+   "Isa.39.2",
+   "Isa.39.3",
+   "Isa.39.4",
+   "Isa.39.5",
+   "Isa.39.8"
+  ],
+  "nameVerses": [
+   "2Kgs.16.20",
+   "2Kgs.18.1",
+   "2Kgs.18.5",
+   "2Kgs.18.7",
+   "2Kgs.18.9",
+   "2Kgs.18.10",
+   "2Kgs.18.13",
+   "2Kgs.18.14",
+   "2Kgs.18.15",
+   "2Kgs.18.16",
+   "2Kgs.18.17",
+   "2Kgs.18.19",
+   "2Kgs.18.22",
+   "2Kgs.18.29",
+   "2Kgs.18.30",
+   "2Kgs.18.31",
+   "2Kgs.18.32",
+   "2Kgs.18.36",
+   "2Kgs.18.37",
+   "2Kgs.19.1",
+   "2Kgs.19.3",
+   "2Kgs.19.5",
+   "2Kgs.19.9",
+   "2Kgs.19.10",
+   "2Kgs.19.14",
+   "2Kgs.19.15",
+   "2Kgs.19.20",
+   "2Kgs.19.29",
+   "2Kgs.20.1",
+   "2Kgs.20.2",
+   "2Kgs.20.3",
+   "2Kgs.20.5",
+   "2Kgs.20.7",
+   "2Kgs.20.8",
+   "2Kgs.20.10",
+   "2Kgs.20.12",
+   "2Kgs.20.13",
+   "2Kgs.20.14",
+   "2Kgs.20.15",
+   "2Kgs.20.16",
+   "2Kgs.20.19",
+   "2Kgs.20.20",
+   "2Kgs.20.21",
+   "2Kgs.21.3",
+   "2Chr.28.27",
+   "2Chr.29.1",
+   "2Chr.29.3",
+   "2Chr.29.18",
+   "2Chr.29.20",
+   "2Chr.29.25",
+   "2Chr.29.27",
+   "2Chr.29.30",
+   "2Chr.29.31",
+   "2Chr.29.36",
+   "2Chr.30.1",
+   "2Chr.30.18",
+   "2Chr.30.20",
+   "2Chr.30.22",
+   "2Chr.30.24",
+   "2Chr.31.2",
+   "2Chr.31.8",
+   "2Chr.31.9",
+   "2Chr.31.11",
+   "2Chr.31.13",
+   "2Chr.31.20",
+   "2Chr.32.2",
+   "2Chr.32.5",
+   "2Chr.32.6",
+   "2Chr.32.8",
+   "2Chr.32.9",
+   "2Chr.32.11",
+   "2Chr.32.12",
+   "2Chr.32.15",
+   "2Chr.32.16",
+   "2Chr.32.17",
+   "2Chr.32.20",
+   "2Chr.32.22",
+   "2Chr.32.23",
+   "2Chr.32.24",
+   "2Chr.32.25",
+   "2Chr.32.26",
+   "2Chr.32.27",
+   "2Chr.32.30",
+   "2Chr.32.31",
+   "2Chr.32.32",
+   "2Chr.32.33",
+   "2Chr.33.3",
+   "Isa.1.1",
+   "Isa.36.1",
+   "Isa.36.2",
+   "Isa.36.4",
+   "Isa.36.7",
+   "Isa.36.14",
+   "Isa.36.15",
+   "Isa.36.16",
+   "Isa.36.18",
+   "Isa.36.21",
+   "Isa.36.22",
+   "Isa.37.1",
+   "Isa.37.3",
+   "Isa.37.5",
+   "Isa.37.9",
+   "Isa.37.10",
+   "Isa.37.14",
+   "Isa.37.15",
+   "Isa.37.21",
+   "Isa.37.30",
+   "Isa.38.1",
+   "Isa.38.2",
+   "Isa.38.3",
+   "Isa.38.5",
+   "Isa.38.9",
+   "Isa.38.22",
+   "Isa.39.1",
+   "Isa.39.2",
+   "Isa.39.3",
+   "Isa.39.4",
+   "Isa.39.5",
+   "Isa.39.8"
+  ],
+  "quoteRef": "2Kgs.18.1",
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "herod-great": {
+  "id": "herod-great",
+  "name": "Herod the Great",
+  "title": "King",
+  "names": [
+   "Herod the Great",
+   "Herod"
+  ],
+  "aliases": [
+   "Herod"
+  ],
+  "role": "king",
+  "meaning": "Heroic",
+  "summary": "King who sought to kill the infant Jesus.",
+  "testament": "NT",
+  "era": "Gospels",
+  "books": [
+   "Matt",
+   "Luke",
+   "Acts",
+   "John"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "Luke.1.5",
+    "label": "There was in the days of Herod…"
+   },
+   {
+    "ref": "Matt.2.1",
+    "label": "When Jesus was born in Bethlehem of Judea in the days…"
+   },
+   {
+    "ref": "Matt.2.16",
+    "label": "Herod, when he saw that he was mocked of the wise men…"
+   },
+   {
+    "ref": "John.2.20",
+    "label": "Said the Jews, Forty and six years was this temple in building…"
+   },
+   {
+    "ref": "Acts.23.35",
+    "label": "He commanded him to be kept in Herod’s judgment hall"
+   }
+  ],
+  "easton": "Herod the Great",
+  "eastonSense": null,
+  "nave": "Herod",
+  "keyRefs": [
+   "Matt.2.1",
+   "Luke.1.5",
+   "Acts.23.35",
+   "Matt.2.16",
+   "John.2.20"
+  ],
+  "label": "",
+  "verses": [
+   "Matt.2.1",
+   "Matt.2.3",
+   "Matt.2.7",
+   "Matt.2.12",
+   "Matt.2.13",
+   "Matt.2.15",
+   "Matt.2.16",
+   "Matt.2.19",
+   "Matt.2.22",
+   "Luke.1.5"
+  ],
+  "nameVerses": [
+   "Matt.2.1",
+   "Matt.2.3",
+   "Matt.2.7",
+   "Matt.2.12",
+   "Matt.2.13",
+   "Matt.2.15",
+   "Matt.2.16",
+   "Matt.2.19",
+   "Matt.2.22",
+   "Luke.1.5"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“There was in the days of Herod, the king of Judea, a certain priest named Zacharias, of the course of Abia: and his wife was of the daughters of…” (Luke 1:5); “Now when Jesus was born in Bethlehem of Judea in the days of Herod the king, behold, there came wise men from the east to Jerusalem,” (Matt 2:1)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "herod-antipas": {
+  "id": "herod-antipas",
+  "name": "Herod Antipas",
+  "title": "Tetrarch",
+  "names": [
+   "Herod Antipas",
+   "Herod"
+  ],
+  "aliases": [
+   "Herod"
+  ],
+  "role": "tetrarch",
+  "meaning": "Heroic",
+  "summary": "Ruler who beheaded John the Baptist.",
+  "testament": "NT",
+  "era": "Gospels",
+  "books": [
+   "Luke",
+   "Matt",
+   "Acts"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "Luke.3.1",
+    "label": "In the fifteenth year of the reign of Tiberius Cesar…"
+   },
+   {
+    "ref": "Luke.3.19",
+    "label": "Herod the tetrarch, being reproved by him for Herodias his brother…"
+   },
+   {
+    "ref": "Acts.13.1",
+    "label": "As Barnabas, and Simeon that was called Niger…"
+   },
+   {
+    "ref": "Matt.14.1",
+    "label": "At that time Herod the tetrarch heard of the fame of Jesus…"
+   }
+  ],
+  "easton": "Herod Antipas",
+  "eastonSense": null,
+  "nave": "Herod",
+  "keyRefs": [
+   "Matt.14.1",
+   "Luke.3.1",
+   "Luke.3.19",
+   "Acts.13.1"
+  ],
+  "label": "",
+  "verses": [
+   "Matt.14.1",
+   "Matt.14.3",
+   "Matt.14.5",
+   "Matt.14.6",
+   "Luke.3.1",
+   "Luke.3.19",
+   "Luke.3.20",
+   "Luke.8.3",
+   "Luke.9.7",
+   "Luke.9.9",
+   "Luke.13.31",
+   "Luke.23.7",
+   "Luke.23.8",
+   "Luke.23.9",
+   "Luke.23.11",
+   "Luke.23.12",
+   "Luke.23.15",
+   "Acts.4.27",
+   "Acts.13.1"
+  ],
+  "nameVerses": [
+   "Matt.14.1",
+   "Matt.14.3",
+   "Matt.14.5",
+   "Matt.14.6",
+   "Luke.3.1",
+   "Luke.3.19",
+   "Luke.3.20",
+   "Luke.8.3",
+   "Luke.9.7",
+   "Luke.9.9",
+   "Luke.13.31",
+   "Luke.23.7",
+   "Luke.23.8",
+   "Luke.23.9",
+   "Luke.23.11",
+   "Luke.23.12",
+   "Luke.23.15",
+   "Acts.4.27",
+   "Acts.13.1"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“Now in the fifteenth year of the reign of Tiberius Cesar, Pontius Pilate being governor of Judea, and Herod being tetrarch of Galilee, and his…” (Luke 3:1); “But Herod the tetrarch, being reproved by him for Herodias his brother Philip’s wife, and for all the evils which Herod had done,” (Luke 3:19)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "haggai": {
+  "id": "haggai",
+  "name": "Haggai",
+  "title": "Prophet",
+  "names": [
+   "Haggai"
+  ],
+  "aliases": [],
+  "role": "prophet",
+  "meaning": "Feast; solemnity",
+  "summary": "Prophet who urged rebuilding the temple.",
+  "testament": "OT",
+  "era": "Return",
+  "books": [
+   "Ezra"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "Ezra.6.14",
+    "label": "The elders of the Jews builded…"
+   }
+  ],
+  "easton": "Haggai",
+  "eastonSense": null,
+  "nave": "Haggai",
+  "keyRefs": [
+   "Ezra.6.14"
+  ],
+  "label": "",
+  "verses": [
+   "Ezra.5.1",
+   "Ezra.6.14"
+  ],
+  "nameVerses": [
+   "Ezra.5.1",
+   "Ezra.6.14"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And the elders of the Jews builded, and they prospered through the prophesying of Haggai the prophet and Zechariah the son of Iddo. And they builded…” (Ezra 6:14); “Then the prophets, Haggai the prophet, and Zechariah the son of Iddo, prophesied unto the Jews that were in Judah and Jerusalem in the name of the…” (Ezra 5:1)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "hosea": {
+  "id": "hosea",
+  "name": "Hosea",
+  "title": "Prophet",
+  "names": [
+   "Hosea"
+  ],
+  "aliases": [],
+  "role": "prophet",
+  "meaning": "Hoshea, savior; safety",
+  "summary": "Prophet whose marriage pictured God's love.",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "Hos"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "Hos.1.1",
+    "label": "The word of the Lord that came unto Hosea…"
+   },
+   {
+    "ref": "Hos.1.2",
+    "label": "The beginning of the word of the Lord by Hosea. And…"
+   }
+  ],
+  "easton": "Hosea",
+  "eastonSense": null,
+  "nave": "Hosea",
+  "keyRefs": [
+   "Hos.1.1",
+   "Hos.1.2"
+  ],
+  "label": "",
+  "verses": [
+   "Hos.1.1",
+   "Hos.1.2",
+   "Hos.1.3",
+   "Hos.1.4",
+   "Hos.1.6"
+  ],
+  "nameVerses": [
+   "Hos.1.1",
+   "Hos.1.2",
+   "Hos.1.3",
+   "Hos.1.4",
+   "Hos.1.6"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“The word of the Lord that came unto Hosea, the son of Beeri, in the days of Uzziah, Jotham, Ahaz, and Hezekiah, kings of Judah, and in the days of…” (Hos 1:1); “The beginning of the word of the Lord by Hosea. And the Lord said to Hosea, Go, take unto thee a wife of whoredoms and children of whoredoms: for the…” (Hos 1:2)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "habakkuk": {
+  "id": "habakkuk",
+  "name": "Habakkuk",
+  "title": "Prophet",
+  "names": [
+   "Habakkuk"
+  ],
+  "aliases": [],
+  "role": "prophet",
+  "meaning": "He that embraces; a wrestler",
+  "summary": "Prophet who questioned God.",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "Hab"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "Hab.1.1",
+    "label": "The burden which Habakkuk the prophet did see"
+   },
+   {
+    "ref": "Hab.3.1",
+    "label": "A prayer of Habakkuk the prophet upon Shigionoth"
+   }
+  ],
+  "easton": "Habakkuk",
+  "eastonSense": null,
+  "nave": "Habakkuk",
+  "keyRefs": [
+   "Hab.1.1",
+   "Hab.3.1"
+  ],
+  "label": "",
+  "verses": [
+   "Hab.1.1",
+   "Hab.3.1"
+  ],
+  "nameVerses": [
+   "Hab.1.1",
+   "Hab.3.1"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“The burden which Habakkuk the prophet did see.” (Hab 1:1); “A prayer of Habakkuk the prophet upon Shigionoth.” (Hab 3:1)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "haman": {
+  "id": "haman",
+  "name": "Haman",
+  "title": "Official",
+  "names": [
+   "Haman"
+  ],
+  "aliases": [],
+  "role": "official",
+  "meaning": "Noise; tumult",
+  "summary": "Enemy of the Jews in Esther.",
+  "testament": "OT",
+  "era": "Exile",
+  "books": [
+   "Esth"
+  ],
+  "family": [
+   {
+    "rel": "Opponent",
+    "id": "mordecai"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Esth.3.1",
+    "label": "After these things did king Ahasuerus promote Haman the son of…"
+   },
+   {
+    "ref": "Esth.7.10",
+    "label": "They hanged Haman on the gallows that he had prepared for…"
+   }
+  ],
+  "easton": "Haman",
+  "eastonSense": null,
+  "nave": "Haman",
+  "keyRefs": [
+   "Esth.3.1",
+   "Esth.7.10"
+  ],
+  "label": "",
+  "verses": [
+   "Esth.3.1",
+   "Esth.3.2",
+   "Esth.3.4",
+   "Esth.3.5",
+   "Esth.3.6",
+   "Esth.3.7",
+   "Esth.3.8",
+   "Esth.3.10",
+   "Esth.3.11",
+   "Esth.3.12",
+   "Esth.3.15",
+   "Esth.4.7",
+   "Esth.5.4",
+   "Esth.5.5",
+   "Esth.5.8",
+   "Esth.5.9",
+   "Esth.5.10",
+   "Esth.5.11",
+   "Esth.5.12",
+   "Esth.5.14",
+   "Esth.6.4",
+   "Esth.6.5",
+   "Esth.6.6",
+   "Esth.6.7",
+   "Esth.6.10",
+   "Esth.6.11",
+   "Esth.6.12",
+   "Esth.6.13",
+   "Esth.6.14",
+   "Esth.7.1",
+   "Esth.7.6",
+   "Esth.7.7",
+   "Esth.7.8",
+   "Esth.7.9",
+   "Esth.7.10",
+   "Esth.8.1",
+   "Esth.8.2",
+   "Esth.8.3",
+   "Esth.8.5",
+   "Esth.8.7",
+   "Esth.9.10",
+   "Esth.9.12",
+   "Esth.9.13",
+   "Esth.9.14",
+   "Esth.9.24",
+   "Esth.9.25"
+  ],
+  "nameVerses": [
+   "Esth.3.1",
+   "Esth.3.2",
+   "Esth.3.4",
+   "Esth.3.5",
+   "Esth.3.6",
+   "Esth.3.7",
+   "Esth.3.8",
+   "Esth.3.10",
+   "Esth.3.11",
+   "Esth.3.12",
+   "Esth.3.15",
+   "Esth.4.7",
+   "Esth.5.4",
+   "Esth.5.5",
+   "Esth.5.8",
+   "Esth.5.9",
+   "Esth.5.10",
+   "Esth.5.11",
+   "Esth.5.12",
+   "Esth.5.14",
+   "Esth.6.4",
+   "Esth.6.5",
+   "Esth.6.6",
+   "Esth.6.7",
+   "Esth.6.10",
+   "Esth.6.11",
+   "Esth.6.12",
+   "Esth.6.13",
+   "Esth.6.14",
+   "Esth.7.1",
+   "Esth.7.6",
+   "Esth.7.7",
+   "Esth.7.8",
+   "Esth.7.9",
+   "Esth.7.10",
+   "Esth.8.1",
+   "Esth.8.2",
+   "Esth.8.3",
+   "Esth.8.5",
+   "Esth.8.7",
+   "Esth.9.10",
+   "Esth.9.12",
+   "Esth.9.13",
+   "Esth.9.14",
+   "Esth.9.24",
+   "Esth.9.25"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“After these things did king Ahasuerus promote Haman the son of Hammedatha the Agagite, and advanced him, and set his seat above all the princes that…” (Esth 3:1); “So they hanged Haman on the gallows that he had prepared for Mordecai. Then was the king’s wrath pacified.” (Esth 7:10)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "hushai": {
+  "id": "hushai",
+  "name": "Hushai",
+  "title": "David's friend",
+  "names": [
+   "Hushai"
+  ],
+  "aliases": [],
+  "role": "David's friend",
+  "meaning": "Their haste; their sensuality; their silence",
+  "summary": "David's friend who stayed in Jerusalem and defeated Ahithophel's counsel, helping save David from Absalom (2Sam 15–17).",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "2Sam",
+   "1Chr"
+  ],
+  "family": [
+   {
+    "id": "david",
+    "rel": "Friend"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "2Sam.15.1",
+    "label": "It came to pass after this…"
+   },
+   {
+    "ref": "2Sam.15.32",
+    "label": "It came to pass, that when David was come to the…"
+   },
+   {
+    "ref": "2Sam.15.37",
+    "label": "Hushai David’s friend came into the city…"
+   },
+   {
+    "ref": "2Sam.16.16",
+    "label": "It came to pass, when Hushai the Archite…"
+   },
+   {
+    "ref": "1Chr.27.33",
+    "label": "Hushai the Archite was the king’s companion…"
+   }
+  ],
+  "easton": "Hushai",
+  "eastonSense": null,
+  "nave": "Hushai",
+  "keyRefs": [
+   "2Sam.15.1",
+   "2Sam.15.32",
+   "2Sam.15.37",
+   "2Sam.16.16"
+  ],
+  "label": "",
+  "verses": [
+   "2Sam.15.32",
+   "2Sam.15.37",
+   "2Sam.16.16",
+   "2Sam.16.17",
+   "2Sam.16.18",
+   "2Sam.17.5",
+   "2Sam.17.6",
+   "2Sam.17.7",
+   "2Sam.17.8",
+   "2Sam.17.14",
+   "2Sam.17.15",
+   "1Chr.27.33"
+  ],
+  "nameVerses": [
+   "2Sam.15.32",
+   "2Sam.15.37",
+   "2Sam.16.16",
+   "2Sam.16.17",
+   "2Sam.16.18",
+   "2Sam.17.5",
+   "2Sam.17.6",
+   "2Sam.17.7",
+   "2Sam.17.8",
+   "2Sam.17.14",
+   "2Sam.17.15",
+   "1Chr.27.33"
+  ],
+  "quoteRef": "2Sam.15.32",
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And it came to pass, that when David was come to the top of the mount, where he worshipped God, behold, Hushai the Archite came to meet him with his…” (2 Sam 15:32); “So Hushai David’s friend came into the city, and Absalom came into Jerusalem.” (2 Sam 15:37)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "herodias": {
+  "id": "herodias",
+  "name": "Herodias",
+  "title": "Wife of Herod Antipas",
+  "names": [
+   "Herodias"
+  ],
+  "aliases": [],
+  "role": "Wife of Herod Antipas",
+  "meaning": "Heroic",
+  "summary": "Wife of Herod Antipas who held a grudge against John the Baptist and had her daughter ask for his head (Mark 6:17–28).",
+  "testament": "NT",
+  "era": "Gospels",
+  "books": [
+   "Mark",
+   "Matt",
+   "Luke"
+  ],
+  "family": [
+   {
+    "id": "herod-antipas",
+    "rel": "Husband"
+   },
+   {
+    "id": "john-baptist",
+    "rel": "Enemy of"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Matt.14.3",
+    "label": "Herod had laid hold on John…"
+   },
+   {
+    "ref": "Matt.14.6",
+    "label": "When Herod’s birthday was kept…"
+   },
+   {
+    "ref": "Mark.6.17",
+    "label": "Herod himself had sent forth and laid hold upon John…"
+   },
+   {
+    "ref": "Mark.6.19",
+    "label": "Herodias had a quarrel against him…"
+   },
+   {
+    "ref": "Mark.6.22",
+    "label": "When the daughter of the said Herodias came in…"
+   }
+  ],
+  "easton": "Herodias",
+  "eastonSense": null,
+  "nave": "Herodias",
+  "keyRefs": [
+   "Mark.6.17",
+   "Mark.6.19",
+   "Mark.6.22"
+  ],
+  "label": "",
+  "verses": [
+   "Matt.14.3",
+   "Matt.14.6",
+   "Mark.6.17",
+   "Mark.6.19",
+   "Mark.6.22",
+   "Luke.3.19"
+  ],
+  "nameVerses": [
+   "Matt.14.3",
+   "Matt.14.6",
+   "Mark.6.17",
+   "Mark.6.19",
+   "Mark.6.22",
+   "Luke.3.19"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“For Herod had laid hold on John, and bound him, and put him in prison for Herodias’ sake, his brother Philip’s wife.” (Matt 14:3); “But when Herod’s birthday was kept, the daughter of Herodias danced before them, and pleased Herod.” (Matt 14:6)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "hur": {
+  "id": "hur",
+  "name": "Hur",
+  "title": "Helper of Moses",
+  "names": [
+   "Hur"
+  ],
+  "aliases": [],
+  "role": "Helper of Moses",
+  "meaning": "Liberty; whiteness; hole",
+  "summary": "Man who with Aaron held up Moses' hands during the battle with Amalek (Exod 17:10–12).",
+  "testament": "OT",
+  "era": "Exodus",
+  "books": [
+   "Exod",
+   "1Chr",
+   "2Chr"
+  ],
+  "family": [
+   {
+    "id": "moses",
+    "rel": "Helped"
+   },
+   {
+    "id": "aaron",
+    "rel": "Helped"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Exod.17.10",
+    "label": "Moses, Aaron, and Hur went up to the top of the…"
+   },
+   {
+    "ref": "Exod.17.12",
+    "label": "Aaron and Hur stayed up his hands…"
+   },
+   {
+    "ref": "Exod.24.14",
+    "label": "Behold, Aaron and Hur are with you…"
+   },
+   {
+    "ref": "Exod.35.30",
+    "label": "Moses said unto the children of Israel…"
+   },
+   {
+    "ref": "Exod.38.22",
+    "label": "Bezaleel the son of Uri…"
+   },
+   {
+    "ref": "1Chr.2.19",
+    "label": "When Azubah was dead, Caleb took unto him Ephrath…"
+   },
+   {
+    "ref": "1Chr.2.50",
+    "label": "These were the sons of Caleb the son of Hur…"
+   },
+   {
+    "ref": "1Chr.4.1",
+    "label": "Pharez, Hezron, and Carmi, and Hur…"
+   }
+  ],
+  "easton": "Hur",
+  "eastonSense": null,
+  "nave": "Hur",
+  "keyRefs": [
+   "Exod.17.10",
+   "Exod.24.14",
+   "Exod.31.2",
+   "Exod.35.30",
+   "Exod.17.12",
+   "Exod.38.22"
+  ],
+  "label": "",
+  "verses": [
+   "Exod.17.10",
+   "Exod.17.12",
+   "Exod.24.14",
+   "Exod.31.2",
+   "Exod.35.30",
+   "Exod.38.22",
+   "1Chr.2.19",
+   "1Chr.2.20",
+   "1Chr.2.50",
+   "1Chr.4.1",
+   "1Chr.4.4",
+   "2Chr.1.5"
+  ],
+  "nameVerses": [
+   "Exod.17.10",
+   "Exod.17.12",
+   "Exod.24.14",
+   "Exod.31.2",
+   "Exod.35.30",
+   "Exod.38.22",
+   "1Chr.2.19",
+   "1Chr.2.20",
+   "1Chr.2.50",
+   "1Chr.4.1",
+   "1Chr.4.4",
+   "2Chr.1.5"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“So Joshua did as Moses had said to him, and fought with Amalek: and Moses, Aaron, and Hur went up to the top of the hill.” (Exod 17:10); “But Moses’ hands were heavy; and they took a stone, and put it under him, and he sat thereon; and Aaron and Hur stayed up his hands, the one on the…” (Exod 17:12)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "hazael": {
+  "id": "hazael",
+  "name": "Hazael",
+  "title": "King of Syria",
+  "names": [
+   "Hazael"
+  ],
+  "aliases": [],
+  "role": "King of Syria",
+  "meaning": "That sees God",
+  "summary": "King of Syria who oppressed Israel, as Elisha had foreseen with tears (2Kgs 8:12–15).",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "2Kgs",
+   "2Chr",
+   "1Kgs"
+  ],
+  "family": [
+   {
+    "id": "elisha",
+    "rel": "Foreseen by"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "2Kgs.8.8",
+    "label": "The king said unto Hazael…"
+   },
+   {
+    "ref": "2Kgs.8.12",
+    "label": "Hazael said, Why weepeth my lord? And he answered…"
+   },
+   {
+    "ref": "2Kgs.8.15",
+    "label": "Hazael reigned in his stead"
+   },
+   {
+    "ref": "2Kgs.8.29",
+    "label": "King Joram went back to be healed in Jezreel of the…"
+   },
+   {
+    "ref": "2Kgs.10.32",
+    "label": "Hazael smote them in all the coasts of Israel…"
+   },
+   {
+    "ref": "2Kgs.12.17",
+    "label": "Hazael king of Syria went up…"
+   },
+   {
+    "ref": "2Kgs.13.3",
+    "label": "The anger of the Lord was kindled against Israel…"
+   },
+   {
+    "ref": "2Kgs.13.24",
+    "label": "Hazael king of Syria died…"
+   },
+   {
+    "ref": "2Chr.22.6",
+    "label": "He returned to be healed in Jezreel because of the wounds…"
+   }
+  ],
+  "easton": "Hazael",
+  "eastonSense": null,
+  "nave": "Hazael",
+  "keyRefs": [
+   "2Kgs.8.12",
+   "2Kgs.8.15",
+   "2Kgs.10.33",
+   "2Kgs.12.18",
+   "2Kgs.13.22",
+   "2Kgs.8.28"
+  ],
+  "label": "",
+  "verses": [
+   "1Kgs.19.15",
+   "1Kgs.19.17",
+   "2Kgs.8.8",
+   "2Kgs.8.9",
+   "2Kgs.8.11",
+   "2Kgs.8.12",
+   "2Kgs.8.13",
+   "2Kgs.8.14",
+   "2Kgs.8.15",
+   "2Kgs.8.28",
+   "2Kgs.8.29",
+   "2Kgs.9.14",
+   "2Kgs.9.15",
+   "2Kgs.10.32",
+   "2Kgs.12.17",
+   "2Kgs.12.18",
+   "2Kgs.13.3",
+   "2Kgs.13.22",
+   "2Kgs.13.24",
+   "2Kgs.13.25",
+   "2Chr.22.5",
+   "2Chr.22.6"
+  ],
+  "nameVerses": [
+   "1Kgs.19.15",
+   "1Kgs.19.17",
+   "2Kgs.8.8",
+   "2Kgs.8.9",
+   "2Kgs.8.11",
+   "2Kgs.8.12",
+   "2Kgs.8.13",
+   "2Kgs.8.14",
+   "2Kgs.8.15",
+   "2Kgs.8.28",
+   "2Kgs.8.29",
+   "2Kgs.9.14",
+   "2Kgs.9.15",
+   "2Kgs.10.32",
+   "2Kgs.12.17",
+   "2Kgs.12.18",
+   "2Kgs.13.3",
+   "2Kgs.13.22",
+   "2Kgs.13.24",
+   "2Kgs.13.25",
+   "2Chr.22.5",
+   "2Chr.22.6"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And the king said unto Hazael, Take a present in thine hand, and go, meet the man of God, and enquire of the Lord by him, saying, Shall I recover of…” (2 Kgs 8:8); “And Hazael said, Why weepeth my lord? And he answered, Because I know the evil that thou wilt do unto the children of Israel: their strong holds wilt…” (2 Kgs 8:12)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "hamor": {
+  "id": "hamor",
+  "name": "Hamor",
+  "title": "Father of Shechem",
+  "names": [
+   "Hamor"
+  ],
+  "aliases": [],
+  "role": "Father of Shechem",
+  "meaning": "An ass; clay; dirt",
+  "summary": "Hivite prince, father of Shechem, who spoke with Jacob about Dinah (Gen 34).",
+  "testament": "OT",
+  "era": "Patriarchs",
+  "books": [
+   "Gen",
+   "Acts",
+   "Josh"
+  ],
+  "family": [
+   {
+    "id": "shechem",
+    "rel": "Son"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Gen.33.19",
+    "label": "He bought a parcel of a field…"
+   },
+   {
+    "ref": "Gen.34.1",
+    "label": "Dinah the daughter of Leah…"
+   },
+   {
+    "ref": "Gen.34.20",
+    "label": "Hamor and Shechem his son came unto the gate of their city…"
+   },
+   {
+    "ref": "Gen.34.26",
+    "label": "They slew Hamor and Shechem his son with the edge of…"
+   },
+   {
+    "ref": "Gen.49.6",
+    "label": "O my soul, come not thou into their secret…"
+   },
+   {
+    "ref": "Acts.7.16",
+    "label": "Were carried over into Sychem…"
+   }
+  ],
+  "easton": "Hamor",
+  "eastonSense": null,
+  "nave": "Hamor",
+  "keyRefs": [
+   "Gen.34.1",
+   "Gen.33.19",
+   "Gen.34.20",
+   "Gen.34.26",
+   "Gen.49.6"
+  ],
+  "label": "",
+  "verses": [
+   "Gen.33.19",
+   "Gen.34.2",
+   "Gen.34.4",
+   "Gen.34.6",
+   "Gen.34.8",
+   "Gen.34.13",
+   "Gen.34.18",
+   "Gen.34.20",
+   "Gen.34.24",
+   "Gen.34.26",
+   "Josh.24.32",
+   "Acts.7.16"
+  ],
+  "nameVerses": [
+   "Gen.33.19",
+   "Gen.34.2",
+   "Gen.34.4",
+   "Gen.34.6",
+   "Gen.34.8",
+   "Gen.34.13",
+   "Gen.34.18",
+   "Gen.34.20",
+   "Gen.34.24",
+   "Gen.34.26",
+   "Josh.24.32",
+   "Acts.7.16"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And he bought a parcel of a field, where he had spread his tent, at the hand of the children of Hamor, Shechem’s father, for an hundred pieces of…” (Gen 33:19); “And Hamor and Shechem his son came unto the gate of their city, and communed with the men of their city, saying,” (Gen 34:20)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "hophni": {
+  "id": "hophni",
+  "name": "Hophni",
+  "title": "Son of Eli",
+  "names": [
+   "Hophni"
+  ],
+  "aliases": [],
+  "role": "Son of Eli",
+  "meaning": "My fist; my pugilist",
+  "summary": "Wicked son of Eli the priest, killed in battle with the Philistines (1Sam 2:34, 4:11).",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "1Sam"
+  ],
+  "family": [
+   {
+    "id": "eli",
+    "rel": "Father"
+   },
+   {
+    "id": "phinehas-eli",
+    "rel": "Brother"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "1Sam.1.3",
+    "label": "The two sons of Eli…"
+   },
+   {
+    "ref": "1Sam.2.12",
+    "label": "The sons of Eli were sons of Belial…"
+   },
+   {
+    "ref": "1Sam.2.34",
+    "label": "This shall be a sign unto thee…"
+   },
+   {
+    "ref": "1Sam.3.11",
+    "label": "The Lord said to Samuel…"
+   },
+   {
+    "ref": "1Sam.4.4",
+    "label": "The two sons of Eli…"
+   },
+   {
+    "ref": "1Sam.4.11",
+    "label": "The two sons of Eli…"
+   },
+   {
+    "ref": "1Sam.4.17",
+    "label": "The messenger answered and said…"
+   }
+  ],
+  "easton": "Hophni",
+  "eastonSense": null,
+  "nave": "Hophni",
+  "keyRefs": [
+   "1Sam.2.34",
+   "1Sam.4.11",
+   "1Sam.1.3",
+   "1Sam.2.12",
+   "1Sam.3.11",
+   "1Sam.4.4"
+  ],
+  "label": "",
+  "verses": [
+   "1Sam.1.3",
+   "1Sam.2.34",
+   "1Sam.4.4",
+   "1Sam.4.11",
+   "1Sam.4.17"
+  ],
+  "nameVerses": [
+   "1Sam.1.3",
+   "1Sam.2.34",
+   "1Sam.4.4",
+   "1Sam.4.11",
+   "1Sam.4.17"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And this man went up out of his city yearly to worship and to sacrifice unto the Lord of hosts in Shiloh. And the two sons of Eli, Hophni and…” (1 Sam 1:3); “And this shall be a sign unto thee, that shall come upon thy two sons, on Hophni and Phinehas; in one day they shall die both of them.” (1 Sam 2:34)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "hiram": {
+  "id": "hiram",
+  "name": "Hiram",
+  "title": "King of Tyre",
+  "names": [
+   "Hiram"
+  ],
+  "aliases": [],
+  "role": "King of Tyre",
+  "meaning": "Exaltation of life; a destroyer",
+  "summary": "King of Tyre who sent cedar and craftsmen to David and Solomon for the temple (2Sam 5:11, 1Kgs 5).",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "1Kgs",
+   "2Chr",
+   "1Chr"
+  ],
+  "family": [
+   {
+    "id": "david",
+    "rel": "Ally"
+   },
+   {
+    "id": "solomon",
+    "rel": "Ally"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "2Sam.5.11",
+    "label": "Hiram king of Tyre sent messengers to David…"
+   },
+   {
+    "ref": "1Kgs.5.1",
+    "label": "Hiram king of Tyre sent his servants unto Solomon…"
+   },
+   {
+    "ref": "1Kgs.7.14",
+    "label": "He was a widow’s son of the tribe of Naphtali…"
+   },
+   {
+    "ref": "1Kgs.9.14",
+    "label": "Hiram sent to the king sixscore talents of gold"
+   },
+   {
+    "ref": "1Kgs.9.27",
+    "label": "Hiram sent in the navy his servants…"
+   },
+   {
+    "ref": "2Chr.2.3",
+    "label": "Solomon sent to Huram the king of Tyre…"
+   },
+   {
+    "ref": "2Chr.4.11",
+    "label": "Huram made the pots, and the shovels…"
+   },
+   {
+    "ref": "2Chr.8.18",
+    "label": "Huram sent him by the hands of his servants ships…"
+   }
+  ],
+  "easton": "Hiram",
+  "eastonSense": null,
+  "nave": "Hiram",
+  "keyRefs": [
+   "2Sam.5.11",
+   "1Kgs.5.1",
+   "1Kgs.9.11",
+   "1Kgs.9.27",
+   "1Kgs.10.11",
+   "1Kgs.7.14"
+  ],
+  "label": "",
+  "verses": [
+   "1Kgs.5.1",
+   "1Kgs.5.2",
+   "1Kgs.5.7",
+   "1Kgs.5.8",
+   "1Kgs.5.10",
+   "1Kgs.5.11",
+   "1Kgs.5.12",
+   "1Kgs.5.18",
+   "1Kgs.7.13",
+   "1Kgs.7.40",
+   "1Kgs.7.45",
+   "1Kgs.9.11",
+   "1Kgs.9.12",
+   "1Kgs.9.13",
+   "1Kgs.9.14",
+   "1Kgs.9.27",
+   "1Kgs.10.11",
+   "1Kgs.10.22",
+   "1Chr.14.1",
+   "2Chr.2.3",
+   "2Chr.2.11",
+   "2Chr.2.12",
+   "2Chr.8.2",
+   "2Chr.8.18",
+   "2Chr.9.10",
+   "2Chr.9.21"
+  ],
+  "nameVerses": [
+   "1Kgs.5.1",
+   "1Kgs.5.2",
+   "1Kgs.5.7",
+   "1Kgs.5.8",
+   "1Kgs.5.10",
+   "1Kgs.5.11",
+   "1Kgs.5.12",
+   "1Kgs.5.18",
+   "1Kgs.7.13",
+   "1Kgs.7.40",
+   "1Kgs.7.45",
+   "1Kgs.9.11",
+   "1Kgs.9.12",
+   "1Kgs.9.13",
+   "1Kgs.9.14",
+   "1Kgs.9.27",
+   "1Kgs.10.11",
+   "1Kgs.10.22",
+   "1Chr.14.1",
+   "2Chr.2.3",
+   "2Chr.2.11",
+   "2Chr.2.12",
+   "2Chr.8.2",
+   "2Chr.8.18",
+   "2Chr.9.10",
+   "2Chr.9.21"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And Hiram king of Tyre sent messengers to David, and cedar trees, and carpenters, and masons: and they built David an house.” (2 Sam 5:11); “And Hiram king of Tyre sent his servants unto Solomon; for he had heard that they had anointed him king in the room of his father: for Hiram was ever…” (1 Kgs 5:1)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "hadad": {
+  "id": "hadad",
+  "name": "Hadad",
+  "title": "Adversary of Solomon",
+  "names": [
+   "Hadad"
+  ],
+  "aliases": [],
+  "role": "Adversary of Solomon",
+  "meaning": "Joy; noise; clamor",
+  "summary": "Edomite prince whom the LORD raised up as an adversary to Solomon (1Kgs 11:14).",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "1Chr",
+   "Gen",
+   "1Kgs"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "Gen.25.15",
+    "label": "Hadar, and Tema, Jetur, Naphish…"
+   },
+   {
+    "ref": "Gen.36.35",
+    "label": "Husham died, and Hadad the son of Bedad…"
+   },
+   {
+    "ref": "Gen.36.39",
+    "label": "Baal–hanan the son of Achbor died…"
+   },
+   {
+    "ref": "1Kgs.11.14",
+    "label": "The Lord stirred up an adversary unto Solomon…"
+   },
+   {
+    "ref": "1Chr.1.30",
+    "label": "Mishma, and Dumah, Massa, Hadad…"
+   },
+   {
+    "ref": "1Chr.1.46",
+    "label": "When Husham was dead, Hadad the son of Bedad…"
+   },
+   {
+    "ref": "1Chr.1.50",
+    "label": "When Baal–hanan was dead, Hadad reigned in his stead…"
+   },
+   {
+    "ref": "1Chr.1.51",
+    "label": "Hadad died also. And the dukes of Edom were…"
+   }
+  ],
+  "easton": "Hadad",
+  "eastonSense": null,
+  "nave": "Hadad",
+  "keyRefs": [
+   "1Kgs.11.14",
+   "1Chr.1.46",
+   "1Chr.1.50",
+   "1Chr.1.51",
+   "1Chr.1.30"
+  ],
+  "label": "",
+  "verses": [
+   "Gen.25.15",
+   "Gen.36.35",
+   "Gen.36.36",
+   "Gen.36.39",
+   "1Kgs.11.14",
+   "1Kgs.11.17",
+   "1Kgs.11.18",
+   "1Kgs.11.19",
+   "1Kgs.11.20",
+   "1Kgs.11.21",
+   "1Kgs.11.22",
+   "1Kgs.11.25",
+   "1Chr.1.30",
+   "1Chr.1.46",
+   "1Chr.1.47",
+   "1Chr.1.50",
+   "1Chr.1.51"
+  ],
+  "nameVerses": [
+   "Gen.25.15",
+   "Gen.36.35",
+   "Gen.36.36",
+   "Gen.36.39",
+   "1Kgs.11.14",
+   "1Kgs.11.17",
+   "1Kgs.11.18",
+   "1Kgs.11.19",
+   "1Kgs.11.20",
+   "1Kgs.11.21",
+   "1Kgs.11.22",
+   "1Kgs.11.25",
+   "1Chr.1.30",
+   "1Chr.1.46",
+   "1Chr.1.47",
+   "1Chr.1.50",
+   "1Chr.1.51"
+  ],
+  "quoteRef": "1Kgs.11.14",
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And Husham died, and Hadad the son of Bedad, who smote Midian in the field of Moab, reigned in his stead: and the name of his city was Avith.” (Gen 36:35); “And the Lord stirred up an adversary unto Solomon, Hadad the Edomite: he was of the king’s seed in Edom.” (1 Kgs 11:14)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "herod-agrippa": {
+  "id": "herod-agrippa",
+  "name": "Herod",
+  "title": "King who killed James",
+  "names": [
+   "Herod"
+  ],
+  "aliases": [],
+  "role": "King who killed James",
+  "meaning": "Son of a hero",
+  "summary": "King Herod Agrippa I, who killed James the brother of John and imprisoned Peter (Acts 12:1–4).",
+  "testament": "NT",
+  "era": "Church",
+  "books": [
+   "Luke",
+   "Acts",
+   "Matt"
+  ],
+  "family": [
+   {
+    "id": "peter",
+    "rel": "Imprisoned"
+   },
+   {
+    "id": "james-zebedee",
+    "rel": "Killed"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Acts.12.1",
+    "label": "Now about that time Herod the king stretched forth his…"
+   },
+   {
+    "ref": "Acts.12.2",
+    "label": "And he killed James the brother of John with the…"
+   },
+   {
+    "ref": "Acts.12.21",
+    "label": "And upon a set day Herod, arrayed in royal apparel,…"
+   },
+   {
+    "ref": "Acts.12.23",
+    "label": "And immediately the angel of the Lord smote him, because…"
+   }
+  ],
+  "easton": "Herod Agrippa I.",
+  "eastonSense": null,
+  "nave": "Herod",
+  "keyRefs": [
+   "Acts.12.1",
+   "Acts.12.2",
+   "Acts.12.21",
+   "Acts.12.23"
+  ],
+  "label": "",
+  "verses": [
+   "Acts.12.1",
+   "Acts.12.3",
+   "Acts.12.4",
+   "Acts.12.6",
+   "Acts.12.11",
+   "Acts.12.19",
+   "Acts.12.20",
+   "Acts.12.21",
+   "Acts.12.23"
+  ],
+  "nameVerses": [
+   "Acts.12.1",
+   "Acts.12.3",
+   "Acts.12.4",
+   "Acts.12.6",
+   "Acts.12.11",
+   "Acts.12.19",
+   "Acts.12.20",
+   "Acts.12.21",
+   "Acts.12.23"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“Now about that time Herod the king stretched forth his hands to vex certain of the church.” (Acts 12:1); “And upon a set day Herod, arrayed in royal apparel, sat upon his throne, and made an oration unto them.” (Acts 12:21)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "hymenaeus": {
+  "id": "hymenaeus",
+  "name": "Hymenaeus",
+  "title": "False teacher",
+  "names": [
+   "Hymenaeus"
+  ],
+  "aliases": [],
+  "role": "False teacher",
+  "meaning": "Belonging to marriage",
+  "summary": "Man who, with Philetus, taught that the resurrection was already past (2Tim 2:17).",
+  "testament": "NT",
+  "era": "Church",
+  "books": [
+   "2Tim",
+   "1Tim"
+  ],
+  "family": [
+   {
+    "id": "paul",
+    "rel": "Named by"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "1Tim.1.20",
+    "label": "Of whom is Hymeneus and Alexander…"
+   },
+   {
+    "ref": "2Tim.2.17",
+    "label": "Their word will eat as doth a canker…"
+   }
+  ],
+  "easton": null,
+  "eastonSense": null,
+  "nave": "Hymenaeus",
+  "keyRefs": [
+   "2Tim.2.17",
+   "1Tim.1.20"
+  ],
+  "label": "",
+  "verses": [
+   "1Tim.1.20",
+   "2Tim.2.17"
+  ],
+  "nameVerses": [
+   "1Tim.1.20",
+   "2Tim.2.17"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“Of whom is Hymeneus and Alexander; whom I have delivered unto Satan, that they may learn not to blaspheme.” (1 Tim 1:20); “And their word will eat as doth a canker: of whom is Hymeneus and Philetus;” (2 Tim 2:17)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ }
+}

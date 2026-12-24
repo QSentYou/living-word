@@ -1,1 +1,902 @@
-{"leah":{"id":"leah","name":"Leah","title":"Matriarch","names":["Leah"],"aliases":[],"role":"matriarch","meaning":"Weary; tired","summary":"Wife of Jacob.","testament":"OT","era":"Patriarchs","books":["Gen"],"family":[{"rel":"Spouse","id":"jacob"},{"rel":"Sibling","id":"rachel"},{"rel":"Child","id":"judah"},{"rel":"Child","id":"reuben"},{"rel":"Child","id":"levi"},{"rel":"Child","id":"dinah"}],"timeline":[{"ref":"Gen.29.16","label":"The name of the elder was Leah…"},{"ref":"Gen.29.23","label":"It came to pass in the evening…"}],"easton":"Leah","eastonSense":null,"nave":"Leah","keyRefs":["Gen.29.16","Gen.29.23"],"label":"","verses":["Gen.29.16","Gen.29.17","Gen.29.23","Gen.29.24","Gen.29.25","Gen.29.30","Gen.29.31","Gen.29.32","Gen.29.34","Gen.29.35","Gen.30.9","Gen.30.10","Gen.30.11","Gen.30.12","Gen.30.13","Gen.30.14","Gen.30.15","Gen.30.16","Gen.30.17","Gen.30.18","Gen.30.19","Gen.30.20","Gen.30.21","Gen.31.4","Gen.31.14","Gen.31.33","Gen.33.1","Gen.33.2","Gen.33.7","Gen.34.1","Gen.35.23","Gen.35.26","Gen.46.15","Gen.46.18","Gen.49.31"],"nameVerses":["Gen.29.16","Gen.29.17","Gen.29.23","Gen.29.24","Gen.29.25","Gen.29.30","Gen.29.31","Gen.29.32","Gen.29.34","Gen.29.35","Gen.30.9","Gen.30.10","Gen.30.11","Gen.30.12","Gen.30.13","Gen.30.14","Gen.30.15","Gen.30.16","Gen.30.17","Gen.30.18","Gen.30.19","Gen.30.20","Gen.30.21","Gen.31.4","Gen.31.14","Gen.31.33","Gen.33.1","Gen.33.2","Gen.33.7","Gen.34.1","Gen.35.23","Gen.35.26","Gen.46.15","Gen.46.18","Gen.49.31"]},"lot":{"id":"lot","name":"Lot","title":"Nephew of Abraham","names":["Lot"],"aliases":[],"role":"nephew of Abraham","meaning":"Lotan, wrapt up; hidden; covered; myrrh; rosin","summary":"Abraham's nephew who lived in Sodom.","testament":"OT","era":"Patriarchs","books":["Num","Josh","1Chr","Gen","1Sam","Luke"],"family":[{"rel":"Uncle","id":"abraham"}],"timeline":[{"ref":"Jonah.1.7","label":"They said every one to his fellow…"},{"ref":"Acts.1.24","label":"They prayed, and said, Thou…"},{"ref":"Esth.3.7","label":"In the first month, that is…"},{"ref":"1Sam.10.20","label":"When Samuel had caused all the tribes of Israel to come near…"},{"ref":"Gen.11.27","label":"Haran begat Lot"},{"ref":"Prov.16.33","label":"The lot is cast into the lap…"},{"ref":"Isa.17.4","label":"In that day it shall come to pass…"},{"ref":"1Chr.24.19","label":"These were the orderings of them in their service to come…"}],"easton":"Lot","eastonSense":null,"nave":"Lot","keyRefs":["Num.33.54","Jonah.1.7","Prov.16.33","Esth.3.7","Num.26.55","Num.34.13"],"label":"","verses":["Gen.11.27","Gen.11.31","Gen.12.4","Gen.12.5","Gen.13.1","Gen.13.5","Gen.13.7","Gen.13.8","Gen.13.10","Gen.13.11","Gen.13.12","Gen.13.14","Gen.14.12","Gen.14.16","Gen.19.1","Gen.19.3","Gen.19.5","Gen.19.6","Gen.19.9","Gen.19.10","Gen.19.12","Gen.19.14","Gen.19.15","Gen.19.16","Gen.19.18","Gen.19.23","Gen.19.26","Gen.19.29","Gen.19.30","Gen.19.36","Luke.17.28","Luke.17.29","Luke.17.32"],"nameVerses":["Gen.11.27","Gen.11.31","Gen.12.4","Gen.12.5","Gen.13.1","Gen.13.5","Gen.13.7","Gen.13.8","Gen.13.10","Gen.13.11","Gen.13.12","Gen.13.14","Gen.14.12","Gen.14.16","Gen.19.1","Gen.19.3","Gen.19.5","Gen.19.6","Gen.19.9","Gen.19.10","Gen.19.12","Gen.19.14","Gen.19.15","Gen.19.16","Gen.19.18","Gen.19.23","Gen.19.26","Gen.19.29","Gen.19.30","Gen.19.36","Luke.17.28","Luke.17.29","Luke.17.32"]},"lazarus":{"id":"lazarus","name":"Lazarus","title":"Friend of Jesus","names":["Lazarus"],"aliases":[],"role":"friend of Jesus","meaning":"Assistance of God","summary":"Brother of Martha and Mary, raised from the dead.","testament":"NT","era":"Gospels","books":["John","Luke"],"family":[{"rel":"Sibling","id":"martha"},{"rel":"Sibling","id":"mary-bethany"}],"timeline":[{"ref":"John.11.1","label":"A certain man was sick…"},{"ref":"Luke.16.19","label":"There was a certain rich man…"}],"easton":"Lazarus","eastonSense":null,"nave":"Lazarus","keyRefs":["John.11.1","Luke.16.19"],"label":"","verses":["Luke.16.20","Luke.16.23","Luke.16.24","Luke.16.25","Luke.16.27","John.11.1","John.11.2","John.11.5","John.11.6","John.11.11","John.11.13","John.11.14","John.11.17","John.11.37","John.11.43","John.12.1","John.12.2","John.12.9","John.12.10","John.12.17"],"nameVerses":["Luke.16.20","Luke.16.23","Luke.16.24","Luke.16.25","Luke.16.27","John.11.1","John.11.2","John.11.5","John.11.6","John.11.11","John.11.13","John.11.14","John.11.17","John.11.37","John.11.43","John.12.1","John.12.2","John.12.9","John.12.10","John.12.17"]},"luke":{"id":"luke","name":"Luke","title":"Physician","names":["Luke"],"aliases":[],"role":"physician","meaning":"Luminous; white","summary":"Physician and companion of Paul.","testament":"NT","era":"Church","books":["Luke","Acts","Phlm","Col","2Tim"],"family":[],"timeline":[{"ref":"Phlm.1.1","label":"Paul, a prisoner of Jesus Christ…"},{"ref":"Luke.1.2","label":"Even as they delivered them unto us…"},{"ref":"2Tim.4.11","label":"Only Luke is with me. Take Mark…"},{"ref":"Col.4.14","label":"Luke, the beloved physician, and Demas…"},{"ref":"Acts.17.1","label":"When they had passed through Amphipolis and Apollonia…"}],"easton":"Luke","eastonSense":null,"nave":"Luke","keyRefs":["Luke.1.2","Acts.17.1","Phlm.1.1","Col.4.14","2Tim.4.11"],"label":"","verses":["Col.4.14","2Tim.4.11","Phlm.1.24"],"nameVerses":["Col.4.14","2Tim.4.11","Phlm.1.24"]},"lydia":{"id":"lydia","name":"Lydia","title":"Believer","names":["Lydia"],"aliases":[],"role":"believer","meaning":"From Lydia, a region of Asia Minor","summary":"Seller of purple who hosted Paul.","testament":"NT","era":"Church","books":["Acts","Ezek","Gen"],"family":[],"timeline":[{"ref":"Gen.10.22","label":"The children of Shem; Elam…"},{"ref":"Acts.16.14","label":"A certain woman named Lydia…"},{"ref":"Acts.16.15","label":"When she was baptized, and her household…"},{"ref":"Ezek.30.5","label":"Ethiopia, and Libya, and Lydia…"}],"easton":"Lydia","eastonSense":null,"nave":"Lydia","keyRefs":["Acts.16.14","Acts.16.15","Ezek.30.5","Gen.10.22"],"label":"","verses":["Ezek.27.10","Ezek.30.5","Acts.16.14","Acts.16.40"],"nameVerses":["Ezek.27.10","Ezek.30.5","Acts.16.14","Acts.16.40"]},"levi":{"id":"levi","name":"Levi","title":"Patriarch","names":["Levi"],"aliases":[],"role":"patriarch","meaning":"Associated with him","summary":"Son of Jacob, ancestor of the priests.","testament":"OT","era":"Patriarchs","books":["Luke","Gen","Exod","Mark","Matt"],"family":[],"timeline":[{"ref":"Gen.29.34","label":"And she conceived again, and bare a son; and said,…"},{"ref":"Gen.34.25","label":"And it came to pass on the third day, when…"},{"ref":"Exod.6.16","label":"And these are the names of the sons of Levi…"}],"easton":"Levi","eastonSense":null,"nave":"Levi","keyRefs":["Gen.29.34","Gen.34.25","Exod.6.16"],"label":"","verses":["Gen.29.34","Gen.34.25","Gen.34.30","Gen.35.23","Gen.46.11","Gen.49.5","Exod.1.2","Exod.2.1","Exod.6.16","Exod.6.19","Exod.32.26","Exod.32.28"],"nameVerses":["Gen.29.34","Gen.34.25","Gen.34.30","Gen.35.23","Gen.46.11","Gen.49.5","Exod.1.2","Exod.2.1","Exod.6.16","Exod.6.19","Exod.32.26","Exod.32.28"]},"lamech":{"id":"lamech","name":"Lamech","title":"Patriarch","names":["Lamech"],"aliases":[],"role":"patriarch","meaning":"Poor; made low","summary":"Father of Noah.","testament":"OT","era":"Before the Flood","books":["Gen","Luke"],"family":[{"rel":"Child","id":"noah"}],"timeline":[{"ref":"Luke.3.36","label":"Which was the son of Cainan…"},{"ref":"Gen.4.18","label":"Methusael begat Lamech"},{"ref":"Gen.5.25","label":"Methuselah lived an hundred eighty and seven years…"}],"easton":"Lamech","eastonSense":null,"nave":"Lamech","keyRefs":["Gen.4.18","Gen.5.25","Luke.3.36"],"label":"","verses":["Gen.4.18","Gen.4.19","Gen.4.23","Gen.4.24","Gen.5.25","Gen.5.26","Gen.5.28","Gen.5.30","Gen.5.31","Luke.3.36"],"nameVerses":["Gen.4.18","Gen.4.19","Gen.4.23","Gen.4.24","Gen.5.25","Gen.5.26","Gen.5.28","Gen.5.30","Gen.5.31","Luke.3.36"]},"laban":{"id":"laban","name":"Laban","title":"Brother of Rebekah","names":["Laban"],"aliases":[],"role":"Brother of Rebekah","meaning":"White; shining; gentle; brittle","summary":"Rebekah's brother who gave his daughters Leah and Rachel to Jacob and served him with changing wages for twenty years (Gen 24, 29–31).","testament":"OT","era":"Patriarchs","books":["Gen","Deut","Num"],"family":[{"id":"rebekah","rel":"Brother"},{"id":"leah","rel":"Father"},{"id":"rachel","rel":"Father"},{"id":"jacob","rel":"Son-in-law"}],"timeline":[{"ref":"Gen.22.23","label":"Bethuel begat Rebekah: these eight Milcah did bear to Nahor…"},{"ref":"Gen.24.1","label":"Abraham was old, and well stricken in age…"},{"ref":"Gen.24.29","label":"Rebekah had a brother, and his name was Laban…"},{"ref":"Gen.29.1","label":"Jacob went on his journey…"},{"ref":"Gen.29.15","label":"Laban said unto Jacob, Because thou art my brother…"},{"ref":"Gen.29.27","label":"Fulfil her week, and we will give thee this also for…"},{"ref":"Gen.30.37","label":"Jacob took him rods of green poplar…"},{"ref":"Gen.31.22","label":"It was told Laban on the third day that Jacob was…"}],"easton":"Laban","eastonSense":null,"nave":"Laban","keyRefs":["Gen.24.1","Gen.29.1","Gen.28.5","Gen.22.23","Gen.24.15","Gen.24.29"],"label":"","verses":["Gen.24.29","Gen.24.31","Gen.24.33","Gen.24.50","Gen.25.20","Gen.27.43","Gen.28.2","Gen.28.5","Gen.29.5","Gen.29.10","Gen.29.13","Gen.29.14","Gen.29.15","Gen.29.16","Gen.29.19","Gen.29.21","Gen.29.22","Gen.29.23","Gen.29.24","Gen.29.25","Gen.29.26","Gen.29.28","Gen.29.29","Gen.29.30","Gen.30.25","Gen.30.27","Gen.30.31","Gen.30.34","Gen.30.35","Gen.30.36","Gen.30.40","Gen.30.42","Gen.31.1","Gen.31.2","Gen.31.12","Gen.31.19","Gen.31.20","Gen.31.22","Gen.31.24","Gen.31.25","Gen.31.26","Gen.31.31","Gen.31.33","Gen.31.34","Gen.31.35","Gen.31.36","Gen.31.43","Gen.31.47","Gen.31.48","Gen.31.49","Gen.31.51","Gen.31.55","Gen.32.4","Gen.46.18","Gen.46.25","Deut.1.1"],"nameVerses":["Gen.24.29","Gen.24.31","Gen.24.33","Gen.24.50","Gen.25.20","Gen.27.43","Gen.28.2","Gen.28.5","Gen.29.5","Gen.29.10","Gen.29.13","Gen.29.14","Gen.29.15","Gen.29.16","Gen.29.19","Gen.29.21","Gen.29.22","Gen.29.23","Gen.29.24","Gen.29.25","Gen.29.26","Gen.29.28","Gen.29.29","Gen.29.30","Gen.30.25","Gen.30.27","Gen.30.31","Gen.30.34","Gen.30.35","Gen.30.36","Gen.30.40","Gen.30.42","Gen.31.1","Gen.31.2","Gen.31.12","Gen.31.19","Gen.31.20","Gen.31.22","Gen.31.24","Gen.31.25","Gen.31.26","Gen.31.31","Gen.31.33","Gen.31.34","Gen.31.35","Gen.31.36","Gen.31.43","Gen.31.47","Gen.31.48","Gen.31.49","Gen.31.51","Gen.31.55","Gen.32.4","Gen.46.18","Gen.46.25","Deut.1.1"]},"lemuel":{"id":"lemuel","name":"Lemuel","title":"King","names":["Lemuel"],"aliases":[],"role":"King","meaning":"God with them, or him","summary":"King whose mother taught him the words recorded in Proverbs 31, including the virtuous woman.","testament":"OT","era":"Kingdom","books":["Prov"],"family":[],"timeline":[{"ref":"Prov.31.1","label":"The words of king Lemuel…"},{"ref":"Prov.31.4","label":"It is not for kings…"}],"easton":"Lemuel","eastonSense":null,"nave":"Lemuel","keyRefs":["Prov.31.1","Prov.31.4"],"label":"","verses":["Prov.31.1","Prov.31.4"],"nameVerses":["Prov.31.1","Prov.31.4"]},"lois":{"id":"lois","name":"Lois","title":"Grandmother of Timothy","names":["Lois"],"aliases":[],"role":"Grandmother of Timothy","meaning":"Better","summary":"Timothy's grandmother, known for her sincere faith (2Tim 1:5).","testament":"NT","era":"Church","books":["2Tim"],"family":[{"id":"timothy","rel":"Grandson"},{"id":"eunice","rel":"Daughter"}],"timeline":[{"ref":"2Tim.1.5","label":"When I call to remembrance the unfeigned faith that is in thee…"}],"easton":"Lois","eastonSense":null,"nave":"Lois","keyRefs":["2Tim.1.5"],"label":"","verses":["2Tim.1.5"],"nameVerses":["2Tim.1.5"]},"lucius":{"id":"lucius","name":"Lucius","title":"Prophet and teacher at Antioch","names":["Lucius"],"aliases":[],"role":"Prophet and teacher at Antioch","meaning":"Latin Lucius, light","summary":"Man of Cyrene, prophet and teacher at Antioch (Acts 13:1).","testament":"NT","era":"Church","books":["Acts","Rom"],"family":[],"timeline":[{"ref":"Acts.13.1","label":"As Barnabas, and Simeon that was called Niger…"},{"ref":"Rom.16.21","label":"Timotheus my workfellow, and Lucius…"}],"easton":"Lucius","eastonSense":null,"nave":"Lucius","keyRefs":["Acts.13.1","Rom.16.21"],"label":"","verses":["Acts.13.1","Rom.16.21"],"nameVerses":["Acts.13.1","Rom.16.21"]}}
+{
+ "leah": {
+  "id": "leah",
+  "name": "Leah",
+  "title": "Matriarch",
+  "names": [
+   "Leah"
+  ],
+  "aliases": [],
+  "role": "matriarch",
+  "meaning": "Weary; tired",
+  "summary": "Wife of Jacob.",
+  "testament": "OT",
+  "era": "Patriarchs",
+  "books": [
+   "Gen"
+  ],
+  "family": [
+   {
+    "rel": "Spouse",
+    "id": "jacob"
+   },
+   {
+    "rel": "Sibling",
+    "id": "rachel"
+   },
+   {
+    "rel": "Child",
+    "id": "judah"
+   },
+   {
+    "rel": "Child",
+    "id": "reuben"
+   },
+   {
+    "rel": "Child",
+    "id": "levi"
+   },
+   {
+    "rel": "Child",
+    "id": "dinah"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Gen.29.16",
+    "label": "The name of the elder was Leah…"
+   },
+   {
+    "ref": "Gen.29.23",
+    "label": "It came to pass in the evening…"
+   }
+  ],
+  "easton": "Leah",
+  "eastonSense": null,
+  "nave": "Leah",
+  "keyRefs": [
+   "Gen.29.16",
+   "Gen.29.23"
+  ],
+  "label": "",
+  "verses": [
+   "Gen.29.16",
+   "Gen.29.17",
+   "Gen.29.23",
+   "Gen.29.24",
+   "Gen.29.25",
+   "Gen.29.30",
+   "Gen.29.31",
+   "Gen.29.32",
+   "Gen.29.34",
+   "Gen.29.35",
+   "Gen.30.9",
+   "Gen.30.10",
+   "Gen.30.11",
+   "Gen.30.12",
+   "Gen.30.13",
+   "Gen.30.14",
+   "Gen.30.15",
+   "Gen.30.16",
+   "Gen.30.17",
+   "Gen.30.18",
+   "Gen.30.19",
+   "Gen.30.20",
+   "Gen.30.21",
+   "Gen.31.4",
+   "Gen.31.14",
+   "Gen.31.33",
+   "Gen.33.1",
+   "Gen.33.2",
+   "Gen.33.7",
+   "Gen.34.1",
+   "Gen.35.23",
+   "Gen.35.26",
+   "Gen.46.15",
+   "Gen.46.18",
+   "Gen.49.31"
+  ],
+  "nameVerses": [
+   "Gen.29.16",
+   "Gen.29.17",
+   "Gen.29.23",
+   "Gen.29.24",
+   "Gen.29.25",
+   "Gen.29.30",
+   "Gen.29.31",
+   "Gen.29.32",
+   "Gen.29.34",
+   "Gen.29.35",
+   "Gen.30.9",
+   "Gen.30.10",
+   "Gen.30.11",
+   "Gen.30.12",
+   "Gen.30.13",
+   "Gen.30.14",
+   "Gen.30.15",
+   "Gen.30.16",
+   "Gen.30.17",
+   "Gen.30.18",
+   "Gen.30.19",
+   "Gen.30.20",
+   "Gen.30.21",
+   "Gen.31.4",
+   "Gen.31.14",
+   "Gen.31.33",
+   "Gen.33.1",
+   "Gen.33.2",
+   "Gen.33.7",
+   "Gen.34.1",
+   "Gen.35.23",
+   "Gen.35.26",
+   "Gen.46.15",
+   "Gen.46.18",
+   "Gen.49.31"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And Laban had two daughters: the name of the elder was Leah, and the name of the younger was Rachel.” (Gen 29:16); “And it came to pass in the evening, that he took Leah his daughter, and brought her to him; and he went in unto her.” (Gen 29:23)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "lazarus": {
+  "id": "lazarus",
+  "name": "Lazarus",
+  "title": "Friend of Jesus",
+  "names": [
+   "Lazarus"
+  ],
+  "aliases": [],
+  "role": "friend of Jesus",
+  "meaning": "Assistance of God",
+  "summary": "Brother of Martha and Mary, raised from the dead.",
+  "testament": "NT",
+  "era": "Gospels",
+  "books": [
+   "John",
+   "Luke"
+  ],
+  "family": [
+   {
+    "rel": "Sibling",
+    "id": "martha"
+   },
+   {
+    "rel": "Sibling",
+    "id": "mary-bethany"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "John.11.1",
+    "label": "A certain man was sick…"
+   },
+   {
+    "ref": "Luke.16.19",
+    "label": "There was a certain rich man…"
+   }
+  ],
+  "easton": "Lazarus",
+  "eastonSense": null,
+  "nave": "Lazarus",
+  "keyRefs": [
+   "John.11.1",
+   "Luke.16.19"
+  ],
+  "label": "",
+  "verses": [
+   "Luke.16.20",
+   "Luke.16.23",
+   "Luke.16.24",
+   "Luke.16.25",
+   "Luke.16.27",
+   "John.11.1",
+   "John.11.2",
+   "John.11.5",
+   "John.11.6",
+   "John.11.11",
+   "John.11.13",
+   "John.11.14",
+   "John.11.17",
+   "John.11.37",
+   "John.11.43",
+   "John.12.1",
+   "John.12.2",
+   "John.12.9",
+   "John.12.10",
+   "John.12.17"
+  ],
+  "nameVerses": [
+   "Luke.16.20",
+   "Luke.16.23",
+   "Luke.16.24",
+   "Luke.16.25",
+   "Luke.16.27",
+   "John.11.1",
+   "John.11.2",
+   "John.11.5",
+   "John.11.6",
+   "John.11.11",
+   "John.11.13",
+   "John.11.14",
+   "John.11.17",
+   "John.11.37",
+   "John.11.43",
+   "John.12.1",
+   "John.12.2",
+   "John.12.9",
+   "John.12.10",
+   "John.12.17"
+  ],
+  "quoteRef": "John.11.1",
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“Now a certain man was sick, named Lazarus, of Bethany, the town of Mary and her sister Martha.” (John 11:1); “And there was a certain beggar named Lazarus, which was laid at his gate, full of sores,” (Luke 16:20)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "luke": {
+  "id": "luke",
+  "name": "Luke",
+  "title": "Physician",
+  "names": [
+   "Luke"
+  ],
+  "aliases": [],
+  "role": "physician",
+  "meaning": "Luminous; white",
+  "summary": "Physician and companion of Paul.",
+  "testament": "NT",
+  "era": "Church",
+  "books": [
+   "Luke",
+   "Acts",
+   "Phlm",
+   "Col",
+   "2Tim"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "Phlm.1.1",
+    "label": "Paul, a prisoner of Jesus Christ…"
+   },
+   {
+    "ref": "Luke.1.2",
+    "label": "Even as they delivered them unto us…"
+   },
+   {
+    "ref": "2Tim.4.11",
+    "label": "Only Luke is with me. Take Mark…"
+   },
+   {
+    "ref": "Col.4.14",
+    "label": "Luke, the beloved physician, and Demas…"
+   },
+   {
+    "ref": "Acts.17.1",
+    "label": "When they had passed through Amphipolis and Apollonia…"
+   }
+  ],
+  "easton": "Luke",
+  "eastonSense": null,
+  "nave": "Luke",
+  "keyRefs": [
+   "Luke.1.2",
+   "Acts.17.1",
+   "Phlm.1.1",
+   "Col.4.14",
+   "2Tim.4.11"
+  ],
+  "label": "",
+  "verses": [
+   "Col.4.14",
+   "2Tim.4.11",
+   "Phlm.1.24"
+  ],
+  "nameVerses": [
+   "Col.4.14",
+   "2Tim.4.11",
+   "Phlm.1.24"
+  ],
+  "quoteRef": "Col.4.14",
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“Only Luke is with me. Take Mark, and bring him with thee: for he is profitable to me for the ministry.” (2 Tim 4:11); “Luke, the beloved physician, and Demas, greet you.” (Col 4:14)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "lydia": {
+  "id": "lydia",
+  "name": "Lydia",
+  "title": "Believer",
+  "names": [
+   "Lydia"
+  ],
+  "aliases": [],
+  "role": "believer",
+  "meaning": "From Lydia, a region of Asia Minor",
+  "summary": "Seller of purple who hosted Paul.",
+  "testament": "NT",
+  "era": "Church",
+  "books": [
+   "Acts",
+   "Ezek",
+   "Gen"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "Gen.10.22",
+    "label": "The children of Shem; Elam…"
+   },
+   {
+    "ref": "Acts.16.14",
+    "label": "A certain woman named Lydia…"
+   },
+   {
+    "ref": "Acts.16.15",
+    "label": "When she was baptized, and her household…"
+   },
+   {
+    "ref": "Ezek.30.5",
+    "label": "Ethiopia, and Libya, and Lydia…"
+   }
+  ],
+  "easton": "Lydia",
+  "eastonSense": null,
+  "nave": "Lydia",
+  "keyRefs": [
+   "Acts.16.14",
+   "Acts.16.15",
+   "Ezek.30.5",
+   "Gen.10.22"
+  ],
+  "label": "",
+  "verses": [
+   "Ezek.27.10",
+   "Ezek.30.5",
+   "Acts.16.14",
+   "Acts.16.40"
+  ],
+  "nameVerses": [
+   "Ezek.27.10",
+   "Ezek.30.5",
+   "Acts.16.14",
+   "Acts.16.40"
+  ],
+  "quoteRef": "Acts.16.14",
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And a certain woman named Lydia, a seller of purple, of the city of Thyatira, which worshipped God, heard us: whose heart the Lord opened, that she…” (Acts 16:14); “Ethiopia, and Libya, and Lydia, and all the mingled people, and Chub, and the men of the land that is in league, shall fall with them by the sword.” (Ezek 30:5)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "levi": {
+  "id": "levi",
+  "name": "Levi",
+  "title": "Patriarch",
+  "names": [
+   "Levi"
+  ],
+  "aliases": [],
+  "role": "patriarch",
+  "meaning": "Associated with him",
+  "summary": "Son of Jacob, ancestor of the priests.",
+  "testament": "OT",
+  "era": "Patriarchs",
+  "books": [
+   "Luke",
+   "Gen",
+   "Exod",
+   "Mark",
+   "Matt"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "Gen.29.34",
+    "label": "And she conceived again, and bare a son; and said,…"
+   },
+   {
+    "ref": "Gen.34.25",
+    "label": "And it came to pass on the third day, when…"
+   },
+   {
+    "ref": "Exod.6.16",
+    "label": "And these are the names of the sons of Levi…"
+   }
+  ],
+  "easton": "Levi",
+  "eastonSense": null,
+  "nave": "Levi",
+  "keyRefs": [
+   "Gen.29.34",
+   "Gen.34.25",
+   "Exod.6.16"
+  ],
+  "label": "",
+  "verses": [
+   "Gen.29.34",
+   "Gen.34.25",
+   "Gen.34.30",
+   "Gen.35.23",
+   "Gen.46.11",
+   "Gen.49.5",
+   "Exod.1.2",
+   "Exod.2.1",
+   "Exod.6.16",
+   "Exod.6.19",
+   "Exod.32.26",
+   "Exod.32.28"
+  ],
+  "nameVerses": [
+   "Gen.29.34",
+   "Gen.34.25",
+   "Gen.34.30",
+   "Gen.35.23",
+   "Gen.46.11",
+   "Gen.49.5",
+   "Exod.1.2",
+   "Exod.2.1",
+   "Exod.6.16",
+   "Exod.6.19",
+   "Exod.32.26",
+   "Exod.32.28"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And she conceived again, and bare a son; and said, Now this time will my husband be joined unto me, because I have born him three sons: therefore was…” (Gen 29:34); “And it came to pass on the third day, when they were sore, that two of the sons of Jacob, Simeon and Levi, Dinah’s brethren, took each man his sword…” (Gen 34:25)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "lamech": {
+  "id": "lamech",
+  "name": "Lamech",
+  "title": "Patriarch",
+  "names": [
+   "Lamech"
+  ],
+  "aliases": [],
+  "role": "patriarch",
+  "meaning": "Poor; made low",
+  "summary": "Father of Noah.",
+  "testament": "OT",
+  "era": "Before the Flood",
+  "books": [
+   "Gen",
+   "Luke"
+  ],
+  "family": [
+   {
+    "rel": "Child",
+    "id": "noah"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Luke.3.36",
+    "label": "Which was the son of Cainan…"
+   },
+   {
+    "ref": "Gen.5.25",
+    "label": "Methuselah lived an hundred eighty and seven years…"
+   }
+  ],
+  "easton": "Lamech",
+  "eastonSense": null,
+  "nave": "Lamech",
+  "keyRefs": [
+   "Gen.5.25",
+   "Luke.3.36"
+  ],
+  "label": "",
+  "verses": [
+   "Gen.5.25",
+   "Gen.5.26",
+   "Gen.5.28",
+   "Gen.5.30",
+   "Gen.5.31",
+   "Luke.3.36"
+  ],
+  "nameVerses": [
+   "Gen.5.25",
+   "Gen.5.26",
+   "Gen.5.28",
+   "Gen.5.30",
+   "Gen.5.31",
+   "Luke.3.36"
+  ],
+  "quoteRef": "Gen.5.28",
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“Which was the son of Cainan, which was the son of Arphaxad, which was the son of Sem, which was the son of Noe, which was the son of Lamech,” (Luke 3:36); “And Methuselah lived an hundred eighty and seven years, and begat Lamech:” (Gen 5:25)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "laban": {
+  "id": "laban",
+  "name": "Laban",
+  "title": "Brother of Rebekah",
+  "names": [
+   "Laban"
+  ],
+  "aliases": [],
+  "role": "Brother of Rebekah",
+  "meaning": "White; shining; gentle; brittle",
+  "summary": "Rebekah's brother who gave his daughters Leah and Rachel to Jacob and served him with changing wages for twenty years (Gen 24, 29–31).",
+  "testament": "OT",
+  "era": "Patriarchs",
+  "books": [
+   "Gen",
+   "Deut",
+   "Num"
+  ],
+  "family": [
+   {
+    "id": "rebekah",
+    "rel": "Brother"
+   },
+   {
+    "id": "leah",
+    "rel": "Father"
+   },
+   {
+    "id": "rachel",
+    "rel": "Father"
+   },
+   {
+    "id": "jacob",
+    "rel": "Son-in-law"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Gen.22.23",
+    "label": "Bethuel begat Rebekah: these eight Milcah did bear to Nahor…"
+   },
+   {
+    "ref": "Gen.24.1",
+    "label": "Abraham was old, and well stricken in age…"
+   },
+   {
+    "ref": "Gen.24.29",
+    "label": "Rebekah had a brother, and his name was Laban…"
+   },
+   {
+    "ref": "Gen.29.1",
+    "label": "Jacob went on his journey…"
+   },
+   {
+    "ref": "Gen.29.15",
+    "label": "Laban said unto Jacob, Because thou art my brother…"
+   },
+   {
+    "ref": "Gen.29.27",
+    "label": "Fulfil her week, and we will give thee this also for…"
+   },
+   {
+    "ref": "Gen.30.37",
+    "label": "Jacob took him rods of green poplar…"
+   },
+   {
+    "ref": "Gen.31.22",
+    "label": "It was told Laban on the third day that Jacob was…"
+   }
+  ],
+  "easton": "Laban",
+  "eastonSense": null,
+  "nave": "Laban",
+  "keyRefs": [
+   "Gen.24.1",
+   "Gen.29.1",
+   "Gen.28.5",
+   "Gen.22.23",
+   "Gen.24.15",
+   "Gen.24.29"
+  ],
+  "label": "",
+  "verses": [
+   "Gen.24.29",
+   "Gen.24.31",
+   "Gen.24.33",
+   "Gen.24.50",
+   "Gen.25.20",
+   "Gen.27.43",
+   "Gen.28.2",
+   "Gen.28.5",
+   "Gen.29.5",
+   "Gen.29.10",
+   "Gen.29.13",
+   "Gen.29.14",
+   "Gen.29.15",
+   "Gen.29.16",
+   "Gen.29.19",
+   "Gen.29.21",
+   "Gen.29.22",
+   "Gen.29.23",
+   "Gen.29.24",
+   "Gen.29.25",
+   "Gen.29.26",
+   "Gen.29.28",
+   "Gen.29.29",
+   "Gen.29.30",
+   "Gen.30.25",
+   "Gen.30.27",
+   "Gen.30.31",
+   "Gen.30.34",
+   "Gen.30.35",
+   "Gen.30.36",
+   "Gen.30.40",
+   "Gen.30.42",
+   "Gen.31.1",
+   "Gen.31.2",
+   "Gen.31.12",
+   "Gen.31.19",
+   "Gen.31.20",
+   "Gen.31.22",
+   "Gen.31.24",
+   "Gen.31.25",
+   "Gen.31.26",
+   "Gen.31.31",
+   "Gen.31.33",
+   "Gen.31.34",
+   "Gen.31.35",
+   "Gen.31.36",
+   "Gen.31.43",
+   "Gen.31.47",
+   "Gen.31.48",
+   "Gen.31.49",
+   "Gen.31.51",
+   "Gen.31.55",
+   "Gen.32.4",
+   "Gen.46.18",
+   "Gen.46.25",
+   "Deut.1.1"
+  ],
+  "nameVerses": [
+   "Gen.24.29",
+   "Gen.24.31",
+   "Gen.24.33",
+   "Gen.24.50",
+   "Gen.25.20",
+   "Gen.27.43",
+   "Gen.28.2",
+   "Gen.28.5",
+   "Gen.29.5",
+   "Gen.29.10",
+   "Gen.29.13",
+   "Gen.29.14",
+   "Gen.29.15",
+   "Gen.29.16",
+   "Gen.29.19",
+   "Gen.29.21",
+   "Gen.29.22",
+   "Gen.29.23",
+   "Gen.29.24",
+   "Gen.29.25",
+   "Gen.29.26",
+   "Gen.29.28",
+   "Gen.29.29",
+   "Gen.29.30",
+   "Gen.30.25",
+   "Gen.30.27",
+   "Gen.30.31",
+   "Gen.30.34",
+   "Gen.30.35",
+   "Gen.30.36",
+   "Gen.30.40",
+   "Gen.30.42",
+   "Gen.31.1",
+   "Gen.31.2",
+   "Gen.31.12",
+   "Gen.31.19",
+   "Gen.31.20",
+   "Gen.31.22",
+   "Gen.31.24",
+   "Gen.31.25",
+   "Gen.31.26",
+   "Gen.31.31",
+   "Gen.31.33",
+   "Gen.31.34",
+   "Gen.31.35",
+   "Gen.31.36",
+   "Gen.31.43",
+   "Gen.31.47",
+   "Gen.31.48",
+   "Gen.31.49",
+   "Gen.31.51",
+   "Gen.31.55",
+   "Gen.32.4",
+   "Gen.46.18",
+   "Gen.46.25",
+   "Deut.1.1"
+  ],
+  "quoteRef": "Gen.24.29",
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And Rebekah had a brother, and his name was Laban: and Laban ran out unto the man, unto the well.” (Gen 24:29); “And Laban said unto Jacob, Because thou art my brother, shouldest thou therefore serve me for nought? tell me, what shall thy wages be?” (Gen 29:15)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "lemuel": {
+  "id": "lemuel",
+  "name": "Lemuel",
+  "title": "King",
+  "names": [
+   "Lemuel"
+  ],
+  "aliases": [],
+  "role": "King",
+  "meaning": "God with them, or him",
+  "summary": "King whose mother taught him the words recorded in Proverbs 31, including the virtuous woman.",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "Prov"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "Prov.31.1",
+    "label": "The words of king Lemuel…"
+   },
+   {
+    "ref": "Prov.31.4",
+    "label": "It is not for kings…"
+   }
+  ],
+  "easton": "Lemuel",
+  "eastonSense": null,
+  "nave": "Lemuel",
+  "keyRefs": [
+   "Prov.31.1",
+   "Prov.31.4"
+  ],
+  "label": "",
+  "verses": [
+   "Prov.31.1",
+   "Prov.31.4"
+  ],
+  "nameVerses": [
+   "Prov.31.1",
+   "Prov.31.4"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“The words of king Lemuel, the prophecy that his mother taught him.” (Prov 31:1); “It is not for kings, O Lemuel, it is not for kings to drink wine; nor for princes strong drink:” (Prov 31:4)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "lois": {
+  "id": "lois",
+  "name": "Lois",
+  "title": "Grandmother of Timothy",
+  "names": [
+   "Lois"
+  ],
+  "aliases": [],
+  "role": "Grandmother of Timothy",
+  "meaning": "Better",
+  "summary": "Timothy's grandmother, known for her sincere faith (2Tim 1:5).",
+  "testament": "NT",
+  "era": "Church",
+  "books": [
+   "2Tim"
+  ],
+  "family": [
+   {
+    "id": "timothy",
+    "rel": "Grandson"
+   },
+   {
+    "id": "eunice",
+    "rel": "Daughter"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "2Tim.1.5",
+    "label": "When I call to remembrance the unfeigned faith that is in thee…"
+   }
+  ],
+  "easton": "Lois",
+  "eastonSense": null,
+  "nave": "Lois",
+  "keyRefs": [
+   "2Tim.1.5"
+  ],
+  "label": "",
+  "verses": [
+   "2Tim.1.5"
+  ],
+  "nameVerses": [
+   "2Tim.1.5"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“When I call to remembrance the unfeigned faith that is in thee, which dwelt first in thy grandmother Lois, and thy mother Eunice; and I am persuaded…” (2 Tim 1:5)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "lucius": {
+  "id": "lucius",
+  "name": "Lucius",
+  "title": "Prophet and teacher at Antioch",
+  "names": [
+   "Lucius"
+  ],
+  "aliases": [],
+  "role": "Prophet and teacher at Antioch",
+  "meaning": "Latin Lucius, light",
+  "summary": "Man of Cyrene, prophet and teacher at Antioch (Acts 13:1).",
+  "testament": "NT",
+  "era": "Church",
+  "books": [
+   "Acts",
+   "Rom"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "Acts.13.1",
+    "label": "As Barnabas, and Simeon that was called Niger…"
+   },
+   {
+    "ref": "Rom.16.21",
+    "label": "Timotheus my workfellow, and Lucius…"
+   }
+  ],
+  "easton": "Lucius",
+  "eastonSense": null,
+  "nave": "Lucius",
+  "keyRefs": [
+   "Acts.13.1",
+   "Rom.16.21"
+  ],
+  "label": "",
+  "verses": [
+   "Acts.13.1",
+   "Rom.16.21"
+  ],
+  "nameVerses": [
+   "Acts.13.1",
+   "Rom.16.21"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“Now there were in the church that was at Antioch certain prophets and teachers; as Barnabas, and Simeon that was called Niger, and Lucius of Cyrene…” (Acts 13:1); “Timotheus my workfellow, and Lucius, and Jason, and Sosipater, my kinsmen, salute you.” (Rom 16:21)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ }
+}
