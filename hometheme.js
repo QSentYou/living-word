@@ -1,10 +1,10 @@
-/* 0.1.68: Home theme preview. Classic (default) keeps the current Home look untouched.
+/* 0.1.68: Home themes. 0.1.72 (Fred, Dec 23): Living Scenes is the main theme; Classic, the original look, stays selectable.
    Living Scenes paints Living Word's own scene art behind Home with a slow drift and a soft crossfade.
    Add a future Bible theme by adding one entry to THEMES and its styles under html[data-home-theme="<id>"]. */
-const KEY='lw.homeTheme',HOLD=14000,FADE=2600;
+const KEY='lw.homeTheme2',HOLD=14000,FADE=2600;
 export const THEMES=[
- {id:'classic',name:'Classic',note:'The original Living Word look (default)'},
- {id:'scenes',name:'Living Scenes',note:'Scene paintings drift behind Home'}
+ {id:'scenes',name:'Living Scenes',note:'Scene paintings drift behind Home (default)'},
+ {id:'classic',name:'Classic',note:'The original Living Word look'}
 ];
 /* Curated landscape scene paintings (1920x1080), one per Bible scene, in story order. Checked on disk at build. */
 const ART=[
@@ -32,7 +32,7 @@ const ART=[
 ];
 const ls={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
 const valid=id=>THEMES.some(t=>t.id===id);
-export function current(){const v=ls.get(KEY);return valid(v)?v:'classic'}
+export function current(){const v=ls.get(KEY);return valid(v)?v:'scenes'}
 const reduced=()=>{try{return matchMedia('(prefers-reduced-motion: reduce)').matches}catch(e){return false}};
 const S={bg:null,layers:[],front:0,order:[],pos:-1,timer:0,running:false,cur:null,next:null,cache:new Map(),started:false,shown:false};
 
@@ -64,10 +64,10 @@ function sync(){const t=current(),home=onHome();document.documentElement.dataset
 export function setTheme(id){if(!valid(id))return;ls.set(KEY,id);sync()}
 
 const brush='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20c2.5 0 3.5-1 3.5-2.6 0-1-.6-1.6-1.5-1.6C4.6 15.8 4 17.6 4 20z"/><path d="M9 15.5 18.2 5.2a1.8 1.8 0 0 1 2.6 2.5L11.4 17.6"/><path d="M15.6 8.1l2.3 2.1"/></svg>';
-function switcherHTML(where){const t=current();return '<div class="htsw htsw-'+where+'" role="group" aria-label="Home theme preview"><span class="htswl">'+brush+'<span>Theme preview</span></span><span class="htswb">'+THEMES.map(x=>'<button type="button" data-htheme="'+x.id+'" aria-pressed="'+(x.id===t)+'"'+(x.id===t?' class="on"':'')+' title="'+x.note+'">'+x.name+'</button>').join('')+'</span></div>'}
+function switcherHTML(where){const t=current();return '<div class="htsw htsw-'+where+'" role="group" aria-label="Home theme"><span class="htswl">'+brush+'<span>Home theme</span></span><span class="htswb">'+THEMES.map(x=>'<button type="button" data-htheme="'+x.id+'" aria-pressed="'+(x.id===t)+'"'+(x.id===t?' class="on"':'')+' title="'+x.note+'">'+x.name+'</button>').join('')+'</span></div>'}
 function paintSwitchers(){document.querySelectorAll('.htsw [data-htheme]').forEach(b=>{const on=b.dataset.htheme===current();b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)})}
 function mountHome(){const hh=document.querySelector('#view > .hh2');if(hh&&!hh.querySelector('.htsw'))hh.insertAdjacentHTML('beforeend',switcherHTML('home'))}
-export function settingsRow(){return '<div class="setrow htsrow"><div><b>Home theme</b><p class="dim">Preview how the Home page looks. Classic is the default.</p></div>'+switcherHTML('set')+'</div>'}
+export function settingsRow(){return '<div class="setrow htsrow"><div><b>Home theme</b><p class="dim">Living Scenes is the default. Classic, the original look, stays available.</p></div>'+switcherHTML('set')+'</div>'}
 
 export function initHomeThemes(){document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-htheme]');if(!b)return;e.preventDefault();setTheme(b.dataset.htheme)});
  const mo=new MutationObserver(()=>{mountHome();sync()});mo.observe(document.getElementById('view'),{childList:true});
