@@ -13,8 +13,7 @@
   "testament": "OT",
   "era": "Judges",
   "books": [
-   "Judg",
-   "Gen"
+   "Judg"
   ],
   "family": [],
   "timeline": [
@@ -351,6 +350,7 @@
    {
     "id": "life",
     "label": "As Scripture tells it",
+    "portrait": "art/stages/delilah-life.webp",
     "marks": "“And it came to pass afterward, that he loved a woman in the valley of Sorek, whose name was Delilah.” (Judg 16:4); “And Delilah said to Samson, Tell me, I pray thee, wherein thy great strength lieth, and wherewith thou mightest be bound to afflict thee.” (Judg 16:6)"
    }
   ],
@@ -601,6 +601,7 @@
    {
     "id": "life",
     "label": "As Scripture tells it",
+    "portrait": "art/stages/darius-life.webp",
     "marks": "“And Darius the Median took the kingdom, being about threescore and two years old.” (Dan 5:31); “It pleased Darius to set over the kingdom an hundred and twenty princes, which should be over the whole kingdom;” (Dan 6:1)"
    }
   ],

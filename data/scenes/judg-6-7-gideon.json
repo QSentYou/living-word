@@ -1,0 +1,466 @@
+{
+ "id": "judg-6-7-gideon",
+ "version": 1,
+ "title": "Gideon",
+ "ref": "Judges 6:1 – 7:25",
+ "deepLink": "#/scene/judg-6-7-gideon",
+ "picker": "beats",
+ "end": {
+  "eyebrow": "Judges 6:1 – 7:25",
+  "title": "The sword of the LORD, and of Gideon",
+  "read": "Read Judges 6"
+ },
+ "book": "Judg",
+ "bookName": "Judges",
+ "shots": [
+  {
+   "id": "b1",
+   "label": "Delivered into the Hand of Midian",
+   "sub": "Judges 6:1–6",
+   "art": "art/gideon/judg-6-7-gideon-b1.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Judg.6.1",
+    "Judg.6.2",
+    "Judg.6.3",
+    "Judg.6.4",
+    "Judg.6.5",
+    "Judg.6.6"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    14,
+    62,
+    82
+   ]
+  },
+  {
+   "id": "b2",
+   "label": "The Lord Sent a Prophet",
+   "sub": "Judges 6:7–10",
+   "art": "art/gideon/judg-6-7-gideon-b2.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Judg.6.7",
+    "Judg.6.8",
+    "Judg.6.9",
+    "Judg.6.10"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    8,
+    8,
+    84,
+    86
+   ]
+  },
+  {
+   "id": "b3",
+   "label": "The Lord Is with Thee, Thou Mighty Man of Valour",
+   "sub": "Judges 6:11–16",
+   "art": "art/gideon/judg-6-7-gideon-b3.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Judg.6.11",
+    "Judg.6.12",
+    "Judg.6.13",
+    "Judg.6.14",
+    "Judg.6.15",
+    "Judg.6.16"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    12,
+    8,
+    76,
+    84
+   ]
+  },
+  {
+   "id": "b4",
+   "label": "There Rose Up Fire out of the Rock",
+   "sub": "Judges 6:17–24",
+   "art": "art/gideon/judg-6-7-gideon-b4.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Judg.6.17",
+    "Judg.6.18",
+    "Judg.6.19",
+    "Judg.6.20",
+    "Judg.6.21",
+    "Judg.6.22",
+    "Judg.6.23",
+    "Judg.6.24"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    10,
+    6,
+    84,
+    86
+   ]
+  },
+  {
+   "id": "b5",
+   "label": "Throw Down the Altar of Baal",
+   "sub": "Judges 6:25–32",
+   "art": "art/gideon/judg-6-7-gideon-b5.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Judg.6.25",
+    "Judg.6.26",
+    "Judg.6.27",
+    "Judg.6.28",
+    "Judg.6.29",
+    "Judg.6.30",
+    "Judg.6.31",
+    "Judg.6.32"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    6,
+    12,
+    88,
+    82
+   ]
+  },
+  {
+   "id": "b6",
+   "label": "The Spirit of the Lord Came upon Gideon",
+   "sub": "Judges 6:33–35",
+   "art": "art/gideon/judg-6-7-gideon-b6.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Judg.6.33",
+    "Judg.6.34",
+    "Judg.6.35"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    14,
+    8,
+    80,
+    86
+   ]
+  },
+  {
+   "id": "b7",
+   "label": "A Fleece of Wool in the Floor",
+   "sub": "Judges 6:36–40",
+   "art": "art/gideon/judg-6-7-gideon-b7.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Judg.6.36",
+    "Judg.6.37",
+    "Judg.6.38",
+    "Judg.6.39",
+    "Judg.6.40"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    22,
+    6,
+    56,
+    88
+   ]
+  },
+  {
+   "id": "b8",
+   "label": "The People Are yet Too Many",
+   "sub": "Judges 7:1–8",
+   "art": "art/gideon/judg-6-7-gideon-b8.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Judg.7.1",
+    "Judg.7.2",
+    "Judg.7.3",
+    "Judg.7.4",
+    "Judg.7.5",
+    "Judg.7.6",
+    "Judg.7.7",
+    "Judg.7.8"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    10,
+    12,
+    84,
+    82
+   ]
+  },
+  {
+   "id": "b9",
+   "label": "A Cake of Barley Bread",
+   "sub": "Judges 7:9–15",
+   "art": "art/gideon/judg-6-7-gideon-b9.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Judg.7.9",
+    "Judg.7.10",
+    "Judg.7.11",
+    "Judg.7.12",
+    "Judg.7.13",
+    "Judg.7.14",
+    "Judg.7.15"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    16,
+    78,
+    78
+   ]
+  },
+  {
+   "id": "b10",
+   "label": "Trumpets, Empty Pitchers, and Lamps",
+   "sub": "Judges 7:16–18",
+   "art": "art/gideon/judg-6-7-gideon-b10.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Judg.7.16",
+    "Judg.7.17",
+    "Judg.7.18"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    10,
+    10,
+    84,
+    84
+   ]
+  },
+  {
+   "id": "b11",
+   "label": "The Sword of the Lord, and of Gideon",
+   "sub": "Judges 7:19–23",
+   "art": "art/gideon/judg-6-7-gideon-b11.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Judg.7.19",
+    "Judg.7.20",
+    "Judg.7.21",
+    "Judg.7.22",
+    "Judg.7.23"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    6,
+    8,
+    88,
+    86
+   ]
+  },
+  {
+   "id": "b12",
+   "label": "Oreb and Zeeb",
+   "sub": "Judges 7:24–25",
+   "art": "art/gideon/judg-6-7-gideon-b12.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Judg.7.24",
+    "Judg.7.25"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    6,
+    10,
+    84,
+    84
+   ]
+  }
+ ]
+}

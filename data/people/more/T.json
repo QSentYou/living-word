@@ -451,9 +451,7 @@
   "testament": "OT",
   "era": "Judges",
   "books": [
-   "Judg",
-   "1Chr",
-   "Gen"
+   "Judg"
   ],
   "family": [],
   "timeline": [
@@ -464,14 +462,6 @@
    {
     "ref": "Judg.10.2",
     "label": "He judged Israel twenty and three years…"
-   },
-   {
-    "ref": "1Chr.7.1",
-    "label": "The sons of Issachar were…"
-   },
-   {
-    "ref": "1Chr.7.2",
-    "label": "The sons of Tola; Uzzi…"
    }
   ],
   "easton": "Tola",
@@ -483,26 +473,20 @@
   ],
   "label": "",
   "verses": [
-   "Gen.46.13",
    "Judg.10.1",
    "Judg.10.2",
-   "Judg.10.3",
-   "1Chr.7.1",
-   "1Chr.7.2"
+   "Judg.10.3"
   ],
   "nameVerses": [
-   "Gen.46.13",
    "Judg.10.1",
    "Judg.10.2",
-   "Judg.10.3",
-   "1Chr.7.1",
-   "1Chr.7.2"
+   "Judg.10.3"
   ],
   "lifeStages": [
    {
     "id": "life",
     "label": "As Scripture tells it",
-    "marks": "“And after Abimelech there arose to defend Israel Tola the son of Puah, the son of Dodo, a man of Issachar; and he dwelt in Shamir in mount Ephraim.” (Judg 10:1); “Now the sons of Issachar were, Tola, and Puah, Jashub, and Shimron, four.” (1 Chr 7:1)"
+    "marks": "“And after Abimelech there arose to defend Israel Tola the son of Puah, the son of Dodo, a man of Issachar; and he dwelt in Shamir in mount Ephraim.” (Judg 10:1)"
    }
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
@@ -734,7 +718,6 @@
    "2Sam.13.20",
    "2Sam.13.22",
    "2Sam.13.32",
-   "2Sam.14.27",
    "1Chr.3.9"
   ],
   "nameVerses": [
@@ -752,7 +735,6 @@
    "2Sam.13.20",
    "2Sam.13.22",
    "2Sam.13.32",
-   "2Sam.14.27",
    "1Chr.3.9"
   ],
   "lifeStages": [
@@ -1043,7 +1025,7 @@
    {
     "id": "life",
     "label": "As Scripture tells it",
-    "marks": "“And the saying pleased the whole multitude: and they chose Stephen, a man full of faith and of the Holy Ghost, and Philip, and Prochorus, and…” (Acts 6:5)"
+    "marks": "“And the saying pleased the whole multitude: and they chose Stephen, a man full of faith and of the Holy Ghost, and Philip, and Prochorus, and Nicanor, and Timon, and Parmenas, and Nicolas a proselyte of Antioch:” (Acts 6:5)"
    }
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."

@@ -275,7 +275,6 @@
   "testament": "OT",
   "era": "Wilderness",
   "books": [
-   "1Sam",
    "Ps",
    "Exod",
    "Num",
@@ -481,41 +480,33 @@
   "testament": "OT",
   "era": "Exodus",
   "books": [
-   "Exod",
-   "Judg"
+   "Exod"
   ],
   "family": [],
   "timeline": [
    {
     "ref": "Exod.1.15",
     "label": "The king of Egypt spake to the Hebrew midwives…"
-   },
-   {
-    "ref": "Judg.10.1",
-    "label": "After Abimelech there arose to defend Israel Tola the son of Puah…"
    }
   ],
   "easton": "Puah",
   "eastonSense": null,
   "nave": "Puah",
   "keyRefs": [
-   "Exod.1.15",
-   "Judg.10.1"
+   "Exod.1.15"
   ],
   "label": "",
   "verses": [
-   "Exod.1.15",
-   "Judg.10.1"
+   "Exod.1.15"
   ],
   "nameVerses": [
-   "Exod.1.15",
-   "Judg.10.1"
+   "Exod.1.15"
   ],
   "lifeStages": [
    {
     "id": "life",
     "label": "As Scripture tells it",
-    "marks": "“And the king of Egypt spake to the Hebrew midwives, of which the name of the one was Shiphrah, and the name of the other Puah:” (Exod 1:15); “And after Abimelech there arose to defend Israel Tola the son of Puah, the son of Dodo, a man of Issachar; and he dwelt in Shamir in mount Ephraim.” (Judg 10:1)"
+    "marks": "“And the king of Egypt spake to the Hebrew midwives, of which the name of the one was Shiphrah, and the name of the other Puah:” (Exod 1:15)"
    }
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
@@ -721,7 +712,7 @@
    {
     "id": "life",
     "label": "As Scripture tells it",
-    "marks": "“And when they had laid many stripes upon them, they cast them into prison, charging the jailor to keep them safely:” (Acts 16:23); “And at midnight Paul and Silas prayed, and sang praises unto God: and the prisoners heard them.” (Acts 16:25)"
+    "marks": "“And when they had laid many stripes upon them, they cast them into prison, charging the jailor to keep them safely:” (Acts 16:23); “And the keeper of the prison awaking out of his sleep, and seeing the prison doors open, he drew out his sword, and would have killed himself, supposing that the prisoners had been fled.” (Acts 16:27)"
    }
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
@@ -823,7 +814,7 @@
    {
     "id": "life",
     "label": "As Scripture tells it",
-    "marks": "“And the saying pleased the whole multitude: and they chose Stephen, a man full of faith and of the Holy Ghost, and Philip, and Prochorus, and…” (Acts 6:5)"
+    "marks": "“And the saying pleased the whole multitude: and they chose Stephen, a man full of faith and of the Holy Ghost, and Philip, and Prochorus, and Nicanor, and Timon, and Parmenas, and Nicolas a proselyte of Antioch:” (Acts 6:5)"
    }
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."

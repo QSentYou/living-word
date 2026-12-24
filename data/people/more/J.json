@@ -14,8 +14,6 @@
   "era": "Exile",
   "books": [
    "Jer",
-   "1Chr",
-   "2Kgs",
    "2Chr"
   ],
   "family": [],
@@ -190,8 +188,7 @@
    "Jer.51.59",
    "Jer.51.60",
    "Jer.51.61",
-   "Jer.51.64",
-   "Jer.52.1"
+   "Jer.51.64"
   ],
   "nameVerses": [
    "2Chr.35.25",
@@ -318,8 +315,7 @@
    "Jer.51.59",
    "Jer.51.60",
    "Jer.51.61",
-   "Jer.51.64",
-   "Jer.52.1"
+   "Jer.51.64"
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
  },
@@ -621,10 +617,8 @@
    "Mark",
    "Luke",
    "John",
-   "1Chr",
    "Isa",
-   "Mal",
-   "Num"
+   "Mal"
   ],
   "family": [
    {
@@ -909,8 +903,7 @@
   "books": [
    "1Sam",
    "2Sam",
-   "1Chr",
-   "Judg"
+   "1Chr"
   ],
   "family": [
    {
@@ -1043,9 +1036,6 @@
    "2Sam.9.3",
    "2Sam.9.6",
    "2Sam.9.7",
-   "2Sam.15.36",
-   "2Sam.17.17",
-   "2Sam.17.20",
    "2Sam.17.21",
    "2Sam.21.7",
    "2Sam.21.12",
@@ -1135,9 +1125,6 @@
    "2Sam.9.3",
    "2Sam.9.6",
    "2Sam.9.7",
-   "2Sam.15.36",
-   "2Sam.17.17",
-   "2Sam.17.20",
    "2Sam.17.21",
    "2Sam.21.7",
    "2Sam.21.12",
@@ -1168,8 +1155,7 @@
   "books": [
    "2Sam",
    "1Kgs",
-   "1Chr",
-   "Ezra"
+   "1Chr"
   ],
   "family": [
    {
@@ -1339,7 +1325,6 @@
    "1Kgs.11.21",
    "1Chr.2.16",
    "1Chr.2.54",
-   "1Chr.4.14",
    "1Chr.11.6",
    "1Chr.11.8",
    "1Chr.11.20",
@@ -1360,9 +1345,7 @@
    "1Chr.26.28",
    "1Chr.27.7",
    "1Chr.27.24",
-   "1Chr.27.34",
-   "Ezra.2.6",
-   "Ezra.8.9"
+   "1Chr.27.34"
   ],
   "nameVerses": [
    "2Sam.2.13",
@@ -1468,7 +1451,6 @@
    "1Kgs.11.21",
    "1Chr.2.16",
    "1Chr.2.54",
-   "1Chr.4.14",
    "1Chr.11.6",
    "1Chr.11.8",
    "1Chr.11.20",
@@ -1489,9 +1471,7 @@
    "1Chr.26.28",
    "1Chr.27.7",
    "1Chr.27.24",
-   "1Chr.27.34",
-   "Ezra.2.6",
-   "Ezra.8.9"
+   "1Chr.27.34"
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
  },
@@ -1617,7 +1597,6 @@
    "2Chr",
    "Jer",
    "Lam",
-   "Zech",
    "Rev"
   ],
   "family": [],
@@ -1719,8 +1698,7 @@
    "Jer.36.9",
    "Jer.37.1",
    "Jer.45.1",
-   "Jer.46.2",
-   "Zech.6.10"
+   "Jer.46.2"
   ],
   "nameVerses": [
    "2Kgs.21.24",
@@ -1774,8 +1752,7 @@
    "Jer.36.9",
    "Jer.37.1",
    "Jer.45.1",
-   "Jer.46.2",
-   "Zech.6.10"
+   "Jer.46.2"
   ],
   "lifeStages": [
    {
@@ -1802,9 +1779,7 @@
   "books": [
    "2Kgs",
    "Amos",
-   "1Kgs",
-   "Hos",
-   "1Chr"
+   "1Kgs"
   ],
   "family": [
    {
@@ -1816,14 +1791,6 @@
    {
     "ref": "Amos.4.1",
     "label": "Hear this word, ye kine of Bashan…"
-   },
-   {
-    "ref": "1Chr.5.17",
-    "label": "All these were reckoned by genealogies in the days of Jotham…"
-   },
-   {
-    "ref": "Amos.7.11",
-    "label": "Thus Amos saith, Jeroboam shall die by the sword…"
    },
    {
     "ref": "1Kgs.11.26",
@@ -1840,10 +1807,6 @@
    {
     "ref": "1Kgs.13.9",
     "label": "Was it charged me by the word of the Lord…"
-   },
-   {
-    "ref": "2Kgs.13.13",
-    "label": "Jeroboam sat upon his throne…"
    }
   ],
   "easton": "Jeroboam",
@@ -1916,29 +1879,14 @@
    "2Kgs.13.2",
    "2Kgs.13.6",
    "2Kgs.13.11",
-   "2Kgs.13.13",
-   "2Kgs.14.16",
-   "2Kgs.14.23",
-   "2Kgs.14.24",
    "2Kgs.14.25",
-   "2Kgs.14.27",
-   "2Kgs.14.28",
-   "2Kgs.14.29",
-   "2Kgs.15.1",
-   "2Kgs.15.8",
    "2Kgs.15.9",
    "2Kgs.15.18",
    "2Kgs.15.24",
    "2Kgs.15.28",
    "2Kgs.17.21",
    "2Kgs.17.22",
-   "2Kgs.23.15",
-   "1Chr.5.17",
-   "Hos.1.1",
-   "Amos.1.1",
-   "Amos.7.9",
-   "Amos.7.10",
-   "Amos.7.11"
+   "2Kgs.23.15"
   ],
   "nameVerses": [
    "1Kgs.11.26",
@@ -1998,35 +1946,20 @@
    "2Kgs.13.2",
    "2Kgs.13.6",
    "2Kgs.13.11",
-   "2Kgs.13.13",
-   "2Kgs.14.16",
-   "2Kgs.14.23",
-   "2Kgs.14.24",
    "2Kgs.14.25",
-   "2Kgs.14.27",
-   "2Kgs.14.28",
-   "2Kgs.14.29",
-   "2Kgs.15.1",
-   "2Kgs.15.8",
    "2Kgs.15.9",
    "2Kgs.15.18",
    "2Kgs.15.24",
    "2Kgs.15.28",
    "2Kgs.17.21",
    "2Kgs.17.22",
-   "2Kgs.23.15",
-   "1Chr.5.17",
-   "Hos.1.1",
-   "Amos.1.1",
-   "Amos.7.9",
-   "Amos.7.10",
-   "Amos.7.11"
+   "2Kgs.23.15"
   ],
   "lifeStages": [
    {
     "id": "life",
     "label": "As Scripture tells it",
-    "marks": "“All these were reckoned by genealogies in the days of Jotham king of Judah, and in the days of Jeroboam king of Israel.” (1 Chr 5:17); “For thus Amos saith, Jeroboam shall die by the sword, and Israel shall surely be led away captive out of their own land.” (Amos 7:11)"
+    "marks": "“And Jeroboam the son of Nebat, an Ephrathite of Zereda, Solomon’s servant, whose mother’s name was Zeruah, a widow woman, even he lifted up his hand…” (1 Kgs 11:26)"
    }
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
@@ -2163,7 +2096,6 @@
    "Acts",
    "Mark",
    "Gal",
-   "Luke",
    "1Cor"
   ],
   "family": [],
@@ -2450,6 +2382,7 @@
    {
     "id": "life",
     "label": "As Scripture tells it",
+    "portrait": "art/stages/jesse-life.webp",
     "marks": "“And Salmon begat Booz of Rachab; and Booz begat Obed of Ruth; and Obed begat Jesse;” (Matt 1:5); “And Jesse begat David the king; and David the king begat Solomon of her that had been the wife of Urias;” (Matt 1:6)"
    }
   ],
@@ -2470,16 +2403,11 @@
   "era": "Kingdom",
   "books": [
    "2Kgs",
-   "1Chr",
    "1Kgs",
    "2Chr"
   ],
   "family": [],
   "timeline": [
-   {
-    "ref": "1Chr.2.38",
-    "label": "Obed begat Jehu, and Jehu begat Azariah…"
-   },
    {
     "ref": "2Kgs.8.29",
     "label": "King Joram went back to be healed in Jezreel of the…"
@@ -2491,40 +2419,17 @@
    {
     "ref": "2Kgs.10.19",
     "label": "Jehu did it in subtilty…"
-   },
-   {
-    "ref": "1Chr.12.3",
-    "label": "Berachah, and Jehu the Antothite…"
-   },
-   {
-    "ref": "1Kgs.16.1",
-    "label": "The word of the Lord came to Jehu the son of…"
-   },
-   {
-    "ref": "1Kgs.16.7",
-    "label": "Also by the hand of the prophet Jehu the son of…"
-   },
-   {
-    "ref": "2Chr.19.2",
-    "label": "Jehu the son of Hanani the seer went out to meet him…"
    }
   ],
   "easton": "Jehu",
   "eastonSense": null,
   "nave": "Jehu",
   "keyRefs": [
-   "1Chr.2.38",
-   "1Chr.12.3",
-   "1Kgs.16.1",
-   "1Kgs.16.7",
-   "2Chr.19.2",
-   "2Chr.20.34"
+   "2Kgs.9.6",
+   "2Kgs.9.13"
   ],
   "label": "",
   "verses": [
-   "1Kgs.16.1",
-   "1Kgs.16.7",
-   "1Kgs.16.12",
    "1Kgs.19.16",
    "1Kgs.19.17",
    "2Kgs.9.2",
@@ -2581,20 +2486,12 @@
    "2Kgs.13.1",
    "2Kgs.14.8",
    "2Kgs.15.12",
-   "1Chr.2.38",
-   "1Chr.4.35",
-   "1Chr.12.3",
-   "2Chr.19.2",
-   "2Chr.20.34",
    "2Chr.22.7",
    "2Chr.22.8",
    "2Chr.22.9",
    "2Chr.25.17"
   ],
   "nameVerses": [
-   "1Kgs.16.1",
-   "1Kgs.16.7",
-   "1Kgs.16.12",
    "1Kgs.19.16",
    "1Kgs.19.17",
    "2Kgs.9.2",
@@ -2651,11 +2548,6 @@
    "2Kgs.13.1",
    "2Kgs.14.8",
    "2Kgs.15.12",
-   "1Chr.2.38",
-   "1Chr.4.35",
-   "1Chr.12.3",
-   "2Chr.19.2",
-   "2Chr.20.34",
    "2Chr.22.7",
    "2Chr.22.8",
    "2Chr.22.9",
@@ -2666,7 +2558,7 @@
    {
     "id": "life",
     "label": "As Scripture tells it",
-    "marks": "“And Obed begat Jehu, and Jehu begat Azariah,” (1 Chr 2:38); “Now therefore call unto me all the prophets of Baal, all his servants, and all his priests; let none be wanting: for I have a great sacrifice to do…” (2 Kgs 10:19)"
+    "marks": "“Then they hasted, and took every man his garment, and put it under him on the top of the stairs, and blew with trumpets, saying, Jehu is king.” (2 Kgs 9:13); “Now therefore call unto me all the prophets of Baal, all his servants, and all his priests; let none be wanting: for I have a great sacrifice to do…” (2 Kgs 10:19)"
    }
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
@@ -2688,30 +2580,13 @@
    "2Chr",
    "1Kgs",
    "2Kgs",
-   "1Chr",
-   "2Sam"
+   "1Chr"
   ],
   "family": [],
   "timeline": [
    {
-    "ref": "1Kgs.4.17",
-    "label": "Jehoshaphat the son of Paruah…"
-   },
-   {
-    "ref": "2Sam.8.16",
-    "label": "Jehoshaphat the son of Ahilud was recorder…"
-   },
-   {
-    "ref": "2Kgs.9.2",
-    "label": "When thou comest thither, look out there Jehu the son of…"
-   },
-   {
     "ref": "1Chr.11.43",
     "label": "Hanan the son of Maachah…"
-   },
-   {
-    "ref": "1Chr.15.24",
-    "label": "Shebaniah, and Jehoshaphat, and Nethaneel…"
    },
    {
     "ref": "2Chr.17.1",
@@ -2731,18 +2606,11 @@
   "nave": "Jehoshaphat",
   "keyRefs": [
    "1Chr.11.43",
-   "1Chr.15.24",
-   "2Sam.8.16",
-   "1Kgs.4.17",
    "2Chr.17.1",
    "2Chr.17.2"
   ],
   "label": "",
   "verses": [
-   "2Sam.8.16",
-   "2Sam.20.24",
-   "1Kgs.4.3",
-   "1Kgs.4.17",
    "1Kgs.15.24",
    "1Kgs.22.2",
    "1Kgs.22.4",
@@ -2770,12 +2638,8 @@
    "2Kgs.3.12",
    "2Kgs.3.14",
    "2Kgs.8.16",
-   "2Kgs.9.2",
-   "2Kgs.9.14",
    "2Kgs.12.18",
    "1Chr.3.10",
-   "1Chr.15.24",
-   "1Chr.18.15",
    "2Chr.17.1",
    "2Chr.17.3",
    "2Chr.17.5",
@@ -2819,10 +2683,6 @@
    "2Chr.22.9"
   ],
   "nameVerses": [
-   "2Sam.8.16",
-   "2Sam.20.24",
-   "1Kgs.4.3",
-   "1Kgs.4.17",
    "1Kgs.15.24",
    "1Kgs.22.2",
    "1Kgs.22.4",
@@ -2850,12 +2710,8 @@
    "2Kgs.3.12",
    "2Kgs.3.14",
    "2Kgs.8.16",
-   "2Kgs.9.2",
-   "2Kgs.9.14",
    "2Kgs.12.18",
    "1Chr.3.10",
-   "1Chr.15.24",
-   "1Chr.18.15",
    "2Chr.17.1",
    "2Chr.17.3",
    "2Chr.17.5",
@@ -2903,7 +2759,7 @@
    {
     "id": "life",
     "label": "As Scripture tells it",
-    "marks": "“Jehoshaphat the son of Paruah, in Issachar:” (1 Kgs 4:17); “And Joab the son of Zeruiah was over the host; and Jehoshaphat the son of Ahilud was recorder;” (2 Sam 8:16)"
+    "marks": "“And Jehoshaphat the son of Asa began to reign over Judah in the fourth year of Ahab king of Israel.” (1 Kgs 22:41)"
    }
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
@@ -3078,98 +2934,42 @@
   "testament": "OT",
   "era": "Kingdom",
   "books": [
-   "1Chr",
-   "1Sam"
+   "Joel",
+   "Acts"
   ],
   "family": [],
   "timeline": [
    {
-    "ref": "1Chr.5.4",
-    "label": "The sons of Joel; Shemaiah his son…"
+    "ref": "Joel.1.1",
+    "label": "The word of the Lord that came to…"
    },
    {
-    "ref": "1Chr.5.8",
-    "label": "Bela the son of Azaz…"
-   },
-   {
-    "ref": "1Chr.7.3",
-    "label": "Michael, and Obadiah, and Joel…"
-   },
-   {
-    "ref": "1Sam.8.2",
-    "label": "The name of his firstborn was Joel…"
-   },
-   {
-    "ref": "1Chr.11.38",
-    "label": "Joel the brother of Nathan…"
-   },
-   {
-    "ref": "1Chr.15.7",
-    "label": "Joel the chief, and his brethren an hundred and thirty…"
-   },
-   {
-    "ref": "1Chr.15.11",
-    "label": "David called for Zadok and Abiathar the priests…"
-   },
-   {
-    "ref": "1Chr.27.20",
-    "label": "Of the half tribe of Manasseh…"
+    "ref": "Acts.2.16",
+    "label": "But this is that which was spoken by the prophet Joel;"
    }
   ],
   "easton": "Joel",
   "eastonSense": null,
   "nave": "Joel",
   "keyRefs": [
-   "1Sam.8.2",
-   "1Chr.5.4",
-   "1Chr.5.8",
-   "1Chr.11.38",
-   "1Chr.15.7",
-   "1Chr.15.11"
+   "Joel.1.1",
+   "Acts.2.16"
   ],
   "label": "",
   "verses": [
-   "1Sam.8.2",
-   "1Chr.4.35",
-   "1Chr.5.4",
-   "1Chr.5.8",
-   "1Chr.5.12",
-   "1Chr.6.28",
-   "1Chr.6.33",
-   "1Chr.6.36",
-   "1Chr.7.3",
-   "1Chr.11.38",
-   "1Chr.15.7",
-   "1Chr.15.11",
-   "1Chr.15.17",
-   "1Chr.23.8",
-   "1Chr.26.22",
-   "1Chr.27.20"
+   "Joel.1.1",
+   "Acts.2.16"
   ],
   "nameVerses": [
-   "1Sam.8.2",
-   "1Chr.4.35",
-   "1Chr.5.4",
-   "1Chr.5.8",
-   "1Chr.5.12",
-   "1Chr.6.28",
-   "1Chr.6.33",
-   "1Chr.6.36",
-   "1Chr.7.3",
-   "1Chr.11.38",
-   "1Chr.15.7",
-   "1Chr.15.11",
-   "1Chr.15.17",
-   "1Chr.23.8",
-   "1Chr.26.22",
-   "1Chr.27.20"
+   "Joel.1.1",
+   "Acts.2.16"
   ],
   "quoteRef": "Joel.1.1",
   "lifeStages": [
    {
     "id": "life",
     "label": "As Scripture tells it",
-    "marks": "“The sons of Joel; Shemaiah his son, Gog his son, Shimei his son,” (1 Chr 5:4); “And Bela the son of Azaz, the son of Shema, the son of Joel, who dwelt in Aroer, even unto Nebo and Baal–meon:” (1 Chr 5:8)"
+    "marks": "“The word of the Lord that came to Joel the son of Pethuel.” (Joel 1:1); “But this is that which was spoken by the prophet Joel;” (Acts 2:16)"
    }
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
@@ -3229,6 +3029,7 @@
    {
     "id": "life",
     "label": "As Scripture tells it",
+    "portrait": "art/stages/jael-life.webp",
     "marks": "“Howbeit Sisera fled away on his feet to the tent of Jael the wife of Heber the Kenite: for there was peace between Jabin the king of Hazor and the…” (Judg 4:17); “And Jael went out to meet Sisera, and said unto him, Turn in, my lord, turn in to me; fear not. And when he had turned in unto her into the tent, she…” (Judg 4:18)"
    }
   ],
@@ -3450,19 +3251,10 @@
   "testament": "NT",
   "era": "Gospels",
   "books": [
-   "Luke",
-   "1Chr"
+   "Luke"
   ],
   "family": [],
   "timeline": [
-   {
-    "ref": "1Chr.3.19",
-    "label": "The sons of Pedaiah were…"
-   },
-   {
-    "ref": "Luke.3.27",
-    "label": "Which was the son of Joanna…"
-   },
    {
     "ref": "Luke.8.3",
     "label": "Joanna the wife of Chuza Herod’s steward…"
@@ -3477,17 +3269,14 @@
   "nave": "Joanna",
   "keyRefs": [
    "Luke.8.3",
-   "Luke.24.10",
-   "Luke.3.27"
+   "Luke.24.10"
   ],
   "label": "",
   "verses": [
-   "Luke.3.27",
    "Luke.8.3",
    "Luke.24.10"
   ],
   "nameVerses": [
-   "Luke.3.27",
    "Luke.8.3",
    "Luke.24.10"
   ],
@@ -3496,7 +3285,7 @@
    {
     "id": "life",
     "label": "As Scripture tells it",
-    "marks": "“Which was the son of Joanna, which was the son of Rhesa, which was the son of Zorobabel, which was the son of Salathiel, which was the son of Neri,” (Luke 3:27); “And Joanna the wife of Chuza Herod’s steward, and Susanna, and many others, which ministered unto him of their substance.” (Luke 8:3)"
+    "marks": "“And Joanna the wife of Chuza Herod’s steward, and Susanna, and many others, which ministered unto him of their substance.” (Luke 8:3)"
    }
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
@@ -3691,8 +3480,7 @@
   "era": "Kingdom",
   "books": [
    "2Chr",
-   "2Kgs",
-   "2Sam"
+   "2Kgs"
   ],
   "family": [
    {
@@ -3742,10 +3530,6 @@
   ],
   "label": "",
   "verses": [
-   "2Sam.8.18",
-   "2Sam.20.23",
-   "2Sam.23.20",
-   "2Sam.23.22",
    "2Kgs.11.4",
    "2Kgs.11.9",
    "2Kgs.11.12",
@@ -3777,10 +3561,6 @@
    "2Chr.24.25"
   ],
   "nameVerses": [
-   "2Sam.8.18",
-   "2Sam.20.23",
-   "2Sam.23.20",
-   "2Sam.23.22",
    "2Kgs.11.4",
    "2Kgs.11.9",
    "2Kgs.11.12",
@@ -3997,8 +3777,7 @@
   "era": "Kingdom",
   "books": [
    "2Chr",
-   "2Kgs",
-   "Jer"
+   "2Kgs"
   ],
   "family": [],
   "timeline": [
@@ -4011,16 +3790,8 @@
     "label": "In the three and twentieth year of Joash the son of…"
    },
    {
-    "ref": "2Kgs.23.31",
-    "label": "Jehoahaz was twenty and three years old when he began to reign…"
-   },
-   {
     "ref": "2Kgs.23.33",
     "label": "Pharaoh–nechoh put him in bands at Riblah in the land of Hamath…"
-   },
-   {
-    "ref": "2Chr.21.17",
-    "label": "That there was never a son left him…"
    },
    {
     "ref": "2Chr.22.6",
@@ -4040,7 +3811,6 @@
   "nave": "Jehoahaz",
   "keyRefs": [
    "2Kgs.13.1",
-   "2Chr.21.17",
    "2Chr.22.1",
    "2Chr.22.6",
    "2Chr.22.8",
@@ -4060,17 +3830,10 @@
    "2Kgs.14.1",
    "2Kgs.14.8",
    "2Kgs.14.17",
-   "2Kgs.23.30",
-   "2Kgs.23.31",
    "2Kgs.23.33",
-   "2Kgs.23.34",
-   "2Chr.21.17",
    "2Chr.25.17",
    "2Chr.25.23",
-   "2Chr.25.25",
-   "2Chr.36.1",
-   "2Chr.36.2",
-   "2Chr.36.4"
+   "2Chr.25.25"
   ],
   "nameVerses": [
    "2Kgs.10.35",
@@ -4085,17 +3848,10 @@
    "2Kgs.14.1",
    "2Kgs.14.8",
    "2Kgs.14.17",
-   "2Kgs.23.30",
-   "2Kgs.23.31",
    "2Kgs.23.33",
-   "2Kgs.23.34",
-   "2Chr.21.17",
    "2Chr.25.17",
    "2Chr.25.23",
-   "2Chr.25.25",
-   "2Chr.36.1",
-   "2Chr.36.2",
-   "2Chr.36.4"
+   "2Chr.25.25"
   ],
   "lifeStages": [
    {
@@ -4903,7 +4659,6 @@
   "testament": "NT",
   "era": "Church",
   "books": [
-   "Acts",
    "Col"
   ],
   "family": [],

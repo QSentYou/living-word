@@ -1,0 +1,473 @@
+{
+ "id": "1kgs-3-8-solomon",
+ "version": 1,
+ "title": "Solomon's Wisdom & Temple",
+ "ref": "1 Kings 3:3–28; 8:1–66",
+ "deepLink": "#/scene/1kgs-3-8-solomon",
+ "picker": "beats",
+ "end": {
+  "eyebrow": "1 Kings 3 & 8",
+  "title": "The heaven and heaven of heavens cannot contain thee",
+  "read": "Read 1 Kings 3"
+ },
+ "book": "1Kgs",
+ "bookName": "1 Kings",
+ "shots": [
+  {
+   "id": "b1",
+   "label": "Ask What I Shall Give Thee",
+   "sub": "1 Kings 3:3–5",
+   "art": "art/solomon/solomon-b1.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "1Kgs.3.3",
+    "1Kgs.3.4",
+    "1Kgs.3.5"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    10,
+    14,
+    78,
+    82
+   ]
+  },
+  {
+   "id": "b2",
+   "label": "An Understanding Heart to Judge Thy People",
+   "sub": "1 Kings 3:6–9",
+   "art": "art/solomon/solomon-b2.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "1Kgs.3.6",
+    "1Kgs.3.7",
+    "1Kgs.3.8",
+    "1Kgs.3.9"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    28,
+    10,
+    46,
+    86
+   ]
+  },
+  {
+   "id": "b3",
+   "label": "A Wise and an Understanding Heart",
+   "sub": "1 Kings 3:10–15",
+   "art": "art/solomon/solomon-b3.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "1Kgs.3.10",
+    "1Kgs.3.11",
+    "1Kgs.3.12",
+    "1Kgs.3.13",
+    "1Kgs.3.14",
+    "1Kgs.3.15"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    12,
+    86,
+    84
+   ]
+  },
+  {
+   "id": "b4",
+   "label": "Two Women Stood Before Him",
+   "sub": "1 Kings 3:16–22",
+   "art": "art/solomon/solomon-b4.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "1Kgs.3.16",
+    "1Kgs.3.17",
+    "1Kgs.3.18",
+    "1Kgs.3.19",
+    "1Kgs.3.20",
+    "1Kgs.3.21",
+    "1Kgs.3.22"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    12,
+    92,
+    84
+   ]
+  },
+  {
+   "id": "b5",
+   "label": "Divide the Living Child in Two",
+   "sub": "1 Kings 3:23–26",
+   "art": "art/solomon/solomon-b5.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "1Kgs.3.23",
+    "1Kgs.3.24",
+    "1Kgs.3.25",
+    "1Kgs.3.26"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    12,
+    92,
+    84
+   ]
+  },
+  {
+   "id": "b6",
+   "label": "She Is the Mother Thereof",
+   "sub": "1 Kings 3:27–28",
+   "art": "art/solomon/solomon-b6.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "1Kgs.3.27",
+    "1Kgs.3.28"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    12,
+    92,
+    84
+   ]
+  },
+  {
+   "id": "b7",
+   "label": "The Priests Brought In the Ark",
+   "sub": "1 Kings 8:1–9",
+   "art": "art/solomon/solomon-b7.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "1Kgs.8.1",
+    "1Kgs.8.2",
+    "1Kgs.8.3",
+    "1Kgs.8.4",
+    "1Kgs.8.5",
+    "1Kgs.8.6",
+    "1Kgs.8.7",
+    "1Kgs.8.8",
+    "1Kgs.8.9"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    10,
+    12,
+    82,
+    84
+   ]
+  },
+  {
+   "id": "b8",
+   "label": "The Glory of the Lord Filled the House",
+   "sub": "1 Kings 8:10–13",
+   "art": "art/solomon/solomon-b8.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "1Kgs.8.10",
+    "1Kgs.8.11",
+    "1Kgs.8.12",
+    "1Kgs.8.13"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    6,
+    14,
+    80,
+    82
+   ]
+  },
+  {
+   "id": "b9",
+   "label": "Blessed Be the Lord God of Israel",
+   "sub": "1 Kings 8:14–21",
+   "art": "art/solomon/solomon-b9.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "1Kgs.8.14",
+    "1Kgs.8.15",
+    "1Kgs.8.16",
+    "1Kgs.8.17",
+    "1Kgs.8.18",
+    "1Kgs.8.19",
+    "1Kgs.8.20",
+    "1Kgs.8.21"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    18,
+    10,
+    74,
+    86
+   ]
+  },
+  {
+   "id": "b10",
+   "label": "The Heaven of Heavens Cannot Contain Thee",
+   "sub": "1 Kings 8:22–30",
+   "art": "art/solomon/solomon-b10.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "1Kgs.8.22",
+    "1Kgs.8.23",
+    "1Kgs.8.24",
+    "1Kgs.8.25",
+    "1Kgs.8.26",
+    "1Kgs.8.27",
+    "1Kgs.8.28",
+    "1Kgs.8.29",
+    "1Kgs.8.30"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    12,
+    10,
+    74,
+    86
+   ]
+  },
+  {
+   "id": "b11",
+   "label": "Concerning a Stranger",
+   "sub": "1 Kings 8:41–43, 54",
+   "art": "art/solomon/solomon-b11.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "1Kgs.8.41",
+    "1Kgs.8.42",
+    "1Kgs.8.43",
+    "1Kgs.8.54"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    20,
+    10,
+    68,
+    86
+   ]
+  },
+  {
+   "id": "b12",
+   "label": "Let Your Heart Therefore Be Perfect",
+   "sub": "1 Kings 8:55–66",
+   "art": "art/solomon/solomon-b12.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "1Kgs.8.55",
+    "1Kgs.8.56",
+    "1Kgs.8.57",
+    "1Kgs.8.58",
+    "1Kgs.8.59",
+    "1Kgs.8.60",
+    "1Kgs.8.61",
+    "1Kgs.8.62",
+    "1Kgs.8.63",
+    "1Kgs.8.64",
+    "1Kgs.8.65",
+    "1Kgs.8.66"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    6,
+    12,
+    88,
+    84
+   ]
+  }
+ ]
+}

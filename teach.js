@@ -1,5 +1,5 @@
 
-import {qrSvg} from './qr.js?v=0.1.73-d7d2a9e0';import {settingsRow as homeThemeRow} from './hometheme.js?v=0.1.73-d7d2a9e0';
+import {qrSvg} from './qr.js?v=0.1.74-0e45f733';import {settingsRow as homeThemeRow} from './hometheme.js?v=0.1.74-0e45f733';
 let C=null;
 let ED={edition:'standard',salt:'',codeHash:''};
 export async function loadEdition(){try{const d=await (await fetch('data/edition.json',{cache:'no-store'})).json();if(d&&typeof d==='object'&&(d.edition==='standard'||d.edition==='teaching'))ED={edition:d.edition,salt:typeof d.salt==='string'?d.salt.slice(0,128):'',codeHash:typeof d.codeHash==='string'?d.codeHash.toLowerCase():''}}catch(e){}}

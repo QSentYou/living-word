@@ -188,10 +188,6 @@
   ],
   "label": "",
   "verses": [
-   "Luke.16.20",
-   "Luke.16.23",
-   "Luke.16.24",
-   "Luke.16.25",
    "Luke.16.27",
    "John.11.1",
    "John.11.2",
@@ -210,10 +206,6 @@
    "John.12.17"
   ],
   "nameVerses": [
-   "Luke.16.20",
-   "Luke.16.23",
-   "Luke.16.24",
-   "Luke.16.25",
    "Luke.16.27",
    "John.11.1",
    "John.11.2",
@@ -236,7 +228,7 @@
    {
     "id": "life",
     "label": "As Scripture tells it",
-    "marks": "“Now a certain man was sick, named Lazarus, of Bethany, the town of Mary and her sister Martha.” (John 11:1); “And there was a certain beggar named Lazarus, which was laid at his gate, full of sores,” (Luke 16:20)"
+    "marks": "“Now a certain man was sick, named Lazarus, of Bethany, the town of Mary and her sister Martha.” (John 11:1)"
    }
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
@@ -346,10 +338,6 @@
    {
     "ref": "Acts.16.15",
     "label": "When she was baptized, and her household…"
-   },
-   {
-    "ref": "Ezek.30.5",
-    "label": "Ethiopia, and Libya, and Lydia…"
    }
   ],
   "easton": "Lydia",
@@ -358,19 +346,16 @@
   "keyRefs": [
    "Acts.16.14",
    "Acts.16.15",
-   "Ezek.30.5",
    "Gen.10.22"
   ],
   "label": "",
   "verses": [
    "Ezek.27.10",
-   "Ezek.30.5",
    "Acts.16.14",
    "Acts.16.40"
   ],
   "nameVerses": [
    "Ezek.27.10",
-   "Ezek.30.5",
    "Acts.16.14",
    "Acts.16.40"
   ],
@@ -379,7 +364,7 @@
    {
     "id": "life",
     "label": "As Scripture tells it",
-    "marks": "“And a certain woman named Lydia, a seller of purple, of the city of Thyatira, which worshipped God, heard us: whose heart the Lord opened, that she…” (Acts 16:14); “Ethiopia, and Libya, and Lydia, and all the mingled people, and Chub, and the men of the land that is in league, shall fall with them by the sword.” (Ezek 30:5)"
+    "marks": "“And a certain woman named Lydia, a seller of purple, of the city of Thyatira, which worshipped God, heard us: whose heart the Lord opened, that she…” (Acts 16:14)"
    }
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
@@ -398,11 +383,8 @@
   "testament": "OT",
   "era": "Patriarchs",
   "books": [
-   "Luke",
    "Gen",
-   "Exod",
-   "Mark",
-   "Matt"
+   "Exod"
   ],
   "family": [],
   "timeline": [
@@ -546,9 +528,7 @@
   "testament": "OT",
   "era": "Patriarchs",
   "books": [
-   "Gen",
-   "Deut",
-   "Num"
+   "Gen"
   ],
   "family": [
    {
@@ -669,8 +649,7 @@
    "Gen.31.55",
    "Gen.32.4",
    "Gen.46.18",
-   "Gen.46.25",
-   "Deut.1.1"
+   "Gen.46.25"
   ],
   "nameVerses": [
    "Gen.24.29",
@@ -727,8 +706,7 @@
    "Gen.31.55",
    "Gen.32.4",
    "Gen.46.18",
-   "Gen.46.25",
-   "Deut.1.1"
+   "Gen.46.25"
   ],
   "quoteRef": "Gen.24.29",
   "lifeStages": [

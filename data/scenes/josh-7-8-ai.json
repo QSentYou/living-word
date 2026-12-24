@@ -1,0 +1,456 @@
+{
+ "id": "josh-7-8-ai",
+ "version": 1,
+ "title": "Achan and the Taking of Ai",
+ "ref": "Joshua 7:1 – 8:29",
+ "deepLink": "#/scene/josh-7-8-ai",
+ "picker": "beats",
+ "end": {
+  "eyebrow": "Joshua 7:1 – 8:29",
+  "title": "Fear not, neither be thou dismayed",
+  "read": "Read Joshua 7"
+ },
+ "book": "Josh",
+ "bookName": "Joshua",
+ "shots": [
+  {
+   "id": "b1",
+   "label": "A Trespass in the Accursed Thing",
+   "sub": "Joshua 7:1",
+   "art": "art/ai/josh-7-8-ai-b1.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Josh.7.1"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    20,
+    6,
+    56,
+    86
+   ]
+  },
+  {
+   "id": "b2",
+   "label": "They Fled before the Men of Ai",
+   "sub": "Joshua 7:2–5",
+   "art": "art/ai/josh-7-8-ai-b2.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Josh.7.2",
+    "Josh.7.3",
+    "Josh.7.4",
+    "Josh.7.5"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    8,
+    8,
+    84,
+    86
+   ]
+  },
+  {
+   "id": "b3",
+   "label": "Before the Ark of the Lord until the Eventide",
+   "sub": "Joshua 7:6–9",
+   "art": "art/ai/josh-7-8-ai-b3.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Josh.7.6",
+    "Josh.7.7",
+    "Josh.7.8",
+    "Josh.7.9"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    14,
+    92,
+    80
+   ]
+  },
+  {
+   "id": "b4",
+   "label": "Israel Hath Sinned",
+   "sub": "Joshua 7:10–15",
+   "art": "art/ai/josh-7-8-ai-b4.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Josh.7.10",
+    "Josh.7.11",
+    "Josh.7.12",
+    "Josh.7.13",
+    "Josh.7.14",
+    "Josh.7.15"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    20,
+    8,
+    72,
+    84
+   ]
+  },
+  {
+   "id": "b5",
+   "label": "Achan Was Taken",
+   "sub": "Joshua 7:16–18",
+   "art": "art/ai/josh-7-8-ai-b5.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Josh.7.16",
+    "Josh.7.17",
+    "Josh.7.18"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    12,
+    8,
+    76,
+    88
+   ]
+  },
+  {
+   "id": "b6",
+   "label": "Indeed I Have Sinned",
+   "sub": "Joshua 7:19–23",
+   "art": "art/ai/josh-7-8-ai-b6.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Josh.7.19",
+    "Josh.7.20",
+    "Josh.7.21",
+    "Josh.7.22",
+    "Josh.7.23"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    16,
+    12,
+    68,
+    82
+   ]
+  },
+  {
+   "id": "b7",
+   "label": "The Valley of Achor",
+   "sub": "Joshua 7:24–26",
+   "art": "art/ai/josh-7-8-ai-b7.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Josh.7.24",
+    "Josh.7.25",
+    "Josh.7.26"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    12,
+    12,
+    78,
+    82
+   ]
+  },
+  {
+   "id": "b8",
+   "label": "Lay Thee an Ambush for the City behind It",
+   "sub": "Joshua 8:1–9",
+   "art": "art/ai/josh-7-8-ai-b8.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Josh.8.1",
+    "Josh.8.2",
+    "Josh.8.3",
+    "Josh.8.4",
+    "Josh.8.5",
+    "Josh.8.6",
+    "Josh.8.7",
+    "Josh.8.8",
+    "Josh.8.9"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    18,
+    16,
+    76,
+    80
+   ]
+  },
+  {
+   "id": "b9",
+   "label": "Pitched on the North Side of Ai",
+   "sub": "Joshua 8:10–13",
+   "art": "art/ai/josh-7-8-ai-b9.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Josh.8.10",
+    "Josh.8.11",
+    "Josh.8.12",
+    "Josh.8.13"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    14,
+    12,
+    78,
+    84
+   ]
+  },
+  {
+   "id": "b10",
+   "label": "Made as if They Were Beaten",
+   "sub": "Joshua 8:14–17",
+   "art": "art/ai/josh-7-8-ai-b10.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Josh.8.14",
+    "Josh.8.15",
+    "Josh.8.16",
+    "Josh.8.17"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    6,
+    8,
+    86,
+    88
+   ]
+  },
+  {
+   "id": "b11",
+   "label": "Stretch Out the Spear toward Ai",
+   "sub": "Joshua 8:18–23",
+   "art": "art/ai/josh-7-8-ai-b11.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Josh.8.18",
+    "Josh.8.19",
+    "Josh.8.20",
+    "Josh.8.21",
+    "Josh.8.22",
+    "Josh.8.23"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    6,
+    10,
+    88,
+    86
+   ]
+  },
+  {
+   "id": "b12",
+   "label": "Joshua Burnt Ai",
+   "sub": "Joshua 8:24–29",
+   "art": "art/ai/josh-7-8-ai-b12.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Josh.8.24",
+    "Josh.8.25",
+    "Josh.8.26",
+    "Josh.8.27",
+    "Josh.8.28",
+    "Josh.8.29"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    12,
+    10,
+    80,
+    86
+   ]
+  }
+ ]
+}

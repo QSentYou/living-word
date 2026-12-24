@@ -13,8 +13,7 @@
   "testament": "OT",
   "era": "Patriarchs",
   "books": [
-   "Gen",
-   "Jer"
+   "Gen"
   ],
   "family": [
    {
@@ -54,10 +53,6 @@
    {
     "ref": "Gen.37.28",
     "label": "There passed by Midianites merchantmen…"
-   },
-   {
-    "ref": "Jer.40.15",
-    "label": "Johanan the son of Kareah spake to Gedaliah in Mizpah secretly…"
    }
   ],
   "easton": "Ishmael",
@@ -89,26 +84,7 @@
    "Gen.25.17",
    "Gen.25.18",
    "Gen.28.9",
-   "Gen.36.3",
-   "Jer.40.8",
-   "Jer.40.14",
-   "Jer.40.15",
-   "Jer.40.16",
-   "Jer.41.1",
-   "Jer.41.2",
-   "Jer.41.3",
-   "Jer.41.6",
-   "Jer.41.7",
-   "Jer.41.8",
-   "Jer.41.9",
-   "Jer.41.10",
-   "Jer.41.11",
-   "Jer.41.12",
-   "Jer.41.13",
-   "Jer.41.14",
-   "Jer.41.15",
-   "Jer.41.16",
-   "Jer.41.18"
+   "Gen.36.3"
   ],
   "nameVerses": [
    "Gen.16.11",
@@ -127,26 +103,7 @@
    "Gen.25.17",
    "Gen.25.18",
    "Gen.28.9",
-   "Gen.36.3",
-   "Jer.40.8",
-   "Jer.40.14",
-   "Jer.40.15",
-   "Jer.40.16",
-   "Jer.41.1",
-   "Jer.41.2",
-   "Jer.41.3",
-   "Jer.41.6",
-   "Jer.41.7",
-   "Jer.41.8",
-   "Jer.41.9",
-   "Jer.41.10",
-   "Jer.41.11",
-   "Jer.41.12",
-   "Jer.41.13",
-   "Jer.41.14",
-   "Jer.41.15",
-   "Jer.41.16",
-   "Jer.41.18"
+   "Gen.36.3"
   ],
   "lifeStages": [
    {
@@ -254,7 +211,6 @@
    "1Chr.7.5",
    "1Chr.12.32",
    "1Chr.12.40",
-   "1Chr.26.5",
    "1Chr.27.18"
   ],
   "nameVerses": [
@@ -287,7 +243,6 @@
    "1Chr.7.5",
    "1Chr.12.32",
    "1Chr.12.40",
-   "1Chr.26.5",
    "1Chr.27.18"
   ],
   "lifeStages": [
@@ -409,7 +364,7 @@
    {
     "id": "life",
     "label": "As Scripture tells it",
-    "marks": "“And it came to pass after this, that David enquired of the Lord, saying, Shall I go up into any of the cities of Judah? And the Lord said unto him…” (2 Sam 2:1); “But Abner the son of Ner, captain of Saul’s host, took Ish–bosheth the son of Saul, and brought him over to Mahanaim;” (2 Sam 2:8)"
+    "marks": "“Ish–bosheth Saul’s son was forty years old when he began to reign over Israel, and reigned two years. But the house of Judah followed David.” (2 Sam 2:10); “But Abner the son of Ner, captain of Saul’s host, took Ish–bosheth the son of Saul, and brought him over to Mahanaim;” (2 Sam 2:8)"
    }
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
@@ -576,8 +531,7 @@
   "era": "Kingdom",
   "books": [
    "2Sam",
-   "1Sam",
-   "1Chr"
+   "1Sam"
   ],
   "family": [
    {
@@ -624,7 +578,6 @@
   "nave": "Ittai",
   "keyRefs": [
    "2Sam.15.19",
-   "2Sam.23.29",
    "2Sam.18.2",
    "2Sam.18.5",
    "2Sam.18.12"
@@ -636,8 +589,7 @@
    "2Sam.15.22",
    "2Sam.18.2",
    "2Sam.18.5",
-   "2Sam.18.12",
-   "2Sam.23.29"
+   "2Sam.18.12"
   ],
   "nameVerses": [
    "2Sam.15.19",
@@ -645,8 +597,7 @@
    "2Sam.15.22",
    "2Sam.18.2",
    "2Sam.18.5",
-   "2Sam.18.12",
-   "2Sam.23.29"
+   "2Sam.18.12"
   ],
   "quoteRef": "2Sam.15.19",
   "lifeStages": [

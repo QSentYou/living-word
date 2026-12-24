@@ -341,8 +341,7 @@
   "era": "Kingdom",
   "books": [
    "1Kgs",
-   "2Kgs",
-   "1Chr"
+   "2Kgs"
   ],
   "family": [
    {
@@ -406,10 +405,7 @@
    "1Kgs.16.28",
    "1Kgs.16.29",
    "1Kgs.16.30",
-   "2Kgs.8.26",
-   "1Chr.7.8",
-   "1Chr.9.4",
-   "1Chr.27.18"
+   "2Kgs.8.26"
   ],
   "nameVerses": [
    "1Kgs.16.16",
@@ -422,10 +418,7 @@
    "1Kgs.16.28",
    "1Kgs.16.29",
    "1Kgs.16.30",
-   "2Kgs.8.26",
-   "1Chr.7.8",
-   "1Chr.9.4",
-   "1Chr.27.18"
+   "2Kgs.8.26"
   ],
   "lifeStages": [
    {
@@ -488,18 +481,6 @@
    {
     "ref": "1Chr.2.34",
     "label": "Sheshan had no sons, but daughters. And Sheshan had a servant…"
-   },
-   {
-    "ref": "1Chr.2.37",
-    "label": "Zabad begat Ephlal, and Ephlal begat Obed…"
-   },
-   {
-    "ref": "1Chr.2.38",
-    "label": "Obed begat Jehu, and Jehu begat Azariah…"
-   },
-   {
-    "ref": "1Chr.11.47",
-    "label": "Eliel, and Obed, and Jasiel the Mesobaite"
    }
   ],
   "easton": "Obed",
@@ -508,10 +489,7 @@
   "keyRefs": [
    "Ruth.4.17",
    "1Chr.2.34",
-   "1Chr.26.7",
-   "1Chr.2.12",
-   "1Chr.2.37",
-   "1Chr.2.38"
+   "1Chr.2.12"
   ],
   "label": "",
   "verses": [
@@ -519,22 +497,7 @@
    "Ruth.4.21",
    "Ruth.4.22",
    "1Chr.2.12",
-   "1Chr.2.37",
-   "1Chr.2.38",
-   "1Chr.11.47",
-   "1Chr.13.13",
-   "1Chr.13.14",
-   "1Chr.15.18",
-   "1Chr.15.21",
-   "1Chr.15.24",
-   "1Chr.15.25",
-   "1Chr.16.5",
-   "1Chr.16.38",
-   "1Chr.26.4",
    "1Chr.26.5",
-   "1Chr.26.7",
-   "1Chr.26.8",
-   "1Chr.26.15",
    "Matt.1.5"
   ],
   "nameVerses": [
@@ -542,22 +505,7 @@
    "Ruth.4.21",
    "Ruth.4.22",
    "1Chr.2.12",
-   "1Chr.2.37",
-   "1Chr.2.38",
-   "1Chr.11.47",
-   "1Chr.13.13",
-   "1Chr.13.14",
-   "1Chr.15.18",
-   "1Chr.15.21",
-   "1Chr.15.24",
-   "1Chr.15.25",
-   "1Chr.16.5",
-   "1Chr.16.38",
-   "1Chr.26.4",
    "1Chr.26.5",
-   "1Chr.26.7",
-   "1Chr.26.8",
-   "1Chr.26.15",
    "Matt.1.5"
   ],
   "lifeStages": [
@@ -630,6 +578,7 @@
    {
     "id": "life",
     "label": "As Scripture tells it",
+    "portrait": "art/stages/orpah-life.webp",
     "marks": "“And they took them wives of the women of Moab; the name of the one was Orpah, and the name of the other Ruth: and they dwelled there about ten years.” (Ruth 1:4); “And they lifted up their voice, and wept again: and Orpah kissed her mother in law; but Ruth clave unto her.” (Ruth 1:14)"
    }
   ],
@@ -649,9 +598,7 @@
   "testament": "OT",
   "era": "Kingdom",
   "books": [
-   "1Chr",
-   "1Kgs",
-   "2Chr"
+   "1Kgs"
   ],
   "family": [
    {
@@ -713,6 +660,7 @@
    {
     "id": "life",
     "label": "As Scripture tells it",
+    "portrait": "art/stages/obadiah-servant-life.webp",
     "marks": "“And Ahab called Obadiah, which was the governor of his house. (Now Obadiah feared the Lord greatly:” (1 Kgs 18:3); “For it was so, when Jezebel cut off the prophets of the Lord, that Obadiah took an hundred prophets, and hid them by fifty in a cave, and fed them…” (1 Kgs 18:4)"
    }
   ],

@@ -13,9 +13,7 @@
   "testament": "OT",
   "era": "Kingdom",
   "books": [
-   "2Sam",
-   "Isa",
-   "Ezra"
+   "2Sam"
   ],
   "family": [
    {
@@ -25,14 +23,6 @@
   ],
   "timeline": [
    {
-    "ref": "Isa.8.2",
-    "label": "I took unto me faithful witnesses to record…"
-   },
-   {
-    "ref": "Ezra.8.33",
-    "label": "On the fourth day was the silver and the gold and…"
-   },
-   {
     "ref": "2Sam.11.2",
     "label": "It came to pass in an eveningtide…"
    }
@@ -41,9 +31,7 @@
   "eastonSense": null,
   "nave": "Uriah",
   "keyRefs": [
-   "2Sam.11.2",
-   "Isa.8.2",
-   "Ezra.8.33"
+   "2Sam.11.2"
   ],
   "label": "",
   "verses": [
@@ -66,9 +54,7 @@
    "2Sam.12.9",
    "2Sam.12.10",
    "2Sam.12.15",
-   "2Sam.23.39",
-   "Ezra.8.33",
-   "Isa.8.2"
+   "2Sam.23.39"
   ],
   "nameVerses": [
    "2Sam.11.3",
@@ -90,15 +76,13 @@
    "2Sam.12.9",
    "2Sam.12.10",
    "2Sam.12.15",
-   "2Sam.23.39",
-   "Ezra.8.33",
-   "Isa.8.2"
+   "2Sam.23.39"
   ],
   "lifeStages": [
    {
     "id": "life",
     "label": "As Scripture tells it",
-    "marks": "“And I took unto me faithful witnesses to record, Uriah the priest, and Zechariah the son of Jeberechiah.” (Isa 8:2); “Now on the fourth day was the silver and the gold and the vessels weighed in the house of our God by the hand of Meremoth the son of Uriah the…” (Ezra 8:33)"
+    "marks": "“And David sent and enquired after the woman. And one said, Is not this Bath–sheba, the daughter of Eliam, the wife of Uriah the Hittite?” (2 Sam 11:3)"
    }
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
@@ -118,8 +102,7 @@
   "era": "Kingdom",
   "books": [
    "2Chr",
-   "2Kgs",
-   "1Chr"
+   "2Kgs"
   ],
   "family": [],
   "timeline": [
@@ -177,8 +160,6 @@
    "2Kgs.15.30",
    "2Kgs.15.32",
    "2Kgs.15.34",
-   "1Chr.6.24",
-   "1Chr.27.25",
    "2Chr.26.1",
    "2Chr.26.2",
    "2Chr.26.3",
@@ -200,8 +181,6 @@
    "2Kgs.15.30",
    "2Kgs.15.32",
    "2Kgs.15.34",
-   "1Chr.6.24",
-   "1Chr.27.25",
    "2Chr.26.1",
    "2Chr.26.2",
    "2Chr.26.3",

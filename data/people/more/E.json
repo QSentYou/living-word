@@ -13,9 +13,7 @@
   "testament": "OT",
   "era": "Exile",
   "books": [
-   "Ezek",
-   "1Chr",
-   "2Kgs"
+   "Ezek"
   ],
   "family": [],
   "timeline": [
@@ -237,8 +235,7 @@
   "era": "Return",
   "books": [
    "Ezra",
-   "Neh",
-   "2Kgs"
+   "Neh"
   ],
   "family": [],
   "timeline": [
@@ -868,10 +865,7 @@
   "era": "Judges",
   "books": [
    "1Sam",
-   "1Kgs",
-   "1Chr",
-   "2Sam",
-   "Matt"
+   "1Kgs"
   ],
   "family": [],
   "timeline": [
@@ -980,6 +974,7 @@
    {
     "id": "life",
     "label": "As Scripture tells it",
+    "portrait": "art/stages/eli-life.webp",
     "marks": "“And this man went up out of his city yearly to worship and to sacrifice unto the Lord of hosts in Shiloh. And the two sons of Eli, Hophni and…” (1 Sam 1:3); “So Hannah rose up after they had eaten in Shiloh, and after they had drunk. Now Eli the priest sat upon a seat by a post of the temple of the Lord.” (1 Sam 1:9)"
    }
   ],
@@ -1006,10 +1001,6 @@
   "family": [],
   "timeline": [
    {
-    "ref": "Gen.4.17",
-    "label": "She conceived, and bare Enoch…"
-   },
-   {
     "ref": "Gen.5.21",
     "label": "Enoch lived sixty and five years…"
    },
@@ -1022,14 +1013,11 @@
   "eastonSense": null,
   "nave": "Enoch",
   "keyRefs": [
-   "Gen.4.17",
    "Gen.5.21",
    "Gen.5.22"
   ],
   "label": "",
   "verses": [
-   "Gen.4.17",
-   "Gen.4.18",
    "Gen.5.18",
    "Gen.5.19",
    "Gen.5.21",
@@ -1040,8 +1028,6 @@
    "Jude.1.14"
   ],
   "nameVerses": [
-   "Gen.4.17",
-   "Gen.4.18",
    "Gen.5.18",
    "Gen.5.19",
    "Gen.5.21",
@@ -1056,7 +1042,7 @@
    {
     "id": "life",
     "label": "As Scripture tells it",
-    "marks": "“And Cain knew his wife; and she conceived, and bare Enoch: and he builded a city, and called the name of the city, after the name of his son, Enoch.” (Gen 4:17); “And Enoch lived sixty and five years, and begat Methuselah:” (Gen 5:21)"
+    "marks": "“And Enoch lived sixty and five years, and begat Methuselah:” (Gen 5:21)"
    }
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
@@ -1213,8 +1199,7 @@
   "era": "Judges",
   "books": [
    "1Chr",
-   "Judg",
-   "Gen"
+   "Judg"
   ],
   "family": [],
   "timeline": [
@@ -1235,10 +1220,6 @@
     "label": "In the days of Shamgar the son of Anath…"
    },
    {
-    "ref": "1Chr.7.10",
-    "label": "Jeush, and Benjamin, and Ehud…"
-   },
-   {
     "ref": "1Chr.7.12",
     "label": "Shuppim also, and Huppim, the children of Ir…"
    },
@@ -1256,7 +1237,6 @@
   "nave": "Ehud",
   "keyRefs": [
    "Judg.3.1",
-   "1Chr.7.10",
    "1Chr.8.6",
    "1Chr.8.1",
    "1Chr.8.4",
@@ -1275,7 +1255,6 @@
    "Judg.3.26",
    "Judg.3.31",
    "Judg.4.1",
-   "1Chr.7.10",
    "1Chr.8.6"
   ],
   "nameVerses": [
@@ -1290,7 +1269,6 @@
    "Judg.3.26",
    "Judg.3.31",
    "Judg.4.1",
-   "1Chr.7.10",
    "1Chr.8.6"
   ],
   "quoteRef": "Judg.3.15",
@@ -1298,7 +1276,7 @@
    {
     "id": "life",
     "label": "As Scripture tells it",
-    "marks": "“But when the children of Israel cried unto the Lord, the Lord raised them up a deliverer, Ehud the son of Gera, a Benjamite, a man lefthanded: and by…” (Judg 3:15); “The sons also of Jediael; Bilhan: and the sons of Bilhan; Jeush, and Benjamin, and Ehud, and Chenaanah, and Zethan, and Tharshish, and Ahishahar.” (1 Chr 7:10)"
+    "marks": "“But when the children of Israel cried unto the Lord, the Lord raised them up a deliverer, Ehud the son of Gera, a Benjamite, a man lefthanded: and by…” (Judg 3:15)"
    }
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
@@ -1357,10 +1335,6 @@
     "label": "These are the countries which the children of Israel inherited in…"
    },
    {
-    "ref": "1Chr.23.21",
-    "label": "Eleazar, and Kish"
-   },
-   {
     "ref": "1Chr.24.1",
     "label": "Nadab, and Abihu, Eleazar, and Ithamar"
    }
@@ -1412,23 +1386,18 @@
    "Num.32.2",
    "Num.32.28",
    "Num.34.17",
-   "2Sam.23.9",
    "2Sam.23.10",
    "1Chr.6.3",
    "1Chr.6.4",
    "1Chr.6.50",
    "1Chr.9.20",
-   "1Chr.11.12",
    "1Chr.11.14",
-   "1Chr.23.21",
-   "1Chr.23.22",
    "1Chr.24.1",
    "1Chr.24.2",
    "1Chr.24.3",
    "1Chr.24.4",
    "1Chr.24.5",
-   "1Chr.24.6",
-   "1Chr.24.28"
+   "1Chr.24.6"
   ],
   "nameVerses": [
    "Num.3.2",
@@ -1465,23 +1434,18 @@
    "Num.32.2",
    "Num.32.28",
    "Num.34.17",
-   "2Sam.23.9",
    "2Sam.23.10",
    "1Chr.6.3",
    "1Chr.6.4",
    "1Chr.6.50",
    "1Chr.9.20",
-   "1Chr.11.12",
    "1Chr.11.14",
-   "1Chr.23.21",
-   "1Chr.23.22",
    "1Chr.24.1",
    "1Chr.24.2",
    "1Chr.24.3",
    "1Chr.24.4",
    "1Chr.24.5",
-   "1Chr.24.6",
-   "1Chr.24.28"
+   "1Chr.24.6"
   ],
   "lifeStages": [
    {
@@ -1558,7 +1522,7 @@
    {
     "id": "life",
     "label": "As Scripture tells it",
-    "marks": "“Then Shephatiah the son of Mattan, and Gedaliah the son of Pashur, and Jucal the son of Shelemiah, and Pashur the son of Malchiah, heard the words…” (Jer 38:1); “Now when Ebed–melech the Ethiopian, one of the eunuchs which was in the king’s house, heard that they had put Jeremiah in the dungeon; the king then…” (Jer 38:7)"
+    "marks": "“So Ebed–melech took the men with him, and went into the house of the king under the treasury, and took thence old cast clouts and old rotten rags, and let them down by cords into the dungeon to Jeremiah.” (Jer 38:11); “Now when Ebed–melech the Ethiopian, one of the eunuchs which was in the king’s house, heard that they had put Jeremiah in the dungeon; the king then…” (Jer 38:7)"
    }
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
@@ -1577,9 +1541,7 @@
   "testament": "OT",
   "era": "Patriarchs",
   "books": [
-   "Gen",
-   "Job",
-   "1Chr"
+   "Job"
   ],
   "family": [
    {
@@ -1588,22 +1550,6 @@
    }
   ],
   "timeline": [
-   {
-    "ref": "Gen.36.4",
-    "label": "Adah bare to Esau Eliphaz…"
-   },
-   {
-    "ref": "Gen.36.10",
-    "label": "Eliphaz the son of Adah the wife of Esau…"
-   },
-   {
-    "ref": "Gen.36.11",
-    "label": "The sons of Eliphaz were Teman…"
-   },
-   {
-    "ref": "Gen.36.16",
-    "label": "These are the dukes that came of Eliphaz in the land…"
-   },
    {
     "ref": "Job.2.11",
     "label": "Eliphaz the Temanite, and Bildad the Shuhite…"
@@ -1621,22 +1567,10 @@
   "eastonSense": null,
   "nave": "Eliphaz",
   "keyRefs": [
-   "Job.4.1",
-   "Gen.36.4",
-   "Gen.36.10",
-   "Gen.36.11",
-   "Gen.36.16"
+   "Job.4.1"
   ],
   "label": "",
   "verses": [
-   "Gen.36.4",
-   "Gen.36.10",
-   "Gen.36.11",
-   "Gen.36.12",
-   "Gen.36.15",
-   "Gen.36.16",
-   "1Chr.1.35",
-   "1Chr.1.36",
    "Job.2.11",
    "Job.4.1",
    "Job.15.1",
@@ -1645,14 +1579,6 @@
    "Job.42.9"
   ],
   "nameVerses": [
-   "Gen.36.4",
-   "Gen.36.10",
-   "Gen.36.11",
-   "Gen.36.12",
-   "Gen.36.15",
-   "Gen.36.16",
-   "1Chr.1.35",
-   "1Chr.1.36",
    "Job.2.11",
    "Job.4.1",
    "Job.15.1",
@@ -1665,7 +1591,7 @@
    {
     "id": "life",
     "label": "As Scripture tells it",
-    "marks": "“And Adah bare to Esau Eliphaz; and Bashemath bare Reuel;” (Gen 36:4); “These are the names of Esau’s sons; Eliphaz the son of Adah the wife of Esau, Reuel the son of Bashemath the wife of Esau.” (Gen 36:10)"
+    "marks": "“Then Eliphaz the Temanite answered and said,” (Job 4:1)"
    }
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
@@ -1685,8 +1611,7 @@
   "era": "Patriarchs",
   "books": [
    "1Chr",
-   "Job",
-   "1Sam"
+   "Job"
   ],
   "family": [
    {
@@ -1704,18 +1629,6 @@
     "label": "The son of Elkanah, the son of Jeroham…"
    },
    {
-    "ref": "1Chr.12.20",
-    "label": "As he went to Ziklag…"
-   },
-   {
-    "ref": "1Chr.26.7",
-    "label": "Othni, and Rephael, and Obed…"
-   },
-   {
-    "ref": "1Chr.27.18",
-    "label": "Of Judah, Elihu, one of the brethren of David…"
-   },
-   {
     "ref": "Job.32.1",
     "label": "These three men ceased to answer Job…"
    },
@@ -1730,17 +1643,10 @@
   "keyRefs": [
    "Job.32.1",
    "1Chr.6.34",
-   "1Chr.12.20",
-   "1Chr.26.7",
-   "1Chr.6.27",
-   "1Chr.27.18"
+   "1Chr.6.27"
   ],
   "label": "",
   "verses": [
-   "1Sam.1.1",
-   "1Chr.12.20",
-   "1Chr.26.7",
-   "1Chr.27.18",
    "Job.32.2",
    "Job.32.4",
    "Job.32.5",
@@ -1750,10 +1656,6 @@
    "Job.36.1"
   ],
   "nameVerses": [
-   "1Sam.1.1",
-   "1Chr.12.20",
-   "1Chr.26.7",
-   "1Chr.27.18",
    "Job.32.2",
    "Job.32.4",
    "Job.32.5",
@@ -1767,7 +1669,7 @@
    {
     "id": "life",
     "label": "As Scripture tells it",
-    "marks": "“As he went to Ziklag, there fell to him of Manasseh, Adnah, and Jozabad, and Jediael, and Michael, and Jozabad, and Elihu, and Zilthai, captains of…” (1 Chr 12:20); “The sons of Shemaiah; Othni, and Rephael, and Obed, Elzabad, whose brethren were strong men, Elihu, and Semachiah.” (1 Chr 26:7)"
+    "marks": "“Then was kindled the wrath of Elihu the son of Barachel the Buzite, of the kindred of Ram: against Job was his wrath kindled, because he justified…” (Job 32:2)"
    }
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
@@ -1884,8 +1786,7 @@
   "era": "Kingdom",
   "books": [
    "1Chr",
-   "1Sam",
-   "Exod"
+   "1Sam"
   ],
   "family": [
    {
@@ -1925,10 +1826,6 @@
    {
     "ref": "1Chr.6.35",
     "label": "The son of Zuph, the son of Elkanah…"
-   },
-   {
-    "ref": "1Chr.9.16",
-    "label": "Obadiah the son of Shemaiah…"
    }
   ],
   "easton": "Elkanah",
@@ -1944,7 +1841,6 @@
   ],
   "label": "",
   "verses": [
-   "Exod.6.24",
    "1Sam.1.1",
    "1Sam.1.3",
    "1Sam.1.4",
@@ -1960,13 +1856,9 @@
    "1Chr.6.27",
    "1Chr.6.34",
    "1Chr.6.35",
-   "1Chr.6.36",
-   "1Chr.9.16",
-   "1Chr.12.6",
-   "1Chr.15.23"
+   "1Chr.6.36"
   ],
   "nameVerses": [
-   "Exod.6.24",
    "1Sam.1.1",
    "1Sam.1.3",
    "1Sam.1.4",
@@ -1982,15 +1874,13 @@
    "1Chr.6.27",
    "1Chr.6.34",
    "1Chr.6.35",
-   "1Chr.6.36",
-   "1Chr.9.16",
-   "1Chr.12.6",
-   "1Chr.15.23"
+   "1Chr.6.36"
   ],
   "lifeStages": [
    {
     "id": "life",
     "label": "As Scripture tells it",
+    "portrait": "art/stages/elkanah-life.webp",
     "marks": "“Now there was a certain man of Ramathaim–zophim, of mount Ephraim, and his name was Elkanah, the son of Jeroham, the son of Elihu, the son of Tohu…” (1 Sam 1:1); “Then said Elkanah her husband to her, Hannah, why weepest thou? and why eatest thou not? and why is thy heart grieved? am not I better to thee than…” (1 Sam 1:8)"
    }
   ],
@@ -2261,8 +2151,7 @@
   "era": "Church",
   "books": [
    "Acts",
-   "Jer",
-   "Matt"
+   "Jer"
   ],
   "family": [
    {
@@ -2271,10 +2160,6 @@
    }
   ],
   "timeline": [
-   {
-    "ref": "Jer.38.7",
-    "label": "When Ebed–melech the Ethiopian, one of the eunuchs which was in…"
-   },
    {
     "ref": "Jer.52.25",
     "label": "He took also out of the city an eunuch…"
@@ -2307,7 +2192,7 @@
    {
     "id": "life",
     "label": "As Scripture tells it",
-    "marks": "“Now when Ebed–melech the Ethiopian, one of the eunuchs which was in the king’s house, heard that they had put Jeremiah in the dungeon; the king then…” (Jer 38:7); “He took also out of the city an eunuch, which had the charge of the men of war; and seven men of them that were near the king’s person, which were…” (Jer 52:25)"
+    "marks": "“And he arose and went: and, behold, a man of Ethiopia, an eunuch of great authority under Candace queen of the Ethiopians, who had the charge of all her treasure, and had come to Jerusalem for to worship,” (Acts 8:27); “And as they went on their way, they came unto a certain water: and the eunuch said, See, here is water; what doth hinder me to be baptized?” (Acts 8:36)"
    }
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."

@@ -1,6 +1,8 @@
 {
  "scenes": [
-  "exod-19-32-sinai-golden-calf"
+  "exod-19-32-sinai-golden-calf",
+  "josh-6-jericho",
+  "josh-7-8-ai"
  ],
  "id": "joshua",
  "name": "Joshua",
@@ -503,6 +505,8 @@
  "nave": "Joshua",
  "quoteRef": "Exod.17.9",
  "sceneStages": {
-  "exod-19-32-sinai-golden-calf": "young"
+  "exod-19-32-sinai-golden-calf": "young",
+  "josh-6-jericho": "elder",
+  "josh-7-8-ai": "elder"
  }
 }

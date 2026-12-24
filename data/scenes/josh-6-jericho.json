@@ -1,0 +1,364 @@
+{
+ "id": "josh-6-jericho",
+ "version": 1,
+ "title": "The Fall of Jericho",
+ "ref": "Joshua 6",
+ "deepLink": "#/scene/josh-6-jericho",
+ "picker": "beats",
+ "end": {
+  "eyebrow": "Joshua 6",
+  "title": "The wall fell down flat",
+  "read": "Read Joshua 6"
+ },
+ "book": "Josh",
+ "bookName": "Joshua",
+ "shots": [
+  {
+   "id": "b1",
+   "label": "Jericho Straitly Shut Up",
+   "sub": "Joshua 6:1–2",
+   "art": "art/jericho/josh-6-jericho-b1.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Josh.6.1",
+    "Josh.6.2"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    8,
+    92,
+    86
+   ]
+  },
+  {
+   "id": "b2",
+   "label": "Seven Trumpets of Rams’ Horns",
+   "sub": "Joshua 6:3–5",
+   "art": "art/jericho/josh-6-jericho-b2.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Josh.6.3",
+    "Josh.6.4",
+    "Josh.6.5"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    18,
+    8,
+    70,
+    86
+   ]
+  },
+  {
+   "id": "b3",
+   "label": "Take Up the Ark of the Covenant",
+   "sub": "Joshua 6:6–7",
+   "art": "art/jericho/josh-6-jericho-b3.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Josh.6.6",
+    "Josh.6.7"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    8,
+    6,
+    88,
+    88
+   ]
+  },
+  {
+   "id": "b4",
+   "label": "So the Ark of the Lord Compassed the City",
+   "sub": "Joshua 6:8–11",
+   "art": "art/jericho/josh-6-jericho-b4.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Josh.6.8",
+    "Josh.6.9",
+    "Josh.6.10",
+    "Josh.6.11"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    6,
+    18,
+    90,
+    76
+   ]
+  },
+  {
+   "id": "b5",
+   "label": "So They Did Six Days",
+   "sub": "Joshua 6:12–14",
+   "art": "art/jericho/josh-6-jericho-b5.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Josh.6.12",
+    "Josh.6.13",
+    "Josh.6.14"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    12,
+    92,
+    82
+   ]
+  },
+  {
+   "id": "b6",
+   "label": "Shout; for the Lord Hath Given You the City",
+   "sub": "Joshua 6:15–19",
+   "art": "art/jericho/josh-6-jericho-b6.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Josh.6.15",
+    "Josh.6.16",
+    "Josh.6.17",
+    "Josh.6.18",
+    "Josh.6.19"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    8,
+    10,
+    88,
+    84
+   ]
+  },
+  {
+   "id": "b7",
+   "label": "The Wall Fell Down Flat",
+   "sub": "Joshua 6:20",
+   "art": "art/jericho/josh-6-jericho-b7.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Josh.6.20"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    6,
+    16,
+    90,
+    78
+   ]
+  },
+  {
+   "id": "b8",
+   "label": "With the Edge of the Sword",
+   "sub": "Joshua 6:21",
+   "art": "art/jericho/josh-6-jericho-b8.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Josh.6.21"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    12,
+    28,
+    76,
+    66
+   ]
+  },
+  {
+   "id": "b9",
+   "label": "Bring Out Thence the Woman",
+   "sub": "Joshua 6:22–23",
+   "art": "art/jericho/josh-6-jericho-b9.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Josh.6.22",
+    "Josh.6.23"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    28,
+    16,
+    68,
+    78
+   ]
+  },
+  {
+   "id": "b10",
+   "label": "Joshua Saved Rahab Alive",
+   "sub": "Joshua 6:24–27",
+   "art": "art/jericho/josh-6-jericho-b10.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Josh.6.24",
+    "Josh.6.25",
+    "Josh.6.26",
+    "Josh.6.27"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    8,
+    12,
+    86,
+    82
+   ]
+  }
+ ]
+}

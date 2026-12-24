@@ -1,0 +1,456 @@
+{
+ "id": "judg-4-5-deborah",
+ "version": 1,
+ "title": "Deborah, Barak & Jael",
+ "ref": "Judges 4:1 – 5:31",
+ "deepLink": "#/scene/judg-4-5-deborah",
+ "picker": "beats",
+ "end": {
+  "eyebrow": "Judges 4:1 – 5:31",
+  "title": "The land had rest forty years",
+  "read": "Read Judges 4"
+ },
+ "book": "Judg",
+ "bookName": "Judges",
+ "shots": [
+  {
+   "id": "b1",
+   "label": "Nine Hundred Chariots of Iron",
+   "sub": "Judges 4:1–3",
+   "art": "art/deborah/judg-4-5-deborah-b1.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Judg.4.1",
+    "Judg.4.2",
+    "Judg.4.3"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    2,
+    22,
+    92,
+    74
+   ]
+  },
+  {
+   "id": "b2",
+   "label": "Under the Palm Tree of Deborah",
+   "sub": "Judges 4:4–5",
+   "art": "art/deborah/judg-4-5-deborah-b2.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Judg.4.4",
+    "Judg.4.5"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    22,
+    16,
+    70,
+    80
+   ]
+  },
+  {
+   "id": "b3",
+   "label": "Hath Not the Lord God of Israel Commanded",
+   "sub": "Judges 4:6–7",
+   "art": "art/deborah/judg-4-5-deborah-b3.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Judg.4.6",
+    "Judg.4.7"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    18,
+    12,
+    68,
+    84
+   ]
+  },
+  {
+   "id": "b4",
+   "label": "Into the Hand of a Woman",
+   "sub": "Judges 4:8–10",
+   "art": "art/deborah/judg-4-5-deborah-b4.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Judg.4.8",
+    "Judg.4.9",
+    "Judg.4.10"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    10,
+    12,
+    78,
+    84
+   ]
+  },
+  {
+   "id": "b5",
+   "label": "Unto the River of Kishon",
+   "sub": "Judges 4:11–13",
+   "art": "art/deborah/judg-4-5-deborah-b5.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Judg.4.11",
+    "Judg.4.12",
+    "Judg.4.13"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    40,
+    14,
+    52,
+    82
+   ]
+  },
+  {
+   "id": "b6",
+   "label": "Up; for This Is the Day",
+   "sub": "Judges 4:14",
+   "art": "art/deborah/judg-4-5-deborah-b6.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Judg.4.14"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    10,
+    14,
+    80,
+    82
+   ]
+  },
+  {
+   "id": "b7",
+   "label": "The Lord Discomfited Sisera",
+   "sub": "Judges 4:15–16",
+   "art": "art/deborah/judg-4-5-deborah-b7.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Judg.4.15",
+    "Judg.4.16"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    10,
+    16,
+    76,
+    80
+   ]
+  },
+  {
+   "id": "b8",
+   "label": "Turn In, My Lord, Fear Not",
+   "sub": "Judges 4:17–20",
+   "art": "art/deborah/judg-4-5-deborah-b8.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Judg.4.17",
+    "Judg.4.18",
+    "Judg.4.19",
+    "Judg.4.20"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    14,
+    16,
+    78,
+    80
+   ]
+  },
+  {
+   "id": "b9",
+   "label": "She Went Softly unto Him",
+   "sub": "Judges 4:21",
+   "art": "art/deborah/judg-4-5-deborah-b9.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Judg.4.21"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    14,
+    16,
+    78,
+    80
+   ]
+  },
+  {
+   "id": "b10",
+   "label": "Sisera Lay Dead",
+   "sub": "Judges 4:22–24",
+   "art": "art/deborah/judg-4-5-deborah-b10.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Judg.4.22",
+    "Judg.4.23",
+    "Judg.4.24"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    10,
+    12,
+    82,
+    84
+   ]
+  },
+  {
+   "id": "b11",
+   "label": "Then Sang Deborah and Barak",
+   "sub": "Judges 5:1–23",
+   "art": "art/deborah/judg-4-5-deborah-b11.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Judg.5.1",
+    "Judg.5.2",
+    "Judg.5.3",
+    "Judg.5.4",
+    "Judg.5.5",
+    "Judg.5.6",
+    "Judg.5.7",
+    "Judg.5.8",
+    "Judg.5.9",
+    "Judg.5.10",
+    "Judg.5.11",
+    "Judg.5.12",
+    "Judg.5.13",
+    "Judg.5.14",
+    "Judg.5.15",
+    "Judg.5.16",
+    "Judg.5.17",
+    "Judg.5.18",
+    "Judg.5.19",
+    "Judg.5.20",
+    "Judg.5.21",
+    "Judg.5.22",
+    "Judg.5.23"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    12,
+    88,
+    84
+   ]
+  },
+  {
+   "id": "b12",
+   "label": "The Land Had Rest Forty Years",
+   "sub": "Judges 5:24–31",
+   "art": "art/deborah/judg-4-5-deborah-b12.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Judg.5.24",
+    "Judg.5.25",
+    "Judg.5.26",
+    "Judg.5.27",
+    "Judg.5.28",
+    "Judg.5.29",
+    "Judg.5.30",
+    "Judg.5.31"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    18,
+    16,
+    62,
+    80
+   ]
+  }
+ ]
+}

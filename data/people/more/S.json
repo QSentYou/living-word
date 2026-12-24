@@ -19,7 +19,6 @@
    "Eccl",
    "Song",
    "Prov",
-   "Judg",
    "2Sam"
   ],
   "family": [
@@ -665,10 +664,7 @@
   "books": [
    "1Sam",
    "Jer",
-   "Ps",
-   "Luke",
-   "Judg",
-   "2Kgs"
+   "Ps"
   ],
   "family": [
    {
@@ -989,10 +985,7 @@
   "testament": "OT",
   "era": "Judges",
   "books": [
-   "Judg",
-   "Num",
-   "Exod",
-   "Deut"
+   "Judg"
   ],
   "family": [],
   "timeline": [
@@ -1151,8 +1144,7 @@
   "testament": "NT",
   "era": "Church",
   "books": [
-   "Acts",
-   "Deut"
+   "Acts"
   ],
   "family": [],
   "timeline": [
@@ -1649,6 +1641,7 @@
    {
     "id": "life",
     "label": "As Scripture tells it",
+    "portrait": "art/stages/sisera-life.webp",
     "marks": "“And the Lord sold them into the hand of Jabin king of Canaan, that reigned in Hazor; the captain of whose host was Sisera, which dwelt in Harosheth…” (Judg 4:2); “They fought from heaven; the stars in their courses fought against Sisera.” (Judg 5:20)"
    }
   ],
@@ -2069,18 +2062,6 @@
     "label": "When he defied Israel, Jonathan the son of Shimea the brother…"
    },
    {
-    "ref": "2Sam.23.11",
-    "label": "After him was Shammah the son of Agee the Hararite. And…"
-   },
-   {
-    "ref": "2Sam.23.25",
-    "label": "Shammah the Harodite, Elika the Harodite…"
-   },
-   {
-    "ref": "2Sam.23.33",
-    "label": "Shammah the Hararite, Ahiam the son of Sharar the Hararite…"
-   },
-   {
     "ref": "1Chr.2.13",
     "label": "Jesse begat his firstborn Eliab…"
    },
@@ -2095,35 +2076,22 @@
   "keyRefs": [
    "1Sam.16.9",
    "2Sam.13.3",
-   "2Sam.23.11",
-   "2Sam.23.12",
-   "2Sam.23.25",
    "2Sam.13.32"
   ],
   "label": "",
   "verses": [
    "1Sam.16.9",
-   "1Sam.17.13",
-   "2Sam.23.11",
-   "2Sam.23.12",
-   "2Sam.23.25",
-   "2Sam.23.33",
-   "1Chr.1.37"
+   "1Sam.17.13"
   ],
   "nameVerses": [
    "1Sam.16.9",
-   "1Sam.17.13",
-   "2Sam.23.11",
-   "2Sam.23.12",
-   "2Sam.23.25",
-   "2Sam.23.33",
-   "1Chr.1.37"
+   "1Sam.17.13"
   ],
   "lifeStages": [
    {
     "id": "life",
     "label": "As Scripture tells it",
-    "marks": "“Then Jesse made Shammah to pass by. And he said, Neither hath the Lord chosen this.” (1 Sam 16:9); “And after him was Shammah the son of Agee the Hararite. And the Philistines were gathered together into a troop, where was a piece of ground full of…” (2 Sam 23:11)"
+    "marks": "“Then Jesse made Shammah to pass by. And he said, Neither hath the Lord chosen this.” (1 Sam 16:9)"
    }
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
@@ -2164,38 +2132,13 @@
    {
     "ref": "1Kgs.2.36",
     "label": "The king sent and called for Shimei…"
-   },
-   {
-    "ref": "1Chr.4.26",
-    "label": "Hamuel his son, Zacchur his son…"
-   },
-   {
-    "ref": "1Chr.5.4",
-    "label": "Shemaiah his son, Gog his son…"
-   },
-   {
-    "ref": "1Chr.6.29",
-    "label": "Mahli, Libni his son, Shimei his son…"
-   },
-   {
-    "ref": "1Chr.23.7",
-    "label": "Of the Gershonites were, Laadan…"
-   },
-   {
-    "ref": "1Chr.23.10",
-    "label": "The sons of Shimei were…"
    }
   ],
   "easton": "Shimei",
   "eastonSense": null,
   "nave": "Shimei",
   "keyRefs": [
-   "2Sam.16.5",
-   "1Chr.6.17",
-   "1Chr.6.29",
-   "1Chr.3.19",
-   "1Chr.4.26",
-   "1Chr.4.27"
+   "2Sam.16.5"
   ],
   "label": "",
   "verses": [
@@ -2209,24 +2152,9 @@
    "1Kgs.2.42",
    "1Kgs.2.44",
    "1Kgs.2.46",
-   "1Kgs.4.18",
-   "1Chr.3.19",
-   "1Chr.4.26",
-   "1Chr.4.27",
-   "1Chr.5.4",
-   "1Chr.6.17",
-   "1Chr.6.29",
-   "1Chr.6.42",
    "1Chr.8.21",
    "1Chr.20.7",
-   "1Chr.23.7",
-   "1Chr.23.9",
-   "1Chr.23.10",
    "1Chr.25.3",
-   "1Chr.25.17",
-   "1Chr.27.27",
-   "2Chr.29.14",
-   "2Chr.31.12",
    "2Chr.31.13"
   ],
   "nameVerses": [
@@ -2240,24 +2168,9 @@
    "1Kgs.2.42",
    "1Kgs.2.44",
    "1Kgs.2.46",
-   "1Kgs.4.18",
-   "1Chr.3.19",
-   "1Chr.4.26",
-   "1Chr.4.27",
-   "1Chr.5.4",
-   "1Chr.6.17",
-   "1Chr.6.29",
-   "1Chr.6.42",
    "1Chr.8.21",
    "1Chr.20.7",
-   "1Chr.23.7",
-   "1Chr.23.9",
-   "1Chr.23.10",
    "1Chr.25.3",
-   "1Chr.25.17",
-   "1Chr.27.27",
-   "2Chr.29.14",
-   "2Chr.31.12",
    "2Chr.31.13"
   ],
   "lifeStages": [
@@ -2485,8 +2398,7 @@
   "testament": "OT",
   "era": "Kingdom",
   "books": [
-   "2Kgs",
-   "1Kgs"
+   "2Kgs"
   ],
   "family": [
    {
@@ -2495,10 +2407,6 @@
    }
   ],
   "timeline": [
-   {
-    "ref": "1Kgs.1.3",
-    "label": "They sought for a fair damsel throughout all the coasts of Israel…"
-   },
    {
     "ref": "2Kgs.4.8",
     "label": "It fell on a day…"
@@ -2531,7 +2439,7 @@
    {
     "id": "life",
     "label": "As Scripture tells it",
-    "marks": "“So they sought for a fair damsel throughout all the coasts of Israel, and found Abishag a Shunammite, and brought her to the king.” (1 Kgs 1:3); “And it fell on a day, that Elisha passed to Shunem, where was a great woman; and she constrained him to eat bread. And so it was, that as oft as he…” (2 Kgs 4:8)"
+    "marks": "“So she went and came unto the man of God to mount Carmel. And it came to pass, when the man of God saw her afar off, that he said to Gehazi his servant, Behold, yonder is that Shunammite:” (2 Kgs 4:25); “And it fell on a day, that Elisha passed to Shunem, where was a great woman; and she constrained him to eat bread. And so it was, that as oft as he…” (2 Kgs 4:8)"
    }
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
@@ -2872,9 +2780,7 @@
   "testament": "NT",
   "era": "Church",
   "books": [
-   "Gen",
-   "Num",
-   "Luke"
+   "Acts"
   ],
   "family": [],
   "timeline": [

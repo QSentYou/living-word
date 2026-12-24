@@ -108,16 +108,10 @@
    "2Sam",
    "1Kgs",
    "2Chr",
-   "1Chr",
-   "Luke",
-   "Ezra"
+   "1Chr"
   ],
   "family": [],
   "timeline": [
-   {
-    "ref": "2Sam.5.14",
-    "label": "Shammua, and Shobab, and Nathan…"
-   },
    {
     "ref": "2Sam.7.2",
     "label": "That the king said unto Nathan the prophet…"
@@ -137,12 +131,10 @@
   "keyRefs": [
    "2Sam.7.2",
    "2Sam.7.3",
-   "2Sam.7.17",
-   "2Sam.5.14"
+   "2Sam.7.17"
   ],
   "label": "",
   "verses": [
-   "2Sam.5.14",
    "2Sam.7.2",
    "2Sam.7.3",
    "2Sam.7.4",
@@ -153,7 +145,6 @@
    "2Sam.12.13",
    "2Sam.12.15",
    "2Sam.12.25",
-   "2Sam.23.36",
    "1Kgs.1.8",
    "1Kgs.1.10",
    "1Kgs.1.11",
@@ -166,23 +157,15 @@
    "1Kgs.1.44",
    "1Kgs.1.45",
    "1Kgs.4.5",
-   "1Chr.2.36",
-   "1Chr.3.5",
-   "1Chr.11.38",
-   "1Chr.14.4",
    "1Chr.17.1",
    "1Chr.17.2",
    "1Chr.17.3",
    "1Chr.17.15",
    "1Chr.29.29",
    "2Chr.9.29",
-   "2Chr.29.25",
-   "Ezra.8.16",
-   "Ezra.10.39",
-   "Luke.3.31"
+   "2Chr.29.25"
   ],
   "nameVerses": [
-   "2Sam.5.14",
    "2Sam.7.2",
    "2Sam.7.3",
    "2Sam.7.4",
@@ -193,7 +176,6 @@
    "2Sam.12.13",
    "2Sam.12.15",
    "2Sam.12.25",
-   "2Sam.23.36",
    "1Kgs.1.8",
    "1Kgs.1.10",
    "1Kgs.1.11",
@@ -206,27 +188,20 @@
    "1Kgs.1.44",
    "1Kgs.1.45",
    "1Kgs.4.5",
-   "1Chr.2.36",
-   "1Chr.3.5",
-   "1Chr.11.38",
-   "1Chr.14.4",
    "1Chr.17.1",
    "1Chr.17.2",
    "1Chr.17.3",
    "1Chr.17.15",
    "1Chr.29.29",
    "2Chr.9.29",
-   "2Chr.29.25",
-   "Ezra.8.16",
-   "Ezra.10.39",
-   "Luke.3.31"
+   "2Chr.29.25"
   ],
   "quoteRef": "2Sam.7.2",
   "lifeStages": [
    {
     "id": "life",
     "label": "As Scripture tells it",
-    "marks": "“And these be the names of those that were born unto him in Jerusalem; Shammua, and Shobab, and Nathan, and Solomon,” (2 Sam 5:14); “That the king said unto Nathan the prophet, See now, I dwell in an house of cedar, but the ark of God dwelleth within curtains.” (2 Sam 7:2)"
+    "marks": "“That the king said unto Nathan the prophet, See now, I dwell in an house of cedar, but the ark of God dwelleth within curtains.” (2 Sam 7:2)"
    }
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
@@ -338,6 +313,7 @@
    {
     "id": "life",
     "label": "As Scripture tells it",
+    "portrait": "art/stages/naomi-life.webp",
     "marks": "“And the name of the man was Elimelech, and the name of his wife Naomi, and the name of his two sons Mahlon and Chilion, Ephrathites of…” (Ruth 1:2); “And she said unto them, Call me not Naomi, call me Mara: for the Almighty hath dealt very bitterly with me.” (Ruth 1:20)"
    }
   ],
@@ -851,7 +827,6 @@
   "era": "Patriarchs",
   "books": [
    "Gen",
-   "Luke",
    "Josh"
   ],
   "family": [
@@ -868,10 +843,6 @@
    {
     "ref": "Gen.11.1",
     "label": "The whole earth was of one language…"
-   },
-   {
-    "ref": "Gen.11.22",
-    "label": "Serug lived thirty years, and begat Nahor…"
    },
    {
     "ref": "Gen.11.27",
@@ -909,16 +880,11 @@
    "Gen.11.1",
    "Gen.22.1",
    "Gen.24.1",
-   "Gen.11.22",
    "Gen.11.26",
    "Gen.11.27"
   ],
   "label": "",
   "verses": [
-   "Gen.11.22",
-   "Gen.11.23",
-   "Gen.11.24",
-   "Gen.11.25",
    "Gen.11.26",
    "Gen.11.27",
    "Gen.11.29",
@@ -931,14 +897,9 @@
    "Gen.24.47",
    "Gen.29.5",
    "Gen.31.53",
-   "Josh.24.2",
-   "Luke.3.34"
+   "Josh.24.2"
   ],
   "nameVerses": [
-   "Gen.11.22",
-   "Gen.11.23",
-   "Gen.11.24",
-   "Gen.11.25",
    "Gen.11.26",
    "Gen.11.27",
    "Gen.11.29",
@@ -951,15 +912,14 @@
    "Gen.24.47",
    "Gen.29.5",
    "Gen.31.53",
-   "Josh.24.2",
-   "Luke.3.34"
+   "Josh.24.2"
   ],
   "quoteRef": "Gen.11.26",
   "lifeStages": [
    {
     "id": "life",
     "label": "As Scripture tells it",
-    "marks": "“And Serug lived thirty years, and begat Nahor:” (Gen 11:22); “Now these are the generations of Terah: Terah begat Abram, Nahor, and Haran; and Haran begat Lot.” (Gen 11:27)"
+    "marks": "“Now these are the generations of Terah: Terah begat Abram, Nahor, and Haran; and Haran begat Lot.” (Gen 11:27)"
    }
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
@@ -979,8 +939,7 @@
   "era": "Kingdom",
   "books": [
    "1Kgs",
-   "2Kgs",
-   "Ps"
+   "2Kgs"
   ],
   "family": [
    {
@@ -1354,7 +1313,7 @@
    {
     "id": "life",
     "label": "As Scripture tells it",
-    "marks": "“And the saying pleased the whole multitude: and they chose Stephen, a man full of faith and of the Holy Ghost, and Philip, and Prochorus, and…” (Acts 6:5)"
+    "marks": "“And the saying pleased the whole multitude: and they chose Stephen, a man full of faith and of the Holy Ghost, and Philip, and Prochorus, and Nicanor, and Timon, and Parmenas, and Nicolas a proselyte of Antioch:” (Acts 6:5)"
    }
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
@@ -1404,7 +1363,7 @@
    {
     "id": "life",
     "label": "As Scripture tells it",
-    "marks": "“And the saying pleased the whole multitude: and they chose Stephen, a man full of faith and of the Holy Ghost, and Philip, and Prochorus, and…” (Acts 6:5)"
+    "marks": "“And the saying pleased the whole multitude: and they chose Stephen, a man full of faith and of the Holy Ghost, and Philip, and Prochorus, and Nicanor, and Timon, and Parmenas, and Nicolas a proselyte of Antioch:” (Acts 6:5)"
    }
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."

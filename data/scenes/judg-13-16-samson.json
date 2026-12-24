@@ -1,0 +1,497 @@
+{
+ "id": "judg-13-16-samson",
+ "version": 1,
+ "title": "Samson",
+ "ref": "Judges 13:1 – 16:31",
+ "deepLink": "#/scene/judg-13-16-samson",
+ "picker": "beats",
+ "end": {
+  "eyebrow": "Judges 13:1 – 16:31",
+  "title": "O Lord GOD, remember me, I pray thee",
+  "read": "Read Judges 13"
+ },
+ "book": "Judg",
+ "bookName": "Judges",
+ "shots": [
+  {
+   "id": "b1",
+   "label": "A Nazarite unto God from the Womb",
+   "sub": "Judges 13:1–7",
+   "art": "art/samson/judg-13-16-samson-b1.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Judg.13.1",
+    "Judg.13.2",
+    "Judg.13.3",
+    "Judg.13.4",
+    "Judg.13.5",
+    "Judg.13.6",
+    "Judg.13.7"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    14,
+    6,
+    72,
+    88
+   ]
+  },
+  {
+   "id": "b2",
+   "label": "Ascended in the Flame of the Altar",
+   "sub": "Judges 13:8–25",
+   "art": "art/samson/judg-13-16-samson-b2.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Judg.13.8",
+    "Judg.13.9",
+    "Judg.13.10",
+    "Judg.13.11",
+    "Judg.13.12",
+    "Judg.13.13",
+    "Judg.13.14",
+    "Judg.13.15",
+    "Judg.13.16",
+    "Judg.13.17",
+    "Judg.13.18",
+    "Judg.13.19",
+    "Judg.13.20",
+    "Judg.13.21",
+    "Judg.13.22",
+    "Judg.13.23",
+    "Judg.13.24",
+    "Judg.13.25"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    16,
+    8,
+    60,
+    84
+   ]
+  },
+  {
+   "id": "b3",
+   "label": "A Young Lion Roared against Him",
+   "sub": "Judges 14:1–9",
+   "art": "art/samson/judg-13-16-samson-b3.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Judg.14.1",
+    "Judg.14.2",
+    "Judg.14.3",
+    "Judg.14.4",
+    "Judg.14.5",
+    "Judg.14.6",
+    "Judg.14.7",
+    "Judg.14.8",
+    "Judg.14.9"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    14,
+    6,
+    78,
+    88
+   ]
+  },
+  {
+   "id": "b4",
+   "label": "Out of the Strong Came Forth Sweetness",
+   "sub": "Judges 14:10–20",
+   "art": "art/samson/judg-13-16-samson-b4.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Judg.14.10",
+    "Judg.14.11",
+    "Judg.14.12",
+    "Judg.14.13",
+    "Judg.14.14",
+    "Judg.14.15",
+    "Judg.14.16",
+    "Judg.14.17",
+    "Judg.14.18",
+    "Judg.14.19",
+    "Judg.14.20"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    6,
+    6,
+    88,
+    88
+   ]
+  },
+  {
+   "id": "b5",
+   "label": "Three Hundred Foxes, and Firebrands",
+   "sub": "Judges 15:1–8",
+   "art": "art/samson/judg-13-16-samson-b5.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Judg.15.1",
+    "Judg.15.2",
+    "Judg.15.3",
+    "Judg.15.4",
+    "Judg.15.5",
+    "Judg.15.6",
+    "Judg.15.7",
+    "Judg.15.8"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    12,
+    8,
+    80,
+    86
+   ]
+  },
+  {
+   "id": "b6",
+   "label": "With the Jawbone of an Ass",
+   "sub": "Judges 15:9–20",
+   "art": "art/samson/judg-13-16-samson-b6.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Judg.15.9",
+    "Judg.15.10",
+    "Judg.15.11",
+    "Judg.15.12",
+    "Judg.15.13",
+    "Judg.15.14",
+    "Judg.15.15",
+    "Judg.15.16",
+    "Judg.15.17",
+    "Judg.15.18",
+    "Judg.15.19",
+    "Judg.15.20"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    12,
+    8,
+    82,
+    86
+   ]
+  },
+  {
+   "id": "b7",
+   "label": "The Doors of the Gate of the City",
+   "sub": "Judges 16:1–3",
+   "art": "art/samson/judg-13-16-samson-b7.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Judg.16.1",
+    "Judg.16.2",
+    "Judg.16.3"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    20,
+    6,
+    62,
+    88
+   ]
+  },
+  {
+   "id": "b8",
+   "label": "Wherein Thy Great Strength Lieth",
+   "sub": "Judges 16:4–14",
+   "art": "art/samson/judg-13-16-samson-b8.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Judg.16.4",
+    "Judg.16.5",
+    "Judg.16.6",
+    "Judg.16.7",
+    "Judg.16.8",
+    "Judg.16.9",
+    "Judg.16.10",
+    "Judg.16.11",
+    "Judg.16.12",
+    "Judg.16.13",
+    "Judg.16.14"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    6,
+    6,
+    86,
+    88
+   ]
+  },
+  {
+   "id": "b9",
+   "label": "He Told Her All His Heart",
+   "sub": "Judges 16:15–19",
+   "art": "art/samson/judg-13-16-samson-b9.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Judg.16.15",
+    "Judg.16.16",
+    "Judg.16.17",
+    "Judg.16.18",
+    "Judg.16.19"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    8,
+    8,
+    82,
+    86
+   ]
+  },
+  {
+   "id": "b10",
+   "label": "He Did Grind in the Prison House",
+   "sub": "Judges 16:20–22",
+   "art": "art/samson/judg-13-16-samson-b10.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Judg.16.20",
+    "Judg.16.21",
+    "Judg.16.22"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    12,
+    8,
+    60,
+    86
+   ]
+  },
+  {
+   "id": "b11",
+   "label": "They Set Him between the Pillars",
+   "sub": "Judges 16:23–27",
+   "art": "art/samson/judg-13-16-samson-b11.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Judg.16.23",
+    "Judg.16.24",
+    "Judg.16.25",
+    "Judg.16.26",
+    "Judg.16.27"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    8,
+    12,
+    84,
+    82
+   ]
+  },
+  {
+   "id": "b12",
+   "label": "Let Me Die with the Philistines",
+   "sub": "Judges 16:28–31",
+   "art": "art/samson/judg-13-16-samson-b12.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Judg.16.28",
+    "Judg.16.29",
+    "Judg.16.30",
+    "Judg.16.31"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    16,
+    10,
+    68,
+    84
+   ]
+  }
+ ]
+}

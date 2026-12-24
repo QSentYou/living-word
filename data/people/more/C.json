@@ -94,12 +94,10 @@
    "Josh.21.12",
    "1Sam.25.3",
    "1Chr.2.9",
-   "1Chr.2.18",
    "1Chr.2.19",
    "1Chr.2.24",
    "1Chr.2.48",
    "1Chr.2.49",
-   "1Chr.2.50",
    "1Chr.4.15",
    "1Chr.6.56"
   ],
@@ -126,12 +124,10 @@
    "Josh.21.12",
    "1Sam.25.3",
    "1Chr.2.9",
-   "1Chr.2.18",
    "1Chr.2.19",
    "1Chr.2.24",
    "1Chr.2.48",
    "1Chr.2.49",
-   "1Chr.2.50",
    "1Chr.4.15",
    "1Chr.6.56"
   ],
@@ -446,10 +442,6 @@
     "label": "Enos lived ninety years, and begat Cainan…"
    },
    {
-    "ref": "Luke.3.36",
-    "label": "Which was the son of Cainan…"
-   },
-   {
     "ref": "Luke.3.37",
     "label": "Which was the son of Mathusala…"
    }
@@ -459,7 +451,6 @@
   "nave": "Cainan",
   "keyRefs": [
    "Gen.5.9",
-   "Luke.3.36",
    "Luke.3.37"
   ],
   "label": "",
@@ -469,7 +460,6 @@
    "Gen.5.12",
    "Gen.5.13",
    "Gen.5.14",
-   "Luke.3.36",
    "Luke.3.37"
   ],
   "nameVerses": [
@@ -478,14 +468,13 @@
    "Gen.5.12",
    "Gen.5.13",
    "Gen.5.14",
-   "Luke.3.36",
    "Luke.3.37"
   ],
   "lifeStages": [
    {
     "id": "life",
     "label": "As Scripture tells it",
-    "marks": "“And Enos lived ninety years, and begat Cainan:” (Gen 5:9); “Which was the son of Cainan, which was the son of Arphaxad, which was the son of Sem, which was the son of Noe, which was the son of Lamech,” (Luke 3:36)"
+    "marks": "“And Enos lived ninety years, and begat Cainan:” (Gen 5:9)"
    }
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."

@@ -72,8 +72,7 @@
   "era": "Kingdom",
   "books": [
    "Ps",
-   "1Sam",
-   "Josh"
+   "1Sam"
   ],
   "family": [
    {
@@ -115,7 +114,7 @@
    {
     "id": "life",
     "label": "As Scripture tells it",
-    "marks": "“Then said Saul unto his servants, Seek me a woman that hath a familiar spirit, that I may go to her, and enquire of her. And his servants said to…” (1 Sam 28:7); “Do unto them as unto the Midianites; as to Sisera, as to Jabin, at the brook of Kison:” (Ps 83:9)"
+    "marks": "“Then said Saul unto his servants, Seek me a woman that hath a familiar spirit, that I may go to her, and enquire of her. And his servants said to…” (1 Sam 28:7); “And when the woman saw Samuel, she cried with a loud voice: and the woman spake to Saul, saying, Why hast thou deceived me? for thou art Saul.” (1 Sam 28:12)"
    }
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."

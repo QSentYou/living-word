@@ -245,6 +245,134 @@
     "file": "data/scenes/gen-22-abraham-isaac.json"
   },
   {
+    "id": "josh-6-jericho",
+    "title": "The Fall of Jericho",
+    "status": "ready",
+    "ranges": [
+      [
+        "Josh",
+        6,
+        1,
+        6,
+        27
+      ]
+    ],
+    "deepLink": "#/scene/josh-6-jericho",
+    "file": "data/scenes/josh-6-jericho.json"
+  },
+  {
+    "id": "josh-7-8-ai",
+    "title": "Achan and the Taking of Ai",
+    "status": "ready",
+    "ranges": [
+      [
+        "Josh",
+        7,
+        1,
+        8,
+        29
+      ]
+    ],
+    "deepLink": "#/scene/josh-7-8-ai",
+    "file": "data/scenes/josh-7-8-ai.json"
+  },
+  {
+    "id": "judg-4-5-deborah",
+    "title": "Deborah, Barak & Jael",
+    "status": "ready",
+    "ranges": [
+      [
+        "Judg",
+        4,
+        1,
+        5,
+        31
+      ]
+    ],
+    "deepLink": "#/scene/judg-4-5-deborah",
+    "file": "data/scenes/judg-4-5-deborah.json"
+  },
+  {
+    "id": "judg-6-7-gideon",
+    "title": "Gideon",
+    "status": "ready",
+    "ranges": [
+      [
+        "Judg",
+        6,
+        1,
+        7,
+        25
+      ]
+    ],
+    "deepLink": "#/scene/judg-6-7-gideon",
+    "file": "data/scenes/judg-6-7-gideon.json"
+  },
+  {
+    "id": "judg-13-16-samson",
+    "title": "Samson",
+    "status": "ready",
+    "ranges": [
+      [
+        "Judg",
+        13,
+        1,
+        16,
+        31
+      ]
+    ],
+    "deepLink": "#/scene/judg-13-16-samson",
+    "file": "data/scenes/judg-13-16-samson.json"
+  },
+  {
+    "id": "ruth-1-4-ruth",
+    "title": "Ruth",
+    "status": "ready",
+    "ranges": [
+      [
+        "Ruth",
+        1,
+        1,
+        4,
+        22
+      ]
+    ],
+    "deepLink": "#/scene/ruth-1-4-ruth",
+    "file": "data/scenes/ruth-1-4-ruth.json"
+  },
+  {
+    "id": "1sam-1-3-samuel-call",
+    "title": "Hannah & the Call of Samuel",
+    "status": "ready",
+    "ranges": [
+      [
+        "1Sam",
+        1,
+        1,
+        3,
+        21
+      ]
+    ],
+    "deepLink": "#/scene/1sam-1-3-samuel-call",
+    "file": "data/scenes/1sam-1-3-samuel-call.json"
+  },
+  {
+    "id": "1sam-16-david-anointed",
+    "title": "David Anointed at Bethlehem",
+    "status": "ready",
+    "ranges": [
+      [
+        "1Sam",
+        16,
+        1,
+        16,
+        23
+      ]
+    ],
+    "deepLink": "#/scene/1sam-16-david-anointed",
+    "file": "data/scenes/1sam-16-david-anointed.json"
+  },
+  {
     "id": "1sam-17-david-goliath",
     "title": "David and Goliath",
     "status": "ready",
@@ -259,6 +387,45 @@
     ],
     "deepLink": "#/scene/1sam-17-david-goliath",
     "file": "data/scenes/1sam-17-david-goliath.json"
+  },
+  {
+    "id": "1kgs-3-8-solomon",
+    "title": "Solomon's Wisdom & Temple",
+    "status": "ready",
+    "ranges": [
+      [
+        "1Kgs",
+        3,
+        3,
+        3,
+        28
+      ],
+      [
+        "1Kgs",
+        8,
+        1,
+        8,
+        66
+      ]
+    ],
+    "deepLink": "#/scene/1kgs-3-8-solomon",
+    "file": "data/scenes/1kgs-3-8-solomon.json"
+  },
+  {
+    "id": "1kgs-18-elijah-carmel",
+    "title": "Elijah on Mount Carmel",
+    "status": "ready",
+    "ranges": [
+      [
+        "1Kgs",
+        18,
+        1,
+        18,
+        46
+      ]
+    ],
+    "deepLink": "#/scene/1kgs-18-elijah-carmel",
+    "file": "data/scenes/1kgs-18-elijah-carmel.json"
   },
   {
     "id": "dan-6-daniel",

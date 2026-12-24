@@ -14,9 +14,7 @@
   "era": "Kingdom",
   "books": [
    "2Sam",
-   "1Kgs",
-   "Exod",
-   "Rom"
+   "1Kgs"
   ],
   "family": [
    {
@@ -379,8 +377,7 @@
    "1Kgs",
    "2Kgs",
    "2Chr",
-   "Mic",
-   "Jer"
+   "Mic"
   ],
   "family": [
    {
@@ -412,10 +409,6 @@
    {
     "ref": "2Chr.22.3",
     "label": "He also walked in the ways of the house of Ahab…"
-   },
-   {
-    "ref": "Jer.29.21",
-    "label": "Thus saith the Lord of hosts…"
    }
   ],
   "easton": "Ahab",
@@ -426,8 +419,7 @@
    "1Kgs.21.19",
    "2Kgs.8.18",
    "2Chr.22.3",
-   "Mic.6.16",
-   "Jer.29.21"
+   "Mic.6.16"
   ],
   "label": "",
   "verses": [
@@ -519,8 +511,6 @@
    "2Chr.22.6",
    "2Chr.22.7",
    "2Chr.22.8",
-   "Jer.29.21",
-   "Jer.29.22",
    "Mic.6.16"
   ],
   "nameVerses": [
@@ -612,14 +602,13 @@
    "2Chr.22.6",
    "2Chr.22.7",
    "2Chr.22.8",
-   "Jer.29.21",
-   "Jer.29.22",
    "Mic.6.16"
   ],
   "lifeStages": [
    {
     "id": "life",
     "label": "As Scripture tells it",
+    "portrait": "art/stages/ahab-life.webp",
     "marks": "“For the statutes of Omri are kept, and all the works of the house of Ahab, and ye walk in their counsels; that I should make thee a desolation, and…” (Mic 6:16); “And he walked in the way of the kings of Israel, as did the house of Ahab: for the daughter of Ahab was his wife: and he did evil in the sight of the…” (2 Kgs 8:18)"
    }
   ],
@@ -1749,7 +1738,7 @@
    {
     "id": "life",
     "label": "As Scripture tells it",
-    "marks": "“Now among these were of the children of Judah, Daniel, Hananiah, Mishael, and Azariah:” (Dan 1:6); “Unto whom the prince of the eunuchs gave names: for he gave unto Daniel the name of Belteshazzar; and to Hananiah, of Shadrach; and to Mishael, of…” (Dan 1:7)"
+    "marks": "“Now among these were of the children of Judah, Daniel, Hananiah, Mishael, and Azariah:” (Dan 1:6); “Unto whom the prince of the eunuchs gave names: for he gave unto Daniel the name of Belteshazzar; and to Hananiah, of Shadrach; and to Mishael, of Meshach; and to Azariah, of Abed–nego.” (Dan 1:7)"
    }
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
@@ -2217,8 +2206,7 @@
   "era": "Gospels",
   "books": [
    "John",
-   "Luke",
-   "Num"
+   "Luke"
   ],
   "family": [
    {
@@ -2473,6 +2461,7 @@
    {
     "id": "life",
     "label": "As Scripture tells it",
+    "portrait": "art/stages/achan-life.webp",
     "marks": "“But the children of Israel committed a trespass in the accursed thing: for Achan, the son of Carmi, the son of Zabdi, the son of Zerah, of the tribe…” (Josh 7:1); “Did not Achan the son of Zerah commit a trespass in the accursed thing, and wrath fell on all the congregation of Israel? and that man perished not…” (Josh 22:20)"
    }
   ],
@@ -2531,7 +2520,7 @@
    {
     "id": "life",
     "label": "As Scripture tells it",
-    "marks": "“His body shall not remain all night upon the tree, but thou shalt in any wise bury him that day; (for he that is hanged is accursed of God;) that thy…” (Deut 21:23); “Now it came to pass, when Adoni–zedek king of Jerusalem had heard how Joshua had taken Ai, and had utterly destroyed it; as he had done to Jericho…” (Josh 10:1)"
+    "marks": "“Wherefore Adoni–zedek king of Jerusalem sent unto Hoham king of Hebron, and unto Piram king of Jarmuth, and unto Japhia king of Lachish, and unto Debir king of Eglon, saying,” (Josh 10:3); “Now it came to pass, when Adoni–zedek king of Jerusalem had heard how Joshua had taken Ai, and had utterly destroyed it; as he had done to Jericho…” (Josh 10:1)"
    }
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
@@ -2551,8 +2540,7 @@
   "era": "Kingdom",
   "books": [
    "1Sam",
-   "1Chr",
-   "2Sam"
+   "1Chr"
   ],
   "family": [
    {
@@ -2565,10 +2553,6 @@
    }
   ],
   "timeline": [
-   {
-    "ref": "1Sam.7.1",
-    "label": "The men of Kirjath–jearim came…"
-   },
    {
     "ref": "1Sam.7.2",
     "label": "It came to pass, while the ark abode in Kirjath–jearim…"
@@ -2584,18 +2568,6 @@
    {
     "ref": "1Sam.17.13",
     "label": "The names of his three sons that went to the battle…"
-   },
-   {
-    "ref": "1Sam.31.2",
-    "label": "The Philistines slew Jonathan, and Abinadab…"
-   },
-   {
-    "ref": "1Chr.10.2",
-    "label": "The Philistines slew Jonathan, and Abinadab…"
-   },
-   {
-    "ref": "1Chr.13.7",
-    "label": "They carried the ark of God in a new cart out…"
    }
   ],
   "easton": "Abinadab",
@@ -2603,45 +2575,27 @@
   "nave": "Abinadab",
   "keyRefs": [
    "1Sam.16.8",
-   "1Sam.7.1",
    "1Sam.7.2",
    "1Sam.17.13",
-   "1Sam.31.2",
    "1Sam.14.49"
   ],
   "label": "",
   "verses": [
-   "1Sam.7.1",
    "1Sam.16.8",
    "1Sam.17.13",
-   "1Sam.31.2",
-   "2Sam.6.3",
-   "2Sam.6.4",
-   "1Chr.2.13",
-   "1Chr.8.33",
-   "1Chr.9.39",
-   "1Chr.10.2",
-   "1Chr.13.7"
+   "1Chr.2.13"
   ],
   "nameVerses": [
-   "1Sam.7.1",
    "1Sam.16.8",
    "1Sam.17.13",
-   "1Sam.31.2",
-   "2Sam.6.3",
-   "2Sam.6.4",
-   "1Chr.2.13",
-   "1Chr.8.33",
-   "1Chr.9.39",
-   "1Chr.10.2",
-   "1Chr.13.7"
+   "1Chr.2.13"
   ],
   "quoteRef": "1Sam.16.8",
   "lifeStages": [
    {
     "id": "life",
     "label": "As Scripture tells it",
-    "marks": "“And the men of Kirjath–jearim came, and fetched up the ark of the Lord, and brought it into the house of Abinadab in the hill, and sanctified Eleazar…” (1 Sam 7:1); “Then Jesse called Abinadab, and made him pass before Samuel. And he said, Neither hath the Lord chosen this.” (1 Sam 16:8)"
+    "marks": "“Then Jesse called Abinadab, and made him pass before Samuel. And he said, Neither hath the Lord chosen this.” (1 Sam 16:8)"
    }
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
@@ -2670,10 +2624,6 @@
    }
   ],
   "timeline": [
-   {
-    "ref": "1Sam.14.50",
-    "label": "The name of Saul’s wife was Ahinoam…"
-   },
    {
     "ref": "1Sam.25.43",
     "label": "David also took Ahinoam of Jezreel…"
@@ -2704,14 +2654,12 @@
   "nave": "Ahinoam",
   "keyRefs": [
    "1Sam.25.43",
-   "1Sam.14.50",
    "1Sam.27.3",
    "1Sam.30.5",
    "1Sam.30.18"
   ],
   "label": "",
   "verses": [
-   "1Sam.14.50",
    "1Sam.25.43",
    "1Sam.27.3",
    "1Sam.30.5",
@@ -2719,7 +2667,6 @@
    "2Sam.3.2"
   ],
   "nameVerses": [
-   "1Sam.14.50",
    "1Sam.25.43",
    "1Sam.27.3",
    "1Sam.30.5",
@@ -2731,7 +2678,7 @@
    {
     "id": "life",
     "label": "As Scripture tells it",
-    "marks": "“And the name of Saul’s wife was Ahinoam, the daughter of Ahimaaz: and the name of the captain of his host was Abner, the son of Ner, Saul’s uncle.” (1 Sam 14:50); “David also took Ahinoam of Jezreel; and they were also both of them his wives.” (1 Sam 25:43)"
+    "marks": "“David also took Ahinoam of Jezreel; and they were also both of them his wives.” (1 Sam 25:43)"
    }
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
@@ -2835,8 +2782,7 @@
   "era": "Kingdom",
   "books": [
    "1Kgs",
-   "2Sam",
-   "2Chr"
+   "2Sam"
   ],
   "family": [
    {
@@ -2907,8 +2853,7 @@
    "1Kgs.2.23",
    "1Kgs.2.24",
    "1Kgs.2.25",
-   "1Kgs.2.28",
-   "2Chr.17.8"
+   "1Kgs.2.28"
   ],
   "nameVerses": [
    "2Sam.3.4",
@@ -2937,8 +2882,7 @@
    "1Kgs.2.23",
    "1Kgs.2.24",
    "1Kgs.2.25",
-   "1Kgs.2.28",
-   "2Chr.17.8"
+   "1Kgs.2.28"
   ],
   "lifeStages": [
    {
@@ -3086,8 +3030,7 @@
   "era": "Kingdom",
   "books": [
    "2Sam",
-   "1Chr",
-   "2Chr"
+   "1Chr"
   ],
   "family": [
    {
@@ -3158,9 +3101,7 @@
    "2Sam.23.24",
    "1Chr.2.16",
    "1Chr.11.26",
-   "1Chr.27.7",
-   "2Chr.17.8",
-   "2Chr.31.13"
+   "1Chr.27.7"
   ],
   "nameVerses": [
    "2Sam.2.18",
@@ -3176,9 +3117,7 @@
    "2Sam.23.24",
    "1Chr.2.16",
    "1Chr.11.26",
-   "1Chr.27.7",
-   "2Chr.17.8",
-   "2Chr.31.13"
+   "1Chr.27.7"
   ],
   "lifeStages": [
    {
@@ -3289,9 +3228,7 @@
   "testament": "OT",
   "era": "Kingdom",
   "books": [
-   "1Kgs",
-   "1Chr",
-   "1Sam"
+   "1Kgs"
   ],
   "family": [
    {
@@ -3300,10 +3237,6 @@
    }
   ],
   "timeline": [
-   {
-    "ref": "1Kgs.4.3",
-    "label": "Elihoreph and Ahiah, the sons of Shisha…"
-   },
    {
     "ref": "1Kgs.11.29",
     "label": "It came to pass at that time when Jeroboam went out…"
@@ -3315,22 +3248,6 @@
    {
     "ref": "1Kgs.14.3",
     "label": "Take with thee ten loaves…"
-   },
-   {
-    "ref": "1Kgs.15.27",
-    "label": "Baasha the son of Ahijah…"
-   },
-   {
-    "ref": "1Kgs.15.33",
-    "label": "In the third year of Asa king of Judah began Baasha…"
-   },
-   {
-    "ref": "1Chr.8.7",
-    "label": "Naaman, and Ahiah, and Gera…"
-   },
-   {
-    "ref": "1Chr.11.36",
-    "label": "Hepher the Mecherathite, Ahijah the Pelonite…"
    }
   ],
   "easton": "Ahijah",
@@ -3338,7 +3255,6 @@
   "nave": "Ahijah",
   "keyRefs": [
    "1Kgs.11.29",
-   "1Kgs.4.3",
    "1Kgs.14.2",
    "1Kgs.11.31",
    "1Kgs.14.6",
@@ -3346,9 +3262,6 @@
   ],
   "label": "",
   "verses": [
-   "1Sam.14.3",
-   "1Sam.14.18",
-   "1Kgs.4.3",
    "1Kgs.11.29",
    "1Kgs.11.30",
    "1Kgs.12.15",
@@ -3357,19 +3270,9 @@
    "1Kgs.14.5",
    "1Kgs.14.6",
    "1Kgs.14.18",
-   "1Kgs.15.27",
-   "1Kgs.15.29",
-   "1Kgs.15.33",
-   "1Kgs.21.22",
-   "1Chr.2.25",
-   "1Chr.8.7",
-   "1Chr.11.36",
-   "1Chr.26.20"
+   "1Kgs.15.29"
   ],
   "nameVerses": [
-   "1Sam.14.3",
-   "1Sam.14.18",
-   "1Kgs.4.3",
    "1Kgs.11.29",
    "1Kgs.11.30",
    "1Kgs.12.15",
@@ -3378,14 +3281,7 @@
    "1Kgs.14.5",
    "1Kgs.14.6",
    "1Kgs.14.18",
-   "1Kgs.15.27",
-   "1Kgs.15.29",
-   "1Kgs.15.33",
-   "1Kgs.21.22",
-   "1Chr.2.25",
-   "1Chr.8.7",
-   "1Chr.11.36",
-   "1Chr.26.20"
+   "1Kgs.15.29"
   ],
   "quoteRef": "1Kgs.11.29",
   "lifeStages": [
@@ -3412,8 +3308,7 @@
   "era": "Kingdom",
   "books": [
    "2Kgs",
-   "2Chr",
-   "Ezra"
+   "2Chr"
   ],
   "family": [
    {
@@ -3492,8 +3387,7 @@
    "2Chr.23.13",
    "2Chr.23.15",
    "2Chr.23.21",
-   "2Chr.24.7",
-   "Ezra.8.7"
+   "2Chr.24.7"
   ],
   "nameVerses": [
    "2Kgs.8.26",
@@ -3512,8 +3406,7 @@
    "2Chr.23.13",
    "2Chr.23.15",
    "2Chr.23.21",
-   "2Chr.24.7",
-   "Ezra.8.7"
+   "2Chr.24.7"
   ],
   "quoteRef": "2Kgs.11.1",
   "lifeStages": [
@@ -3615,8 +3508,6 @@
    "2Kgs.15.1",
    "2Kgs.15.3",
    "1Chr.3.12",
-   "1Chr.4.34",
-   "1Chr.6.45",
    "2Chr.24.27",
    "2Chr.25.1",
    "2Chr.25.3",
@@ -3659,8 +3550,6 @@
    "2Kgs.15.1",
    "2Kgs.15.3",
    "1Chr.3.12",
-   "1Chr.4.34",
-   "1Chr.6.45",
    "2Chr.24.27",
    "2Chr.25.1",
    "2Chr.25.3",
@@ -3872,8 +3761,7 @@
   "era": "Kingdom",
   "books": [
    "2Chr",
-   "2Kgs",
-   "1Kgs"
+   "2Kgs"
   ],
   "family": [],
   "timeline": [
@@ -3884,10 +3772,6 @@
    {
     "ref": "2Kgs.21.19",
     "label": "Amon was twenty and two years old when he began to reign…"
-   },
-   {
-    "ref": "2Chr.18.25",
-    "label": "The king of Israel said…"
    },
    {
     "ref": "2Chr.33.20",
@@ -3903,19 +3787,16 @@
   "nave": "Amon",
   "keyRefs": [
    "2Kgs.21.19",
-   "2Chr.18.25",
    "2Chr.33.20",
    "2Chr.33.21"
   ],
   "label": "",
   "verses": [
-   "1Kgs.22.26",
    "2Kgs.21.18",
    "2Kgs.21.19",
    "2Kgs.21.23",
    "2Kgs.21.24",
    "2Kgs.21.25",
-   "2Chr.18.25",
    "2Chr.33.20",
    "2Chr.33.21",
    "2Chr.33.22",
@@ -3924,13 +3805,11 @@
    "2Chr.33.25"
   ],
   "nameVerses": [
-   "1Kgs.22.26",
    "2Kgs.21.18",
    "2Kgs.21.19",
    "2Kgs.21.23",
    "2Kgs.21.24",
    "2Kgs.21.25",
-   "2Chr.18.25",
    "2Chr.33.20",
    "2Chr.33.21",
    "2Chr.33.22",
@@ -4208,8 +4087,7 @@
   "era": "Kingdom",
   "books": [
    "1Sam",
-   "1Chr",
-   "2Sam"
+   "1Chr"
   ],
   "family": [
    {
@@ -4243,10 +4121,6 @@
     "label": "One of the sons of Ahimelech the son of Ahitub…"
    },
    {
-    "ref": "1Sam.26.6",
-    "label": "Answered David and said to Ahimelech the Hittite…"
-   },
-   {
     "ref": "1Chr.18.16",
     "label": "Zadok the son of Ahitub…"
    }
@@ -4259,8 +4133,7 @@
    "1Sam.22.20",
    "1Sam.14.3",
    "1Sam.14.18",
-   "1Sam.22.9",
-   "1Sam.26.6"
+   "1Sam.22.9"
   ],
   "label": "",
   "verses": [
@@ -4274,12 +4147,9 @@
    "1Sam.22.16",
    "1Sam.22.20",
    "1Sam.23.6",
-   "1Sam.26.6",
    "1Sam.30.7",
-   "2Sam.8.17",
    "1Chr.18.16",
    "1Chr.24.3",
-   "1Chr.24.6",
    "1Chr.24.31"
   ],
   "nameVerses": [
@@ -4293,12 +4163,9 @@
    "1Sam.22.16",
    "1Sam.22.20",
    "1Sam.23.6",
-   "1Sam.26.6",
    "1Sam.30.7",
-   "2Sam.8.17",
    "1Chr.18.16",
    "1Chr.24.3",
-   "1Chr.24.6",
    "1Chr.24.31"
   ],
   "quoteRef": "1Sam.21.1",
@@ -4326,8 +4193,7 @@
   "era": "Kingdom",
   "books": [
    "1Sam",
-   "Num",
-   "Exod"
+   "Num"
   ],
   "family": [
    {
@@ -4679,10 +4545,6 @@
    {
     "ref": "1Chr.3.1",
     "label": "The firstborn Amnon, of Ahinoam the Jezreelitess…"
-   },
-   {
-    "ref": "1Chr.4.20",
-    "label": "The sons of Shimon were…"
    }
   ],
   "easton": "Amnon",
@@ -4718,8 +4580,7 @@
    "2Sam.13.32",
    "2Sam.13.33",
    "2Sam.13.39",
-   "1Chr.3.1",
-   "1Chr.4.20"
+   "1Chr.3.1"
   ],
   "nameVerses": [
    "2Sam.3.2",
@@ -4744,8 +4605,7 @@
    "2Sam.13.32",
    "2Sam.13.33",
    "2Sam.13.39",
-   "1Chr.3.1",
-   "1Chr.4.20"
+   "1Chr.3.1"
   ],
   "lifeStages": [
    {
@@ -5186,8 +5046,7 @@
   "era": "Church",
   "books": [
    "1Tim",
-   "2Tim",
-   "1Cor"
+   "2Tim"
   ],
   "family": [
    {

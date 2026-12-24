@@ -470,9 +470,7 @@
   "testament": "OT",
   "era": "Judges",
   "books": [
-   "Ruth",
-   "1Kgs",
-   "2Chr"
+   "Ruth"
   ],
   "family": [
    {
@@ -482,25 +480,15 @@
   ],
   "timeline": [
    {
-    "ref": "2Chr.3.17",
-    "label": "Called the name of that on the right hand Jachin…"
-   },
-   {
     "ref": "Ruth.4.1",
     "label": "Went Boaz up to the gate…"
-   },
-   {
-    "ref": "1Kgs.7.21",
-    "label": "He set up the left pillar…"
    }
   ],
   "easton": "Boaz",
   "eastonSense": null,
   "nave": "Boaz",
   "keyRefs": [
-   "Ruth.4.1",
-   "1Kgs.7.21",
-   "2Chr.3.17"
+   "Ruth.4.1"
   ],
   "label": "",
   "verses": [
@@ -526,9 +514,7 @@
    "Ruth.4.8",
    "Ruth.4.9",
    "Ruth.4.13",
-   "Ruth.4.21",
-   "1Kgs.7.21",
-   "2Chr.3.17"
+   "Ruth.4.21"
   ],
   "nameVerses": [
    "Ruth.2.1",
@@ -553,15 +539,14 @@
    "Ruth.4.8",
    "Ruth.4.9",
    "Ruth.4.13",
-   "Ruth.4.21",
-   "1Kgs.7.21",
-   "2Chr.3.17"
+   "Ruth.4.21"
   ],
   "lifeStages": [
    {
     "id": "life",
     "label": "As Scripture tells it",
-    "marks": "“And he reared up the pillars before the temple, one on the right hand, and the other on the left; and called the name of that on the right hand…” (2 Chr 3:17); “Then went Boaz up to the gate, and sat him down there: and, behold, the kinsman of whom Boaz spake came by; unto whom he said, Ho, such a one! turn…” (Ruth 4:1)"
+    "portrait": "art/stages/boaz-life.webp",
+    "marks": "“And Naomi had a kinsman of her husband’s, a mighty man of wealth, of the family of Elimelech; and his name was Boaz.” (Ruth 2:1); “Then went Boaz up to the gate, and sat him down there: and, behold, the kinsman of whom Boaz spake came by; unto whom he said, Ho, such a one! turn…” (Ruth 4:1)"
    }
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
@@ -615,7 +600,7 @@
    {
     "id": "life",
     "label": "As Scripture tells it",
-    "marks": "“And they came to Jericho: and as he went out of Jericho with his disciples and a great number of people, blind Bartimeus, the son of Timeus, sat by…” (Mark 10:46); “And, behold, two blind men sitting by the way side, when they heard that Jesus passed by, cried out, saying, Have mercy on us, O Lord, thou Son of…” (Matt 20:30)"
+    "marks": "“And they came to Jericho: and as he went out of Jericho with his disciples and a great number of people, blind Bartimeus, the son of Timeus, sat by…” (Mark 10:46); “And he, casting away his garment, rose, and came to Jesus.” (Mark 10:50)"
    }
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
@@ -637,15 +622,10 @@
   "testament": "OT",
   "era": "Wilderness",
   "books": [
-   "Exod",
-   "Ezra"
+   "Exod"
   ],
   "family": [],
   "timeline": [
-   {
-    "ref": "Ezra.10.30",
-    "label": "Adna, and Chelal, Benaiah, Maaseiah…"
-   },
    {
     "ref": "Exod.31.2",
     "label": "See, I have called by name Bezaleel the son of Uri…"
@@ -660,8 +640,7 @@
   "nave": "Bezalel",
   "keyRefs": [
    "Exod.31.2",
-   "Exod.35.30",
-   "Ezra.10.30"
+   "Exod.35.30"
   ],
   "label": "",
   "verses": [
@@ -672,8 +651,7 @@
    "Exod.37.1",
    "Exod.38.1",
    "Exod.38.22",
-   "Exod.39.2",
-   "Ezra.10.30"
+   "Exod.39.2"
   ],
   "nameVerses": [
    "Exod.31.2",
@@ -683,14 +661,13 @@
    "Exod.37.1",
    "Exod.38.1",
    "Exod.38.22",
-   "Exod.39.2",
-   "Ezra.10.30"
+   "Exod.39.2"
   ],
   "lifeStages": [
    {
     "id": "life",
     "label": "As Scripture tells it",
-    "marks": "“And of the sons of Pahath–moab; Adna, and Chelal, Benaiah, Maaseiah, Mattaniah, Bezaleel, and Binnui, and Manasseh.” (Ezra 10:30); “See, I have called by name Bezaleel the son of Uri, the son of Hur, of the tribe of Judah:” (Exod 31:2)"
+    "marks": "“See, I have called by name Bezaleel the son of Uri, the son of Hur, of the tribe of Judah:” (Exod 31:2)"
    }
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
@@ -783,6 +760,7 @@
    {
     "id": "life",
     "label": "As Scripture tells it",
+    "portrait": "art/stages/barak-life.webp",
     "marks": "“And she sent and called Barak the son of Abinoam out of Kedesh–naphtali, and said unto him, Hath not the Lord God of Israel commanded, saying, Go and…” (Judg 4:6); “But Barak pursued after the chariots, and after the host, unto Harosheth of the Gentiles: and all the host of Sisera fell upon the edge of the sword…” (Judg 4:16)"
    }
   ],
@@ -1104,9 +1082,7 @@
   "testament": "OT",
   "era": "Patriarchs",
   "books": [
-   "Gen",
-   "1Chr",
-   "Josh"
+   "Gen"
   ],
   "family": [
    {
@@ -1177,8 +1153,7 @@
    "Gen.24.50",
    "Gen.25.20",
    "Gen.28.2",
-   "Gen.28.5",
-   "1Chr.4.30"
+   "Gen.28.5"
   ],
   "nameVerses": [
    "Gen.22.22",
@@ -1189,8 +1164,7 @@
    "Gen.24.50",
    "Gen.25.20",
    "Gen.28.2",
-   "Gen.28.5",
-   "1Chr.4.30"
+   "Gen.28.5"
   ],
   "lifeStages": [
    {
@@ -1289,7 +1263,6 @@
    "Gen.35.25",
    "Gen.37.2",
    "Gen.46.25",
-   "1Chr.4.29",
    "1Chr.7.13"
   ],
   "nameVerses": [
@@ -1302,7 +1275,6 @@
    "Gen.35.25",
    "Gen.37.2",
    "Gen.46.25",
-   "1Chr.4.29",
    "1Chr.7.13"
   ],
   "lifeStages": [
@@ -1368,14 +1340,6 @@
     "label": "Benaiah the son of Jehoiada was over the host…"
    },
    {
-    "ref": "1Chr.11.31",
-    "label": "Ithai the son of Ribai of Gibeah…"
-   },
-   {
-    "ref": "1Chr.15.24",
-    "label": "Shebaniah, and Jehoshaphat, and Nethaneel…"
-   },
-   {
     "ref": "1Chr.18.17",
     "label": "Benaiah the son of Jehoiada was over the Cherethites and the Pelethites…"
    }
@@ -1398,7 +1362,6 @@
    "2Sam.23.20",
    "2Sam.23.21",
    "2Sam.23.22",
-   "2Sam.23.30",
    "1Kgs.1.8",
    "1Kgs.1.10",
    "1Kgs.1.26",
@@ -1413,20 +1376,12 @@
    "1Kgs.2.35",
    "1Kgs.2.46",
    "1Kgs.4.4",
-   "1Chr.4.36",
    "1Chr.11.22",
    "1Chr.11.23",
    "1Chr.11.24",
-   "1Chr.11.31",
-   "1Chr.15.18",
-   "1Chr.15.20",
-   "1Chr.15.24",
-   "1Chr.16.5",
-   "1Chr.16.6",
    "1Chr.18.17",
    "1Chr.27.5",
    "1Chr.27.6",
-   "1Chr.27.14",
    "1Chr.27.34"
   ],
   "nameVerses": [
@@ -1435,7 +1390,6 @@
    "2Sam.23.20",
    "2Sam.23.21",
    "2Sam.23.22",
-   "2Sam.23.30",
    "1Kgs.1.8",
    "1Kgs.1.10",
    "1Kgs.1.26",
@@ -1450,20 +1404,12 @@
    "1Kgs.2.35",
    "1Kgs.2.46",
    "1Kgs.4.4",
-   "1Chr.4.36",
    "1Chr.11.22",
    "1Chr.11.23",
    "1Chr.11.24",
-   "1Chr.11.31",
-   "1Chr.15.18",
-   "1Chr.15.20",
-   "1Chr.15.24",
-   "1Chr.16.5",
-   "1Chr.16.6",
    "1Chr.18.17",
    "1Chr.27.5",
    "1Chr.27.6",
-   "1Chr.27.14",
    "1Chr.27.34"
   ],
   "lifeStages": [
@@ -1621,8 +1567,7 @@
   "testament": "OT",
   "era": "Exile",
   "books": [
-   "Jer",
-   "Neh"
+   "Jer"
   ],
   "family": [
    {
@@ -1631,18 +1576,6 @@
    }
   ],
   "timeline": [
-   {
-    "ref": "Neh.3.20",
-    "label": "After him Baruch the son of Zabbai earnestly repaired the other piece…"
-   },
-   {
-    "ref": "Neh.10.6",
-    "label": "Daniel, Ginnethon, Baruch"
-   },
-   {
-    "ref": "Neh.11.5",
-    "label": "Maaseiah the son of Baruch…"
-   },
    {
     "ref": "Jer.32.12",
     "label": "I gave the evidence of the purchase unto Baruch the son…"
@@ -1677,9 +1610,6 @@
   ],
   "label": "",
   "verses": [
-   "Neh.3.20",
-   "Neh.10.6",
-   "Neh.11.5",
    "Jer.32.12",
    "Jer.32.13",
    "Jer.32.16",
@@ -1704,9 +1634,6 @@
    "Jer.45.4"
   ],
   "nameVerses": [
-   "Neh.3.20",
-   "Neh.10.6",
-   "Neh.11.5",
    "Jer.32.12",
    "Jer.32.13",
    "Jer.32.16",
@@ -1735,7 +1662,7 @@
    {
     "id": "life",
     "label": "As Scripture tells it",
-    "marks": "“After him Baruch the son of Zabbai earnestly repaired the other piece, from the turning of the wall unto the door of the house of Eliashib the high…” (Neh 3:20); “Daniel, Ginnethon, Baruch,” (Neh 10:6)"
+    "marks": "“Then Jeremiah called Baruch the son of Neriah: and Baruch wrote from the mouth of Jeremiah all the words of the Lord, which he had spoken unto him,…” (Jer 36:4)"
    }
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."

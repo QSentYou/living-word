@@ -17,8 +17,6 @@
   "era": "Gospels",
   "books": [
    "Luke",
-   "1Chr",
-   "Ezra",
    "Matt"
   ],
   "family": [
@@ -154,7 +152,7 @@
    {
     "id": "life",
     "label": "As Scripture tells it",
-    "marks": "“And Jesus entered and passed through Jericho.” (Luke 19:1); “He said therefore, A certain nobleman went into a far country to receive for himself a kingdom, and to return.” (Luke 19:12)"
+    "marks": "“And, behold, there was a man named Zaccheus, which was the chief among the publicans, and he was rich.” (Luke 19:2); “And Zaccheus stood, and said unto the Lord; Behold, Lord, the half of my goods I give to the poor; and if I have taken any thing from any man by false accusation, I restore him fourfold.” (Luke 19:8)"
    }
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
@@ -291,7 +289,6 @@
    "Jer",
    "Lam",
    "2Chr",
-   "1Kgs",
    "Ezek"
   ],
   "family": [],
@@ -299,10 +296,6 @@
    {
     "ref": "Ezek.12.12",
     "label": "The prince that is among them shall bear upon his shoulder…"
-   },
-   {
-    "ref": "1Kgs.22.11",
-    "label": "Zedekiah the son of Chenaanah made him horns of iron…"
    },
    {
     "ref": "2Kgs.23.31",
@@ -342,8 +335,6 @@
   ],
   "label": "",
   "verses": [
-   "1Kgs.22.11",
-   "1Kgs.22.24",
    "2Kgs.24.17",
    "2Kgs.24.18",
    "2Kgs.24.19",
@@ -351,8 +342,6 @@
    "2Kgs.25.1",
    "2Kgs.25.2",
    "2Kgs.25.7",
-   "2Chr.18.10",
-   "2Chr.18.23",
    "2Chr.36.10",
    "2Chr.36.11",
    "2Chr.36.13",
@@ -366,8 +355,6 @@
    "Jer.27.12",
    "Jer.28.1",
    "Jer.29.3",
-   "Jer.29.21",
-   "Jer.29.22",
    "Jer.32.1",
    "Jer.32.3",
    "Jer.32.4",
@@ -410,8 +397,6 @@
    "Jer.52.11"
   ],
   "nameVerses": [
-   "1Kgs.22.11",
-   "1Kgs.22.24",
    "2Kgs.24.17",
    "2Kgs.24.18",
    "2Kgs.24.19",
@@ -419,8 +404,6 @@
    "2Kgs.25.1",
    "2Kgs.25.2",
    "2Kgs.25.7",
-   "2Chr.18.10",
-   "2Chr.18.23",
    "2Chr.36.10",
    "2Chr.36.11",
    "2Chr.36.13",
@@ -434,8 +417,6 @@
    "Jer.27.12",
    "Jer.28.1",
    "Jer.29.3",
-   "Jer.29.21",
-   "Jer.29.22",
    "Jer.32.1",
    "Jer.32.3",
    "Jer.32.4",
@@ -482,7 +463,7 @@
    {
     "id": "life",
     "label": "As Scripture tells it",
-    "marks": "“And Zedekiah the son of Chenaanah made him horns of iron: and he said, Thus saith the Lord, With these shalt thou push the Syrians, until thou have…” (1 Kgs 22:11); “And the king of Babylon made Mattaniah his father’s brother king in his stead, and changed his name to Zedekiah.” (2 Kgs 24:17)"
+    "marks": "“Zedekiah was twenty and one years old when he began to reign, and he reigned eleven years in Jerusalem. And his mother’s name was Hamutal, the daughter of Jeremiah of Libnah.” (2 Kgs 24:18); “And the king of Babylon made Mattaniah his father’s brother king in his stead, and changed his name to Zedekiah.” (2 Kgs 24:17)"
    }
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
@@ -605,7 +586,8 @@
   "testament": "OT",
   "era": "Return",
   "books": [
-   "Ezra"
+   "Ezra",
+   "Zech"
   ],
   "family": [],
   "timeline": [
@@ -675,82 +657,34 @@
   "testament": "OT",
   "era": "Kingdom",
   "books": [
-   "Jer",
-   "2Kgs",
-   "1Chr",
-   "Zech"
+   "Zeph"
   ],
   "family": [],
   "timeline": [
    {
-    "ref": "Zech.6.10",
-    "label": "Take of them of the captivity…"
-   },
-   {
-    "ref": "1Chr.6.36",
-    "label": "The son of Elkanah, the son of Joel…"
-   },
-   {
-    "ref": "Jer.21.1",
-    "label": "The word which came unto Jeremiah from the Lord…"
-   },
-   {
-    "ref": "2Kgs.25.21",
-    "label": "The king of Babylon smote them…"
-   },
-   {
-    "ref": "Jer.29.25",
-    "label": "Thus speaketh the Lord of hosts…"
-   },
-   {
-    "ref": "Jer.29.26",
-    "label": "The Lord hath made thee priest in the stead of Jehoiada…"
-   },
-   {
-    "ref": "Jer.29.29",
-    "label": "Zephaniah the priest read this letter in the ears of Jeremiah…"
+    "ref": "Zeph.1.1",
+    "label": "The word of the Lord which came unto…"
    }
   ],
   "easton": "Zephaniah",
   "eastonSense": null,
   "nave": "Zephaniah",
   "keyRefs": [
-   "Jer.21.1",
-   "Jer.29.25",
-   "Jer.29.26",
-   "Jer.29.29",
-   "2Kgs.25.21",
-   "1Chr.6.36"
+   "Zeph.1.1"
   ],
   "label": "",
   "verses": [
-   "2Kgs.25.18",
-   "1Chr.6.36",
-   "Jer.21.1",
-   "Jer.29.25",
-   "Jer.29.29",
-   "Jer.37.3",
-   "Jer.52.24",
-   "Zech.6.10",
-   "Zech.6.14"
+   "Zeph.1.1"
   ],
   "nameVerses": [
-   "2Kgs.25.18",
-   "1Chr.6.36",
-   "Jer.21.1",
-   "Jer.29.25",
-   "Jer.29.29",
-   "Jer.37.3",
-   "Jer.52.24",
-   "Zech.6.10",
-   "Zech.6.14"
+   "Zeph.1.1"
   ],
   "quoteRef": "Zeph.1.1",
   "lifeStages": [
    {
     "id": "life",
     "label": "As Scripture tells it",
-    "marks": "“Take of them of the captivity, even of Heldai, of Tobijah, and of Jedaiah, which are come from Babylon, and come thou the same day, and go into the…” (Zech 6:10); “The son of Elkanah, the son of Joel, the son of Azariah, the son of Zephaniah,” (1 Chr 6:36)"
+    "marks": "“The word of the Lord which came unto Zephaniah the son of Cushi, the son of Gedaliah, the son of Amariah, the son of Hizkiah, in the days of Josiah the son of Amon, king of Judah.” (Zeph 1:1)"
    }
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."

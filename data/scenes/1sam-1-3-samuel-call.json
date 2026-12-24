@@ -1,0 +1,486 @@
+{
+ "id": "1sam-1-3-samuel-call",
+ "version": 1,
+ "title": "Hannah & the Call of Samuel",
+ "ref": "1 Samuel 1:1 – 3:21",
+ "deepLink": "#/scene/1sam-1-3-samuel-call",
+ "picker": "beats",
+ "end": {
+  "eyebrow": "1 Samuel 1:1 – 3:21",
+  "title": "Speak; for thy servant heareth",
+  "read": "Read 1 Samuel 1"
+ },
+ "book": "1Sam",
+ "bookName": "1 Samuel",
+ "shots": [
+  {
+   "id": "b1",
+   "label": "Hannah, Why Weepest Thou?",
+   "sub": "1 Samuel 1:1–8",
+   "art": "art/samuel-call/1sam-1-3-samuel-call-b1.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "1Sam.1.1",
+    "1Sam.1.2",
+    "1Sam.1.3",
+    "1Sam.1.4",
+    "1Sam.1.5",
+    "1Sam.1.6",
+    "1Sam.1.7",
+    "1Sam.1.8"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    12,
+    92,
+    84
+   ]
+  },
+  {
+   "id": "b2",
+   "label": "She Spake in Her Heart",
+   "sub": "1 Samuel 1:9–18",
+   "art": "art/samuel-call/1sam-1-3-samuel-call-b2.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "1Sam.1.9",
+    "1Sam.1.10",
+    "1Sam.1.11",
+    "1Sam.1.12",
+    "1Sam.1.13",
+    "1Sam.1.14",
+    "1Sam.1.15",
+    "1Sam.1.16",
+    "1Sam.1.17",
+    "1Sam.1.18"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    14,
+    12,
+    76,
+    84
+   ]
+  },
+  {
+   "id": "b3",
+   "label": "Because I Have Asked Him of the Lord",
+   "sub": "1 Samuel 1:19–23",
+   "art": "art/samuel-call/1sam-1-3-samuel-call-b3.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "1Sam.1.19",
+    "1Sam.1.20",
+    "1Sam.1.21",
+    "1Sam.1.22",
+    "1Sam.1.23"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    16,
+    10,
+    72,
+    86
+   ]
+  },
+  {
+   "id": "b4",
+   "label": "I Have Lent Him to the Lord",
+   "sub": "1 Samuel 1:24–28",
+   "art": "art/samuel-call/1sam-1-3-samuel-call-b4.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "1Sam.1.24",
+    "1Sam.1.25",
+    "1Sam.1.26",
+    "1Sam.1.27",
+    "1Sam.1.28"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    12,
+    12,
+    78,
+    84
+   ]
+  },
+  {
+   "id": "b5",
+   "label": "My Heart Rejoiceth in the Lord",
+   "sub": "1 Samuel 2:1–10",
+   "art": "art/samuel-call/1sam-1-3-samuel-call-b5.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "1Sam.2.1",
+    "1Sam.2.2",
+    "1Sam.2.3",
+    "1Sam.2.4",
+    "1Sam.2.5",
+    "1Sam.2.6",
+    "1Sam.2.7",
+    "1Sam.2.8",
+    "1Sam.2.9",
+    "1Sam.2.10"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    16,
+    12,
+    68,
+    84
+   ]
+  },
+  {
+   "id": "b6",
+   "label": "The Child Did Minister unto the Lord",
+   "sub": "1 Samuel 2:11–17",
+   "art": "art/samuel-call/1sam-1-3-samuel-call-b6.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "1Sam.2.11",
+    "1Sam.2.12",
+    "1Sam.2.13",
+    "1Sam.2.14",
+    "1Sam.2.15",
+    "1Sam.2.16",
+    "1Sam.2.17"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    24,
+    14,
+    68,
+    82
+   ]
+  },
+  {
+   "id": "b7",
+   "label": "His Mother Made Him a Little Coat",
+   "sub": "1 Samuel 2:18–21",
+   "art": "art/samuel-call/1sam-1-3-samuel-call-b7.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "1Sam.2.18",
+    "1Sam.2.19",
+    "1Sam.2.20",
+    "1Sam.2.21"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    12,
+    86,
+    84
+   ]
+  },
+  {
+   "id": "b8",
+   "label": "Nay, My Sons",
+   "sub": "1 Samuel 2:22–36",
+   "art": "art/samuel-call/1sam-1-3-samuel-call-b8.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "1Sam.2.22",
+    "1Sam.2.23",
+    "1Sam.2.24",
+    "1Sam.2.25",
+    "1Sam.2.26",
+    "1Sam.2.27",
+    "1Sam.2.28",
+    "1Sam.2.29",
+    "1Sam.2.30",
+    "1Sam.2.31",
+    "1Sam.2.32",
+    "1Sam.2.33",
+    "1Sam.2.34",
+    "1Sam.2.35",
+    "1Sam.2.36"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    10,
+    14,
+    86,
+    82
+   ]
+  },
+  {
+   "id": "b9",
+   "label": "Here Am I; for Thou Calledst Me",
+   "sub": "1 Samuel 3:1–9",
+   "art": "art/samuel-call/1sam-1-3-samuel-call-b9.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "1Sam.3.1",
+    "1Sam.3.2",
+    "1Sam.3.3",
+    "1Sam.3.4",
+    "1Sam.3.5",
+    "1Sam.3.6",
+    "1Sam.3.7",
+    "1Sam.3.8",
+    "1Sam.3.9"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    6,
+    18,
+    80,
+    78
+   ]
+  },
+  {
+   "id": "b10",
+   "label": "Speak; for Thy Servant Heareth",
+   "sub": "1 Samuel 3:10–14",
+   "art": "art/samuel-call/1sam-1-3-samuel-call-b10.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "1Sam.3.10",
+    "1Sam.3.11",
+    "1Sam.3.12",
+    "1Sam.3.13",
+    "1Sam.3.14"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    26,
+    14,
+    48,
+    82
+   ]
+  },
+  {
+   "id": "b11",
+   "label": "It Is the Lord",
+   "sub": "1 Samuel 3:15–18",
+   "art": "art/samuel-call/1sam-1-3-samuel-call-b11.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "1Sam.3.15",
+    "1Sam.3.16",
+    "1Sam.3.17",
+    "1Sam.3.18"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    20,
+    14,
+    66,
+    82
+   ]
+  },
+  {
+   "id": "b12",
+   "label": "Established to Be a Prophet of the Lord",
+   "sub": "1 Samuel 3:19–21",
+   "art": "art/samuel-call/1sam-1-3-samuel-call-b12.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "1Sam.3.19",
+    "1Sam.3.20",
+    "1Sam.3.21"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    10,
+    14,
+    86,
+    82
+   ]
+  }
+ ]
+}

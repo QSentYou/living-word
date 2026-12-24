@@ -14,8 +14,7 @@
   "era": "Judges",
   "books": [
    "Ruth",
-   "Matt",
-   "Gen"
+   "Matt"
   ],
   "family": [
    {
@@ -624,7 +623,6 @@
   "era": "Conquest",
   "books": [
    "Josh",
-   "Ps",
    "Isa",
    "Ruth",
    "1Chr",
@@ -651,18 +649,6 @@
    {
     "ref": "Ruth.4.21",
     "label": "Salmon begat Boaz, and Boaz begat Obed…"
-   },
-   {
-    "ref": "Isa.51.9",
-    "label": "Art thou not it that hath cut Rahab…"
-   },
-   {
-    "ref": "Ps.87.4",
-    "label": "I will make mention of Rahab and Babylon to them that…"
-   },
-   {
-    "ref": "Ps.89.10",
-    "label": "Thou hast broken Rahab in pieces…"
    }
   ],
   "easton": "Rahab",
@@ -671,9 +657,6 @@
   "keyRefs": [
    "Josh.2.1",
    "Josh.2.3",
-   "Ps.87.4",
-   "Ps.89.10",
-   "Isa.51.9",
    "Ruth.4.21"
   ],
   "label": "",
@@ -686,10 +669,7 @@
    "Josh.6.17",
    "Josh.6.23",
    "Josh.6.25",
-   "Ps.87.4",
-   "Ps.89.10",
    "Isa.30.7",
-   "Isa.51.9",
    "Matt.1.5"
   ],
   "nameVerses": [
@@ -701,16 +681,14 @@
    "Josh.6.17",
    "Josh.6.23",
    "Josh.6.25",
-   "Ps.87.4",
-   "Ps.89.10",
    "Isa.30.7",
-   "Isa.51.9",
    "Matt.1.5"
   ],
   "lifeStages": [
    {
     "id": "life",
     "label": "As Scripture tells it",
+    "portrait": "art/stages/rahab-life.webp",
     "marks": "“And Joshua the son of Nun sent out of Shittim two men to spy secretly, saying, Go view the land, even Jericho. And they went, and came into an…” (Josh 2:1); “And the king of Jericho sent unto Rahab, saying, Bring forth the men that are come to thee, which are entered into thine house: for they be come to…” (Josh 2:3)"
    }
   ],

@@ -14,23 +14,10 @@
   "era": "Wilderness",
   "books": [
    "Num",
-   "Gen",
    "1Chr"
   ],
   "family": [],
   "timeline": [
-   {
-    "ref": "Gen.36.5",
-    "label": "Aholibamah bare Jeush, and Jaalam…"
-   },
-   {
-    "ref": "Gen.36.14",
-    "label": "She bare to Esau Jeush…"
-   },
-   {
-    "ref": "Gen.36.18",
-    "label": "Duke Jeush, duke Jaalam, duke Korah…"
-   },
    {
     "ref": "Num.16.1",
     "label": "Korah, the son of Izhar…"
@@ -59,10 +46,6 @@
   ],
   "label": "",
   "verses": [
-   "Gen.36.5",
-   "Gen.36.14",
-   "Gen.36.16",
-   "Gen.36.18",
    "Num.16.1",
    "Num.16.5",
    "Num.16.6",
@@ -78,18 +61,12 @@
    "Num.26.10",
    "Num.26.11",
    "Num.27.3",
-   "1Chr.1.35",
-   "1Chr.2.43",
    "1Chr.6.22",
    "1Chr.6.37",
    "1Chr.9.19",
    "1Chr.26.19"
   ],
   "nameVerses": [
-   "Gen.36.5",
-   "Gen.36.14",
-   "Gen.36.16",
-   "Gen.36.18",
    "Num.16.1",
    "Num.16.5",
    "Num.16.6",
@@ -105,8 +82,6 @@
    "Num.26.10",
    "Num.26.11",
    "Num.27.3",
-   "1Chr.1.35",
-   "1Chr.2.43",
    "1Chr.6.22",
    "1Chr.6.37",
    "1Chr.9.19",
@@ -117,7 +92,7 @@
    {
     "id": "life",
     "label": "As Scripture tells it",
-    "marks": "“And Aholibamah bare Jeush, and Jaalam, and Korah: these are the sons of Esau, which were born unto him in the land of Canaan.” (Gen 36:5); “And these were the sons of Aholibamah, the daughter of Anah the daughter of Zibeon, Esau’s wife: and she bare to Esau Jeush, and Jaalam, and Korah.” (Gen 36:14)"
+    "marks": "“Now Korah, the son of Izhar, the son of Kohath, the son of Levi, and Dathan and Abiram, the sons of Eliab, and On, the son of Peleth, sons of Reuben,…” (Num 16:1)"
    }
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
