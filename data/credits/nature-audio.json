@@ -1,0 +1,93 @@
+[
+  {
+    "author": "Lawrence Fritts, University of Iowa Electronic Music Studios (performer Brian Penkrot; Raimundo 118 classical guitar)",
+    "title": "University of Iowa Musical Instrument Samples - Guitar (pp)",
+    "url": "https://theremin.music.uiowa.edu/MISguitar.html",
+    "license": "Public Domain / unrestricted (source statement: 'freely available on this website and may be downloaded and used for any projects, without restrictions')",
+    "attribution_required": false,
+    "used_in": [
+      "stable-evening (fingerpicked nylon guitar)"
+    ]
+  },
+  {
+    "author": "Versilian Studios / Sam Gossner (Versilian Community Sample Library)",
+    "title": "VCSL - Folk Harp",
+    "url": "https://github.com/sgossner/VCSL",
+    "license": "CC0 1.0",
+    "attribution_required": false,
+    "used_in": [
+      "stable-evening (soft wooden harp answers, melody and pad)"
+    ]
+  },
+  {
+    "author": "surrey_film",
+    "title": "Crickets, evening, Kardamyli.",
+    "url": "https://freesound.org/people/surrey_film/sounds/162214/",
+    "license": "CC0 1.0",
+    "attribution_required": false,
+    "used_in": [
+      "stable-evening (distant evening crickets)"
+    ]
+  },
+  {
+    "author": "kyles",
+    "title": "air tone village night very quiet light breeze distant something",
+    "url": "https://freesound.org/people/kyles/sounds/637147/",
+    "license": "CC0 1.0",
+    "attribution_required": false,
+    "used_in": [
+      "stable-evening (warm quiet barn/night hush)"
+    ]
+  },
+  {
+    "author": "Versilian Studios LLC (VSCO 2 Community Edition)",
+    "title": "VSCO 2 CE - Harp, Cello Section sustain vibrato, Viola Section sustain vibrato, Flute sustain vibrato",
+    "url": "https://github.com/sgossner/VSCO-2-CE",
+    "license": "CC0 1.0",
+    "attribution_required": false,
+    "used_in": [
+      "stars-heavens (concert harp, cello and viola night pad)",
+      "wild-still-waters (cello, flute, viola pad)"
+    ]
+  },
+  {
+    "author": "Versilian Studios / Sam Gossner (Versilian Community Sample Library)",
+    "title": "VCSL - Hand Chimes",
+    "url": "https://github.com/sgossner/VCSL",
+    "license": "CC0 1.0",
+    "attribution_required": false,
+    "used_in": [
+      "stars-heavens (soft crystalline bell harmonics)"
+    ]
+  },
+  {
+    "author": "dhallcomposer",
+    "title": "Looping Gentle Wind Ambience on an Open Desert Plain.wav",
+    "url": "https://freesound.org/people/dhallcomposer/sounds/697217/",
+    "license": "CC0 1.0",
+    "attribution_required": false,
+    "used_in": [
+      "stars-heavens (soft nocturnal wind shimmer)"
+    ]
+  },
+  {
+    "author": "RealSquink",
+    "title": "Stream - Flowing, bubbling",
+    "url": "https://freesound.org/people/RealSquink/sounds/826443/",
+    "license": "CC0 1.0",
+    "attribution_required": false,
+    "used_in": [
+      "wild-still-waters (gentle babbling brook)"
+    ]
+  },
+  {
+    "author": "Hear_it_use_it",
+    "title": "Wind in Pine Trees, Soft Rustle, Slaley Forest, ORTF Stereo",
+    "url": "https://freesound.org/people/Hear_it_use_it/sounds/849627/",
+    "license": "CC BY 4.0",
+    "attribution_required": true,
+    "used_in": [
+      "wild-still-waters (soft wind through pine trees)"
+    ]
+  }
+]

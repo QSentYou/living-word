@@ -57,9 +57,9 @@ async function start(){build();if(S.running)return;S.running=true;S.bg.classList
 function stop(){if(!S.bg)return;S.running=false;clearTimeout(S.timer);S.timer=0;S.bg.classList.remove('live')}
 
 const onHome=()=>!!document.querySelector('#view > .hh2');
-function sync(){const t=current(),home=onHome();document.documentElement.dataset.homeTheme=t;
- document.documentElement.classList.toggle('ht-scenes',t==='scenes'&&home);
- if(t==='scenes'&&home&&!document.hidden)start();else stop();
+function sync(){const t=current(),home=onHome(),cf=/^(campfire|stable|heavens|still-waters)$/.test(document.documentElement.dataset.appTheme||'');document.documentElement.dataset.homeTheme=t;
+ document.documentElement.classList.toggle('ht-scenes',!cf&&t==='scenes'&&home);
+ if(!cf&&t==='scenes'&&home&&!document.hidden)start();else stop();
  paintSwitchers()}
 export function setTheme(id){if(!valid(id))return;ls.set(KEY,id);sync()}
 
@@ -75,5 +75,5 @@ export function initHomeThemes(){document.addEventListener('click',e=>{const b=e
  document.addEventListener('visibilitychange',sync);
  try{matchMedia('(prefers-reduced-motion: reduce)').addEventListener('change',()=>{if(S.running){schedule()}})}catch(e){}
  addEventListener('storage',e=>{if(e.key===KEY)sync()});
- window.LW_homeTheme={current,set:setTheme,themes:THEMES.map(t=>t.id),art:ART.map(a=>a[0]),state:()=>({running:S.running,timer:!!S.timer,art:S.cur&&S.cur[0],shown:S.shown})};
+ window.LW_homeTheme={current,set:setTheme,sync,themes:THEMES.map(t=>t.id),art:ART.map(a=>a[0]),state:()=>({running:S.running,timer:!!S.timer,art:S.cur&&S.cur[0],shown:S.shown})};
  mountHome();sync()}

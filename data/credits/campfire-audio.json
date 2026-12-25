@@ -1,0 +1,73 @@
+[
+  {
+    "author": "Versilian Studios LLC (VSCO 2 Community Edition; upright piano sampled by Simon Dalzell of Ivy Audio)",
+    "title": "VSCO 2 CE - Upright Piano (soft dynamics), Harp, Cello Section sustain vibrato",
+    "url": "https://github.com/sgossner/VSCO-2-CE",
+    "license": "CC0 1.0",
+    "attribution_required": false,
+    "used_in": [
+      "campfire-lofi-1 (upright piano, lo-fi keys)",
+      "campfire-lofi-2 (cello section, concert harp)"
+    ]
+  },
+  {
+    "author": "Versilian Studios / Sam Gossner (Versilian Community Sample Library)",
+    "title": "VCSL - Folk Harp",
+    "url": "https://github.com/sgossner/VCSL",
+    "license": "CC0 1.0",
+    "attribution_required": false,
+    "used_in": [
+      "campfire-lofi-1 (folk harp plucks, soft pad)"
+    ]
+  },
+  {
+    "author": "Lawrence Fritts, University of Iowa Electronic Music Studios (performer Brian Penkrot; Raimundo 118 classical guitar)",
+    "title": "University of Iowa Musical Instrument Samples - Guitar (pp)",
+    "url": "https://theremin.music.uiowa.edu/MISguitar.html",
+    "license": "Public Domain / unrestricted (source statement: 'freely available on this website and may be downloaded and used for any projects, without restrictions')",
+    "attribution_required": false,
+    "used_in": [
+      "campfire-lofi-1 (nylon-string classical guitar plucks)"
+    ]
+  },
+  {
+    "author": "HECKFRICKER",
+    "title": "Campfire 01",
+    "url": "https://freesound.org/people/HECKFRICKER/sounds/729395/",
+    "license": "CC0 1.0",
+    "attribution_required": false,
+    "used_in": [
+      "campfire-lofi-1 (cozy crackling campfire ambience)"
+    ]
+  },
+  {
+    "author": "ben.jablonski",
+    "title": "Campfire_RockyMountains_05",
+    "url": "https://freesound.org/people/ben.jablonski/sounds/841845/",
+    "license": "CC0 1.0",
+    "attribution_required": false,
+    "used_in": [
+      "campfire-lofi-2 (gentle glowing embers crackle)"
+    ]
+  },
+  {
+    "author": "kyles",
+    "title": "vinyl record crackle nice stereo.flac",
+    "url": "https://freesound.org/people/kyles/sounds/637931/",
+    "license": "CC0 1.0",
+    "attribution_required": false,
+    "used_in": [
+      "campfire-lofi-2 (soft vinyl crackle)"
+    ]
+  },
+  {
+    "author": "LukaCafuka",
+    "title": "Night ambience near a farm",
+    "url": "https://freesound.org/people/LukaCafuka/sounds/819503/",
+    "license": "CC0 1.0",
+    "attribution_required": false,
+    "used_in": [
+      "campfire-lofi-2 (nocturnal hush)"
+    ]
+  }
+]

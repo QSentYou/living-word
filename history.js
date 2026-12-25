@@ -1,5 +1,5 @@
 /* Battles and Dug up (0.1.38). All text is set with textContent. */
-import {addMarkerSource} from './threads.js?v=0.1.78-af6a60cc';
+import {addMarkerSource} from './threads.js?v=0.1.79-8c98c289';
 let C=null,BT=null,DU=null,IMG={};
 export function initHistory(ctx){C=ctx}
 export async function loadHistory(){let f={};try{f=(await (await fetch('data/flags.json')).json()).on||{}}catch(e){}
