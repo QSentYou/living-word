@@ -45,6 +45,11 @@
    "layers": [
     {
      "kit": "image"
+    },
+    {
+     "kit": "dust",
+     "count": 12,
+     "color": "#ffe2a0"
     }
    ],
    "subject": [
@@ -89,6 +94,11 @@
    "layers": [
     {
      "kit": "image"
+    },
+    {
+     "kit": "dust",
+     "count": 26,
+     "color": "#d8bc90"
     }
    ],
    "subject": [
@@ -133,6 +143,17 @@
    "layers": [
     {
      "kit": "image"
+    },
+    {
+     "kit": "mist",
+     "count": 6,
+     "color": "#c8d0e0",
+     "alpha": 0.05
+    },
+    {
+     "kit": "dust",
+     "count": 10,
+     "color": "#ffe2a0"
     }
    ],
    "subject": [
@@ -179,6 +200,11 @@
    "layers": [
     {
      "kit": "image"
+    },
+    {
+     "kit": "dust",
+     "count": 10,
+     "color": "#ffe2a0"
     }
    ],
    "subject": [
@@ -222,6 +248,11 @@
    "layers": [
     {
      "kit": "image"
+    },
+    {
+     "kit": "dust",
+     "count": 10,
+     "color": "#ffe2a0"
     }
    ],
    "subject": [
@@ -267,6 +298,20 @@
    "layers": [
     {
      "kit": "image"
+    },
+    {
+     "kit": "dust",
+     "count": 10,
+     "color": "#ffe2a0"
+    },
+    {
+     "kit": "rays",
+     "x": 0.5,
+     "y": 0,
+     "color": "#fff4dc",
+     "intensity": 0.1,
+     "count": 10,
+     "grow": 4
     }
    ],
    "subject": [
@@ -310,6 +355,11 @@
    "layers": [
     {
      "kit": "image"
+    },
+    {
+     "kit": "dust",
+     "count": 14,
+     "color": "#c8b090"
     }
    ],
    "subject": [
@@ -359,6 +409,20 @@
    "layers": [
     {
      "kit": "image"
+    },
+    {
+     "kit": "mist",
+     "count": 6,
+     "color": "#8f96b0",
+     "alpha": 0.06
+    },
+    {
+     "kit": "stars",
+     "count": 50,
+     "u0": 0,
+     "u1": 1,
+     "v0": 0,
+     "v1": 0.22
     }
    ],
    "subject": [
@@ -403,6 +467,17 @@
    "layers": [
     {
      "kit": "image"
+    },
+    {
+     "kit": "dust",
+     "count": 14,
+     "color": "#ffe2a0"
+    },
+    {
+     "kit": "mist",
+     "count": 5,
+     "color": "#c8d0e0",
+     "alpha": 0.05
     }
    ],
    "subject": [
@@ -447,6 +522,11 @@
    "layers": [
     {
      "kit": "image"
+    },
+    {
+     "kit": "dust",
+     "count": 28,
+     "color": "#d8bc90"
     }
    ],
    "subject": [
@@ -493,6 +573,20 @@
    "layers": [
     {
      "kit": "image"
+    },
+    {
+     "kit": "dust",
+     "count": 26,
+     "color": "#d8bc90"
+    },
+    {
+     "kit": "rays",
+     "x": 0.5,
+     "y": 0,
+     "color": "#fff4dc",
+     "intensity": 0.11,
+     "count": 10,
+     "grow": 4
     }
    ],
    "subject": [
@@ -539,6 +633,28 @@
    "layers": [
     {
      "kit": "image"
+    },
+    {
+     "kit": "smoke",
+     "x": 0.5,
+     "y": 0.6,
+     "count": 18,
+     "alpha": 0.12,
+     "color": "#b8a898",
+     "rise": 0.55
+    },
+    {
+     "kit": "embers",
+     "count": 30,
+     "color": "#ffb060",
+     "intensity": 0.5,
+     "y": 1,
+     "rise": 0.55
+    },
+    {
+     "kit": "dust",
+     "count": 16,
+     "color": "#c8a880"
     }
    ],
    "subject": [

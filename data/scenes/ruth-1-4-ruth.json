@@ -49,6 +49,11 @@
    "layers": [
     {
      "kit": "image"
+    },
+    {
+     "kit": "dust",
+     "count": 18,
+     "color": "#d8c090"
     }
    ],
    "subject": [
@@ -98,6 +103,17 @@
    "layers": [
     {
      "kit": "image"
+    },
+    {
+     "kit": "dust",
+     "count": 12,
+     "color": "#ffe2a0"
+    },
+    {
+     "kit": "mist",
+     "count": 5,
+     "color": "#c8d0e0",
+     "alpha": 0.05
     }
    ],
    "subject": [
@@ -142,6 +158,20 @@
    "layers": [
     {
      "kit": "image"
+    },
+    {
+     "kit": "rays",
+     "x": 0.5,
+     "y": 0,
+     "color": "#fff4dc",
+     "intensity": 0.13,
+     "count": 10,
+     "grow": 4
+    },
+    {
+     "kit": "dust",
+     "count": 10,
+     "color": "#ffd890"
     }
    ],
    "subject": [
@@ -186,6 +216,17 @@
    "layers": [
     {
      "kit": "image"
+    },
+    {
+     "kit": "mist",
+     "count": 6,
+     "color": "#c8d0e0",
+     "alpha": 0.05
+    },
+    {
+     "kit": "dust",
+     "count": 10,
+     "color": "#ffe2a0"
     }
    ],
    "subject": [
@@ -233,6 +274,20 @@
    "layers": [
     {
      "kit": "image"
+    },
+    {
+     "kit": "dust",
+     "count": 20,
+     "color": "#ffd890"
+    },
+    {
+     "kit": "rays",
+     "x": 0.8,
+     "y": 0,
+     "color": "#fff4dc",
+     "intensity": 0.13,
+     "count": 10,
+     "grow": 4
     }
    ],
    "subject": [
@@ -283,6 +338,20 @@
    "layers": [
     {
      "kit": "image"
+    },
+    {
+     "kit": "dust",
+     "count": 20,
+     "color": "#ffd890"
+    },
+    {
+     "kit": "rays",
+     "x": 0.75,
+     "y": 0,
+     "color": "#fff4dc",
+     "intensity": 0.13,
+     "count": 10,
+     "grow": 4
     }
    ],
    "subject": [
@@ -329,6 +398,20 @@
    "layers": [
     {
      "kit": "image"
+    },
+    {
+     "kit": "dust",
+     "count": 14,
+     "color": "#ffd890"
+    },
+    {
+     "kit": "rays",
+     "x": 0.6,
+     "y": 0,
+     "color": "#fff4dc",
+     "intensity": 0.11,
+     "count": 10,
+     "grow": 4
     }
    ],
    "subject": [
@@ -382,6 +465,20 @@
    "layers": [
     {
      "kit": "image"
+    },
+    {
+     "kit": "stars",
+     "count": 80,
+     "u0": 0,
+     "u1": 1,
+     "v0": 0,
+     "v1": 0.28
+    },
+    {
+     "kit": "mist",
+     "count": 6,
+     "color": "#8f96b0",
+     "alpha": 0.06
     }
    ],
    "subject": [
@@ -427,6 +524,26 @@
    "layers": [
     {
      "kit": "image"
+    },
+    {
+     "kit": "dust",
+     "count": 14,
+     "color": "#ffd890"
+    },
+    {
+     "kit": "rays",
+     "x": 0.6,
+     "y": 0,
+     "color": "#fff4dc",
+     "intensity": 0.11,
+     "count": 10,
+     "grow": 4
+    },
+    {
+     "kit": "mist",
+     "count": 5,
+     "color": "#c8d0e0",
+     "alpha": 0.05
     }
    ],
    "subject": [
@@ -479,6 +596,20 @@
    "layers": [
     {
      "kit": "image"
+    },
+    {
+     "kit": "dust",
+     "count": 12,
+     "color": "#ffe2a0"
+    },
+    {
+     "kit": "rays",
+     "x": 0.5,
+     "y": 0,
+     "color": "#fff4dc",
+     "intensity": 0.11,
+     "count": 10,
+     "grow": 4
     }
    ],
    "subject": [
@@ -524,6 +655,30 @@
    "layers": [
     {
      "kit": "image"
+    },
+    {
+     "kit": "bloom",
+     "x": 0.5,
+     "y": 0.25,
+     "r": 0.2,
+     "color": "#ffd890",
+     "intensity": 0.24,
+     "pulse": 0.1,
+     "grow": 3
+    },
+    {
+     "kit": "rays",
+     "x": 0.5,
+     "y": 0,
+     "color": "#fff4dc",
+     "intensity": 0.14,
+     "count": 10,
+     "grow": 4
+    },
+    {
+     "kit": "dust",
+     "count": 12,
+     "color": "#ffd890"
     }
    ],
    "subject": [
@@ -569,6 +724,33 @@
    "layers": [
     {
      "kit": "image"
+    },
+    {
+     "kit": "rays",
+     "x": 0.5,
+     "y": 0,
+     "color": "#fff4dc",
+     "intensity": 0.15,
+     "count": 10,
+     "grow": 4
+    },
+    {
+     "kit": "bloom",
+     "x": 0.5,
+     "y": 0.2,
+     "r": 0.2,
+     "color": "#ffd890",
+     "intensity": 0.24,
+     "pulse": 0.1,
+     "grow": 3
+    },
+    {
+     "kit": "stars",
+     "count": 60,
+     "u0": 0,
+     "u1": 1,
+     "v0": 0,
+     "v1": 0.22
     }
    ],
    "subject": [

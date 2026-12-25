@@ -1,4 +1,4 @@
-import { findChainsForVerse, loadRichBookIntros, getOutlineForChapter, findParallelsForVerse, openCompareSheet, rangeHref, rangeLabel, rangeContains, findQuotationsForVerse, loadKjvPreview, openQuotationCompare } from './wave2.js?v=0.1.76-14138deb';
+import { findChainsForVerse, loadRichBookIntros, getOutlineForChapter, findParallelsForVerse, openCompareSheet, rangeHref, rangeLabel, rangeContains, findQuotationsForVerse, loadKjvPreview, openQuotationCompare } from './wave2.js?v=0.1.77-907592ee';
 /* Wave 1 Theology UI: Reader Binder (Passage Study tabs), Word Lab, Strong\'s verse search, Study Desk (lw_study_desk). */
 let C = null;
 const DESK_KEY = 'lw_study_desk';
@@ -781,6 +781,7 @@ export async function openPassageStudy(b, c, v, initialTab) {
     + '<div class="pstab-panel" data-panel="context"' + (activeTab !== 'context' ? ' hidden' : '') + '><p class="dim">Loading context &amp; cross-references…</p></div>';
 
   C.openSheet(html);
+  if(C.linkPlaces)C.sheet.querySelectorAll('.vq').forEach(q=>C.linkPlaces(q));/* QF-73: place links in Passage Study verse */
   C.sheet.dataset.key = key;
   C.sheet.dataset.text = t;
 

@@ -46,6 +46,11 @@
    "layers": [
     {
      "kit": "image"
+    },
+    {
+     "kit": "dust",
+     "count": 18,
+     "color": "#e0c090"
     }
    ],
    "subject": [
@@ -90,6 +95,11 @@
    "layers": [
     {
      "kit": "image"
+    },
+    {
+     "kit": "dust",
+     "count": 16,
+     "color": "#e0c090"
     }
    ],
    "subject": [
@@ -139,6 +149,11 @@
    "layers": [
     {
      "kit": "image"
+    },
+    {
+     "kit": "dust",
+     "count": 14,
+     "color": "#e0c090"
     }
    ],
    "subject": [
@@ -184,6 +199,11 @@
    "layers": [
     {
      "kit": "image"
+    },
+    {
+     "kit": "dust",
+     "count": 14,
+     "color": "#ffe2a0"
     }
    ],
    "subject": [
@@ -228,6 +248,20 @@
    "layers": [
     {
      "kit": "image"
+    },
+    {
+     "kit": "dust",
+     "count": 14,
+     "color": "#ffe2a0"
+    },
+    {
+     "kit": "rays",
+     "x": 0.5,
+     "y": 0,
+     "color": "#fff4dc",
+     "intensity": 0.1,
+     "count": 10,
+     "grow": 4
     }
    ],
    "subject": [
@@ -273,6 +307,20 @@
    "layers": [
     {
      "kit": "image"
+    },
+    {
+     "kit": "dust",
+     "count": 14,
+     "color": "#ffe2a0"
+    },
+    {
+     "kit": "smoke",
+     "x": 0.5,
+     "y": 0.7,
+     "count": 10,
+     "alpha": 0.08,
+     "color": "#cfc6ba",
+     "rise": 0.5
     }
    ],
    "subject": [
@@ -316,6 +364,20 @@
    "layers": [
     {
      "kit": "image"
+    },
+    {
+     "kit": "dust",
+     "count": 12,
+     "color": "#ffe2a0"
+    },
+    {
+     "kit": "rays",
+     "x": 0.5,
+     "y": 0,
+     "color": "#fff4dc",
+     "intensity": 0.12,
+     "count": 10,
+     "grow": 4
     }
    ],
    "subject": [
@@ -359,6 +421,18 @@
    "layers": [
     {
      "kit": "image"
+    },
+    {
+     "kit": "water",
+     "horizon": 0.8,
+     "color": "#9fb4d8",
+     "intensity": 0.12
+    },
+    {
+     "kit": "mist",
+     "count": 6,
+     "color": "#c8d0e0",
+     "alpha": 0.05
     }
    ],
    "subject": [
@@ -401,6 +475,25 @@
    "layers": [
     {
      "kit": "image"
+    },
+    {
+     "kit": "rays",
+     "x": 0.5,
+     "y": 0,
+     "color": "#fff4dc",
+     "intensity": 0.17,
+     "count": 10,
+     "grow": 4
+    },
+    {
+     "kit": "bloom",
+     "x": 0.5,
+     "y": 0.18,
+     "r": 0.2,
+     "color": "#ffd890",
+     "intensity": 0.26,
+     "pulse": 0.1,
+     "grow": 3
     }
    ],
    "subject": [
@@ -443,6 +536,54 @@
    "layers": [
     {
      "kit": "image"
+    },
+    {
+     "kit": "flame",
+     "x": 0.5,
+     "y": 0.72,
+     "len": 0.22,
+     "color": "#ffc060",
+     "speed": 1.4,
+     "count": 60,
+     "spread": 0.22,
+     "rise": 0.3,
+     "grow": 2
+    },
+    {
+     "kit": "embers",
+     "count": 44,
+     "color": "#ffb060",
+     "intensity": 0.62,
+     "y": 1,
+     "rise": 0.55
+    },
+    {
+     "kit": "bloom",
+     "x": 0.5,
+     "y": 0.6,
+     "r": 0.3,
+     "color": "#ffd080",
+     "intensity": 0.32,
+     "pulse": 0.16,
+     "grow": 3
+    },
+    {
+     "kit": "smoke",
+     "x": 0.5,
+     "y": 0.62,
+     "count": 12,
+     "alpha": 0.09,
+     "color": "#cfc6ba",
+     "rise": 0.5
+    },
+    {
+     "kit": "rays",
+     "x": 0.5,
+     "y": 0,
+     "color": "#fff4d0",
+     "intensity": 0.18,
+     "count": 10,
+     "grow": 4
     }
    ],
    "subject": [
@@ -484,6 +625,11 @@
    "layers": [
     {
      "kit": "image"
+    },
+    {
+     "kit": "dust",
+     "count": 16,
+     "color": "#ffe2a0"
     }
    ],
    "subject": [
@@ -530,6 +676,28 @@
    "layers": [
     {
      "kit": "image"
+    },
+    {
+     "kit": "rain",
+     "count": 150,
+     "alpha": 0.18,
+     "slant": 0.24,
+     "color": "#cfd8e6"
+    },
+    {
+     "kit": "mist",
+     "count": 8,
+     "color": "#b0b8c4",
+     "alpha": 0.07
+    },
+    {
+     "kit": "rays",
+     "x": 0.7,
+     "y": 0,
+     "color": "#fff4dc",
+     "intensity": 0.1,
+     "count": 10,
+     "grow": 4
     }
    ],
    "subject": [

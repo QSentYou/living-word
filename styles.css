@@ -1520,3 +1520,6 @@ body.standalone .scard a[href^="#/scene/"],body.standalone .scard a[href="#/map"
 .pixrow:hover,.pixrow:focus-visible{background:#d9b56a14;outline:none}
 .pixrow:active{background:#d9b56a22}
 @media(min-width:680px){.pix{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:0}.pixl{grid-column:1/-1}.pixrow{border-right:1px solid #d9b56a14}}
+/* QF-73: people and places share the same dotted-gold underline in the Reader and in verse popups/sheets/quotes */
+.reader .v .t a.pn{text-decoration:underline dotted #d9b56a99;text-underline-offset:4px;text-decoration-thickness:1px}
+.vpt a.plk,.vq a.plk,.mpq a.plk,.pcquote a.plk,.vpt a.pn,.vq a.pn,.mpq a.pn,.pcquote a.pn{text-decoration:underline dotted #d9b56a99;text-underline-offset:4px;text-decoration-thickness:1px}
