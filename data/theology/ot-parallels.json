@@ -1,0 +1,3147 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "license": "Original compilation verified against KJV (Public Domain)",
+    "parallel_count": 112,
+    "category_count": 6,
+    "total_passage_refs": 278,
+    "counts_by_category": {
+      "genealogies-origins": 13,
+      "law-covenant": 14,
+      "united-monarchy": 28,
+      "divided-monarchy": 25,
+      "historical-prophetic": 19,
+      "psalms-songs": 13
+    }
+  },
+  "categories": [
+    {
+      "id": "genealogies-origins",
+      "title": "Genealogies, Origins & Tribal Allotments",
+      "order": 1
+    },
+    {
+      "id": "law-covenant",
+      "title": "Law, Covenant & Wilderness Parallels",
+      "order": 2
+    },
+    {
+      "id": "united-monarchy",
+      "title": "United Monarchy (Samuel / Kings <-> Chronicles)",
+      "order": 3
+    },
+    {
+      "id": "divided-monarchy",
+      "title": "Divided Monarchy & Judah (Kings <-> Chronicles)",
+      "order": 4
+    },
+    {
+      "id": "historical-prophetic",
+      "title": "Historical <-> Prophetic & Inter-Prophetic Parallels",
+      "order": 5
+    },
+    {
+      "id": "psalms-songs",
+      "title": "Psalm, Song & Liturgical Parallels",
+      "order": 6
+    }
+  ],
+  "parallels": [
+    {
+      "id": "ot-001",
+      "order": 1,
+      "category": "genealogies-origins",
+      "title": "Patriarchs from Adam to Noah and His Sons",
+      "setting": null,
+      "tags": [
+        "genealogy",
+        "adam",
+        "noah"
+      ],
+      "passages": [
+        {
+          "ref": "Gen.5.1-32",
+          "book": "Gen",
+          "label": "Genesis 5:1–32"
+        },
+        {
+          "ref": "1Chr.1.1-4",
+          "book": "1Chr",
+          "label": "1 Chronicles 1:1–4"
+        }
+      ],
+      "note": "1 Chronicles 1:1-4 condenses Genesis 5 into a bare ten-generation list from Adam to Noah's three sons."
+    },
+    {
+      "id": "ot-002",
+      "order": 2,
+      "category": "genealogies-origins",
+      "title": "Table of Nations (Japheth, Ham, and Shem)",
+      "setting": null,
+      "tags": [
+        "genealogy",
+        "nations",
+        "noah"
+      ],
+      "passages": [
+        {
+          "ref": "Gen.10.1-32",
+          "book": "Gen",
+          "label": "Genesis 10:1–32"
+        },
+        {
+          "ref": "1Chr.1.5-23",
+          "book": "1Chr",
+          "label": "1 Chronicles 1:5–23"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-003",
+      "order": 3,
+      "category": "genealogies-origins",
+      "title": "Line of Shem to Abraham",
+      "setting": null,
+      "tags": [
+        "genealogy",
+        "shem",
+        "abraham"
+      ],
+      "passages": [
+        {
+          "ref": "Gen.11.10-26",
+          "book": "Gen",
+          "label": "Genesis 11:10–26"
+        },
+        {
+          "ref": "1Chr.1.24-27",
+          "book": "1Chr",
+          "label": "1 Chronicles 1:24–27"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-004",
+      "order": 4,
+      "category": "genealogies-origins",
+      "title": "Descendants of Ishmael and Keturah",
+      "setting": null,
+      "tags": [
+        "genealogy",
+        "ishmael",
+        "keturah",
+        "abraham"
+      ],
+      "passages": [
+        {
+          "ref": "Gen.25.1-4",
+          "book": "Gen",
+          "label": "Genesis 25:1–4"
+        },
+        {
+          "ref": "Gen.25.12-16",
+          "book": "Gen",
+          "label": "Genesis 25:12–16"
+        },
+        {
+          "ref": "1Chr.1.28-33",
+          "book": "1Chr",
+          "label": "1 Chronicles 1:28–33"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-005",
+      "order": 5,
+      "category": "genealogies-origins",
+      "title": "Descendants, Dukes, and Kings of Esau (Edom)",
+      "setting": "Edom; Mount Seir",
+      "tags": [
+        "genealogy",
+        "esau",
+        "edom"
+      ],
+      "passages": [
+        {
+          "ref": "Gen.36.1-43",
+          "book": "Gen",
+          "label": "Genesis 36:1–43"
+        },
+        {
+          "ref": "1Chr.1.35-54",
+          "book": "1Chr",
+          "label": "1 Chronicles 1:35–54"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-006",
+      "order": 6,
+      "category": "genealogies-origins",
+      "title": "The Twelve Sons of Israel (Jacob)",
+      "setting": null,
+      "tags": [
+        "genealogy",
+        "jacob",
+        "twelve-tribes"
+      ],
+      "passages": [
+        {
+          "ref": "Gen.35.22-26",
+          "book": "Gen",
+          "label": "Genesis 35:22–26"
+        },
+        {
+          "ref": "Gen.46.8-27",
+          "book": "Gen",
+          "label": "Genesis 46:8–27"
+        },
+        {
+          "ref": "Exod.1.1-5",
+          "book": "Exod",
+          "label": "Exodus 1:1–5"
+        },
+        {
+          "ref": "1Chr.2.1-2",
+          "book": "1Chr",
+          "label": "1 Chronicles 2:1–2"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-007",
+      "order": 7,
+      "category": "genealogies-origins",
+      "title": "Line of Judah from Pharez to David",
+      "setting": null,
+      "tags": [
+        "genealogy",
+        "judah",
+        "david",
+        "messianic-line"
+      ],
+      "passages": [
+        {
+          "ref": "Gen.38.1-30",
+          "book": "Gen",
+          "label": "Genesis 38:1–30"
+        },
+        {
+          "ref": "Ruth.4.18-22",
+          "book": "Ruth",
+          "label": "Ruth 4:18–22"
+        },
+        {
+          "ref": "1Chr.2.3-15",
+          "book": "1Chr",
+          "label": "1 Chronicles 2:3–15"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-008",
+      "order": 8,
+      "category": "genealogies-origins",
+      "title": "Clans of Simeon",
+      "setting": null,
+      "tags": [
+        "genealogy",
+        "simeon",
+        "tribes"
+      ],
+      "passages": [
+        {
+          "ref": "Gen.46.10",
+          "book": "Gen",
+          "label": "Genesis 46:10"
+        },
+        {
+          "ref": "Num.26.12-14",
+          "book": "Num",
+          "label": "Numbers 26:12–14"
+        },
+        {
+          "ref": "1Chr.4.24",
+          "book": "1Chr",
+          "label": "1 Chronicles 4:24"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-009",
+      "order": 9,
+      "category": "genealogies-origins",
+      "title": "Sons of Reuben, Issachar, and Benjamin",
+      "setting": null,
+      "tags": [
+        "genealogy",
+        "reuben",
+        "issachar",
+        "benjamin"
+      ],
+      "passages": [
+        {
+          "ref": "Gen.46.9",
+          "book": "Gen",
+          "label": "Genesis 46:9"
+        },
+        {
+          "ref": "Gen.46.13",
+          "book": "Gen",
+          "label": "Genesis 46:13"
+        },
+        {
+          "ref": "Gen.46.21",
+          "book": "Gen",
+          "label": "Genesis 46:21"
+        },
+        {
+          "ref": "Num.26.5-6",
+          "book": "Num",
+          "label": "Numbers 26:5–6"
+        },
+        {
+          "ref": "Num.26.23-25",
+          "book": "Num",
+          "label": "Numbers 26:23–25"
+        },
+        {
+          "ref": "Num.26.38-40",
+          "book": "Num",
+          "label": "Numbers 26:38–40"
+        },
+        {
+          "ref": "1Chr.5.3",
+          "book": "1Chr",
+          "label": "1 Chronicles 5:3"
+        },
+        {
+          "ref": "1Chr.7.1",
+          "book": "1Chr",
+          "label": "1 Chronicles 7:1"
+        },
+        {
+          "ref": "1Chr.7.6",
+          "book": "1Chr",
+          "label": "1 Chronicles 7:6"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-010",
+      "order": 10,
+      "category": "genealogies-origins",
+      "title": "Sons of Levi and the Aaronic Priestly Line",
+      "setting": null,
+      "tags": [
+        "genealogy",
+        "levi",
+        "priesthood"
+      ],
+      "passages": [
+        {
+          "ref": "Exod.6.16-25",
+          "book": "Exod",
+          "label": "Exodus 6:16–25"
+        },
+        {
+          "ref": "Num.3.17-20",
+          "book": "Num",
+          "label": "Numbers 3:17–20"
+        },
+        {
+          "ref": "1Chr.6.1-30",
+          "book": "1Chr",
+          "label": "1 Chronicles 6:1–30"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-011",
+      "order": 11,
+      "category": "genealogies-origins",
+      "title": "Levitical Cities and Cities of Refuge Allotted by Tribe",
+      "setting": "Canaan",
+      "tags": [
+        "levites",
+        "cities-of-refuge",
+        "allotment"
+      ],
+      "passages": [
+        {
+          "ref": "Josh.21.1-42",
+          "book": "Josh",
+          "label": "Joshua 21:1–42"
+        },
+        {
+          "ref": "1Chr.6.54-81",
+          "book": "1Chr",
+          "label": "1 Chronicles 6:54–81"
+        }
+      ],
+      "note": "1 Chronicles 6:54-81 lists the Levitical cities in a slightly shorter parallel list to Joshua 21."
+    },
+    {
+      "id": "ot-012",
+      "order": 12,
+      "category": "genealogies-origins",
+      "title": "Caleb Takes Hebron and Othniel Takes Kirjath-sepher (Debir)",
+      "setting": "Hebron; Debir",
+      "tags": [
+        "caleb",
+        "othniel",
+        "conquest"
+      ],
+      "passages": [
+        {
+          "ref": "Josh.15.13-19",
+          "book": "Josh",
+          "label": "Joshua 15:13–19"
+        },
+        {
+          "ref": "Judg.1.10-15",
+          "book": "Judg",
+          "label": "Judges 1:10–15"
+        },
+        {
+          "ref": "Judg.1.20",
+          "book": "Judg",
+          "label": "Judges 1:20"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-013",
+      "order": 13,
+      "category": "genealogies-origins",
+      "title": "Canaanites Left Unconquered in Judah, Ephraim, and Manasseh",
+      "setting": "Jerusalem; Gezer; Beth-shean",
+      "tags": [
+        "conquest",
+        "judges"
+      ],
+      "passages": [
+        {
+          "ref": "Josh.15.63",
+          "book": "Josh",
+          "label": "Joshua 15:63"
+        },
+        {
+          "ref": "Josh.16.10",
+          "book": "Josh",
+          "label": "Joshua 16:10"
+        },
+        {
+          "ref": "Josh.17.11-13",
+          "book": "Josh",
+          "label": "Joshua 17:11–13"
+        },
+        {
+          "ref": "Judg.1.21",
+          "book": "Judg",
+          "label": "Judges 1:21"
+        },
+        {
+          "ref": "Judg.1.27-29",
+          "book": "Judg",
+          "label": "Judges 1:27–29"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-014",
+      "order": 14,
+      "category": "law-covenant",
+      "title": "The Ten Commandments",
+      "setting": null,
+      "tags": [
+        "ten-commandments",
+        "law",
+        "covenant"
+      ],
+      "passages": [
+        {
+          "ref": "Exod.20.1-17",
+          "book": "Exod",
+          "label": "Exodus 20:1–17"
+        },
+        {
+          "ref": "Deut.5.6-21",
+          "book": "Deut",
+          "label": "Deuteronomy 5:6–21"
+        }
+      ],
+      "note": "Exodus 20:11 grounds the Sabbath in Creation; Deuteronomy 5:15 grounds it in redemption from Egypt."
+    },
+    {
+      "id": "ot-015",
+      "order": 15,
+      "category": "law-covenant",
+      "title": "Second Tables of Stone and the Ark",
+      "setting": "Mount Sinai",
+      "tags": [
+        "covenant",
+        "ten-commandments",
+        "ark"
+      ],
+      "passages": [
+        {
+          "ref": "Exod.34.1-4",
+          "book": "Exod",
+          "label": "Exodus 34:1–4"
+        },
+        {
+          "ref": "Exod.34.28",
+          "book": "Exod",
+          "label": "Exodus 34:28"
+        },
+        {
+          "ref": "Deut.10.1-5",
+          "book": "Deut",
+          "label": "Deuteronomy 10:1–5"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-016",
+      "order": 16,
+      "category": "law-covenant",
+      "title": "Law of the Hebrew Servant Released in the Seventh Year",
+      "setting": null,
+      "tags": [
+        "law",
+        "servants",
+        "sabbatical"
+      ],
+      "passages": [
+        {
+          "ref": "Exod.21.2-6",
+          "book": "Exod",
+          "label": "Exodus 21:2–6"
+        },
+        {
+          "ref": "Deut.15.12-18",
+          "book": "Deut",
+          "label": "Deuteronomy 15:12–18"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-017",
+      "order": 17,
+      "category": "law-covenant",
+      "title": "Sabbatical Year and Year of Release",
+      "setting": null,
+      "tags": [
+        "law",
+        "sabbatical",
+        "charity"
+      ],
+      "passages": [
+        {
+          "ref": "Exod.23.10-11",
+          "book": "Exod",
+          "label": "Exodus 23:10–11"
+        },
+        {
+          "ref": "Lev.25.1-7",
+          "book": "Lev",
+          "label": "Leviticus 25:1–7"
+        },
+        {
+          "ref": "Deut.15.1-11",
+          "book": "Deut",
+          "label": "Deuteronomy 15:1–11"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-018",
+      "order": 18,
+      "category": "law-covenant",
+      "title": "The Three Annual Pilgrim Feasts",
+      "setting": null,
+      "tags": [
+        "law",
+        "feasts",
+        "passover",
+        "pentecost",
+        "tabernacles"
+      ],
+      "passages": [
+        {
+          "ref": "Exod.23.14-17",
+          "book": "Exod",
+          "label": "Exodus 23:14–17"
+        },
+        {
+          "ref": "Exod.34.18-23",
+          "book": "Exod",
+          "label": "Exodus 34:18–23"
+        },
+        {
+          "ref": "Lev.23.4-44",
+          "book": "Lev",
+          "label": "Leviticus 23:4–44"
+        },
+        {
+          "ref": "Deut.16.1-17",
+          "book": "Deut",
+          "label": "Deuteronomy 16:1–17"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-019",
+      "order": 19,
+      "category": "law-covenant",
+      "title": "Clean and Unclean Animals (Dietary Laws)",
+      "setting": null,
+      "tags": [
+        "law",
+        "dietary",
+        "holiness"
+      ],
+      "passages": [
+        {
+          "ref": "Lev.11.1-47",
+          "book": "Lev",
+          "label": "Leviticus 11:1–47"
+        },
+        {
+          "ref": "Deut.14.3-21",
+          "book": "Deut",
+          "label": "Deuteronomy 14:3–21"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-020",
+      "order": 20,
+      "category": "law-covenant",
+      "title": "Cities of Refuge: Legislation and Appointment",
+      "setting": "Jordan",
+      "tags": [
+        "law",
+        "cities-of-refuge",
+        "justice"
+      ],
+      "passages": [
+        {
+          "ref": "Num.35.9-34",
+          "book": "Num",
+          "label": "Numbers 35:9–34"
+        },
+        {
+          "ref": "Deut.19.1-13",
+          "book": "Deut",
+          "label": "Deuteronomy 19:1–13"
+        },
+        {
+          "ref": "Josh.20.1-9",
+          "book": "Josh",
+          "label": "Joshua 20:1–9"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-021",
+      "order": 21,
+      "category": "law-covenant",
+      "title": "Laws on Lending, Usury, and Pledges",
+      "setting": null,
+      "tags": [
+        "law",
+        "ethics",
+        "poor"
+      ],
+      "passages": [
+        {
+          "ref": "Exod.22.25-27",
+          "book": "Exod",
+          "label": "Exodus 22:25–27"
+        },
+        {
+          "ref": "Lev.25.35-38",
+          "book": "Lev",
+          "label": "Leviticus 25:35–38"
+        },
+        {
+          "ref": "Deut.23.19-20",
+          "book": "Deut",
+          "label": "Deuteronomy 23:19–20"
+        },
+        {
+          "ref": "Deut.24.10-13",
+          "book": "Deut",
+          "label": "Deuteronomy 24:10–13"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-022",
+      "order": 22,
+      "category": "law-covenant",
+      "title": "Gleaning Laws for the Poor, Stranger, Fatherless, and Widow",
+      "setting": null,
+      "tags": [
+        "law",
+        "charity",
+        "harvest"
+      ],
+      "passages": [
+        {
+          "ref": "Lev.19.9-10",
+          "book": "Lev",
+          "label": "Leviticus 19:9–10"
+        },
+        {
+          "ref": "Lev.23.22",
+          "book": "Lev",
+          "label": "Leviticus 23:22"
+        },
+        {
+          "ref": "Deut.24.19-22",
+          "book": "Deut",
+          "label": "Deuteronomy 24:19–22"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-023",
+      "order": 23,
+      "category": "law-covenant",
+      "title": "Impartial Justice and Prohibition of Bribery",
+      "setting": null,
+      "tags": [
+        "law",
+        "justice",
+        "judges"
+      ],
+      "passages": [
+        {
+          "ref": "Exod.23.6-8",
+          "book": "Exod",
+          "label": "Exodus 23:6–8"
+        },
+        {
+          "ref": "Lev.19.15",
+          "book": "Lev",
+          "label": "Leviticus 19:15"
+        },
+        {
+          "ref": "Deut.16.18-20",
+          "book": "Deut",
+          "label": "Deuteronomy 16:18–20"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-024",
+      "order": 24,
+      "category": "law-covenant",
+      "title": "Sending of the Twelve Spies and Rebellion at Kadesh-barnea",
+      "setting": "Kadesh-barnea; Wilderness of Paran",
+      "tags": [
+        "wilderness",
+        "spies",
+        "unbelief",
+        "caleb"
+      ],
+      "passages": [
+        {
+          "ref": "Num.13.1-14.45",
+          "book": "Num",
+          "label": "Numbers 13:1–14:45"
+        },
+        {
+          "ref": "Deut.1.19-46",
+          "book": "Deut",
+          "label": "Deuteronomy 1:19–46"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-025",
+      "order": 25,
+      "category": "law-covenant",
+      "title": "Defeat of Sihon King of Heshbon and Og King of Bashan",
+      "setting": "Heshbon; Bashan; Edrei",
+      "tags": [
+        "wilderness",
+        "conquest",
+        "transjordan"
+      ],
+      "passages": [
+        {
+          "ref": "Num.21.21-35",
+          "book": "Num",
+          "label": "Numbers 21:21–35"
+        },
+        {
+          "ref": "Deut.2.26-3.11",
+          "book": "Deut",
+          "label": "Deuteronomy 2:26–3:11"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-026",
+      "order": 26,
+      "category": "law-covenant",
+      "title": "Allotment of Transjordan to Reuben, Gad, and Half-Manasseh",
+      "setting": "Gilead; Bashan; Jordan",
+      "tags": [
+        "transjordan",
+        "allotment",
+        "tribes"
+      ],
+      "passages": [
+        {
+          "ref": "Num.32.1-42",
+          "book": "Num",
+          "label": "Numbers 32:1–42"
+        },
+        {
+          "ref": "Deut.3.12-20",
+          "book": "Deut",
+          "label": "Deuteronomy 3:12–20"
+        },
+        {
+          "ref": "Josh.13.8-32",
+          "book": "Josh",
+          "label": "Joshua 13:8–32"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-027",
+      "order": 27,
+      "category": "law-covenant",
+      "title": "Commissioning of Joshua to Succeed Moses",
+      "setting": null,
+      "tags": [
+        "joshua",
+        "moses",
+        "leadership"
+      ],
+      "passages": [
+        {
+          "ref": "Num.27.15-23",
+          "book": "Num",
+          "label": "Numbers 27:15–23"
+        },
+        {
+          "ref": "Deut.31.7-8",
+          "book": "Deut",
+          "label": "Deuteronomy 31:7–8"
+        },
+        {
+          "ref": "Deut.31.14-23",
+          "book": "Deut",
+          "label": "Deuteronomy 31:14–23"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-028",
+      "order": 28,
+      "category": "united-monarchy",
+      "title": "Death of Saul and His Sons on Mount Gilboa",
+      "setting": "Mount Gilboa; Jabesh-gilead",
+      "tags": [
+        "saul",
+        "jonathan",
+        "philistines"
+      ],
+      "passages": [
+        {
+          "ref": "1Sam.31.1-13",
+          "book": "1Sam",
+          "label": "1 Samuel 31:1–13"
+        },
+        {
+          "ref": "1Chr.10.1-14",
+          "book": "1Chr",
+          "label": "1 Chronicles 10:1–14"
+        }
+      ],
+      "note": "1 Chronicles 10:13-14 adds a theological summary explaining why the kingdom was turned to David."
+    },
+    {
+      "id": "ot-029",
+      "order": 29,
+      "category": "united-monarchy",
+      "title": "David Anointed King Over All Israel at Hebron",
+      "setting": "Hebron",
+      "tags": [
+        "david",
+        "kingship",
+        "covenant"
+      ],
+      "passages": [
+        {
+          "ref": "2Sam.5.1-3",
+          "book": "2Sam",
+          "label": "2 Samuel 5:1–3"
+        },
+        {
+          "ref": "1Chr.11.1-3",
+          "book": "1Chr",
+          "label": "1 Chronicles 11:1–3"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-030",
+      "order": 30,
+      "category": "united-monarchy",
+      "title": "David Captures Jerusalem (Zion) from the Jebusites",
+      "setting": "Jerusalem; Zion",
+      "tags": [
+        "david",
+        "jerusalem",
+        "joab"
+      ],
+      "passages": [
+        {
+          "ref": "2Sam.5.6-10",
+          "book": "2Sam",
+          "label": "2 Samuel 5:6–10"
+        },
+        {
+          "ref": "1Chr.11.4-9",
+          "book": "1Chr",
+          "label": "1 Chronicles 11:4–9"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-031",
+      "order": 31,
+      "category": "united-monarchy",
+      "title": "Catalogue of David's Mighty Men",
+      "setting": "Cave of Adullam; Beth-lehem",
+      "tags": [
+        "david",
+        "mighty-men",
+        "warfare"
+      ],
+      "passages": [
+        {
+          "ref": "2Sam.23.8-39",
+          "book": "2Sam",
+          "label": "2 Samuel 23:8–39"
+        },
+        {
+          "ref": "1Chr.11.10-47",
+          "book": "1Chr",
+          "label": "1 Chronicles 11:10–47"
+        }
+      ],
+      "note": "1 Chronicles 11:41-47 appends sixteen additional names beyond Samuel's list of the Thirty."
+    },
+    {
+      "id": "ot-032",
+      "order": 32,
+      "category": "united-monarchy",
+      "title": "Hiram of Tyre Builds David's Palace; David's Sons Born in Jerusalem",
+      "setting": "Jerusalem; Tyre",
+      "tags": [
+        "david",
+        "hiram",
+        "family"
+      ],
+      "passages": [
+        {
+          "ref": "2Sam.5.11-16",
+          "book": "2Sam",
+          "label": "2 Samuel 5:11–16"
+        },
+        {
+          "ref": "1Chr.14.1-7",
+          "book": "1Chr",
+          "label": "1 Chronicles 14:1–7"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-033",
+      "order": 33,
+      "category": "united-monarchy",
+      "title": "David Defeats the Philistines in the Valley of Rephaim",
+      "setting": "Valley of Rephaim; Baal-perazim",
+      "tags": [
+        "david",
+        "philistines",
+        "victory"
+      ],
+      "passages": [
+        {
+          "ref": "2Sam.5.17-25",
+          "book": "2Sam",
+          "label": "2 Samuel 5:17–25"
+        },
+        {
+          "ref": "1Chr.14.8-17",
+          "book": "1Chr",
+          "label": "1 Chronicles 14:8–17"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-034",
+      "order": 34,
+      "category": "united-monarchy",
+      "title": "First Attempt to Bring the Ark to Jerusalem and Death of Uzza",
+      "setting": "Kirjath-jearim; Perez-uzza",
+      "tags": [
+        "david",
+        "ark",
+        "uzza"
+      ],
+      "passages": [
+        {
+          "ref": "2Sam.6.1-11",
+          "book": "2Sam",
+          "label": "2 Samuel 6:1–11"
+        },
+        {
+          "ref": "1Chr.13.1-14",
+          "book": "1Chr",
+          "label": "1 Chronicles 13:1–14"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-035",
+      "order": 35,
+      "category": "united-monarchy",
+      "title": "The Ark Brought into Jerusalem with Joy",
+      "setting": "City of David",
+      "tags": [
+        "david",
+        "ark",
+        "worship",
+        "michal"
+      ],
+      "passages": [
+        {
+          "ref": "2Sam.6.12-19",
+          "book": "2Sam",
+          "label": "2 Samuel 6:12–19"
+        },
+        {
+          "ref": "1Chr.15.25-16.3",
+          "book": "1Chr",
+          "label": "1 Chronicles 15:25–16:3"
+        },
+        {
+          "ref": "1Chr.16.43",
+          "book": "1Chr",
+          "label": "1 Chronicles 16:43"
+        }
+      ],
+      "note": "1 Chronicles 15:1-24 adds the Levitical preparations and 16:4-42 inserts the appointed worship and psalm of thanksgiving."
+    },
+    {
+      "id": "ot-036",
+      "order": 36,
+      "category": "united-monarchy",
+      "title": "The Davidic Covenant and David's Prayer of Thanksgiving",
+      "setting": null,
+      "tags": [
+        "davidic-covenant",
+        "nathan",
+        "messiah",
+        "temple"
+      ],
+      "passages": [
+        {
+          "ref": "2Sam.7.1-29",
+          "book": "2Sam",
+          "label": "2 Samuel 7:1–29"
+        },
+        {
+          "ref": "1Chr.17.1-27",
+          "book": "1Chr",
+          "label": "1 Chronicles 17:1–27"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-037",
+      "order": 37,
+      "category": "united-monarchy",
+      "title": "David's Victories Over Philistia, Moab, Zobah, Syria, and Edom",
+      "setting": "Damascus; Valley of Salt; Jerusalem",
+      "tags": [
+        "david",
+        "wars",
+        "kingdom"
+      ],
+      "passages": [
+        {
+          "ref": "2Sam.8.1-14",
+          "book": "2Sam",
+          "label": "2 Samuel 8:1–14"
+        },
+        {
+          "ref": "1Chr.18.1-13",
+          "book": "1Chr",
+          "label": "1 Chronicles 18:1–13"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-038",
+      "order": 38,
+      "category": "united-monarchy",
+      "title": "David's Administration and Chief Officers",
+      "setting": null,
+      "tags": [
+        "david",
+        "administration",
+        "priesthood"
+      ],
+      "passages": [
+        {
+          "ref": "2Sam.8.15-18",
+          "book": "2Sam",
+          "label": "2 Samuel 8:15–18"
+        },
+        {
+          "ref": "1Chr.18.14-17",
+          "book": "1Chr",
+          "label": "1 Chronicles 18:14–17"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-039",
+      "order": 39,
+      "category": "united-monarchy",
+      "title": "War with Ammon and Syria After Hanun's Insult",
+      "setting": "Jericho; Medeba; Helam",
+      "tags": [
+        "david",
+        "joab",
+        "ammon",
+        "syria"
+      ],
+      "passages": [
+        {
+          "ref": "2Sam.10.1-19",
+          "book": "2Sam",
+          "label": "2 Samuel 10:1–19"
+        },
+        {
+          "ref": "1Chr.19.1-19",
+          "book": "1Chr",
+          "label": "1 Chronicles 19:1–19"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-040",
+      "order": 40,
+      "category": "united-monarchy",
+      "title": "Siege and Capture of Rabbah of Ammon",
+      "setting": "Rabbah; Jerusalem",
+      "tags": [
+        "david",
+        "joab",
+        "ammon"
+      ],
+      "passages": [
+        {
+          "ref": "2Sam.11.1",
+          "book": "2Sam",
+          "label": "2 Samuel 11:1"
+        },
+        {
+          "ref": "2Sam.12.26-31",
+          "book": "2Sam",
+          "label": "2 Samuel 12:26–31"
+        },
+        {
+          "ref": "1Chr.20.1-3",
+          "book": "1Chr",
+          "label": "1 Chronicles 20:1–3"
+        }
+      ],
+      "note": "1 Chronicles omits the Bathsheba and Uriah episode (2 Sam 11:2-12:25) between the beginning and conclusion of the Rabbah campaign."
+    },
+    {
+      "id": "ot-041",
+      "order": 41,
+      "category": "united-monarchy",
+      "title": "Battles Against the Philistine Giants",
+      "setting": "Gath; Gezer",
+      "tags": [
+        "david",
+        "philistines",
+        "giants"
+      ],
+      "passages": [
+        {
+          "ref": "2Sam.21.18-22",
+          "book": "2Sam",
+          "label": "2 Samuel 21:18–22"
+        },
+        {
+          "ref": "1Chr.20.4-8",
+          "book": "1Chr",
+          "label": "1 Chronicles 20:4–8"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-042",
+      "order": 42,
+      "category": "united-monarchy",
+      "title": "David's Census, Plague, and Purchase of the Threshingfloor",
+      "setting": "Jerusalem",
+      "tags": [
+        "david",
+        "census",
+        "gad",
+        "temple-site"
+      ],
+      "passages": [
+        {
+          "ref": "2Sam.24.1-25",
+          "book": "2Sam",
+          "label": "2 Samuel 24:1–25"
+        },
+        {
+          "ref": "1Chr.21.1-27",
+          "book": "1Chr",
+          "label": "1 Chronicles 21:1–27"
+        }
+      ],
+      "note": "2 Samuel 24:1 states the anger of the LORD moved David; 1 Chronicles 21:1 states Satan stood up against Israel and provoked David. Araunah (2 Sam) is spelled Ornan (1 Chr)."
+    },
+    {
+      "id": "ot-043",
+      "order": 43,
+      "category": "united-monarchy",
+      "title": "Solomon's Sacrifice and Prayer for Wisdom at Gibeon",
+      "setting": "Gibeon; Jerusalem",
+      "tags": [
+        "solomon",
+        "wisdom",
+        "prayer"
+      ],
+      "passages": [
+        {
+          "ref": "1Kgs.3.4-15",
+          "book": "1Kgs",
+          "label": "1 Kings 3:4–15"
+        },
+        {
+          "ref": "2Chr.1.1-13",
+          "book": "2Chr",
+          "label": "2 Chronicles 1:1–13"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-044",
+      "order": 44,
+      "category": "united-monarchy",
+      "title": "Solomon's Chariots, Horses, and Silver",
+      "setting": "Jerusalem; Egypt",
+      "tags": [
+        "solomon",
+        "wealth",
+        "trade"
+      ],
+      "passages": [
+        {
+          "ref": "1Kgs.10.26-29",
+          "book": "1Kgs",
+          "label": "1 Kings 10:26–29"
+        },
+        {
+          "ref": "2Chr.1.14-17",
+          "book": "2Chr",
+          "label": "2 Chronicles 1:14–17"
+        },
+        {
+          "ref": "2Chr.9.25-28",
+          "book": "2Chr",
+          "label": "2 Chronicles 9:25–28"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-045",
+      "order": 45,
+      "category": "united-monarchy",
+      "title": "Solomon's Agreement with Hiram of Tyre for Timber and Craftsmen",
+      "setting": "Tyre; Lebanon; Joppa",
+      "tags": [
+        "solomon",
+        "hiram",
+        "temple"
+      ],
+      "passages": [
+        {
+          "ref": "1Kgs.5.1-18",
+          "book": "1Kgs",
+          "label": "1 Kings 5:1–18"
+        },
+        {
+          "ref": "2Chr.2.1-18",
+          "book": "2Chr",
+          "label": "2 Chronicles 2:1–18"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-046",
+      "order": 46,
+      "category": "united-monarchy",
+      "title": "Construction of Solomon's Temple on Mount Moriah",
+      "setting": "Jerusalem; Mount Moriah",
+      "tags": [
+        "solomon",
+        "temple",
+        "architecture"
+      ],
+      "passages": [
+        {
+          "ref": "1Kgs.6.1-38",
+          "book": "1Kgs",
+          "label": "1 Kings 6:1–38"
+        },
+        {
+          "ref": "2Chr.3.1-17",
+          "book": "2Chr",
+          "label": "2 Chronicles 3:1–17"
+        }
+      ],
+      "note": "2 Chronicles 3:1 explicitly identifies the Temple site as Mount Moriah, the threshingfloor of Ornan the Jebusite."
+    },
+    {
+      "id": "ot-047",
+      "order": 47,
+      "category": "united-monarchy",
+      "title": "Bronze Pillars, Molten Sea, Lavers, and Golden Furnishings",
+      "setting": "Plain of Jordan",
+      "tags": [
+        "solomon",
+        "temple",
+        "furnishings"
+      ],
+      "passages": [
+        {
+          "ref": "1Kgs.7.13-51",
+          "book": "1Kgs",
+          "label": "1 Kings 7:13–51"
+        },
+        {
+          "ref": "2Chr.4.1-5.1",
+          "book": "2Chr",
+          "label": "2 Chronicles 4:1–5:1"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-048",
+      "order": 48,
+      "category": "united-monarchy",
+      "title": "Bringing the Ark into the Temple and the Cloud of Glory",
+      "setting": "Jerusalem; City of David",
+      "tags": [
+        "solomon",
+        "temple",
+        "ark",
+        "glory"
+      ],
+      "passages": [
+        {
+          "ref": "1Kgs.8.1-11",
+          "book": "1Kgs",
+          "label": "1 Kings 8:1–11"
+        },
+        {
+          "ref": "2Chr.5.2-14",
+          "book": "2Chr",
+          "label": "2 Chronicles 5:2–14"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-049",
+      "order": 49,
+      "category": "united-monarchy",
+      "title": "Solomon's Address and Prayer of Temple Dedication",
+      "setting": "Jerusalem",
+      "tags": [
+        "solomon",
+        "temple",
+        "prayer",
+        "covenant"
+      ],
+      "passages": [
+        {
+          "ref": "1Kgs.8.12-53",
+          "book": "1Kgs",
+          "label": "1 Kings 8:12–53"
+        },
+        {
+          "ref": "2Chr.6.1-42",
+          "book": "2Chr",
+          "label": "2 Chronicles 6:1–42"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-050",
+      "order": 50,
+      "category": "united-monarchy",
+      "title": "Dedication Sacrifices and Fourteen-Day Feast",
+      "setting": null,
+      "tags": [
+        "solomon",
+        "temple",
+        "sacrifice",
+        "worship"
+      ],
+      "passages": [
+        {
+          "ref": "1Kgs.8.62-66",
+          "book": "1Kgs",
+          "label": "1 Kings 8:62–66"
+        },
+        {
+          "ref": "2Chr.7.4-10",
+          "book": "2Chr",
+          "label": "2 Chronicles 7:4–10"
+        }
+      ],
+      "note": "2 Chronicles 7:1-3 adds fire coming down from heaven to consume the burnt offering."
+    },
+    {
+      "id": "ot-051",
+      "order": 51,
+      "category": "united-monarchy",
+      "title": "The Lord's Second Appearance to Solomon",
+      "setting": null,
+      "tags": [
+        "solomon",
+        "covenant",
+        "warning",
+        "prayer"
+      ],
+      "passages": [
+        {
+          "ref": "1Kgs.9.1-9",
+          "book": "1Kgs",
+          "label": "1 Kings 9:1–9"
+        },
+        {
+          "ref": "2Chr.7.11-22",
+          "book": "2Chr",
+          "label": "2 Chronicles 7:11–22"
+        }
+      ],
+      "note": "2 Chronicles 7:14 includes the well-known promise: 'If my people, which are called by my name, shall humble themselves...'"
+    },
+    {
+      "id": "ot-052",
+      "order": 52,
+      "category": "united-monarchy",
+      "title": "Solomon's Building Projects, Labor Force, and Ships at Ezion-geber",
+      "setting": "Tadmor; Ezion-geber; Ophir",
+      "tags": [
+        "solomon",
+        "building",
+        "trade"
+      ],
+      "passages": [
+        {
+          "ref": "1Kgs.9.10-28",
+          "book": "1Kgs",
+          "label": "1 Kings 9:10–28"
+        },
+        {
+          "ref": "2Chr.8.1-18",
+          "book": "2Chr",
+          "label": "2 Chronicles 8:1–18"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-053",
+      "order": 53,
+      "category": "united-monarchy",
+      "title": "Visit of the Queen of Sheba",
+      "setting": "Jerusalem; Sheba",
+      "tags": [
+        "solomon",
+        "queen-of-sheba",
+        "wisdom"
+      ],
+      "passages": [
+        {
+          "ref": "1Kgs.10.1-13",
+          "book": "1Kgs",
+          "label": "1 Kings 10:1–13"
+        },
+        {
+          "ref": "2Chr.9.1-12",
+          "book": "2Chr",
+          "label": "2 Chronicles 9:1–12"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-054",
+      "order": 54,
+      "category": "united-monarchy",
+      "title": "Solomon's Revenue, Golden Shields, and Ivory Throne",
+      "setting": "Tarshish",
+      "tags": [
+        "solomon",
+        "wealth",
+        "glory"
+      ],
+      "passages": [
+        {
+          "ref": "1Kgs.10.14-25",
+          "book": "1Kgs",
+          "label": "1 Kings 10:14–25"
+        },
+        {
+          "ref": "2Chr.9.13-24",
+          "book": "2Chr",
+          "label": "2 Chronicles 9:13–24"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-055",
+      "order": 55,
+      "category": "united-monarchy",
+      "title": "Summary and Death of Solomon",
+      "setting": "City of David",
+      "tags": [
+        "solomon",
+        "death",
+        "rehoboam"
+      ],
+      "passages": [
+        {
+          "ref": "1Kgs.11.41-43",
+          "book": "1Kgs",
+          "label": "1 Kings 11:41–43"
+        },
+        {
+          "ref": "2Chr.9.29-31",
+          "book": "2Chr",
+          "label": "2 Chronicles 9:29–31"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-056",
+      "order": 56,
+      "category": "divided-monarchy",
+      "title": "Rehoboam's Harsh Answer and the Division of the Kingdom",
+      "setting": "Shechem; Jerusalem",
+      "tags": [
+        "rehoboam",
+        "jeroboam",
+        "divided-kingdom"
+      ],
+      "passages": [
+        {
+          "ref": "1Kgs.12.1-19",
+          "book": "1Kgs",
+          "label": "1 Kings 12:1–19"
+        },
+        {
+          "ref": "2Chr.10.1-19",
+          "book": "2Chr",
+          "label": "2 Chronicles 10:1–19"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-057",
+      "order": 57,
+      "category": "divided-monarchy",
+      "title": "The Prophet Shemaiah Forbids Civil War",
+      "setting": "Jerusalem",
+      "tags": [
+        "rehoboam",
+        "shemaiah",
+        "prophecy"
+      ],
+      "passages": [
+        {
+          "ref": "1Kgs.12.21-24",
+          "book": "1Kgs",
+          "label": "1 Kings 12:21–24"
+        },
+        {
+          "ref": "2Chr.11.1-4",
+          "book": "2Chr",
+          "label": "2 Chronicles 11:1–4"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-058",
+      "order": 58,
+      "category": "divided-monarchy",
+      "title": "Rehoboam's Reign and Shishak's Plunder of Jerusalem",
+      "setting": "Jerusalem; Egypt",
+      "tags": [
+        "rehoboam",
+        "shishak",
+        "judgment"
+      ],
+      "passages": [
+        {
+          "ref": "1Kgs.14.21-31",
+          "book": "1Kgs",
+          "label": "1 Kings 14:21–31"
+        },
+        {
+          "ref": "2Chr.12.1-16",
+          "book": "2Chr",
+          "label": "2 Chronicles 12:1–16"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-059",
+      "order": 59,
+      "category": "divided-monarchy",
+      "title": "Reign of Abijam (Abijah) Over Judah",
+      "setting": "Jerusalem",
+      "tags": [
+        "abijah",
+        "jeroboam",
+        "judah"
+      ],
+      "passages": [
+        {
+          "ref": "1Kgs.15.1-8",
+          "book": "1Kgs",
+          "label": "1 Kings 15:1–8"
+        },
+        {
+          "ref": "2Chr.13.1-22",
+          "book": "2Chr",
+          "label": "2 Chronicles 13:1–22"
+        }
+      ],
+      "note": "2 Chronicles 13 expands the account with Abijah's speech on Mount Zemaraim and victory over Jeroboam."
+    },
+    {
+      "id": "ot-060",
+      "order": 60,
+      "category": "divided-monarchy",
+      "title": "Reign and Religious Reforms of Asa",
+      "setting": "Jerusalem; Brook Kidron",
+      "tags": [
+        "asa",
+        "reform",
+        "idolatry"
+      ],
+      "passages": [
+        {
+          "ref": "1Kgs.15.9-15",
+          "book": "1Kgs",
+          "label": "1 Kings 15:9–15"
+        },
+        {
+          "ref": "2Chr.14.1-5",
+          "book": "2Chr",
+          "label": "2 Chronicles 14:1–5"
+        },
+        {
+          "ref": "2Chr.15.16-19",
+          "book": "2Chr",
+          "label": "2 Chronicles 15:16–19"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-061",
+      "order": 61,
+      "category": "divided-monarchy",
+      "title": "Asa's Alliance with Ben-hadad Against Baasha and Asa's Death",
+      "setting": "Ramah; Damascus; City of David",
+      "tags": [
+        "asa",
+        "baasha",
+        "syria"
+      ],
+      "passages": [
+        {
+          "ref": "1Kgs.15.16-24",
+          "book": "1Kgs",
+          "label": "1 Kings 15:16–24"
+        },
+        {
+          "ref": "2Chr.16.1-14",
+          "book": "2Chr",
+          "label": "2 Chronicles 16:1–14"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-062",
+      "order": 62,
+      "category": "divided-monarchy",
+      "title": "Jehoshaphat, Ahab, and the Prophet Micaiah at Ramoth-gilead",
+      "setting": "Samaria; Ramoth-gilead",
+      "tags": [
+        "jehoshaphat",
+        "ahab",
+        "micaiah",
+        "prophecy"
+      ],
+      "passages": [
+        {
+          "ref": "1Kgs.22.1-40",
+          "book": "1Kgs",
+          "label": "1 Kings 22:1–40"
+        },
+        {
+          "ref": "2Chr.18.1-34",
+          "book": "2Chr",
+          "label": "2 Chronicles 18:1–34"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-063",
+      "order": 63,
+      "category": "divided-monarchy",
+      "title": "Summary of Jehoshaphat's Reign and Ships Wrecked at Ezion-geber",
+      "setting": "Jerusalem; Ezion-geber",
+      "tags": [
+        "jehoshaphat",
+        "judah"
+      ],
+      "passages": [
+        {
+          "ref": "1Kgs.22.41-50",
+          "book": "1Kgs",
+          "label": "1 Kings 22:41–50"
+        },
+        {
+          "ref": "2Chr.20.31-21.1",
+          "book": "2Chr",
+          "label": "2 Chronicles 20:31–21:1"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-064",
+      "order": 64,
+      "category": "divided-monarchy",
+      "title": "Wicked Reign of Jehoram Over Judah and Revolt of Edom",
+      "setting": "Jerusalem; Edom; Libnah",
+      "tags": [
+        "jehoram",
+        "judah",
+        "edom"
+      ],
+      "passages": [
+        {
+          "ref": "2Kgs.8.16-24",
+          "book": "2Kgs",
+          "label": "2 Kings 8:16–24"
+        },
+        {
+          "ref": "2Chr.21.4-20",
+          "book": "2Chr",
+          "label": "2 Chronicles 21:4–20"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-065",
+      "order": 65,
+      "category": "divided-monarchy",
+      "title": "Reign and Death of Ahaziah of Judah",
+      "setting": "Jezreel; Megiddo; Samaria",
+      "tags": [
+        "ahaziah",
+        "jehu",
+        "judah"
+      ],
+      "passages": [
+        {
+          "ref": "2Kgs.8.25-29",
+          "book": "2Kgs",
+          "label": "2 Kings 8:25–29"
+        },
+        {
+          "ref": "2Kgs.9.27-29",
+          "book": "2Kgs",
+          "label": "2 Kings 9:27–29"
+        },
+        {
+          "ref": "2Chr.22.1-9",
+          "book": "2Chr",
+          "label": "2 Chronicles 22:1–9"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-066",
+      "order": 66,
+      "category": "divided-monarchy",
+      "title": "Athaliah's Usurpation, Joash Hidden, and Jehoiada's Coronation Coup",
+      "setting": "Jerusalem",
+      "tags": [
+        "athaliah",
+        "joash",
+        "jehoiada",
+        "davidic-line"
+      ],
+      "passages": [
+        {
+          "ref": "2Kgs.11.1-21",
+          "book": "2Kgs",
+          "label": "2 Kings 11:1–21"
+        },
+        {
+          "ref": "2Chr.22.10-23.21",
+          "book": "2Chr",
+          "label": "2 Chronicles 22:10–23:21"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-067",
+      "order": 67,
+      "category": "divided-monarchy",
+      "title": "Reign of Joash: Temple Repairs, Later Apostasy, and Assassination",
+      "setting": "Jerusalem; City of David",
+      "tags": [
+        "joash",
+        "temple",
+        "jehoiada"
+      ],
+      "passages": [
+        {
+          "ref": "2Kgs.12.1-21",
+          "book": "2Kgs",
+          "label": "2 Kings 12:1–21"
+        },
+        {
+          "ref": "2Chr.24.1-27",
+          "book": "2Chr",
+          "label": "2 Chronicles 24:1–27"
+        }
+      ],
+      "note": "2 Chronicles 24:17-22 adds the apostasy after Jehoiada's death and the stoning of Zechariah son of Jehoiada."
+    },
+    {
+      "id": "ot-068",
+      "order": 68,
+      "category": "divided-monarchy",
+      "title": "Reign of Amaziah, Victory Over Edom, and Defeat by Joash of Israel",
+      "setting": "Valley of Salt; Beth-shemesh; Jerusalem; Lachish",
+      "tags": [
+        "amaziah",
+        "edom",
+        "israel"
+      ],
+      "passages": [
+        {
+          "ref": "2Kgs.14.1-20",
+          "book": "2Kgs",
+          "label": "2 Kings 14:1–20"
+        },
+        {
+          "ref": "2Chr.25.1-28",
+          "book": "2Chr",
+          "label": "2 Chronicles 25:1–28"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-069",
+      "order": 69,
+      "category": "divided-monarchy",
+      "title": "Reign and Leprosy of Azariah (Uzziah) Over Judah",
+      "setting": "Jerusalem",
+      "tags": [
+        "uzziah",
+        "azariah",
+        "leprosy"
+      ],
+      "passages": [
+        {
+          "ref": "2Kgs.15.1-7",
+          "book": "2Kgs",
+          "label": "2 Kings 15:1–7"
+        },
+        {
+          "ref": "2Chr.26.1-23",
+          "book": "2Chr",
+          "label": "2 Chronicles 26:1–23"
+        }
+      ],
+      "note": "2 Chronicles 26:16-21 explains that Uzziah's leprosy struck when he unlawfully entered the Temple to burn incense."
+    },
+    {
+      "id": "ot-070",
+      "order": 70,
+      "category": "divided-monarchy",
+      "title": "Reign of Jotham Over Judah",
+      "setting": "Jerusalem",
+      "tags": [
+        "jotham",
+        "judah"
+      ],
+      "passages": [
+        {
+          "ref": "2Kgs.15.32-38",
+          "book": "2Kgs",
+          "label": "2 Kings 15:32–38"
+        },
+        {
+          "ref": "2Chr.27.1-9",
+          "book": "2Chr",
+          "label": "2 Chronicles 27:1–9"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-071",
+      "order": 71,
+      "category": "divided-monarchy",
+      "title": "Wicked Reign of Ahaz Over Judah and Appeal to Assyria",
+      "setting": "Jerusalem; Damascus",
+      "tags": [
+        "ahaz",
+        "assyria",
+        "idolatry"
+      ],
+      "passages": [
+        {
+          "ref": "2Kgs.16.1-20",
+          "book": "2Kgs",
+          "label": "2 Kings 16:1–20"
+        },
+        {
+          "ref": "2Chr.28.1-27",
+          "book": "2Chr",
+          "label": "2 Chronicles 28:1–27"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-072",
+      "order": 72,
+      "category": "divided-monarchy",
+      "title": "Hezekiah's Accession and Religious Reforms",
+      "setting": "Jerusalem",
+      "tags": [
+        "hezekiah",
+        "reform",
+        "passover"
+      ],
+      "passages": [
+        {
+          "ref": "2Kgs.18.1-8",
+          "book": "2Kgs",
+          "label": "2 Kings 18:1–8"
+        },
+        {
+          "ref": "2Chr.29.1-2",
+          "book": "2Chr",
+          "label": "2 Chronicles 29:1–2"
+        },
+        {
+          "ref": "2Chr.31.1",
+          "book": "2Chr",
+          "label": "2 Chronicles 31:1"
+        }
+      ],
+      "note": "2 Chronicles 29-31 expands Hezekiah's Temple cleansing and national Passover in detail."
+    },
+    {
+      "id": "ot-073",
+      "order": 73,
+      "category": "divided-monarchy",
+      "title": "Wicked Reign of Manasseh Over Judah",
+      "setting": "Jerusalem",
+      "tags": [
+        "manasseh",
+        "idolatry",
+        "judgment"
+      ],
+      "passages": [
+        {
+          "ref": "2Kgs.21.1-18",
+          "book": "2Kgs",
+          "label": "2 Kings 21:1–18"
+        },
+        {
+          "ref": "2Chr.33.1-20",
+          "book": "2Chr",
+          "label": "2 Chronicles 33:1–20"
+        }
+      ],
+      "note": "2 Chronicles 33:11-17 adds Manasseh's captivity in Babylon, repentance, and restoration."
+    },
+    {
+      "id": "ot-074",
+      "order": 74,
+      "category": "divided-monarchy",
+      "title": "Reign and Assassination of Amon Over Judah",
+      "setting": "Jerusalem",
+      "tags": [
+        "amon",
+        "judah"
+      ],
+      "passages": [
+        {
+          "ref": "2Kgs.21.19-26",
+          "book": "2Kgs",
+          "label": "2 Kings 21:19–26"
+        },
+        {
+          "ref": "2Chr.33.21-25",
+          "book": "2Chr",
+          "label": "2 Chronicles 33:21–25"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-075",
+      "order": 75,
+      "category": "divided-monarchy",
+      "title": "Josiah's Reforms, Discovery of the Book of the Law, and Huldah's Prophecy",
+      "setting": "Jerusalem",
+      "tags": [
+        "josiah",
+        "law",
+        "huldah",
+        "reform"
+      ],
+      "passages": [
+        {
+          "ref": "2Kgs.22.1-20",
+          "book": "2Kgs",
+          "label": "2 Kings 22:1–20"
+        },
+        {
+          "ref": "2Chr.34.1-28",
+          "book": "2Chr",
+          "label": "2 Chronicles 34:1–28"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-076",
+      "order": 76,
+      "category": "divided-monarchy",
+      "title": "Josiah's Covenant Renewal and Great Passover",
+      "setting": "Jerusalem",
+      "tags": [
+        "josiah",
+        "covenant",
+        "passover",
+        "reform"
+      ],
+      "passages": [
+        {
+          "ref": "2Kgs.23.1-25",
+          "book": "2Kgs",
+          "label": "2 Kings 23:1–25"
+        },
+        {
+          "ref": "2Chr.34.29-35.19",
+          "book": "2Chr",
+          "label": "2 Chronicles 34:29–35:19"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-077",
+      "order": 77,
+      "category": "divided-monarchy",
+      "title": "Death of Josiah Fighting Pharaoh-nechoh at Megiddo",
+      "setting": "Megiddo; Jerusalem",
+      "tags": [
+        "josiah",
+        "megiddo",
+        "egypt"
+      ],
+      "passages": [
+        {
+          "ref": "2Kgs.23.28-30",
+          "book": "2Kgs",
+          "label": "2 Kings 23:28–30"
+        },
+        {
+          "ref": "2Chr.35.20-27",
+          "book": "2Chr",
+          "label": "2 Chronicles 35:20–27"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-078",
+      "order": 78,
+      "category": "divided-monarchy",
+      "title": "Brief Reign of Jehoahaz and Deposition by Egypt",
+      "setting": "Jerusalem; Egypt",
+      "tags": [
+        "jehoahaz",
+        "egypt",
+        "judah"
+      ],
+      "passages": [
+        {
+          "ref": "2Kgs.23.31-34",
+          "book": "2Kgs",
+          "label": "2 Kings 23:31–34"
+        },
+        {
+          "ref": "2Chr.36.1-4",
+          "book": "2Chr",
+          "label": "2 Chronicles 36:1–4"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-079",
+      "order": 79,
+      "category": "divided-monarchy",
+      "title": "Reign of Jehoiakim Under Babylon",
+      "setting": "Jerusalem; Babylon",
+      "tags": [
+        "jehoiakim",
+        "babylon",
+        "judah"
+      ],
+      "passages": [
+        {
+          "ref": "2Kgs.23.36-24.6",
+          "book": "2Kgs",
+          "label": "2 Kings 23:36–24:6"
+        },
+        {
+          "ref": "2Chr.36.5-8",
+          "book": "2Chr",
+          "label": "2 Chronicles 36:5–8"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-080",
+      "order": 80,
+      "category": "divided-monarchy",
+      "title": "Reign of Jehoiachin and Deportation to Babylon",
+      "setting": "Jerusalem; Babylon",
+      "tags": [
+        "jehoiachin",
+        "exile",
+        "babylon"
+      ],
+      "passages": [
+        {
+          "ref": "2Kgs.24.8-17",
+          "book": "2Kgs",
+          "label": "2 Kings 24:8–17"
+        },
+        {
+          "ref": "2Chr.36.9-10",
+          "book": "2Chr",
+          "label": "2 Chronicles 36:9–10"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-081",
+      "order": 81,
+      "category": "historical-prophetic",
+      "title": "Sennacherib's Invasion and Rab-shakeh's Challenge to Jerusalem",
+      "setting": "Lachish; Jerusalem",
+      "tags": [
+        "hezekiah",
+        "sennacherib",
+        "assyria",
+        "isaiah"
+      ],
+      "passages": [
+        {
+          "ref": "2Kgs.18.13-37",
+          "book": "2Kgs",
+          "label": "2 Kings 18:13–37"
+        },
+        {
+          "ref": "Isa.36.1-22",
+          "book": "Isa",
+          "label": "Isaiah 36:1–22"
+        },
+        {
+          "ref": "2Chr.32.1-19",
+          "book": "2Chr",
+          "label": "2 Chronicles 32:1–19"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-082",
+      "order": 82,
+      "category": "historical-prophetic",
+      "title": "Hezekiah's Prayer, Isaiah's Oracle, and Destruction of the Assyrian Army",
+      "setting": "Jerusalem; Nineveh",
+      "tags": [
+        "hezekiah",
+        "isaiah",
+        "prayer",
+        "deliverance"
+      ],
+      "passages": [
+        {
+          "ref": "2Kgs.19.1-37",
+          "book": "2Kgs",
+          "label": "2 Kings 19:1–37"
+        },
+        {
+          "ref": "Isa.37.1-38",
+          "book": "Isa",
+          "label": "Isaiah 37:1–38"
+        },
+        {
+          "ref": "2Chr.32.20-23",
+          "book": "2Chr",
+          "label": "2 Chronicles 32:20–23"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-083",
+      "order": 83,
+      "category": "historical-prophetic",
+      "title": "Hezekiah's Illness, Prayer, and Fifteen-Year Extension",
+      "setting": null,
+      "tags": [
+        "hezekiah",
+        "isaiah",
+        "healing",
+        "sign"
+      ],
+      "passages": [
+        {
+          "ref": "2Kgs.20.1-11",
+          "book": "2Kgs",
+          "label": "2 Kings 20:1–11"
+        },
+        {
+          "ref": "Isa.38.1-8",
+          "book": "Isa",
+          "label": "Isaiah 38:1–8"
+        },
+        {
+          "ref": "2Chr.32.24",
+          "book": "2Chr",
+          "label": "2 Chronicles 32:24"
+        }
+      ],
+      "note": "Isaiah 38:9-20 adds Hezekiah's written song of thanksgiving after his recovery."
+    },
+    {
+      "id": "ot-084",
+      "order": 84,
+      "category": "historical-prophetic",
+      "title": "Babylonian Envoys and Isaiah's Prophecy of the Babylonian Exile",
+      "setting": "Jerusalem; Babylon",
+      "tags": [
+        "hezekiah",
+        "isaiah",
+        "babylon",
+        "prophecy"
+      ],
+      "passages": [
+        {
+          "ref": "2Kgs.20.12-19",
+          "book": "2Kgs",
+          "label": "2 Kings 20:12–19"
+        },
+        {
+          "ref": "Isa.39.1-8",
+          "book": "Isa",
+          "label": "Isaiah 39:1–8"
+        },
+        {
+          "ref": "2Chr.32.25-31",
+          "book": "2Chr",
+          "label": "2 Chronicles 32:25–31"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-085",
+      "order": 85,
+      "category": "historical-prophetic",
+      "title": "Zedekiah's Rebellion, Siege, and Fall of Jerusalem",
+      "setting": "Jerusalem; Riblah; Babylon",
+      "tags": [
+        "zedekiah",
+        "nebuchadnezzar",
+        "exile",
+        "jerusalem"
+      ],
+      "passages": [
+        {
+          "ref": "2Kgs.24.18-25.21",
+          "book": "2Kgs",
+          "label": "2 Kings 24:18–25:21"
+        },
+        {
+          "ref": "Jer.52.1-27",
+          "book": "Jer",
+          "label": "Jeremiah 52:1–27"
+        },
+        {
+          "ref": "Jer.39.1-10",
+          "book": "Jer",
+          "label": "Jeremiah 39:1–10"
+        },
+        {
+          "ref": "2Chr.36.11-21",
+          "book": "2Chr",
+          "label": "2 Chronicles 36:11–21"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-086",
+      "order": 86,
+      "category": "historical-prophetic",
+      "title": "Gedaliah Appointed Governor Over Judah and Assassinated",
+      "setting": "Mizpah; Egypt",
+      "tags": [
+        "gedaliah",
+        "ishmael",
+        "remnant"
+      ],
+      "passages": [
+        {
+          "ref": "2Kgs.25.22-26",
+          "book": "2Kgs",
+          "label": "2 Kings 25:22–26"
+        },
+        {
+          "ref": "Jer.40.7-41.18",
+          "book": "Jer",
+          "label": "Jeremiah 40:7–41:18"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-087",
+      "order": 87,
+      "category": "historical-prophetic",
+      "title": "Jehoiachin Released from Prison by Evil-merodach in Babylon",
+      "setting": "Babylon",
+      "tags": [
+        "jehoiachin",
+        "babylon",
+        "hope"
+      ],
+      "passages": [
+        {
+          "ref": "2Kgs.25.27-30",
+          "book": "2Kgs",
+          "label": "2 Kings 25:27–30"
+        },
+        {
+          "ref": "Jer.52.31-34",
+          "book": "Jer",
+          "label": "Jeremiah 52:31–34"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-088",
+      "order": 88,
+      "category": "historical-prophetic",
+      "title": "Decree of Cyrus Permitting the Return and Rebuilding of the Temple",
+      "setting": "Persia; Jerusalem",
+      "tags": [
+        "cyrus",
+        "return",
+        "temple",
+        "prophecy-fulfillment"
+      ],
+      "passages": [
+        {
+          "ref": "2Chr.36.22-23",
+          "book": "2Chr",
+          "label": "2 Chronicles 36:22–23"
+        },
+        {
+          "ref": "Ezra.1.1-4",
+          "book": "Ezra",
+          "label": "Ezra 1:1–4"
+        }
+      ],
+      "note": "2 Chronicles closes with the opening words of Cyrus's decree, which Ezra 1:1-4 repeats and completes."
+    },
+    {
+      "id": "ot-089",
+      "order": 89,
+      "category": "historical-prophetic",
+      "title": "Register of Returning Exiles with Zerubbabel",
+      "setting": "Babylon; Jerusalem",
+      "tags": [
+        "return",
+        "zerubbabel",
+        "genealogy",
+        "exile"
+      ],
+      "passages": [
+        {
+          "ref": "Ezra.2.1-70",
+          "book": "Ezra",
+          "label": "Ezra 2:1–70"
+        },
+        {
+          "ref": "Neh.7.6-73",
+          "book": "Neh",
+          "label": "Nehemiah 7:6–73"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-090",
+      "order": 90,
+      "category": "historical-prophetic",
+      "title": "Post-Exilic Residents of Jerusalem (Priests, Levites, and Porters)",
+      "setting": "Jerusalem",
+      "tags": [
+        "return",
+        "jerusalem",
+        "levites"
+      ],
+      "passages": [
+        {
+          "ref": "1Chr.9.2-34",
+          "book": "1Chr",
+          "label": "1 Chronicles 9:2–34"
+        },
+        {
+          "ref": "Neh.11.3-24",
+          "book": "Neh",
+          "label": "Nehemiah 11:3–24"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-091",
+      "order": 91,
+      "category": "historical-prophetic",
+      "title": "Mountain of the Lord's House and Swords into Plowshares",
+      "setting": "Zion; Jerusalem",
+      "tags": [
+        "prophecy",
+        "messianic-age",
+        "peace",
+        "nations"
+      ],
+      "passages": [
+        {
+          "ref": "Isa.2.2-4",
+          "book": "Isa",
+          "label": "Isaiah 2:2–4"
+        },
+        {
+          "ref": "Mic.4.1-3",
+          "book": "Mic",
+          "label": "Micah 4:1–3"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-092",
+      "order": 92,
+      "category": "historical-prophetic",
+      "title": "Oracle of Judgment Against Edom",
+      "setting": "Edom",
+      "tags": [
+        "prophecy",
+        "edom",
+        "judgment"
+      ],
+      "passages": [
+        {
+          "ref": "Obad.1.1-9",
+          "book": "Obad",
+          "label": "Obadiah 1:1–9"
+        },
+        {
+          "ref": "Jer.49.7-16",
+          "book": "Jer",
+          "label": "Jeremiah 49:7–16"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-093",
+      "order": 93,
+      "category": "historical-prophetic",
+      "title": "Lament and Oracle Against Moab",
+      "setting": "Moab; Heshbon; Kir-hareseth",
+      "tags": [
+        "prophecy",
+        "moab",
+        "judgment"
+      ],
+      "passages": [
+        {
+          "ref": "Isa.15.1-16.14",
+          "book": "Isa",
+          "label": "Isaiah 15:1–16:14"
+        },
+        {
+          "ref": "Jer.48.1-47",
+          "book": "Jer",
+          "label": "Jeremiah 48:1–47"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-094",
+      "order": 94,
+      "category": "historical-prophetic",
+      "title": "Desolation of Babylon Like Sodom and Gomorrah",
+      "setting": "Babylon; Sodom; Gomorrah",
+      "tags": [
+        "prophecy",
+        "babylon",
+        "judgment"
+      ],
+      "passages": [
+        {
+          "ref": "Isa.13.19-22",
+          "book": "Isa",
+          "label": "Isaiah 13:19–22"
+        },
+        {
+          "ref": "Jer.50.39-40",
+          "book": "Jer",
+          "label": "Jeremiah 50:39–40"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-095",
+      "order": 95,
+      "category": "historical-prophetic",
+      "title": "The Lord Roaring Out of Zion",
+      "setting": "Zion; Jerusalem",
+      "tags": [
+        "prophecy",
+        "day-of-the-lord",
+        "judgment"
+      ],
+      "passages": [
+        {
+          "ref": "Joel.3.16",
+          "book": "Joel",
+          "label": "Joel 3:16"
+        },
+        {
+          "ref": "Amos.1.2",
+          "book": "Amos",
+          "label": "Amos 1:2"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-096",
+      "order": 96,
+      "category": "historical-prophetic",
+      "title": "The Earth Filled with the Knowledge of the Lord",
+      "setting": null,
+      "tags": [
+        "prophecy",
+        "kingdom",
+        "glory"
+      ],
+      "passages": [
+        {
+          "ref": "Isa.11.9",
+          "book": "Isa",
+          "label": "Isaiah 11:9"
+        },
+        {
+          "ref": "Hab.2.14",
+          "book": "Hab",
+          "label": "Habakkuk 2:14"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-097",
+      "order": 97,
+      "category": "historical-prophetic",
+      "title": "Promise of the Righteous Branch (The Lord Our Righteousness)",
+      "setting": "Judah; Jerusalem",
+      "tags": [
+        "prophecy",
+        "messiah",
+        "righteous-branch"
+      ],
+      "passages": [
+        {
+          "ref": "Jer.23.5-6",
+          "book": "Jer",
+          "label": "Jeremiah 23:5–6"
+        },
+        {
+          "ref": "Jer.33.14-16",
+          "book": "Jer",
+          "label": "Jeremiah 33:14–16"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-098",
+      "order": 98,
+      "category": "historical-prophetic",
+      "title": "The Living Creator Contrasted with Worthless Idols",
+      "setting": null,
+      "tags": [
+        "creation",
+        "idolatry",
+        "sovereignty"
+      ],
+      "passages": [
+        {
+          "ref": "Jer.10.12-16",
+          "book": "Jer",
+          "label": "Jeremiah 10:12–16"
+        },
+        {
+          "ref": "Jer.51.15-19",
+          "book": "Jer",
+          "label": "Jeremiah 51:15–19"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-099",
+      "order": 99,
+      "category": "historical-prophetic",
+      "title": "Promise of a New Heart of Flesh and the Spirit Within",
+      "setting": null,
+      "tags": [
+        "new-covenant",
+        "regeneration",
+        "holy-spirit"
+      ],
+      "passages": [
+        {
+          "ref": "Ezek.11.19-20",
+          "book": "Ezek",
+          "label": "Ezekiel 11:19–20"
+        },
+        {
+          "ref": "Ezek.36.26-27",
+          "book": "Ezek",
+          "label": "Ezekiel 36:26–27"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-100",
+      "order": 100,
+      "category": "psalms-songs",
+      "title": "David's Song of Deliverance from All His Enemies",
+      "setting": null,
+      "tags": [
+        "david",
+        "psalm",
+        "deliverance",
+        "praise"
+      ],
+      "passages": [
+        {
+          "ref": "2Sam.22.1-51",
+          "book": "2Sam",
+          "label": "2 Samuel 22:1–51"
+        },
+        {
+          "ref": "Ps.18.1-50",
+          "book": "Ps",
+          "label": "Psalms 18:1–50"
+        }
+      ],
+      "note": "Psalm 18 opens with an additional verse ('I will love thee, O LORD, my strength') and exhibits minor poetic variants compared with 2 Samuel 22."
+    },
+    {
+      "id": "ot-101",
+      "order": 101,
+      "category": "psalms-songs",
+      "title": "David's Psalm of Thanksgiving at the Arrival of the Ark",
+      "setting": null,
+      "tags": [
+        "david",
+        "psalm",
+        "thanksgiving",
+        "worship"
+      ],
+      "passages": [
+        {
+          "ref": "1Chr.16.8-36",
+          "book": "1Chr",
+          "label": "1 Chronicles 16:8–36"
+        },
+        {
+          "ref": "Ps.105.1-15",
+          "book": "Ps",
+          "label": "Psalms 105:1–15"
+        },
+        {
+          "ref": "Ps.96.1-13",
+          "book": "Ps",
+          "label": "Psalms 96:1–13"
+        },
+        {
+          "ref": "Ps.106.1",
+          "book": "Ps",
+          "label": "Psalms 106:1"
+        },
+        {
+          "ref": "Ps.106.47-48",
+          "book": "Ps",
+          "label": "Psalms 106:47–48"
+        }
+      ],
+      "note": "1 Chronicles 16:8-36 is a liturgical composite paralleling Psalm 105:1-15, Psalm 96:1-13, and Psalm 106:1, 47-48."
+    },
+    {
+      "id": "ot-102",
+      "order": 102,
+      "category": "psalms-songs",
+      "title": "The Fool Hath Said in His Heart, There Is No God",
+      "setting": "Zion",
+      "tags": [
+        "psalm",
+        "folly",
+        "salvation"
+      ],
+      "passages": [
+        {
+          "ref": "Ps.14.1-7",
+          "book": "Ps",
+          "label": "Psalms 14:1–7"
+        },
+        {
+          "ref": "Ps.53.1-6",
+          "book": "Ps",
+          "label": "Psalms 53:1–6"
+        }
+      ],
+      "note": "Psalm 14 uses the covenant name LORD (YHWH), while Psalm 53 (in the Elohistic Psalter) uses God (Elohim) and varies v. 5."
+    },
+    {
+      "id": "ot-103",
+      "order": 103,
+      "category": "psalms-songs",
+      "title": "Prayer for Swift Deliverance",
+      "setting": null,
+      "tags": [
+        "psalm",
+        "prayer",
+        "deliverance"
+      ],
+      "passages": [
+        {
+          "ref": "Ps.40.13-17",
+          "book": "Ps",
+          "label": "Psalms 40:13–17"
+        },
+        {
+          "ref": "Ps.70.1-5",
+          "book": "Ps",
+          "label": "Psalms 70:1–5"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-104",
+      "order": 104,
+      "category": "psalms-songs",
+      "title": "Composite Psalm of Steadfast Praise and Victory Over Edom",
+      "setting": "Edom; Moab; Philistia",
+      "tags": [
+        "psalm",
+        "praise",
+        "victory"
+      ],
+      "passages": [
+        {
+          "ref": "Ps.57.7-11",
+          "book": "Ps",
+          "label": "Psalms 57:7–11"
+        },
+        {
+          "ref": "Ps.60.5-12",
+          "book": "Ps",
+          "label": "Psalms 60:5–12"
+        },
+        {
+          "ref": "Ps.108.1-13",
+          "book": "Ps",
+          "label": "Psalms 108:1–13"
+        }
+      ],
+      "note": "Psalm 108 combines the closing praise of Psalm 57 (vv. 7-11) with the oracle of victory in Psalm 60 (vv. 5-12)."
+    },
+    {
+      "id": "ot-105",
+      "order": 105,
+      "category": "psalms-songs",
+      "title": "Helpless Idols Contrasted with the Living God",
+      "setting": null,
+      "tags": [
+        "psalm",
+        "idolatry",
+        "sovereignty"
+      ],
+      "passages": [
+        {
+          "ref": "Ps.115.4-8",
+          "book": "Ps",
+          "label": "Psalms 115:4–8"
+        },
+        {
+          "ref": "Ps.135.15-18",
+          "book": "Ps",
+          "label": "Psalms 135:15–18"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-106",
+      "order": 106,
+      "category": "psalms-songs",
+      "title": "Arise, O Lord, into Thy Resting Place",
+      "setting": null,
+      "tags": [
+        "psalm",
+        "temple",
+        "ark",
+        "priesthood"
+      ],
+      "passages": [
+        {
+          "ref": "2Chr.6.41-42",
+          "book": "2Chr",
+          "label": "2 Chronicles 6:41–42"
+        },
+        {
+          "ref": "Ps.132.8-10",
+          "book": "Ps",
+          "label": "Psalms 132:8–10"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-107",
+      "order": 107,
+      "category": "psalms-songs",
+      "title": "The Lord Is My Strength and Song, and Is Become My Salvation",
+      "setting": null,
+      "tags": [
+        "song",
+        "salvation",
+        "praise"
+      ],
+      "passages": [
+        {
+          "ref": "Exod.15.2",
+          "book": "Exod",
+          "label": "Exodus 15:2"
+        },
+        {
+          "ref": "Ps.118.14",
+          "book": "Ps",
+          "label": "Psalms 118:14"
+        },
+        {
+          "ref": "Isa.12.2",
+          "book": "Isa",
+          "label": "Isaiah 12:2"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-108",
+      "order": 108,
+      "category": "psalms-songs",
+      "title": "Refrain: For He Is Good; For His Mercy Endureth For Ever",
+      "setting": null,
+      "tags": [
+        "liturgy",
+        "mercy",
+        "thanksgiving"
+      ],
+      "passages": [
+        {
+          "ref": "1Chr.16.34",
+          "book": "1Chr",
+          "label": "1 Chronicles 16:34"
+        },
+        {
+          "ref": "2Chr.5.13",
+          "book": "2Chr",
+          "label": "2 Chronicles 5:13"
+        },
+        {
+          "ref": "2Chr.7.3",
+          "book": "2Chr",
+          "label": "2 Chronicles 7:3"
+        },
+        {
+          "ref": "Ps.107.1",
+          "book": "Ps",
+          "label": "Psalms 107:1"
+        },
+        {
+          "ref": "Ps.136.1",
+          "book": "Ps",
+          "label": "Psalms 136:1"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-109",
+      "order": 109,
+      "category": "psalms-songs",
+      "title": "The Lord's Character: Merciful, Gracious, Longsuffering, Abundant in Goodness",
+      "setting": null,
+      "tags": [
+        "attributes-of-god",
+        "mercy",
+        "covenant"
+      ],
+      "passages": [
+        {
+          "ref": "Exod.34.6-7",
+          "book": "Exod",
+          "label": "Exodus 34:6–7"
+        },
+        {
+          "ref": "Num.14.18",
+          "book": "Num",
+          "label": "Numbers 14:18"
+        },
+        {
+          "ref": "Neh.9.17",
+          "book": "Neh",
+          "label": "Nehemiah 9:17"
+        },
+        {
+          "ref": "Ps.86.15",
+          "book": "Ps",
+          "label": "Psalms 86:15"
+        },
+        {
+          "ref": "Ps.103.8",
+          "book": "Ps",
+          "label": "Psalms 103:8"
+        },
+        {
+          "ref": "Joel.2.13",
+          "book": "Joel",
+          "label": "Joel 2:13"
+        },
+        {
+          "ref": "Jonah.4.2",
+          "book": "Jonah",
+          "label": "Jonah 4:2"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-110",
+      "order": 110,
+      "category": "psalms-songs",
+      "title": "What Is Man, That Thou Art Mindful of Him?",
+      "setting": null,
+      "tags": [
+        "humanity",
+        "humility",
+        "providence"
+      ],
+      "passages": [
+        {
+          "ref": "Job.7.17-18",
+          "book": "Job",
+          "label": "Job 7:17–18"
+        },
+        {
+          "ref": "Ps.8.4",
+          "book": "Ps",
+          "label": "Psalms 8:4"
+        },
+        {
+          "ref": "Ps.144.3",
+          "book": "Ps",
+          "label": "Psalms 144:3"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-111",
+      "order": 111,
+      "category": "psalms-songs",
+      "title": "Prayer of Refuge in the Lord My Rock and Fortress",
+      "setting": null,
+      "tags": [
+        "psalm",
+        "prayer",
+        "refuge"
+      ],
+      "passages": [
+        {
+          "ref": "Ps.31.1-3",
+          "book": "Ps",
+          "label": "Psalms 31:1–3"
+        },
+        {
+          "ref": "Ps.71.1-3",
+          "book": "Ps",
+          "label": "Psalms 71:1–3"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "ot-112",
+      "order": 112,
+      "category": "psalms-songs",
+      "title": "The Lord Raiseth Up the Poor Out of the Dust",
+      "setting": null,
+      "tags": [
+        "song",
+        "hannah",
+        "praise",
+        "humility"
+      ],
+      "passages": [
+        {
+          "ref": "1Sam.2.8",
+          "book": "1Sam",
+          "label": "1 Samuel 2:8"
+        },
+        {
+          "ref": "Ps.113.7-8",
+          "book": "Ps",
+          "label": "Psalms 113:7–8"
+        }
+      ],
+      "note": null
+    }
+  ]
+}

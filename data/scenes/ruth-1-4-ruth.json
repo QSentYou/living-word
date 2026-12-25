@@ -38,6 +38,14 @@
     "Ruth.1.5"
    ],
    "capStart": 3,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/ru-scene.mp3",
+     "vol": 0.42
+    }
+   ],
    "layers": [
     {
      "kit": "image"
@@ -79,6 +87,14 @@
     "Ruth.1.14"
    ],
    "capStart": 3,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/ru-scene.mp3",
+     "vol": 0.42
+    }
+   ],
    "layers": [
     {
      "kit": "image"
@@ -115,6 +131,14 @@
     "Ruth.1.18"
    ],
    "capStart": 3,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/ru-scene.mp3",
+     "vol": 0.42
+    }
+   ],
    "layers": [
     {
      "kit": "image"
@@ -151,6 +175,14 @@
     "Ruth.1.22"
    ],
    "capStart": 3,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/ru-scene.mp3",
+     "vol": 0.42
+    }
+   ],
    "layers": [
     {
      "kit": "image"
@@ -190,6 +222,14 @@
     "Ruth.2.7"
    ],
    "capStart": 3,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/ru-scene.mp3",
+     "vol": 0.42
+    }
+   ],
    "layers": [
     {
      "kit": "image"
@@ -232,6 +272,14 @@
     "Ruth.2.17"
    ],
    "capStart": 3,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/ru-scene.mp3",
+     "vol": 0.42
+    }
+   ],
    "layers": [
     {
      "kit": "image"
@@ -270,6 +318,14 @@
     "Ruth.2.23"
    ],
    "capStart": 3,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/ru-scene.mp3",
+     "vol": 0.42
+    }
+   ],
    "layers": [
     {
      "kit": "image"
@@ -315,6 +371,14 @@
     "Ruth.3.13"
    ],
    "capStart": 3,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/ru-scene.mp3",
+     "vol": 0.42
+    }
+   ],
    "layers": [
     {
      "kit": "image"
@@ -352,6 +416,14 @@
     "Ruth.3.18"
    ],
    "capStart": 3,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/ru-scene.mp3",
+     "vol": 0.42
+    }
+   ],
    "layers": [
     {
      "kit": "image"
@@ -396,6 +468,14 @@
     "Ruth.4.12"
    ],
    "capStart": 3,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/ru-scene.mp3",
+     "vol": 0.42
+    }
+   ],
    "layers": [
     {
      "kit": "image"
@@ -433,6 +513,14 @@
     "Ruth.4.17"
    ],
    "capStart": 3,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/ru-scene.mp3",
+     "vol": 0.42
+    }
+   ],
    "layers": [
     {
      "kit": "image"
@@ -470,6 +558,14 @@
     "Ruth.4.22"
    ],
    "capStart": 3,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/ru-scene.mp3",
+     "vol": 0.42
+    }
+   ],
    "layers": [
     {
      "kit": "image"

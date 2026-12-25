@@ -1,1 +1,67 @@
-{"scenes": ["acts-19-ephesus"], "id": "gaius", "name": "Gaius", "names": ["Gaius"], "title": "Companion of Paul", "meaning": "Lord; an earthly man", "summary": "Macedonian companion of Paul seized in the Ephesian riot (Acts 19:29).", "label": "Companion of Paul", "notes": "Scripture gives no physical description. Where the text is silent, this look is a reverent reconstruction from the approved scene art and identity sheet; it is the one canonical look scenes use.", "keyVerses": ["Acts.19.29"], "lifeStages": [{"id": "ephesus", "label": "Companion of Paul at Ephesus", "age": "A young man, about 30 (artist estimate; not stated)", "build": "Lean", "heightCm": 176, "hair": "Short light-brown hair", "beard": "Clean-shaven", "skin": "Warm olive-tan", "clothing": "Sky-blue tunic, cream cloak", "props": ["None named in Scripture"], "palette": "Sky blue, cream", "marks": "Man of Macedonia, Paul\u2019s companion in travel, seized in the theatre (Acts 19:29); distinct from Aristarchus (older, broader, reddish beard, dark-green cloak)", "face": "Narrow youthful face, straight nose, light brows", "promptTag": "Gaius, Companion of Paul at Ephesus, A young man, about 30, Lean, Short light-brown hair, clean-shaven, Narrow youthful face, straight nose, light brows, Sky-blue tunic, cream cloak", "portrait": "art/stages/gaius-ephesus.webp"}], "timeline": [{"ref": "Acts.19.29", "label": "And the whole city was filled with confusion: and having\u2026", "stage": "ephesus"}], "related": [{"id": "paul", "rel": "Companion"}], "verses": ["Acts.19.29"], "nameVerses": ["Acts.19.29"], "family": [{"id": "paul", "rel": "Companion"}], "easton": "Gaius", "eastonSense": 1, "nave": "Gaius"}
+{
+  "scenes": [
+    "acts-19-ephesus"
+  ],
+  "id": "gaius",
+  "name": "Gaius",
+  "names": [
+    "Gaius"
+  ],
+  "title": "Companion of Paul",
+  "meaning": "Lord; an earthly man",
+  "summary": "Macedonian companion of Paul in travel who was seized along with Aristarchus when the silversmiths' uproar swept Ephesus into the theatre (Acts 19:29). He stood among the faithful coworkers who accompanied the apostle through his Gentile ministry.",
+  "label": "Companion of Paul",
+  "notes": "Scripture gives no physical description. Where the text is silent, this look is a reverent reconstruction from the approved scene art and identity sheet; it is the one canonical look scenes use.",
+  "keyVerses": [
+    "Acts.19.29"
+  ],
+  "lifeStages": [
+    {
+      "id": "ephesus",
+      "label": "Companion of Paul at Ephesus",
+      "age": "A young man, about 30 (artist estimate; not stated)",
+      "build": "Lean",
+      "heightCm": 176,
+      "hair": "Short light-brown hair",
+      "beard": "Clean-shaven",
+      "skin": "Warm olive-tan",
+      "clothing": "Sky-blue tunic, cream cloak",
+      "props": [
+        "None named in Scripture"
+      ],
+      "palette": "Sky blue, cream",
+      "marks": "Man of Macedonia, Paul’s companion in travel, seized in the theatre (Acts 19:29); distinct from Aristarchus (older, broader, reddish beard, dark-green cloak)",
+      "face": "Narrow youthful face, straight nose, light brows",
+      "promptTag": "Gaius, Companion of Paul at Ephesus, A young man, about 30, Lean, Short light-brown hair, clean-shaven, Narrow youthful face, straight nose, light brows, Sky-blue tunic, cream cloak",
+      "portrait": "art/stages/gaius-ephesus.webp"
+    }
+  ],
+  "timeline": [
+    {
+      "ref": "Acts.19.29",
+      "label": "And the whole city was filled with confusion: and having…",
+      "stage": "ephesus"
+    }
+  ],
+  "related": [
+    {
+      "id": "paul",
+      "rel": "Companion"
+    }
+  ],
+  "verses": [
+    "Acts.19.29"
+  ],
+  "nameVerses": [
+    "Acts.19.29"
+  ],
+  "family": [
+    {
+      "id": "paul",
+      "rel": "Companion"
+    }
+  ],
+  "easton": "Gaius",
+  "eastonSense": 1,
+  "nave": "Gaius"
+}

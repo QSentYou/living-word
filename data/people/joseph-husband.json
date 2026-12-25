@@ -1,1 +1,127 @@
-{"scenes": ["luke-2-nativity"], "id": "joseph-husband", "name": "Joseph", "names": ["Joseph"], "title": "Husband of Mary", "meaning": "Increase; addition", "summary": "Earthly guardian of Jesus.", "label": "husband of Mary", "notes": "Scripture gives no physical description. Where the text is silent, this look is a reverent reconstruction from the approved scene art and identity sheet; it is the one canonical look scenes use.", "keyVerses": ["Matt.1.18", "Matt.1.20", "Matt.1.24", "Matt.2.13", "Luke.2.4", "Luke.2.16"], "lifeStages": [{"id": "nativity", "label": "Journey to Bethlehem and the Temple", "age": "A grown man, about 30\u201333 (artist estimate; not stated)", "build": "Sturdy carpenter\u2019s build", "heightCm": 175, "hair": "Thick dark wavy hair, partly under an oatmeal headcloth draped back", "beard": "Full, neatly trimmed dark beard", "skin": "Warm olive-brown", "clothing": "Plain cream linen tunic, deep earth-brown wool mantle, oatmeal headcloth draped back", "props": ["Walking staff (journey)", "Wicker offering basket with two young pigeons (Luke 2:24)"], "palette": "Earth brown, cream, oatmeal", "marks": "Just man (Matt 1:19); a carpenter (Matt 13:55); distinct from Mary (slate-blue mantle, cream veil) and Simeon (white hair and beard, olive-sage robe)", "face": "Calm oval face, straight nose, dark steady eyes under dark brows", "promptTag": "Joseph, Journey to Bethlehem and the Temple, A grown man, about 30\u201333, Sturdy carpenter\u2019s build, Thick dark wavy hair, partly under an oatmeal headcloth draped back, Full, neatly trimmed dark beard, Calm oval face, straight nose, dark steady eyes under dark brows, Plain cream linen tunic, deep earth-brown wool mantle, oatmeal headcloth draped back, Walking staff, Wicker offering basket with two young pigeons", "portrait": "art/stages/joseph-husband-nativity.webp"}], "timeline": [{"ref": "Matt.1.18", "label": "Now the birth of Jesus Christ was on this wise:\u2026", "stage": "nativity"}, {"ref": "Matt.1.20", "label": "But while he thought on these things, behold, the angel\u2026", "stage": "nativity"}, {"ref": "Matt.1.24", "label": "Then Joseph being raised from sleep did as the angel\u2026", "stage": "nativity"}, {"ref": "Matt.2.13", "label": "And when they were departed, behold, the angel of the\u2026", "stage": "nativity"}, {"ref": "Luke.2.4", "label": "And Joseph also went up from Galilee, out of the\u2026", "stage": "nativity"}, {"ref": "Luke.2.16", "label": "And they came with haste, and found Mary, and Joseph,\u2026", "stage": "nativity"}], "related": [{"id": "mary", "rel": "Spouse"}], "verses": ["Matt.1.16", "Matt.1.18", "Matt.1.19", "Matt.1.20", "Matt.1.24", "Matt.2.13", "Matt.2.19", "Matt.2.21", "Luke.1.27", "Luke.2.4", "Luke.2.16", "Luke.3.23", "Luke.4.22", "John.1.45", "John.6.42"], "nameVerses": ["Matt.1.16", "Matt.1.18", "Matt.1.19", "Matt.1.20", "Matt.1.24", "Matt.2.13", "Matt.2.19", "Matt.2.21", "Luke.1.27", "Luke.2.4", "Luke.2.16", "Luke.3.23", "Luke.4.22", "John.1.45", "John.6.42"], "portrait": "art/stages/joseph-husband-nativity.webp", "family": [{"rel": "Spouse", "id": "mary"}], "easton": "Joseph", "eastonSense": 4, "nave": "Joseph"}
+{
+  "scenes": [
+    "luke-2-nativity"
+  ],
+  "id": "joseph-husband",
+  "name": "Joseph",
+  "names": [
+    "Joseph"
+  ],
+  "title": "Husband of Mary",
+  "meaning": "Increase; addition",
+  "summary": "Carpenter of Nazareth of the house and lineage of David, espoused to Mary the mother of Jesus (Matt 1:16–20; Luke 2:4). A just man who obeyed the angel of the Lord in dreams, he took Mary as his wife, named the child Jesus, fled with the family into Egypt from Herod, and raised Jesus in Nazareth (Matt 1:24–25; 2:13–23).",
+  "label": "husband of Mary",
+  "notes": "Scripture gives no physical description. Where the text is silent, this look is a reverent reconstruction from the approved scene art and identity sheet; it is the one canonical look scenes use.",
+  "keyVerses": [
+    "Matt.1.18",
+    "Matt.1.20",
+    "Matt.1.24",
+    "Matt.2.13",
+    "Luke.2.4",
+    "Luke.2.16"
+  ],
+  "lifeStages": [
+    {
+      "id": "nativity",
+      "label": "Journey to Bethlehem and the Temple",
+      "age": "A grown man, about 30–33 (artist estimate; not stated)",
+      "build": "Sturdy carpenter’s build",
+      "heightCm": 175,
+      "hair": "Thick dark wavy hair, partly under an oatmeal headcloth draped back",
+      "beard": "Full, neatly trimmed dark beard",
+      "skin": "Warm olive-brown",
+      "clothing": "Plain cream linen tunic, deep earth-brown wool mantle, oatmeal headcloth draped back",
+      "props": [
+        "Walking staff (journey)",
+        "Wicker offering basket with two young pigeons (Luke 2:24)"
+      ],
+      "palette": "Earth brown, cream, oatmeal",
+      "marks": "Just man (Matt 1:19); a carpenter (Matt 13:55); distinct from Mary (slate-blue mantle, cream veil) and Simeon (white hair and beard, olive-sage robe)",
+      "face": "Calm oval face, straight nose, dark steady eyes under dark brows",
+      "promptTag": "Joseph, Journey to Bethlehem and the Temple, A grown man, about 30–33, Sturdy carpenter’s build, Thick dark wavy hair, partly under an oatmeal headcloth draped back, Full, neatly trimmed dark beard, Calm oval face, straight nose, dark steady eyes under dark brows, Plain cream linen tunic, deep earth-brown wool mantle, oatmeal headcloth draped back, Walking staff, Wicker offering basket with two young pigeons",
+      "portrait": "art/stages/joseph-husband-nativity.webp"
+    }
+  ],
+  "timeline": [
+    {
+      "ref": "Matt.1.18",
+      "label": "Now the birth of Jesus Christ was on this wise:…",
+      "stage": "nativity"
+    },
+    {
+      "ref": "Matt.1.20",
+      "label": "But while he thought on these things, behold, the angel…",
+      "stage": "nativity"
+    },
+    {
+      "ref": "Matt.1.24",
+      "label": "Then Joseph being raised from sleep did as the angel…",
+      "stage": "nativity"
+    },
+    {
+      "ref": "Matt.2.13",
+      "label": "And when they were departed, behold, the angel of the…",
+      "stage": "nativity"
+    },
+    {
+      "ref": "Luke.2.4",
+      "label": "And Joseph also went up from Galilee, out of the…",
+      "stage": "nativity"
+    },
+    {
+      "ref": "Luke.2.16",
+      "label": "And they came with haste, and found Mary, and Joseph,…",
+      "stage": "nativity"
+    }
+  ],
+  "related": [
+    {
+      "id": "mary",
+      "rel": "Spouse"
+    }
+  ],
+  "verses": [
+    "Matt.1.16",
+    "Matt.1.18",
+    "Matt.1.19",
+    "Matt.1.20",
+    "Matt.1.24",
+    "Matt.2.13",
+    "Matt.2.19",
+    "Matt.2.21",
+    "Luke.1.27",
+    "Luke.2.4",
+    "Luke.2.16",
+    "Luke.3.23",
+    "Luke.4.22",
+    "John.1.45",
+    "John.6.42"
+  ],
+  "nameVerses": [
+    "Matt.1.16",
+    "Matt.1.18",
+    "Matt.1.19",
+    "Matt.1.20",
+    "Matt.1.24",
+    "Matt.2.13",
+    "Matt.2.19",
+    "Matt.2.21",
+    "Luke.1.27",
+    "Luke.2.4",
+    "Luke.2.16",
+    "Luke.3.23",
+    "Luke.4.22",
+    "John.1.45",
+    "John.6.42"
+  ],
+  "portrait": "art/stages/joseph-husband-nativity.webp",
+  "family": [
+    {
+      "rel": "Spouse",
+      "id": "mary"
+    }
+  ],
+  "easton": "Joseph",
+  "eastonSense": 4,
+  "nave": "Joseph"
+}

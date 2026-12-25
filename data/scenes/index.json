@@ -563,21 +563,6 @@
     "file": "data/scenes/john-11-lazarus.json"
   },
   {
-    "id": "john-19-crucifixion",
-    "title": "The Crucifixion",
-    "status": "coming",
-    "ranges": [
-      [
-        "John",
-        19,
-        1,
-        19,
-        999
-      ]
-    ],
-    "deepLink": "#/scene/john-19-crucifixion"
-  },
-  {
     "id": "john-20-resurrection",
     "title": "The Resurrection",
     "status": "ready",

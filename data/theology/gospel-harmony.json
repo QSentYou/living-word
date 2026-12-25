@@ -1,0 +1,4403 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "license": "Original compilation verified against KJV (Public Domain)",
+    "pericope_count": 186,
+    "section_count": 11,
+    "books_covered": [
+      "Matt",
+      "Mark",
+      "Luke",
+      "John"
+    ],
+    "verse_coverage": {
+      "Matt": "1071/1071 (100.0%)",
+      "Mark": "678/678 (100.0%)",
+      "Luke": "1151/1151 (100.0%)",
+      "John": "879/879 (100.0%)"
+    },
+    "total_verses_covered": 3779
+  },
+  "sections": [
+    {
+      "id": "prologue-infancy",
+      "title": "Prologue & Infancy Narratives",
+      "order": 1
+    },
+    {
+      "id": "preparation",
+      "title": "Preparation for Ministry",
+      "order": 2
+    },
+    {
+      "id": "early-judean",
+      "title": "Early Judean & Samaritan Ministry",
+      "order": 3
+    },
+    {
+      "id": "galilean-early",
+      "title": "Early Galilean Ministry",
+      "order": 4
+    },
+    {
+      "id": "galilean-peak",
+      "title": "Height of Galilean Ministry & Parables",
+      "order": 5
+    },
+    {
+      "id": "galilean-withdrawals",
+      "title": "Withdrawals & Confession of Christ",
+      "order": 6
+    },
+    {
+      "id": "later-judean-perean",
+      "title": "Later Judean & Perean Ministry",
+      "order": 7
+    },
+    {
+      "id": "passion-week",
+      "title": "Passion Week in Jerusalem",
+      "order": 8
+    },
+    {
+      "id": "upper-room-arrest",
+      "title": "Upper Room, Gethsemane & Trials",
+      "order": 9
+    },
+    {
+      "id": "crucifixion-burial",
+      "title": "Crucifixion & Burial",
+      "order": 10
+    },
+    {
+      "id": "resurrection-ascension",
+      "title": "Resurrection, Appearances & Ascension",
+      "order": 11
+    }
+  ],
+  "pericopes": [
+    {
+      "id": "gh-001",
+      "order": 1,
+      "section": "prologue-infancy",
+      "title": "Luke's Preface to Theophilus",
+      "setting": null,
+      "tags": [
+        "prologue",
+        "historiography"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": [
+          "Luke.1.1-4"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-002",
+      "order": 2,
+      "section": "prologue-infancy",
+      "title": "The Eternal Word Made Flesh",
+      "setting": null,
+      "tags": [
+        "prologue",
+        "incarnation",
+        "christology"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": null,
+        "John": [
+          "John.1.1-18"
+        ]
+      },
+      "note": null
+    },
+    {
+      "id": "gh-003",
+      "order": 3,
+      "section": "prologue-infancy",
+      "title": "Genealogy of Jesus from Abraham through David",
+      "setting": null,
+      "tags": [
+        "genealogy",
+        "messiah",
+        "davidic-line"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.1.1-17"
+        ],
+        "Mark": null,
+        "Luke": null,
+        "John": null
+      },
+      "note": "Compare Luke's genealogy in Luke 3:23-38, which traces Jesus' lineage backward to Adam through David's son Nathan rather than Solomon."
+    },
+    {
+      "id": "gh-004",
+      "order": 4,
+      "section": "prologue-infancy",
+      "title": "Gabriel Foretells the Birth of John the Baptist",
+      "setting": "Temple",
+      "tags": [
+        "annunciation",
+        "john-the-baptist",
+        "angel"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": [
+          "Luke.1.5-25"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-005",
+      "order": 5,
+      "section": "prologue-infancy",
+      "title": "The Annunciation to Mary",
+      "setting": "Nazareth",
+      "tags": [
+        "annunciation",
+        "incarnation",
+        "virgin-birth"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": [
+          "Luke.1.26-38"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-006",
+      "order": 6,
+      "section": "prologue-infancy",
+      "title": "Mary Visits Elisabeth and Sings the Magnificat",
+      "setting": "Hill country of Juda",
+      "tags": [
+        "mary",
+        "elisabeth",
+        "song",
+        "praise"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": [
+          "Luke.1.39-56"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-007",
+      "order": 7,
+      "section": "prologue-infancy",
+      "title": "Birth of John the Baptist and Zacharias's Prophecy (Benedictus)",
+      "setting": "Hill country of Judea",
+      "tags": [
+        "john-the-baptist",
+        "prophecy",
+        "song"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": [
+          "Luke.1.57-80"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-008",
+      "order": 8,
+      "section": "prologue-infancy",
+      "title": "An Angel Appears to Joseph Concerning Mary",
+      "setting": null,
+      "tags": [
+        "joseph",
+        "virgin-birth",
+        "prophecy-fulfillment"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.1.18-25"
+        ],
+        "Mark": null,
+        "Luke": null,
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-009",
+      "order": 9,
+      "section": "prologue-infancy",
+      "title": "The Birth of Jesus in Bethlehem",
+      "setting": "Bethlehem",
+      "tags": [
+        "nativity",
+        "incarnation"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": [
+          "Luke.2.1-7"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-010",
+      "order": 10,
+      "section": "prologue-infancy",
+      "title": "Angels Appear to the Shepherds",
+      "setting": "Bethlehem",
+      "tags": [
+        "nativity",
+        "shepherds",
+        "angels"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": [
+          "Luke.2.8-20"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-011",
+      "order": 11,
+      "section": "prologue-infancy",
+      "title": "Circumcision and Presentation of Jesus in the Temple",
+      "setting": "Jerusalem",
+      "tags": [
+        "temple",
+        "simeon",
+        "anna",
+        "prophecy"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": [
+          "Luke.2.21-38"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-012",
+      "order": 12,
+      "section": "prologue-infancy",
+      "title": "Visit of the Wise Men from the East",
+      "setting": "Jerusalem; Bethlehem",
+      "tags": [
+        "magi",
+        "herod",
+        "worship",
+        "prophecy-fulfillment"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.2.1-12"
+        ],
+        "Mark": null,
+        "Luke": null,
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-013",
+      "order": 13,
+      "section": "prologue-infancy",
+      "title": "Flight to Egypt, Massacre of the Infants, and Return to Nazareth",
+      "setting": "Egypt; Bethlehem; Nazareth",
+      "tags": [
+        "egypt",
+        "herod",
+        "nazareth",
+        "prophecy-fulfillment"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.2.13-23"
+        ],
+        "Mark": null,
+        "Luke": [
+          "Luke.2.39-40"
+        ],
+        "John": null
+      },
+      "note": "Luke 2:39-40 summarizes the family's return to Nazareth and Jesus' early growth without narrating the Magi or flight to Egypt."
+    },
+    {
+      "id": "gh-014",
+      "order": 14,
+      "section": "prologue-infancy",
+      "title": "The Boy Jesus in the Temple at Age Twelve",
+      "setting": "Jerusalem; Nazareth",
+      "tags": [
+        "boyhood",
+        "temple",
+        "passover"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": [
+          "Luke.2.41-52"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-015",
+      "order": 15,
+      "section": "preparation",
+      "title": "Ministry of John the Baptist",
+      "setting": "Wilderness of Judea; River Jordan",
+      "tags": [
+        "john-the-baptist",
+        "repentance",
+        "prophecy-fulfillment"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.3.1-12"
+        ],
+        "Mark": [
+          "Mark.1.1-8"
+        ],
+        "Luke": [
+          "Luke.3.1-18"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-016",
+      "order": 16,
+      "section": "preparation",
+      "title": "John the Baptist Imprisoned by Herod (Summary Notice)",
+      "setting": null,
+      "tags": [
+        "john-the-baptist",
+        "herod"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": [
+          "Luke.3.19-20"
+        ],
+        "John": null
+      },
+      "note": "Luke records John's imprisonment here topically to conclude his section on John's ministry; compare the fuller narrative in Matt 14:3-5 and Mark 6:17-20."
+    },
+    {
+      "id": "gh-017",
+      "order": 17,
+      "section": "preparation",
+      "title": "The Baptism of Jesus",
+      "setting": "River Jordan",
+      "tags": [
+        "baptism",
+        "trinity",
+        "holy-spirit"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.3.13-17"
+        ],
+        "Mark": [
+          "Mark.1.9-11"
+        ],
+        "Luke": [
+          "Luke.3.21-22"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-018",
+      "order": 18,
+      "section": "preparation",
+      "title": "Genealogy of Jesus Back to Adam",
+      "setting": null,
+      "tags": [
+        "genealogy",
+        "messiah",
+        "adam"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": [
+          "Luke.3.23-38"
+        ],
+        "John": null
+      },
+      "note": "Compare Matt 1:1-17; Luke places the genealogy at the outset of Jesus' public ministry and traces the line backward to Adam."
+    },
+    {
+      "id": "gh-019",
+      "order": 19,
+      "section": "preparation",
+      "title": "The Temptation of Jesus in the Wilderness",
+      "setting": "Wilderness; Jerusalem",
+      "tags": [
+        "temptation",
+        "satan",
+        "fasting",
+        "scripture"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.4.1-11"
+        ],
+        "Mark": [
+          "Mark.1.12-13"
+        ],
+        "Luke": [
+          "Luke.4.1-13"
+        ],
+        "John": null
+      },
+      "note": "Matthew and Luke present the second and third temptations in reversed order; Mark gives a brief summary."
+    },
+    {
+      "id": "gh-020",
+      "order": 20,
+      "section": "early-judean",
+      "title": "John the Baptist's Testimony to the Priests and Levites",
+      "setting": "Bethabara beyond Jordan",
+      "tags": [
+        "john-the-baptist",
+        "testimony"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": null,
+        "John": [
+          "John.1.19-28"
+        ]
+      },
+      "note": null
+    },
+    {
+      "id": "gh-021",
+      "order": 21,
+      "section": "early-judean",
+      "title": "Behold the Lamb of God",
+      "setting": null,
+      "tags": [
+        "lamb-of-god",
+        "testimony",
+        "holy-spirit"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": null,
+        "John": [
+          "John.1.29-34"
+        ]
+      },
+      "note": null
+    },
+    {
+      "id": "gh-022",
+      "order": 22,
+      "section": "early-judean",
+      "title": "The First Disciples Follow Jesus",
+      "setting": "Galilee",
+      "tags": [
+        "disciples",
+        "andrew",
+        "peter",
+        "philip",
+        "nathanael"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": null,
+        "John": [
+          "John.1.35-51"
+        ]
+      },
+      "note": null
+    },
+    {
+      "id": "gh-023",
+      "order": 23,
+      "section": "early-judean",
+      "title": "First Sign: Turning Water into Wine at Cana",
+      "setting": "Cana of Galilee; Capernaum",
+      "tags": [
+        "miracle",
+        "sign",
+        "wedding"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": null,
+        "John": [
+          "John.2.1-12"
+        ]
+      },
+      "note": null
+    },
+    {
+      "id": "gh-024",
+      "order": 24,
+      "section": "early-judean",
+      "title": "Early Cleansing of the Temple at Passover",
+      "setting": "Jerusalem",
+      "tags": [
+        "temple",
+        "passover",
+        "zeal",
+        "resurrection-foretold"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": null,
+        "John": [
+          "John.2.13-25"
+        ]
+      },
+      "note": "DISPUTED HARMONY: John places this Temple cleansing at an early Passover, whereas Matt 21:12-17, Mark 11:15-19, and Luke 19:45-48 narrate a cleansing during Passion Week. Kept separate here rather than conflated; many harmonists view these as two distinct cleansings."
+    },
+    {
+      "id": "gh-025",
+      "order": 25,
+      "section": "early-judean",
+      "title": "Jesus and Nicodemus: You Must Be Born Again",
+      "setting": null,
+      "tags": [
+        "new-birth",
+        "salvation",
+        "nicodemus",
+        "atonement"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": null,
+        "John": [
+          "John.3.1-21"
+        ]
+      },
+      "note": null
+    },
+    {
+      "id": "gh-026",
+      "order": 26,
+      "section": "early-judean",
+      "title": "Jesus Baptizes in Judaea and John's Final Testimony",
+      "setting": "Judea; Aenon near Salim",
+      "tags": [
+        "baptism",
+        "john-the-baptist",
+        "testimony"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": null,
+        "John": [
+          "John.3.22-36"
+        ]
+      },
+      "note": null
+    },
+    {
+      "id": "gh-027",
+      "order": 27,
+      "section": "early-judean",
+      "title": "Jesus and the Samaritan Woman at Jacob's Well",
+      "setting": "Sychar in Samaria",
+      "tags": [
+        "samaria",
+        "living-water",
+        "worship",
+        "evangelism"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": null,
+        "John": [
+          "John.4.1-42"
+        ]
+      },
+      "note": null
+    },
+    {
+      "id": "gh-028",
+      "order": 28,
+      "section": "early-judean",
+      "title": "Jesus Returns to Galilee and Heals the Nobleman's Son",
+      "setting": "Galilee; Cana of Galilee; Capernaum",
+      "tags": [
+        "miracle",
+        "sign",
+        "healing",
+        "faith"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": null,
+        "John": [
+          "John.4.43-54"
+        ]
+      },
+      "note": "Distinct from the healing of the centurion's servant in Matt 8:5-13 and Luke 7:1-10 (different official, location, and circumstances)."
+    },
+    {
+      "id": "gh-029",
+      "order": 29,
+      "section": "galilean-early",
+      "title": "Beginning of the Galilean Ministry",
+      "setting": "Galilee; Capernaum",
+      "tags": [
+        "ministry",
+        "kingdom-of-god",
+        "prophecy-fulfillment"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.4.12-17"
+        ],
+        "Mark": [
+          "Mark.1.14-15"
+        ],
+        "Luke": [
+          "Luke.4.14-15"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-030",
+      "order": 30,
+      "section": "galilean-early",
+      "title": "Jesus Preaches and Is Rejected at Nazareth",
+      "setting": "Nazareth",
+      "tags": [
+        "synagogue",
+        "isaiah",
+        "rejection",
+        "prophecy-fulfillment"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": [
+          "Luke.4.16-30"
+        ],
+        "John": null
+      },
+      "note": "DISPUTED HARMONY: Many harmonists treat Luke 4:16-30 as an earlier visit to Nazareth distinct from Matt 13:54-58 and Mark 6:1-6; others view it as a topical placement of the same visit. Kept separate here."
+    },
+    {
+      "id": "gh-031",
+      "order": 31,
+      "section": "galilean-early",
+      "title": "Call of the Four Fishermen by the Sea of Galilee",
+      "setting": "Sea of Galilee",
+      "tags": [
+        "disciples",
+        "peter",
+        "andrew",
+        "james",
+        "john"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.4.18-22"
+        ],
+        "Mark": [
+          "Mark.1.16-20"
+        ],
+        "Luke": null,
+        "John": null
+      },
+      "note": "DISPUTED HARMONY: Compare Luke 5:1-11 (miraculous draught of fishes), kept separate below; harmonists differ on whether Luke narrates the same call in fuller detail or a subsequent call."
+    },
+    {
+      "id": "gh-032",
+      "order": 32,
+      "section": "galilean-early",
+      "title": "Teaching and Casting Out an Unclean Spirit in Capernaum",
+      "setting": "Capernaum",
+      "tags": [
+        "synagogue",
+        "exorcism",
+        "authority",
+        "miracle"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": [
+          "Mark.1.21-28"
+        ],
+        "Luke": [
+          "Luke.4.31-37"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-033",
+      "order": 33,
+      "section": "galilean-early",
+      "title": "Healing of Peter's Mother-in-Law and Many at Evening",
+      "setting": null,
+      "tags": [
+        "healing",
+        "miracle",
+        "exorcism"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.8.14-17"
+        ],
+        "Mark": [
+          "Mark.1.29-34"
+        ],
+        "Luke": [
+          "Luke.4.38-41"
+        ],
+        "John": null
+      },
+      "note": "Matthew groups this healing topically in his miracle collection (ch. 8-9)."
+    },
+    {
+      "id": "gh-034",
+      "order": 34,
+      "section": "galilean-early",
+      "title": "Preaching Tour Through Galilee",
+      "setting": "Galilee",
+      "tags": [
+        "prayer",
+        "preaching",
+        "healing"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.4.23-25"
+        ],
+        "Mark": [
+          "Mark.1.35-39"
+        ],
+        "Luke": [
+          "Luke.4.42-44"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-035",
+      "order": 35,
+      "section": "galilean-early",
+      "title": "Miraculous Draught of Fishes and Call of Peter, James, and John",
+      "setting": "Lake of Gennesaret",
+      "tags": [
+        "miracle",
+        "disciples",
+        "peter"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": [
+          "Luke.5.1-11"
+        ],
+        "John": null
+      },
+      "note": "DISPUTED HARMONY: Kept separate from Matt 4:18-22 / Mark 1:16-20; harmonists differ on whether this is a fuller account of the same call or a second call."
+    },
+    {
+      "id": "gh-036",
+      "order": 36,
+      "section": "galilean-early",
+      "title": "Cleansing of a Leper",
+      "setting": null,
+      "tags": [
+        "healing",
+        "miracle",
+        "leprosy"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.8.1-4"
+        ],
+        "Mark": [
+          "Mark.1.40-45"
+        ],
+        "Luke": [
+          "Luke.5.12-16"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-037",
+      "order": 37,
+      "section": "galilean-early",
+      "title": "Healing of the Paralytic Lowered Through the Roof",
+      "setting": "Capernaum",
+      "tags": [
+        "healing",
+        "miracle",
+        "forgiveness",
+        "son-of-man"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.9.1-8"
+        ],
+        "Mark": [
+          "Mark.2.1-12"
+        ],
+        "Luke": [
+          "Luke.5.17-26"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-038",
+      "order": 38,
+      "section": "galilean-early",
+      "title": "Call of Matthew (Levi) and Feast with Publicans and Sinners",
+      "setting": null,
+      "tags": [
+        "disciples",
+        "matthew",
+        "mercy",
+        "pharisees"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.9.9-13"
+        ],
+        "Mark": [
+          "Mark.2.13-17"
+        ],
+        "Luke": [
+          "Luke.5.27-32"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-039",
+      "order": 39,
+      "section": "galilean-early",
+      "title": "Question About Fasting: New Cloth and New Wineskins",
+      "setting": null,
+      "tags": [
+        "fasting",
+        "parable",
+        "bridegroom"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.9.14-17"
+        ],
+        "Mark": [
+          "Mark.2.18-22"
+        ],
+        "Luke": [
+          "Luke.5.33-39"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-040",
+      "order": 40,
+      "section": "galilean-early",
+      "title": "Healing of the Lame Man at the Pool of Bethesda",
+      "setting": "Jerusalem",
+      "tags": [
+        "miracle",
+        "sign",
+        "healing",
+        "sabbath",
+        "christology"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": null,
+        "John": [
+          "John.5.1-47"
+        ]
+      },
+      "note": null
+    },
+    {
+      "id": "gh-041",
+      "order": 41,
+      "section": "galilean-early",
+      "title": "Disciples Plucking Corn on the Sabbath",
+      "setting": null,
+      "tags": [
+        "sabbath",
+        "pharisees",
+        "lord-of-the-sabbath"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.12.1-8"
+        ],
+        "Mark": [
+          "Mark.2.23-28"
+        ],
+        "Luke": [
+          "Luke.6.1-5"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-042",
+      "order": 42,
+      "section": "galilean-early",
+      "title": "Healing the Man with a Withered Hand on the Sabbath",
+      "setting": null,
+      "tags": [
+        "sabbath",
+        "healing",
+        "miracle",
+        "pharisees"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.12.9-14"
+        ],
+        "Mark": [
+          "Mark.3.1-6"
+        ],
+        "Luke": [
+          "Luke.6.6-11"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-043",
+      "order": 43,
+      "section": "galilean-early",
+      "title": "Multitudes Follow Jesus by the Sea",
+      "setting": "Sea of Galilee",
+      "tags": [
+        "healing",
+        "multitudes",
+        "prophecy-fulfillment"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.12.15-21"
+        ],
+        "Mark": [
+          "Mark.3.7-12"
+        ],
+        "Luke": null,
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-044",
+      "order": 44,
+      "section": "galilean-early",
+      "title": "Choosing of the Twelve Apostles",
+      "setting": "Mountain",
+      "tags": [
+        "apostles",
+        "prayer",
+        "twelve"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": [
+          "Mark.3.13-19"
+        ],
+        "Luke": [
+          "Luke.6.12-16"
+        ],
+        "John": null
+      },
+      "note": "Compare Matthew's list of the Twelve at their commissioning in Matt 10:1-4."
+    },
+    {
+      "id": "gh-045",
+      "order": 45,
+      "section": "galilean-peak",
+      "title": "Sermon on the Mount: The Beatitudes and Salt & Light",
+      "setting": "Mountain",
+      "tags": [
+        "sermon-on-the-mount",
+        "beatitudes",
+        "discipleship"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.5.1-16"
+        ],
+        "Mark": null,
+        "Luke": null,
+        "John": null
+      },
+      "note": "DISPUTED HARMONY: Compare Luke 6:17-49 (Sermon on the Plain), kept separate below. Harmonists differ on whether Matthew and Luke record the same discourse or two occasions with shared teaching."
+    },
+    {
+      "id": "gh-046",
+      "order": 46,
+      "section": "galilean-peak",
+      "title": "Sermon on the Mount: Christ Fulfills the Law and Six Antitheses",
+      "setting": null,
+      "tags": [
+        "sermon-on-the-mount",
+        "law",
+        "ethics",
+        "love"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.5.17-48"
+        ],
+        "Mark": null,
+        "Luke": null,
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-047",
+      "order": 47,
+      "section": "galilean-peak",
+      "title": "Sermon on the Mount: Alms, Prayer, the Lord's Prayer, and Fasting",
+      "setting": null,
+      "tags": [
+        "sermon-on-the-mount",
+        "prayer",
+        "lords-prayer",
+        "fasting"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.6.1-18"
+        ],
+        "Mark": null,
+        "Luke": null,
+        "John": null
+      },
+      "note": "Compare Luke 11:1-4 where Jesus teaches a similar model prayer on a later occasion."
+    },
+    {
+      "id": "gh-048",
+      "order": 48,
+      "section": "galilean-peak",
+      "title": "Sermon on the Mount: Treasures in Heaven and Do Not Be Anxious",
+      "setting": null,
+      "tags": [
+        "sermon-on-the-mount",
+        "stewardship",
+        "providence"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.6.19-34"
+        ],
+        "Mark": null,
+        "Luke": null,
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-049",
+      "order": 49,
+      "section": "galilean-peak",
+      "title": "Sermon on the Mount: Judging, Ask-Seek-Knock, Narrow Gate, and Two Foundations",
+      "setting": null,
+      "tags": [
+        "sermon-on-the-mount",
+        "judging",
+        "prayer",
+        "discipleship"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.7.1-29"
+        ],
+        "Mark": null,
+        "Luke": null,
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-050",
+      "order": 50,
+      "section": "galilean-peak",
+      "title": "Sermon on the Plain: Blessings, Woes, Love of Enemies, and Two Foundations",
+      "setting": "Plain",
+      "tags": [
+        "sermon-on-the-plain",
+        "beatitudes",
+        "love",
+        "discipleship"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": [
+          "Luke.6.17-49"
+        ],
+        "John": null
+      },
+      "note": "DISPUTED HARMONY: Kept separate from Matt 5:1-7:29 (Sermon on the Mount); Luke 6:17 states Jesus came down and 'stood in the plain.'"
+    },
+    {
+      "id": "gh-051",
+      "order": 51,
+      "section": "galilean-peak",
+      "title": "Healing of the Centurion's Servant",
+      "setting": "Capernaum",
+      "tags": [
+        "healing",
+        "miracle",
+        "faith",
+        "gentiles"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.8.5-13"
+        ],
+        "Mark": null,
+        "Luke": [
+          "Luke.7.1-10"
+        ],
+        "John": null
+      },
+      "note": "Distinct from the healing of the nobleman's son in John 4:46-54."
+    },
+    {
+      "id": "gh-052",
+      "order": 52,
+      "section": "galilean-peak",
+      "title": "Raising of the Widow's Son at Nain",
+      "setting": "Nain",
+      "tags": [
+        "resurrection",
+        "miracle",
+        "compassion"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": [
+          "Luke.7.11-17"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-053",
+      "order": 53,
+      "section": "galilean-peak",
+      "title": "John the Baptist's Question and Jesus' Testimony About John",
+      "setting": null,
+      "tags": [
+        "john-the-baptist",
+        "messiah",
+        "prophecy"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.11.1-19"
+        ],
+        "Mark": null,
+        "Luke": [
+          "Luke.7.18-35"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-054",
+      "order": 54,
+      "section": "galilean-peak",
+      "title": "Woes on Unrepentant Cities and Invitation to the Weary",
+      "setting": null,
+      "tags": [
+        "judgment",
+        "invitation",
+        "rest"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.11.20-30"
+        ],
+        "Mark": null,
+        "Luke": null,
+        "John": null
+      },
+      "note": "Compare similar woes on Chorazin, Bethsaida, and Capernaum spoken during the mission of the seventy in Luke 10:13-15."
+    },
+    {
+      "id": "gh-055",
+      "order": 55,
+      "section": "galilean-peak",
+      "title": "A Sinful Woman Anoints Jesus' Feet in Simon the Pharisee's House",
+      "setting": null,
+      "tags": [
+        "forgiveness",
+        "love",
+        "parable",
+        "anointing"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": [
+          "Luke.7.36-50"
+        ],
+        "John": null
+      },
+      "note": "DISTINCT EVENT: Distinct from the anointing at Bethany before Passover in Matt 26:6-13, Mark 14:3-9, and John 12:1-8."
+    },
+    {
+      "id": "gh-056",
+      "order": 56,
+      "section": "galilean-peak",
+      "title": "Women Who Ministered to Jesus in Galilee",
+      "setting": null,
+      "tags": [
+        "women",
+        "ministry",
+        "mary-magdalene"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": [
+          "Luke.8.1-3"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-057",
+      "order": 57,
+      "section": "galilean-peak",
+      "title": "Beelzebub Controversy and the Unpardonable Sin",
+      "setting": null,
+      "tags": [
+        "exorcism",
+        "holy-spirit",
+        "blasphemy",
+        "pharisees"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.12.22-37"
+        ],
+        "Mark": [
+          "Mark.3.20-30"
+        ],
+        "Luke": null,
+        "John": null
+      },
+      "note": "Compare a similar Beelzebub accusation during the later Perean ministry in Luke 11:14-23."
+    },
+    {
+      "id": "gh-058",
+      "order": 58,
+      "section": "galilean-peak",
+      "title": "The Sign of Jonas and the Return of the Unclean Spirit",
+      "setting": null,
+      "tags": [
+        "sign-of-jonah",
+        "resurrection-foretold",
+        "judgment"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.12.38-45"
+        ],
+        "Mark": null,
+        "Luke": null,
+        "John": null
+      },
+      "note": "Compare Luke 11:24-32 during the later Perean ministry."
+    },
+    {
+      "id": "gh-059",
+      "order": 59,
+      "section": "galilean-peak",
+      "title": "Jesus' True Mother and Brethren",
+      "setting": null,
+      "tags": [
+        "family",
+        "discipleship",
+        "obedience"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.12.46-50"
+        ],
+        "Mark": [
+          "Mark.3.31-35"
+        ],
+        "Luke": [
+          "Luke.8.19-21"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-060",
+      "order": 60,
+      "section": "galilean-peak",
+      "title": "Parable of the Sower and Purpose of Parables",
+      "setting": "By the sea",
+      "tags": [
+        "parable",
+        "sower",
+        "kingdom-of-god"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.13.1-23"
+        ],
+        "Mark": [
+          "Mark.4.1-20"
+        ],
+        "Luke": [
+          "Luke.8.4-15"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-061",
+      "order": 61,
+      "section": "galilean-peak",
+      "title": "Parable of the Lamp on a Candlestick",
+      "setting": null,
+      "tags": [
+        "parable",
+        "light",
+        "hearing"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": [
+          "Mark.4.21-25"
+        ],
+        "Luke": [
+          "Luke.8.16-18"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-062",
+      "order": 62,
+      "section": "galilean-peak",
+      "title": "Parable of the Seed Growing Secretly",
+      "setting": null,
+      "tags": [
+        "parable",
+        "kingdom-of-god"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": [
+          "Mark.4.26-29"
+        ],
+        "Luke": null,
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-063",
+      "order": 63,
+      "section": "galilean-peak",
+      "title": "Parable of the Tares Among the Wheat",
+      "setting": null,
+      "tags": [
+        "parable",
+        "kingdom-of-god",
+        "judgment"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.13.24-30"
+        ],
+        "Mark": null,
+        "Luke": null,
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-064",
+      "order": 64,
+      "section": "galilean-peak",
+      "title": "Parables of the Mustard Seed and the Leaven",
+      "setting": null,
+      "tags": [
+        "parable",
+        "kingdom-of-god"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.13.31-35"
+        ],
+        "Mark": [
+          "Mark.4.30-34"
+        ],
+        "Luke": null,
+        "John": null
+      },
+      "note": "Compare Luke 13:18-21 where Jesus uses the mustard seed and leaven parables in the later Perean ministry."
+    },
+    {
+      "id": "gh-065",
+      "order": 65,
+      "section": "galilean-peak",
+      "title": "Explanation of the Tares and Parables of Treasure, Pearl, and Net",
+      "setting": null,
+      "tags": [
+        "parable",
+        "kingdom-of-god",
+        "judgment"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.13.36-53"
+        ],
+        "Mark": null,
+        "Luke": null,
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-066",
+      "order": 66,
+      "section": "galilean-peak",
+      "title": "Cost of Following Jesus (Foxes Have Holes)",
+      "setting": null,
+      "tags": [
+        "discipleship",
+        "cost"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.8.18-22"
+        ],
+        "Mark": null,
+        "Luke": null,
+        "John": null
+      },
+      "note": "Compare Luke 9:57-62 during the journey toward Jerusalem."
+    },
+    {
+      "id": "gh-067",
+      "order": 67,
+      "section": "galilean-peak",
+      "title": "Jesus Stills the Storm on the Sea",
+      "setting": "Sea",
+      "tags": [
+        "miracle",
+        "nature",
+        "faith"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.8.23-27"
+        ],
+        "Mark": [
+          "Mark.4.35-41"
+        ],
+        "Luke": [
+          "Luke.8.22-25"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-068",
+      "order": 68,
+      "section": "galilean-peak",
+      "title": "Healing of the Gadarene (Gergesene) Demoniac(s)",
+      "setting": "Country of the Gadarenes",
+      "tags": [
+        "exorcism",
+        "miracle",
+        "gentiles"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.8.28-34"
+        ],
+        "Mark": [
+          "Mark.5.1-20"
+        ],
+        "Luke": [
+          "Luke.8.26-39"
+        ],
+        "John": null
+      },
+      "note": "Matthew mentions two demoniacs in the country of the Gergesenes; Mark and Luke focus on one man named Legion in the country of the Gadarenes."
+    },
+    {
+      "id": "gh-069",
+      "order": 69,
+      "section": "galilean-peak",
+      "title": "Jairus's Daughter Raised and the Woman with an Issue of Blood Healed",
+      "setting": null,
+      "tags": [
+        "miracle",
+        "healing",
+        "resurrection",
+        "faith"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.9.18-26"
+        ],
+        "Mark": [
+          "Mark.5.21-43"
+        ],
+        "Luke": [
+          "Luke.8.40-56"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-070",
+      "order": 70,
+      "section": "galilean-peak",
+      "title": "Healing of Two Blind Men and a Dumb Demoniac",
+      "setting": null,
+      "tags": [
+        "healing",
+        "miracle",
+        "exorcism",
+        "faith"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.9.27-34"
+        ],
+        "Mark": null,
+        "Luke": null,
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-071",
+      "order": 71,
+      "section": "galilean-peak",
+      "title": "Second Rejection of Jesus at Nazareth",
+      "setting": null,
+      "tags": [
+        "rejection",
+        "unbelief",
+        "nazareth"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.13.54-58"
+        ],
+        "Mark": [
+          "Mark.6.1-6"
+        ],
+        "Luke": null,
+        "John": null
+      },
+      "note": "DISPUTED HARMONY: Compare Luke 4:16-30 (kept separate above); harmonists differ on whether this is a second visit to Nazareth or the same event."
+    },
+    {
+      "id": "gh-072",
+      "order": 72,
+      "section": "galilean-peak",
+      "title": "Compassion for the Multitudes and Sending Out the Twelve",
+      "setting": null,
+      "tags": [
+        "apostles",
+        "mission",
+        "discipleship",
+        "persecution"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.9.35-38",
+          "Matt.10.1-42"
+        ],
+        "Mark": [
+          "Mark.6.7-13"
+        ],
+        "Luke": [
+          "Luke.9.1-6"
+        ],
+        "John": null
+      },
+      "note": "Matthew includes the full missionary discourse (ch. 10) alongside the commissioning of the Twelve."
+    },
+    {
+      "id": "gh-073",
+      "order": 73,
+      "section": "galilean-peak",
+      "title": "Herod's Perplexity and the Beheading of John the Baptist",
+      "setting": "Galilee",
+      "tags": [
+        "john-the-baptist",
+        "herod",
+        "martyrdom"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.14.1-12"
+        ],
+        "Mark": [
+          "Mark.6.14-29"
+        ],
+        "Luke": [
+          "Luke.9.7-9"
+        ],
+        "John": null
+      },
+      "note": "Luke summarizes Herod's perplexity; Matthew and Mark narrate the flashback of John's imprisonment and execution."
+    },
+    {
+      "id": "gh-074",
+      "order": 74,
+      "section": "galilean-peak",
+      "title": "Return of the Apostles and Feeding of the Five Thousand",
+      "setting": "Bethsaida; Sea of Galilee",
+      "tags": [
+        "miracle",
+        "sign",
+        "feeding-5000",
+        "compassion"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.14.13-21"
+        ],
+        "Mark": [
+          "Mark.6.30-44"
+        ],
+        "Luke": [
+          "Luke.9.10-17"
+        ],
+        "John": [
+          "John.6.1-15"
+        ]
+      },
+      "note": "The only miracle (besides the Resurrection) narrated in all four Gospels."
+    },
+    {
+      "id": "gh-075",
+      "order": 75,
+      "section": "galilean-peak",
+      "title": "Jesus Walks on the Water",
+      "setting": "Sea; Gennesaret",
+      "tags": [
+        "miracle",
+        "nature",
+        "peter",
+        "faith"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.14.22-36"
+        ],
+        "Mark": [
+          "Mark.6.45-56"
+        ],
+        "Luke": null,
+        "John": [
+          "John.6.16-21"
+        ]
+      },
+      "note": null
+    },
+    {
+      "id": "gh-076",
+      "order": 76,
+      "section": "galilean-peak",
+      "title": "Bread of Life Discourse and Peter's Confession in Capernaum",
+      "setting": "Capernaum",
+      "tags": [
+        "bread-of-life",
+        "christology",
+        "discipleship",
+        "peter"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": null,
+        "John": [
+          "John.6.22-71"
+        ]
+      },
+      "note": null
+    },
+    {
+      "id": "gh-077",
+      "order": 77,
+      "section": "galilean-withdrawals",
+      "title": "Tradition of the Elders and True Defilement",
+      "setting": null,
+      "tags": [
+        "pharisees",
+        "tradition",
+        "purity",
+        "heart"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.15.1-20"
+        ],
+        "Mark": [
+          "Mark.7.1-23"
+        ],
+        "Luke": null,
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-078",
+      "order": 78,
+      "section": "galilean-withdrawals",
+      "title": "Faith of the Syrophenician (Canaanite) Woman",
+      "setting": "Coasts of Tyre and Sidon",
+      "tags": [
+        "healing",
+        "miracle",
+        "faith",
+        "gentiles"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.15.21-28"
+        ],
+        "Mark": [
+          "Mark.7.24-30"
+        ],
+        "Luke": null,
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-079",
+      "order": 79,
+      "section": "galilean-withdrawals",
+      "title": "Healing of a Deaf and Dumb Man and Multitudes in Decapolis",
+      "setting": "Decapolis; Sea of Galilee",
+      "tags": [
+        "healing",
+        "miracle",
+        "decapolis"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.15.29-31"
+        ],
+        "Mark": [
+          "Mark.7.31-37"
+        ],
+        "Luke": null,
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-080",
+      "order": 80,
+      "section": "galilean-withdrawals",
+      "title": "Feeding of the Four Thousand",
+      "setting": "Wilderness; Magdala; Dalmanutha",
+      "tags": [
+        "miracle",
+        "feeding-4000",
+        "compassion"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.15.32-39"
+        ],
+        "Mark": [
+          "Mark.8.1-10"
+        ],
+        "Luke": null,
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-081",
+      "order": 81,
+      "section": "galilean-withdrawals",
+      "title": "Pharisees Demand a Sign and Warning Against Their Leaven",
+      "setting": null,
+      "tags": [
+        "pharisees",
+        "sadducees",
+        "sign",
+        "leaven"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.16.1-12"
+        ],
+        "Mark": [
+          "Mark.8.11-21"
+        ],
+        "Luke": null,
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-082",
+      "order": 82,
+      "section": "galilean-withdrawals",
+      "title": "Healing of a Blind Man at Bethsaida",
+      "setting": "Bethsaida",
+      "tags": [
+        "healing",
+        "miracle",
+        "sight"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": [
+          "Mark.8.22-26"
+        ],
+        "Luke": null,
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-083",
+      "order": 83,
+      "section": "galilean-withdrawals",
+      "title": "Peter's Confession of Christ at Caesarea Philippi",
+      "setting": "Caesarea Philippi",
+      "tags": [
+        "peter",
+        "christology",
+        "church",
+        "messiah"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.16.13-20"
+        ],
+        "Mark": [
+          "Mark.8.27-30"
+        ],
+        "Luke": [
+          "Luke.9.18-21"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-084",
+      "order": 84,
+      "section": "galilean-withdrawals",
+      "title": "First Prediction of the Passion and Cost of Discipleship",
+      "setting": null,
+      "tags": [
+        "passion-prediction",
+        "cross",
+        "discipleship"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.16.21-28"
+        ],
+        "Mark": [
+          "Mark.8.31-38",
+          "Mark.9.1"
+        ],
+        "Luke": [
+          "Luke.9.22-27"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-085",
+      "order": 85,
+      "section": "galilean-withdrawals",
+      "title": "The Transfiguration of Jesus",
+      "setting": "High mountain",
+      "tags": [
+        "transfiguration",
+        "moses",
+        "elijah",
+        "christology"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.17.1-13"
+        ],
+        "Mark": [
+          "Mark.9.2-13"
+        ],
+        "Luke": [
+          "Luke.9.28-36"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-086",
+      "order": 86,
+      "section": "galilean-withdrawals",
+      "title": "Healing of the Demon-Possessed Boy",
+      "setting": null,
+      "tags": [
+        "exorcism",
+        "miracle",
+        "faith",
+        "prayer"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.17.14-21"
+        ],
+        "Mark": [
+          "Mark.9.14-29"
+        ],
+        "Luke": [
+          "Luke.9.37-43"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-087",
+      "order": 87,
+      "section": "galilean-withdrawals",
+      "title": "Second Prediction of the Passion",
+      "setting": "Galilee",
+      "tags": [
+        "passion-prediction",
+        "resurrection-foretold"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.17.22-23"
+        ],
+        "Mark": [
+          "Mark.9.30-32"
+        ],
+        "Luke": [
+          "Luke.9.44-45"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-088",
+      "order": 88,
+      "section": "galilean-withdrawals",
+      "title": "The Temple Tax Paid from a Fish's Mouth",
+      "setting": "Capernaum",
+      "tags": [
+        "miracle",
+        "peter",
+        "tax"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.17.24-27"
+        ],
+        "Mark": null,
+        "Luke": null,
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-089",
+      "order": 89,
+      "section": "galilean-withdrawals",
+      "title": "Who Is Greatest in the Kingdom? Humility and Warnings Against Offences",
+      "setting": "Capernaum",
+      "tags": [
+        "humility",
+        "children",
+        "stumbling-blocks"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.18.1-9"
+        ],
+        "Mark": [
+          "Mark.9.33-50"
+        ],
+        "Luke": [
+          "Luke.9.46-50"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-090",
+      "order": 90,
+      "section": "galilean-withdrawals",
+      "title": "Parable of the Lost Sheep, Church Discipline, and Forgiveness",
+      "setting": null,
+      "tags": [
+        "parable",
+        "forgiveness",
+        "church-discipline",
+        "mercy"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.18.10-35"
+        ],
+        "Mark": null,
+        "Luke": null,
+        "John": null
+      },
+      "note": "Compare the Parable of the Lost Sheep in Luke 15:3-7 spoken on a later occasion to Pharisees and scribes."
+    },
+    {
+      "id": "gh-091",
+      "order": 91,
+      "section": "later-judean-perean",
+      "title": "Jesus Goes Secretly to the Feast of Tabernacles",
+      "setting": "Galilee; Judea",
+      "tags": [
+        "feast-of-tabernacles",
+        "brothers"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": null,
+        "John": [
+          "John.7.1-13"
+        ]
+      },
+      "note": null
+    },
+    {
+      "id": "gh-092",
+      "order": 92,
+      "section": "later-judean-perean",
+      "title": "Jesus Teaches at the Feast of Tabernacles: Rivers of Living Water",
+      "setting": "Jerusalem",
+      "tags": [
+        "feast-of-tabernacles",
+        "holy-spirit",
+        "living-water",
+        "temple"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": null,
+        "John": [
+          "John.7.14-52"
+        ]
+      },
+      "note": null
+    },
+    {
+      "id": "gh-093",
+      "order": 93,
+      "section": "later-judean-perean",
+      "title": "The Woman Taken in Adultery",
+      "setting": "Mount of Olives; Temple",
+      "tags": [
+        "mercy",
+        "forgiveness",
+        "temple"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": null,
+        "John": [
+          "John.7.53",
+          "John.8.1-11"
+        ]
+      },
+      "note": "Included in the KJV text (Pericope Adulterae); noted in textual criticism as absent from the earliest Greek manuscripts."
+    },
+    {
+      "id": "gh-094",
+      "order": 94,
+      "section": "later-judean-perean",
+      "title": "I Am the Light of the World and Before Abraham Was, I Am",
+      "setting": "Temple",
+      "tags": [
+        "i-am",
+        "light-of-the-world",
+        "christology",
+        "abraham"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": null,
+        "John": [
+          "John.8.12-59"
+        ]
+      },
+      "note": null
+    },
+    {
+      "id": "gh-095",
+      "order": 95,
+      "section": "later-judean-perean",
+      "title": "Healing of the Man Born Blind",
+      "setting": "Pool of Siloam",
+      "tags": [
+        "miracle",
+        "sign",
+        "healing",
+        "sabbath",
+        "sight"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": null,
+        "John": [
+          "John.9.1-41"
+        ]
+      },
+      "note": null
+    },
+    {
+      "id": "gh-096",
+      "order": 96,
+      "section": "later-judean-perean",
+      "title": "The Good Shepherd Discourse",
+      "setting": null,
+      "tags": [
+        "i-am",
+        "good-shepherd",
+        "atonement",
+        "christology"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": null,
+        "John": [
+          "John.10.1-21"
+        ]
+      },
+      "note": null
+    },
+    {
+      "id": "gh-097",
+      "order": 97,
+      "section": "later-judean-perean",
+      "title": "Final Departure from Galilee, Samaritan Rejection, and Would-Be Followers",
+      "setting": "Village of the Samaritans",
+      "tags": [
+        "journey-to-jerusalem",
+        "samaria",
+        "discipleship"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": [
+          "Luke.9.51-62"
+        ],
+        "John": null
+      },
+      "note": "Compare Luke 9:57-60 with Matt 8:19-22."
+    },
+    {
+      "id": "gh-098",
+      "order": 98,
+      "section": "later-judean-perean",
+      "title": "Mission and Return of the Seventy",
+      "setting": null,
+      "tags": [
+        "mission",
+        "seventy",
+        "judgment",
+        "rejoicing"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": [
+          "Luke.10.1-24"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-099",
+      "order": 99,
+      "section": "later-judean-perean",
+      "title": "Parable of the Good Samaritan",
+      "setting": null,
+      "tags": [
+        "parable",
+        "good-samaritan",
+        "love",
+        "neighbor"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": [
+          "Luke.10.25-37"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-100",
+      "order": 100,
+      "section": "later-judean-perean",
+      "title": "Jesus at the Home of Martha and Mary",
+      "setting": null,
+      "tags": [
+        "martha",
+        "mary",
+        "devotion"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": [
+          "Luke.10.38-42"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-101",
+      "order": 101,
+      "section": "later-judean-perean",
+      "title": "Teaching on Prayer: The Model Prayer and the Friend at Midnight",
+      "setting": null,
+      "tags": [
+        "prayer",
+        "lords-prayer",
+        "parable",
+        "holy-spirit"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": [
+          "Luke.11.1-13"
+        ],
+        "John": null
+      },
+      "note": "Compare Matt 6:9-13 and 7:7-11 in the Sermon on the Mount."
+    },
+    {
+      "id": "gh-102",
+      "order": 102,
+      "section": "later-judean-perean",
+      "title": "Casting Out a Dumb Devil, Beelzebub Accusation, and Sign of Jonas",
+      "setting": null,
+      "tags": [
+        "exorcism",
+        "sign-of-jonah",
+        "light"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": [
+          "Luke.11.14-36"
+        ],
+        "John": null
+      },
+      "note": "Compare the earlier Galilean Beelzebub controversy in Matt 12:22-45 and Mark 3:22-30."
+    },
+    {
+      "id": "gh-103",
+      "order": 103,
+      "section": "later-judean-perean",
+      "title": "Woes Against the Pharisees and Lawyers at a Pharisee's Table",
+      "setting": null,
+      "tags": [
+        "pharisees",
+        "woes",
+        "hypocrisy"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": [
+          "Luke.11.37-54"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-104",
+      "order": 104,
+      "section": "later-judean-perean",
+      "title": "Warnings Against Hypocrisy, Fear of God, and Covetousness (Rich Fool)",
+      "setting": null,
+      "tags": [
+        "hypocrisy",
+        "parable",
+        "rich-fool",
+        "providence"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": [
+          "Luke.12.1-34"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-105",
+      "order": 105,
+      "section": "later-judean-perean",
+      "title": "Watchfulness, Faithful Steward, and Signs of the Times",
+      "setting": null,
+      "tags": [
+        "watchfulness",
+        "second-coming",
+        "parable",
+        "division"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": [
+          "Luke.12.35-59"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-106",
+      "order": 106,
+      "section": "later-judean-perean",
+      "title": "Call to Repentance and Parable of the Barren Fig Tree",
+      "setting": null,
+      "tags": [
+        "repentance",
+        "parable",
+        "judgment"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": [
+          "Luke.13.1-9"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-107",
+      "order": 107,
+      "section": "later-judean-perean",
+      "title": "Healing of the Bowed Woman on the Sabbath; Mustard Seed and Leaven",
+      "setting": null,
+      "tags": [
+        "healing",
+        "sabbath",
+        "parable",
+        "kingdom-of-god"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": [
+          "Luke.13.10-21"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-108",
+      "order": 108,
+      "section": "later-judean-perean",
+      "title": "Feast of Dedication in Jerusalem: I and My Father Are One",
+      "setting": "Jerusalem; Beyond Jordan",
+      "tags": [
+        "feast-of-dedication",
+        "christology",
+        "eternal-security"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": null,
+        "John": [
+          "John.10.22-42"
+        ]
+      },
+      "note": null
+    },
+    {
+      "id": "gh-109",
+      "order": 109,
+      "section": "later-judean-perean",
+      "title": "The Strait Gate and Lament Over Jerusalem",
+      "setting": null,
+      "tags": [
+        "salvation",
+        "herod",
+        "jerusalem",
+        "lament"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": [
+          "Luke.13.22-35"
+        ],
+        "John": null
+      },
+      "note": "Compare the later lament over Jerusalem in Matt 23:37-39."
+    },
+    {
+      "id": "gh-110",
+      "order": 110,
+      "section": "later-judean-perean",
+      "title": "Healing of a Man with Dropsy, Humility at Feasts, and the Great Supper",
+      "setting": null,
+      "tags": [
+        "healing",
+        "sabbath",
+        "humility",
+        "parable"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": [
+          "Luke.14.1-24"
+        ],
+        "John": null
+      },
+      "note": "Compare the distinct Parable of the Marriage of the King's Son in Matt 22:1-14."
+    },
+    {
+      "id": "gh-111",
+      "order": 111,
+      "section": "later-judean-perean",
+      "title": "Counting the Cost of Discipleship",
+      "setting": null,
+      "tags": [
+        "discipleship",
+        "cost",
+        "salt"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": [
+          "Luke.14.25-35"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-112",
+      "order": 112,
+      "section": "later-judean-perean",
+      "title": "Parables of the Lost Sheep, Lost Coin, and Prodigal Son",
+      "setting": null,
+      "tags": [
+        "parable",
+        "prodigal-son",
+        "repentance",
+        "grace"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": [
+          "Luke.15.1-32"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-113",
+      "order": 113,
+      "section": "later-judean-perean",
+      "title": "Parable of the Unjust Steward and Serving God or Mammon",
+      "setting": null,
+      "tags": [
+        "parable",
+        "stewardship",
+        "law",
+        "marriage"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": [
+          "Luke.16.1-18"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-114",
+      "order": 114,
+      "section": "later-judean-perean",
+      "title": "The Rich Man and Lazarus",
+      "setting": null,
+      "tags": [
+        "parable",
+        "afterlife",
+        "judgment",
+        "scripture"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": [
+          "Luke.16.19-31"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-115",
+      "order": 115,
+      "section": "later-judean-perean",
+      "title": "Offences, Forgiveness, Faith, and Unprofitable Servants",
+      "setting": null,
+      "tags": [
+        "forgiveness",
+        "faith",
+        "humility"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": [
+          "Luke.17.1-10"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-116",
+      "order": 116,
+      "section": "later-judean-perean",
+      "title": "The Raising of Lazarus at Bethany",
+      "setting": "Bethany; Ephraim",
+      "tags": [
+        "miracle",
+        "sign",
+        "resurrection",
+        "i-am",
+        "sanhedrin"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": null,
+        "John": [
+          "John.11.1-57"
+        ]
+      },
+      "note": null
+    },
+    {
+      "id": "gh-117",
+      "order": 117,
+      "section": "later-judean-perean",
+      "title": "Cleansing of the Ten Lepers",
+      "setting": "Samaria and Galilee",
+      "tags": [
+        "healing",
+        "miracle",
+        "gratitude",
+        "samaria"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": [
+          "Luke.17.11-19"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-118",
+      "order": 118,
+      "section": "later-judean-perean",
+      "title": "The Coming of the Kingdom of God and the Day of the Son of Man",
+      "setting": null,
+      "tags": [
+        "kingdom-of-god",
+        "second-coming",
+        "eschatology"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": [
+          "Luke.17.20-37"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-119",
+      "order": 119,
+      "section": "later-judean-perean",
+      "title": "Parables of the Persistent Widow and the Pharisee and Publican",
+      "setting": null,
+      "tags": [
+        "parable",
+        "prayer",
+        "humility",
+        "justification"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": [
+          "Luke.18.1-14"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-120",
+      "order": 120,
+      "section": "later-judean-perean",
+      "title": "Journey to Judaea Beyond Jordan and Teaching on Divorce",
+      "setting": "Judea beyond Jordan",
+      "tags": [
+        "marriage",
+        "divorce",
+        "creation"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.19.1-12"
+        ],
+        "Mark": [
+          "Mark.10.1-12"
+        ],
+        "Luke": null,
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-121",
+      "order": 121,
+      "section": "later-judean-perean",
+      "title": "Jesus Blesses the Little Children",
+      "setting": null,
+      "tags": [
+        "children",
+        "kingdom-of-god",
+        "humility"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.19.13-15"
+        ],
+        "Mark": [
+          "Mark.10.13-16"
+        ],
+        "Luke": [
+          "Luke.18.15-17"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-122",
+      "order": 122,
+      "section": "later-judean-perean",
+      "title": "The Rich Young Ruler and the Rewards of Discipleship",
+      "setting": null,
+      "tags": [
+        "wealth",
+        "salvation",
+        "discipleship"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.19.16-30"
+        ],
+        "Mark": [
+          "Mark.10.17-31"
+        ],
+        "Luke": [
+          "Luke.18.18-30"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-123",
+      "order": 123,
+      "section": "later-judean-perean",
+      "title": "Parable of the Laborers in the Vineyard",
+      "setting": null,
+      "tags": [
+        "parable",
+        "grace",
+        "kingdom-of-god"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.20.1-16"
+        ],
+        "Mark": null,
+        "Luke": null,
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-124",
+      "order": 124,
+      "section": "later-judean-perean",
+      "title": "Third Prediction of the Passion",
+      "setting": null,
+      "tags": [
+        "passion-prediction",
+        "crucifixion-foretold",
+        "resurrection-foretold"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.20.17-19"
+        ],
+        "Mark": [
+          "Mark.10.32-34"
+        ],
+        "Luke": [
+          "Luke.18.31-34"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-125",
+      "order": 125,
+      "section": "later-judean-perean",
+      "title": "Ambition of James and John and the Son of Man as a Ransom",
+      "setting": null,
+      "tags": [
+        "james",
+        "john",
+        "servanthood",
+        "atonement"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.20.20-28"
+        ],
+        "Mark": [
+          "Mark.10.35-45"
+        ],
+        "Luke": null,
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-126",
+      "order": 126,
+      "section": "later-judean-perean",
+      "title": "Healing of Blind Bartimaeus (Two Blind Men) Near Jericho",
+      "setting": "Jericho",
+      "tags": [
+        "healing",
+        "miracle",
+        "sight",
+        "son-of-david"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.20.29-34"
+        ],
+        "Mark": [
+          "Mark.10.46-52"
+        ],
+        "Luke": [
+          "Luke.18.35-43"
+        ],
+        "John": null
+      },
+      "note": "Matthew mentions two blind men as they departed Jericho; Mark names Bartimaeus leaving Jericho; Luke mentions a blind man as Jesus came nigh unto Jericho (harmonists often note the twin sites of old and Herodian Jericho)."
+    },
+    {
+      "id": "gh-127",
+      "order": 127,
+      "section": "later-judean-perean",
+      "title": "Zacchaeus the Publican at Jericho",
+      "setting": "Jericho",
+      "tags": [
+        "zacchaeus",
+        "salvation",
+        "repentance"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": [
+          "Luke.19.1-10"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-128",
+      "order": 128,
+      "section": "later-judean-perean",
+      "title": "Parable of the Ten Pounds (Minas)",
+      "setting": "Near Jerusalem",
+      "tags": [
+        "parable",
+        "stewardship",
+        "kingdom-of-god"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": [
+          "Luke.19.11-27"
+        ],
+        "John": null
+      },
+      "note": "Distinct from the Parable of the Talents in Matt 25:14-30, spoken later on the Mount of Olives."
+    },
+    {
+      "id": "gh-129",
+      "order": 129,
+      "section": "later-judean-perean",
+      "title": "Mary Anoints Jesus at Bethany Before Passover",
+      "setting": "Bethany",
+      "tags": [
+        "anointing",
+        "mary-of-bethany",
+        "judas",
+        "burial-foretold"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.26.6-13"
+        ],
+        "Mark": [
+          "Mark.14.3-9"
+        ],
+        "Luke": null,
+        "John": [
+          "John.12.1-11"
+        ]
+      },
+      "note": "John dates the Bethany supper six days before Passover (John 12:1), while Matthew and Mark place it topically beside Judas's betrayal (Matt 26:2; Mark 14:1). Distinct from the Galilean anointing in Luke 7:36-50."
+    },
+    {
+      "id": "gh-130",
+      "order": 130,
+      "section": "passion-week",
+      "title": "The Triumphal Entry into Jerusalem",
+      "setting": "Bethphage; Mount of Olives; Jerusalem",
+      "tags": [
+        "triumphal-entry",
+        "prophecy-fulfillment",
+        "messiah"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.21.1-11"
+        ],
+        "Mark": [
+          "Mark.11.1-11"
+        ],
+        "Luke": [
+          "Luke.19.28-44"
+        ],
+        "John": [
+          "John.12.12-19"
+        ]
+      },
+      "note": null
+    },
+    {
+      "id": "gh-131",
+      "order": 131,
+      "section": "passion-week",
+      "title": "Cursing of the Barren Fig Tree (Morning)",
+      "setting": "Bethany",
+      "tags": [
+        "miracle",
+        "fig-tree",
+        "judgment"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.21.18-19"
+        ],
+        "Mark": [
+          "Mark.11.12-14"
+        ],
+        "Luke": null,
+        "John": null
+      },
+      "note": "Matthew narrates the cursing and withering together (Matt 21:18-22); Mark splits the cursing (11:12-14) and the disciples' discovery of the withered tree the next morning (11:20-26)."
+    },
+    {
+      "id": "gh-132",
+      "order": 132,
+      "section": "passion-week",
+      "title": "Cleansing of the Temple During Passion Week",
+      "setting": "Temple in Jerusalem",
+      "tags": [
+        "temple",
+        "authority",
+        "house-of-prayer"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.21.12-17"
+        ],
+        "Mark": [
+          "Mark.11.15-19"
+        ],
+        "Luke": [
+          "Luke.19.45-48"
+        ],
+        "John": null
+      },
+      "note": "DISPUTED HARMONY: Distinct from the early Passover Temple cleansing in John 2:13-22 (kept separate above)."
+    },
+    {
+      "id": "gh-133",
+      "order": 133,
+      "section": "passion-week",
+      "title": "The Withered Fig Tree and Lesson on Faith and Prayer",
+      "setting": null,
+      "tags": [
+        "fig-tree",
+        "faith",
+        "prayer",
+        "forgiveness"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.21.20-22"
+        ],
+        "Mark": [
+          "Mark.11.20-26"
+        ],
+        "Luke": null,
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-134",
+      "order": 134,
+      "section": "passion-week",
+      "title": "Jesus' Authority Questioned in the Temple",
+      "setting": "Temple in Jerusalem",
+      "tags": [
+        "authority",
+        "john-the-baptist",
+        "sanhedrin"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.21.23-27"
+        ],
+        "Mark": [
+          "Mark.11.27-33"
+        ],
+        "Luke": [
+          "Luke.20.1-8"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-135",
+      "order": 135,
+      "section": "passion-week",
+      "title": "Parable of the Two Sons",
+      "setting": null,
+      "tags": [
+        "parable",
+        "repentance",
+        "obedience"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.21.28-32"
+        ],
+        "Mark": null,
+        "Luke": null,
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-136",
+      "order": 136,
+      "section": "passion-week",
+      "title": "Parable of the Wicked Husbandmen",
+      "setting": null,
+      "tags": [
+        "parable",
+        "cornerstone",
+        "judgment",
+        "prophecy-fulfillment"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.21.33-46"
+        ],
+        "Mark": [
+          "Mark.12.1-12"
+        ],
+        "Luke": [
+          "Luke.20.9-19"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-137",
+      "order": 137,
+      "section": "passion-week",
+      "title": "Parable of the Marriage of the King's Son",
+      "setting": null,
+      "tags": [
+        "parable",
+        "kingdom-of-god",
+        "judgment"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.22.1-14"
+        ],
+        "Mark": null,
+        "Luke": null,
+        "John": null
+      },
+      "note": "Distinct from the Parable of the Great Supper in Luke 14:15-24."
+    },
+    {
+      "id": "gh-138",
+      "order": 138,
+      "section": "passion-week",
+      "title": "Question About Paying Tribute to Caesar",
+      "setting": null,
+      "tags": [
+        "pharisees",
+        "herodians",
+        "government"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.22.15-22"
+        ],
+        "Mark": [
+          "Mark.12.13-17"
+        ],
+        "Luke": [
+          "Luke.20.20-26"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-139",
+      "order": 139,
+      "section": "passion-week",
+      "title": "Sadducees' Question About the Resurrection",
+      "setting": null,
+      "tags": [
+        "sadducees",
+        "resurrection",
+        "marriage"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.22.23-33"
+        ],
+        "Mark": [
+          "Mark.12.18-27"
+        ],
+        "Luke": [
+          "Luke.20.27-40"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-140",
+      "order": 140,
+      "section": "passion-week",
+      "title": "The Great Commandment",
+      "setting": null,
+      "tags": [
+        "law",
+        "love",
+        "commandments"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.22.34-40"
+        ],
+        "Mark": [
+          "Mark.12.28-34"
+        ],
+        "Luke": null,
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-141",
+      "order": 141,
+      "section": "passion-week",
+      "title": "David's Son and David's Lord (Psalm 110)",
+      "setting": null,
+      "tags": [
+        "christology",
+        "messiah",
+        "psalm-110"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.22.41-46"
+        ],
+        "Mark": [
+          "Mark.12.35-37"
+        ],
+        "Luke": [
+          "Luke.20.41-44"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-142",
+      "order": 142,
+      "section": "passion-week",
+      "title": "Seven Woes Against the Scribes and Pharisees and Lament Over Jerusalem",
+      "setting": "Temple in Jerusalem",
+      "tags": [
+        "woes",
+        "pharisees",
+        "hypocrisy",
+        "jerusalem"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.23.1-39"
+        ],
+        "Mark": [
+          "Mark.12.38-40"
+        ],
+        "Luke": [
+          "Luke.20.45-47"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-143",
+      "order": 143,
+      "section": "passion-week",
+      "title": "The Widow's Two Mites",
+      "setting": "Treasury",
+      "tags": [
+        "giving",
+        "stewardship",
+        "widow"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": [
+          "Mark.12.41-44"
+        ],
+        "Luke": [
+          "Luke.21.1-4"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-144",
+      "order": 144,
+      "section": "passion-week",
+      "title": "Greeks Seek Jesus, the Voice from Heaven, and Summary of Unbelief",
+      "setting": null,
+      "tags": [
+        "gentiles",
+        "cross",
+        "voice-from-heaven",
+        "prophecy-fulfillment"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": null,
+        "John": [
+          "John.12.20-50"
+        ]
+      },
+      "note": null
+    },
+    {
+      "id": "gh-145",
+      "order": 145,
+      "section": "passion-week",
+      "title": "Olivet Discourse: Destruction of the Temple and Beginning of Sorrows",
+      "setting": "Mount of Olives",
+      "tags": [
+        "olivet-discourse",
+        "eschatology",
+        "temple",
+        "prophecy"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.24.1-14"
+        ],
+        "Mark": [
+          "Mark.13.1-13"
+        ],
+        "Luke": [
+          "Luke.21.5-19"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-146",
+      "order": 146,
+      "section": "passion-week",
+      "title": "Olivet Discourse: Abomination of Desolation and Great Tribulation",
+      "setting": null,
+      "tags": [
+        "olivet-discourse",
+        "eschatology",
+        "jerusalem",
+        "tribulation"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.24.15-28"
+        ],
+        "Mark": [
+          "Mark.13.14-23"
+        ],
+        "Luke": [
+          "Luke.21.20-24"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-147",
+      "order": 147,
+      "section": "passion-week",
+      "title": "Olivet Discourse: Coming of the Son of Man, Fig Tree, and Watchfulness",
+      "setting": "Mount of Olives",
+      "tags": [
+        "olivet-discourse",
+        "second-coming",
+        "watchfulness"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.24.29-51"
+        ],
+        "Mark": [
+          "Mark.13.24-37"
+        ],
+        "Luke": [
+          "Luke.21.25-38"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-148",
+      "order": 148,
+      "section": "passion-week",
+      "title": "Parables of the Ten Virgins and the Talents",
+      "setting": null,
+      "tags": [
+        "parable",
+        "watchfulness",
+        "stewardship",
+        "second-coming"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.25.1-30"
+        ],
+        "Mark": null,
+        "Luke": null,
+        "John": null
+      },
+      "note": "Compare the distinct Parable of the Pounds in Luke 19:11-27."
+    },
+    {
+      "id": "gh-149",
+      "order": 149,
+      "section": "passion-week",
+      "title": "The Sheep and the Goats (Judgment of the Nations)",
+      "setting": null,
+      "tags": [
+        "judgment",
+        "eschatology",
+        "mercy"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.25.31-46"
+        ],
+        "Mark": null,
+        "Luke": null,
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-150",
+      "order": 150,
+      "section": "passion-week",
+      "title": "Plot of the Chief Priests and Judas's Covenant to Betray Jesus",
+      "setting": null,
+      "tags": [
+        "betrayal",
+        "judas",
+        "sanhedrin",
+        "passover"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.26.1-5",
+          "Matt.26.14-16"
+        ],
+        "Mark": [
+          "Mark.14.1-2",
+          "Mark.14.10-11"
+        ],
+        "Luke": [
+          "Luke.22.1-6"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-151",
+      "order": 151,
+      "section": "upper-room-arrest",
+      "title": "Preparation for the Passover Supper",
+      "setting": null,
+      "tags": [
+        "passover",
+        "upper-room"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.26.17-19"
+        ],
+        "Mark": [
+          "Mark.14.12-16"
+        ],
+        "Luke": [
+          "Luke.22.7-13"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-152",
+      "order": 152,
+      "section": "upper-room-arrest",
+      "title": "Jesus Washes the Disciples' Feet",
+      "setting": null,
+      "tags": [
+        "upper-room",
+        "humility",
+        "servanthood",
+        "peter"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": null,
+        "John": [
+          "John.13.1-20"
+        ]
+      },
+      "note": null
+    },
+    {
+      "id": "gh-153",
+      "order": 153,
+      "section": "upper-room-arrest",
+      "title": "Jesus Identifies His Betrayer at the Last Supper",
+      "setting": null,
+      "tags": [
+        "last-supper",
+        "judas",
+        "betrayal"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.26.20-25"
+        ],
+        "Mark": [
+          "Mark.14.17-21"
+        ],
+        "Luke": [
+          "Luke.22.21-23"
+        ],
+        "John": [
+          "John.13.21-30"
+        ]
+      },
+      "note": null
+    },
+    {
+      "id": "gh-154",
+      "order": 154,
+      "section": "upper-room-arrest",
+      "title": "Institution of the Lord's Supper",
+      "setting": null,
+      "tags": [
+        "last-supper",
+        "new-covenant",
+        "communion",
+        "atonement"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.26.26-29"
+        ],
+        "Mark": [
+          "Mark.14.22-25"
+        ],
+        "Luke": [
+          "Luke.22.14-20"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-155",
+      "order": 155,
+      "section": "upper-room-arrest",
+      "title": "Dispute Over Greatness and Two Swords",
+      "setting": null,
+      "tags": [
+        "humility",
+        "servanthood",
+        "kingdom-of-god"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": [
+          "Luke.22.24-30",
+          "Luke.22.35-38"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-156",
+      "order": 156,
+      "section": "upper-room-arrest",
+      "title": "New Commandment and Prediction of Peter's Denial",
+      "setting": null,
+      "tags": [
+        "love",
+        "peter",
+        "denial-foretold"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.26.30-35"
+        ],
+        "Mark": [
+          "Mark.14.26-31"
+        ],
+        "Luke": [
+          "Luke.22.31-34"
+        ],
+        "John": [
+          "John.13.31-38"
+        ]
+      },
+      "note": "Matthew and Mark place the prediction of Peter's denial on the way to the Mount of Olives; Luke and John place it in the Upper Room."
+    },
+    {
+      "id": "gh-157",
+      "order": 157,
+      "section": "upper-room-arrest",
+      "title": "Farewell Discourse: The Way, the Truth, and the Life & Promise of the Comforter",
+      "setting": null,
+      "tags": [
+        "farewell-discourse",
+        "i-am",
+        "holy-spirit",
+        "trinity"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": null,
+        "John": [
+          "John.14.1-31"
+        ]
+      },
+      "note": null
+    },
+    {
+      "id": "gh-158",
+      "order": 158,
+      "section": "upper-room-arrest",
+      "title": "Farewell Discourse: The True Vine and the World's Hatred",
+      "setting": null,
+      "tags": [
+        "farewell-discourse",
+        "i-am",
+        "abiding",
+        "persecution"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": null,
+        "John": [
+          "John.15.1-27"
+        ]
+      },
+      "note": null
+    },
+    {
+      "id": "gh-159",
+      "order": 159,
+      "section": "upper-room-arrest",
+      "title": "Farewell Discourse: Work of the Holy Spirit and Sorrow Turned to Joy",
+      "setting": null,
+      "tags": [
+        "farewell-discourse",
+        "holy-spirit",
+        "prayer",
+        "victory"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": null,
+        "John": [
+          "John.16.1-33"
+        ]
+      },
+      "note": null
+    },
+    {
+      "id": "gh-160",
+      "order": 160,
+      "section": "upper-room-arrest",
+      "title": "Jesus' High Priestly Prayer",
+      "setting": null,
+      "tags": [
+        "prayer",
+        "unity",
+        "sanctification",
+        "christology"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": null,
+        "John": [
+          "John.17.1-26"
+        ]
+      },
+      "note": null
+    },
+    {
+      "id": "gh-161",
+      "order": 161,
+      "section": "upper-room-arrest",
+      "title": "Agony and Prayer in Gethsemane",
+      "setting": "Gethsemane; Mount of Olives",
+      "tags": [
+        "gethsemane",
+        "prayer",
+        "submission"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.26.36-46"
+        ],
+        "Mark": [
+          "Mark.14.32-42"
+        ],
+        "Luke": [
+          "Luke.22.39-46"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-162",
+      "order": 162,
+      "section": "upper-room-arrest",
+      "title": "Betrayal and Arrest of Jesus in the Garden",
+      "setting": "Garden over the brook Cedron",
+      "tags": [
+        "arrest",
+        "judas",
+        "peter",
+        "malchus"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.26.47-56"
+        ],
+        "Mark": [
+          "Mark.14.43-52"
+        ],
+        "Luke": [
+          "Luke.22.47-53"
+        ],
+        "John": [
+          "John.18.1-11"
+        ]
+      },
+      "note": null
+    },
+    {
+      "id": "gh-163",
+      "order": 163,
+      "section": "upper-room-arrest",
+      "title": "Examination Before Annas",
+      "setting": null,
+      "tags": [
+        "trial",
+        "annas",
+        "high-priest"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": null,
+        "John": [
+          "John.18.12-14",
+          "John.18.19-24"
+        ]
+      },
+      "note": null
+    },
+    {
+      "id": "gh-164",
+      "order": 164,
+      "section": "upper-room-arrest",
+      "title": "Trial Before Caiaphas and the Sanhedrin at Night",
+      "setting": null,
+      "tags": [
+        "trial",
+        "caiaphas",
+        "sanhedrin",
+        "blasphemy"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.26.57-68"
+        ],
+        "Mark": [
+          "Mark.14.53-65"
+        ],
+        "Luke": [
+          "Luke.22.54",
+          "Luke.22.63-65"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-165",
+      "order": 165,
+      "section": "upper-room-arrest",
+      "title": "Peter's Three Denials of Jesus",
+      "setting": null,
+      "tags": [
+        "peter",
+        "denial",
+        "repentance"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.26.69-75"
+        ],
+        "Mark": [
+          "Mark.14.66-72"
+        ],
+        "Luke": [
+          "Luke.22.55-62"
+        ],
+        "John": [
+          "John.18.15-18",
+          "John.18.25-27"
+        ]
+      },
+      "note": null
+    },
+    {
+      "id": "gh-166",
+      "order": 166,
+      "section": "upper-room-arrest",
+      "title": "Daybreak Condemnation by the Sanhedrin",
+      "setting": null,
+      "tags": [
+        "trial",
+        "sanhedrin",
+        "son-of-god"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.27.1-2"
+        ],
+        "Mark": [
+          "Mark.15.1"
+        ],
+        "Luke": [
+          "Luke.22.66-71"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-167",
+      "order": 167,
+      "section": "upper-room-arrest",
+      "title": "Remorse and Death of Judas Iscariot",
+      "setting": null,
+      "tags": [
+        "judas",
+        "prophecy-fulfillment",
+        "field-of-blood"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.27.3-10"
+        ],
+        "Mark": null,
+        "Luke": null,
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-168",
+      "order": 168,
+      "section": "upper-room-arrest",
+      "title": "First Appearance Before Pontius Pilate",
+      "setting": null,
+      "tags": [
+        "trial",
+        "pilate",
+        "kingdom-of-god"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.27.11-14"
+        ],
+        "Mark": [
+          "Mark.15.2-5"
+        ],
+        "Luke": [
+          "Luke.23.1-5"
+        ],
+        "John": [
+          "John.18.28-38"
+        ]
+      },
+      "note": null
+    },
+    {
+      "id": "gh-169",
+      "order": 169,
+      "section": "upper-room-arrest",
+      "title": "Jesus Sent Before Herod Antipas",
+      "setting": "Jerusalem",
+      "tags": [
+        "trial",
+        "herod",
+        "mockery"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": [
+          "Luke.23.6-12"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-170",
+      "order": 170,
+      "section": "upper-room-arrest",
+      "title": "Jesus Condemned by Pilate and Barabbas Released",
+      "setting": "Judgment hall; Gabbatha",
+      "tags": [
+        "trial",
+        "pilate",
+        "barabbas",
+        "scourging",
+        "crown-of-thorns"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.27.15-30"
+        ],
+        "Mark": [
+          "Mark.15.6-19"
+        ],
+        "Luke": [
+          "Luke.23.13-25"
+        ],
+        "John": [
+          "John.18.39-40",
+          "John.19.1-16"
+        ]
+      },
+      "note": null
+    },
+    {
+      "id": "gh-171",
+      "order": 171,
+      "section": "crucifixion-burial",
+      "title": "The Way to Golgotha and Simon of Cyrene",
+      "setting": "Jerusalem; Golgotha",
+      "tags": [
+        "crucifixion",
+        "simon-of-cyrene",
+        "daughters-of-jerusalem"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.27.31-34"
+        ],
+        "Mark": [
+          "Mark.15.20-23"
+        ],
+        "Luke": [
+          "Luke.23.26-32"
+        ],
+        "John": [
+          "John.19.17"
+        ]
+      },
+      "note": null
+    },
+    {
+      "id": "gh-172",
+      "order": 172,
+      "section": "crucifixion-burial",
+      "title": "The Crucifixion, Superscription, and Casting Lots",
+      "setting": "Calvary",
+      "tags": [
+        "crucifixion",
+        "atonement",
+        "prophecy-fulfillment"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.27.35-44"
+        ],
+        "Mark": [
+          "Mark.15.24-32"
+        ],
+        "Luke": [
+          "Luke.23.33-43"
+        ],
+        "John": [
+          "John.19.18-27"
+        ]
+      },
+      "note": null
+    },
+    {
+      "id": "gh-173",
+      "order": 173,
+      "section": "crucifixion-burial",
+      "title": "Darkness, the Death of Jesus, and the Rent Veil",
+      "setting": null,
+      "tags": [
+        "crucifixion",
+        "death-of-christ",
+        "temple-veil",
+        "centurion"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.27.45-56"
+        ],
+        "Mark": [
+          "Mark.15.33-41"
+        ],
+        "Luke": [
+          "Luke.23.44-49"
+        ],
+        "John": [
+          "John.19.28-30"
+        ]
+      },
+      "note": null
+    },
+    {
+      "id": "gh-174",
+      "order": 174,
+      "section": "crucifixion-burial",
+      "title": "Piercing of Jesus' Side",
+      "setting": null,
+      "tags": [
+        "crucifixion",
+        "prophecy-fulfillment",
+        "blood-and-water"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": null,
+        "John": [
+          "John.19.31-37"
+        ]
+      },
+      "note": null
+    },
+    {
+      "id": "gh-175",
+      "order": 175,
+      "section": "crucifixion-burial",
+      "title": "Burial of Jesus by Joseph of Arimathaea and Nicodemus",
+      "setting": "Garden; Sepulchre",
+      "tags": [
+        "burial",
+        "joseph-of-arimathaea",
+        "nicodemus"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.27.57-61"
+        ],
+        "Mark": [
+          "Mark.15.42-47"
+        ],
+        "Luke": [
+          "Luke.23.50-56"
+        ],
+        "John": [
+          "John.19.38-42"
+        ]
+      },
+      "note": null
+    },
+    {
+      "id": "gh-176",
+      "order": 176,
+      "section": "crucifixion-burial",
+      "title": "The Guard and Seal Set at the Sepulchre",
+      "setting": "Sepulchre",
+      "tags": [
+        "burial",
+        "tomb",
+        "pilate"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.27.62-66"
+        ],
+        "Mark": null,
+        "Luke": null,
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-177",
+      "order": 177,
+      "section": "resurrection-ascension",
+      "title": "The Empty Tomb and Announcement of the Resurrection",
+      "setting": "Sepulchre",
+      "tags": [
+        "resurrection",
+        "empty-tomb",
+        "angels",
+        "women"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.28.1-8"
+        ],
+        "Mark": [
+          "Mark.16.1-8"
+        ],
+        "Luke": [
+          "Luke.24.1-11"
+        ],
+        "John": [
+          "John.20.1-2"
+        ]
+      },
+      "note": null
+    },
+    {
+      "id": "gh-178",
+      "order": 178,
+      "section": "resurrection-ascension",
+      "title": "Peter and the Beloved Disciple Run to the Tomb",
+      "setting": "Sepulchre",
+      "tags": [
+        "resurrection",
+        "peter",
+        "john",
+        "empty-tomb"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": [
+          "Luke.24.12"
+        ],
+        "John": [
+          "John.20.3-10"
+        ]
+      },
+      "note": null
+    },
+    {
+      "id": "gh-179",
+      "order": 179,
+      "section": "resurrection-ascension",
+      "title": "Jesus Appears to Mary Magdalene and the Women",
+      "setting": "Sepulchre",
+      "tags": [
+        "resurrection",
+        "mary-magdalene",
+        "appearances"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.28.9-10"
+        ],
+        "Mark": [
+          "Mark.16.9-11"
+        ],
+        "Luke": null,
+        "John": [
+          "John.20.11-18"
+        ]
+      },
+      "note": "Mark 16:9-20 is included in the KJV text; textual critics note the longer ending is absent from the earliest Greek manuscripts (Sinaiticus, Vaticanus)."
+    },
+    {
+      "id": "gh-180",
+      "order": 180,
+      "section": "resurrection-ascension",
+      "title": "Report of the Guards Bribed by the Chief Priests",
+      "setting": null,
+      "tags": [
+        "resurrection",
+        "guards",
+        "sanhedrin"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.28.11-15"
+        ],
+        "Mark": null,
+        "Luke": null,
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-181",
+      "order": 181,
+      "section": "resurrection-ascension",
+      "title": "Jesus Appears on the Road to Emmaus",
+      "setting": "Emmaus; Jerusalem",
+      "tags": [
+        "resurrection",
+        "emmaus",
+        "appearances",
+        "scripture"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": [
+          "Mark.16.12-13"
+        ],
+        "Luke": [
+          "Luke.24.13-35"
+        ],
+        "John": null
+      },
+      "note": null
+    },
+    {
+      "id": "gh-182",
+      "order": 182,
+      "section": "resurrection-ascension",
+      "title": "Jesus Appears to the Disciples Behind Closed Doors (Thomas Absent)",
+      "setting": null,
+      "tags": [
+        "resurrection",
+        "appearances",
+        "peace",
+        "holy-spirit"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": [
+          "Mark.16.14"
+        ],
+        "Luke": [
+          "Luke.24.36-43"
+        ],
+        "John": [
+          "John.20.19-25"
+        ]
+      },
+      "note": null
+    },
+    {
+      "id": "gh-183",
+      "order": 183,
+      "section": "resurrection-ascension",
+      "title": "Jesus Appears to Thomas Eight Days Later and John's Purpose Statement",
+      "setting": null,
+      "tags": [
+        "resurrection",
+        "thomas",
+        "faith",
+        "christology"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": null,
+        "John": [
+          "John.20.26-31"
+        ]
+      },
+      "note": null
+    },
+    {
+      "id": "gh-184",
+      "order": 184,
+      "section": "resurrection-ascension",
+      "title": "Jesus Appears by the Sea of Tiberias and Restores Peter",
+      "setting": "Sea of Tiberias",
+      "tags": [
+        "resurrection",
+        "miracle",
+        "peter",
+        "restoration"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": null,
+        "Luke": null,
+        "John": [
+          "John.21.1-25"
+        ]
+      },
+      "note": null
+    },
+    {
+      "id": "gh-185",
+      "order": 185,
+      "section": "resurrection-ascension",
+      "title": "The Great Commission",
+      "setting": "Mountain in Galilee",
+      "tags": [
+        "great-commission",
+        "baptism",
+        "trinity",
+        "mission"
+      ],
+      "parallels": {
+        "Matt": [
+          "Matt.28.16-20"
+        ],
+        "Mark": [
+          "Mark.16.15-18"
+        ],
+        "Luke": [
+          "Luke.24.44-49"
+        ],
+        "John": null
+      },
+      "note": "Matthew locates this commissioning on a mountain in Galilee; Luke records a related final commissioning in Jerusalem prior to the Ascension."
+    },
+    {
+      "id": "gh-186",
+      "order": 186,
+      "section": "resurrection-ascension",
+      "title": "The Ascension of Jesus",
+      "setting": "Bethany",
+      "tags": [
+        "ascension",
+        "blessing",
+        "praise"
+      ],
+      "parallels": {
+        "Matt": null,
+        "Mark": [
+          "Mark.16.19-20"
+        ],
+        "Luke": [
+          "Luke.24.50-53"
+        ],
+        "John": null
+      },
+      "note": null
+    }
+  ]
+}

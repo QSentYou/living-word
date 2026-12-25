@@ -64,7 +64,7 @@ export async function dressProfile(ctx){
       const text=(bk.ch[+c-1]||[])[+v-1];
       if(text&&sec.isConnected){
         const q=document.createElement('blockquote'); q.className='pcquote';
-        q.innerHTML='“'+E(text)+'”<cite><a class="mpref" href="#/read/'+b+'/'+c+'/'+v+'">'+E(ctx.refLabel(b,+c,+v))+'</a></cite>';
+        q.innerHTML='“'+(ctx.linkNames?ctx.linkNames(text,b+'.'+c+'.'+v,p.id):E(text))+'”<cite><a class="mpref" href="#/read/'+b+'/'+c+'/'+v+'">'+E(ctx.refLabel(b,+c,+v))+'</a></cite>';
         const host=hero.querySelector('.mcard')||hero; host.appendChild(q);
       }
     }catch(e){}
@@ -74,7 +74,7 @@ export async function dressProfile(ctx){
       if(d&&d.ref&&d.text&&sec.isConnected&&!sec.querySelector('.pcquote')){
         const [b,c,v]=d.ref.split('.');
         const q=document.createElement('blockquote'); q.className='pcquote';
-        q.innerHTML='“'+E(d.text)+'”<cite><a class="mpref" href="#/read/'+b+'/'+c+'/'+v+'">'+E(ctx.refLabel(b,+c,+v))+'</a></cite>';
+        q.innerHTML='“'+(ctx.linkNames?ctx.linkNames(d.text,d.ref,p.id):E(d.text))+'”<cite><a class="mpref" href="#/read/'+b+'/'+c+'/'+v+'">'+E(ctx.refLabel(b,+c,+v))+'</a></cite>';
         const host=hero.querySelector('.mcard')||hero.querySelector('div:last-child')||hero; host.appendChild(q);
       }
     }catch(e){}

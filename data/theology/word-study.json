@@ -1,7 +1,7 @@
 {
  "id": "theology-word-study",
  "title": "Word-study helpers",
- "version": 1,
+ "version": 2,
  "audience": "First-year students. 'simple' quotes Strong (public domain); 'deeper' shows in Advanced mode.",
  "countNote": "occurrences.verses = verses in that testament whose KJV Strong's tagging in the app includes the number. It is a verse count, not a count of words or of English renderings (the app's tagging arrays are not word-aligned in every verse).",
  "aliasRule": "aliases = Strong's transliteration and (Hebrew) the Open Scriptures transliteration, lower-cased with accents, apostrophes and other marks removed; plus sourced common spellings listed in aliasCites.",
@@ -1578,13 +1578,1906 @@
     "mercy"
    ],
    "search": "#/search/G1653"
+  },
+  {
+   "id": "h7725",
+   "strongs": "H7725",
+   "english": "turn back, return, repent",
+   "testament": "OT",
+   "lemma": "שׁוּב",
+   "translit": "shuwb",
+   "xlit": "shûwb",
+   "aliases": [
+    "shuwb",
+    "shwb",
+    "shuv",
+    "shub"
+   ],
+   "simple": {
+    "text": "Strong's H7725 (shuwb): “a primitive root; to turn back (hence, away) transitively or intransitively, literally or figuratively (not necessarily with the idea of return to the starting point); generally to retreat; often adverbial, again”. KJV renderings: ((break, build, circumcise, dig, do anything, do evil, feed, lay down, lie down, lodge, make, rejoice, send, take, weep)) X again, (cause to) answer (+ again), X in any case (wise), X at all, averse, bring (again, back, home again), call (to mind), carry again (back), cease, X certainly, come again (back), X consider, + continually, convert, deliver (again), + deny, draw back, fetch home again, X fro, get (oneself) (back) again, X give (again), go again (back, home), (go) out, hinder, let, (see) more, X needs, be past, X pay, pervert, pull in again, put (again, up again), recall, recompense, recover, refresh, relieve, render (again), requite, rescue, restore, retrieve, (cause to, make to) return, reverse, reward, + say nay, send back, set again, slide back, still, X surely, take back (off), (cause to, make to) turn (again, self again, away, back, back again, backward, from, off), withdraw.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "H7725",
+      "check": "turn"
+     },
+     {
+      "src": "osb-hebrewstrong",
+      "loc": "HebrewStrong.xml H7725",
+      "check": "Creative Commons Attribution 4.0"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "The primary Old Testament verb for covenant repentance is physical and directional: turning around and returning to the LORD (e.g., 'Turn ye unto me' in Zechariah 1:3; 'Return unto me' in Malachi 3:7). Because shuwb occurs in over 950 verses, context distinguishes ordinary physical return from spiritual conversion.",
+    "cites": [
+     {
+      "src": "kjv",
+      "ref": "Zech.1.3",
+      "check": "Turn ye unto me"
+     },
+     {
+      "src": "kjv",
+      "ref": "Mal.3.7",
+      "check": "Return unto me"
+     },
+     {
+      "src": "strongs",
+      "loc": "H7725",
+      "inRef": "Mal.3.7"
+     }
+    ]
+   },
+   "derivedFrom": [],
+   "occurrences": {
+    "verses": 952,
+    "scope": "OT"
+   },
+   "sampleRefs": [
+    "Deut.30.2",
+    "Joel.2.12",
+    "Mal.3.7"
+   ],
+   "glossary": [
+    "repentance",
+    "covenant"
+   ],
+   "search": "#/search/H7725"
+  },
+  {
+   "id": "h571",
+   "strongs": "H571",
+   "english": "truth, faithfulness",
+   "testament": "OT",
+   "lemma": "אֶמֶת",
+   "translit": "'emeth",
+   "xlit": "ʼemeth",
+   "aliases": [
+    "emeth",
+    "emet"
+   ],
+   "simple": {
+    "text": "Strong's H571 ('emeth): “contracted from 539; stability; (figuratively) certainty, truth, trustworthiness”. KJV renderings: assured(-ly), establishment, faithful, right, sure, true (-ly, -th), verity.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "H571",
+      "check": "truth"
+     },
+     {
+      "src": "osb-hebrewstrong",
+      "loc": "HebrewStrong.xml H571",
+      "check": "Creative Commons Attribution 4.0"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "Derived from the same root as 'amen' (H539, to be firm or faithful), emeth emphasizes reliability and steadfastness as much as factual accuracy. It is frequently paired with chesed (H2617, mercy/lovingkindness) to describe God's covenant character, as in Exodus 34:6 ('abundant in goodness and truth').",
+    "cites": [
+     {
+      "src": "kjv",
+      "ref": "Exod.34.6",
+      "check": "goodness and truth"
+     },
+     {
+      "src": "strongs",
+      "loc": "H571",
+      "inRef": "Exod.34.6"
+     },
+     {
+      "src": "kjv",
+      "ref": "Ps.119.160",
+      "check": "word is true"
+     }
+    ]
+   },
+   "derivedFrom": [
+    "H539"
+   ],
+   "occurrences": {
+    "verses": 125,
+    "scope": "OT"
+   },
+   "sampleRefs": [
+    "Exod.34.6",
+    "Ps.25.5",
+    "Prov.23.23"
+   ],
+   "glossary": [
+    "covenant",
+    "faith"
+   ],
+   "search": "#/search/H571"
+  },
+  {
+   "id": "h3444",
+   "strongs": "H3444",
+   "english": "salvation, deliverance",
+   "testament": "OT",
+   "lemma": "יְשׁוּעָה",
+   "translit": "yshuw`ah",
+   "xlit": "yᵉshûwʻâh",
+   "aliases": [
+    "yshuwah",
+    "yshwh",
+    "yeshuah",
+    "yeshua"
+   ],
+   "simple": {
+    "text": "Strong's H3444 (yshuw`ah): “feminine passive participle of 3467; something saved, i.e. (abstractly) deliverance; hence, aid, victory, prosperity”. KJV renderings: deliverance, health, help(-ing), salvation, save, saving (health), welfare.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "H3444",
+      "check": "salvation"
+     },
+     {
+      "src": "osb-hebrewstrong",
+      "loc": "HebrewStrong.xml H3444",
+      "check": "Creative Commons Attribution 4.0"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "Yeshuw'ah names concrete rescue from danger or oppression as well as spiritual deliverance by the LORD—beginning with Israel at the Red Sea ('stand still, and see the salvation of the LORD', Exodus 14:13) and culminating in Isaiah's promises of God's salvation reaching the ends of the earth (Isaiah 52:10). It shares the same Hebrew root (H3467, yasha) as the name Joshua/Jesus.",
+    "cites": [
+     {
+      "src": "kjv",
+      "ref": "Exod.14.13",
+      "check": "salvation of the LORD"
+     },
+     {
+      "src": "strongs",
+      "loc": "H3444",
+      "inRef": "Exod.14.13"
+     },
+     {
+      "src": "kjv",
+      "ref": "Isa.52.10",
+      "check": "salvation of our God"
+     }
+    ]
+   },
+   "derivedFrom": [
+    "H3467"
+   ],
+   "occurrences": {
+    "verses": 77,
+    "scope": "OT"
+   },
+   "sampleRefs": [
+    "Exod.14.13",
+    "Ps.3.8",
+    "Isa.52.10",
+    "Jonah.2.9"
+   ],
+   "glossary": [
+    "salvation",
+    "redemption"
+   ],
+   "search": "#/search/H3444"
+  },
+  {
+   "id": "h4899",
+   "strongs": "H4899",
+   "english": "anointed, Messiah",
+   "testament": "OT",
+   "lemma": "מָשִׁיחַ",
+   "translit": "mashiyach",
+   "xlit": "mâshîyach",
+   "aliases": [
+    "mashiyach",
+    "mshyach",
+    "mashiach",
+    "messiah"
+   ],
+   "simple": {
+    "text": "Strong's H4899 (mashiyach): “from 4886; anointed; usually a consecrated person (as a king, priest, or saint); specifically, the Messiah”. KJV renderings: anointed, Messiah.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "H4899",
+      "check": "anointed"
+     },
+     {
+      "src": "osb-hebrewstrong",
+      "loc": "HebrewStrong.xml H4899",
+      "check": "Creative Commons Attribution 4.0"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "In the Old Testament, mashiyach applies broadly to persons consecrated with oil—the high priest (Leviticus 4:3), Israel's kings such as Saul and David (1 Samuel 24:6), and even Cyrus as God's instrument (Isaiah 45:1). In Psalm 2:2 and Daniel 9:25-26 ('Messiah the Prince') it focuses prophetically on God's coming anointed King, rendered Christos (G5547) in Greek.",
+    "cites": [
+     {
+      "src": "kjv",
+      "ref": "Ps.2.2",
+      "check": "against his anointed"
+     },
+     {
+      "src": "kjv",
+      "ref": "Dan.9.25",
+      "check": "Messiah the Prince"
+     },
+     {
+      "src": "strongs",
+      "loc": "H4899",
+      "inRef": "Dan.9.25"
+     }
+    ]
+   },
+   "derivedFrom": [
+    "H4886"
+   ],
+   "occurrences": {
+    "verses": 38,
+    "scope": "OT"
+   },
+   "sampleRefs": [
+    "Lev.4.3",
+    "Ps.2.2",
+    "Dan.9.25",
+    "Dan.9.26"
+   ],
+   "glossary": [
+    "messiah",
+    "prophecy"
+   ],
+   "search": "#/search/H4899"
+  },
+  {
+   "id": "h1288",
+   "strongs": "H1288",
+   "english": "bless, kneel",
+   "testament": "OT",
+   "lemma": "בָּרַךְ",
+   "translit": "barak",
+   "xlit": "bârak",
+   "aliases": [
+    "barak",
+    "brak",
+    "barach"
+   ],
+   "simple": {
+    "text": "Strong's H1288 (barak): “a primitive root; to kneel; by implication to bless God (as an act of adoration), and (vice-versa) man (as a benefit); also (by euphemism) to curse (God or the king, as treason)”. KJV renderings: X abundantly, X altogether, X at all, blaspheme, bless, congratulate, curse, X greatly, X indeed, kneel (down), praise, salute, X still, thank.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "H1288",
+      "check": "bless"
+     },
+     {
+      "src": "osb-hebrewstrong",
+      "loc": "HebrewStrong.xml H1288",
+      "check": "Creative Commons Attribution 4.0"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "Barak operates in two directions: when God blesses people, He bestows life, fruitfulness, and covenant favor (Genesis 1:28; 12:2-3; Numbers 6:24); when people bless God, they kneel in praise and thanksgiving (Psalm 103:1). In a handful of verses (e.g., 1 Kings 21:10; Job 1:5), scribes used barak euphemistically to avoid writing 'curse God'.",
+    "cites": [
+     {
+      "src": "kjv",
+      "ref": "Gen.12.2",
+      "check": "I will bless thee"
+     },
+     {
+      "src": "kjv",
+      "ref": "Num.6.24",
+      "check": "LORD bless thee"
+     },
+     {
+      "src": "strongs",
+      "loc": "H1288",
+      "inRef": "Ps.103.1"
+     }
+    ]
+   },
+   "derivedFrom": [],
+   "occurrences": {
+    "verses": 289,
+    "scope": "OT"
+   },
+   "sampleRefs": [
+    "Gen.12.2",
+    "Num.6.24",
+    "Ps.103.1"
+   ],
+   "glossary": [
+    "covenant",
+    "grace"
+   ],
+   "search": "#/search/H1288"
+  },
+  {
+   "id": "h2403",
+   "strongs": "H2403",
+   "english": "sin, sin offering",
+   "testament": "OT",
+   "lemma": "חַטָּאָה",
+   "translit": "chatta'ah",
+   "xlit": "chaṭṭâʼâh",
+   "aliases": [
+    "chattaah",
+    "chah",
+    "chattath",
+    "hattat"
+   ],
+   "simple": {
+    "text": "Strong's H2403 (chatta'ah): “or chattacth {khat-tawth'}; from 2398; an offence (sometimes habitual sinfulness), and its penalty, occasion, sacrifice, or expiation; also (concretely) an offender”. KJV renderings: punishment (of sin), purifying(-fication for sin), sin(-ner, offering).",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "H2403",
+      "check": "sin"
+     },
+     {
+      "src": "osb-hebrewstrong",
+      "loc": "HebrewStrong.xml H2403",
+      "check": "Creative Commons Attribution 4.0"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "Remarkably, the same Hebrew noun denotes both the offense ('sin', Genesis 4:7) and the Levitical sacrifice that deals with it ('sin offering', Leviticus 4:3, 14). Context determines whether a verse speaks of the transgression itself or its atoning remedy—a key background for Paul's language in 2 Corinthians 5:21.",
+    "cites": [
+     {
+      "src": "kjv",
+      "ref": "Gen.4.7",
+      "check": "sin lieth at the door"
+     },
+     {
+      "src": "kjv",
+      "ref": "Lev.4.3",
+      "check": "for a sin offering"
+     },
+     {
+      "src": "strongs",
+      "loc": "H2403",
+      "inRef": "Lev.4.3"
+     }
+    ]
+   },
+   "derivedFrom": [
+    "H2398"
+   ],
+   "occurrences": {
+    "verses": 272,
+    "scope": "OT"
+   },
+   "sampleRefs": [
+    "Gen.4.7",
+    "Lev.4.3",
+    "Ps.51.2",
+    "Mic.7.19"
+   ],
+   "glossary": [
+    "sin",
+    "sacrifice",
+    "atonement"
+   ],
+   "search": "#/search/H2403"
+  },
+  {
+   "id": "h5771",
+   "strongs": "H5771",
+   "english": "iniquity, guilt",
+   "testament": "OT",
+   "lemma": "עָוֺן",
+   "translit": "`avon",
+   "xlit": "ʻâvôn",
+   "aliases": [
+    "avon",
+    "vn",
+    "awon"
+   ],
+   "simple": {
+    "text": "Strong's H5771 (`avon): “or oavown (2 Kings 7:9; Psalm 51:5 (7)) {aw-vone'}; from 5753; perversity, i.e. (moral) evil”. KJV renderings: fault, iniquity, mischeif, punishment (of iniquity), sin.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "H5771",
+      "check": "iniquity"
+     },
+     {
+      "src": "osb-hebrewstrong",
+      "loc": "HebrewStrong.xml H5771",
+      "check": "Creative Commons Attribution 4.0"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "From a root meaning to bend or twist (H5753), 'avon highlights moral crookedness as well as the lingering guilt and punishment that follow sin—seen when Cain cries, 'My punishment is greater than I can bear' (Genesis 4:13). Together with chatta'ah (H2403) and pesha' (H6588), it forms the classic Old Testament triad of sin forgiven by God in Exodus 34:7 and Psalm 32:5.",
+    "cites": [
+     {
+      "src": "kjv",
+      "ref": "Exod.34.7",
+      "check": "forgiving iniquity"
+     },
+     {
+      "src": "kjv",
+      "ref": "Isa.53.6",
+      "check": "iniquity of us all"
+     },
+     {
+      "src": "strongs",
+      "loc": "H5771",
+      "inRef": "Isa.53.6"
+     }
+    ]
+   },
+   "derivedFrom": [
+    "H7",
+    "H5753"
+   ],
+   "occurrences": {
+    "verses": 212,
+    "scope": "OT"
+   },
+   "sampleRefs": [
+    "Gen.4.13",
+    "Exod.34.7",
+    "Ps.51.2",
+    "Isa.53.6"
+   ],
+   "glossary": [
+    "sin",
+    "atonement"
+   ],
+   "search": "#/search/H5771"
+  },
+  {
+   "id": "h6588",
+   "strongs": "H6588",
+   "english": "transgression, rebellion",
+   "testament": "OT",
+   "lemma": "פֶּשַׁע",
+   "translit": "pesha`",
+   "xlit": "peshaʻ",
+   "aliases": [
+    "pesha"
+   ],
+   "simple": {
+    "text": "Strong's H6588 (pesha`): “from 6586; a revolt (national, moral or religious)”. KJV renderings: rebellion, sin, transgression, trespass.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "H6588",
+      "check": "transgression"
+     },
+     {
+      "src": "osb-hebrewstrong",
+      "loc": "HebrewStrong.xml H6588",
+      "check": "Creative Commons Attribution 4.0"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "Stronger than mere error, pesha' signifies willful breach of trust or covenant revolt against rightful authority. In Isaiah 53:5 ('wounded for our transgressions') and Psalm 103:12 ('so far hath he removed our transgressions from us'), it underscores that divine forgiveness covers deliberate rebellion, not only accidental faults.",
+    "cites": [
+     {
+      "src": "kjv",
+      "ref": "Ps.103.12",
+      "check": "removed our transgressions"
+     },
+     {
+      "src": "kjv",
+      "ref": "Isa.53.5",
+      "check": "wounded for our transgressions"
+     },
+     {
+      "src": "strongs",
+      "loc": "H6588",
+      "inRef": "Isa.53.5"
+     }
+    ]
+   },
+   "derivedFrom": [
+    "H6586"
+   ],
+   "occurrences": {
+    "verses": 90,
+    "scope": "OT"
+   },
+   "sampleRefs": [
+    "Exod.34.7",
+    "Ps.32.1",
+    "Ps.103.12",
+    "Isa.53.5"
+   ],
+   "glossary": [
+    "sin",
+    "covenant"
+   ],
+   "search": "#/search/H6588"
+  },
+  {
+   "id": "h7462",
+   "strongs": "H7462",
+   "english": "shepherd, tend, feed",
+   "testament": "OT",
+   "lemma": "רָעָה",
+   "translit": "ra`ah",
+   "xlit": "râʻâh",
+   "aliases": [
+    "raah",
+    "rh",
+    "roeh"
+   ],
+   "simple": {
+    "text": "Strong's H7462 (ra`ah): “a primitive root; to tend a flock; i.e. pasture it; intransitively, to graze (literally or figuratively); generally to rule; by extension, to associate with (as a friend)”. KJV renderings: X break, companion, keep company with, devour, eat up, evil entreat, feed, use as a friend, make friendship with, herdman, keep (sheep)(-er), pastor, + shearing house, shepherd, wander, waste.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "H7462",
+      "check": "shepherd"
+     },
+     {
+      "src": "osb-hebrewstrong",
+      "loc": "HebrewStrong.xml H7462",
+      "check": "Creative Commons Attribution 4.0"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "The participle of ra'ah is the standard Hebrew word for 'shepherd' and is applied both to Israel's kings/leaders (Ezekiel 34:2; Jeremiah 3:15, KJV 'pastors') and to God Himself ('The LORD is my shepherd', Psalm 23:1; Isaiah 40:11). This royal-pastoral metaphor directly prepares for Jesus' self-designation as the Good Shepherd in John 10.",
+    "cites": [
+     {
+      "src": "kjv",
+      "ref": "Ps.23.1",
+      "check": "LORD is my shepherd"
+     },
+     {
+      "src": "kjv",
+      "ref": "Isa.40.11",
+      "check": "feed his flock like a shepherd"
+     },
+     {
+      "src": "strongs",
+      "loc": "H7462",
+      "inRef": "Ps.23.1"
+     }
+    ]
+   },
+   "derivedFrom": [],
+   "occurrences": {
+    "verses": 143,
+    "scope": "OT"
+   },
+   "sampleRefs": [
+    "Ps.23.1",
+    "Isa.40.11",
+    "Ezek.34.23",
+    "Zech.13.7"
+   ],
+   "glossary": [
+    "messiah",
+    "typology"
+   ],
+   "search": "#/search/H7462"
+  },
+  {
+   "id": "h4438",
+   "strongs": "H4438",
+   "english": "kingdom, royal dominion",
+   "testament": "OT",
+   "lemma": "מַלְכוּת",
+   "translit": "malkuwth",
+   "xlit": "malkûwth",
+   "aliases": [
+    "malkuwth",
+    "malkwth",
+    "malkuth",
+    "malkut"
+   ],
+   "simple": {
+    "text": "Strong's H4438 (malkuwth): “or malkuth {mal-kooth'}; or (in plural) malkuyah {mal-koo-yah'}; from 4427; a rule; concretely, a dominion”. KJV renderings: empire, kingdom, realm, reign, royal.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "H4438",
+      "check": "kingdom"
+     },
+     {
+      "src": "osb-hebrewstrong",
+      "loc": "HebrewStrong.xml H4438",
+      "check": "Creative Commons Attribution 4.0"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "Especially prominent in Chronicles, Esther, Psalms, and Daniel, malkuwth denotes both royal sovereignty (rule) and the realm governed. Psalm 145:13 ('Thy kingdom is an everlasting kingdom') and Daniel 2:44 establish the Old Testament expectation of God's eternal reign that Jesus proclaims in the Gospels.",
+    "cites": [
+     {
+      "src": "kjv",
+      "ref": "Ps.145.13",
+      "check": "everlasting kingdom"
+     },
+     {
+      "src": "strongs",
+      "loc": "H4438",
+      "inRef": "Ps.145.13"
+     },
+     {
+      "src": "kjv",
+      "ref": "Ps.103.19",
+      "check": "kingdom ruleth over all"
+     }
+    ]
+   },
+   "derivedFrom": [
+    "H4427"
+   ],
+   "occurrences": {
+    "verses": 82,
+    "scope": "OT"
+   },
+   "sampleRefs": [
+    "1Chr.17.14",
+    "Ps.103.19",
+    "Ps.145.13",
+    "Esth.4.14"
+   ],
+   "glossary": [
+    "kingdom-of-god",
+    "prophecy"
+   ],
+   "search": "#/search/H4438"
+  },
+  {
+   "id": "h3820",
+   "strongs": "H3820",
+   "english": "heart, mind, inner self",
+   "testament": "OT",
+   "lemma": "לֵב",
+   "translit": "leb",
+   "xlit": "lêb",
+   "aliases": [
+    "leb",
+    "lb",
+    "lev"
+   ],
+   "simple": {
+    "text": "Strong's H3820 (leb): “a form of 3824; the heart; also used (figuratively) very widely for the feelings, the will and even the intellect; likewise for the centre of anything”. KJV renderings: + care for, comfortably, consent, X considered, courag(-eous), friend(-ly), ((broken-), (hard-), (merry-), (stiff-), (stout-), double) heart((-ed)), X heed, X I, kindly, midst, mind(-ed), X regard((-ed)), X themselves, X unawares, understanding, X well, willingly, wisdom.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "H3820",
+      "check": "heart"
+     },
+     {
+      "src": "osb-hebrewstrong",
+      "loc": "HebrewStrong.xml H3820",
+      "check": "Creative Commons Attribution 4.0"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "In Hebrew anthropology, leb is not merely the seat of emotion; it encompasses the mind, will, conscience, and moral direction of the whole person (Proverbs 4:23; Jeremiah 17:9). Thus the New Covenant promise in Ezekiel 36:26 ('a new heart also will I give you') pledges inward spiritual renewal of thought, desire, and obedience.",
+    "cites": [
+     {
+      "src": "kjv",
+      "ref": "Prov.4.23",
+      "check": "Keep thy heart"
+     },
+     {
+      "src": "kjv",
+      "ref": "Ezek.36.26",
+      "check": "new heart also will I give"
+     },
+     {
+      "src": "strongs",
+      "loc": "H3820",
+      "inRef": "Ezek.36.26"
+     }
+    ]
+   },
+   "derivedFrom": [
+    "H3824"
+   ],
+   "occurrences": {
+    "verses": 535,
+    "scope": "OT"
+   },
+   "sampleRefs": [
+    "Prov.4.23",
+    "Ps.51.10",
+    "Jer.17.9",
+    "Ezek.36.26"
+   ],
+   "glossary": [
+    "regeneration",
+    "covenant"
+   ],
+   "search": "#/search/H3820"
+  },
+  {
+   "id": "h2451",
+   "strongs": "H2451",
+   "english": "wisdom, skill",
+   "testament": "OT",
+   "lemma": "חׇכְמָה",
+   "translit": "chokmah",
+   "xlit": "chokmâh",
+   "aliases": [
+    "chokmah",
+    "chokmh",
+    "hokmah"
+   ],
+   "simple": {
+    "text": "Strong's H2451 (chokmah): “from 2449; wisdom (in a good sense)”. KJV renderings: skilful, wisdom, wisely, wit.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "H2451",
+      "check": "wisdom"
+     },
+     {
+      "src": "osb-hebrewstrong",
+      "loc": "HebrewStrong.xml H2451",
+      "check": "Creative Commons Attribution 4.0"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "Chokmah spans hands-on craftsmanship (Exodus 31:3, Bezalel building the tabernacle), wise governance (1 Kings 3:28), and God's creative ordering of the world (Proverbs 3:19). In Scripture it is never detached cleverness: 'The fear of the LORD is the beginning of wisdom' (Psalm 111:10; Proverbs 9:10).",
+    "cites": [
+     {
+      "src": "kjv",
+      "ref": "Exod.31.3",
+      "check": "spirit of God, in wisdom"
+     },
+     {
+      "src": "kjv",
+      "ref": "Ps.111.10",
+      "check": "beginning of wisdom"
+     },
+     {
+      "src": "strongs",
+      "loc": "H2451",
+      "inRef": "Ps.111.10"
+     }
+    ]
+   },
+   "derivedFrom": [
+    "H2449"
+   ],
+   "occurrences": {
+    "verses": 141,
+    "scope": "OT"
+   },
+   "sampleRefs": [
+    "Exod.31.3",
+    "Ps.111.10",
+    "Prov.3.19",
+    "Isa.11.2"
+   ],
+   "glossary": [
+    "providence",
+    "law"
+   ],
+   "search": "#/search/H2451"
+  },
+  {
+   "id": "h3374",
+   "strongs": "H3374",
+   "english": "fear, reverence",
+   "testament": "OT",
+   "lemma": "יִרְאָה",
+   "translit": "yir'ah",
+   "xlit": "yirʼâh",
+   "aliases": [
+    "yirah",
+    "yirh"
+   ],
+   "simple": {
+    "text": "Strong's H3374 (yir'ah): “feminine of 3373; fear (also used as infinitive); morally, reverence”. KJV renderings: X dreadful, X exceedingly, fear(-fulness).",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "H3374",
+      "check": "fear"
+     },
+     {
+      "src": "osb-hebrewstrong",
+      "loc": "HebrewStrong.xml H3374",
+      "check": "Creative Commons Attribution 4.0"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "While yir'ah can describe ordinary dread, in the construct 'the fear of the LORD' it denotes humble, worshipful awe that hates evil and delights in obedience (Proverbs 8:13; Psalm 19:9). Jeremiah 32:40 presents this holy reverence as a New Covenant gift placed within believers' hearts.",
+    "cites": [
+     {
+      "src": "kjv",
+      "ref": "Ps.19.9",
+      "check": "fear of the LORD is clean"
+     },
+     {
+      "src": "kjv",
+      "ref": "Prov.8.13",
+      "check": "fear of the LORD is to hate evil"
+     },
+     {
+      "src": "strongs",
+      "loc": "H3374",
+      "inRef": "Prov.8.13"
+     }
+    ]
+   },
+   "derivedFrom": [
+    "H3373"
+   ],
+   "occurrences": {
+    "verses": 43,
+    "scope": "OT"
+   },
+   "sampleRefs": [
+    "Ps.19.9",
+    "Prov.1.7",
+    "Prov.8.13",
+    "Jer.32.40"
+   ],
+   "glossary": [
+    "holiness",
+    "covenant"
+   ],
+   "search": "#/search/H3374"
+  },
+  {
+   "id": "h1818",
+   "strongs": "H1818",
+   "english": "blood",
+   "testament": "OT",
+   "lemma": "דָּם",
+   "translit": "dam",
+   "xlit": "dâm",
+   "aliases": [
+    "dam",
+    "dm"
+   ],
+   "simple": {
+    "text": "Strong's H1818 (dam): “from 1826 (compare 119); blood (as that which when shed causes death) of man or an animal; by analogy, the juice of the grape; figuratively (especially in the plural) bloodshed (i.e. drops of blood)”. KJV renderings: blood(-y, -guiltiness, (-thirsty), + innocent.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "H1818",
+      "check": "blood"
+     },
+     {
+      "src": "osb-hebrewstrong",
+      "loc": "HebrewStrong.xml H1818",
+      "check": "Creative Commons Attribution 4.0"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "Leviticus 17:11 states the theological foundation of Old Testament sacrifice: 'the life of the flesh is in the blood: and I have given it to you upon the altar to make an atonement for your souls.' From the Passover lintels (Exodus 12:13) to the covenant ratification at Sinai (Exodus 24:8), dam signifies both life poured out and covenant cleansing.",
+    "cites": [
+     {
+      "src": "kjv",
+      "ref": "Exod.12.13",
+      "check": "when I see the blood"
+     },
+     {
+      "src": "kjv",
+      "ref": "Lev.17.11",
+      "check": "life of the flesh is in the blood"
+     },
+     {
+      "src": "strongs",
+      "loc": "H1818",
+      "inRef": "Lev.17.11"
+     }
+    ]
+   },
+   "derivedFrom": [
+    "H1826",
+    "H119"
+   ],
+   "occurrences": {
+    "verses": 293,
+    "scope": "OT"
+   },
+   "sampleRefs": [
+    "Exod.12.13",
+    "Exod.24.8",
+    "Lev.17.11",
+    "Zech.9.11"
+   ],
+   "glossary": [
+    "atonement",
+    "sacrifice",
+    "passover"
+   ],
+   "search": "#/search/H1818"
+  },
+  {
+   "id": "h7676",
+   "strongs": "H7676",
+   "english": "sabbath, day of rest",
+   "testament": "OT",
+   "lemma": "שַׁבָּת",
+   "translit": "shabbath",
+   "xlit": "shabbâth",
+   "aliases": [
+    "shabbath",
+    "shabbth",
+    "shabbat",
+    "sabbath"
+   ],
+   "simple": {
+    "text": "Strong's H7676 (shabbath): “intensive from 7673; intermission, i.e (specifically) the Sabbath”. KJV renderings: (+ every) sabbath.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "H7676",
+      "check": "sabbath"
+     },
+     {
+      "src": "osb-hebrewstrong",
+      "loc": "HebrewStrong.xml H7676",
+      "check": "Creative Commons Attribution 4.0"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "Rooted in shabath (H7673, to cease or rest), shabbath is anchored both in God's seventh-day rest at creation (Exodus 20:8-11) and in Israel's redemption from Egypt (Deuteronomy 5:15). Exodus 31:13 designates it a perpetual covenant sign between the LORD and Israel, pointing forward to the rest Christ gives (Hebrews 4).",
+    "cites": [
+     {
+      "src": "kjv",
+      "ref": "Exod.20.8",
+      "check": "Remember the sabbath day"
+     },
+     {
+      "src": "kjv",
+      "ref": "Exod.31.13",
+      "check": "sign between me and you"
+     },
+     {
+      "src": "strongs",
+      "loc": "H7676",
+      "inRef": "Exod.20.8"
+     }
+    ]
+   },
+   "derivedFrom": [
+    "H7673"
+   ],
+   "occurrences": {
+    "verses": 88,
+    "scope": "OT"
+   },
+   "sampleRefs": [
+    "Exod.20.8",
+    "Exod.31.13",
+    "Isa.58.13"
+   ],
+   "glossary": [
+    "sabbath",
+    "covenant",
+    "law"
+   ],
+   "search": "#/search/H7676"
+  },
+  {
+   "id": "g1242",
+   "strongs": "G1242",
+   "english": "covenant, testament",
+   "testament": "NT",
+   "lemma": "διαθήκη",
+   "translit": "diatheke",
+   "aliases": [
+    "diatheke"
+   ],
+   "simple": {
+    "text": "Strong's G1242 (diatheke): “from 1303; properly, a disposition, i.e. (specially) a contract (especially a devisory will)”. KJV renderings: covenant, testament.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "G1242",
+      "check": "covenant"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "In ordinary Greek, diatheke often meant a last will and testament, and Hebrews 9:16-17 draws on that legal sense. Elsewhere in the New Testament, following the Greek Old Testament (Septuagint) rendering of Hebrew berith (H1285), it denotes God's sovereignly initiated covenant—culminating in Jesus' words, 'This cup is the new testament in my blood' (Luke 22:20).",
+    "cites": [
+     {
+      "src": "kjv",
+      "ref": "Luke.22.20",
+      "check": "new testament in my blood"
+     },
+     {
+      "src": "kjv",
+      "ref": "Heb.9.15",
+      "check": "mediator of the new testament"
+     },
+     {
+      "src": "strongs",
+      "loc": "G1242",
+      "inRef": "Luke.22.20"
+     }
+    ]
+   },
+   "derivedFrom": [
+    "G1303"
+   ],
+   "occurrences": {
+    "verses": 30,
+    "scope": "NT"
+   },
+   "sampleRefs": [
+    "Matt.26.28",
+    "Luke.22.20",
+    "Heb.8.8",
+    "Heb.13.20"
+   ],
+   "glossary": [
+    "covenant",
+    "testament",
+    "lords-supper"
+   ],
+   "search": "#/search/G1242"
+  },
+  {
+   "id": "g932",
+   "strongs": "G932",
+   "english": "kingdom, reign",
+   "testament": "NT",
+   "lemma": "βασιλεία",
+   "translit": "basileia",
+   "aliases": [
+    "basileia"
+   ],
+   "simple": {
+    "text": "Strong's G932 (basileia): “from 935; properly, royalty, i.e. (abstractly) rule, or (concretely) a realm (literally or figuratively)”. KJV renderings: kingdom, + reign.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "G932",
+      "check": "kingdom"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "Basileia denotes God's active royal reign as well as the realm entered by His people. Matthew usually writes 'kingdom of heaven' while Mark and Luke write 'kingdom of God' for the same reality—inaugurated in Jesus' ministry (Luke 17:21) and consummated at His return (Revelation 11:15).",
+    "cites": [
+     {
+      "src": "kjv",
+      "ref": "Mark.1.15",
+      "check": "kingdom of God is at hand"
+     },
+     {
+      "src": "kjv",
+      "ref": "Rev.11.15",
+      "check": "kingdoms of this world"
+     },
+     {
+      "src": "strongs",
+      "loc": "G932",
+      "inRef": "Mark.1.15"
+     }
+    ]
+   },
+   "derivedFrom": [
+    "G935"
+   ],
+   "occurrences": {
+    "verses": 154,
+    "scope": "NT"
+   },
+   "sampleRefs": [
+    "Matt.6.33",
+    "Mark.1.15",
+    "Rom.14.17",
+    "Rev.11.15"
+   ],
+   "glossary": [
+    "kingdom-of-god",
+    "gospel"
+   ],
+   "search": "#/search/G932"
+  },
+  {
+   "id": "g3875",
+   "strongs": "G3875",
+   "english": "Comforter, Advocate",
+   "testament": "NT",
+   "lemma": "παράκλητος",
+   "translit": "parakletos",
+   "aliases": [
+    "parakletos",
+    "paraclete"
+   ],
+   "simple": {
+    "text": "Strong's G3875 (parakletos): “an intercessor, consoler”. KJV renderings: advocate, comforter.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "G3875",
+      "check": "comforter"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "Occurring only five times in the New Testament—all in John's writings—parakletos literally means 'one called alongside' to help or plead a case. In John 14–16 the KJV renders it 'Comforter' of the Holy Spirit, while in 1 John 2:1 it renders the same word 'advocate' of Jesus Christ ('we have an advocate with the Father'). Notice that in John 14:16 Jesus calls the Spirit 'another Comforter', linking both roles.",
+    "cites": [
+     {
+      "src": "kjv",
+      "ref": "John.14.16",
+      "check": "another Comforter"
+     },
+     {
+      "src": "kjv",
+      "ref": "1John.2.1",
+      "check": "advocate with the Father"
+     },
+     {
+      "src": "strongs",
+      "loc": "G3875",
+      "inRef": "1John.2.1"
+     }
+    ]
+   },
+   "derivedFrom": [],
+   "occurrences": {
+    "verses": 5,
+    "scope": "NT"
+   },
+   "sampleRefs": [
+    "John.14.16",
+    "John.14.26",
+    "John.15.26",
+    "1John.2.1"
+   ],
+   "glossary": [
+    "trinity",
+    "mediator"
+   ],
+   "search": "#/search/G3875"
+  },
+  {
+   "id": "g1391",
+   "strongs": "G1391",
+   "english": "glory, majesty, honor",
+   "testament": "NT",
+   "lemma": "δόξα",
+   "translit": "doxa",
+   "aliases": [
+    "doxa"
+   ],
+   "simple": {
+    "text": "Strong's G1391 (doxa): “from the base of 1380; glory (as very apparent), in a wide application (literal or figurative, objective or subjective)”. KJV renderings: dignity, glory(-ious), honour, praise, worship.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "G1391",
+      "check": "glory"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "While classical Greek used doxa for 'opinion' or 'reputation', the Septuagint and New Testament filled it with the weight of Hebrew kabod (H3519)—the radiant manifestation of God's presence and splendor. In John 1:14 ('we beheld his glory') and 2 Corinthians 4:6, divine glory shines supremely in the face of Jesus Christ.",
+    "cites": [
+     {
+      "src": "kjv",
+      "ref": "John.1.14",
+      "check": "we beheld his glory"
+     },
+     {
+      "src": "kjv",
+      "ref": "Rom.3.23",
+      "check": "short of the glory of God"
+     },
+     {
+      "src": "strongs",
+      "loc": "G1391",
+      "inRef": "John.1.14"
+     }
+    ]
+   },
+   "derivedFrom": [
+    "G1380"
+   ],
+   "occurrences": {
+    "verses": 150,
+    "scope": "NT"
+   },
+   "sampleRefs": [
+    "Luke.2.14",
+    "John.1.14",
+    "Rom.3.23",
+    "Rev.21.23"
+   ],
+   "glossary": [
+    "holiness",
+    "incarnation"
+   ],
+   "search": "#/search/G1391"
+  },
+  {
+   "id": "g38",
+   "strongs": "G38",
+   "english": "sanctification, holiness",
+   "testament": "NT",
+   "lemma": "ἁγιασμός",
+   "translit": "hagiasmos",
+   "aliases": [
+    "hagiasmos"
+   ],
+   "simple": {
+    "text": "Strong's G38 (hagiasmos): “from 37; properly, purification, i.e. (the state) purity; concretely (by Hebraism) a purifier”. KJV renderings: holiness, sanctification.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "G38",
+      "check": "sanctification"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "Hagiasmos highlights both being set apart to God by the Spirit (1 Peter 1:2; 2 Thessalonians 2:13) and the ongoing moral transformation of believers' lives ('this is the will of God, even your sanctification', 1 Thessalonians 4:3; Hebrews 12:14). In 1 Corinthians 1:30 Paul declares that Christ Himself is made unto us 'wisdom, and righteousness, and sanctification, and redemption'.",
+    "cites": [
+     {
+      "src": "kjv",
+      "ref": "1Cor.1.30",
+      "check": "sanctification, and redemption"
+     },
+     {
+      "src": "kjv",
+      "ref": "1Thess.4.3",
+      "check": "even your sanctification"
+     },
+     {
+      "src": "strongs",
+      "loc": "G38",
+      "inRef": "1Thess.4.3"
+     }
+    ]
+   },
+   "derivedFrom": [
+    "G37"
+   ],
+   "occurrences": {
+    "verses": 10,
+    "scope": "NT"
+   },
+   "sampleRefs": [
+    "Rom.6.22",
+    "1Cor.1.30",
+    "1Thess.4.3",
+    "Heb.12.14"
+   ],
+   "glossary": [
+    "sanctification",
+    "holiness"
+   ],
+   "search": "#/search/G38"
+  },
+  {
+   "id": "g2643",
+   "strongs": "G2643",
+   "english": "reconciliation",
+   "testament": "NT",
+   "lemma": "καταλλαγή",
+   "translit": "katallage",
+   "aliases": [
+    "katallage"
+   ],
+   "simple": {
+    "text": "Strong's G2643 (katallage): “from 2644; exchange (figuratively, adjustment), i.e. restoration to (the divine) favor”. KJV renderings: atonement, reconciliation(-ing).",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "G2643",
+      "check": "reconciliation"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "Used only four times in the New Testament (all by Paul), katallage describes the restoration of peace between estranged parties—specifically God reconciling sinners to Himself through Christ (2 Corinthians 5:18-19). In Romans 5:11 the 1611 KJV rendered it 'atonement' (meaning 'at-one-ment' in early modern English), the only verse in the KJV New Testament where the word 'atonement' appears.",
+    "cites": [
+     {
+      "src": "kjv",
+      "ref": "Rom.5.11",
+      "check": "received the atonement"
+     },
+     {
+      "src": "kjv",
+      "ref": "2Cor.5.18",
+      "check": "ministry of reconciliation"
+     },
+     {
+      "src": "strongs",
+      "loc": "G2643",
+      "inRef": "2Cor.5.18"
+     }
+    ]
+   },
+   "derivedFrom": [
+    "G2644"
+   ],
+   "occurrences": {
+    "verses": 4,
+    "scope": "NT"
+   },
+   "sampleRefs": [
+    "Rom.5.11",
+    "Rom.11.15",
+    "2Cor.5.18",
+    "2Cor.5.19"
+   ],
+   "glossary": [
+    "atonement",
+    "salvation"
+   ],
+   "search": "#/search/G2643"
+  },
+  {
+   "id": "g2842",
+   "strongs": "G2842",
+   "english": "fellowship, communion, sharing",
+   "testament": "NT",
+   "lemma": "κοινωνία",
+   "translit": "koinonia",
+   "aliases": [
+    "koinonia"
+   ],
+   "simple": {
+    "text": "Strong's G2842 (koinonia): “from 2844; partnership, i.e. (literally) participation, or (social) intercourse, or (pecuniary) benefaction”. KJV renderings: (to) communicate(-ation), communion, (contri-)distribution, fellowship.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "G2842",
+      "check": "fellowship"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "Far deeper than casual socializing, koinonia means active partnership and shared participation. The New Testament applies it to believers' union with God the Father, Son, and Spirit (1 John 1:3; 2 Corinthians 13:14), shared life in the church (Acts 2:42), the Lord's Supper (1 Corinthians 10:16, KJV 'communion'), and generous financial partnership in gospel ministry (Philippians 1:5; Romans 15:26).",
+    "cites": [
+     {
+      "src": "kjv",
+      "ref": "Acts.2.42",
+      "check": "doctrine and fellowship"
+     },
+     {
+      "src": "kjv",
+      "ref": "1Cor.10.16",
+      "check": "communion of the blood"
+     },
+     {
+      "src": "strongs",
+      "loc": "G2842",
+      "inRef": "1John.1.3"
+     }
+    ]
+   },
+   "derivedFrom": [
+    "G2844"
+   ],
+   "occurrences": {
+    "verses": 18,
+    "scope": "NT"
+   },
+   "sampleRefs": [
+    "Acts.2.42",
+    "1Cor.10.16",
+    "Phil.1.5",
+    "1John.1.3"
+   ],
+   "glossary": [
+    "church",
+    "lords-supper"
+   ],
+   "search": "#/search/G2842"
+  },
+  {
+   "id": "g3144",
+   "strongs": "G3144",
+   "english": "witness, martyr",
+   "testament": "NT",
+   "lemma": "μάρτυς",
+   "translit": "martus",
+   "aliases": [
+    "martus",
+    "martys",
+    "martyr"
+   ],
+   "simple": {
+    "text": "Strong's G3144 (martus): “of uncertain affinity; a witness (literally (judicially) or figuratively (genitive case)); by analogy, a \"martyr\"”. KJV renderings: martyr, record, witness.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "G3144",
+      "check": "witness"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "Martus originally meant a courtroom or eyewitness who testifies to what they have seen and heard (Luke 24:48; Acts 1:8). Because faithful testimony to Christ often cost believers their lives—like Stephen in Acts 22:20 and Antipas in Revelation 2:13—the word gradually took on the English sense of 'martyr', though in the New Testament its core meaning remains 'witness'.",
+    "cites": [
+     {
+      "src": "kjv",
+      "ref": "Acts.1.8",
+      "check": "ye shall be witnesses unto me"
+     },
+     {
+      "src": "kjv",
+      "ref": "Acts.22.20",
+      "check": "blood of thy martyr Stephen"
+     },
+     {
+      "src": "strongs",
+      "loc": "G3144",
+      "inRef": "Acts.1.8"
+     }
+    ]
+   },
+   "derivedFrom": [],
+   "occurrences": {
+    "verses": 34,
+    "scope": "NT"
+   },
+   "sampleRefs": [
+    "Acts.1.8",
+    "Acts.22.20",
+    "Heb.12.1",
+    "Rev.1.5"
+   ],
+   "glossary": [
+    "apostle",
+    "gospel"
+   ],
+   "search": "#/search/G3144"
+  },
+  {
+   "id": "g225",
+   "strongs": "G225",
+   "english": "truth",
+   "testament": "NT",
+   "lemma": "ἀλήθεια",
+   "translit": "aletheia",
+   "aliases": [
+    "aletheia"
+   ],
+   "simple": {
+    "text": "Strong's G225 (aletheia): “from 227; truth”. KJV renderings: true, X truly, truth, verity.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "G225",
+      "check": "truth"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "Aletheia encompasses factual accuracy, integrity of speech, and the revealed reality of God's Word and gospel. In John's Gospel and Epistles it becomes a signature theme: grace and truth came by Jesus Christ (John 1:17), Jesus declares 'I am the way, the truth, and the life' (John 14:6), and believers are sanctified by God's Word, which is truth (John 17:17).",
+    "cites": [
+     {
+      "src": "kjv",
+      "ref": "John.14.6",
+      "check": "the way, the truth, and the life"
+     },
+     {
+      "src": "kjv",
+      "ref": "John.17.17",
+      "check": "thy word is truth"
+     },
+     {
+      "src": "strongs",
+      "loc": "G225",
+      "inRef": "John.14.6"
+     }
+    ]
+   },
+   "derivedFrom": [
+    "G227"
+   ],
+   "occurrences": {
+    "verses": 99,
+    "scope": "NT"
+   },
+   "sampleRefs": [
+    "John.8.32",
+    "John.14.6",
+    "John.17.17",
+    "Eph.1.13"
+   ],
+   "glossary": [
+    "gospel",
+    "inspiration"
+   ],
+   "search": "#/search/G225"
+  },
+  {
+   "id": "g4991",
+   "strongs": "G4991",
+   "english": "salvation, deliverance",
+   "testament": "NT",
+   "lemma": "σωτηρία",
+   "translit": "soteria",
+   "aliases": [
+    "soteria"
+   ],
+   "simple": {
+    "text": "Strong's G4991 (soteria): “feminine of a derivative of 4990 as (properly, abstract) noun; rescue or safety (physically or morally)”. KJV renderings: deliver, health, salvation, save, saving.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "G4991",
+      "check": "salvation"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "Soteria covers physical rescue (Acts 27:34, KJV 'health') as well as the full sweep of God's redemptive deliverance in Christ: past rescue from sin's penalty (Ephesians 1:13), present life in Christ (2 Corinthians 6:2), and future consummation at Christ's appearing (1 Peter 1:5; Romans 13:11). Acts 4:12 states its exclusivity: 'Neither is there salvation in any other.'",
+    "cites": [
+     {
+      "src": "kjv",
+      "ref": "Acts.4.12",
+      "check": "salvation in any other"
+     },
+     {
+      "src": "kjv",
+      "ref": "Rom.1.16",
+      "check": "power of God unto salvation"
+     },
+     {
+      "src": "strongs",
+      "loc": "G4991",
+      "inRef": "Acts.4.12"
+     }
+    ]
+   },
+   "derivedFrom": [
+    "G4990"
+   ],
+   "occurrences": {
+    "verses": 42,
+    "scope": "NT"
+   },
+   "sampleRefs": [
+    "Acts.4.12",
+    "Rom.1.16",
+    "Eph.1.13",
+    "1Pet.1.5"
+   ],
+   "glossary": [
+    "salvation",
+    "gospel",
+    "redemption"
+   ],
+   "search": "#/search/G4991"
+  },
+  {
+   "id": "g386",
+   "strongs": "G386",
+   "english": "resurrection",
+   "testament": "NT",
+   "lemma": "ἀνάστασις",
+   "translit": "anastasis",
+   "aliases": [
+    "anastasis"
+   ],
+   "simple": {
+    "text": "Strong's G386 (anastasis): “from 450; a standing up again, i.e. (literally) a resurrection from death (individual, genitive case or by implication, (its author)), or (figuratively) a (moral) recovery (of spiritual truth)”. KJV renderings: raised to life again, resurrection, rise from the dead, that should rise, rising again.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "G386",
+      "check": "resurrection"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "Literally a 'standing up again', anastasis refers to bodily rising from the dead—not mere immortality of the soul. The apostles preached Jesus' resurrection as the historical cornerstone of the gospel (Acts 4:33; 1 Corinthians 15:12-21), and Jesus identified Himself as its source: 'I am the resurrection, and the life' (John 11:25).",
+    "cites": [
+     {
+      "src": "kjv",
+      "ref": "John.11.25",
+      "check": "I am the resurrection"
+     },
+     {
+      "src": "kjv",
+      "ref": "1Cor.15.21",
+      "check": "resurrection of the dead"
+     },
+     {
+      "src": "strongs",
+      "loc": "G386",
+      "inRef": "John.11.25"
+     }
+    ]
+   },
+   "derivedFrom": [
+    "G450"
+   ],
+   "occurrences": {
+    "verses": 40,
+    "scope": "NT"
+   },
+   "sampleRefs": [
+    "John.11.25",
+    "Acts.4.33",
+    "Rom.6.5",
+    "1Cor.15.12"
+   ],
+   "glossary": [
+    "resurrection",
+    "hope",
+    "gospel"
+   ],
+   "search": "#/search/G386"
+  },
+  {
+   "id": "g3952",
+   "strongs": "G3952",
+   "english": "coming, presence",
+   "testament": "NT",
+   "lemma": "παρουσία",
+   "translit": "parousia",
+   "aliases": [
+    "parousia"
+   ],
+   "simple": {
+    "text": "Strong's G3952 (parousia): “from the present participle of 3918; a being near, i.e. advent (often, return; specially, of Christ to punish Jerusalem, or finally the wicked); (by implication) physically, aspect”. KJV renderings: coming, presence.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "G3952",
+      "check": "coming"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "In Hellenistic Greek, parousia denoted both personal presence (2 Corinthians 10:10; Philippians 2:12) and the official arrival of a king or dignitary. The New Testament adopts it as a key term for the visible, glorious return of Jesus Christ (Matthew 24:27; 1 Thessalonians 4:15; 1 John 2:28).",
+    "cites": [
+     {
+      "src": "kjv",
+      "ref": "Matt.24.27",
+      "check": "coming of the Son of man"
+     },
+     {
+      "src": "kjv",
+      "ref": "1Thess.4.15",
+      "check": "coming of the Lord"
+     },
+     {
+      "src": "strongs",
+      "loc": "G3952",
+      "inRef": "1Thess.4.15"
+     }
+    ]
+   },
+   "derivedFrom": [
+    "G3918"
+   ],
+   "occurrences": {
+    "verses": 24,
+    "scope": "NT"
+   },
+   "sampleRefs": [
+    "Matt.24.27",
+    "1Cor.15.23",
+    "1Thess.4.15",
+    "2Pet.3.4"
+   ],
+   "glossary": [
+    "hope",
+    "final-judgment"
+   ],
+   "search": "#/search/G3952"
+  },
+  {
+   "id": "g266",
+   "strongs": "G266",
+   "english": "sin",
+   "testament": "NT",
+   "lemma": "ἁμαρτία",
+   "translit": "hamartia",
+   "aliases": [
+    "hamartia"
+   ],
+   "simple": {
+    "text": "Strong's G266 (hamartia): “from 264; a sin (properly abstract)”. KJV renderings: offence, sin(-ful).",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "G266",
+      "check": "sin"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "The most common New Testament noun for sin, hamartia names both concrete acts of wrongdoing ('sins', 1 Corinthians 15:3) and—especially in Romans 5–7—a reigning spiritual power that enslaves humanity apart from grace. 1 John 3:4 defines it concisely: 'sin is the transgression of the law.'",
+    "cites": [
+     {
+      "src": "kjv",
+      "ref": "Rom.6.23",
+      "check": "wages of sin is death"
+     },
+     {
+      "src": "kjv",
+      "ref": "1John.3.4",
+      "check": "transgression of the law"
+     },
+     {
+      "src": "strongs",
+      "loc": "G266",
+      "inRef": "Rom.6.23"
+     }
+    ]
+   },
+   "derivedFrom": [
+    "G264"
+   ],
+   "occurrences": {
+    "verses": 151,
+    "scope": "NT"
+   },
+   "sampleRefs": [
+    "John.1.29",
+    "Rom.5.12",
+    "Rom.6.23",
+    "1John.1.7"
+   ],
+   "glossary": [
+    "sin",
+    "law",
+    "atonement"
+   ],
+   "search": "#/search/G266"
+  },
+  {
+   "id": "g721",
+   "strongs": "G721",
+   "english": "lamb",
+   "testament": "NT",
+   "lemma": "ἀρνίον",
+   "translit": "arnion",
+   "aliases": [
+    "arnion"
+   ],
+   "simple": {
+    "text": "Strong's G721 (arnion): “diminutive from 704; a lambkin”. KJV renderings: lamb.",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "G721",
+      "check": "lamb"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "While John's Gospel uses amnos (G286) when John the Baptist cries 'Behold the Lamb of God' (John 1:29), Revelation uses the diminutive arnion twenty-eight times as its defining title for the crucified yet reigning Christ—'a Lamb as it had been slain' (Revelation 5:6) who is worthy of all worship and reigns on the throne (Revelation 22:1, 3).",
+    "cites": [
+     {
+      "src": "kjv",
+      "ref": "Rev.5.6",
+      "check": "Lamb as it had been slain"
+     },
+     {
+      "src": "kjv",
+      "ref": "Rev.5.12",
+      "check": "Worthy is the Lamb"
+     },
+     {
+      "src": "strongs",
+      "loc": "G721",
+      "inRef": "Rev.5.6"
+     }
+    ]
+   },
+   "derivedFrom": [
+    "G704"
+   ],
+   "occurrences": {
+    "verses": 27,
+    "scope": "NT"
+   },
+   "sampleRefs": [
+    "Rev.5.6",
+    "Rev.5.12",
+    "Rev.7.17",
+    "Rev.21.23"
+   ],
+   "glossary": [
+    "passover",
+    "sacrifice",
+    "messiah"
+   ],
+   "search": "#/search/G721"
+  },
+  {
+   "id": "g5206",
+   "strongs": "G5206",
+   "english": "adoption (as sons)",
+   "testament": "NT",
+   "lemma": "υἱοθεσία",
+   "translit": "huiothesia",
+   "aliases": [
+    "huiothesia",
+    "hyiothesia"
+   ],
+   "simple": {
+    "text": "Strong's G5206 (huiothesia): “from a presumed compound of 5207 and a derivative of 5087; the placing as a son, i.e. adoption (figuratively, Christian sonship in respect to God)”. KJV renderings: adoption (of children, of sons).",
+    "cites": [
+     {
+      "src": "strongs",
+      "loc": "G5206",
+      "check": "adoption"
+     }
+    ]
+   },
+   "deeper": {
+    "text": "Occurring five times in the New Testament—exclusively in Paul—huiothesia draws on Greco-Roman legal adoption, in which an adopted son received full family standing and inheritance rights. Paul applies it to Israel's historic privilege (Romans 9:4), believers' present Spirit-sealed sonship (Romans 8:15; Galatians 4:5; Ephesians 1:5), and the future redemption of the body (Romans 8:23).",
+    "cites": [
+     {
+      "src": "kjv",
+      "ref": "Rom.8.15",
+      "check": "Spirit of adoption"
+     },
+     {
+      "src": "kjv",
+      "ref": "Gal.4.5",
+      "check": "adoption of sons"
+     },
+     {
+      "src": "strongs",
+      "loc": "G5206",
+      "inRef": "Gal.4.5"
+     }
+    ]
+   },
+   "derivedFrom": [
+    "G5207",
+    "G5087"
+   ],
+   "occurrences": {
+    "verses": 5,
+    "scope": "NT"
+   },
+   "sampleRefs": [
+    "Rom.8.15",
+    "Rom.8.23",
+    "Gal.4.5",
+    "Eph.1.5"
+   ],
+   "glossary": [
+    "adoption",
+    "grace",
+    "salvation"
+   ],
+   "search": "#/search/G5206"
   }
  ],
  "counts": {
-  "words": 37,
-  "hebrew": 18,
-  "greek": 19,
-  "withDeeper": 4
+  "words": 67,
+  "hebrew": 33,
+  "greek": 34,
+  "withDeeper": 34
  },
  "sources": {
   "kjv": {

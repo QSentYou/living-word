@@ -269,17 +269,12 @@
    "title": "Settings",
    "icon": "study",
    "routes": [
-    "settings",
-    "split",
-    "outlines",
-    "outline",
-    "present",
-    "follow"
+    "settings"
    ],
-   "line": "Teaching tools, and this Guide.",
+   "line": "Bible modes, reading preferences, and this Guide.",
    "steps": [
     "Open Settings.",
-    "Enter a teaching code if you have one.",
+    "Turn on Standalone Bible Mode or Always open to Bible Reader.",
     "Open the Guide or replay the tour."
    ],
    "try": "#/settings"

@@ -36,6 +36,14 @@
     "Acts.16.18"
    ],
    "capStart": 3,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/ph-scene.mp3",
+     "vol": 0.42
+    }
+   ],
    "layers": [
     {
      "kit": "image"
@@ -71,6 +79,14 @@
     "Acts.16.21"
    ],
    "capStart": 3,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/ph-scene.mp3",
+     "vol": 0.42
+    }
+   ],
    "layers": [
     {
      "kit": "image"
@@ -106,6 +122,14 @@
     "Acts.16.24"
    ],
    "capStart": 3,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/ph-scene.mp3",
+     "vol": 0.42
+    }
+   ],
    "layers": [
     {
      "kit": "image"
@@ -139,6 +163,14 @@
     "Acts.16.25"
    ],
    "capStart": 3,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/ph-scene.mp3",
+     "vol": 0.42
+    }
+   ],
    "layers": [
     {
      "kit": "image"
@@ -172,6 +204,14 @@
     "Acts.16.26"
    ],
    "capStart": 3,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/ph-scene.mp3",
+     "vol": 0.42
+    }
+   ],
    "layers": [
     {
      "kit": "image"
@@ -206,6 +246,14 @@
     "Acts.16.28"
    ],
    "capStart": 3,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/ph-scene.mp3",
+     "vol": 0.42
+    }
+   ],
    "layers": [
     {
      "kit": "image"
@@ -241,6 +289,14 @@
     "Acts.16.31"
    ],
    "capStart": 3,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/ph-scene.mp3",
+     "vol": 0.42
+    }
+   ],
    "layers": [
     {
      "kit": "image"
@@ -276,6 +332,14 @@
     "Acts.16.34"
    ],
    "capStart": 3,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/ph-scene.mp3",
+     "vol": 0.42
+    }
+   ],
    "layers": [
     {
      "kit": "image"
@@ -311,6 +375,14 @@
     "Acts.16.37"
    ],
    "capStart": 3,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/ph-scene.mp3",
+     "vol": 0.42
+    }
+   ],
    "layers": [
     {
      "kit": "image"
@@ -346,6 +418,14 @@
     "Acts.16.40"
    ],
    "capStart": 3,
+   "audio": [
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/ph-scene.mp3",
+     "vol": 0.42
+    }
+   ],
    "layers": [
     {
      "kit": "image"

@@ -1,1 +1,65 @@
-{"scenes": ["luke-2-nativity"], "id": "anna", "name": "Anna", "names": ["Anna"], "title": "Prophetess", "meaning": "Gracious; one who gives", "summary": "Prophetess who saw the infant Jesus.", "label": "", "notes": "Scripture gives no physical description. Where the text is silent, this look is a reverent reconstruction from the approved scene art and identity sheet; it is the one canonical look scenes use.", "keyVerses": ["Luke.2.36", "Luke.2.37"], "lifeStages": [{"id": "temple", "label": "Prophetess in the Temple", "age": "Very elderly: \u201ca widow of about fourscore and four years\u201d (Luke 2:37), which may mean about 84 years old or 84 years of widowhood; shown very elderly", "build": "Petite, frail elderly widow", "heightCm": 155, "hair": "Silver-white hair under a charcoal-grey linen veil", "beard": "None", "skin": "Warm olive-brown, deeply weathered", "clothing": "Deep plum-burgundy wool widow\u2019s mantle over a dark tunic, charcoal-grey linen veil", "props": ["Wooden walking staff"], "palette": "Plum-burgundy, charcoal grey", "marks": "Daughter of Phanuel, of the tribe of Aser (Luke 2:36); departed not from the temple (Luke 2:37); distinct from Mary (young, slate-blue mantle, cream veil)", "face": "Deeply weathered, joyful face, fine wrinkles, warm eyes", "promptTag": "Anna, Prophetess in the Temple, Very elderly: \u201ca widow of about fourscore and four years\u201d, Petite, frail elderly widow, Silver-white hair under a charcoal-grey linen veil, no beard, Deeply weathered, joyful face, fine wrinkles, warm eyes, Deep plum-burgundy wool widow\u2019s mantle over a dark tunic, charcoal-grey linen veil, Wooden walking staff", "portrait": "art/stages/anna-temple.webp"}], "timeline": [{"ref": "Luke.2.36", "label": "There was one Anna, a prophetess\u2026", "stage": "temple"}, {"ref": "Luke.2.37", "label": "She was a widow of about fourscore and four years\u2026", "stage": "temple"}], "related": [], "verses": ["Luke.2.36"], "nameVerses": ["Luke.2.36"], "portrait": "art/stages/anna-temple.webp", "family": [], "easton": "Anna", "eastonSense": null, "nave": "Anna", "quoteRef": "Luke.2.36"}
+{
+  "scenes": [
+    "luke-2-nativity"
+  ],
+  "id": "anna",
+  "name": "Anna",
+  "names": [
+    "Anna"
+  ],
+  "title": "Prophetess",
+  "meaning": "Gracious; one who gives",
+  "summary": "Aged prophetess of the tribe of Asher, daughter of Phanuel, who served God in the temple with fastings and prayers night and day (Luke 2:36–37). Coming into the temple as Mary and Joseph presented the infant Jesus, she gave thanks unto the Lord and spake of him to all who looked for redemption in Jerusalem (Luke 2:38).",
+  "label": "",
+  "notes": "Scripture gives no physical description. Where the text is silent, this look is a reverent reconstruction from the approved scene art and identity sheet; it is the one canonical look scenes use.",
+  "keyVerses": [
+    "Luke.2.36",
+    "Luke.2.37"
+  ],
+  "lifeStages": [
+    {
+      "id": "temple",
+      "label": "Prophetess in the Temple",
+      "age": "Very elderly: “a widow of about fourscore and four years” (Luke 2:37), which may mean about 84 years old or 84 years of widowhood; shown very elderly",
+      "build": "Petite, frail elderly widow",
+      "heightCm": 155,
+      "hair": "Silver-white hair under a charcoal-grey linen veil",
+      "beard": "None",
+      "skin": "Warm olive-brown, deeply weathered",
+      "clothing": "Deep plum-burgundy wool widow’s mantle over a dark tunic, charcoal-grey linen veil",
+      "props": [
+        "Wooden walking staff"
+      ],
+      "palette": "Plum-burgundy, charcoal grey",
+      "marks": "Daughter of Phanuel, of the tribe of Aser (Luke 2:36); departed not from the temple (Luke 2:37); distinct from Mary (young, slate-blue mantle, cream veil)",
+      "face": "Deeply weathered, joyful face, fine wrinkles, warm eyes",
+      "promptTag": "Anna, Prophetess in the Temple, Very elderly: “a widow of about fourscore and four years”, Petite, frail elderly widow, Silver-white hair under a charcoal-grey linen veil, no beard, Deeply weathered, joyful face, fine wrinkles, warm eyes, Deep plum-burgundy wool widow’s mantle over a dark tunic, charcoal-grey linen veil, Wooden walking staff",
+      "portrait": "art/stages/anna-temple.webp"
+    }
+  ],
+  "timeline": [
+    {
+      "ref": "Luke.2.36",
+      "label": "There was one Anna, a prophetess…",
+      "stage": "temple"
+    },
+    {
+      "ref": "Luke.2.37",
+      "label": "She was a widow of about fourscore and four years…",
+      "stage": "temple"
+    }
+  ],
+  "related": [],
+  "verses": [
+    "Luke.2.36"
+  ],
+  "nameVerses": [
+    "Luke.2.36"
+  ],
+  "portrait": "art/stages/anna-temple.webp",
+  "family": [],
+  "easton": "Anna",
+  "eastonSense": null,
+  "nave": "Anna",
+  "quoteRef": "Luke.2.36"
+}

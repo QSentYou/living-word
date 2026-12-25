@@ -1,153 +1,153 @@
 {
- "scenes": [
-  "gen-12-call-of-abram",
-  "gen-18-19-sodom"
- ],
- "id": "lot",
- "name": "Lot",
- "names": [
-  "Lot"
- ],
- "title": "Nephew of Abraham",
- "meaning": "Lotan, wrapt up; hidden; covered; myrrh; rosin",
- "summary": "Abraham's nephew who lived in Sodom.",
- "label": "",
- "notes": "Scripture gives no complete physical description. Where the text is silent, this look is a reverent reconstruction from the approved scene art and identity sheet; it is the one canonical look scenes use.",
- "keyVerses": [],
- "lifeStages": [
-  {
-   "id": "abram",
-   "label": "With Abram on the journey",
-   "age": "A grown man (Gen 12:4–5); age not stated",
-   "build": "Medium build",
-   "heightCm": 174,
-   "hair": "Dark brown, curly, medium length",
-   "beard": "Short-to-medium dark beard",
-   "skin": "Warm olive-brown",
-   "clothing": "Brown mantle over a cream tunic, woven sash (reverent reconstruction)",
-   "props": [
-    "Staff"
-   ],
-   "palette": "Brown, cream, umber",
-   "marks": "Abraham’s nephew (Gen 12:5); never indigo, so not confused with Abraham",
-   "face": "Round-ish face, dark eyes, straight nose",
-   "portrait": "art/stages/lot-abram.webp",
-   "promptTag": "Lot, With Abram on the journey, A grown man, Medium build, Dark brown, curly, medium length hair, Short-to-medium dark beard, Round-ish face, dark eyes, straight nose, Brown mantle over a cream tunic, woven sash"
-  },
-  {
-   "id": "sodom",
-   "label": "At the gate of Sodom",
-   "age": "About 24 years later (Gen 12 to Gen 19); age not stated",
-   "build": "Medium build, older",
-   "heightCm": 174,
-   "hair": "Dark curly hair streaked with grey",
-   "beard": "Medium beard, dark with grey",
-   "skin": "Warm olive-brown, lined",
-   "clothing": "Umber-brown mantle over a cream tunic, striped sash (reverent reconstruction)",
-   "props": [
-    "None named in Scripture"
-   ],
-   "palette": "Umber, cream, brown",
-   "marks": "Sat in the gate of Sodom (Gen 19:1); greying beard distinguishes him from his younger self",
-   "face": "Round-ish lined face, heavy brows",
-   "portrait": "art/stages/lot-sodom.webp",
-   "promptTag": "Lot, At the gate of Sodom, About 24 years later, Medium build, older, Dark curly hair streaked with grey, Medium beard, dark with grey, Round-ish lined face, heavy brows, Umber-brown mantle over a cream tunic, striped sash"
+  "scenes": [
+    "gen-12-call-of-abram",
+    "gen-18-19-sodom"
+  ],
+  "id": "lot",
+  "name": "Lot",
+  "names": [
+    "Lot"
+  ],
+  "title": "Nephew of Abraham",
+  "meaning": "Lotan, wrapt up; hidden; covered; myrrh; rosin",
+  "summary": "Son of Haran and nephew of Abraham who journeyed with him into Canaan and chose the well-watered plain of Jordan, pitching his tent toward Sodom (Gen 11:31; 13:10–12). Rescued by Abraham from invading kings and later led out of Sodom by two angels before fire and brimstone fell, he is called righteous Lot in Scripture (Gen 14:14–16; 19:15–26; 2 Pet 2:7).",
+  "label": "",
+  "notes": "Scripture gives no complete physical description. Where the text is silent, this look is a reverent reconstruction from the approved scene art and identity sheet; it is the one canonical look scenes use.",
+  "keyVerses": [],
+  "lifeStages": [
+    {
+      "id": "abram",
+      "label": "With Abram on the journey",
+      "age": "A grown man (Gen 12:4–5); age not stated",
+      "build": "Medium build",
+      "heightCm": 174,
+      "hair": "Dark brown, curly, medium length",
+      "beard": "Short-to-medium dark beard",
+      "skin": "Warm olive-brown",
+      "clothing": "Brown mantle over a cream tunic, woven sash (reverent reconstruction)",
+      "props": [
+        "Staff"
+      ],
+      "palette": "Brown, cream, umber",
+      "marks": "Abraham’s nephew (Gen 12:5); never indigo, so not confused with Abraham",
+      "face": "Round-ish face, dark eyes, straight nose",
+      "portrait": "art/stages/lot-abram.webp",
+      "promptTag": "Lot, With Abram on the journey, A grown man, Medium build, Dark brown, curly, medium length hair, Short-to-medium dark beard, Round-ish face, dark eyes, straight nose, Brown mantle over a cream tunic, woven sash"
+    },
+    {
+      "id": "sodom",
+      "label": "At the gate of Sodom",
+      "age": "About 24 years later (Gen 12 to Gen 19); age not stated",
+      "build": "Medium build, older",
+      "heightCm": 174,
+      "hair": "Dark curly hair streaked with grey",
+      "beard": "Medium beard, dark with grey",
+      "skin": "Warm olive-brown, lined",
+      "clothing": "Umber-brown mantle over a cream tunic, striped sash (reverent reconstruction)",
+      "props": [
+        "None named in Scripture"
+      ],
+      "palette": "Umber, cream, brown",
+      "marks": "Sat in the gate of Sodom (Gen 19:1); greying beard distinguishes him from his younger self",
+      "face": "Round-ish lined face, heavy brows",
+      "portrait": "art/stages/lot-sodom.webp",
+      "promptTag": "Lot, At the gate of Sodom, About 24 years later, Medium build, older, Dark curly hair streaked with grey, Medium beard, dark with grey, Round-ish lined face, heavy brows, Umber-brown mantle over a cream tunic, striped sash"
+    }
+  ],
+  "timeline": [
+    {
+      "ref": "Gen.11.27",
+      "label": "Haran begat Lot",
+      "stage": "abram"
+    }
+  ],
+  "related": [
+    {
+      "id": "abraham",
+      "rel": "Uncle"
+    }
+  ],
+  "verses": [
+    "Gen.11.27",
+    "Gen.11.31",
+    "Gen.12.4",
+    "Gen.12.5",
+    "Gen.13.1",
+    "Gen.13.5",
+    "Gen.13.7",
+    "Gen.13.8",
+    "Gen.13.10",
+    "Gen.13.11",
+    "Gen.13.12",
+    "Gen.13.14",
+    "Gen.14.12",
+    "Gen.14.16",
+    "Gen.19.1",
+    "Gen.19.3",
+    "Gen.19.5",
+    "Gen.19.6",
+    "Gen.19.9",
+    "Gen.19.10",
+    "Gen.19.12",
+    "Gen.19.14",
+    "Gen.19.15",
+    "Gen.19.16",
+    "Gen.19.18",
+    "Gen.19.23",
+    "Gen.19.26",
+    "Gen.19.29",
+    "Gen.19.30",
+    "Gen.19.36",
+    "Luke.17.28",
+    "Luke.17.29",
+    "Luke.17.32"
+  ],
+  "nameVerses": [
+    "Gen.11.27",
+    "Gen.11.31",
+    "Gen.12.4",
+    "Gen.12.5",
+    "Gen.13.1",
+    "Gen.13.5",
+    "Gen.13.7",
+    "Gen.13.8",
+    "Gen.13.10",
+    "Gen.13.11",
+    "Gen.13.12",
+    "Gen.13.14",
+    "Gen.14.12",
+    "Gen.14.16",
+    "Gen.19.1",
+    "Gen.19.3",
+    "Gen.19.5",
+    "Gen.19.6",
+    "Gen.19.9",
+    "Gen.19.10",
+    "Gen.19.12",
+    "Gen.19.14",
+    "Gen.19.15",
+    "Gen.19.16",
+    "Gen.19.18",
+    "Gen.19.23",
+    "Gen.19.26",
+    "Gen.19.29",
+    "Gen.19.30",
+    "Gen.19.36",
+    "Luke.17.28",
+    "Luke.17.29",
+    "Luke.17.32"
+  ],
+  "portrait": "art/stages/lot-abram.webp",
+  "stub": false,
+  "family": [
+    {
+      "rel": "Uncle",
+      "id": "abraham"
+    }
+  ],
+  "nave": "Lot",
+  "quoteRef": "Gen.11.27",
+  "sceneStages": {
+    "gen-18-19-sodom": "sodom"
   }
- ],
- "timeline": [
-  {
-   "ref": "Gen.11.27",
-   "label": "Haran begat Lot",
-   "stage": "abram"
-  }
- ],
- "related": [
-  {
-   "id": "abraham",
-   "rel": "Uncle"
-  }
- ],
- "verses": [
-  "Gen.11.27",
-  "Gen.11.31",
-  "Gen.12.4",
-  "Gen.12.5",
-  "Gen.13.1",
-  "Gen.13.5",
-  "Gen.13.7",
-  "Gen.13.8",
-  "Gen.13.10",
-  "Gen.13.11",
-  "Gen.13.12",
-  "Gen.13.14",
-  "Gen.14.12",
-  "Gen.14.16",
-  "Gen.19.1",
-  "Gen.19.3",
-  "Gen.19.5",
-  "Gen.19.6",
-  "Gen.19.9",
-  "Gen.19.10",
-  "Gen.19.12",
-  "Gen.19.14",
-  "Gen.19.15",
-  "Gen.19.16",
-  "Gen.19.18",
-  "Gen.19.23",
-  "Gen.19.26",
-  "Gen.19.29",
-  "Gen.19.30",
-  "Gen.19.36",
-  "Luke.17.28",
-  "Luke.17.29",
-  "Luke.17.32"
- ],
- "nameVerses": [
-  "Gen.11.27",
-  "Gen.11.31",
-  "Gen.12.4",
-  "Gen.12.5",
-  "Gen.13.1",
-  "Gen.13.5",
-  "Gen.13.7",
-  "Gen.13.8",
-  "Gen.13.10",
-  "Gen.13.11",
-  "Gen.13.12",
-  "Gen.13.14",
-  "Gen.14.12",
-  "Gen.14.16",
-  "Gen.19.1",
-  "Gen.19.3",
-  "Gen.19.5",
-  "Gen.19.6",
-  "Gen.19.9",
-  "Gen.19.10",
-  "Gen.19.12",
-  "Gen.19.14",
-  "Gen.19.15",
-  "Gen.19.16",
-  "Gen.19.18",
-  "Gen.19.23",
-  "Gen.19.26",
-  "Gen.19.29",
-  "Gen.19.30",
-  "Gen.19.36",
-  "Luke.17.28",
-  "Luke.17.29",
-  "Luke.17.32"
- ],
- "portrait": "art/stages/lot-abram.webp",
- "stub": false,
- "family": [
-  {
-   "rel": "Uncle",
-   "id": "abraham"
-  }
- ],
- "nave": "Lot",
- "quoteRef": "Gen.11.27",
- "sceneStages": {
-  "gen-18-19-sodom": "sodom"
- }
 }

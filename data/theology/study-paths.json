@@ -1,7 +1,7 @@
 {
  "id": "theology-study-paths",
  "title": "Beginner study paths",
- "version": 1,
+ "version": 2,
  "audience": "First-year students. 'facts', 'do', 'task' and 'try' are the simple layer; 'deeper' shows in Advanced mode or on Go deeper.",
  "refFormat": "Book.chapter.verse (book ids from site/data/books.json)",
  "note": "Lessons are original. Each lesson states its method or fact with citations, gives one thing to do in the app, and one written task.",
@@ -759,12 +759,2789 @@
      "refs": []
     }
    ]
+  },
+  {
+   "id": "trinity",
+   "title": "The Trinity: One God in Three Eternal Persons",
+   "subtitle": "Biblical monotheism, the full deity and distinction of Father, Son, and Spirit, and scriptural answers to historic errors",
+   "category": "doctrine",
+   "level": "deep",
+   "estimated_minutes": 55,
+   "summary": "The doctrine of the Trinity is not a philosophical add-on to Scripture; it is the necessary synthesis of what the Bible teaches from Genesis to Revelation: there is one and only one living God, yet the Father is God, the Son is God, and the Holy Spirit is God, and these three are eternally distinct Persons who act in inseparable unity in creation and redemption.",
+   "key_doctrines": [
+    "Strict Biblical Monotheism (Deut 6:4; Isa 45:5)",
+    "Full Deity of the Father, the Son, and the Holy Spirit",
+    "Eternal Personal Distinction of the Three Persons",
+    "Inseparable Operations in Creation and Redemption",
+    "Refutation of Modalism, Arianism, and Tritheism from Scripture"
+   ],
+   "related_typology_chains": [
+    "child-born-mighty-god",
+    "son-this-day",
+    "sit-at-my-right-hand",
+    "spirit-poured-out"
+   ],
+   "steps": [
+    {
+     "step_num": 1,
+     "id": "trinity-one-god",
+     "title": "Biblical Monotheism: One Living and True God",
+     "ref": "Deut.6.4",
+     "refs": [
+      "Deut.6.4",
+      "Isa.45.5",
+      "1Cor.8.6"
+     ],
+     "kjv_quote": "Hear, O Israel: The Lord our God is one Lord:",
+     "kjv_quotes": [
+      {
+       "ref": "Deut.6.4",
+       "text": "Hear, O Israel: The Lord our God is one Lord:"
+      },
+      {
+       "ref": "Isa.45.5",
+       "text": "I am the Lord, and there is none else, there is no God beside me: I girded thee, though thou hast not known me:"
+      },
+      {
+       "ref": "1Cor.8.6",
+       "text": "But to us there is but one God, the Father, of whom are all things, and we in him; and one Lord Jesus Christ, by whom are all things, and we by him."
+      }
+     ],
+     "teaching_note": "Every sound study of the Trinity begins with uncompromising monotheism. Israel's Shema (Deut 6:4) confesses that the LORD (YHWH) is 'one' ('echad). Isaiah 45:5 excludes all rival deities ('there is no God beside me'). Crucially, Paul in 1 Corinthians 8:6 does not abandon the Shema; he expands it from within, placing 'one God, the Father' and 'one Lord, Jesus Christ' inside the single divine identity of Deuteronomy 6:4.",
+     "strongs_anchors": [
+      {
+       "id": "H259",
+       "lemma": "אֶחָד",
+       "transliteration": "'echad",
+       "pronunciation": "ekh-awd'",
+       "gloss": "a numeral from 258; properly, united, i.e. one; or (as an ordinal) first:--a, alike, alone, altogether, and, any(-thing), apiece, a certain, (dai-)ly, each (one), + eleven, every, few, first, + highway, a man, once, one, only, other, some, together, see HEBREW for 0258",
+       "note": "'echad ('one'): denotes unity, used both of numerical singularity and of compound unity (as in Gen 2:24 'one flesh')."
+      },
+      {
+       "id": "H3068",
+       "lemma": "יְהֹוָה",
+       "transliteration": "Yhovah",
+       "pronunciation": "yeh-ho-vaw'",
+       "gloss": "from 1961; (the) self-Existent or Eternal; Jehovah, Jewish national name of God:--Jehovah, the Lord. Compare 3050, 3069. see HEBREW for 01961 see HEBREW for 03050 see HEBREW for 03069",
+       "note": "Yhovah (YHWH): God's covenant name, the self-existent, eternal LORD."
+      },
+      {
+       "id": "G1520",
+       "lemma": "εἷς",
+       "transliteration": "heis",
+       "pronunciation": "hice",
+       "gloss": "(including the neuter (etc.) hen); a primary numeral; one:--a(-n, -ny, certain), + abundantly, man, one (another), only, other, some. See also 1527, 3367, 3391, 3762. see GREEK for 1527 see GREEK for 3367 see GREEK for 3391 see GREEK for 3762",
+       "note": "heis ('one'): affirms the absolute oneness of God while Paul pairs 'one God, the Father' with 'one Lord, Jesus Christ'."
+      }
+     ],
+     "cross_refs": [
+      "Isa.44.6",
+      "Mark.12.29",
+      "Jas.2.19",
+      "1Tim.2.5"
+     ],
+     "reflection_question": "How does Paul's wording in 1 Corinthians 8:6 show that Christian confession of Christ's lordship preserves—rather than contradicts—Deuteronomy 6:4?",
+     "do": "Read Deut.6.4 in context alongside the linked cross-references and Strong's terms.",
+     "try": {
+      "label": "Open Deut.6.4",
+      "href": "#/read/Deut/6/4"
+     }
+    },
+    {
+     "step_num": 2,
+     "id": "trinity-ot-foreshadowings",
+     "title": "Old Testament Foreshadowings of Plurality Within the One God",
+     "ref": "Gen.1.26",
+     "refs": [
+      "Gen.1.26",
+      "Isa.9.6",
+      "Isa.48.16"
+     ],
+     "kjv_quote": "And God said, Let us make man in our image, after our likeness: and let them have dominion over the fish of the sea, and over the fowl of the air, and over the cattle, and over all the earth, and over every creeping thing that creepeth upon the earth.",
+     "kjv_quotes": [
+      {
+       "ref": "Gen.1.26",
+       "text": "And God said, Let us make man in our image, after our likeness: and let them have dominion over the fish of the sea, and over the fowl of the air, and over the cattle, and over all the earth, and over every creeping thing that creepeth upon the earth."
+      },
+      {
+       "ref": "Isa.9.6",
+       "text": "For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace."
+      },
+      {
+       "ref": "Isa.48.16",
+       "text": "Come ye near unto me, hear ye this; I have not spoken in secret from the beginning; from the time that it was, there am I: and now the Lord God, and his Spirit, hath sent me."
+      }
+     ],
+     "teaching_note": "While the full revelation of the Trinity awaits the incarnation of the Son and the outpouring of the Spirit, the Old Testament already prepares the ground. In Genesis 1:1–2 God creates through His Word and His Spirit (ruwach), and in 1:26 speaks in divine deliberation ('Let us make man in our image'). Isaiah 9:6 names the promised Davidic child 'The mighty God, The everlasting Father', and Isaiah 48:16 depicts the Speaker—who just claimed to be the First and the Last (48:12–13)—saying, 'the Lord GOD, and his Spirit, hath sent me.'",
+     "strongs_anchors": [
+      {
+       "id": "H430",
+       "lemma": "אֱלֹהִים",
+       "transliteration": "'elohiym",
+       "pronunciation": "el-o-heem'",
+       "gloss": "plural of 433; gods in the ordinary sense; but specifically used (in the plural thus, especially with the article) of the supreme God; occasionally applied by way of deference to magistrates; and sometimes as a superlative:--angels, X exceeding, God (gods)(-dess, -ly), X (very) great, judges, X mighty. see HEBREW for 0433",
+       "note": "'elohiym: grammatical plural noun paired with singular verbs for the one true God, conveying majesty and fullness."
+      },
+      {
+       "id": "H7307",
+       "lemma": "רוּחַ",
+       "transliteration": "ruwach",
+       "pronunciation": "roo'-akh",
+       "gloss": "from 7306; wind; by resemblance breath, i.e. a sensible (or even violent) exhalation; figuratively, life, anger, unsubstantiality; by extension, a region of the sky; by resemblance spirit, but only of a rational being (including its expression and functions):--air, anger, blast, breath, X cool, courage, mind, X quarter, X side, spirit((-ual)), tempest, X vain, ((whirl-))wind(-y). see HEBREW for 07306",
+       "note": "ruwach ('Spirit'): God's personal, active breath and presence moving over creation (Gen 1:2) and anointing the Servant (Isa 61:1)."
+      }
+     ],
+     "cross_refs": [
+      "Gen.1.1-2",
+      "Ps.110.1",
+      "Ps.45.6-7",
+      "Isa.61.1"
+     ],
+     "reflection_question": "Why is it wiser to speak of Old Testament 'foreshadowings' of the Trinity rather than claiming the Old Testament alone states the full doctrine explicitly?",
+     "do": "Read Gen.1.26 in context alongside the linked cross-references and Strong's terms.",
+     "try": {
+      "label": "Open Gen.1.26",
+      "href": "#/read/Gen/1/26"
+     }
+    },
+    {
+     "step_num": 3,
+     "id": "trinity-deity-of-father",
+     "title": "The Father: Fountain of Grace, Creator, and Sovereign",
+     "ref": "John.17.3",
+     "refs": [
+      "John.17.3",
+      "Eph.4.6",
+      "Matt.11.27"
+     ],
+     "kjv_quote": "And this is life eternal, that they might know thee the only true God, and Jesus Christ, whom thou hast sent.",
+     "kjv_quotes": [
+      {
+       "ref": "John.17.3",
+       "text": "And this is life eternal, that they might know thee the only true God, and Jesus Christ, whom thou hast sent."
+      },
+      {
+       "ref": "Eph.4.6",
+       "text": "One God and Father of all, who is above all, and through all, and in you all."
+      },
+      {
+       "ref": "Matt.11.27",
+       "text": "All things are delivered unto me of my Father: and no man knoweth the Son, but the Father; neither knoweth any man the Father, save the Son, and he to whomsoever the Son will reveal him."
+      }
+     ],
+     "teaching_note": "Scripture everywhere affirms the full deity of the Father as 'the only true God' (John 17:3) and 'one God and Father of all, who is above all, and through all, and in you all' (Eph 4:6). Yet even in John 17:3, eternal life consists in knowing both the Father and Jesus Christ whom He sent; and in Matthew 11:27, Father and Son share exclusive, mutual, exhaustive knowledge of one another. The Father is eternally Father because He eternally has His Son.",
+     "strongs_anchors": [
+      {
+       "id": "G3962",
+       "lemma": "πατήρ",
+       "transliteration": "pater",
+       "pronunciation": "pat-ayr'",
+       "gloss": "apparently a primary word; a \"father\" (literally or figuratively, near or more remote):--father, parent.",
+       "note": "pater ('Father'): designates the First Person of the Trinity in eternal relation to the Son and adoptive grace toward believers."
+      },
+      {
+       "id": "G2316",
+       "lemma": "θεός",
+       "transliteration": "theos",
+       "pronunciation": "theh'-os",
+       "gloss": "of uncertain affinity; a deity, especially (with 3588) the supreme Divinity; figuratively, a magistrate; by Hebraism, very:--X exceeding, God, god(-ly, -ward). see GREEK for 3588",
+       "note": "theos ('God'): applied to the Father throughout the NT, and also directly to the Son (John 1:1; 20:28) and the Spirit (Acts 5:3–4)."
+      }
+     ],
+     "cross_refs": [
+      "1Pet.1.2-3",
+      "John.5.26",
+      "John.17.5",
+      "Gal.1.1"
+     ],
+     "reflection_question": "How does Jesus' statement in Matthew 11:27 show that the Father's deity is never isolated from His eternal relationship with the Son?",
+     "do": "Read John.17.3 in context alongside the linked cross-references and Strong's terms.",
+     "try": {
+      "label": "Open John.17.3",
+      "href": "#/read/John/17/3"
+     }
+    },
+    {
+     "step_num": 4,
+     "id": "trinity-deity-of-son",
+     "title": "The Full Deity of the Son: Eternal Word, Creator, and YHWH",
+     "ref": "John.1.1",
+     "refs": [
+      "John.1.1",
+      "Col.2.9",
+      "Heb.1.3",
+      "Phil.2.6"
+     ],
+     "kjv_quote": "In the beginning was the Word, and the Word was with God, and the Word was God.",
+     "kjv_quotes": [
+      {
+       "ref": "John.1.1",
+       "text": "In the beginning was the Word, and the Word was with God, and the Word was God."
+      },
+      {
+       "ref": "Col.2.9",
+       "text": "For in him dwelleth all the fulness of the Godhead bodily."
+      },
+      {
+       "ref": "Heb.1.3",
+       "text": "Who being the brightness of his glory, and the express image of his person, and upholding all things by the word of his power, when he had by himself purged our sins, sat down on the right hand of the Majesty on high;"
+      },
+      {
+       "ref": "Phil.2.6",
+       "text": "Who, being in the form of God, thought it not robbery to be equal with God:"
+      }
+     ],
+     "teaching_note": "The New Testament ascribes to Jesus Christ every divine title, attribute, work, and honor. John 1:1 declares that the Word was eternally 'in the beginning', was personally 'with God' (distinct from the Father), and 'was God' (fully sharing the divine nature). Colossians 2:9 states that 'in him dwelleth all the fulness of the Godhead bodily.' Hebrews 1:3 calls Him 'the express image [charakter] of his person [hupostasis]', and Hebrews 1:8–10 applies Psalm 45:6 and Psalm 102:25–27 (addressed to YHWH) directly to the Son.",
+     "strongs_anchors": [
+      {
+       "id": "G3056",
+       "lemma": "λόγος",
+       "transliteration": "logos",
+       "pronunciation": "log'-os",
+       "gloss": "from 3004; something said (including the thought); by implication, a topic (subject of discourse), also reasoning (the mental faculty) or motive; by extension, a computation; specially, (with the article in John) the Divine Expression (i.e. Christ):--account, cause, communication, X concerning, doctrine, fame, X have to do, intent, matter, mouth, preaching, question, reason, + reckon, remove, say(-ing), shew, X speaker, speech, talk, thing, + none of these things move me, tidings, treatise, utterance, word, work. see GREEK for 3004",
+       "note": "logos ('Word'): the eternal, personal self-expression of God through whom all things were made (John 1:1–3)."
+      },
+      {
+       "id": "G5481",
+       "lemma": "χαρακτήρ",
+       "transliteration": "charakter",
+       "pronunciation": "khar-ak-tare'",
+       "gloss": "from the same as 5482; a graver (the tool or the person), i.e. (by implication) engraving ((\"character\"), the figure stamped, i.e. an exact copy or (figuratively) representation):--express image. see GREEK for 5482",
+       "note": "charakter ('express image'): an exact imprint or stamp, expressing complete correspondence of divine essence."
+      },
+      {
+       "id": "G5287",
+       "lemma": "ὑπόστασις",
+       "transliteration": "hupostasis",
+       "pronunciation": "hoop-os'-tas-is",
+       "gloss": "from a compound of 5259 and 2476; a setting under (support), i.e. (figuratively) concretely, essence, or abstractly, assurance (objectively or subjectively):--confidence, confident, person, substance. see GREEK for 5259 see GREEK for 2476",
+       "note": "hupostasis ('person' / 'substance'): underlying reality or essence; the Son bears the exact imprint of God's own being."
+      },
+      {
+       "id": "G3444",
+       "lemma": "μορφή",
+       "transliteration": "morphe",
+       "pronunciation": "mor-fay'",
+       "gloss": "perhaps from the base of 3313 (through the idea of adjustment of parts); shape; figuratively, nature:--form. see GREEK for 3313",
+       "note": "morphe ('form'): in Phil 2:6, 'being in the form of God' denotes genuine possession of the divine nature."
+      }
+     ],
+     "cross_refs": [
+      "John.8.58",
+      "John.20.28",
+      "Rom.9.5",
+      "Titus.2.13",
+      "Heb.1.8-10"
+     ],
+     "reflection_question": "How do John 1:1–3 and Colossians 1:15–17 together rule out any view that places Jesus on the creature side of the Creator–creature distinction?",
+     "do": "Read John.1.1 in context alongside the linked cross-references and Strong's terms.",
+     "try": {
+      "label": "Open John.1.1",
+      "href": "#/read/John/1/1"
+     },
+     "objection_and_answer": {
+      "objection": "Arianism (ancient and modern) claims Jesus is a created being—'the firstborn of every creature' (Col 1:15)—and therefore less than Almighty God.",
+      "answer": "In Colossians 1:15–17, 'firstborn' (prototokos) denotes supreme rank and heirship (as in Ps 89:27, where David is made 'firstborn, higher than the kings of the earth'), NOT first created. The very next verse proves this: 'for by him were all things created... all things were created by him, and for him: and he is before all things.' If Christ created all created things, He Himself cannot be a created thing (cf. John 1:3; Isa 44:24).",
+      "key_refs": [
+       "Col.1.15-17",
+       "Ps.89.27",
+       "John.1.3",
+       "Isa.44.24"
+      ]
+     }
+    },
+    {
+     "step_num": 5,
+     "id": "trinity-deity-of-spirit",
+     "title": "The Personhood and Full Deity of the Holy Spirit",
+     "ref": "Acts.5.3-4",
+     "refs": [
+      "Acts.5.3-4",
+      "1Cor.2.10-11",
+      "John.14.26"
+     ],
+     "kjv_quote": "But Peter said, Ananias, why hath Satan filled thine heart to lie to the Holy Ghost, and to keep back part of the price of the land? Whiles it remained, was it not thine own? and after it was sold, was it not in thine own power? why hast thou conceived this thing in thine heart? thou hast not lied unto men, but unto God.",
+     "kjv_quotes": [
+      {
+       "ref": "Acts.5.3-4",
+       "text": "But Peter said, Ananias, why hath Satan filled thine heart to lie to the Holy Ghost, and to keep back part of the price of the land? Whiles it remained, was it not thine own? and after it was sold, was it not in thine own power? why hast thou conceived this thing in thine heart? thou hast not lied unto men, but unto God."
+      },
+      {
+       "ref": "1Cor.2.10-11",
+       "text": "But God hath revealed them unto us by his Spirit: for the Spirit searcheth all things, yea, the deep things of God. For what man knoweth the things of a man, save the spirit of man which is in him? even so the things of God knoweth no man, but the Spirit of God."
+      },
+      {
+       "ref": "John.14.26",
+       "text": "But the Comforter, which is the Holy Ghost, whom the Father will send in my name, he shall teach you all things, and bring all things to your remembrance, whatsoever I have said unto you."
+      }
+     ],
+     "teaching_note": "The Holy Spirit is neither an impersonal force nor a mere poetic synonym for God's power. Scripture attributes personal actions to Him: He teaches (John 14:26), speaks and commissions (Acts 13:2), intercedes (Rom 8:26), can be grieved (Eph 4:30), and distributes gifts as He wills (1 Cor 12:11). Simultaneously, Scripture affirms His full deity: lying to the Holy Spirit is lying 'unto God' (Acts 5:3–4); He searches 'the deep things of God' with divine omniscience (1 Cor 2:10–11); and He is eternal (Heb 9:14) and omnipresent (Ps 139:7).",
+     "strongs_anchors": [
+      {
+       "id": "G4151",
+       "lemma": "πνεῦμα",
+       "transliteration": "pneuma",
+       "pronunciation": "pnyoo'-mah",
+       "gloss": "from 4154; a current of air, i.e. breath (blast) or a breeze; by analogy or figuratively, a spirit, i.e. (human) the rational soul, (by implication) vital principle, mental disposition, etc., or (superhuman) an angel, demon, or (divine) God, Christ's spirit, the Holy Spirit:--ghost, life, spirit(-ual, -ually), mind. Compare 5590. see GREEK for 4154 see GREEK for 5590",
+       "note": "pneuma ('Spirit'): the Third Person of the Godhead, sovereignly active in inspiration, regeneration, and sanctification."
+      },
+      {
+       "id": "G3875",
+       "lemma": "παράκλητος",
+       "transliteration": "parakletos",
+       "pronunciation": "par-ak'-lay-tos",
+       "gloss": "an intercessor, consoler:--advocate, comforter.",
+       "note": "parakletos ('Comforter' / 'Advocate'): Jesus promises 'another [allon, another of the same kind] Comforter' (John 14:16), underscoring the Spirit's personal deity."
+      }
+     ],
+     "cross_refs": [
+      "John.14.16",
+      "Acts.13.2",
+      "Eph.4.30",
+      "1Cor.12.11",
+      "Ps.139.7"
+     ],
+     "reflection_question": "Why does grieving the Spirit (Eph 4:30) and lying to the Spirit (Acts 5:3–4) demonstrate both His personhood and His deity?",
+     "do": "Read Acts.5.3-4 in context alongside the linked cross-references and Strong's terms.",
+     "try": {
+      "label": "Open Acts.5.3-4",
+      "href": "#/read/Acts/5/3"
+     }
+    },
+    {
+     "step_num": 6,
+     "id": "trinity-personal-distinction",
+     "title": "Three Distinct Persons in Eternal Fellowship and Mission",
+     "ref": "Matt.28.19",
+     "refs": [
+      "Matt.28.19",
+      "Matt.3.16-17",
+      "2Cor.13.14"
+     ],
+     "kjv_quote": "Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost:",
+     "kjv_quotes": [
+      {
+       "ref": "Matt.28.19",
+       "text": "Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost:"
+      },
+      {
+       "ref": "Matt.3.16-17",
+       "text": "And Jesus, when he was baptized, went up straightway out of the water: and, lo, the heavens were opened unto him, and he saw the Spirit of God descending like a dove, and lighting upon him: And lo a voice from heaven, saying, This is my beloved Son, in whom I am well pleased."
+      },
+      {
+       "ref": "2Cor.13.14",
+       "text": "The grace of the Lord Jesus Christ, and the love of God, and the communion of the Holy Ghost, be with you all. Amen. The second epistle to the Corinthians was written from Philippi, a city of Macedonia, by Titus and Lucas."
+      }
+     ],
+     "teaching_note": "The Father, Son, and Holy Spirit are not three masks worn sequentially by one person; they relate to one another simultaneously as distinct Persons. At Jesus' baptism (Matt 3:16–17), the Son stands in the Jordan, the Spirit descends like a dove, and the Father speaks from heaven. In the Great Commission (Matt 28:19), believers are baptized into 'the name' (singular!) 'of the Father, and of the Son, and of the Holy Ghost'—one divine Name shared equally by three Persons. The apostolic benediction (2 Cor 13:14) likewise invokes the grace of Christ, the love of God the Father, and the communion of the Holy Ghost.",
+     "strongs_anchors": [
+      {
+       "id": "G5207",
+       "lemma": "υἱός",
+       "transliteration": "huios",
+       "pronunciation": "hwee-os'",
+       "gloss": "apparently a primary word; a \"son\" (sometimes of animals), used very widely of immediate, remote or figuratively, kinship:--child, foal, son.",
+       "note": "huios ('Son'): eternally distinct from the Father who loves and sends Him (John 3:16; 17:24)."
+      },
+      {
+       "id": "G3962",
+       "lemma": "πατήρ",
+       "transliteration": "pater",
+       "pronunciation": "pat-ayr'",
+       "gloss": "apparently a primary word; a \"father\" (literally or figuratively, near or more remote):--father, parent.",
+       "note": "pater ('Father'): speaks to the Son and sends the Spirit in the Son's name (John 14:26)."
+      }
+     ],
+     "cross_refs": [
+      "John.14.16-17",
+      "John.17.24",
+      "Eph.2.18",
+      "1Pet.1.2"
+     ],
+     "reflection_question": "How does the singular word 'name' in Matthew 28:19 guard against both tritheism (three gods) and modalism (one person in three modes)?",
+     "do": "Read Matt.28.19 in context alongside the linked cross-references and Strong's terms.",
+     "try": {
+      "label": "Open Matt.28.19",
+      "href": "#/read/Matt/28/19"
+     },
+     "objection_and_answer": {
+      "objection": "Modalism (Sabellianism / Oneness theology) teaches that God is a single person who merely manifests in three modes—as Father in the OT, Son in the Gospels, and Spirit since Pentecost.",
+      "answer": "Modalism collapses against passages where all three Persons act simultaneously and interpersonally: at the baptism of Jesus (Matt 3:16–17), in Jesus' prayers to the Father (John 17:1–5—Jesus is not praying to Himself), and in John 14:16 where the Son asks the Father to send 'another Comforter.'",
+      "key_refs": [
+       "Matt.3.16-17",
+       "John.17.1-5",
+       "John.14.16"
+      ]
+     }
+    },
+    {
+     "step_num": 7,
+     "id": "trinity-salvation-worship",
+     "title": "Trinitarian Salvation and Doxology",
+     "ref": "Eph.1.3-14",
+     "refs": [
+      "Eph.1.3-14",
+      "Eph.1.3",
+      "Eph.1.7",
+      "Eph.1.13",
+      "Eph.2.18"
+     ],
+     "kjv_quote": "Blessed be the God and Father of our Lord Jesus Christ, who hath blessed us with all spiritual blessings in heavenly places in Christ: According as he hath chosen us in him before the foundation of the world, that we should be holy and without blame before him in love: Having predestinated us unto the adoption of children by Jesus Christ to himself, according to the good pleasure of his will, To the praise of the glory of his grace, wherein he hath made us accepted in the beloved. In whom we have redemption through his blood, the forgiveness of sins, according to the riches of his grace; Wherein he hath abounded toward us in all wisdom and prudence; Having made known unto us the mystery of his will, according to his good pleasure which he hath purposed in himself: That in the dispensation of the fulness of times he might gather together in one all things in Christ, both which are in heaven, and which are on earth; even in him: In whom also we have obtained an inheritance, being predestinated according to the purpose of him who worketh all things after the counsel of his own will: That we should be to the praise of his glory, who first trusted in Christ. In whom ye also trusted, after that ye heard the word of truth, the gospel of your salvation: in whom also after that ye believed, ye were sealed with that holy Spirit of promise, Which is the earnest of our inheritance until the redemption of the purchased possession, unto the praise of his glory.",
+     "kjv_quotes": [
+      {
+       "ref": "Eph.1.3-14",
+       "text": "Blessed be the God and Father of our Lord Jesus Christ, who hath blessed us with all spiritual blessings in heavenly places in Christ: According as he hath chosen us in him before the foundation of the world, that we should be holy and without blame before him in love: Having predestinated us unto the adoption of children by Jesus Christ to himself, according to the good pleasure of his will, To the praise of the glory of his grace, wherein he hath made us accepted in the beloved. In whom we have redemption through his blood, the forgiveness of sins, according to the riches of his grace; Wherein he hath abounded toward us in all wisdom and prudence; Having made known unto us the mystery of his will, according to his good pleasure which he hath purposed in himself: That in the dispensation of the fulness of times he might gather together in one all things in Christ, both which are in heaven, and which are on earth; even in him: In whom also we have obtained an inheritance, being predestinated according to the purpose of him who worketh all things after the counsel of his own will: That we should be to the praise of his glory, who first trusted in Christ. In whom ye also trusted, after that ye heard the word of truth, the gospel of your salvation: in whom also after that ye believed, ye were sealed with that holy Spirit of promise, Which is the earnest of our inheritance until the redemption of the purchased possession, unto the praise of his glory."
+      },
+      {
+       "ref": "Eph.1.3",
+       "text": "Blessed be the God and Father of our Lord Jesus Christ, who hath blessed us with all spiritual blessings in heavenly places in Christ:"
+      },
+      {
+       "ref": "Eph.1.7",
+       "text": "In whom we have redemption through his blood, the forgiveness of sins, according to the riches of his grace;"
+      },
+      {
+       "ref": "Eph.1.13",
+       "text": "In whom ye also trusted, after that ye heard the word of truth, the gospel of your salvation: in whom also after that ye believed, ye were sealed with that holy Spirit of promise,"
+      },
+      {
+       "ref": "Eph.2.18",
+       "text": "For through him we both have access by one Spirit unto the Father."
+      }
+     ],
+     "teaching_note": "The Trinity is not an abstract puzzle; it is the shape of Christian salvation and worship. Ephesians 1:3–14 is one sweeping Trinitarian hymn: the Father blesses and chooses (vv. 3–6), the Son redeems through His blood (vv. 7–12), and the Holy Spirit seals believers as the earnest of their inheritance (vv. 13–14). Likewise, Ephesians 2:18 summarizes Christian worship: 'through him [Christ] we both have access by one Spirit unto the Father.' Because God is eternally Father, Son, and Spirit, love and fellowship are not late inventions—God Himself is eternal love (1 John 4:8; John 17:24).",
+     "strongs_anchors": [
+      {
+       "id": "G5485",
+       "lemma": "χάρις",
+       "transliteration": "charis",
+       "pronunciation": "khar'-ece",
+       "gloss": "from 5463; graciousness (as gratifying), of manner or act (abstract or concrete; literal, figurative or spiritual; especially the divine influence upon the heart, and its reflection in the life; including gratitude):--acceptable, benefit, favour, gift, grace(- ious), joy, liberality, pleasure, thank(-s, -worthy). see GREEK for 5463",
+       "note": "charis ('grace'): flows from the Father through the Son and is applied by the Spirit."
+      },
+      {
+       "id": "G629",
+       "lemma": "ἀπολύτρωσις",
+       "transliteration": "apolutrosis",
+       "pronunciation": "ap-ol-oo'-tro-sis",
+       "gloss": "from a compound of 575 and 3083; (the act) ransom in full, i.e. (figuratively) riddance, or (specially) Christian salvation:--deliverance, redemption. see GREEK for 575 see GREEK for 3083",
+       "note": "apolutrosis ('redemption'): liberation secured by the Son's blood (Eph 1:7) and sealed by the Spirit until final glory (Eph 1:14)."
+      }
+     ],
+     "cross_refs": [
+      "Rom.8.14-17",
+      "Titus.3.4-6",
+      "1Pet.1.2",
+      "Jude.1.20-21"
+     ],
+     "reflection_question": "How should Ephesians 2:18 ('through him... by one Spirit unto the Father') shape the way you pray and lead others in worship?",
+     "do": "Read Eph.1.3-14 in context alongside the linked cross-references and Strong's terms.",
+     "try": {
+      "label": "Open Eph.1.3-14",
+      "href": "#/read/Eph/1/3"
+     },
+     "objection_and_answer": {
+      "objection": "Critics often charge that the Trinity is tritheism (three gods) or a logical contradiction (1 = 3).",
+      "answer": "Orthodox Trinitarianism does not say 1 = 3 in the same respect. It confesses that God is ONE in essence/being (what God is) and THREE in Persons (who God is)—sharing one undivided divine nature, will, and glory.",
+      "key_refs": [
+       "Deut.6.4",
+       "Matt.28.19",
+       "John.10.30"
+      ]
+     }
+    }
+   ],
+   "disputed_notes": [
+    {
+     "topic": "Eternal Functional Subordination (EFS / ERAS) vs. Classical Nicene Inseparable Operations",
+     "disputed": true,
+     "label": "Views differ",
+     "summary": "All orthodox Christians confess full ontological equality of Father, Son, and Spirit (one divine essence) and the Son's voluntary submission in His incarnate mission. Faithful theologians differ on whether authority/submission language applies eternally within the immanent Trinity.",
+     "views": [
+      {
+       "name": "Classical Nicene View (One Will, Economic Submission)",
+       "summary": "Holds that Father, Son, and Spirit share one undivided divine will and power; obedience/submission belongs strictly to the Son's incarnate human nature and redemptive mission (economy), while eternal relations of origin (begetting, spiration) distinguish the Persons without hierarchy of authority.",
+       "refs": [
+        "John.5.19",
+        "Phil.2.6-8",
+        "John.10.30"
+       ]
+      },
+      {
+       "name": "Eternal Relations of Authority and Submission (ERAS / EFS)",
+       "summary": "Holds that while Father, Son, and Spirit are fully equal in essence, the Son's eternal sonship includes an eternal relational ordering of the Father sending and the Son gladly carrying out the Father's will.",
+       "refs": [
+        "1Cor.11.3",
+        "1Cor.15.28",
+        "John.6.38"
+       ]
+      }
+     ]
+    },
+    {
+     "topic": "The Filioque Clause (Procession of the Holy Spirit)",
+     "disputed": true,
+     "label": "Views differ",
+     "summary": "Eastern Orthodox and Western (Protestant and Catholic) traditions agree that the Spirit is fully God and is sent by both Father and Son in redemption, but differ over the Nicene Creed's phrase 'and the Son' (filioque) regarding the Spirit's eternal procession.",
+     "views": [
+      {
+       "name": "Western View (From the Father and the Son)",
+       "summary": "Reads texts calling the Spirit both the Spirit of the Father and the Spirit of Christ/the Son (Rom 8:9; Gal 4:6) alongside John 15:26 and 16:7 as reflecting the Spirit's eternal procession from both Father and Son.",
+       "refs": [
+        "John.15.26",
+        "Rom.8.9",
+        "Gal.4.6"
+       ]
+      },
+      {
+       "name": "Eastern View (From the Father Alone / Through the Son)",
+       "summary": "Reads John 15:26 ('which proceedeth from the Father') as teaching the Father is the sole eternal source (monarchia) of the Godhead, while affirming the Spirit is sent temporally through the Son.",
+       "refs": [
+        "John.15.26",
+        "John.14.26"
+       ]
+      }
+     ]
+    }
+   ],
+   "key_takeaways": [
+    "Scripture teaches strict monotheism (Deut 6:4; Isa 45:5) alongside the full deity of Father, Son, and Holy Spirit.",
+    "The three Persons are eternally distinct (Matt 3:16–17; John 17:1–5) yet share one undivided divine Name and essence (Matt 28:19).",
+    "Historic errors—Arianism (denying the Son's deity), Modalism (denying personal distinction), and Tritheism (denying divine unity)—are each directly refuted by Scripture.",
+    "Salvation itself is Trinitarian: planned by the Father, accomplished by the Son, and applied by the Holy Spirit (Eph 1:3–14; 2:18)."
+   ]
+  },
+  {
+   "id": "salvation-and-grace",
+   "title": "Salvation & Grace: From Condemnation to Glorification",
+   "subtitle": "Human need, substitutionary atonement, justification by faith, regeneration, adoption, sanctification, faith and works, and assurance",
+   "category": "doctrine",
+   "level": "deep",
+   "estimated_minutes": 65,
+   "summary": "The gospel is the good news of what God has done in Jesus Christ to rescue sinners from guilt, bondage, and wrath, and to restore them to fellowship with Himself. This study path walks through the biblical order of salvation—from human ruin to the cross, justification, new birth, adoption, holiness, and final glory—while fairly presenting where faithful Christian traditions differ.",
+   "key_doctrines": [
+    "Universal Human Sin and Spiritual Inability (Rom 3:9–20; Eph 2:1–3)",
+    "Substitutionary Atonement and Propitiation (Isa 53:5–6; Rom 3:25; 2 Cor 5:21)",
+    "Justification by Grace Alone Through Faith Alone (Rom 3:21–28; Eph 2:8–9)",
+    "Regeneration, Adoption, and Union with Christ (John 3:3–8; Titus 3:5; Rom 8:15)",
+    "Sanctification and the Harmony of Paul and James on Faith and Works",
+    "Assurance, Perseverance, and Final Glorification (Rom 8:28–39; Phil 1:6)"
+   ],
+   "related_typology_chains": [
+    "wounded-for-our-transgressions",
+    "typo-passover-lamb",
+    "typo-day-of-atonement",
+    "typo-adam-christ",
+    "cov-new-covenant"
+   ],
+   "steps": [
+    {
+     "step_num": 1,
+     "id": "salv-human-need",
+     "title": "The Bad News First: Universal Sin and Spiritual Death",
+     "ref": "Rom.3.23",
+     "refs": [
+      "Rom.3.23",
+      "Rom.3.10-12",
+      "Eph.2.1-3"
+     ],
+     "kjv_quote": "For all have sinned, and come short of the glory of God;",
+     "kjv_quotes": [
+      {
+       "ref": "Rom.3.23",
+       "text": "For all have sinned, and come short of the glory of God;"
+      },
+      {
+       "ref": "Rom.3.10-12",
+       "text": "As it is written, There is none righteous, no, not one: There is none that understandeth, there is none that seeketh after God. They are all gone out of the way, they are together become unprofitable; there is none that doeth good, no, not one."
+      },
+      {
+       "ref": "Eph.2.1-3",
+       "text": "And you hath he quickened, who were dead in trespasses and sins; Wherein in time past ye walked according to the course of this world, according to the prince of the power of the air, the spirit that now worketh in the children of disobedience: Among whom also we all had our conversation in times past in the lusts of our flesh, fulfilling the desires of the flesh and of the mind; and were by nature the children of wrath, even as others."
+      }
+     ],
+     "teaching_note": "Grace only shines against the dark backdrop of human ruin. Paul marshals a catena of Old Testament texts in Romans 3:10–18 to prove that both Jew and Gentile stand 'under sin' and guilty before God's law. Ephesians 2:1–3 goes further: apart from Christ, humanity is not merely sick or uninformed, but 'dead in trespasses and sins', enslaved to the world, the devil, and the flesh, and 'by nature the children of wrath.' Salvation must therefore begin with divine initiative.",
+     "strongs_anchors": [
+      {
+       "id": "G266",
+       "lemma": "ἁμαρτία",
+       "transliteration": "hamartia",
+       "pronunciation": "ham-ar-tee'-ah",
+       "gloss": "from 264; a sin (properly abstract):--offence, sin(-ful). see GREEK for 264",
+       "note": "hamartia ('sin'): missing the mark of God's holy standard; both an act of transgression and an enslaving power."
+      },
+      {
+       "id": "G3498",
+       "lemma": "νεκρός",
+       "transliteration": "nekros",
+       "pronunciation": "nek-ros'",
+       "gloss": "from an apparently primary nekus (a corpse); dead (literally or figuratively; also as noun):--dead.",
+       "note": "nekros ('dead'): spiritually unresponsive toward God until He grants life (Eph 2:1, 5)."
+      },
+      {
+       "id": "G3709",
+       "lemma": "ὀργή",
+       "transliteration": "orge",
+       "pronunciation": "or-gay'",
+       "gloss": "from 3713; properly, desire (as a reaching forth or excitement of the mind), i.e. (by analogy), violent passion (ire, or (justifiable) abhorrence); by implication punishment:--anger, indignation, vengeance, wrath. see GREEK for 3713",
+       "note": "orge ('wrath'): God's settled, righteous opposition to all evil and ungodliness."
+      }
+     ],
+     "cross_refs": [
+      "Gen.6.5",
+      "Ps.51.5",
+      "Rom.5.12",
+      "Rom.6.23"
+     ],
+     "reflection_question": "Why does minimizing the depth of human sin inevitably shrink our appreciation of the cross and of grace?",
+     "do": "Read Rom.3.23 in context alongside the linked cross-references and Strong's terms.",
+     "try": {
+      "label": "Open Rom.3.23",
+      "href": "#/read/Rom/3/23"
+     }
+    },
+    {
+     "step_num": 2,
+     "id": "salv-atonement",
+     "title": "The Cross: Substitutionary Atonement, Propitiation, and Redemption",
+     "ref": "2Cor.5.21",
+     "refs": [
+      "2Cor.5.21",
+      "Rom.3.25",
+      "1Pet.2.24",
+      "Isa.53.5-6"
+     ],
+     "kjv_quote": "For he hath made him to be sin for us, who knew no sin; that we might be made the righteousness of God in him.",
+     "kjv_quotes": [
+      {
+       "ref": "2Cor.5.21",
+       "text": "For he hath made him to be sin for us, who knew no sin; that we might be made the righteousness of God in him."
+      },
+      {
+       "ref": "Rom.3.25",
+       "text": "Whom God hath set forth to be a propitiation through faith in his blood, to declare his righteousness for the remission of sins that are past, through the forbearance of God;"
+      },
+      {
+       "ref": "1Pet.2.24",
+       "text": "Who his own self bare our sins in his own body on the tree, that we, being dead to sins, should live unto righteousness: by whose stripes ye were healed."
+      },
+      {
+       "ref": "Isa.53.5-6",
+       "text": "But he was wounded for our transgressions, he was bruised for our iniquities: the chastisement of our peace was upon him; and with his stripes we are healed. All we like sheep have gone astray; we have turned every one to his own way; and the Lord hath laid on him the iniquity of us all."
+      }
+     ],
+     "teaching_note": "At the heart of the gospel stands the Great Exchange: 'he hath made him to be sin for us, who knew no sin; that we might be made the righteousness of God in him' (2 Cor 5:21). Scripture uses complementary metaphors to display the richness of the cross: propitiation (hilasterion, Rom 3:25—turning away God's righteous wrath through sacrifice), redemption (apolutrosis, Rom 3:24—ransoming captives by a price), reconciliation (katallage, 2 Cor 5:18–19—ending hostility), and triumph over Satan (Col 2:15). God's love and God's justice meet without compromise at Calvary.",
+     "strongs_anchors": [
+      {
+       "id": "G2435",
+       "lemma": "ἱλαστήριον",
+       "transliteration": "hilasterion",
+       "pronunciation": "hil-as-tay'-ree-on",
+       "gloss": "neuter of a derivative of 2433; an expiatory (place or thing), i.e. (concretely) an atoning victim, or (specially) the lid of the Ark (in the Temple):--mercyseat, propitiation. see GREEK for 2433",
+       "note": "hilasterion ('propitiation'): echoes the OT mercy seat (Exod 25:17; Lev 16) where blood was sprinkled to cover sin and satisfy divine justice."
+      },
+      {
+       "id": "G629",
+       "lemma": "ἀπολύτρωσις",
+       "transliteration": "apolutrosis",
+       "pronunciation": "ap-ol-oo'-tro-sis",
+       "gloss": "from a compound of 575 and 3083; (the act) ransom in full, i.e. (figuratively) riddance, or (specially) Christian salvation:--deliverance, redemption. see GREEK for 575 see GREEK for 3083",
+       "note": "apolutrosis ('redemption'): deliverance procured through the payment of a ransom price (Christ's blood, 1 Pet 1:18–19)."
+      },
+      {
+       "id": "G2643",
+       "lemma": "καταλλαγή",
+       "transliteration": "katallage",
+       "pronunciation": "kat-al-lag-ay'",
+       "gloss": "from 2644; exchange (figuratively, adjustment), i.e. restoration to (the divine) favor:--atonement, reconciliation(-ing). see GREEK for 2644",
+       "note": "katallage ('reconciliation'): restoration of broken fellowship between holy God and alienated sinners."
+      }
+     ],
+     "cross_refs": [
+      "Mark.10.45",
+      "Gal.3.13",
+      "1John.2.2",
+      "1John.4.10",
+      "Col.2.14-15"
+     ],
+     "reflection_question": "How does Romans 3:25–26 show that the cross simultaneously upholds God's righteousness and expresses His love?",
+     "do": "Read 2Cor.5.21 in context alongside the linked cross-references and Strong's terms.",
+     "try": {
+      "label": "Open 2Cor.5.21",
+      "href": "#/read/2Cor/5/21"
+     }
+    },
+    {
+     "step_num": 3,
+     "id": "salv-justification",
+     "title": "Justification by Grace Alone Through Faith Alone",
+     "ref": "Rom.3.24",
+     "refs": [
+      "Rom.3.24",
+      "Rom.3.28",
+      "Rom.4.5",
+      "Eph.2.8-9"
+     ],
+     "kjv_quote": "Being justified freely by his grace through the redemption that is in Christ Jesus:",
+     "kjv_quotes": [
+      {
+       "ref": "Rom.3.24",
+       "text": "Being justified freely by his grace through the redemption that is in Christ Jesus:"
+      },
+      {
+       "ref": "Rom.3.28",
+       "text": "Therefore we conclude that a man is justified by faith without the deeds of the law."
+      },
+      {
+       "ref": "Rom.4.5",
+       "text": "But to him that worketh not, but believeth on him that justifieth the ungodly, his faith is counted for righteousness."
+      },
+      {
+       "ref": "Eph.2.8-9",
+       "text": "For by grace are ye saved through faith; and that not of yourselves: it is the gift of God: Not of works, lest any man should boast."
+      }
+     ],
+     "teaching_note": "Justification (dikaioo) is a courtroom declaration, not a gradual moral makeover: God declares the ungodly sinner righteous in His sight solely on the ground of Christ's obedience and blood, received through the empty hand of faith (Rom 3:24–28; 4:5). Ephesians 2:8–9 seals the point: salvation is 'by grace... through faith; and that not of yourselves: it is the gift of God: not of works, lest any man should boast.' Faith is not a meritorious work; it is trusting reliance upon Christ alone.",
+     "strongs_anchors": [
+      {
+       "id": "G1344",
+       "lemma": "δικαιόω",
+       "transliteration": "dikaioo",
+       "pronunciation": "dik-ah-yo'-o",
+       "gloss": "from 1342; to render (i.e. show or regard as) just or innocent:--free, justify(-ier), be righteous. see GREEK for 1342",
+       "note": "dikaioo ('justify'): forensic/legal verb meaning to declare or pronounce righteous before God's bar of justice."
+      },
+      {
+       "id": "G5485",
+       "lemma": "χάρις",
+       "transliteration": "charis",
+       "pronunciation": "khar'-ece",
+       "gloss": "from 5463; graciousness (as gratifying), of manner or act (abstract or concrete; literal, figurative or spiritual; especially the divine influence upon the heart, and its reflection in the life; including gratitude):--acceptable, benefit, favour, gift, grace(- ious), joy, liberality, pleasure, thank(-s, -worthy). see GREEK for 5463",
+       "note": "charis ('grace'): God's free, unmerited favor bestowed upon those who deserve the opposite."
+      },
+      {
+       "id": "G4102",
+       "lemma": "πίστις",
+       "transliteration": "pistis",
+       "pronunciation": "pis'-tis",
+       "gloss": "from 3982; persuasion, i.e. credence; moral conviction (of religious truth, or the truthfulness of God or a religious teacher), especially reliance upon Christ for salvation; abstractly, constancy in such profession; by extension, the system of religious (Gospel) truth itself:--assurance, belief, believe, faith, fidelity. see GREEK for 3982",
+       "note": "pistis ('faith'): wholehearted trust, conviction, and reliance upon Christ and His promise."
+      }
+     ],
+     "cross_refs": [
+      "Gal.2.16",
+      "Phil.3.9",
+      "Rom.5.1",
+      "Gen.15.6"
+     ],
+     "reflection_question": "What is the practical difference between thinking God justifies us because we have become righteous versus declaring us righteous in Christ?",
+     "do": "Read Rom.3.24 in context alongside the linked cross-references and Strong's terms.",
+     "try": {
+      "label": "Open Rom.3.24",
+      "href": "#/read/Rom/3/24"
+     }
+    },
+    {
+     "step_num": 4,
+     "id": "salv-regeneration-adoption",
+     "title": "New Birth and Adoption: Alive in Christ and Named God's Children",
+     "ref": "Titus.3.5",
+     "refs": [
+      "Titus.3.5",
+      "John.3.3",
+      "Rom.8.15"
+     ],
+     "kjv_quote": "Not by works of righteousness which we have done, but according to his mercy he saved us, by the washing of regeneration, and renewing of the Holy Ghost;",
+     "kjv_quotes": [
+      {
+       "ref": "Titus.3.5",
+       "text": "Not by works of righteousness which we have done, but according to his mercy he saved us, by the washing of regeneration, and renewing of the Holy Ghost;"
+      },
+      {
+       "ref": "John.3.3",
+       "text": "Jesus answered and said unto him, Verily, verily, I say unto thee, Except a man be born again, he cannot see the kingdom of God."
+      },
+      {
+       "ref": "Rom.8.15",
+       "text": "For ye have not received the spirit of bondage again to fear; but ye have received the Spirit of adoption, whereby we cry, Abba, Father."
+      }
+     ],
+     "teaching_note": "God does not merely acquit the sinner in court; He brings the dead to life and welcomes them into His family. Regeneration (paliggenesia, Titus 3:5; 'born again', John 3:3–8) is the sovereign work of the Holy Spirit imparting new spiritual life and a new heart (Ezek 36:26). Adoption (huiothesia, Rom 8:15; Gal 4:5–7) confers the full legal status, intimacy ('Abba, Father'), and inheritance of sons and daughters of God.",
+     "strongs_anchors": [
+      {
+       "id": "G3824",
+       "lemma": "παλιγγενεσία",
+       "transliteration": "paliggenesia",
+       "pronunciation": "pal-ing-ghen-es-ee'-ah",
+       "gloss": "from 3825 and 1078; (spiritual) rebirth (the state or the act), i.e. (figuratively) spiritual renovation; specially, Messianic restoration:--regeneration. see GREEK for 3825 see GREEK for 1078",
+       "note": "paliggenesia ('regeneration'): spiritual rebirth and renewal wrought by the Holy Spirit."
+      },
+      {
+       "id": "G5206",
+       "lemma": "υἱοθεσία",
+       "transliteration": "huiothesia",
+       "pronunciation": "hwee-oth-es-ee'-ah",
+       "gloss": "from a presumed compound of 5207 and a derivative of 5087; the placing as a son, i.e. adoption (figuratively, Christian sonship in respect to God):--adoption (of children, of sons). see GREEK for 5207 see GREEK for 5087",
+       "note": "huiothesia ('adoption'): formal placing as a son with full rights of heirship and family belonging."
+      },
+      {
+       "id": "G5",
+       "lemma": "αββα",
+       "transliteration": "Abba",
+       "pronunciation": "ab-bah'",
+       "gloss": "of Chaldee origin (2); father as a vocative:--Abba. see HEBREW for 02",
+       "note": "Abba: Aramaic address of intimate filial trust used by Jesus (Mark 14:36) and placed on believers' lips by the Spirit."
+      }
+     ],
+     "cross_refs": [
+      "Ezek.36.26-27",
+      "2Cor.5.17",
+      "1Pet.1.3",
+      "Gal.4.4-7",
+      "1John.3.1"
+     ],
+     "reflection_question": "How do justification (courtroom), regeneration (new life), and adoption (family) together give a fuller picture of salvation than any one metaphor alone?",
+     "do": "Read Titus.3.5 in context alongside the linked cross-references and Strong's terms.",
+     "try": {
+      "label": "Open Titus.3.5",
+      "href": "#/read/Titus/3/5"
+     }
+    },
+    {
+     "step_num": 5,
+     "id": "salv-sanctification",
+     "title": "Sanctification: Set Apart and Transformed into Christ's Likeness",
+     "ref": "1Thess.4.3",
+     "refs": [
+      "1Thess.4.3",
+      "Phil.2.12-13",
+      "2Cor.3.18"
+     ],
+     "kjv_quote": "For this is the will of God, even your sanctification, that ye should abstain from fornication:",
+     "kjv_quotes": [
+      {
+       "ref": "1Thess.4.3",
+       "text": "For this is the will of God, even your sanctification, that ye should abstain from fornication:"
+      },
+      {
+       "ref": "Phil.2.12-13",
+       "text": "Wherefore, my beloved, as ye have always obeyed, not as in my presence only, but now much more in my absence, work out your own salvation with fear and trembling. For it is God which worketh in you both to will and to do of his good pleasure."
+      },
+      {
+       "ref": "2Cor.3.18",
+       "text": "But we all, with open face beholding as in a glass the glory of the Lord, are changed into the same image from glory to glory, even as by the Spirit of the Lord."
+      }
+     ],
+     "teaching_note": "Scripture speaks of sanctification (hagiasmos) in two complementary ways: definitive sanctification (believers are already set apart as saints in Christ, 1 Cor 1:2; 6:11) and progressive sanctification (the lifelong growth in holiness by the Spirit, 2 Cor 3:18; 1 Thess 4:3). Philippians 2:12–13 holds human responsibility and divine sovereignty in living tension: 'work out your own salvation with fear and trembling. For it is God which worketh in you both to will and to do of his good pleasure.'",
+     "strongs_anchors": [
+      {
+       "id": "G38",
+       "lemma": "ἁγιασμός",
+       "transliteration": "hagiasmos",
+       "pronunciation": "hag-ee-as-mos'",
+       "gloss": "from 37; properly, purification, i.e. (the state) purity; concretely (by Hebraism) a purifier:--holiness, sanctification. see GREEK for 37",
+       "note": "hagiasmos ('sanctification'): consecration to God and progressive moral purification by the Spirit."
+      },
+      {
+       "id": "G1754",
+       "lemma": "ἐνεργέω",
+       "transliteration": "energeo",
+       "pronunciation": "en-erg-eh'-o",
+       "gloss": "from 1756; to be active, efficient:--do, (be) effectual (fervent), be mighty in, shew forth self, work (effectually in). see GREEK for 1756",
+       "note": "energeo ('worketh'): God's effectual, energizing power active within the believer."
+      }
+     ],
+     "cross_refs": [
+      "Rom.6.11-14",
+      "Gal.5.16-25",
+      "Heb.12.14",
+      "1Cor.6.11"
+     ],
+     "reflection_question": "Why does Philippians 2:12–13 forbid both passive laziness ('let go and let God') and anxious self-reliance?",
+     "do": "Read 1Thess.4.3 in context alongside the linked cross-references and Strong's terms.",
+     "try": {
+      "label": "Open 1Thess.4.3",
+      "href": "#/read/1Thess/4/3"
+     }
+    },
+    {
+     "step_num": 6,
+     "id": "salv-faith-and-works",
+     "title": "Faith and Works: Harmonizing Paul and James",
+     "ref": "Jas.2.17",
+     "refs": [
+      "Jas.2.17",
+      "Eph.2.10",
+      "Gal.5.6"
+     ],
+     "kjv_quote": "Even so faith, if it hath not works, is dead, being alone.",
+     "kjv_quotes": [
+      {
+       "ref": "Jas.2.17",
+       "text": "Even so faith, if it hath not works, is dead, being alone."
+      },
+      {
+       "ref": "Eph.2.10",
+       "text": "For we are his workmanship, created in Christ Jesus unto good works, which God hath before ordained that we should walk in them."
+      },
+      {
+       "ref": "Gal.5.6",
+       "text": "For in Jesus Christ neither circumcision availeth any thing, nor uncircumcision; but faith which worketh by love."
+      }
+     ],
+     "teaching_note": "At first glance Romans 3:28 ('justified by faith without the deeds of the law') and James 2:24 ('by works a man is justified, and not by faith only') appear to collide. Careful context resolves the tension. Paul opposes works of the law offered as the meritorious ground of acceptance before God; James opposes a dead, bare verbal profession ('even the devils believe', Jas 2:19) devoid of love and obedience. Both Paul and James agree: we are saved by faith alone, yet saving faith is never alone—it works by love (Gal 5:6) and bears the good works God prepared beforehand (Eph 2:10).",
+     "strongs_anchors": [
+      {
+       "id": "G2041",
+       "lemma": "ἔργον",
+       "transliteration": "ergon",
+       "pronunciation": "er'-gon",
+       "gloss": "from a primary (but obsolete) ergo (to work); toil (as an effort or occupation); by implication, an act:--deed, doing, labour, work.",
+       "note": "ergon ('work'): in Paul, excluded as a basis for earning justification; in James and Eph 2:10, the necessary fruit and evidence of living faith."
+      },
+      {
+       "id": "G4161",
+       "lemma": "ποίημα",
+       "transliteration": "poiema",
+       "pronunciation": "poy'-ay-mah",
+       "gloss": "from 4160; a product, i.e. fabric (literally or figuratively):--thing that is made, workmanship. see GREEK for 4160",
+       "note": "poiema ('workmanship'): believers are God's crafted handiwork created in Christ Jesus unto good works."
+      }
+     ],
+     "cross_refs": [
+      "Jas.2.14-26",
+      "Rom.3.28",
+      "Titus.2.11-14",
+      "Matt.7.16-20"
+     ],
+     "reflection_question": "How would you explain the difference between works as the ROOT of salvation (false) and works as the FRUIT of salvation (biblical)?",
+     "do": "Read Jas.2.17 in context alongside the linked cross-references and Strong's terms.",
+     "try": {
+      "label": "Open Jas.2.17",
+      "href": "#/read/Jas/2/17"
+     },
+     "objection_and_answer": {
+      "objection": "Doesn't James 2:24 flatly contradict Paul's teaching in Romans 3:28 and 4:2–5?",
+      "answer": "No. Both cite Genesis 15:6 (Abraham believed God), yet address different questions and use 'justify' in two standard biblical senses: Paul asks how a sinner is declared righteous before God (Gen 15), whereas James asks how a claim of faith is demonstrated to be genuine (Gen 22, decades after Gen 15, where Abraham's obedience vindicated his faith).",
+      "key_refs": [
+       "Gen.15.6",
+       "Gen.22.12",
+       "Rom.4.2-5",
+       "Jas.2.21-24"
+      ]
+     }
+    },
+    {
+     "step_num": 7,
+     "id": "salv-election-and-response",
+     "title": "Divine Sovereignty and Human Responsibility in Salvation",
+     "ref": "Eph.1.4-5",
+     "refs": [
+      "Eph.1.4-5",
+      "John.6.37",
+      "1Tim.2.3-4"
+     ],
+     "kjv_quote": "According as he hath chosen us in him before the foundation of the world, that we should be holy and without blame before him in love: Having predestinated us unto the adoption of children by Jesus Christ to himself, according to the good pleasure of his will,",
+     "kjv_quotes": [
+      {
+       "ref": "Eph.1.4-5",
+       "text": "According as he hath chosen us in him before the foundation of the world, that we should be holy and without blame before him in love: Having predestinated us unto the adoption of children by Jesus Christ to himself, according to the good pleasure of his will,"
+      },
+      {
+       "ref": "John.6.37",
+       "text": "All that the Father giveth me shall come to me; and him that cometh to me I will in no wise cast out."
+      },
+      {
+       "ref": "1Tim.2.3-4",
+       "text": "For this is good and acceptable in the sight of God our Saviour; Who will have all men to be saved, and to come unto the knowledge of the truth."
+      }
+     ],
+     "teaching_note": "Scripture speaks with full force both of God's sovereign, gracious election before the foundation of the world (Eph 1:4–5; Rom 8:29–30; John 6:37, 44) and of the genuine, universal gospel call commanding all people everywhere to repent and believe (Acts 17:30; John 3:16; 1 Tim 2:3–4; 2 Pet 3:9). Jesus holds both together in a single breath in John 6:37: 'All that the Father giveth me shall come to me; and him that cometh to me I will in no wise cast out.'",
+     "strongs_anchors": [
+      {
+       "id": "G5485",
+       "lemma": "χάρις",
+       "transliteration": "charis",
+       "pronunciation": "khar'-ece",
+       "gloss": "from 5463; graciousness (as gratifying), of manner or act (abstract or concrete; literal, figurative or spiritual; especially the divine influence upon the heart, and its reflection in the life; including gratitude):--acceptable, benefit, favour, gift, grace(- ious), joy, liberality, pleasure, thank(-s, -worthy). see GREEK for 5463",
+       "note": "charis ('grace'): every faithful tradition agrees salvation is wholly of God's grace from start to finish."
+      }
+     ],
+     "cross_refs": [
+      "Rom.8.29-30",
+      "John.3.16",
+      "2Pet.3.9",
+      "Acts.17.30"
+     ],
+     "reflection_question": "How does John 6:37 keep believers both humble before God's sovereignty and urgent in evangelism?",
+     "do": "Read Eph.1.4-5 in context alongside the linked cross-references and Strong's terms.",
+     "try": {
+      "label": "Open Eph.1.4-5",
+      "href": "#/read/Eph/1/4"
+     },
+     "views_differ": {
+      "disputed": true,
+      "label": "Views differ",
+      "topic": "Reformed (Calvinist) vs. Classical Arminian Views on Election and Grace",
+      "summary": "Faithful evangelical Christians agree salvation is by grace alone through faith alone in Christ alone, but differ on how God's sovereign election relates to human response.",
+      "views": [
+       {
+        "name": "Reformed / Calvinist View",
+        "summary": "Teaches unconditional election based solely on God's sovereign good pleasure (Eph 1:4–5; Rom 9:11–16) and effectual calling by the Spirit that infallibly draws the elect to willing faith (John 6:37, 44).",
+        "refs": [
+         "Eph.1.4-5",
+         "Rom.9.11-16",
+         "John.6.44"
+        ]
+       },
+       {
+        "name": "Classical Arminian / Wesleyan View",
+        "summary": "Teaches conditional election in light of God's foreknowledge of who will freely respond in faith (1 Pet 1:2; Rom 8:29), enabled by universal prevenient grace that frees the human will to accept or resist the gospel (John 12:32; Acts 7:51).",
+        "refs": [
+         "1Pet.1.2",
+         "1Tim.2.3-4",
+         "Acts.7.51"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "step_num": 8,
+     "id": "salv-perseverance-glorification",
+     "title": "Assurance, Perseverance, and Final Glorification",
+     "ref": "Rom.8.38-39",
+     "refs": [
+      "Rom.8.38-39",
+      "Phil.1.6",
+      "John.10.27-29"
+     ],
+     "kjv_quote": "For I am persuaded, that neither death, nor life, nor angels, nor principalities, nor powers, nor things present, nor things to come, Nor height, nor depth, nor any other creature, shall be able to separate us from the love of God, which is in Christ Jesus our Lord.",
+     "kjv_quotes": [
+      {
+       "ref": "Rom.8.38-39",
+       "text": "For I am persuaded, that neither death, nor life, nor angels, nor principalities, nor powers, nor things present, nor things to come, Nor height, nor depth, nor any other creature, shall be able to separate us from the love of God, which is in Christ Jesus our Lord."
+      },
+      {
+       "ref": "Phil.1.6",
+       "text": "Being confident of this very thing, that he which hath begun a good work in you will perform it until the day of Jesus Christ:"
+      },
+      {
+       "ref": "John.10.27-29",
+       "text": "My sheep hear my voice, and I know them, and they follow me: And I give unto them eternal life; and they shall never perish, neither shall any man pluck them out of my hand. My Father, which gave them me, is greater than all; and no man is able to pluck them out of my Father’s hand."
+      }
+     ],
+     "teaching_note": "The golden chain of Romans 8:29–30 stretches without a broken link from foreknowledge to glorification. Christ promises that His sheep 'shall never perish, neither shall any man pluck them out of my hand' (John 10:28), and Paul rejoices that nothing in all creation can separate believers from the love of God in Christ Jesus (Rom 8:38–39). At the same time, Scripture issues solemn warnings to abide in Christ and persevere in faith (Heb 3:12–14; Col 1:22–23), which God uses to keep His people watchful and dependent on His grace.",
+     "strongs_anchors": [
+      {
+       "id": "G1391",
+       "lemma": "δόξα",
+       "transliteration": "doxa",
+       "pronunciation": "dox'-ah",
+       "gloss": "from the base of 1380; glory (as very apparent), in a wide application (literal or figurative, objective or subjective):--dignity, glory(-ious), honour, praise, worship. see GREEK for 1380",
+       "note": "doxa ('glory'): the final destiny of the redeemed, conformed wholly to the risen Christ (Rom 8:29–30; 1 John 3:2)."
+      },
+      {
+       "id": "G5281",
+       "lemma": "ὑπομονή",
+       "transliteration": "hupomone",
+       "pronunciation": "hoop-om-on-ay'",
+       "gloss": "from 5278; cheerful (or hopeful) endurance, constancy:--enduring, patience, patient continuance (waiting). see GREEK for 5278",
+       "note": "hupomone ('patience' / 'endurance'): steadfast perseverance sustained by the Spirit."
+      }
+     ],
+     "cross_refs": [
+      "Rom.8.29-30",
+      "1Pet.1.3-5",
+      "Jude.1.24",
+      "Heb.3.14",
+      "1John.5.13"
+     ],
+     "reflection_question": "How does anchoring assurance in Christ's finished work and the Spirit's witness (Rom 8:16; 1 John 5:13) differ from presuming on grace while ignoring holiness?",
+     "do": "Read Rom.8.38-39 in context alongside the linked cross-references and Strong's terms.",
+     "try": {
+      "label": "Open Rom.8.38-39",
+      "href": "#/read/Rom/8/38"
+     },
+     "views_differ": {
+      "disputed": true,
+      "label": "Views differ",
+      "topic": "Perseverance of the Saints vs. Conditional Security",
+      "summary": "All faithful traditions affirm present assurance of salvation and urge believers to abide in Christ; they differ on whether a genuinely regenerated believer can decisively apostatize.",
+      "views": [
+       {
+        "name": "Perseverance of the Saints (Reformed & Many Baptists)",
+        "summary": "Holds that all who are truly born again are kept by God's power through faith unto final salvation (John 10:28–29; Phil 1:6; 1 Pet 1:5); those who permanently fall away demonstrate they never truly possessed saving faith (1 John 2:19), while warning passages serve as real means God uses to preserve the elect.",
+        "refs": [
+         "John.10.28-29",
+         "Phil.1.6",
+         "1John.2.19"
+        ]
+       },
+       {
+        "name": "Conditional Security (Classical Arminian / Wesleyan)",
+        "summary": "Holds that no external force can snatch a believer from Christ, yet a believer retains the tragic moral freedom to reject Christ through persistent, willful unbelief (Heb 6:4–6; 10:26–29; 2 Pet 2:20–22), making the warning passages literal cautions against apostasy.",
+        "refs": [
+         "Heb.6.4-6",
+         "Heb.10.26-29",
+         "Col.1.22-23"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "disputed_notes": [
+    {
+     "topic": "Extent of the Atonement (Definite / Particular vs. Unlimited / General)",
+     "disputed": true,
+     "label": "Views differ",
+     "summary": "All orthodox Christians affirm Christ's death is of infinite value and is sincerely offered to every person without exception; traditions differ on the specific design of the atonement.",
+     "views": [
+      {
+       "name": "Definite / Particular Redemption (Reformed)",
+       "summary": "Teaches that Christ's death is sufficient for all, yet was specifically designed to secure the actual, infallible salvation of His sheep / the church (John 10:11, 15; Eph 5:25; Matt 1:21).",
+       "refs": [
+        "John.10.11",
+        "Eph.5.25",
+        "Matt.1.21"
+       ]
+      },
+      {
+       "name": "Unlimited / General Atonement (Arminian, Lutheran, Many Baptists)",
+       "summary": "Teaches that Christ died as a propitiation for the sins of the whole world (1 John 2:2; 1 Tim 2:6; 2 Cor 5:14–15), becoming effective for those who believe.",
+       "refs": [
+        "1John.2.2",
+        "1Tim.2.6",
+        "2Cor.5.14-15"
+       ]
+      }
+     ]
+    },
+    {
+     "topic": "Nuances of Sanctification (Progressive Growth vs. Wesleyan Entire Sanctification)",
+     "disputed": true,
+     "label": "Views differ",
+     "summary": "All Christian traditions affirm believers are called to real holiness by the Spirit; they differ on whether sinless perfection in motive/love is attainable before death.",
+     "views": [
+      {
+       "name": "Progressive Sanctification Until Glorification (Reformed, Lutheran, Most Baptists)",
+       "summary": "Teaches that believers genuinely grow in holiness throughout life yet still contend with indwelling sin until death or Christ's return (Rom 7:14–25; Gal 5:17; 1 John 1:8; Phil 3:12).",
+       "refs": [
+        "Gal.5.17",
+        "1John.1.8",
+        "Phil.3.12"
+       ]
+      },
+      {
+       "name": "Wesleyan Christian Perfection / Entire Sanctification",
+       "summary": "Teaches that God can purify a believer's heart in this life to love God and neighbor with undivided devotion (Matt 5:48; 1 Thess 5:23), while still acknowledging human infirmities, mistakes, and continued need for Christ's atonement.",
+       "refs": [
+        "Matt.5.48",
+        "1Thess.5.23",
+        "1John.4.17-18"
+       ]
+      }
+     ]
+    }
+   ],
+   "key_takeaways": [
+    "Salvation is wholly of God's grace from beginning to end—planned in eternity, purchased at the cross, applied by the Spirit.",
+    "Justification is a once-for-all legal declaration of righteousness in Christ; sanctification is the lifelong transformation that inevitably follows.",
+    "Paul and James harmonize completely: saving faith alone justifies, and genuine faith always produces good works of love.",
+    "Where faithful traditions differ (election, extent of atonement, perseverance, nuances of sanctification), all unite around salvation by grace alone through faith alone in Christ alone."
+   ]
+  },
+  {
+   "id": "biblical-covenants",
+   "title": "The Biblical Covenants: The Redemptive Spine of Scripture",
+   "subtitle": "Tracing God's binding promises from Noah, Abraham, Sinai, and David to their fulfillment in the New Covenant of Christ's blood",
+   "category": "doctrine",
+   "level": "deep",
+   "estimated_minutes": 60,
+   "summary": "The Bible is not a loose anthology of moral stories; it is one unified redemptive history structured by God's covenants (Hebrew briyth; Greek diatheke). Each major covenant advances God's promise to dwell with a redeemed people—from preserving creation after the flood, to blessing all nations through Abraham's seed, to shaping Israel at Sinai, to establishing David's eternal throne, and culminating in the New Covenant ratified in the blood of Jesus Christ.",
+   "key_doctrines": [
+    "Definition of Biblical Covenant (briyth / diatheke)",
+    "Noahic Covenant: Preserving the Stage of Redemptive History (Gen 9:8–17)",
+    "Abrahamic Covenant: Seed, Land, and Blessing to All Nations (Gen 12:1–3; 15; 17)",
+    "Mosaic / Sinai Covenant: Law, Priesthood, and Sacrifice (Exod 19–24)",
+    "Davidic Covenant: An Eternal Throne and Messianic King (2 Sam 7:12–16)",
+    "New Covenant in Christ's Blood & Fulfillment in Hebrews 8–10 (Jer 31:31–34; Luke 22:20)"
+   ],
+   "related_typology_chains": [
+    "cov-adamic-protoevangelium",
+    "cov-noahic",
+    "cov-abrahamic",
+    "cov-mosaic-sinai",
+    "cov-davidic",
+    "cov-new-covenant",
+    "new-covenant",
+    "seed-of-abraham",
+    "son-of-david"
+   ],
+   "steps": [
+    {
+     "step_num": 1,
+     "id": "cov-what-is-covenant",
+     "title": "What Is a Biblical Covenant? Sovereign Commitment Sealed in Blood",
+     "ref": "Gen.3.15",
+     "refs": [
+      "Gen.3.15",
+      "Exod.6.7",
+      "Gen.17.7"
+     ],
+     "kjv_quote": "And I will put enmity between thee and the woman, and between thy seed and her seed; it shall bruise thy head, and thou shalt bruise his heel.",
+     "kjv_quotes": [
+      {
+       "ref": "Gen.3.15",
+       "text": "And I will put enmity between thee and the woman, and between thy seed and her seed; it shall bruise thy head, and thou shalt bruise his heel."
+      },
+      {
+       "ref": "Exod.6.7",
+       "text": "And I will take you to me for a people, and I will be to you a God: and ye shall know that I am the Lord your God, which bringeth you out from under the burdens of the Egyptians."
+      },
+      {
+       "ref": "Gen.17.7",
+       "text": "And I will establish my covenant between me and thee and thy seed after thee in their generations for an everlasting covenant, to be a God unto thee, and to thy seed after thee."
+      }
+     ],
+     "teaching_note": "A biblical covenant (briyth) is a solemn, divinely initiated bond with binding promises, oaths, signs, and sanctions—not a casual contract negotiated between equals. The recurring heartbeat of every redemptive covenant is the Immanuel formula: 'I will take you to me for a people, and I will be to you a God' (Exod 6:7; cf. Rev 21:3). Even before the word 'covenant' first appears in Genesis 6:18, Genesis 3:15 plants the gospel seed that every subsequent covenant unfolds.",
+     "strongs_anchors": [
+      {
+       "id": "H1285",
+       "lemma": "בְּרִית",
+       "transliteration": "briyth",
+       "pronunciation": "ber-eeth'",
+       "gloss": "from 1262 (in the sense of cutting (like 1254)); a compact (because made by passing between pieces of flesh):--confederacy, (con-)feder(-ate), covenant, league. see HEBREW for 01262 see HEBREW for 01254",
+       "note": "briyth ('covenant'): a binding oath-bound compact, regularly 'cut' (karath) with sacrificial blood (Gen 15:18; Exod 24:8)."
+      },
+      {
+       "id": "G1242",
+       "lemma": "διαθήκη",
+       "transliteration": "diatheke",
+       "pronunciation": "dee-ath-ay'-kay",
+       "gloss": "from 1303; properly, a disposition, i.e. (specially) a contract (especially a devisory will):--covenant, testament. see GREEK for 1303",
+       "note": "diatheke ('covenant' / 'testament'): the Septuagint and NT rendering of briyth, emphasizing God's sovereign disposition."
+      },
+      {
+       "id": "H2617",
+       "lemma": "חֶסֶד",
+       "transliteration": "checed",
+       "pronunciation": "kheh'-sed",
+       "gloss": "from 2616; kindness; by implication (towards God) piety: rarely (by opposition) reproof, or (subject.) beauty:--favour, good deed(-liness, -ness), kindly, (loving-)kindness, merciful (kindness), mercy, pity, reproach, wicked thing. see HEBREW for 02616",
+       "note": "checed ('mercy' / 'steadfast love'): God's loyal, covenant-keeping faithfulness."
+      }
+     ],
+     "cross_refs": [
+      "Gen.6.18",
+      "Lev.26.12",
+      "Jer.31.33",
+      "Rev.21.3"
+     ],
+     "reflection_question": "How does seeing the Bible's covenants as God's sovereign commitment to dwell with His people change the way you read the Old Testament?",
+     "do": "Read Gen.3.15 in context alongside the linked cross-references and Strong's terms.",
+     "try": {
+      "label": "Open Gen.3.15",
+      "href": "#/read/Gen/3/15"
+     }
+    },
+    {
+     "step_num": 2,
+     "id": "cov-noahic",
+     "title": "The Noahic Covenant: Preserving Creation for Redemption",
+     "ref": "Gen.9.11",
+     "refs": [
+      "Gen.9.11",
+      "Gen.8.22",
+      "Gen.9.13"
+     ],
+     "kjv_quote": "And I will establish my covenant with you; neither shall all flesh be cut off any more by the waters of a flood; neither shall there any more be a flood to destroy the earth.",
+     "kjv_quotes": [
+      {
+       "ref": "Gen.9.11",
+       "text": "And I will establish my covenant with you; neither shall all flesh be cut off any more by the waters of a flood; neither shall there any more be a flood to destroy the earth."
+      },
+      {
+       "ref": "Gen.8.22",
+       "text": "While the earth remaineth, seedtime and harvest, and cold and heat, and summer and winter, and day and night shall not cease."
+      },
+      {
+       "ref": "Gen.9.13",
+       "text": "I do set my bow in the cloud, and it shall be for a token of a covenant between me and the earth."
+      }
+     ],
+     "teaching_note": "After the judgment of the flood, God makes an unconditional, universal covenant with Noah, his descendants, and every living creature (Gen 9:8–17). He pledges never again to destroy all flesh by a flood, guarantees the stability of seasons (Gen 8:22), and sets the rainbow in the clouds as His covenant sign. The Noahic covenant does not itself save sinners, but it preserves the created order as the stable theater on which God will carry out redemption until the final consummation (2 Pet 3:5–13).",
+     "strongs_anchors": [
+      {
+       "id": "H1285",
+       "lemma": "בְּרִית",
+       "transliteration": "briyth",
+       "pronunciation": "ber-eeth'",
+       "gloss": "from 1262 (in the sense of cutting (like 1254)); a compact (because made by passing between pieces of flesh):--confederacy, (con-)feder(-ate), covenant, league. see HEBREW for 01262 see HEBREW for 01254",
+       "note": "briyth ('covenant'): first occurs in Gen 6:18 and seven times in Gen 9:9–17, highlighting God's unilateral pledge."
+      },
+      {
+       "id": "H226",
+       "lemma": "אוֹת",
+       "transliteration": "'owth",
+       "pronunciation": "oth",
+       "gloss": "probably from 225 (in the sense of appearing); a signal (literally or figuratively), as a flag, beacon, monument, omen, prodigy, evidence, etc.:--mark, miracle, (en-)sign, token. see HEBREW for 0225",
+       "note": "'owth ('token' / 'sign'): the rainbow functions as a visible reminder of God's covenant mercy."
+      }
+     ],
+     "cross_refs": [
+      "Gen.9.8-17",
+      "Isa.54.9-10",
+      "2Pet.3.5-7"
+     ],
+     "reflection_question": "Why was God's pledge of creation stability in Genesis 8–9 necessary for the rest of redemptive history?",
+     "do": "Read Gen.9.11 in context alongside the linked cross-references and Strong's terms.",
+     "try": {
+      "label": "Open Gen.9.11",
+      "href": "#/read/Gen/9/11"
+     }
+    },
+    {
+     "step_num": 3,
+     "id": "cov-abrahamic",
+     "title": "The Abrahamic Covenant: Seed, Land, and Global Blessing",
+     "ref": "Gen.12.2-3",
+     "refs": [
+      "Gen.12.2-3",
+      "Gen.15.6",
+      "Gen.15.17-18",
+      "Gal.3.16"
+     ],
+     "kjv_quote": "And I will make of thee a great nation, and I will bless thee, and make thy name great; and thou shalt be a blessing: And I will bless them that bless thee, and curse him that curseth thee: and in thee shall all families of the earth be blessed.",
+     "kjv_quotes": [
+      {
+       "ref": "Gen.12.2-3",
+       "text": "And I will make of thee a great nation, and I will bless thee, and make thy name great; and thou shalt be a blessing: And I will bless them that bless thee, and curse him that curseth thee: and in thee shall all families of the earth be blessed."
+      },
+      {
+       "ref": "Gen.15.6",
+       "text": "And he believed in the Lord; and he counted it to him for righteousness."
+      },
+      {
+       "ref": "Gen.15.17-18",
+       "text": "And it came to pass, that, when the sun went down, and it was dark, behold a smoking furnace, and a burning lamp that passed between those pieces. In the same day the Lord made a covenant with Abram, saying, Unto thy seed have I given this land, from the river of Egypt unto the great river, the river Euphrates:"
+      },
+      {
+       "ref": "Gal.3.16",
+       "text": "Now to Abraham and his seed were the promises made. He saith not, And to seeds, as of many; but as of one, And to thy seed, which is Christ."
+      }
+     ],
+     "teaching_note": "In Genesis 12:1–3, 15, and 17, God calls Abram out of idolatry and binds Himself by solemn oath to three great promises: a great nation and seed, a promised land, and blessing to 'all families of the earth.' In Genesis 15:17–18, God alone—symbolized by the smoking furnace and burning lamp—passes between the severed animals, taking the covenant curse upon Himself if the promise fails. Paul explains in Galatians 3:8, 16 that the gospel was preached beforehand to Abraham and that the ultimate 'seed' is Christ Himself.",
+     "strongs_anchors": [
+      {
+       "id": "H2233",
+       "lemma": "זֶרַע",
+       "transliteration": "zera`",
+       "pronunciation": "zeh'-rah",
+       "gloss": "from 2232; seed; figuratively, fruit, plant, sowing-time, posterity:--X carnally, child, fruitful, seed(-time), sowing- time. see HEBREW for 02232",
+       "note": "zera ('seed'): collective for Abraham's offspring and ultimately pointing to the singular Messiah (Gal 3:16)."
+      },
+      {
+       "id": "H6666",
+       "lemma": "צְדָקָה",
+       "transliteration": "tsdaqah",
+       "pronunciation": "tsed-aw-kaw'",
+       "gloss": "from 6663; rightness (abstractly), subjectively (rectitude), objectively (justice), morally (virtue) or figuratively (prosperity):--justice, moderately, right(-eous) (act, -ly, -ness). see HEBREW for 06663",
+       "note": "tsdaqah ('righteousness'): credited to Abraham through faith in Gen 15:6, establishing the pattern for all believers (Rom 4:3)."
+      }
+     ],
+     "cross_refs": [
+      "Gen.17.7-8",
+      "Gen.22.17-18",
+      "Rom.4.13-16",
+      "Gal.3.8-9"
+     ],
+     "reflection_question": "What is the theological significance of God alone passing between the divided pieces in Genesis 15:17 while Abraham slept?",
+     "do": "Read Gen.12.2-3 in context alongside the linked cross-references and Strong's terms.",
+     "try": {
+      "label": "Open Gen.12.2-3",
+      "href": "#/read/Gen/12/2"
+     }
+    },
+    {
+     "step_num": 4,
+     "id": "cov-mosaic-sinai",
+     "title": "The Mosaic (Sinai) Covenant: A Kingdom of Priests Under Law and Sacrifice",
+     "ref": "Exod.19.5-6",
+     "refs": [
+      "Exod.19.5-6",
+      "Exod.24.8",
+      "Gal.3.24"
+     ],
+     "kjv_quote": "Now therefore, if ye will obey my voice indeed, and keep my covenant, then ye shall be a peculiar treasure unto me above all people: for all the earth is mine: And ye shall be unto me a kingdom of priests, and an holy nation. These are the words which thou shalt speak unto the children of Israel.",
+     "kjv_quotes": [
+      {
+       "ref": "Exod.19.5-6",
+       "text": "Now therefore, if ye will obey my voice indeed, and keep my covenant, then ye shall be a peculiar treasure unto me above all people: for all the earth is mine: And ye shall be unto me a kingdom of priests, and an holy nation. These are the words which thou shalt speak unto the children of Israel."
+      },
+      {
+       "ref": "Exod.24.8",
+       "text": "And Moses took the blood, and sprinkled it on the people, and said, Behold the blood of the covenant, which the Lord hath made with you concerning all these words."
+      },
+      {
+       "ref": "Gal.3.24",
+       "text": "Wherefore the law was our schoolmaster to bring us unto Christ, that we might be justified by faith."
+      }
+     ],
+     "teaching_note": "At Mount Sinai, God enters a national covenant with the people He had already redeemed from Egypt (Exod 19:4–6; 20:2). Notice the order: redemption precedes law. Through the Ten Commandments, civil statutes, tabernacle, priesthood, and sacrificial system, Israel was called to be 'a kingdom of priests, and an holy nation.' Yet the Sinai covenant was conditional for Israel's continued blessing in the land (Deut 28), exposed human inability to keep God's law perfectly (Rom 3:20), and served as 'our schoolmaster to bring us unto Christ' (Gal 3:24).",
+     "strongs_anchors": [
+      {
+       "id": "H1818",
+       "lemma": "דָּם",
+       "transliteration": "dam",
+       "pronunciation": "dawm",
+       "gloss": "from 1826 (compare 119); blood (as that which when shed causes death) of man or an animal; by analogy, the juice of the grape; figuratively (especially in the plural) bloodshed (i.e. drops of blood):--blood(-y, -guiltiness, (-thirsty), + innocent. see HEBREW for 01826 see HEBREW for 0119",
+       "note": "dam ('blood'): Moses sprinkles 'the blood of the covenant' in Exod 24:8, directly echoed by Jesus at the Last Supper (Matt 26:28)."
+      },
+      {
+       "id": "G3551",
+       "lemma": "νόμος",
+       "transliteration": "nomos",
+       "pronunciation": "nom'-os",
+       "gloss": "from a primary nemo (to parcel out, especially food or grazing to animals); law (through the idea of prescriptive usage), genitive case (regulation), specially, (of Moses (including the volume); also of the Gospel), or figuratively (a principle):--law.",
+       "note": "nomos ('law'): holy, just, and good (Rom 7:12), yet powerless to justify sinners because of the weakness of human flesh (Rom 8:3)."
+      }
+     ],
+     "cross_refs": [
+      "Exod.20.1-2",
+      "Deut.28.1-2",
+      "Rom.3.20",
+      "Heb.10.1-4"
+     ],
+     "reflection_question": "Why is it crucial that Exodus 20:2 ('I am the LORD thy God, which have brought thee out of the land of Egypt') comes BEFORE the Ten Commandments?",
+     "do": "Read Exod.19.5-6 in context alongside the linked cross-references and Strong's terms.",
+     "try": {
+      "label": "Open Exod.19.5-6",
+      "href": "#/read/Exod/19/5"
+     }
+    },
+    {
+     "step_num": 5,
+     "id": "cov-davidic",
+     "title": "The Davidic Covenant: An Eternal Dynasty and the Son of David",
+     "ref": "2Sam.7.12-13",
+     "refs": [
+      "2Sam.7.12-13",
+      "2Sam.7.16",
+      "Luke.1.32-33"
+     ],
+     "kjv_quote": "And when thy days be fulfilled, and thou shalt sleep with thy fathers, I will set up thy seed after thee, which shall proceed out of thy bowels, and I will establish his kingdom. He shall build an house for my name, and I will stablish the throne of his kingdom for ever.",
+     "kjv_quotes": [
+      {
+       "ref": "2Sam.7.12-13",
+       "text": "And when thy days be fulfilled, and thou shalt sleep with thy fathers, I will set up thy seed after thee, which shall proceed out of thy bowels, and I will establish his kingdom. He shall build an house for my name, and I will stablish the throne of his kingdom for ever."
+      },
+      {
+       "ref": "2Sam.7.16",
+       "text": "And thine house and thy kingdom shall be established for ever before thee: thy throne shall be established for ever."
+      },
+      {
+       "ref": "Luke.1.32-33",
+       "text": "He shall be great, and shall be called the Son of the Highest: and the Lord God shall give unto him the throne of his father David: And he shall reign over the house of Jacob for ever; and of his kingdom there shall be no end."
+      }
+     ],
+     "teaching_note": "When David desires to build a house (temple) for God, God turns the tables and promises to build David a 'house' (an eternal royal dynasty): 'thine house and thy kingdom shall be established for ever before thee: thy throne shall be established for ever' (2 Sam 7:16). Even when David's later heirs sinned and went into exile (Ps 89:30–37), God's oath did not fail. Gabriel announces its fulfillment in Luke 1:32–33: the Lord God shall give Jesus 'the throne of his father David: and he shall reign over the house of Jacob for ever; and of his kingdom there shall be no end.'",
+     "strongs_anchors": [
+      {
+       "id": "H4899",
+       "lemma": "מָשִׁיחַ",
+       "transliteration": "mashiyach",
+       "pronunciation": "maw-shee'-akh",
+       "gloss": "from 4886; anointed; usually a consecrated person (as a king, priest, or saint); specifically, the Messiah:--anointed, Messiah. see HEBREW for 04886",
+       "note": "mashiyach ('Anointed' / 'Messiah'): rooted in the anointing of Davidic kings and fulfilled supremely in Jesus Christ."
+      },
+      {
+       "id": "H2617",
+       "lemma": "חֶסֶד",
+       "transliteration": "checed",
+       "pronunciation": "kheh'-sed",
+       "gloss": "from 2616; kindness; by implication (towards God) piety: rarely (by opposition) reproof, or (subject.) beauty:--favour, good deed(-liness, -ness), kindly, (loving-)kindness, merciful (kindness), mercy, pity, reproach, wicked thing. see HEBREW for 02616",
+       "note": "checed ('mercy'): 'my mercy shall not depart away from him' (2 Sam 7:15; cf. Isa 55:3, 'the sure mercies of David')."
+      }
+     ],
+     "cross_refs": [
+      "Ps.89.3-4",
+      "Ps.132.11",
+      "Isa.9.6-7",
+      "Acts.13.34",
+      "Rom.1.3-4"
+     ],
+     "reflection_question": "How does the Davidic covenant narrow and focus the earlier Abrahamic promise of kings and global blessing?",
+     "do": "Read 2Sam.7.12-13 in context alongside the linked cross-references and Strong's terms.",
+     "try": {
+      "label": "Open 2Sam.7.12-13",
+      "href": "#/read/2Sam/7/12"
+     }
+    },
+    {
+     "step_num": 6,
+     "id": "cov-new-covenant",
+     "title": "The New Covenant: Internalized Law, Full Forgiveness, and Christ's Blood",
+     "ref": "Jer.31.31-34",
+     "refs": [
+      "Jer.31.31-34",
+      "Jer.31.31",
+      "Jer.31.33",
+      "Jer.31.34",
+      "Luke.22.20"
+     ],
+     "kjv_quote": "Behold, the days come, saith the Lord, that I will make a new covenant with the house of Israel, and with the house of Judah: Not according to the covenant that I made with their fathers in the day that I took them by the hand to bring them out of the land of Egypt; which my covenant they brake, although I was an husband unto them, saith the Lord: But this shall be the covenant that I will make with the house of Israel; After those days, saith the Lord, I will put my law in their inward parts, and write it in their hearts; and will be their God, and they shall be my people. And they shall teach no more every man his neighbour, and every man his brother, saying, Know the Lord: for they shall all know me, from the least of them unto the greatest of them, saith the Lord: for I will forgive their iniquity, and I will remember their sin no more.",
+     "kjv_quotes": [
+      {
+       "ref": "Jer.31.31-34",
+       "text": "Behold, the days come, saith the Lord, that I will make a new covenant with the house of Israel, and with the house of Judah: Not according to the covenant that I made with their fathers in the day that I took them by the hand to bring them out of the land of Egypt; which my covenant they brake, although I was an husband unto them, saith the Lord: But this shall be the covenant that I will make with the house of Israel; After those days, saith the Lord, I will put my law in their inward parts, and write it in their hearts; and will be their God, and they shall be my people. And they shall teach no more every man his neighbour, and every man his brother, saying, Know the Lord: for they shall all know me, from the least of them unto the greatest of them, saith the Lord: for I will forgive their iniquity, and I will remember their sin no more."
+      },
+      {
+       "ref": "Jer.31.31",
+       "text": "Behold, the days come, saith the Lord, that I will make a new covenant with the house of Israel, and with the house of Judah:"
+      },
+      {
+       "ref": "Jer.31.33",
+       "text": "But this shall be the covenant that I will make with the house of Israel; After those days, saith the Lord, I will put my law in their inward parts, and write it in their hearts; and will be their God, and they shall be my people."
+      },
+      {
+       "ref": "Jer.31.34",
+       "text": "And they shall teach no more every man his neighbour, and every man his brother, saying, Know the Lord: for they shall all know me, from the least of them unto the greatest of them, saith the Lord: for I will forgive their iniquity, and I will remember their sin no more."
+      },
+      {
+       "ref": "Luke.22.20",
+       "text": "Likewise also the cup after supper, saying, This cup is the new testament in my blood, which is shed for you."
+      }
+     ],
+     "teaching_note": "In the darkest hour of Judah's exile, Jeremiah 31:31–34 promises a 'new covenant'—not like the Sinai covenant that Israel broke, but one marked by four transformative realities: (1) God's law written on the heart by the Spirit (cf. Ezek 36:26–27), (2) intimate personal knowledge of the LORD from the least to the greatest, (3) decisive, final forgiveness ('I will remember their sin no more'), and (4) unbreakable permanence. On the night He was betrayed, Jesus lifted the cup and declared, 'This cup is the new testament [diatheke] in my blood, which is shed for you' (Luke 22:20).",
+     "strongs_anchors": [
+      {
+       "id": "G1242",
+       "lemma": "διαθήκη",
+       "transliteration": "diatheke",
+       "pronunciation": "dee-ath-ay'-kay",
+       "gloss": "from 1303; properly, a disposition, i.e. (specially) a contract (especially a devisory will):--covenant, testament. see GREEK for 1303",
+       "note": "diatheke ('new testament' / 'new covenant'): Jesus inaugurates Jeremiah's promised New Covenant through His own sacrificial death."
+      },
+      {
+       "id": "G3316",
+       "lemma": "μεσίτης",
+       "transliteration": "mesites",
+       "pronunciation": "mes-ee'-tace",
+       "gloss": "from 3319; a go-between, i.e. (simply) an internunciator, or (by implication) a reconciler (intercessor):--mediator. see GREEK for 3319",
+       "note": "mesites ('mediator'): Christ is the Mediator of a better covenant established upon better promises (Heb 8:6; 9:15)."
+      }
+     ],
+     "cross_refs": [
+      "Ezek.36.26-27",
+      "Heb.8.6-13",
+      "Heb.9.15",
+      "Heb.10.14-18",
+      "2Cor.3.6"
+     ],
+     "reflection_question": "According to Hebrews 8–10, in what specific ways is the New Covenant in Christ's blood 'better' than the Mosaic covenant?",
+     "do": "Read Jer.31.31-34 in context alongside the linked cross-references and Strong's terms.",
+     "try": {
+      "label": "Open Jer.31.31-34",
+      "href": "#/read/Jer/31/31"
+     }
+    },
+    {
+     "step_num": 7,
+     "id": "cov-frameworks-compared",
+     "title": "Putting the Whole Bible Together: Covenant Frameworks Compared",
+     "ref": "Heb.8.6",
+     "refs": [
+      "Heb.8.6",
+      "Rom.11.17-18",
+      "Gal.3.29"
+     ],
+     "kjv_quote": "But now hath he obtained a more excellent ministry, by how much also he is the mediator of a better covenant, which was established upon better promises.",
+     "kjv_quotes": [
+      {
+       "ref": "Heb.8.6",
+       "text": "But now hath he obtained a more excellent ministry, by how much also he is the mediator of a better covenant, which was established upon better promises."
+      },
+      {
+       "ref": "Rom.11.17-18",
+       "text": "And if some of the branches be broken off, and thou, being a wild olive tree, wert graffed in among them, and with them partakest of the root and fatness of the olive tree; Boast not against the branches. But if thou boast, thou bearest not the root, but the root thee."
+      },
+      {
+       "ref": "Gal.3.29",
+       "text": "And if ye be Christ’s, then are ye Abraham’s seed, and heirs according to the promise."
+      }
+     ],
+     "teaching_note": "Every faithful Bible student agrees that all the biblical covenants culminate in Jesus Christ, that salvation has always been by grace through faith, and that the New Covenant fulfills the Old Testament shadows. Where Bible-believing scholars differ is in how they map the continuity and discontinuity between Israel and the Church, and how the Old Testament land and national promises are fulfilled. Understanding the major frameworks fairly equips a student to read Scripture with precision and charity.",
+     "strongs_anchors": [
+      {
+       "id": "G5048",
+       "lemma": "τελειόω",
+       "transliteration": "teleioo",
+       "pronunciation": "tel-i-o'-o",
+       "gloss": "from 5046; to complete, i.e. (literally) accomplish, or (figuratively) consummate (in character):--consecrate, finish, fulfil, make) perfect. see GREEK for 5046",
+       "note": "teleioo ('make perfect'): the Mosaic sacrifices could never perfect the worshiper's conscience, whereas Christ's single offering has perfected forever those who are sanctified (Heb 10:1, 14)."
+      }
+     ],
+     "cross_refs": [
+      "Rom.11.25-29",
+      "Eph.2.11-16",
+      "Heb.10.14",
+      "2Cor.1.20"
+     ],
+     "reflection_question": "Regardless of which covenant framework a believer holds, what core Christ-centered truths do all three frameworks affirm together?",
+     "do": "Read Heb.8.6 in context alongside the linked cross-references and Strong's terms.",
+     "try": {
+      "label": "Open Heb.8.6",
+      "href": "#/read/Heb/8/6"
+     },
+     "views_differ": {
+      "disputed": true,
+      "label": "Views differ",
+      "topic": "Covenant Theology vs. Dispensationalism vs. Progressive Covenantalism",
+      "summary": "Faithful evangelical traditions hold three main frameworks for relating the biblical covenants, Israel, and the Church.",
+      "views": [
+       {
+        "name": "Covenant Theology (Reformed / Presbyterian)",
+        "summary": "Sees strong unity across Scripture under two overarching covenants—the Covenant of Works (with Adam) and the Covenant of Grace (from Gen 3:15 onward), administered across Noah, Abraham, Moses, David, and the New Covenant. Views the Church as the organic continuation and expansion of true Israel (Gal 3:29; Rom 11:17–24), with OT land promises typologically fulfilled in the New Creation.",
+        "refs": [
+         "Gal.3.29",
+         "Rom.11.17-18",
+         "Heb.11.10"
+        ]
+       },
+       {
+        "name": "Dispensationalism (Classic & Progressive)",
+        "summary": "Emphasizes a grammatical-historical reading of OT prophecies and maintains a clear distinction between national Israel and the Church. Holds that unconditional promises to Abraham and David—including Israel's future national restoration and land—will be literally fulfilled in Christ's millennial kingdom, while Progressive Dispensationalists stress partial inaugurated fulfillment now in Christ.",
+        "refs": [
+         "Gen.17.7-8",
+         "Rom.11.25-29",
+         "Acts.1.6-7"
+        ]
+       },
+       {
+        "name": "Progressive Covenantalism / New Covenant Theology",
+        "summary": "Traces the progression of each historical biblical covenant as pointing directly to Christ as the true Israel and antitype; sees the Mosaic covenant as fulfilled and superseded by the law of Christ (1 Cor 9:21; Heb 8:13), with the Church composed strictly of regenerate New Covenant believers (Jer 31:34).",
+        "refs": [
+         "Heb.8.13",
+         "Jer.31.34",
+         "2Cor.1.20"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "disputed_notes": [
+    {
+     "topic": "Continuity of the Mosaic Law for New Covenant Believers",
+     "disputed": true,
+     "label": "Views differ",
+     "summary": "All faithful Christians agree the ceremonial sacrifices and temple rituals are fulfilled and ended in Christ (Heb 10:1–18), and that believers are called to holy obedience; traditions differ on how the Mosaic law applies today.",
+     "views": [
+      {
+       "name": "Threefold Division (Moral / Civil / Ceremonial)",
+       "summary": "Classical Reformed and Anglican view: ceremonial and Israel's civil laws are fulfilled/expired, while the moral law summarized in the Ten Commandments remains permanently binding as a rule of life.",
+       "refs": [
+        "Matt.5.17-19",
+        "Rom.7.12",
+        "Rom.13.8-10"
+       ]
+      },
+      {
+       "name": "Unified Mosaic Covenant Fulfilled in the Law of Christ",
+       "summary": "Many Baptist, Dispensational, and Progressive Covenantal scholars view the Mosaic code as a single covenant package now superseded by the New Covenant, with God's eternal moral character now mediated through 'the law of Christ' (Gal 6:2; 1 Cor 9:21).",
+       "refs": [
+        "Heb.8.13",
+        "Gal.6.2",
+        "1Cor.9.21"
+       ]
+      }
+     ]
+    },
+    {
+     "topic": "Israel's Future in Romans 11:26 ('All Israel Shall Be Saved')",
+     "disputed": true,
+     "label": "Views differ",
+     "summary": "Faithful interpreters offer three main readings of Paul's phrase 'all Israel shall be saved' in Romans 11:26.",
+     "views": [
+      {
+       "name": "Future Large-Scale Conversion of Ethnic Israel",
+       "summary": "Reads 'Israel' consistently with vv. 11–25 as ethnic Israel, anticipating a future widespread turning of Jewish people to their Messiah before or at Christ's return.",
+       "refs": [
+        "Rom.11.25-29",
+        "Zech.12.10"
+       ]
+      },
+      {
+       "name": "All Elect Jews Across History",
+       "summary": "Reads 'all Israel' as the full complement of the believing Jewish remnant saved across every generation from Pentecost to the Parousia.",
+       "refs": [
+        "Rom.11.5",
+        "Rom.9.6"
+       ]
+      },
+      {
+       "name": "The Whole Redeemed People of God (Jew and Gentile)",
+       "summary": "Reads 'all Israel' as the entire olive tree—both believing Jews and grafted-in Gentiles—saved together in Christ.",
+       "refs": [
+        "Rom.11.17-24",
+        "Gal.6.16"
+       ]
+      }
+     ]
+    }
+   ],
+   "key_takeaways": [
+    "Every major biblical covenant (Noahic, Abrahamic, Mosaic, Davidic, New) advances God's single purpose: 'I will be your God, and ye shall be my people.'",
+    "Jesus Christ is the true Seed of Abraham, the spotless Passover and Sinai sacrifice, the eternal Son of David, and the Mediator of the New Covenant.",
+    "Hebrews 8–10 demonstrates that Christ's once-for-all sacrifice achieves what animal blood could only foreshadow: full forgiveness and a cleansed conscience.",
+    "Understanding Covenant Theology, Dispensationalism, and Progressive Covenantalism fairly helps teachers and students read the whole Bible with clarity and grace."
+   ]
+  },
+  {
+   "id": "end-times-and-hope",
+   "title": "End Times & Hope: The Return of Christ and the Age to Come",
+   "subtitle": "Christ's visible return, bodily resurrection, final judgment, New Heavens and New Earth, and a fair guide to millennial and tribulation views",
+   "category": "doctrine",
+   "level": "deep",
+   "estimated_minutes": 60,
+   "summary": "Biblical eschatology is not designed to fuel speculation or division; it is given to anchor the church in unshakable hope and holy living. Across all orthodox Christian traditions, Scripture is crystal clear on the great certainties—Christ's personal, visible return, the bodily resurrection of the dead, the final judgment, and the renewal of all creation—while faithful believers hold differing interpretations on the millennium and the timing of the tribulation.",
+   "key_doctrines": [
+    "The Personal, Visible, Bodily Return of Christ (Acts 1:11; 1 Thess 4:16)",
+    "The Intermediate State and the Bodily Resurrection of the Dead (2 Cor 5:8; 1 Cor 15:51–54)",
+    "The Final Judgment and Eternal Destinies (Matt 25:31–46; Rev 20:11–15)",
+    "The Millennium (Rev 20:1–6) & Faithful Views Compared",
+    "New Heavens, New Earth, and the Dwelling of God with Humanity (Rev 21:1–5)",
+    "Living Watchfully and Hopefully in the Present Age (Titus 2:11–14; 2 Pet 3:11–14)"
+   ],
+   "related_typology_chains": [
+    "firstfruits",
+    "trumpet",
+    "bride",
+    "tree-of-life",
+    "deliverer-from-zion"
+   ],
+   "steps": [
+    {
+     "step_num": 1,
+     "id": "esch-already-not-yet",
+     "title": "Inaugurated Eschatology: Already and Not Yet",
+     "ref": "Heb.1.2",
+     "refs": [
+      "Heb.1.2",
+      "1John.2.18",
+      "Rom.8.23"
+     ],
+     "kjv_quote": "Hath in these last days spoken unto us by his Son, whom he hath appointed heir of all things, by whom also he made the worlds;",
+     "kjv_quotes": [
+      {
+       "ref": "Heb.1.2",
+       "text": "Hath in these last days spoken unto us by his Son, whom he hath appointed heir of all things, by whom also he made the worlds;"
+      },
+      {
+       "ref": "1John.2.18",
+       "text": "Little children, it is the last time: and as ye have heard that antichrist shall come, even now are there many antichrists; whereby we know that it is the last time."
+      },
+      {
+       "ref": "Rom.8.23",
+       "text": "And not only they, but ourselves also, which have the firstfruits of the Spirit, even we ourselves groan within ourselves, waiting for the adoption, to wit, the redemption of our body."
+      }
+     ],
+     "teaching_note": "In the New Testament, 'the last days' did not wait for the twenty-first century—they began with the first coming, death, resurrection, and Spirit-outpouring of Jesus Christ (Acts 2:17; Heb 1:2; 1 Cor 10:11). Believers already taste the powers of the age to come through the indwelling Spirit (the 'firstfruits' and 'earnest', Rom 8:23; Eph 1:14), yet we still groan for the 'not yet'—the redemption of our bodies and the renewal of creation.",
+     "strongs_anchors": [
+      {
+       "id": "G536",
+       "lemma": "ἀπαρχή",
+       "transliteration": "aparche",
+       "pronunciation": "ap-ar-khay'",
+       "gloss": "from a compound of 575 and 756; a beginning of sacrifice, i.e. the (Jewish) first-fruit (figuratively):--first-fruits. see GREEK for 575 see GREEK for 756",
+       "note": "aparche ('firstfruits'): the Spirit now—and Christ's resurrection (1 Cor 15:20)—guarantees the full harvest to come."
+      },
+      {
+       "id": "G1680",
+       "lemma": "ἐλπίς",
+       "transliteration": "elpis",
+       "pronunciation": "el-pece'",
+       "gloss": "from a primary elpo (to anticipate, usually with pleasure); expectation (abstractly or concretely) or confidence:--faith, hope.",
+       "note": "elpis ('hope'): not wishful thinking, but confident, settled expectation grounded in God's promise."
+      }
+     ],
+     "cross_refs": [
+      "Acts.2.17",
+      "1Cor.10.11",
+      "Eph.1.14",
+      "Heb.6.5"
+     ],
+     "reflection_question": "How does the 'already / not yet' tension guard us against both despair over present suffering and over-realized triumphalism?",
+     "do": "Read Heb.1.2 in context alongside the linked cross-references and Strong's terms.",
+     "try": {
+      "label": "Open Heb.1.2",
+      "href": "#/read/Heb/1/2"
+     }
+    },
+    {
+     "step_num": 2,
+     "id": "esch-second-coming",
+     "title": "The Personal, Visible, Glorious Return of Christ",
+     "ref": "Acts.1.11",
+     "refs": [
+      "Acts.1.11",
+      "1Thess.4.16-17",
+      "Rev.1.7"
+     ],
+     "kjv_quote": "Which also said, Ye men of Galilee, why stand ye gazing up into heaven? this same Jesus, which is taken up from you into heaven, shall so come in like manner as ye have seen him go into heaven.",
+     "kjv_quotes": [
+      {
+       "ref": "Acts.1.11",
+       "text": "Which also said, Ye men of Galilee, why stand ye gazing up into heaven? this same Jesus, which is taken up from you into heaven, shall so come in like manner as ye have seen him go into heaven."
+      },
+      {
+       "ref": "1Thess.4.16-17",
+       "text": "For the Lord himself shall descend from heaven with a shout, with the voice of the archangel, and with the trump of God: and the dead in Christ shall rise first: Then we which are alive and remain shall be caught up together with them in the clouds, to meet the Lord in the air: and so shall we ever be with the Lord."
+      },
+      {
+       "ref": "Rev.1.7",
+       "text": "Behold, he cometh with clouds; and every eye shall see him, and they also which pierced him: and all kindreds of the earth shall wail because of him. Even so, Amen."
+      }
+     ],
+     "teaching_note": "The centerpiece of Christian hope is not merely a place, but a Person: 'this same Jesus, which is taken up from you into heaven, shall so come in like manner as ye have seen him go into heaven' (Acts 1:11). His return (parousia) will be personal, bodily, visible to all (Rev 1:7; Matt 24:27, 30), and unmistakable. Because no one knows the day or hour (Matt 24:36), date-setting is explicitly forbidden; watchfulness and faithfulness are commanded.",
+     "strongs_anchors": [
+      {
+       "id": "G3952",
+       "lemma": "παρουσία",
+       "transliteration": "parousia",
+       "pronunciation": "par-oo-see'-ah",
+       "gloss": "from the present participle of 3918; a being near, i.e. advent (often, return; specially, of Christ to punish Jerusalem, or finally the wicked); (by implication) physically, aspect:--coming, presence. see GREEK for 3918",
+       "note": "parousia ('coming'): used in the ancient world for the royal arrival and presence of a king; the primary NT term for Christ's return."
+      },
+      {
+       "id": "G601",
+       "lemma": "ἀποκαλύπτω",
+       "transliteration": "apokalupto",
+       "pronunciation": "ap-ok-al-oop'-to",
+       "gloss": "from 575 and 2572; to take off the cover, i.e. disclose:--reveal. see GREEK for 575 see GREEK for 2572",
+       "note": "apokalupto ('reveal'): His return unveils His glory before the entire universe (1 Pet 1:7; 2 Thess 1:7)."
+      }
+     ],
+     "cross_refs": [
+      "Matt.24.30",
+      "Matt.24.36",
+      "2Thess.1.7-10",
+      "Titus.2.13"
+     ],
+     "reflection_question": "Why do Jesus' words in Matthew 24:36 ('of that day and hour knoweth no man') rebuke sensational date-setting while still calling for urgent readiness?",
+     "do": "Read Acts.1.11 in context alongside the linked cross-references and Strong's terms.",
+     "try": {
+      "label": "Open Acts.1.11",
+      "href": "#/read/Acts/1/11"
+     }
+    },
+    {
+     "step_num": 3,
+     "id": "esch-resurrection",
+     "title": "The Intermediate State and the Bodily Resurrection of the Dead",
+     "ref": "1Cor.15.51-52",
+     "refs": [
+      "1Cor.15.51-52",
+      "2Cor.5.8",
+      "John.5.28-29"
+     ],
+     "kjv_quote": "Behold, I shew you a mystery; We shall not all sleep, but we shall all be changed, In a moment, in the twinkling of an eye, at the last trump: for the trumpet shall sound, and the dead shall be raised incorruptible, and we shall be changed.",
+     "kjv_quotes": [
+      {
+       "ref": "1Cor.15.51-52",
+       "text": "Behold, I shew you a mystery; We shall not all sleep, but we shall all be changed, In a moment, in the twinkling of an eye, at the last trump: for the trumpet shall sound, and the dead shall be raised incorruptible, and we shall be changed."
+      },
+      {
+       "ref": "2Cor.5.8",
+       "text": "We are confident, I say, and willing rather to be absent from the body, and to be present with the Lord."
+      },
+      {
+       "ref": "John.5.28-29",
+       "text": "Marvel not at this: for the hour is coming, in the which all that are in the graves shall hear his voice, And shall come forth; they that have done good, unto the resurrection of life; and they that have done evil, unto the resurrection of damnation."
+      }
+     ],
+     "teaching_note": "Scripture comforts grieving believers with a two-stage hope. At death, believers depart consciously 'to be with Christ; which is far better' (Phil 1:23; 2 Cor 5:8). Yet the disembodied intermediate state is not the final goal. At Christ's return, the dead in Christ will be raised bodily in imperishable, glorified bodies modeled after the risen Lord (1 Cor 15:42–54; Phil 3:20–21). Jesus affirms a universal resurrection of both the righteous and the wicked (John 5:28–29; Dan 12:2).",
+     "strongs_anchors": [
+      {
+       "id": "G386",
+       "lemma": "ἀνάστασις",
+       "transliteration": "anastasis",
+       "pronunciation": "an-as'-tas-is",
+       "gloss": "from 450; a standing up again, i.e. (literally) a resurrection from death (individual, genitive case or by implication, (its author)), or (figuratively) a (moral) recovery (of spiritual truth):--raised to life again, resurrection, rise from the dead, that should rise, rising again. see GREEK for 450",
+       "note": "anastasis ('resurrection'): a literal standing up again of the dead body, transformed and immortalized."
+      },
+      {
+       "id": "G2837",
+       "lemma": "κοιμάομαι",
+       "transliteration": "koimao",
+       "pronunciation": "koy-mah'-o",
+       "gloss": "from 2749; to put to sleep, i.e. (passively or reflexively) to slumber; figuratively, to decease:--(be a-, fall a-, fall on) sleep, be dead. see GREEK for 2749",
+       "note": "koimao ('sleep'): tender NT metaphor for the death of a believer's body, awaiting the morning of resurrection (1 Thess 4:13–14)."
+      }
+     ],
+     "cross_refs": [
+      "Phil.1.23",
+      "Phil.3.20-21",
+      "Dan.12.2",
+      "1Thess.4.13-14"
+     ],
+     "reflection_question": "Why is the biblical promise of BODILY resurrection so much richer than the popular idea of floating forever as disembodied spirits?",
+     "do": "Read 1Cor.15.51-52 in context alongside the linked cross-references and Strong's terms.",
+     "try": {
+      "label": "Open 1Cor.15.51-52",
+      "href": "#/read/1Cor/15/51"
+     }
+    },
+    {
+     "step_num": 4,
+     "id": "esch-millennium-views",
+     "title": "The Thousand Years (Revelation 20) & Faithful Christian Views",
+     "ref": "Rev.20.4",
+     "refs": [
+      "Rev.20.4",
+      "Rev.20.6",
+      "1Cor.15.24-25"
+     ],
+     "kjv_quote": "And I saw thrones, and they sat upon them, and judgment was given unto them: and I saw the souls of them that were beheaded for the witness of Jesus, and for the word of God, and which had not worshipped the beast, neither his image, neither had received his mark upon their foreheads, or in their hands; and they lived and reigned with Christ a thousand years.",
+     "kjv_quotes": [
+      {
+       "ref": "Rev.20.4",
+       "text": "And I saw thrones, and they sat upon them, and judgment was given unto them: and I saw the souls of them that were beheaded for the witness of Jesus, and for the word of God, and which had not worshipped the beast, neither his image, neither had received his mark upon their foreheads, or in their hands; and they lived and reigned with Christ a thousand years."
+      },
+      {
+       "ref": "Rev.20.6",
+       "text": "Blessed and holy is he that hath part in the first resurrection: on such the second death hath no power, but they shall be priests of God and of Christ, and shall reign with him a thousand years."
+      },
+      {
+       "ref": "1Cor.15.24-25",
+       "text": "Then cometh the end, when he shall have delivered up the kingdom to God, even the Father; when he shall have put down all rule and all authority and power. For he must reign, till he hath put all enemies under his feet."
+      }
+     ],
+     "teaching_note": "Revelation 20:1–6 speaks six times of a 'thousand years' during which Satan is bound and the saints reign with Christ. Because Revelation is written in richly symbolic apocalyptic literature and links to Old Testament kingdom prophecies, godly, Scripture-honoring Christians have historically held three major views of the millennium. All three confess Christ's literal, visible return, bodily resurrection, final judgment, and eternal kingdom.",
+     "strongs_anchors": [
+      {
+       "id": "G2362",
+       "lemma": "θρόνος",
+       "transliteration": "thronos",
+       "pronunciation": "thron'-os",
+       "gloss": "from thrao (to sit); a stately seat (\"throne\"); by implication, power or (concretely) a potentate:--seat, throne.",
+       "note": "thronos ('throne'): Rev 20:4 opens with 'I saw thrones', underscoring Christ's sovereign rule shared with His faithful martyrs."
+      }
+     ],
+     "cross_refs": [
+      "Rev.20.1-6",
+      "Isa.11.6-9",
+      "Isa.65.17-25",
+      "2Pet.3.8"
+     ],
+     "reflection_question": "How does recognizing what all three millennial views share help teachers handle Revelation 20 with conviction yet Christian charity?",
+     "do": "Read Rev.20.4 in context alongside the linked cross-references and Strong's terms.",
+     "try": {
+      "label": "Open Rev.20.4",
+      "href": "#/read/Rev/20/4"
+     },
+     "views_differ": {
+      "disputed": true,
+      "label": "Views differ",
+      "topic": "Premillennialism vs. Amillennialism vs. Postmillennialism",
+      "summary": "Faithful, Bible-believing Christians hold three main positions on the millennium of Revelation 20.",
+      "views": [
+       {
+        "name": "Premillennialism (Historic & Dispensational)",
+        "summary": "Holds that Christ returns visibly BEFORE ('pre-') a literal 1,000-year earthly reign of righteousness and peace (Rev 19:11–20:6), after which comes the final rebellion, Great White Throne judgment, and New Creation. Historic Premillennialism sees the Church passing through the tribulation; Dispensational Premillennialism generally distinguishes Israel and the Church and often holds a pretribulational rapture.",
+        "refs": [
+         "Rev.19.11-16",
+         "Rev.20.1-6",
+         "Isa.11.6-9"
+        ]
+       },
+       {
+        "name": "Amillennialism (Realized Millennialism)",
+        "summary": "Holds that the 'thousand years' of Revelation 20 is symbolic for the entire present church age between Christ's first and second comings—during which Satan is bound from deceiving the nations (cf. Matt 12:29; Col 2:15) and departed saints reign with Christ in heaven. Christ's single return brings the general resurrection, final judgment, and New Heavens and New Earth.",
+        "refs": [
+         "Matt.12.29",
+         "John.5.28-29",
+         "2Pet.3.10-13"
+        ]
+       },
+       {
+        "name": "Postmillennialism",
+        "summary": "Holds that Christ returns visibly AFTER ('post-') an extended era of global gospel advance in which the Great Commission bears extraordinary fruit among the nations through the power of the Spirit and the preaching of the Word (Matt 13:31–33; Ps 72:8–11; 1 Cor 15:25), followed by His return, resurrection, and final judgment.",
+        "refs": [
+         "Matt.13.31-33",
+         "Ps.72.8-11",
+         "1Cor.15.25"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "step_num": 5,
+     "id": "esch-final-judgment",
+     "title": "The Final Judgment: Perfect Justice and Christ Our Advocate",
+     "ref": "Rev.20.11-12",
+     "refs": [
+      "Rev.20.11-12",
+      "2Cor.5.10",
+      "Matt.25.31-34"
+     ],
+     "kjv_quote": "And I saw a great white throne, and him that sat on it, from whose face the earth and the heaven fled away; and there was found no place for them. And I saw the dead, small and great, stand before God; and the books were opened: and another book was opened, which is the book of life: and the dead were judged out of those things which were written in the books, according to their works.",
+     "kjv_quotes": [
+      {
+       "ref": "Rev.20.11-12",
+       "text": "And I saw a great white throne, and him that sat on it, from whose face the earth and the heaven fled away; and there was found no place for them. And I saw the dead, small and great, stand before God; and the books were opened: and another book was opened, which is the book of life: and the dead were judged out of those things which were written in the books, according to their works."
+      },
+      {
+       "ref": "2Cor.5.10",
+       "text": "For we must all appear before the judgment seat of Christ; that every one may receive the things done in his body, according to that he hath done, whether it be good or bad."
+      },
+      {
+       "ref": "Matt.25.31-34",
+       "text": "When the Son of man shall come in his glory, and all the holy angels with him, then shall he sit upon the throne of his glory: And before him shall be gathered all nations: and he shall separate them one from another, as a shepherd divideth his sheep from the goats: And he shall set the sheep on his right hand, but the goats on the left. Then shall the King say unto them on his right hand, Come, ye blessed of my Father, inherit the kingdom prepared for you from the foundation of the world:"
+      }
+     ],
+     "teaching_note": "History does not drift into meaninglessness; every secret deed and every injustice will be brought before the righteous Judge, Jesus Christ (Acts 17:31; Rom 2:16). Unbelievers face the Great White Throne where works are weighed and those not written in the book of life are cast into the lake of fire (Rev 20:11–15). Believers also appear before the judgment seat (bema) of Christ (2 Cor 5:10; 1 Cor 3:12–15)—not for condemnation (Rom 8:1), which Christ already bore, but for commendation and gracious reward.",
+     "strongs_anchors": [
+      {
+       "id": "G2920",
+       "lemma": "κρίσις",
+       "transliteration": "krisis",
+       "pronunciation": "kree'-sis",
+       "gloss": "decision (subjectively or objectively, for or against); by extension, a tribunal; by implication, justice (especially, divine law):--accusation, condemnation, damnation, judgment.",
+       "note": "krisis ('judgment'): God's final, infallible verdict vindicating His holiness and His persecuted people."
+      },
+      {
+       "id": "G2362",
+       "lemma": "θρόνος",
+       "transliteration": "thronos",
+       "pronunciation": "thron'-os",
+       "gloss": "from thrao (to sit); a stately seat (\"throne\"); by implication, power or (concretely) a potentate:--seat, throne.",
+       "note": "thronos ('throne'): the emblem of absolute divine sovereignty in Revelation (occurring over 40 times)."
+      }
+     ],
+     "cross_refs": [
+      "Acts.17.31",
+      "1Cor.3.12-15",
+      "Rom.8.1",
+      "Rev.20.15"
+     ],
+     "reflection_question": "Why is the certainty of final judgment actually GOOD news for suffering and oppressed believers around the world?",
+     "do": "Read Rev.20.11-12 in context alongside the linked cross-references and Strong's terms.",
+     "try": {
+      "label": "Open Rev.20.11-12",
+      "href": "#/read/Rev/20/11"
+     }
+    },
+    {
+     "step_num": 6,
+     "id": "esch-new-creation",
+     "title": "New Heavens and New Earth: God Dwelling With His People Forever",
+     "ref": "Rev.21.1-4",
+     "refs": [
+      "Rev.21.1-4",
+      "Rev.21.1",
+      "Rev.21.3",
+      "Rev.21.4",
+      "2Pet.3.13"
+     ],
+     "kjv_quote": "And I saw a new heaven and a new earth: for the first heaven and the first earth were passed away; and there was no more sea. And I John saw the holy city, new Jerusalem, coming down from God out of heaven, prepared as a bride adorned for her husband. And I heard a great voice out of heaven saying, Behold, the tabernacle of God is with men, and he will dwell with them, and they shall be his people, and God himself shall be with them, and be their God. And God shall wipe away all tears from their eyes; and there shall be no more death, neither sorrow, nor crying, neither shall there be any more pain: for the former things are passed away.",
+     "kjv_quotes": [
+      {
+       "ref": "Rev.21.1-4",
+       "text": "And I saw a new heaven and a new earth: for the first heaven and the first earth were passed away; and there was no more sea. And I John saw the holy city, new Jerusalem, coming down from God out of heaven, prepared as a bride adorned for her husband. And I heard a great voice out of heaven saying, Behold, the tabernacle of God is with men, and he will dwell with them, and they shall be his people, and God himself shall be with them, and be their God. And God shall wipe away all tears from their eyes; and there shall be no more death, neither sorrow, nor crying, neither shall there be any more pain: for the former things are passed away."
+      },
+      {
+       "ref": "Rev.21.1",
+       "text": "And I saw a new heaven and a new earth: for the first heaven and the first earth were passed away; and there was no more sea."
+      },
+      {
+       "ref": "Rev.21.3",
+       "text": "And I heard a great voice out of heaven saying, Behold, the tabernacle of God is with men, and he will dwell with them, and they shall be his people, and God himself shall be with them, and be their God."
+      },
+      {
+       "ref": "Rev.21.4",
+       "text": "And God shall wipe away all tears from their eyes; and there shall be no more death, neither sorrow, nor crying, neither shall there be any more pain: for the former things are passed away."
+      },
+      {
+       "ref": "2Pet.3.13",
+       "text": "Nevertheless we, according to his promise, look for new heavens and a new earth, wherein dwelleth righteousness."
+      }
+     ],
+     "teaching_note": "The Bible ends where it began—only infinitely better. Not an escape from physical creation, but a renewed heaven and a renewed earth (kainos, renewed in quality, Rev 21:1; Rom 8:21) in which righteousness dwells (2 Pet 3:13). The climax of Revelation 21 is not the streets of gold; it is verse 3: 'Behold, the tabernacle of God is with men, and he will dwell with them.' Every tear wiped away, death abolished, the curse reversed (Rev 22:3), and the redeemed beholding His face forever (Rev 22:4).",
+     "strongs_anchors": [
+      {
+       "id": "G2537",
+       "lemma": "καινός",
+       "transliteration": "kainos",
+       "pronunciation": "kahee-nos'",
+       "gloss": "of uncertain affinity; new (especially in freshness; while 3501 is properly so with respect to age:--new. see GREEK for 3501",
+       "note": "kainos ('new'): denotes freshness and renewal of quality rather than mere chronological newness."
+      },
+      {
+       "id": "G3772",
+       "lemma": "οὐρανός",
+       "transliteration": "ouranos",
+       "pronunciation": "oo-ran-os'",
+       "gloss": "perhaps from the same as 3735 (through the idea of elevation); the sky; by extension, heaven (as the abode of God); by implication, happiness, power, eternity; specially, the Gospel (Christianity):--air, heaven(-ly), sky. see GREEK for 3735",
+       "note": "ouranos ('heaven'): heaven descends to unite with a purified earth—God's dwelling with humanity."
+      },
+      {
+       "id": "G1093",
+       "lemma": "γῆ",
+       "transliteration": "ge",
+       "pronunciation": "ghay",
+       "gloss": "contracted from a primary word; soil; by extension a region, or the solid part or the whole of the terrene globe (including the occupants in each application):--country, earth(-ly), ground, land, world.",
+       "note": "ge ('earth'): God redeems and renews physical creation rather than discarding it."
+      }
+     ],
+     "cross_refs": [
+      "Isa.65.17",
+      "Rom.8.19-23",
+      "Rev.22.1-5"
+     ],
+     "reflection_question": "How does Revelation 21:1–5 correct the misconception that heaven is an ethereal, boring escape rather than the joyful renewal of creation in God's presence?",
+     "do": "Read Rev.21.1-4 in context alongside the linked cross-references and Strong's terms.",
+     "try": {
+      "label": "Open Rev.21.1-4",
+      "href": "#/read/Rev/21/1"
+     }
+    },
+    {
+     "step_num": 7,
+     "id": "esch-living-in-hope",
+     "title": "Practical Eschatology: Holiness, Courage, and Gospel Urgency",
+     "ref": "2Pet.3.11-12",
+     "refs": [
+      "2Pet.3.11-12",
+      "Titus.2.12-13",
+      "1John.3.2-3"
+     ],
+     "kjv_quote": "Seeing then that all these things shall be dissolved, what manner of persons ought ye to be in all holy conversation and godliness, Looking for and hasting unto the coming of the day of God, wherein the heavens being on fire shall be dissolved, and the elements shall melt with fervent heat?",
+     "kjv_quotes": [
+      {
+       "ref": "2Pet.3.11-12",
+       "text": "Seeing then that all these things shall be dissolved, what manner of persons ought ye to be in all holy conversation and godliness, Looking for and hasting unto the coming of the day of God, wherein the heavens being on fire shall be dissolved, and the elements shall melt with fervent heat?"
+      },
+      {
+       "ref": "Titus.2.12-13",
+       "text": "Teaching us that, denying ungodliness and worldly lusts, we should live soberly, righteously, and godly, in this present world; Looking for that blessed hope, and the glorious appearing of the great God and our Saviour Jesus Christ;"
+      },
+      {
+       "ref": "1John.3.2-3",
+       "text": "Beloved, now are we the sons of God, and it doth not yet appear what we shall be: but we know that, when he shall appear, we shall be like him; for we shall see him as he is. And every man that hath this hope in him purifieth himself, even as he is pure."
+      }
+     ],
+     "teaching_note": "In Scripture, prophecy is always ethical. Peter does not ask, 'What chart should you draw?' He asks, 'What manner of persons ought ye to be in all holy conversation and godliness, looking for and hasting unto the coming of the day of God?' (2 Pet 3:11–12). John adds, 'every man that hath this hope in him purifieth himself, even as he is pure' (1 John 3:3). True eschatology produces steadfast labor (1 Cor 15:58), comfort in grief (1 Thess 4:18), and missionary urgency until the King returns.",
+     "strongs_anchors": [
+      {
+       "id": "G4328",
+       "lemma": "προσδοκάω",
+       "transliteration": "prosdokao",
+       "pronunciation": "pros-dok-ah'-o",
+       "gloss": "from 4314 and dokeuo (to watch); to anticipate (in thought, hope or fear); by implication, to await:--(be in) expect(-ation), look (for), when looked, tarry, wait for. see GREEK for 4314",
+       "note": "prosdokao ('looking for'): active, eager, watchful anticipation of Christ's appearing."
+      }
+     ],
+     "cross_refs": [
+      "1Cor.15.58",
+      "1Thess.4.18",
+      "1Thess.5.6-8",
+      "Rev.22.20"
+     ],
+     "reflection_question": "What concrete habits of holiness, comfort, or evangelism should grow in a church that truly lives 'looking for that blessed hope' (Titus 2:13)?",
+     "do": "Read 2Pet.3.11-12 in context alongside the linked cross-references and Strong's terms.",
+     "try": {
+      "label": "Open 2Pet.3.11-12",
+      "href": "#/read/2Pet/3/11"
+     }
+    }
+   ],
+   "disputed_notes": [
+    {
+     "topic": "Timing of the Rapture in Relation to the Great Tribulation",
+     "disputed": true,
+     "label": "Views differ",
+     "summary": "All orthodox Christians affirm the catching up ('rapture', from Latin rapio / Greek harpazo in 1 Thess 4:17) of living believers to meet the returning Lord. Faithful scholars differ on its timing relative to the final tribulation.",
+     "views": [
+      {
+       "name": "Pretribulational View",
+       "summary": "Holds that Christ catches up the Church before a future seven-year tribulation (1 Thess 1:10; 5:9; Rev 3:10), returning with His saints seven years later in glory (Rev 19:11–14).",
+       "refs": [
+        "1Thess.4.16-17",
+        "1Thess.5.9",
+        "Rev.3.10"
+       ]
+      },
+      {
+       "name": "Posttribulational View (Historic Premil, Amil, Postmil)",
+       "summary": "Holds that the Church remains on earth through the tribulation (preserved spiritually from God's wrath) and is caught up to meet Christ in the air to escort Him back to earth at His single visible coming (Matt 24:29–31; 2 Thess 2:1–8).",
+       "refs": [
+        "Matt.24.29-31",
+        "2Thess.2.1-4",
+        "1Thess.4.16-17"
+       ]
+      },
+      {
+       "name": "Midtribulational / Pre-Wrath View",
+       "summary": "Distinguishes Satan's persecution of believers from God's final outpouring of eschatological wrath, placing the rapture within the final period before the bowls of God's wrath.",
+       "refs": [
+        "Matt.24.21-22",
+        "Rev.6.16-17",
+        "1Thess.5.9"
+       ]
+      }
+     ]
+    },
+    {
+     "topic": "Nature of Eternal Punishment (Traditional Conscious Torment vs. Conditional Immortality)",
+     "disputed": true,
+     "label": "Views differ",
+     "summary": "All orthodox Christians affirm the reality and finality of final judgment and eternal separation from God for the unrepentant; evangelical scholars have discussed two main readings of the biblical imagery of hell.",
+     "views": [
+      {
+       "name": "Traditional View (Eternal Conscious Punishment)",
+       "summary": "The historic majority view of the church: understands 'everlasting punishment' (Matt 25:46) and 'tormented day and night for ever and ever' (Rev 20:10; 14:11) as unending conscious exclusion from God's gracious presence.",
+       "refs": [
+        "Matt.25.46",
+        "Rev.20.10",
+        "2Thess.1.9"
+       ]
+      },
+      {
+       "name": "Conditional Immortality / Annihilationism",
+       "summary": "Held by a minority of evangelicals: reads 'perish', 'eternal destruction', and 'second death' (John 3:16; 2 Thess 1:9; Rev 20:14) as indicating that immortality is a gift only to the redeemed and that the final judgment culminates in irreversible extinction of being.",
+       "refs": [
+        "Matt.10.28",
+        "Rom.6.23",
+        "Rev.20.14"
+       ]
+      }
+     ]
+    }
+   ],
+   "key_takeaways": [
+    "Every orthodox Christian confesses the personal, visible return of Christ, the bodily resurrection of the dead, the final judgment, and the New Heavens and New Earth.",
+    "Premillennialism, Amillennialism, and Postmillennialism are faithful intra-Christian interpretations of Revelation 20 and prophetic chronology—never tests of orthodoxy.",
+    "Biblical eschatology is intensely practical: it fuels holiness (2 Pet 3:11), comfort in grief (1 Thess 4:18), and steadfast gospel labor (1 Cor 15:58)."
+   ]
+  },
+  {
+   "id": "apologetics-scripture-resurrection",
+   "title": "Apologetics: The Reliability of Scripture & the Resurrection of Christ",
+   "subtitle": "Giving a reasoned, Scripture-grounded defense of Christian faith: inspiration, fulfilled prophecy, apostolic eyewitnesses, and answering objections",
+   "category": "apologetics",
+   "level": "deep",
+   "estimated_minutes": 60,
+   "summary": "Christian faith is not a blind leap in the dark; it rests on what God has spoken in Scripture and acted in public history—supremely the bodily resurrection of Jesus of Nazareth. Anchored in 1 Peter 3:15, this study path equips believers and teachers to defend the inspiration and trustworthiness of the Bible, trace fulfilled Messianic prophecy, examine the eyewitness testimony of 1 Corinthians 15 and the Gospels, and answer common objections directly from Scripture.",
+   "key_doctrines": [
+    "The Biblical Mandate and Spirit of Apologetics (1 Pet 3:15; Jude 1:3)",
+    "Divine Inspiration and Authority of Scripture (2 Tim 3:16; 2 Pet 1:20–21)",
+    "Fulfilled Messianic Prophecy (Isa 53; Ps 22; Mic 5:2)",
+    "Apostolic Eyewitness Testimony & Early Creedal Tradition (1 Cor 15:1–8; Luke 1:1–4)",
+    "The Empty Tomb, Post-Resurrection Appearances, and Transformed Witnesses",
+    "Answering Common Objections (Myth, Hallucination, Stolen Body, Alleged Contradictions)"
+   ],
+   "related_typology_chains": [
+    "born-in-bethlehem",
+    "pierced-hands-and-feet",
+    "wounded-for-our-transgressions",
+    "not-see-corruption",
+    "raised-the-third-day",
+    "seventy-weeks"
+   ],
+   "steps": [
+    {
+     "step_num": 1,
+     "id": "apol-mandate",
+     "title": "The Biblical Mandate: Reasoned Defense With Meekness and Fear",
+     "ref": "1Pet.3.15",
+     "refs": [
+      "1Pet.3.15",
+      "Acts.17.2-3",
+      "Jude.1.3"
+     ],
+     "kjv_quote": "But sanctify the Lord God in your hearts: and be ready always to give an answer to every man that asketh you a reason of the hope that is in you with meekness and fear:",
+     "kjv_quotes": [
+      {
+       "ref": "1Pet.3.15",
+       "text": "But sanctify the Lord God in your hearts: and be ready always to give an answer to every man that asketh you a reason of the hope that is in you with meekness and fear:"
+      },
+      {
+       "ref": "Acts.17.2-3",
+       "text": "And Paul, as his manner was, went in unto them, and three sabbath days reasoned with them out of the scriptures, Opening and alleging, that Christ must needs have suffered, and risen again from the dead; and that this Jesus, whom I preach unto you, is Christ."
+      },
+      {
+       "ref": "Jude.1.3",
+       "text": "Beloved, when I gave all diligence to write unto you of the common salvation, it was needful for me to write unto you, and exhort you that ye should earnestly contend for the faith which was once delivered unto the saints."
+      }
+     ],
+     "teaching_note": "Apologetics (apologia, a reasoned legal defense) is not an optional hobby for philosophers; it is a command for every believer. First Peter 3:15 places the Lordship of Christ in the heart first ('sanctify the Lord God in your hearts'), then calls for readiness to give 'an answer to every man that asketh you a reason of the hope that is in you', and finally governs our tone: 'with meekness and fear [reverence].' In Acts 17:2–3, Paul models this by reasoning from the Scriptures, opening and alleging that Christ had to suffer and rise.",
+     "strongs_anchors": [
+      {
+       "id": "G627",
+       "lemma": "ἀπολογία",
+       "transliteration": "apologia",
+       "pronunciation": "ap-ol-og-ee'-ah",
+       "gloss": "from the same as 626; a plea (\"apology\"):--answer (for self), clearing of self, defence. see GREEK for 626",
+       "note": "apologia ('answer' / 'defense'): a reasoned, orderly presentation of the grounds for faith—never an apology for believing."
+      },
+      {
+       "id": "G1680",
+       "lemma": "ἐλπίς",
+       "transliteration": "elpis",
+       "pronunciation": "el-pece'",
+       "gloss": "from a primary elpo (to anticipate, usually with pleasure); expectation (abstractly or concretely) or confidence:--faith, hope.",
+       "note": "elpis ('hope'): Christian apologetics defends a living, visible hope that provokes honest questions from outsiders."
+      }
+     ],
+     "cross_refs": [
+      "Col.4.5-6",
+      "2Cor.10.4-5",
+      "Acts.26.25-26"
+     ],
+     "reflection_question": "Why does 1 Peter 3:15 link Christ's lordship in the heart and a gentle, respectful manner directly to giving a reasoned defense?",
+     "do": "Read 1Pet.3.15 in context alongside the linked cross-references and Strong's terms.",
+     "try": {
+      "label": "Open 1Pet.3.15",
+      "href": "#/read/1Pet/3/15"
+     }
+    },
+    {
+     "step_num": 2,
+     "id": "apol-scripture-inspiration",
+     "title": "God-Breathed Scripture: Inspiration, Dual Authorship, and Reliability",
+     "ref": "2Tim.3.16",
+     "refs": [
+      "2Tim.3.16",
+      "2Pet.1.20-21",
+      "John.10.35"
+     ],
+     "kjv_quote": "All scripture is given by inspiration of God, and is profitable for doctrine, for reproof, for correction, for instruction in righteousness:",
+     "kjv_quotes": [
+      {
+       "ref": "2Tim.3.16",
+       "text": "All scripture is given by inspiration of God, and is profitable for doctrine, for reproof, for correction, for instruction in righteousness:"
+      },
+      {
+       "ref": "2Pet.1.20-21",
+       "text": "Knowing this first, that no prophecy of the scripture is of any private interpretation. For the prophecy came not in old time by the will of man: but holy men of God spake as they were moved by the Holy Ghost."
+      },
+      {
+       "ref": "John.10.35",
+       "text": "If he called them gods, unto whom the word of God came, and the scripture cannot be broken;"
+      }
+     ],
+     "teaching_note": "Second Timothy 3:16 declares that 'all scripture is given by inspiration of God' (theopneustos—literally 'God-breathed'). Second Peter 1:20–21 explains the mechanism: 'holy men of God spake as they were moved [borne along] by the Holy Ghost.' God did not erase the human authors' vocabularies or historical settings, yet He sovereignly guided them so that what Scripture says, God says. Jesus Himself treated the Old Testament as indestructible truth: 'the scripture cannot be broken' (John 10:35).",
+     "strongs_anchors": [
+      {
+       "id": "G2315",
+       "lemma": "θεόπνευστος",
+       "transliteration": "theopneustos",
+       "pronunciation": "theh-op'-nyoo-stos",
+       "gloss": "from 2316 and a presumed derivative of 4154; divinely breathed in:--given by inspiration of God. see GREEK for 2316 see GREEK for 4154",
+       "note": "theopneustos ('given by inspiration of God'): breathed out by God—pointing to Scripture's divine origin and consequent authority."
+      },
+      {
+       "id": "G1124",
+       "lemma": "γραφή",
+       "transliteration": "graphe",
+       "pronunciation": "graf-ay'",
+       "gloss": "a document, i.e. holy Writ (or its contents or a statement in it):--scripture.",
+       "note": "graphe ('scripture'): the written sacred text, used by Jesus and the apostles as the decisive court of appeal."
+      }
+     ],
+     "cross_refs": [
+      "Ps.19.7-9",
+      "Ps.119.160",
+      "Matt.5.18",
+      "2Pet.3.15-16"
+     ],
+     "reflection_question": "How does Jesus' own view of the Old Testament (Matt 5:18; John 10:35) anchor Christian confidence in Scripture?",
+     "do": "Read 2Tim.3.16 in context alongside the linked cross-references and Strong's terms.",
+     "try": {
+      "label": "Open 2Tim.3.16",
+      "href": "#/read/2Tim/3/16"
+     },
+     "objection_and_answer": {
+      "objection": "Skeptics claim the Bible is full of contradictions—for example, differing details in the four Gospels (such as one angel vs. two angels at the empty tomb).",
+      "answer": "Selective reporting is not contradiction. When Matthew mentions the angel who spoke (Matt 28:2–5) and Luke mentions two men in shining garments (Luke 24:4), Matthew never says 'only one angel was present.' In legal historiography, independent eyewitness accounts naturally emphasize complementary details; identical word-for-word accounts would look like collusion rather than authentic testimony.",
+      "key_refs": [
+       "Matt.28.2-5",
+       "Luke.24.4",
+       "Luke.1.1-4"
+      ]
+     }
+    },
+    {
+     "step_num": 3,
+     "id": "apol-prophetic-fulfillment",
+     "title": "Fulfilled Messianic Prophecy: God's Signature Across Centuries",
+     "ref": "Isa.46.9-10",
+     "refs": [
+      "Isa.46.9-10",
+      "Mic.5.2",
+      "Isa.53.5",
+      "Ps.22.16-18"
+     ],
+     "kjv_quote": "Remember the former things of old: for I am God, and there is none else; I am God, and there is none like me, Declaring the end from the beginning, and from ancient times the things that are not yet done, saying, My counsel shall stand, and I will do all my pleasure:",
+     "kjv_quotes": [
+      {
+       "ref": "Isa.46.9-10",
+       "text": "Remember the former things of old: for I am God, and there is none else; I am God, and there is none like me, Declaring the end from the beginning, and from ancient times the things that are not yet done, saying, My counsel shall stand, and I will do all my pleasure:"
+      },
+      {
+       "ref": "Mic.5.2",
+       "text": "But thou, Beth–lehem Ephratah, though thou be little among the thousands of Judah, yet out of thee shall he come forth unto me that is to be ruler in Israel; whose goings forth have been from of old, from everlasting."
+      },
+      {
+       "ref": "Isa.53.5",
+       "text": "But he was wounded for our transgressions, he was bruised for our iniquities: the chastisement of our peace was upon him; and with his stripes we are healed."
+      },
+      {
+       "ref": "Ps.22.16-18",
+       "text": "For dogs have compassed me: the assembly of the wicked have inclosed me: they pierced my hands and my feet. I may tell all my bones: they look and stare upon me. They part my garments among them, and cast lots upon my vesture."
+      }
+     ],
+     "teaching_note": "In Isaiah 46:9–10, God stakes His unique deity on declaring 'the end from the beginning.' Centuries before Jesus was born, the Hebrew Scriptures—preserved by Jewish scribes and attested in pre-Christian manuscripts like the Dead Sea Scrolls (e.g., the Great Isaiah Scroll)—specified the Messiah's birthplace (Bethlehem, Mic 5:2), Davidic lineage (2 Sam 7), piercing and garment-casting (Ps 22:16–18), silent suffering and substitutionary death for sin (Isa 53:5–12), and resurrection without decay (Ps 16:10). No human conspiracy could orchestrate one's own birthplace, ancestral line, Roman execution method, and soldiers' dice.",
+     "strongs_anchors": [
+      {
+       "id": "H5650",
+       "lemma": "עֶבֶד",
+       "transliteration": "`ebed",
+       "pronunciation": "eh'-bed",
+       "gloss": "from 5647; a servant:--X bondage, bondman, (bond-)servant, (man-)servant. see HEBREW for 05647",
+       "note": "ebed ('servant'): Isaiah's Suffering Servant bears the iniquity of many and sees His seed after death (Isa 53:10–12)."
+      },
+      {
+       "id": "H2490",
+       "lemma": "חָלַל",
+       "transliteration": "chalal",
+       "pronunciation": "khaw-lal'",
+       "gloss": "a primitive root (compare 2470); properly, to bore, i.e. (by implication) to wound, to dissolve; figuratively, to profane (a person, place or thing), to break (one's word), to begin (as if by an \"opening wedge\"); denom. (from 2485) to play (the flute):--begin (X men began), defile, X break, defile, X eat (as common things), X first, X gather the grape thereof, X take inheritance, pipe, player on instruments, pollute, (cast as) profane (self), prostitute, slay (slain), sorrow, stain, wound. see HEBREW for 02470 see HEBREW for 02485",
+       "note": "chalal ('wounded' / 'pierced'): vivid prophetic description of the Servant's violent substitutionary suffering (Isa 53:5)."
+      }
+     ],
+     "cross_refs": [
+      "Ps.16.10",
+      "Zech.9.9",
+      "Zech.12.10",
+      "Luke.24.25-27",
+      "Luke.24.44"
+     ],
+     "reflection_question": "Why did the risen Jesus spend His Emmaus Road walk opening Moses and all the prophets (Luke 24:27) rather than relying on His appearance alone?",
+     "do": "Read Isa.46.9-10 in context alongside the linked cross-references and Strong's terms.",
+     "try": {
+      "label": "Open Isa.46.9-10",
+      "href": "#/read/Isa/46/9"
+     }
+    },
+    {
+     "step_num": 4,
+     "id": "apol-eyewitness-testimony",
+     "title": "Eyewitness Testimony & the Early Creed of 1 Corinthians 15",
+     "ref": "1Cor.15.3-6",
+     "refs": [
+      "1Cor.15.3-6",
+      "Luke.1.1-4",
+      "2Pet.1.16"
+     ],
+     "kjv_quote": "For I delivered unto you first of all that which I also received, how that Christ died for our sins according to the scriptures; And that he was buried, and that he rose again the third day according to the scriptures: And that he was seen of Cephas, then of the twelve: After that, he was seen of above five hundred brethren at once; of whom the greater part remain unto this present, but some are fallen asleep.",
+     "kjv_quotes": [
+      {
+       "ref": "1Cor.15.3-6",
+       "text": "For I delivered unto you first of all that which I also received, how that Christ died for our sins according to the scriptures; And that he was buried, and that he rose again the third day according to the scriptures: And that he was seen of Cephas, then of the twelve: After that, he was seen of above five hundred brethren at once; of whom the greater part remain unto this present, but some are fallen asleep."
+      },
+      {
+       "ref": "Luke.1.1-4",
+       "text": "Forasmuch as many have taken in hand to set forth in order a declaration of those things which are most surely believed among us, Even as they delivered them unto us, which from the beginning were eyewitnesses, and ministers of the word; It seemed good to me also, having had perfect understanding of all things from the very first, to write unto thee in order, most excellent Theophilus, That thou mightest know the certainty of those things, wherein thou hast been instructed."
+      },
+      {
+       "ref": "2Pet.1.16",
+       "text": "For we have not followed cunningly devised fables, when we made known unto you the power and coming of our Lord Jesus Christ, but were eyewitnesses of his majesty."
+      }
+     ],
+     "teaching_note": "Christianity does not appeal to timeless myths; it appeals to dated, checkable eyewitness history. Luke 1:1–4 explicitly cites 'eyewitnesses, and ministers of the word' and careful investigation. Even more striking, in 1 Corinthians 15:3–8 (written ca. AD 55), Paul passes on a fixed confessional summary he himself 'received' (paradidomi / paralambano—formal tradition language) within a few years of the crucifixion: Christ died for our sins, was buried, rose the third day, and appeared to Cephas, the Twelve, over 500 brethren at once ('of whom the greater part remain unto this present'—an open invitation to interview them!), James, all the apostles, and finally Paul himself.",
+     "strongs_anchors": [
+      {
+       "id": "G3860",
+       "lemma": "παραδίδωμι",
+       "transliteration": "paradidomi",
+       "pronunciation": "par-ad-id'-o-mee",
+       "gloss": "from 3844 and 1325; to surrender, i.e yield up, intrust, transmit:--betray, bring forth, cast, commit, deliver (up), give (over, up), hazard, put in prison, recommend. see GREEK for 3844 see GREEK for 1325",
+       "note": "paradidomi ('delivered'): formal term for handing down authoritative historical and doctrinal tradition."
+      },
+      {
+       "id": "G3144",
+       "lemma": "μάρτυς",
+       "transliteration": "martus",
+       "pronunciation": "mar'-toos",
+       "gloss": "of uncertain affinity; a witness (literally (judicially) or figuratively (genitive case)); by analogy, a \"martyr\":-- martyr, record, witness.",
+       "note": "martus ('witness'): one who testifies to what they personally saw and heard (Acts 2:32; 1 John 1:1–3)."
+      }
+     ],
+     "cross_refs": [
+      "1Cor.15.7-8",
+      "Acts.2.32",
+      "Acts.10.39-41",
+      "1John.1.1-3"
+     ],
+     "reflection_question": "What makes Paul's parenthetical remark in 1 Corinthians 15:6 ('of whom the greater part remain unto this present') so powerful historically?",
+     "do": "Read 1Cor.15.3-6 in context alongside the linked cross-references and Strong's terms.",
+     "try": {
+      "label": "Open 1Cor.15.3-6",
+      "href": "#/read/1Cor/15/3"
+     },
+     "objection_and_answer": {
+      "objection": "Critics argue that the resurrection story was a late legend invented generations after Jesus died.",
+      "answer": "1 Corinthians 15:3–8 destroys the late-legend theory. Paul wrote 1 Corinthians around AD 55 and quotes an already-standardized tradition he received upon his conversion/visit to Jerusalem (Gal 1:18–19) within 3–5 years of the cross—far too early for legend to erase living eyewitnesses, over 500 of whom Paul notes were still alive.",
+      "key_refs": [
+       "1Cor.15.3-6",
+       "Gal.1.18-19",
+       "2Pet.1.16"
+      ]
+     }
+    },
+    {
+     "step_num": 5,
+     "id": "apol-empty-tomb-appearances",
+     "title": "The Empty Tomb, Women Witnesses, and Physical Appearances",
+     "ref": "Luke.24.39",
+     "refs": [
+      "Luke.24.39",
+      "Matt.28.11-15",
+      "John.20.27-28"
+     ],
+     "kjv_quote": "Behold my hands and my feet, that it is I myself: handle me, and see; for a spirit hath not flesh and bones, as ye see me have.",
+     "kjv_quotes": [
+      {
+       "ref": "Luke.24.39",
+       "text": "Behold my hands and my feet, that it is I myself: handle me, and see; for a spirit hath not flesh and bones, as ye see me have."
+      },
+      {
+       "ref": "Matt.28.11-15",
+       "text": "Now when they were going, behold, some of the watch came into the city, and shewed unto the chief priests all the things that were done. And when they were assembled with the elders, and had taken counsel, they gave large money unto the soldiers, Saying, Say ye, His disciples came by night, and stole him away while we slept. And if this come to the governor’s ears, we will persuade him, and secure you. So they took the money, and did as they were taught: and this saying is commonly reported among the Jews until this day."
+      },
+      {
+       "ref": "John.20.27-28",
+       "text": "Then saith he to Thomas, Reach hither thy finger, and behold my hands; and reach hither thy hand, and thrust it into my side: and be not faithless, but believing. And Thomas answered and said unto him, My Lord and my God."
+      }
+     ],
+     "teaching_note": "Four converging lines of biblical evidence establish the bodily resurrection. First, all four Gospels record that women—whose testimony carried low legal weight in first-century Judea—were the first witnesses of the empty tomb (Matt 28:1–10; Mark 16:1–8; Luke 24:1–11; John 20:1–18), a detail fabricators would never invent. Second, even the earliest hostile explanation admitted the tomb was empty ('his disciples came by night, and stole him away', Matt 28:13). Third, the risen Jesus ate broiled fish and invited physical touch ('handle me, and see; for a spirit hath not flesh and bones', Luke 24:39–43). Fourth, hardened skeptics—Jesus' own brother James (John 7:5; 1 Cor 15:7) and persecutor Saul of Tarsus (Acts 9)—were permanently transformed into fearless heralds.",
+     "strongs_anchors": [
+      {
+       "id": "G3700",
+       "lemma": "ὀπτάνομαι",
+       "transliteration": "optanomai",
+       "pronunciation": "op-tan'-om-ahee} 或 optomai {op-tom-ahee",
+       "gloss": "of the primary (middle voice) optomai op'-tom-ahee; which is used for it in certain tenses; and both as alternate of 3708 to gaze (i.e. with wide-open eyes, as at something remarkable; and thus differing from 991, which denotes simply voluntary observation; and from 1492, which expresses merely mechanical, passive or casual vision; while 2300, and still more emphatically its intensive 2334, signifies an earnest but more continued inspection; and 4648 a watching from a distance):--appear, look, see, shew self. see GREEK for 3708 see GREEK for 991 see GREEK for 1492 see GREEK for 2300 see GREEK for 2334 see GREEK for 4648",
+       "note": "optanomai ('was seen'): used four times in 1 Cor 15:5–8 for real, objective post-resurrection appearances."
+      },
+      {
+       "id": "G4561",
+       "lemma": "σάρξ",
+       "transliteration": "sarx",
+       "pronunciation": "sarx",
+       "gloss": "probably from the base of 4563; flesh (as stripped of the skin), i.e. (strictly) the meat of an animal (as food), or (by extension) the body (as opposed to the soul (or spirit), or as the symbol of what is external, or as the means of kindred), or (by implication) human nature (with its frailties (physically or morally) and passions), or (specially), a human being (as such):--carnal(-ly, + -ly minded), flesh(-ly). see GREEK for 4563",
+       "note": "sarx ('flesh'): Luke 24:39 stresses that the risen Christ was physically embodied, not a phantom or ghost."
+      }
+     ],
+     "cross_refs": [
+      "John.7.5",
+      "Luke.24.41-43",
+      "Acts.1.3",
+      "Acts.9.3-6"
+     ],
+     "reflection_question": "Why does the conversion of James (Jesus' skeptical brother) and Paul (the church's persecutor) weigh so heavily against the hallucination theory?",
+     "do": "Read Luke.24.39 in context alongside the linked cross-references and Strong's terms.",
+     "try": {
+      "label": "Open Luke.24.39",
+      "href": "#/read/Luke/24/39"
+     },
+     "objection_and_answer": {
+      "objection": "Skeptics propose two main naturalistic alternatives: (1) the disciples stole the body, or (2) the disciples experienced grief-induced hallucinations.",
+      "answer": "(1) Stolen body: guards were posted (Matt 27:62–66); terrified, demoralized disciples would not risk execution for a lie they knew they fabricated—men die for what they sincerely believe is true, not for a known hoax they invented. (2) Hallucination: hallucinations are private, subjective mental events; they do not occur simultaneously to groups of twelve or 500 people (1 Cor 15:5–6), do not leave an empty tomb, do not eat broiled fish (Luke 24:42–43), and do not convert hostile enemies like Paul.",
+      "key_refs": [
+       "Matt.27.62-66",
+       "Luke.24.42-43",
+       "1Cor.15.5-8"
+      ]
+     }
+    },
+    {
+     "step_num": 6,
+     "id": "apol-if-christ-not-raised",
+     "title": "Why Everything Stands or Falls on the Resurrection",
+     "ref": "1Cor.15.14",
+     "refs": [
+      "1Cor.15.14",
+      "1Cor.15.17",
+      "Rom.1.4"
+     ],
+     "kjv_quote": "And if Christ be not risen, then is our preaching vain, and your faith is also vain.",
+     "kjv_quotes": [
+      {
+       "ref": "1Cor.15.14",
+       "text": "And if Christ be not risen, then is our preaching vain, and your faith is also vain."
+      },
+      {
+       "ref": "1Cor.15.17",
+       "text": "And if Christ be not raised, your faith is vain; ye are yet in your sins."
+      },
+      {
+       "ref": "Rom.1.4",
+       "text": "And declared to be the Son of God with power, according to the spirit of holiness, by the resurrection from the dead:"
+      }
+     ],
+     "teaching_note": "Paul refuses to turn Christianity into a cozy spiritual metaphor detached from history. In 1 Corinthians 15:14–19, he stakes the entire faith on one falsifiable historical event: 'if Christ be not risen, then is our preaching vain, and your faith is also vain... ye are yet in your sins.' Conversely, because Christ IS risen, He is 'declared to be the Son of God with power' (Rom 1:4), His atoning sacrifice is proven accepted by the Father (Rom 4:25), and every believer's future resurrection is guaranteed (1 Cor 15:20).",
+     "strongs_anchors": [
+      {
+       "id": "G2756",
+       "lemma": "κενός",
+       "transliteration": "kenos",
+       "pronunciation": "ken-os'",
+       "gloss": "apparently a primary word; empty (literally or figuratively):--empty, (in) vain.",
+       "note": "kenos ('vain' / 'empty'): hollow, devoid of reality—what Christian faith would be without a real bodily resurrection."
+      },
+      {
+       "id": "G1453",
+       "lemma": "ἐγείρω",
+       "transliteration": "egeiro",
+       "pronunciation": "eg-i'-ro",
+       "gloss": "probably akin to the base of 58 (through the idea of collecting one's faculties); to waken (transitively or intransitively), i.e. rouse (literally, from sleep, from sitting or lying, from disease, from death; or figuratively, from obscurity, inactivity, ruins, nonexistence):--awake, lift (up), raise (again, up), rear up, (a-)rise (again, up), stand, take up. see GREEK for 58",
+       "note": "egeiro ('risen' / 'raised'): in 1 Cor 15:20, perfect tense ('is risen'), emphasizing His abiding, permanent risen life."
+      }
+     ],
+     "cross_refs": [
+      "Rom.4.25",
+      "1Cor.15.19-20",
+      "Acts.17.31"
+     ],
+     "reflection_question": "How does Paul's honesty in 1 Corinthians 15:14–19 show that Christianity welcomes historical scrutiny rather than hiding from it?",
+     "do": "Read 1Cor.15.14 in context alongside the linked cross-references and Strong's terms.",
+     "try": {
+      "label": "Open 1Cor.15.14",
+      "href": "#/read/1Cor/15/14"
+     }
+    },
+    {
+     "step_num": 7,
+     "id": "apol-heart-and-mind",
+     "title": "Evidence, the Human Heart, and the Witness of the Spirit",
+     "ref": "Rom.1.19-20",
+     "refs": [
+      "Rom.1.19-20",
+      "John.20.30-31",
+      "1Cor.2.14"
+     ],
+     "kjv_quote": "Because that which may be known of God is manifest in them; for God hath shewed it unto them. For the invisible things of him from the creation of the world are clearly seen, being understood by the things that are made, even his eternal power and Godhead; so that they are without excuse:",
+     "kjv_quotes": [
+      {
+       "ref": "Rom.1.19-20",
+       "text": "Because that which may be known of God is manifest in them; for God hath shewed it unto them. For the invisible things of him from the creation of the world are clearly seen, being understood by the things that are made, even his eternal power and Godhead; so that they are without excuse:"
+      },
+      {
+       "ref": "John.20.30-31",
+       "text": "And many other signs truly did Jesus in the presence of his disciples, which are not written in this book: But these are written, that ye might believe that Jesus is the Christ, the Son of God; and that believing ye might have life through his name."
+      },
+      {
+       "ref": "1Cor.2.14",
+       "text": "But the natural man receiveth not the things of the Spirit of God: for they are foolishness unto him: neither can he know them, because they are spiritually discerned."
+      }
+     ],
+     "teaching_note": "Biblical apologetics honors both rigorous evidence and the spiritual condition of the human heart. Creation clearly reveals God's eternal power and Godhead (Rom 1:19–20; Ps 19:1), and the Gospels present public, verifiable signs written 'that ye might believe that Jesus is the Christ' (John 20:30–31). Yet unbelief is never merely intellectual; sin suppresses the truth (Rom 1:18), and only the Holy Spirit opens blind eyes to see the glory of Christ (2 Cor 4:4–6; 1 Cor 2:14). Therefore we reason clearly, love patiently, and pray earnestly.",
+     "strongs_anchors": [
+      {
+       "id": "G3141",
+       "lemma": "μαρτυρία",
+       "transliteration": "marturia",
+       "pronunciation": "mar-too-ree'-ah",
+       "gloss": "from 3144; evidence given (judicially or genitive case):--record, report, testimony, witness. see GREEK for 3144",
+       "note": "marturia ('testimony' / 'witness'): Scripture combines external historical testimony with the internal witness of the Spirit."
+      }
+     ],
+     "cross_refs": [
+      "Ps.19.1-4",
+      "Rom.1.18",
+      "2Cor.4.4-6",
+      "Acts.16.14"
+     ],
+     "reflection_question": "How can you combine clear historical evidence (like 1 Cor 15) with humble prayer for the Spirit's illumination when speaking with a skeptical friend?",
+     "do": "Read Rom.1.19-20 in context alongside the linked cross-references and Strong's terms.",
+     "try": {
+      "label": "Open Rom.1.19-20",
+      "href": "#/read/Rom/1/19"
+     },
+     "views_differ": {
+      "disputed": true,
+      "label": "Views differ",
+      "topic": "Apologetic Methodologies (Classical, Evidential, Presuppositional)",
+      "summary": "Faithful Christian apologists agree on the truth of Scripture and the resurrection, but emphasize different starting points in engaging unbelievers.",
+      "views": [
+       {
+        "name": "Classical & Evidential Apologetics",
+        "summary": "Starts with natural theology (cosmological, teleological, moral arguments—Rom 1:20) and historical evidence for the Gospels and resurrection (1 Cor 15:3–8; Acts 26:26) to show that Christian faith is rationally and historically warranted.",
+        "refs": [
+         "Rom.1.20",
+         "Acts.26.26",
+         "1Cor.15.3-8"
+        ]
+       },
+       {
+        "name": "Presuppositional Apologetics",
+        "summary": "Emphasizes that no human reasoning is neutral (Rom 1:18–21; 1 Cor 1:20), challenges the unbeliever's underlying worldview assumptions, and shows that logic, morality, and science itself only make sense on the foundation of the Triune God who speaks in Scripture.",
+        "refs": [
+         "Prov.1.7",
+         "Col.2.3",
+         "1Cor.1.20"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "disputed_notes": [
+    {
+     "topic": "Inerrancy vs. Infallibility Terminology",
+     "disputed": true,
+     "label": "Views differ",
+     "summary": "All evangelical Christians confess Scripture is completely trustworthy and God-breathed (2 Tim 3:16); scholars sometimes discuss how best to state its precision.",
+     "views": [
+      {
+       "name": "Full Inerrancy (Chicago Statement Tradition)",
+       "summary": "Affirms that Scripture in its original autographs is wholly true and without error in everything it affirms—theological, historical, and geographical—when interpreted according to its literary genres and ordinary phenomenological language.",
+       "refs": [
+        "2Tim.3.16",
+        "Ps.119.160",
+        "John.17.17"
+       ]
+      },
+      {
+       "name": "Infallibility in Faith and Practice",
+       "summary": "Affirms that Scripture is completely reliable and unfailing in accomplishing God's saving purpose and teaching all truth necessary for faith and life, while allowing more latitude on incidental historical or scientific phrasing.",
+       "refs": [
+        "2Tim.3.15-17",
+        "John.20.31"
+       ]
+      }
+     ]
+    }
+   ],
+   "key_takeaways": [
+    "Apologetics is a biblical command executed with Christ's lordship in the heart and gentleness in tone (1 Pet 3:15).",
+    "Scripture is God-breathed (2 Tim 3:16), attested by centuries-prior Messianic prophecy (Isa 53; Ps 22; Mic 5:2), and anchored in early eyewitness history (1 Cor 15:3–8).",
+    "Naturalistic theories (late legend, stolen body, hallucination) fail against the early creed of 1 Cor 15, the empty tomb, the women witnesses, the physical appearances, and the conversion of James and Paul.",
+    "Apologetics clears intellectual obstacles while trusting the Holy Spirit to open the human heart to Christ."
+   ]
   }
  ],
  "counts": {
-  "paths": 4,
+  "paths": 9,
   "lessons": 20,
-  "facts": 22
+  "facts": 22,
+  "doctrine_apologetics_paths": 5,
+  "doctrine_apologetics_steps": 36
  },
  "sources": {
   "app-credits": {

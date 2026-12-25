@@ -1,68 +1,68 @@
 {
- "scenes": [
-  "matt-26-27-crucifixion"
- ],
- "id": "simon-cyrenian",
- "name": "Simon of Cyrene",
- "names": [
-  "Simon of Cyrene",
-  "Simon"
- ],
- "title": "Carried Jesus' cross",
- "meaning": "That hears; that obeys",
- "summary": "Man from Cyrene compelled to carry the cross of Jesus on the way to Golgotha (Mark 15:21).",
- "label": "",
- "notes": "Scripture gives no complete physical description. Where the text is silent, this look is a reverent reconstruction from the approved scene art and identity sheet; it is the one canonical look scenes use.",
- "keyVerses": [
-  "Mark.15.21",
-  "Matt.27.32"
- ],
- "lifeStages": [
-  {
-   "id": "cross",
-   "label": "Carrying the cross",
-   "age": "A grown man; age not stated",
-   "build": "Strong",
-   "heightCm": 175,
-   "hair": "Dark curly hair",
-   "beard": "Dark curly beard",
-   "skin": "Deep brown",
-   "clothing": "Deep red tunic (reverent reconstruction)",
-   "props": [
-    "The crossbeam of Jesus (Luke 23:26)"
-   ],
-   "palette": "Deep red, brown",
-   "marks": "A Cyrenian, father of Alexander and Rufus (Mark 15:21)",
-   "face": "Broad face, full lips, dark eyes",
-   "portrait": "art/stages/simon-cyrenian.webp",
-   "promptTag": "Simon of Cyrene, Carrying the cross, A grown man, Strong, Dark curly hair, Dark curly beard, Broad face, full lips, dark eyes, Deep red tunic"
-  }
- ],
- "timeline": [
-  {
-   "ref": "Matt.27.32",
-   "label": "As they came out, they found a man of Cyrene…",
-   "stage": "cross"
-  },
-  {
-   "ref": "Mark.15.21",
-   "label": "They compel one Simon a Cyrenian…",
-   "stage": "cross"
-  }
- ],
- "related": [],
- "verses": [
-  "Mark.15.21"
- ],
- "nameVerses": [
-  "Mark.15.21",
-  "Matt.27.32",
-  "Luke.23.26"
- ],
- "portrait": "art/stages/simon-cyrenian.webp",
- "stub": false,
- "family": [],
- "easton": "Simon",
- "eastonSense": 6,
- "nave": "Simon"
+  "scenes": [
+    "matt-26-27-crucifixion"
+  ],
+  "id": "simon-cyrenian",
+  "name": "Simon of Cyrene",
+  "names": [
+    "Simon of Cyrene",
+    "Simon"
+  ],
+  "title": "Carried Jesus' cross",
+  "meaning": "That hears; that obeys",
+  "summary": "Man of Cyrene, father of Alexander and Rufus, who was coming out of the country when Roman soldiers compelled him to bear the cross of Jesus along the road to Golgotha (Mark 15:21; Luke 23:26).",
+  "label": "",
+  "notes": "Scripture gives no complete physical description. Where the text is silent, this look is a reverent reconstruction from the approved scene art and identity sheet; it is the one canonical look scenes use.",
+  "keyVerses": [
+    "Mark.15.21",
+    "Matt.27.32"
+  ],
+  "lifeStages": [
+    {
+      "id": "cross",
+      "label": "Carrying the cross",
+      "age": "A grown man; age not stated",
+      "build": "Strong",
+      "heightCm": 175,
+      "hair": "Dark curly hair",
+      "beard": "Dark curly beard",
+      "skin": "Deep brown",
+      "clothing": "Deep red tunic (reverent reconstruction)",
+      "props": [
+        "The crossbeam of Jesus (Luke 23:26)"
+      ],
+      "palette": "Deep red, brown",
+      "marks": "A Cyrenian, father of Alexander and Rufus (Mark 15:21)",
+      "face": "Broad face, full lips, dark eyes",
+      "portrait": "art/stages/simon-cyrenian.webp",
+      "promptTag": "Simon of Cyrene, Carrying the cross, A grown man, Strong, Dark curly hair, Dark curly beard, Broad face, full lips, dark eyes, Deep red tunic"
+    }
+  ],
+  "timeline": [
+    {
+      "ref": "Matt.27.32",
+      "label": "As they came out, they found a man of Cyrene…",
+      "stage": "cross"
+    },
+    {
+      "ref": "Mark.15.21",
+      "label": "They compel one Simon a Cyrenian…",
+      "stage": "cross"
+    }
+  ],
+  "related": [],
+  "verses": [
+    "Mark.15.21"
+  ],
+  "nameVerses": [
+    "Mark.15.21",
+    "Matt.27.32",
+    "Luke.23.26"
+  ],
+  "portrait": "art/stages/simon-cyrenian.webp",
+  "stub": false,
+  "family": [],
+  "easton": "Simon",
+  "eastonSense": 6,
+  "nave": "Simon"
 }

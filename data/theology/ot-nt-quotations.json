@@ -1,0 +1,7207 @@
+{
+  "meta": {
+    "id": "theology-ot-nt-quotations",
+    "title": "Old Testament Quotations & Clear Allusions in the New Testament",
+    "version": 1,
+    "license": "Original compilation verified against KJV (1769, Public Domain)",
+    "total_entries": 350,
+    "direct_quotes": 277,
+    "clear_allusions": 73,
+    "unique_nt_verses": 429,
+    "unique_ot_verses": 358,
+    "nt_books_covered": 20,
+    "ot_books_covered": 24
+  },
+  "quotations": [
+    {
+      "id": "q-001",
+      "nt_ref": "Matt.1.23",
+      "ot_ref": "Isa.7.14",
+      "type": "direct_quote",
+      "speaker": "Matthew (narrator)",
+      "formula": "which was spoken of the Lord by the prophet, saying",
+      "theme": [
+        "messiah",
+        "virgin_birth",
+        "immanuel"
+      ],
+      "note": "Introductory formula in Matt 1:22."
+    },
+    {
+      "id": "q-002",
+      "nt_ref": "Matt.2.6",
+      "ot_ref": "Mic.5.2",
+      "type": "direct_quote",
+      "speaker": "Chief priests and scribes",
+      "formula": "for thus it is written by the prophet",
+      "theme": [
+        "messiah",
+        "bethlehem"
+      ],
+      "note": "Introductory formula in Matt 2:5; also echoes 2 Sam 5:2 ('rule my people Israel')."
+    },
+    {
+      "id": "q-003",
+      "nt_ref": "Matt.2.15",
+      "ot_ref": "Hos.11.1",
+      "type": "direct_quote",
+      "speaker": "Matthew (narrator)",
+      "formula": "which was spoken of the Lord by the prophet, saying",
+      "theme": [
+        "messiah",
+        "exodus_typology"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-004",
+      "nt_ref": "Matt.2.18",
+      "ot_ref": "Jer.31.15",
+      "type": "direct_quote",
+      "speaker": "Matthew (narrator)",
+      "formula": "that which was spoken by Jeremy the prophet, saying",
+      "theme": [
+        "messiah",
+        "mourning",
+        "exile"
+      ],
+      "note": "Introductory formula in Matt 2:17."
+    },
+    {
+      "id": "q-005",
+      "nt_ref": "Matt.3.3",
+      "ot_ref": "Isa.40.3",
+      "type": "direct_quote",
+      "speaker": "Matthew (narrator)",
+      "formula": "spoken of by the prophet Esaias, saying",
+      "theme": [
+        "forerunner",
+        "john_the_baptist",
+        "prepare_the_way"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-006",
+      "nt_ref": "Matt.4.4",
+      "ot_ref": "Deut.8.3",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": "It is written",
+      "theme": [
+        "temptation",
+        "word_of_god"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-007",
+      "nt_ref": "Matt.4.6",
+      "ot_ref": "Ps.91.11-12",
+      "type": "direct_quote",
+      "speaker": "Satan",
+      "formula": "for it is written",
+      "theme": [
+        "temptation",
+        "angels",
+        "protection"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-008",
+      "nt_ref": "Matt.4.7",
+      "ot_ref": "Deut.6.16",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": "It is written again",
+      "theme": [
+        "temptation",
+        "obedience"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-009",
+      "nt_ref": "Matt.4.10",
+      "ot_ref": "Deut.6.13",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": "for it is written",
+      "theme": [
+        "temptation",
+        "worship"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-010",
+      "nt_ref": "Matt.4.15-16",
+      "ot_ref": "Isa.9.1-2",
+      "type": "direct_quote",
+      "speaker": "Matthew (narrator)",
+      "formula": "which was spoken by Esaias the prophet, saying",
+      "theme": [
+        "messiah",
+        "galilee",
+        "light"
+      ],
+      "note": "Introductory formula in Matt 4:14."
+    },
+    {
+      "id": "q-011",
+      "nt_ref": "Matt.5.5",
+      "ot_ref": "Ps.37.11",
+      "type": "clear_allusion",
+      "speaker": "Jesus",
+      "formula": null,
+      "theme": [
+        "beatitudes",
+        "meekness",
+        "inheritance"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-012",
+      "nt_ref": "Matt.5.21",
+      "ot_ref": "Exod.20.13",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": "it was said by them of old time",
+      "theme": [
+        "law",
+        "decalogue",
+        "murder"
+      ],
+      "note": "Also Deut 5:17."
+    },
+    {
+      "id": "q-013",
+      "nt_ref": "Matt.5.27",
+      "ot_ref": "Exod.20.14",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": "it was said by them of old time",
+      "theme": [
+        "law",
+        "decalogue",
+        "adultery"
+      ],
+      "note": "Also Deut 5:18."
+    },
+    {
+      "id": "q-014",
+      "nt_ref": "Matt.5.31",
+      "ot_ref": "Deut.24.1",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": "It hath been said",
+      "theme": [
+        "law",
+        "divorce"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-015",
+      "nt_ref": "Matt.5.33",
+      "ot_ref": "Lev.19.12",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": "it hath been said by them of old time",
+      "theme": [
+        "law",
+        "oaths"
+      ],
+      "note": "Also Num 30:2; Deut 23:21."
+    },
+    {
+      "id": "q-016",
+      "nt_ref": "Matt.5.38",
+      "ot_ref": "Exod.21.24",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": "it hath been said",
+      "theme": [
+        "law",
+        "retaliation"
+      ],
+      "note": "Also Lev 24:20; Deut 19:21."
+    },
+    {
+      "id": "q-017",
+      "nt_ref": "Matt.5.43",
+      "ot_ref": "Lev.19.18",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": "it hath been said",
+      "theme": [
+        "law",
+        "love_neighbor"
+      ],
+      "note": "Jesus quotes 'Thou shalt love thy neighbour' from Lev 19:18 and contrasts it with the oral addition 'hate thine enemy'."
+    },
+    {
+      "id": "q-018",
+      "nt_ref": "Matt.7.23",
+      "ot_ref": "Ps.6.8",
+      "type": "clear_allusion",
+      "speaker": "Jesus",
+      "formula": null,
+      "theme": [
+        "judgment",
+        "iniquity"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-019",
+      "nt_ref": "Matt.8.17",
+      "ot_ref": "Isa.53.4",
+      "type": "direct_quote",
+      "speaker": "Matthew (narrator)",
+      "formula": "which was spoken by Esaias the prophet, saying",
+      "theme": [
+        "suffering_servant",
+        "healing",
+        "messiah"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-020",
+      "nt_ref": "Matt.9.13",
+      "ot_ref": "Hos.6.6",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": null,
+      "theme": [
+        "mercy",
+        "sacrifice"
+      ],
+      "note": "Quoted again by Jesus in Matt 12:7."
+    },
+    {
+      "id": "q-021",
+      "nt_ref": "Matt.10.35-36",
+      "ot_ref": "Mic.7.6",
+      "type": "clear_allusion",
+      "speaker": "Jesus",
+      "formula": null,
+      "theme": [
+        "discipleship",
+        "division"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-022",
+      "nt_ref": "Matt.11.5",
+      "ot_ref": "Isa.35.5-6",
+      "type": "clear_allusion",
+      "speaker": "Jesus",
+      "formula": null,
+      "theme": [
+        "messiah",
+        "miracles",
+        "healing"
+      ],
+      "note": "Combined with Isa 61:1 ('the poor have the gospel preached to them')."
+    },
+    {
+      "id": "q-023",
+      "nt_ref": "Matt.11.5",
+      "ot_ref": "Isa.61.1",
+      "type": "clear_allusion",
+      "speaker": "Jesus",
+      "formula": null,
+      "theme": [
+        "messiah",
+        "gospel",
+        "poor"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-024",
+      "nt_ref": "Matt.11.10",
+      "ot_ref": "Mal.3.1",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": "of whom it is written",
+      "theme": [
+        "forerunner",
+        "john_the_baptist"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-025",
+      "nt_ref": "Matt.11.14",
+      "ot_ref": "Mal.4.5",
+      "type": "clear_allusion",
+      "speaker": "Jesus",
+      "formula": null,
+      "theme": [
+        "elijah",
+        "john_the_baptist"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-026",
+      "nt_ref": "Matt.12.7",
+      "ot_ref": "Hos.6.6",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": null,
+      "theme": [
+        "mercy",
+        "sacrifice",
+        "sabbath"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-027",
+      "nt_ref": "Matt.12.18-21",
+      "ot_ref": "Isa.42.1-4",
+      "type": "direct_quote",
+      "speaker": "Matthew (narrator)",
+      "formula": "which was spoken by Esaias the prophet, saying",
+      "theme": [
+        "suffering_servant",
+        "gentiles",
+        "spirit"
+      ],
+      "note": "Introductory formula in Matt 12:17."
+    },
+    {
+      "id": "q-028",
+      "nt_ref": "Matt.12.40",
+      "ot_ref": "Jonah.1.17",
+      "type": "clear_allusion",
+      "speaker": "Jesus",
+      "formula": null,
+      "theme": [
+        "resurrection",
+        "sign_of_jonah"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-029",
+      "nt_ref": "Matt.13.14-15",
+      "ot_ref": "Isa.6.9-10",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": "the prophecy of Esaias, which saith",
+      "theme": [
+        "parables",
+        "hardening",
+        "hearing"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-030",
+      "nt_ref": "Matt.13.35",
+      "ot_ref": "Ps.78.2",
+      "type": "direct_quote",
+      "speaker": "Matthew (narrator)",
+      "formula": "which was spoken by the prophet, saying",
+      "theme": [
+        "parables",
+        "revelation"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-031",
+      "nt_ref": "Matt.15.4",
+      "ot_ref": "Exod.20.12",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": "God commanded, saying",
+      "theme": [
+        "law",
+        "decalogue",
+        "parents"
+      ],
+      "note": "Also Deut 5:16."
+    },
+    {
+      "id": "q-032",
+      "nt_ref": "Matt.15.4",
+      "ot_ref": "Exod.21.17",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": "God commanded, saying",
+      "theme": [
+        "law",
+        "parents"
+      ],
+      "note": "Second half of composite quotation in Matt 15:4."
+    },
+    {
+      "id": "q-033",
+      "nt_ref": "Matt.15.8-9",
+      "ot_ref": "Isa.29.13",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": "well did Esaias prophesy of you, saying",
+      "theme": [
+        "hypocrisy",
+        "worship",
+        "tradition"
+      ],
+      "note": "Introductory formula in Matt 15:7."
+    },
+    {
+      "id": "q-034",
+      "nt_ref": "Matt.18.16",
+      "ot_ref": "Deut.19.15",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": null,
+      "theme": [
+        "witnesses",
+        "church_discipline"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-035",
+      "nt_ref": "Matt.19.4",
+      "ot_ref": "Gen.1.27",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": "Have ye not read",
+      "theme": [
+        "creation",
+        "marriage"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-036",
+      "nt_ref": "Matt.19.5",
+      "ot_ref": "Gen.2.24",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": "And said",
+      "theme": [
+        "creation",
+        "marriage"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-037",
+      "nt_ref": "Matt.19.18-19",
+      "ot_ref": "Exod.20.12-16",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": null,
+      "theme": [
+        "law",
+        "decalogue"
+      ],
+      "note": "Also Deut 5:16-20; followed by Lev 19:18 in Matt 19:19."
+    },
+    {
+      "id": "q-038",
+      "nt_ref": "Matt.19.19",
+      "ot_ref": "Lev.19.18",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": null,
+      "theme": [
+        "law",
+        "love_neighbor"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-039",
+      "nt_ref": "Matt.21.5",
+      "ot_ref": "Zech.9.9",
+      "type": "direct_quote",
+      "speaker": "Matthew (narrator)",
+      "formula": "which was spoken by the prophet, saying",
+      "theme": [
+        "triumphal_entry",
+        "messiah",
+        "king"
+      ],
+      "note": "Introductory formula in Matt 21:4; opening line 'Tell ye the daughter of Sion' echoes Isa 62:11."
+    },
+    {
+      "id": "q-040",
+      "nt_ref": "Matt.21.9",
+      "ot_ref": "Ps.118.25-26",
+      "type": "direct_quote",
+      "speaker": "Multitudes",
+      "formula": null,
+      "theme": [
+        "triumphal_entry",
+        "messiah",
+        "hosanna"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-041",
+      "nt_ref": "Matt.21.13",
+      "ot_ref": "Isa.56.7",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": "It is written",
+      "theme": [
+        "temple",
+        "prayer"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-042",
+      "nt_ref": "Matt.21.13",
+      "ot_ref": "Jer.7.11",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": "It is written",
+      "theme": [
+        "temple",
+        "judgment"
+      ],
+      "note": "Combined with Isa 56:7 in Jesus' cleansing of the temple."
+    },
+    {
+      "id": "q-043",
+      "nt_ref": "Matt.21.16",
+      "ot_ref": "Ps.8.2",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": "have ye never read",
+      "theme": [
+        "praise",
+        "children",
+        "temple"
+      ],
+      "note": "Follows LXX phrasing 'perfected praise' (KJV Ps 8:2 'ordained strength')."
+    },
+    {
+      "id": "q-044",
+      "nt_ref": "Matt.21.33",
+      "ot_ref": "Isa.5.1-2",
+      "type": "clear_allusion",
+      "speaker": "Jesus",
+      "formula": null,
+      "theme": [
+        "vineyard",
+        "parables",
+        "israel"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-045",
+      "nt_ref": "Matt.21.42",
+      "ot_ref": "Ps.118.22-23",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": "Did ye never read in the scriptures",
+      "theme": [
+        "cornerstone",
+        "messiah",
+        "rejection"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-046",
+      "nt_ref": "Matt.22.24",
+      "ot_ref": "Deut.25.5",
+      "type": "direct_quote",
+      "speaker": "Sadducees",
+      "formula": "Moses said",
+      "theme": [
+        "law",
+        "levirate_marriage",
+        "resurrection"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-047",
+      "nt_ref": "Matt.22.32",
+      "ot_ref": "Exod.3.6",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": "that which was spoken unto you by God, saying",
+      "theme": [
+        "resurrection",
+        "patriarchs",
+        "covenant"
+      ],
+      "note": "Introductory formula in Matt 22:31."
+    },
+    {
+      "id": "q-048",
+      "nt_ref": "Matt.22.37",
+      "ot_ref": "Deut.6.5",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": null,
+      "theme": [
+        "great_commandment",
+        "love_god"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-049",
+      "nt_ref": "Matt.22.39",
+      "ot_ref": "Lev.19.18",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": null,
+      "theme": [
+        "great_commandment",
+        "love_neighbor"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-050",
+      "nt_ref": "Matt.22.44",
+      "ot_ref": "Ps.110.1",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": "David in spirit call him Lord, saying",
+      "theme": [
+        "messiah",
+        "davidic_son",
+        "lordship"
+      ],
+      "note": "Introductory formula in Matt 22:43."
+    },
+    {
+      "id": "q-051",
+      "nt_ref": "Matt.23.39",
+      "ot_ref": "Ps.118.26",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": null,
+      "theme": [
+        "messiah",
+        "second_coming",
+        "jerusalem"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-052",
+      "nt_ref": "Matt.24.15",
+      "ot_ref": "Dan.9.27",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": "spoken of by Daniel the prophet",
+      "theme": [
+        "eschatology",
+        "abomination_of_desolation"
+      ],
+      "note": "Also Dan 11:31; 12:11."
+    },
+    {
+      "id": "q-053",
+      "nt_ref": "Matt.24.29",
+      "ot_ref": "Isa.13.10",
+      "type": "clear_allusion",
+      "speaker": "Jesus",
+      "formula": null,
+      "theme": [
+        "eschatology",
+        "day_of_the_lord",
+        "cosmic_signs"
+      ],
+      "note": "Also Isa 34:4; Joel 2:10."
+    },
+    {
+      "id": "q-054",
+      "nt_ref": "Matt.24.30",
+      "ot_ref": "Dan.7.13",
+      "type": "clear_allusion",
+      "speaker": "Jesus",
+      "formula": null,
+      "theme": [
+        "son_of_man",
+        "second_coming"
+      ],
+      "note": "Combined with Zech 12:10 ('all the tribes of the earth mourn')."
+    },
+    {
+      "id": "q-055",
+      "nt_ref": "Matt.26.31",
+      "ot_ref": "Zech.13.7",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": "for it is written",
+      "theme": [
+        "passion",
+        "shepherd",
+        "scattering"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-056",
+      "nt_ref": "Matt.26.64",
+      "ot_ref": "Ps.110.1",
+      "type": "clear_allusion",
+      "speaker": "Jesus",
+      "formula": null,
+      "theme": [
+        "messiah",
+        "right_hand",
+        "trial"
+      ],
+      "note": "Combined with Dan 7:13."
+    },
+    {
+      "id": "q-057",
+      "nt_ref": "Matt.26.64",
+      "ot_ref": "Dan.7.13",
+      "type": "clear_allusion",
+      "speaker": "Jesus",
+      "formula": null,
+      "theme": [
+        "son_of_man",
+        "clouds_of_heaven",
+        "trial"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-058",
+      "nt_ref": "Matt.27.9-10",
+      "ot_ref": "Zech.11.12-13",
+      "type": "direct_quote",
+      "speaker": "Matthew (narrator)",
+      "formula": "that which was spoken by Jeremy the prophet, saying",
+      "theme": [
+        "passion",
+        "judas",
+        "thirty_pieces_of_silver"
+      ],
+      "note": "Matthew names Jeremy (Jeremiah), reflecting a composite allusion linking Zech 11:12-13 with Jeremiah's potter/field themes (Jer 18:2; 19:1-13; 32:6-9)."
+    },
+    {
+      "id": "q-059",
+      "nt_ref": "Matt.27.35",
+      "ot_ref": "Ps.22.18",
+      "type": "direct_quote",
+      "speaker": "Matthew (narrator)",
+      "formula": "which was spoken by the prophet",
+      "theme": [
+        "passion",
+        "crucifixion",
+        "garments"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-060",
+      "nt_ref": "Matt.27.43",
+      "ot_ref": "Ps.22.8",
+      "type": "clear_allusion",
+      "speaker": "Chief priests, scribes, and elders",
+      "formula": null,
+      "theme": [
+        "passion",
+        "crucifixion",
+        "mockery"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-061",
+      "nt_ref": "Matt.27.46",
+      "ot_ref": "Ps.22.1",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": null,
+      "theme": [
+        "passion",
+        "crucifixion",
+        "forsaken"
+      ],
+      "note": "Quoted in Aramaic ('Eli, Eli, lama sabachthani?') and translated."
+    },
+    {
+      "id": "q-062",
+      "nt_ref": "Mark.1.2",
+      "ot_ref": "Mal.3.1",
+      "type": "direct_quote",
+      "speaker": "Mark (narrator)",
+      "formula": "As it is written in the prophets",
+      "theme": [
+        "forerunner",
+        "john_the_baptist"
+      ],
+      "note": "Composite quotation with Isa 40:3 in Mark 1:3."
+    },
+    {
+      "id": "q-063",
+      "nt_ref": "Mark.1.3",
+      "ot_ref": "Isa.40.3",
+      "type": "direct_quote",
+      "speaker": "Mark (narrator)",
+      "formula": "As it is written in the prophets",
+      "theme": [
+        "forerunner",
+        "prepare_the_way"
+      ],
+      "note": "Introductory formula in Mark 1:2."
+    },
+    {
+      "id": "q-064",
+      "nt_ref": "Mark.4.12",
+      "ot_ref": "Isa.6.9-10",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": null,
+      "theme": [
+        "parables",
+        "hardening"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-065",
+      "nt_ref": "Mark.7.6-7",
+      "ot_ref": "Isa.29.13",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": "Well hath Esaias prophesied of you hypocrites, as it is written",
+      "theme": [
+        "hypocrisy",
+        "worship",
+        "tradition"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-066",
+      "nt_ref": "Mark.7.10",
+      "ot_ref": "Exod.20.12",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": "For Moses said",
+      "theme": [
+        "law",
+        "decalogue",
+        "parents"
+      ],
+      "note": "Paired with Exod 21:17 in the same verse."
+    },
+    {
+      "id": "q-067",
+      "nt_ref": "Mark.7.10",
+      "ot_ref": "Exod.21.17",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": "For Moses said",
+      "theme": [
+        "law",
+        "parents"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-068",
+      "nt_ref": "Mark.9.48",
+      "ot_ref": "Isa.66.24",
+      "type": "clear_allusion",
+      "speaker": "Jesus",
+      "formula": null,
+      "theme": [
+        "judgment",
+        "gehenna"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-069",
+      "nt_ref": "Mark.10.6",
+      "ot_ref": "Gen.1.27",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": null,
+      "theme": [
+        "creation",
+        "marriage"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-070",
+      "nt_ref": "Mark.10.7-8",
+      "ot_ref": "Gen.2.24",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": null,
+      "theme": [
+        "creation",
+        "marriage"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-071",
+      "nt_ref": "Mark.10.19",
+      "ot_ref": "Exod.20.12-16",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": null,
+      "theme": [
+        "law",
+        "decalogue"
+      ],
+      "note": "Also Deut 5:16-20."
+    },
+    {
+      "id": "q-072",
+      "nt_ref": "Mark.11.9-10",
+      "ot_ref": "Ps.118.25-26",
+      "type": "direct_quote",
+      "speaker": "Crowds",
+      "formula": null,
+      "theme": [
+        "triumphal_entry",
+        "hosanna"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-073",
+      "nt_ref": "Mark.11.17",
+      "ot_ref": "Isa.56.7",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": "Is it not written",
+      "theme": [
+        "temple",
+        "prayer",
+        "nations"
+      ],
+      "note": "Includes 'of all nations' from Isa 56:7."
+    },
+    {
+      "id": "q-074",
+      "nt_ref": "Mark.11.17",
+      "ot_ref": "Jer.7.11",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": "Is it not written",
+      "theme": [
+        "temple",
+        "judgment"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-075",
+      "nt_ref": "Mark.12.10-11",
+      "ot_ref": "Ps.118.22-23",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": "have ye not read this scripture",
+      "theme": [
+        "cornerstone",
+        "messiah"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-076",
+      "nt_ref": "Mark.12.19",
+      "ot_ref": "Deut.25.5",
+      "type": "direct_quote",
+      "speaker": "Sadducees",
+      "formula": "Moses wrote unto us",
+      "theme": [
+        "law",
+        "levirate_marriage"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-077",
+      "nt_ref": "Mark.12.26",
+      "ot_ref": "Exod.3.6",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": "have ye not read in the book of Moses",
+      "theme": [
+        "resurrection",
+        "patriarchs"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-078",
+      "nt_ref": "Mark.12.29-30",
+      "ot_ref": "Deut.6.4-5",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": null,
+      "theme": [
+        "great_commandment",
+        "shema",
+        "love_god"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-079",
+      "nt_ref": "Mark.12.31",
+      "ot_ref": "Lev.19.18",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": null,
+      "theme": [
+        "great_commandment",
+        "love_neighbor"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-080",
+      "nt_ref": "Mark.12.36",
+      "ot_ref": "Ps.110.1",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": "For David himself said by the Holy Ghost",
+      "theme": [
+        "messiah",
+        "lordship"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-081",
+      "nt_ref": "Mark.13.14",
+      "ot_ref": "Dan.9.27",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": "spoken of by Daniel the prophet",
+      "theme": [
+        "eschatology",
+        "abomination_of_desolation"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-082",
+      "nt_ref": "Mark.13.26",
+      "ot_ref": "Dan.7.13",
+      "type": "clear_allusion",
+      "speaker": "Jesus",
+      "formula": null,
+      "theme": [
+        "son_of_man",
+        "second_coming"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-083",
+      "nt_ref": "Mark.14.27",
+      "ot_ref": "Zech.13.7",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": "for it is written",
+      "theme": [
+        "passion",
+        "shepherd"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-084",
+      "nt_ref": "Mark.14.62",
+      "ot_ref": "Ps.110.1",
+      "type": "clear_allusion",
+      "speaker": "Jesus",
+      "formula": null,
+      "theme": [
+        "messiah",
+        "right_hand",
+        "trial"
+      ],
+      "note": "Combined with Dan 7:13."
+    },
+    {
+      "id": "q-085",
+      "nt_ref": "Mark.14.62",
+      "ot_ref": "Dan.7.13",
+      "type": "clear_allusion",
+      "speaker": "Jesus",
+      "formula": null,
+      "theme": [
+        "son_of_man",
+        "trial"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-086",
+      "nt_ref": "Mark.15.24",
+      "ot_ref": "Ps.22.18",
+      "type": "clear_allusion",
+      "speaker": "Mark (narrator)",
+      "formula": null,
+      "theme": [
+        "passion",
+        "crucifixion"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-087",
+      "nt_ref": "Mark.15.28",
+      "ot_ref": "Isa.53.12",
+      "type": "direct_quote",
+      "speaker": "Mark (narrator)",
+      "formula": "the scripture was fulfilled, which saith",
+      "theme": [
+        "passion",
+        "suffering_servant"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-088",
+      "nt_ref": "Mark.15.34",
+      "ot_ref": "Ps.22.1",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": null,
+      "theme": [
+        "passion",
+        "crucifixion",
+        "forsaken"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-089",
+      "nt_ref": "Luke.1.17",
+      "ot_ref": "Mal.4.5-6",
+      "type": "clear_allusion",
+      "speaker": "Gabriel",
+      "formula": null,
+      "theme": [
+        "forerunner",
+        "elijah",
+        "john_the_baptist"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-090",
+      "nt_ref": "Luke.1.46-55",
+      "ot_ref": "1Sam.2.1-10",
+      "type": "clear_allusion",
+      "speaker": "Mary",
+      "formula": null,
+      "theme": [
+        "magnificat",
+        "praise",
+        "humble_exalted"
+      ],
+      "note": "Mary's Magnificat closely echoes Hannah's song in 1 Sam 2:1-10."
+    },
+    {
+      "id": "q-091",
+      "nt_ref": "Luke.2.23",
+      "ot_ref": "Exod.13.2",
+      "type": "direct_quote",
+      "speaker": "Luke (narrator)",
+      "formula": "As it is written in the law of the Lord",
+      "theme": [
+        "firstborn",
+        "law",
+        "presentation"
+      ],
+      "note": "Also Exod 13:12."
+    },
+    {
+      "id": "q-092",
+      "nt_ref": "Luke.2.24",
+      "ot_ref": "Lev.12.8",
+      "type": "direct_quote",
+      "speaker": "Luke (narrator)",
+      "formula": "that which is said in the law of the Lord",
+      "theme": [
+        "purification",
+        "law",
+        "poor"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-093",
+      "nt_ref": "Luke.3.4-6",
+      "ot_ref": "Isa.40.3-5",
+      "type": "direct_quote",
+      "speaker": "Luke (narrator)",
+      "formula": "As it is written in the book of the words of Esaias the prophet, saying",
+      "theme": [
+        "forerunner",
+        "salvation",
+        "all_flesh"
+      ],
+      "note": "Luke extends the quotation through Isa 40:5 ('all flesh shall see the salvation of God')."
+    },
+    {
+      "id": "q-094",
+      "nt_ref": "Luke.4.4",
+      "ot_ref": "Deut.8.3",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": "It is written",
+      "theme": [
+        "temptation",
+        "word_of_god"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-095",
+      "nt_ref": "Luke.4.8",
+      "ot_ref": "Deut.6.13",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": "for it is written",
+      "theme": [
+        "temptation",
+        "worship"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-096",
+      "nt_ref": "Luke.4.10-11",
+      "ot_ref": "Ps.91.11-12",
+      "type": "direct_quote",
+      "speaker": "Satan",
+      "formula": "For it is written",
+      "theme": [
+        "temptation",
+        "angels"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-097",
+      "nt_ref": "Luke.4.12",
+      "ot_ref": "Deut.6.16",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": "It is said",
+      "theme": [
+        "temptation",
+        "obedience"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-098",
+      "nt_ref": "Luke.4.18-19",
+      "ot_ref": "Isa.61.1-2",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": null,
+      "theme": [
+        "messiah",
+        "spirit",
+        "jubilee",
+        "gospel"
+      ],
+      "note": "Read from the scroll of Esaias in Nazareth (Luke 4:17); includes 'to set at liberty them that are bruised' from Isa 58:6."
+    },
+    {
+      "id": "q-099",
+      "nt_ref": "Luke.7.27",
+      "ot_ref": "Mal.3.1",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": "of whom it is written",
+      "theme": [
+        "forerunner",
+        "john_the_baptist"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-100",
+      "nt_ref": "Luke.8.10",
+      "ot_ref": "Isa.6.9",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": null,
+      "theme": [
+        "parables",
+        "hardening"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-101",
+      "nt_ref": "Luke.10.27",
+      "ot_ref": "Deut.6.5",
+      "type": "direct_quote",
+      "speaker": "Lawyer",
+      "formula": null,
+      "theme": [
+        "great_commandment",
+        "love_god"
+      ],
+      "note": "Paired with Lev 19:18 in the same verse."
+    },
+    {
+      "id": "q-102",
+      "nt_ref": "Luke.10.27",
+      "ot_ref": "Lev.19.18",
+      "type": "direct_quote",
+      "speaker": "Lawyer",
+      "formula": null,
+      "theme": [
+        "great_commandment",
+        "love_neighbor"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-103",
+      "nt_ref": "Luke.13.35",
+      "ot_ref": "Ps.118.26",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": null,
+      "theme": [
+        "messiah",
+        "jerusalem"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-104",
+      "nt_ref": "Luke.18.20",
+      "ot_ref": "Exod.20.12-16",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": null,
+      "theme": [
+        "law",
+        "decalogue"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-105",
+      "nt_ref": "Luke.19.38",
+      "ot_ref": "Ps.118.26",
+      "type": "direct_quote",
+      "speaker": "Disciples",
+      "formula": null,
+      "theme": [
+        "triumphal_entry",
+        "king"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-106",
+      "nt_ref": "Luke.19.46",
+      "ot_ref": "Isa.56.7",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": "It is written",
+      "theme": [
+        "temple",
+        "prayer"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-107",
+      "nt_ref": "Luke.19.46",
+      "ot_ref": "Jer.7.11",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": "It is written",
+      "theme": [
+        "temple",
+        "judgment"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-108",
+      "nt_ref": "Luke.20.17",
+      "ot_ref": "Ps.118.22",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": "this then that is written",
+      "theme": [
+        "cornerstone",
+        "messiah"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-109",
+      "nt_ref": "Luke.20.28",
+      "ot_ref": "Deut.25.5",
+      "type": "direct_quote",
+      "speaker": "Sadducees",
+      "formula": "Moses wrote unto us",
+      "theme": [
+        "law",
+        "levirate_marriage"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-110",
+      "nt_ref": "Luke.20.37",
+      "ot_ref": "Exod.3.6",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": "even Moses shewed at the bush",
+      "theme": [
+        "resurrection",
+        "patriarchs"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-111",
+      "nt_ref": "Luke.20.42-43",
+      "ot_ref": "Ps.110.1",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": "David himself saith in the book of Psalms",
+      "theme": [
+        "messiah",
+        "lordship"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-112",
+      "nt_ref": "Luke.21.27",
+      "ot_ref": "Dan.7.13",
+      "type": "clear_allusion",
+      "speaker": "Jesus",
+      "formula": null,
+      "theme": [
+        "son_of_man",
+        "second_coming"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-113",
+      "nt_ref": "Luke.22.37",
+      "ot_ref": "Isa.53.12",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": "this that is written must yet be accomplished in me",
+      "theme": [
+        "passion",
+        "suffering_servant"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-114",
+      "nt_ref": "Luke.23.30",
+      "ot_ref": "Hos.10.8",
+      "type": "clear_allusion",
+      "speaker": "Jesus",
+      "formula": null,
+      "theme": [
+        "judgment",
+        "jerusalem"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-115",
+      "nt_ref": "Luke.23.46",
+      "ot_ref": "Ps.31.5",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": null,
+      "theme": [
+        "passion",
+        "crucifixion",
+        "trust"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-116",
+      "nt_ref": "John.1.23",
+      "ot_ref": "Isa.40.3",
+      "type": "direct_quote",
+      "speaker": "John the Baptist",
+      "formula": "as said the prophet Esaias",
+      "theme": [
+        "forerunner",
+        "john_the_baptist"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-117",
+      "nt_ref": "John.1.51",
+      "ot_ref": "Gen.28.12",
+      "type": "clear_allusion",
+      "speaker": "Jesus",
+      "formula": null,
+      "theme": [
+        "son_of_man",
+        "jacobs_ladder",
+        "angels"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-118",
+      "nt_ref": "John.2.17",
+      "ot_ref": "Ps.69.9",
+      "type": "direct_quote",
+      "speaker": "Disciples (recalled)",
+      "formula": "it was written",
+      "theme": [
+        "temple",
+        "zeal"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-119",
+      "nt_ref": "John.3.14",
+      "ot_ref": "Num.21.8-9",
+      "type": "clear_allusion",
+      "speaker": "Jesus",
+      "formula": null,
+      "theme": [
+        "typology",
+        "bronze_serpent",
+        "crucifixion"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-120",
+      "nt_ref": "John.6.31",
+      "ot_ref": "Ps.78.24",
+      "type": "direct_quote",
+      "speaker": "Crowd",
+      "formula": "as it is written",
+      "theme": [
+        "manna",
+        "bread_of_life"
+      ],
+      "note": "Also Exod 16:4, 15; Neh 9:15."
+    },
+    {
+      "id": "q-121",
+      "nt_ref": "John.6.45",
+      "ot_ref": "Isa.54.13",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": "It is written in the prophets",
+      "theme": [
+        "teaching_of_god",
+        "new_covenant"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-122",
+      "nt_ref": "John.7.38",
+      "ot_ref": "Isa.58.11",
+      "type": "clear_allusion",
+      "speaker": "Jesus",
+      "formula": "as the scripture hath said",
+      "theme": [
+        "living_water",
+        "holy_spirit"
+      ],
+      "note": "Composite scriptural theme echoing Isa 58:11; Ezek 47:1-12; Zech 14:8."
+    },
+    {
+      "id": "q-123",
+      "nt_ref": "John.8.17",
+      "ot_ref": "Deut.19.15",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": "It is also written in your law",
+      "theme": [
+        "witnesses",
+        "testimony"
+      ],
+      "note": "Also Deut 17:6."
+    },
+    {
+      "id": "q-124",
+      "nt_ref": "John.10.34",
+      "ot_ref": "Ps.82.6",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": "Is it not written in your law",
+      "theme": [
+        "son_of_god",
+        "scripture"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-125",
+      "nt_ref": "John.12.13",
+      "ot_ref": "Ps.118.25-26",
+      "type": "direct_quote",
+      "speaker": "Multitudes",
+      "formula": null,
+      "theme": [
+        "triumphal_entry",
+        "hosanna",
+        "king"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-126",
+      "nt_ref": "John.12.15",
+      "ot_ref": "Zech.9.9",
+      "type": "direct_quote",
+      "speaker": "John (narrator)",
+      "formula": "as it is written",
+      "theme": [
+        "triumphal_entry",
+        "messiah"
+      ],
+      "note": "Introductory formula in John 12:14."
+    },
+    {
+      "id": "q-127",
+      "nt_ref": "John.12.38",
+      "ot_ref": "Isa.53.1",
+      "type": "direct_quote",
+      "speaker": "John (narrator)",
+      "formula": "that the saying of Esaias the prophet might be fulfilled, which he spake",
+      "theme": [
+        "unbelief",
+        "suffering_servant"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-128",
+      "nt_ref": "John.12.40",
+      "ot_ref": "Isa.6.10",
+      "type": "direct_quote",
+      "speaker": "John (narrator)",
+      "formula": "because that Esaias said again",
+      "theme": [
+        "hardening",
+        "unbelief"
+      ],
+      "note": "Introductory formula in John 12:39."
+    },
+    {
+      "id": "q-129",
+      "nt_ref": "John.13.18",
+      "ot_ref": "Ps.41.9",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": "that the scripture may be fulfilled",
+      "theme": [
+        "betrayal",
+        "judas"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-130",
+      "nt_ref": "John.15.25",
+      "ot_ref": "Ps.35.19",
+      "type": "direct_quote",
+      "speaker": "Jesus",
+      "formula": "that is written in their law",
+      "theme": [
+        "hatred",
+        "innocent_suffering"
+      ],
+      "note": "Also Ps 69:4."
+    },
+    {
+      "id": "q-131",
+      "nt_ref": "John.19.24",
+      "ot_ref": "Ps.22.18",
+      "type": "direct_quote",
+      "speaker": "John (narrator)",
+      "formula": "that the scripture might be fulfilled, which saith",
+      "theme": [
+        "passion",
+        "crucifixion",
+        "garments"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-132",
+      "nt_ref": "John.19.28-29",
+      "ot_ref": "Ps.69.21",
+      "type": "clear_allusion",
+      "speaker": "John (narrator)",
+      "formula": "that the scripture might be fulfilled",
+      "theme": [
+        "passion",
+        "crucifixion",
+        "thirst"
+      ],
+      "note": "Also Ps 22:15."
+    },
+    {
+      "id": "q-133",
+      "nt_ref": "John.19.36",
+      "ot_ref": "Exod.12.46",
+      "type": "direct_quote",
+      "speaker": "John (narrator)",
+      "formula": "that the scripture should be fulfilled",
+      "theme": [
+        "passover",
+        "crucifixion",
+        "unbroken_bones"
+      ],
+      "note": "Also Num 9:12; Ps 34:20."
+    },
+    {
+      "id": "q-134",
+      "nt_ref": "John.19.37",
+      "ot_ref": "Zech.12.10",
+      "type": "direct_quote",
+      "speaker": "John (narrator)",
+      "formula": "again another scripture saith",
+      "theme": [
+        "passion",
+        "crucifixion",
+        "pierced"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-135",
+      "nt_ref": "Acts.1.20",
+      "ot_ref": "Ps.69.25",
+      "type": "direct_quote",
+      "speaker": "Peter",
+      "formula": "For it is written in the book of Psalms",
+      "theme": [
+        "judas",
+        "apostleship"
+      ],
+      "note": "First of two Psalm quotations in Acts 1:20."
+    },
+    {
+      "id": "q-136",
+      "nt_ref": "Acts.1.20",
+      "ot_ref": "Ps.109.8",
+      "type": "direct_quote",
+      "speaker": "Peter",
+      "formula": "For it is written in the book of Psalms",
+      "theme": [
+        "judas",
+        "apostleship"
+      ],
+      "note": "Second of two Psalm quotations in Acts 1:20."
+    },
+    {
+      "id": "q-137",
+      "nt_ref": "Acts.2.17-21",
+      "ot_ref": "Joel.2.28-32",
+      "type": "direct_quote",
+      "speaker": "Peter",
+      "formula": "that which was spoken by the prophet Joel",
+      "theme": [
+        "pentecost",
+        "holy_spirit",
+        "salvation"
+      ],
+      "note": "Introductory formula in Acts 2:16."
+    },
+    {
+      "id": "q-138",
+      "nt_ref": "Acts.2.25-28",
+      "ot_ref": "Ps.16.8-11",
+      "type": "direct_quote",
+      "speaker": "Peter",
+      "formula": "For David speaketh concerning him",
+      "theme": [
+        "resurrection",
+        "messiah",
+        "david"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-139",
+      "nt_ref": "Acts.2.34-35",
+      "ot_ref": "Ps.110.1",
+      "type": "direct_quote",
+      "speaker": "Peter",
+      "formula": "he saith himself",
+      "theme": [
+        "ascension",
+        "lordship",
+        "messiah"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-140",
+      "nt_ref": "Acts.3.22-23",
+      "ot_ref": "Deut.18.15-19",
+      "type": "direct_quote",
+      "speaker": "Peter",
+      "formula": "For Moses truly said unto the fathers",
+      "theme": [
+        "prophet_like_moses",
+        "messiah"
+      ],
+      "note": "Also echoes Lev 23:29 on 'destroyed from among the people'."
+    },
+    {
+      "id": "q-141",
+      "nt_ref": "Acts.3.25",
+      "ot_ref": "Gen.22.18",
+      "type": "direct_quote",
+      "speaker": "Peter",
+      "formula": "saying unto Abraham",
+      "theme": [
+        "abrahamic_covenant",
+        "nations",
+        "blessing"
+      ],
+      "note": "Also Gen 12:3; 26:4."
+    },
+    {
+      "id": "q-142",
+      "nt_ref": "Acts.4.11",
+      "ot_ref": "Ps.118.22",
+      "type": "direct_quote",
+      "speaker": "Peter",
+      "formula": null,
+      "theme": [
+        "cornerstone",
+        "salvation"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-143",
+      "nt_ref": "Acts.4.25-26",
+      "ot_ref": "Ps.2.1-2",
+      "type": "direct_quote",
+      "speaker": "Believers (prayer)",
+      "formula": "who by the mouth of thy servant David hast said",
+      "theme": [
+        "messiah",
+        "persecution",
+        "sovereignty"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-144",
+      "nt_ref": "Acts.7.3",
+      "ot_ref": "Gen.12.1",
+      "type": "direct_quote",
+      "speaker": "Stephen",
+      "formula": "And said unto him",
+      "theme": [
+        "abraham",
+        "call"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-145",
+      "nt_ref": "Acts.7.6-7",
+      "ot_ref": "Gen.15.13-14",
+      "type": "direct_quote",
+      "speaker": "Stephen",
+      "formula": "And God spake on this wise",
+      "theme": [
+        "abraham",
+        "exodus",
+        "sovereignty"
+      ],
+      "note": "Closing clause echoes Exod 3:12."
+    },
+    {
+      "id": "q-146",
+      "nt_ref": "Acts.7.27-28",
+      "ot_ref": "Exod.2.14",
+      "type": "direct_quote",
+      "speaker": "Stephen",
+      "formula": null,
+      "theme": [
+        "moses",
+        "rejection"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-147",
+      "nt_ref": "Acts.7.32",
+      "ot_ref": "Exod.3.6",
+      "type": "direct_quote",
+      "speaker": "Stephen",
+      "formula": "the voice of the Lord came unto him",
+      "theme": [
+        "moses",
+        "burning_bush",
+        "patriarchs"
+      ],
+      "note": "Introductory phrase in Acts 7:31."
+    },
+    {
+      "id": "q-148",
+      "nt_ref": "Acts.7.33-34",
+      "ot_ref": "Exod.3.5-10",
+      "type": "direct_quote",
+      "speaker": "Stephen",
+      "formula": "Then said the Lord to him",
+      "theme": [
+        "moses",
+        "burning_bush",
+        "deliverance"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-149",
+      "nt_ref": "Acts.7.37",
+      "ot_ref": "Deut.18.15",
+      "type": "direct_quote",
+      "speaker": "Stephen",
+      "formula": "Moses, which said unto the children of Israel",
+      "theme": [
+        "prophet_like_moses",
+        "messiah"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-150",
+      "nt_ref": "Acts.7.40",
+      "ot_ref": "Exod.32.1",
+      "type": "direct_quote",
+      "speaker": "Stephen",
+      "formula": "Saying unto Aaron",
+      "theme": [
+        "golden_calf",
+        "idolatry"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-151",
+      "nt_ref": "Acts.7.42-43",
+      "ot_ref": "Amos.5.25-27",
+      "type": "direct_quote",
+      "speaker": "Stephen",
+      "formula": "as it is written in the book of the prophets",
+      "theme": [
+        "idolatry",
+        "exile"
+      ],
+      "note": "Follows LXX 'Remphan' and 'Babylon' (KJV Amos 5:26-27 'Chiun' and 'Damascus')."
+    },
+    {
+      "id": "q-152",
+      "nt_ref": "Acts.7.49-50",
+      "ot_ref": "Isa.66.1-2",
+      "type": "direct_quote",
+      "speaker": "Stephen",
+      "formula": "as saith the prophet",
+      "theme": [
+        "temple",
+        "sovereignty",
+        "creation"
+      ],
+      "note": "Introductory formula in Acts 7:48."
+    },
+    {
+      "id": "q-153",
+      "nt_ref": "Acts.8.32-33",
+      "ot_ref": "Isa.53.7-8",
+      "type": "direct_quote",
+      "speaker": "Luke (narrator)",
+      "formula": "The place of the scripture which he read was this",
+      "theme": [
+        "suffering_servant",
+        "ethiopian_eunuch",
+        "passion"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-154",
+      "nt_ref": "Acts.13.22",
+      "ot_ref": "1Sam.13.14",
+      "type": "clear_allusion",
+      "speaker": "Paul",
+      "formula": "he gave testimony, and said",
+      "theme": [
+        "david",
+        "messiah"
+      ],
+      "note": "Combined with Ps 89:20 ('I have found David')."
+    },
+    {
+      "id": "q-155",
+      "nt_ref": "Acts.13.33",
+      "ot_ref": "Ps.2.7",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "as it is also written in the second psalm",
+      "theme": [
+        "resurrection",
+        "son_of_god",
+        "messiah"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-156",
+      "nt_ref": "Acts.13.34",
+      "ot_ref": "Isa.55.3",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "he said on this wise",
+      "theme": [
+        "resurrection",
+        "davidic_covenant"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-157",
+      "nt_ref": "Acts.13.35",
+      "ot_ref": "Ps.16.10",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "he saith also in another psalm",
+      "theme": [
+        "resurrection",
+        "incorruption"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-158",
+      "nt_ref": "Acts.13.41",
+      "ot_ref": "Hab.1.5",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "which is spoken of in the prophets",
+      "theme": [
+        "warning",
+        "unbelief"
+      ],
+      "note": "Introductory formula in Acts 13:40."
+    },
+    {
+      "id": "q-159",
+      "nt_ref": "Acts.13.47",
+      "ot_ref": "Isa.49.6",
+      "type": "direct_quote",
+      "speaker": "Paul and Barnabas",
+      "formula": "For so hath the Lord commanded us, saying",
+      "theme": [
+        "gentiles",
+        "mission",
+        "light"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-160",
+      "nt_ref": "Acts.15.16-17",
+      "ot_ref": "Amos.9.11-12",
+      "type": "direct_quote",
+      "speaker": "James",
+      "formula": "to this agree the words of the prophets; as it is written",
+      "theme": [
+        "gentiles",
+        "davidic_covenant",
+        "jerusalem_council"
+      ],
+      "note": "Introductory formula in Acts 15:15; follows LXX 'residue of men' (KJV Amos 9:12 'remnant of Edom')."
+    },
+    {
+      "id": "q-161",
+      "nt_ref": "Acts.23.5",
+      "ot_ref": "Exod.22.28",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "for it is written",
+      "theme": [
+        "respect",
+        "law"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-162",
+      "nt_ref": "Acts.28.26-27",
+      "ot_ref": "Isa.6.9-10",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "Well spake the Holy Ghost by Esaias the prophet unto our fathers",
+      "theme": [
+        "hardening",
+        "gentiles",
+        "gospel"
+      ],
+      "note": "Introductory formula in Acts 28:25."
+    },
+    {
+      "id": "q-163",
+      "nt_ref": "Rom.1.17",
+      "ot_ref": "Hab.2.4",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "as it is written",
+      "theme": [
+        "justification",
+        "faith",
+        "righteousness"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-164",
+      "nt_ref": "Rom.2.6",
+      "ot_ref": "Ps.62.12",
+      "type": "clear_allusion",
+      "speaker": "Paul",
+      "formula": null,
+      "theme": [
+        "judgment",
+        "works"
+      ],
+      "note": "Also Prov 24:12."
+    },
+    {
+      "id": "q-165",
+      "nt_ref": "Rom.2.24",
+      "ot_ref": "Isa.52.5",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "as it is written",
+      "theme": [
+        "hypocrisy",
+        "gentiles"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-166",
+      "nt_ref": "Rom.3.4",
+      "ot_ref": "Ps.51.4",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "as it is written",
+      "theme": [
+        "gods_righteousness",
+        "truth"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-167",
+      "nt_ref": "Rom.3.10-12",
+      "ot_ref": "Ps.14.1-3",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "As it is written",
+      "theme": [
+        "total_depravity",
+        "sin"
+      ],
+      "note": "Also Ps 53:1-3; opening of Paul's catena in Rom 3:10-18."
+    },
+    {
+      "id": "q-168",
+      "nt_ref": "Rom.3.13",
+      "ot_ref": "Ps.5.9",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": null,
+      "theme": [
+        "sin",
+        "speech"
+      ],
+      "note": "First half of Rom 3:13."
+    },
+    {
+      "id": "q-169",
+      "nt_ref": "Rom.3.13",
+      "ot_ref": "Ps.140.3",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": null,
+      "theme": [
+        "sin",
+        "speech"
+      ],
+      "note": "Second half of Rom 3:13."
+    },
+    {
+      "id": "q-170",
+      "nt_ref": "Rom.3.14",
+      "ot_ref": "Ps.10.7",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": null,
+      "theme": [
+        "sin",
+        "cursing"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-171",
+      "nt_ref": "Rom.3.15-17",
+      "ot_ref": "Isa.59.7-8",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": null,
+      "theme": [
+        "sin",
+        "violence"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-172",
+      "nt_ref": "Rom.3.18",
+      "ot_ref": "Ps.36.1",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": null,
+      "theme": [
+        "sin",
+        "fear_of_god"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-173",
+      "nt_ref": "Rom.4.3",
+      "ot_ref": "Gen.15.6",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "For what saith the scripture",
+      "theme": [
+        "justification",
+        "faith",
+        "abraham",
+        "imputation"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-174",
+      "nt_ref": "Rom.4.7-8",
+      "ot_ref": "Ps.32.1-2",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "Even as David also describeth",
+      "theme": [
+        "forgiveness",
+        "imputation",
+        "justification"
+      ],
+      "note": "Introductory formula in Rom 4:6."
+    },
+    {
+      "id": "q-175",
+      "nt_ref": "Rom.4.17",
+      "ot_ref": "Gen.17.5",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "As it is written",
+      "theme": [
+        "abraham",
+        "nations",
+        "faith"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-176",
+      "nt_ref": "Rom.4.18",
+      "ot_ref": "Gen.15.5",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "according to that which was spoken",
+      "theme": [
+        "abraham",
+        "promise",
+        "faith"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-177",
+      "nt_ref": "Rom.7.7",
+      "ot_ref": "Exod.20.17",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "the law had said",
+      "theme": [
+        "law",
+        "coveting",
+        "sin"
+      ],
+      "note": "Also Deut 5:21."
+    },
+    {
+      "id": "q-178",
+      "nt_ref": "Rom.8.36",
+      "ot_ref": "Ps.44.22",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "As it is written",
+      "theme": [
+        "suffering",
+        "perseverance",
+        "love_of_christ"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-179",
+      "nt_ref": "Rom.9.7",
+      "ot_ref": "Gen.21.12",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": null,
+      "theme": [
+        "election",
+        "abraham",
+        "isaac"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-180",
+      "nt_ref": "Rom.9.9",
+      "ot_ref": "Gen.18.10",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "For this is the word of promise",
+      "theme": [
+        "promise",
+        "isaac"
+      ],
+      "note": "Also Gen 18:14."
+    },
+    {
+      "id": "q-181",
+      "nt_ref": "Rom.9.12",
+      "ot_ref": "Gen.25.23",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "It was said unto her",
+      "theme": [
+        "election",
+        "jacob_esau"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-182",
+      "nt_ref": "Rom.9.13",
+      "ot_ref": "Mal.1.2-3",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "As it is written",
+      "theme": [
+        "election",
+        "jacob_esau"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-183",
+      "nt_ref": "Rom.9.15",
+      "ot_ref": "Exod.33.19",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "For he saith to Moses",
+      "theme": [
+        "sovereignty",
+        "mercy"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-184",
+      "nt_ref": "Rom.9.17",
+      "ot_ref": "Exod.9.16",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "For the scripture saith unto Pharaoh",
+      "theme": [
+        "sovereignty",
+        "pharaoh"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-185",
+      "nt_ref": "Rom.9.25",
+      "ot_ref": "Hos.2.23",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "As he saith also in Osee",
+      "theme": [
+        "gentiles",
+        "election",
+        "mercy"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-186",
+      "nt_ref": "Rom.9.26",
+      "ot_ref": "Hos.1.10",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": null,
+      "theme": [
+        "gentiles",
+        "sons_of_god"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-187",
+      "nt_ref": "Rom.9.27-28",
+      "ot_ref": "Isa.10.22-23",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "Esaias also crieth concerning Israel",
+      "theme": [
+        "remnant",
+        "israel",
+        "judgment"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-188",
+      "nt_ref": "Rom.9.29",
+      "ot_ref": "Isa.1.9",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "And as Esaias said before",
+      "theme": [
+        "remnant",
+        "mercy"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-189",
+      "nt_ref": "Rom.9.33",
+      "ot_ref": "Isa.28.16",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "As it is written",
+      "theme": [
+        "cornerstone",
+        "faith",
+        "stumbling_stone"
+      ],
+      "note": "Composite quotation merging Isa 28:16 and Isa 8:14."
+    },
+    {
+      "id": "q-190",
+      "nt_ref": "Rom.9.33",
+      "ot_ref": "Isa.8.14",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "As it is written",
+      "theme": [
+        "stumbling_stone",
+        "messiah"
+      ],
+      "note": "Merged with Isa 28:16."
+    },
+    {
+      "id": "q-191",
+      "nt_ref": "Rom.10.5",
+      "ot_ref": "Lev.18.5",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "For Moses describeth",
+      "theme": [
+        "law",
+        "righteousness"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-192",
+      "nt_ref": "Rom.10.6-8",
+      "ot_ref": "Deut.30.12-14",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "the righteousness which is of faith speaketh on this wise",
+      "theme": [
+        "faith",
+        "word_of_god",
+        "gospel"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-193",
+      "nt_ref": "Rom.10.11",
+      "ot_ref": "Isa.28.16",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "For the scripture saith",
+      "theme": [
+        "faith",
+        "salvation"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-194",
+      "nt_ref": "Rom.10.13",
+      "ot_ref": "Joel.2.32",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": null,
+      "theme": [
+        "salvation",
+        "calling_on_the_lord"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-195",
+      "nt_ref": "Rom.10.15",
+      "ot_ref": "Isa.52.7",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "as it is written",
+      "theme": [
+        "gospel",
+        "preaching",
+        "mission"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-196",
+      "nt_ref": "Rom.10.16",
+      "ot_ref": "Isa.53.1",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "For Esaias saith",
+      "theme": [
+        "unbelief",
+        "gospel"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-197",
+      "nt_ref": "Rom.10.18",
+      "ot_ref": "Ps.19.4",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": null,
+      "theme": [
+        "gospel",
+        "universal_proclamation"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-198",
+      "nt_ref": "Rom.10.19",
+      "ot_ref": "Deut.32.21",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "First Moses saith",
+      "theme": [
+        "israel",
+        "gentiles",
+        "jealousy"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-199",
+      "nt_ref": "Rom.10.20",
+      "ot_ref": "Isa.65.1",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "But Esaias is very bold, and saith",
+      "theme": [
+        "gentiles",
+        "grace"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-200",
+      "nt_ref": "Rom.10.21",
+      "ot_ref": "Isa.65.2",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "But to Israel he saith",
+      "theme": [
+        "israel",
+        "rebellion",
+        "mercy"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-201",
+      "nt_ref": "Rom.11.3",
+      "ot_ref": "1Kgs.19.10",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "how he maketh intercession to God against Israel, saying",
+      "theme": [
+        "elijah",
+        "remnant"
+      ],
+      "note": "Introductory phrase in Rom 11:2; also 1 Kgs 19:14."
+    },
+    {
+      "id": "q-202",
+      "nt_ref": "Rom.11.4",
+      "ot_ref": "1Kgs.19.18",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "what saith the answer of God unto him",
+      "theme": [
+        "elijah",
+        "remnant",
+        "grace"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-203",
+      "nt_ref": "Rom.11.8",
+      "ot_ref": "Isa.29.10",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "According as it is written",
+      "theme": [
+        "hardening",
+        "israel"
+      ],
+      "note": "Composite quotation combining Isa 29:10 and Deut 29:4."
+    },
+    {
+      "id": "q-204",
+      "nt_ref": "Rom.11.8",
+      "ot_ref": "Deut.29.4",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "According as it is written",
+      "theme": [
+        "hardening",
+        "israel"
+      ],
+      "note": "Combined with Isa 29:10."
+    },
+    {
+      "id": "q-205",
+      "nt_ref": "Rom.11.9-10",
+      "ot_ref": "Ps.69.22-23",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "And David saith",
+      "theme": [
+        "hardening",
+        "judgment"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-206",
+      "nt_ref": "Rom.11.26-27",
+      "ot_ref": "Isa.59.20-21",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "as it is written",
+      "theme": [
+        "israel",
+        "deliverer",
+        "new_covenant"
+      ],
+      "note": "Merged with Isa 27:9 ('when I shall take away their sins')."
+    },
+    {
+      "id": "q-207",
+      "nt_ref": "Rom.11.34",
+      "ot_ref": "Isa.40.13",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": null,
+      "theme": [
+        "doxology",
+        "wisdom_of_god"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-208",
+      "nt_ref": "Rom.11.35",
+      "ot_ref": "Job.41.11",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": null,
+      "theme": [
+        "doxology",
+        "sovereignty"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-209",
+      "nt_ref": "Rom.12.19",
+      "ot_ref": "Deut.32.35",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "for it is written",
+      "theme": [
+        "vengeance",
+        "patience"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-210",
+      "nt_ref": "Rom.12.20",
+      "ot_ref": "Prov.25.21-22",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": null,
+      "theme": [
+        "love_enemies",
+        "ethics"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-211",
+      "nt_ref": "Rom.13.9",
+      "ot_ref": "Exod.20.13-17",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": null,
+      "theme": [
+        "law",
+        "decalogue",
+        "love"
+      ],
+      "note": "Summarized in Lev 19:18 in the same verse."
+    },
+    {
+      "id": "q-212",
+      "nt_ref": "Rom.13.9",
+      "ot_ref": "Lev.19.18",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": null,
+      "theme": [
+        "law",
+        "love_neighbor"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-213",
+      "nt_ref": "Rom.14.11",
+      "ot_ref": "Isa.45.23",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "For it is written",
+      "theme": [
+        "judgment",
+        "lordship"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-214",
+      "nt_ref": "Rom.15.3",
+      "ot_ref": "Ps.69.9",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "as it is written",
+      "theme": [
+        "christ_example",
+        "reproach"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-215",
+      "nt_ref": "Rom.15.9",
+      "ot_ref": "Ps.18.49",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "as it is written",
+      "theme": [
+        "gentiles",
+        "praise"
+      ],
+      "note": "Also 2 Sam 22:50."
+    },
+    {
+      "id": "q-216",
+      "nt_ref": "Rom.15.10",
+      "ot_ref": "Deut.32.43",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "And again he saith",
+      "theme": [
+        "gentiles",
+        "praise"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-217",
+      "nt_ref": "Rom.15.11",
+      "ot_ref": "Ps.117.1",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "And again",
+      "theme": [
+        "gentiles",
+        "praise"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-218",
+      "nt_ref": "Rom.15.12",
+      "ot_ref": "Isa.11.10",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "And again, Esaias saith",
+      "theme": [
+        "gentiles",
+        "messiah",
+        "hope"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-219",
+      "nt_ref": "Rom.15.21",
+      "ot_ref": "Isa.52.15",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "as it is written",
+      "theme": [
+        "mission",
+        "gentiles"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-220",
+      "nt_ref": "1Cor.1.19",
+      "ot_ref": "Isa.29.14",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "For it is written",
+      "theme": [
+        "wisdom",
+        "cross"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-221",
+      "nt_ref": "1Cor.1.31",
+      "ot_ref": "Jer.9.24",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "according as it is written",
+      "theme": [
+        "boasting",
+        "grace"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-222",
+      "nt_ref": "1Cor.2.9",
+      "ot_ref": "Isa.64.4",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "as it is written",
+      "theme": [
+        "revelation",
+        "spirit"
+      ],
+      "note": "Also echoes Isa 65:17."
+    },
+    {
+      "id": "q-223",
+      "nt_ref": "1Cor.2.16",
+      "ot_ref": "Isa.40.13",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": null,
+      "theme": [
+        "wisdom",
+        "mind_of_christ"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-224",
+      "nt_ref": "1Cor.3.19",
+      "ot_ref": "Job.5.13",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "For it is written",
+      "theme": [
+        "wisdom",
+        "humility"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-225",
+      "nt_ref": "1Cor.3.20",
+      "ot_ref": "Ps.94.11",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "And again",
+      "theme": [
+        "wisdom",
+        "humility"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-226",
+      "nt_ref": "1Cor.5.13",
+      "ot_ref": "Deut.17.7",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": null,
+      "theme": [
+        "church_discipline",
+        "holiness"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-227",
+      "nt_ref": "1Cor.6.16",
+      "ot_ref": "Gen.2.24",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "saith he",
+      "theme": [
+        "marriage",
+        "purity"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-228",
+      "nt_ref": "1Cor.9.9",
+      "ot_ref": "Deut.25.4",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "For it is written in the law of Moses",
+      "theme": [
+        "ministry_support",
+        "law"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-229",
+      "nt_ref": "1Cor.10.7",
+      "ot_ref": "Exod.32.6",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "as it is written",
+      "theme": [
+        "idolatry",
+        "warning"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-230",
+      "nt_ref": "1Cor.10.26",
+      "ot_ref": "Ps.24.1",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": null,
+      "theme": [
+        "creation",
+        "christian_liberty"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-231",
+      "nt_ref": "1Cor.14.21",
+      "ot_ref": "Isa.28.11-12",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "In the law it is written",
+      "theme": [
+        "tongues",
+        "prophecy"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-232",
+      "nt_ref": "1Cor.15.27",
+      "ot_ref": "Ps.8.6",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": null,
+      "theme": [
+        "resurrection",
+        "reign_of_christ"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-233",
+      "nt_ref": "1Cor.15.32",
+      "ot_ref": "Isa.22.13",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": null,
+      "theme": [
+        "resurrection",
+        "eternity"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-234",
+      "nt_ref": "1Cor.15.45",
+      "ot_ref": "Gen.2.7",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "And so it is written",
+      "theme": [
+        "adam_christ",
+        "resurrection"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-235",
+      "nt_ref": "1Cor.15.54",
+      "ot_ref": "Isa.25.8",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "the saying that is written",
+      "theme": [
+        "resurrection",
+        "victory_over_death"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-236",
+      "nt_ref": "1Cor.15.55",
+      "ot_ref": "Hos.13.14",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": null,
+      "theme": [
+        "resurrection",
+        "victory_over_death"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-237",
+      "nt_ref": "2Cor.3.3",
+      "ot_ref": "Jer.31.33",
+      "type": "clear_allusion",
+      "speaker": "Paul",
+      "formula": null,
+      "theme": [
+        "new_covenant",
+        "spirit",
+        "heart"
+      ],
+      "note": "Also Ezek 11:19; 36:26."
+    },
+    {
+      "id": "q-238",
+      "nt_ref": "2Cor.4.6",
+      "ot_ref": "Gen.1.3",
+      "type": "clear_allusion",
+      "speaker": "Paul",
+      "formula": null,
+      "theme": [
+        "new_creation",
+        "light",
+        "glory"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-239",
+      "nt_ref": "2Cor.4.13",
+      "ot_ref": "Ps.116.10",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "according as it is written",
+      "theme": [
+        "faith",
+        "testimony"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-240",
+      "nt_ref": "2Cor.6.2",
+      "ot_ref": "Isa.49.8",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "For he saith",
+      "theme": [
+        "salvation",
+        "grace"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-241",
+      "nt_ref": "2Cor.6.16",
+      "ot_ref": "Lev.26.11-12",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "as God hath said",
+      "theme": [
+        "temple",
+        "indwelling",
+        "covenant"
+      ],
+      "note": "Also Ezek 37:27."
+    },
+    {
+      "id": "q-242",
+      "nt_ref": "2Cor.6.17",
+      "ot_ref": "Isa.52.11",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "saith the Lord",
+      "theme": [
+        "holiness",
+        "separation"
+      ],
+      "note": "Closing clause echoes Ezek 20:34, 41."
+    },
+    {
+      "id": "q-243",
+      "nt_ref": "2Cor.6.18",
+      "ot_ref": "2Sam.7.14",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "saith the Lord Almighty",
+      "theme": [
+        "adoption",
+        "covenant"
+      ],
+      "note": "Broadened to sons and daughters (cf. Isa 43:6)."
+    },
+    {
+      "id": "q-244",
+      "nt_ref": "2Cor.8.15",
+      "ot_ref": "Exod.16.18",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "As it is written",
+      "theme": [
+        "generosity",
+        "manna"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-245",
+      "nt_ref": "2Cor.9.9",
+      "ot_ref": "Ps.112.9",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "As it is written",
+      "theme": [
+        "generosity",
+        "righteousness"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-246",
+      "nt_ref": "2Cor.10.17",
+      "ot_ref": "Jer.9.24",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": null,
+      "theme": [
+        "boasting",
+        "humility"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-247",
+      "nt_ref": "2Cor.13.1",
+      "ot_ref": "Deut.19.15",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": null,
+      "theme": [
+        "witnesses",
+        "discipline"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-248",
+      "nt_ref": "Gal.3.6",
+      "ot_ref": "Gen.15.6",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": null,
+      "theme": [
+        "justification",
+        "faith",
+        "abraham"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-249",
+      "nt_ref": "Gal.3.8",
+      "ot_ref": "Gen.12.3",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "the scripture, foreseeing... preached before the gospel unto Abraham, saying",
+      "theme": [
+        "abrahamic_covenant",
+        "gentiles",
+        "gospel"
+      ],
+      "note": "Also Gen 18:18; 22:18."
+    },
+    {
+      "id": "q-250",
+      "nt_ref": "Gal.3.10",
+      "ot_ref": "Deut.27.26",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "for it is written",
+      "theme": [
+        "law",
+        "curse"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-251",
+      "nt_ref": "Gal.3.11",
+      "ot_ref": "Hab.2.4",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": null,
+      "theme": [
+        "justification",
+        "faith"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-252",
+      "nt_ref": "Gal.3.12",
+      "ot_ref": "Lev.18.5",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": null,
+      "theme": [
+        "law",
+        "works"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-253",
+      "nt_ref": "Gal.3.13",
+      "ot_ref": "Deut.21.23",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "for it is written",
+      "theme": [
+        "atonement",
+        "curse",
+        "cross"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-254",
+      "nt_ref": "Gal.3.16",
+      "ot_ref": "Gen.12.7",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "He saith not",
+      "theme": [
+        "abrahamic_covenant",
+        "seed",
+        "messiah"
+      ],
+      "note": "Also Gen 13:15; 22:18."
+    },
+    {
+      "id": "q-255",
+      "nt_ref": "Gal.4.27",
+      "ot_ref": "Isa.54.1",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "For it is written",
+      "theme": [
+        "new_covenant",
+        "jerusalem_above"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-256",
+      "nt_ref": "Gal.4.30",
+      "ot_ref": "Gen.21.10",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "what saith the scripture",
+      "theme": [
+        "freedom",
+        "promise"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-257",
+      "nt_ref": "Gal.5.14",
+      "ot_ref": "Lev.19.18",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": null,
+      "theme": [
+        "law",
+        "love_neighbor"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-258",
+      "nt_ref": "Eph.1.22",
+      "ot_ref": "Ps.8.6",
+      "type": "clear_allusion",
+      "speaker": "Paul",
+      "formula": null,
+      "theme": [
+        "supremacy_of_christ",
+        "church"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-259",
+      "nt_ref": "Eph.2.17",
+      "ot_ref": "Isa.57.19",
+      "type": "clear_allusion",
+      "speaker": "Paul",
+      "formula": null,
+      "theme": [
+        "peace",
+        "jew_gentile"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-260",
+      "nt_ref": "Eph.4.8",
+      "ot_ref": "Ps.68.18",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "Wherefore he saith",
+      "theme": [
+        "ascension",
+        "spiritual_gifts"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-261",
+      "nt_ref": "Eph.4.25",
+      "ot_ref": "Zech.8.16",
+      "type": "clear_allusion",
+      "speaker": "Paul",
+      "formula": null,
+      "theme": [
+        "truth",
+        "ethics"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-262",
+      "nt_ref": "Eph.4.26",
+      "ot_ref": "Ps.4.4",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": null,
+      "theme": [
+        "anger",
+        "ethics"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-263",
+      "nt_ref": "Eph.5.14",
+      "ot_ref": "Isa.60.1",
+      "type": "clear_allusion",
+      "speaker": "Paul",
+      "formula": "Wherefore he saith",
+      "theme": [
+        "light",
+        "awakening"
+      ],
+      "note": "Composite/hymnic echo drawing on Isa 60:1 and Isa 26:19."
+    },
+    {
+      "id": "q-264",
+      "nt_ref": "Eph.5.31",
+      "ot_ref": "Gen.2.24",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": null,
+      "theme": [
+        "marriage",
+        "christ_and_church"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-265",
+      "nt_ref": "Eph.6.2-3",
+      "ot_ref": "Exod.20.12",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": null,
+      "theme": [
+        "law",
+        "decalogue",
+        "parents"
+      ],
+      "note": "Also Deut 5:16."
+    },
+    {
+      "id": "q-266",
+      "nt_ref": "Eph.6.14-17",
+      "ot_ref": "Isa.59.17",
+      "type": "clear_allusion",
+      "speaker": "Paul",
+      "formula": null,
+      "theme": [
+        "armor_of_god",
+        "spiritual_warfare"
+      ],
+      "note": "Also Isa 11:5; 52:7."
+    },
+    {
+      "id": "q-267",
+      "nt_ref": "Phil.1.19",
+      "ot_ref": "Job.13.16",
+      "type": "clear_allusion",
+      "speaker": "Paul",
+      "formula": null,
+      "theme": [
+        "deliverance",
+        "suffering"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-268",
+      "nt_ref": "Phil.2.10-11",
+      "ot_ref": "Isa.45.23",
+      "type": "clear_allusion",
+      "speaker": "Paul",
+      "formula": null,
+      "theme": [
+        "lordship",
+        "exaltation_of_christ"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-269",
+      "nt_ref": "2Thess.1.8",
+      "ot_ref": "Isa.66.15",
+      "type": "clear_allusion",
+      "speaker": "Paul",
+      "formula": null,
+      "theme": [
+        "second_coming",
+        "judgment"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-270",
+      "nt_ref": "2Thess.2.8",
+      "ot_ref": "Isa.11.4",
+      "type": "clear_allusion",
+      "speaker": "Paul",
+      "formula": null,
+      "theme": [
+        "second_coming",
+        "antichrist"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-271",
+      "nt_ref": "1Tim.5.18",
+      "ot_ref": "Deut.25.4",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": "For the scripture saith",
+      "theme": [
+        "ministry_support",
+        "law"
+      ],
+      "note": "Paired in the same verse with Jesus' saying from Luke 10:7."
+    },
+    {
+      "id": "q-272",
+      "nt_ref": "2Tim.2.19",
+      "ot_ref": "Num.16.5",
+      "type": "direct_quote",
+      "speaker": "Paul",
+      "formula": null,
+      "theme": [
+        "election",
+        "holiness"
+      ],
+      "note": "Second clause echoes Isa 26:13 / Num 16:26."
+    },
+    {
+      "id": "q-273",
+      "nt_ref": "2Tim.4.14",
+      "ot_ref": "Ps.62.12",
+      "type": "clear_allusion",
+      "speaker": "Paul",
+      "formula": null,
+      "theme": [
+        "judgment",
+        "justice"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-274",
+      "nt_ref": "Heb.1.5",
+      "ot_ref": "Ps.2.7",
+      "type": "direct_quote",
+      "speaker": "Author of Hebrews",
+      "formula": "unto which of the angels said he at any time",
+      "theme": [
+        "son_of_god",
+        "messiah",
+        "supremacy_of_christ"
+      ],
+      "note": "First of two quotes in Heb 1:5."
+    },
+    {
+      "id": "q-275",
+      "nt_ref": "Heb.1.5",
+      "ot_ref": "2Sam.7.14",
+      "type": "direct_quote",
+      "speaker": "Author of Hebrews",
+      "formula": "And again",
+      "theme": [
+        "davidic_covenant",
+        "son_of_god"
+      ],
+      "note": "Second quote in Heb 1:5."
+    },
+    {
+      "id": "q-276",
+      "nt_ref": "Heb.1.6",
+      "ot_ref": "Deut.32.43",
+      "type": "direct_quote",
+      "speaker": "Author of Hebrews",
+      "formula": "he saith",
+      "theme": [
+        "angels",
+        "worship_of_christ"
+      ],
+      "note": "Matches LXX Deut 32:43 (cf. Ps 97:7)."
+    },
+    {
+      "id": "q-277",
+      "nt_ref": "Heb.1.7",
+      "ot_ref": "Ps.104.4",
+      "type": "direct_quote",
+      "speaker": "Author of Hebrews",
+      "formula": "of the angels he saith",
+      "theme": [
+        "angels",
+        "supremacy_of_christ"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-278",
+      "nt_ref": "Heb.1.8-9",
+      "ot_ref": "Ps.45.6-7",
+      "type": "direct_quote",
+      "speaker": "Author of Hebrews",
+      "formula": "unto the Son he saith",
+      "theme": [
+        "deity_of_christ",
+        "eternal_throne"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-279",
+      "nt_ref": "Heb.1.10-12",
+      "ot_ref": "Ps.102.25-27",
+      "type": "direct_quote",
+      "speaker": "Author of Hebrews",
+      "formula": null,
+      "theme": [
+        "deity_of_christ",
+        "creation",
+        "immutability"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-280",
+      "nt_ref": "Heb.1.13",
+      "ot_ref": "Ps.110.1",
+      "type": "direct_quote",
+      "speaker": "Author of Hebrews",
+      "formula": "to which of the angels said he at any time",
+      "theme": [
+        "session_of_christ",
+        "supremacy_of_christ"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-281",
+      "nt_ref": "Heb.2.6-8",
+      "ot_ref": "Ps.8.4-6",
+      "type": "direct_quote",
+      "speaker": "Author of Hebrews",
+      "formula": "one in a certain place testified, saying",
+      "theme": [
+        "incarnation",
+        "son_of_man",
+        "dominion"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-282",
+      "nt_ref": "Heb.2.12",
+      "ot_ref": "Ps.22.22",
+      "type": "direct_quote",
+      "speaker": "Author of Hebrews",
+      "formula": "Saying",
+      "theme": [
+        "incarnation",
+        "brotherhood",
+        "praise"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-283",
+      "nt_ref": "Heb.2.13",
+      "ot_ref": "Isa.8.17-18",
+      "type": "direct_quote",
+      "speaker": "Author of Hebrews",
+      "formula": "And again",
+      "theme": [
+        "incarnation",
+        "trust",
+        "children"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-284",
+      "nt_ref": "Heb.3.7-11",
+      "ot_ref": "Ps.95.7-11",
+      "type": "direct_quote",
+      "speaker": "Author of Hebrews",
+      "formula": "as the Holy Ghost saith",
+      "theme": [
+        "rest",
+        "unbelief",
+        "wilderness"
+      ],
+      "note": "Repeated in part in Heb 3:15; 4:3, 5, 7."
+    },
+    {
+      "id": "q-285",
+      "nt_ref": "Heb.4.4",
+      "ot_ref": "Gen.2.2",
+      "type": "direct_quote",
+      "speaker": "Author of Hebrews",
+      "formula": "For he spake in a certain place of the seventh day on this wise",
+      "theme": [
+        "sabbath",
+        "rest",
+        "creation"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-286",
+      "nt_ref": "Heb.5.5",
+      "ot_ref": "Ps.2.7",
+      "type": "direct_quote",
+      "speaker": "Author of Hebrews",
+      "formula": "he that said unto him",
+      "theme": [
+        "priesthood_of_christ",
+        "son_of_god"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-287",
+      "nt_ref": "Heb.5.6",
+      "ot_ref": "Ps.110.4",
+      "type": "direct_quote",
+      "speaker": "Author of Hebrews",
+      "formula": "As he saith also in another place",
+      "theme": [
+        "melchizedek",
+        "priesthood_of_christ"
+      ],
+      "note": "Also quoted in Heb 7:17, 21."
+    },
+    {
+      "id": "q-288",
+      "nt_ref": "Heb.6.14",
+      "ot_ref": "Gen.22.16-17",
+      "type": "direct_quote",
+      "speaker": "Author of Hebrews",
+      "formula": "Saying",
+      "theme": [
+        "abrahamic_covenant",
+        "oath",
+        "promise"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-289",
+      "nt_ref": "Heb.7.17",
+      "ot_ref": "Ps.110.4",
+      "type": "direct_quote",
+      "speaker": "Author of Hebrews",
+      "formula": "For he testifieth",
+      "theme": [
+        "melchizedek",
+        "priesthood_of_christ"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-290",
+      "nt_ref": "Heb.8.5",
+      "ot_ref": "Exod.25.40",
+      "type": "direct_quote",
+      "speaker": "Author of Hebrews",
+      "formula": "for, See, saith he",
+      "theme": [
+        "tabernacle",
+        "typology"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-291",
+      "nt_ref": "Heb.8.8-12",
+      "ot_ref": "Jer.31.31-34",
+      "type": "direct_quote",
+      "speaker": "Author of Hebrews",
+      "formula": "he saith",
+      "theme": [
+        "new_covenant",
+        "forgiveness",
+        "law_on_heart"
+      ],
+      "note": "Longest OT quotation in the NT; partly repeated in Heb 10:16-17."
+    },
+    {
+      "id": "q-292",
+      "nt_ref": "Heb.9.20",
+      "ot_ref": "Exod.24.8",
+      "type": "direct_quote",
+      "speaker": "Author of Hebrews",
+      "formula": "Saying",
+      "theme": [
+        "blood_of_covenant",
+        "atonement"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-293",
+      "nt_ref": "Heb.10.5-7",
+      "ot_ref": "Ps.40.6-8",
+      "type": "direct_quote",
+      "speaker": "Author of Hebrews",
+      "formula": "he saith",
+      "theme": [
+        "incarnation",
+        "sacrifice",
+        "obedience"
+      ],
+      "note": "Follows LXX 'a body hast thou prepared me' (KJV Ps 40:6 'mine ears hast thou opened')."
+    },
+    {
+      "id": "q-294",
+      "nt_ref": "Heb.10.16-17",
+      "ot_ref": "Jer.31.33-34",
+      "type": "direct_quote",
+      "speaker": "Author of Hebrews",
+      "formula": "saith the Lord",
+      "theme": [
+        "new_covenant",
+        "forgiveness"
+      ],
+      "note": "Introductory phrase 'the Holy Ghost also is a witness' in Heb 10:15."
+    },
+    {
+      "id": "q-295",
+      "nt_ref": "Heb.10.30",
+      "ot_ref": "Deut.32.35-36",
+      "type": "direct_quote",
+      "speaker": "Author of Hebrews",
+      "formula": "him that hath said",
+      "theme": [
+        "judgment",
+        "vengeance"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-296",
+      "nt_ref": "Heb.10.37-38",
+      "ot_ref": "Hab.2.3-4",
+      "type": "direct_quote",
+      "speaker": "Author of Hebrews",
+      "formula": null,
+      "theme": [
+        "faith",
+        "perseverance",
+        "second_coming"
+      ],
+      "note": "Opening 'For yet a little while' echoes Isa 26:20; follows LXX Hab 2:3-4."
+    },
+    {
+      "id": "q-297",
+      "nt_ref": "Heb.11.18",
+      "ot_ref": "Gen.21.12",
+      "type": "direct_quote",
+      "speaker": "Author of Hebrews",
+      "formula": "Of whom it was said",
+      "theme": [
+        "faith",
+        "abraham",
+        "isaac"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-298",
+      "nt_ref": "Heb.12.5-6",
+      "ot_ref": "Prov.3.11-12",
+      "type": "direct_quote",
+      "speaker": "Author of Hebrews",
+      "formula": "the exhortation which speaketh unto you as unto children",
+      "theme": [
+        "discipline",
+        "sonship"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-299",
+      "nt_ref": "Heb.12.20",
+      "ot_ref": "Exod.19.12-13",
+      "type": "direct_quote",
+      "speaker": "Author of Hebrews",
+      "formula": "that which was commanded",
+      "theme": [
+        "sinai",
+        "holiness"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-300",
+      "nt_ref": "Heb.12.21",
+      "ot_ref": "Deut.9.19",
+      "type": "direct_quote",
+      "speaker": "Author of Hebrews",
+      "formula": "Moses said",
+      "theme": [
+        "sinai",
+        "fear_of_god"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-301",
+      "nt_ref": "Heb.12.26",
+      "ot_ref": "Hag.2.6",
+      "type": "direct_quote",
+      "speaker": "Author of Hebrews",
+      "formula": "now he hath promised, saying",
+      "theme": [
+        "unshakable_kingdom",
+        "eschatology"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-302",
+      "nt_ref": "Heb.12.29",
+      "ot_ref": "Deut.4.24",
+      "type": "clear_allusion",
+      "speaker": "Author of Hebrews",
+      "formula": null,
+      "theme": [
+        "holiness",
+        "consuming_fire"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-303",
+      "nt_ref": "Heb.13.5",
+      "ot_ref": "Deut.31.6",
+      "type": "direct_quote",
+      "speaker": "Author of Hebrews",
+      "formula": "for he hath said",
+      "theme": [
+        "contentment",
+        "gods_presence"
+      ],
+      "note": "Also Josh 1:5."
+    },
+    {
+      "id": "q-304",
+      "nt_ref": "Heb.13.6",
+      "ot_ref": "Ps.118.6",
+      "type": "direct_quote",
+      "speaker": "Author of Hebrews",
+      "formula": null,
+      "theme": [
+        "confidence",
+        "gods_help"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-305",
+      "nt_ref": "Jas.2.8",
+      "ot_ref": "Lev.19.18",
+      "type": "direct_quote",
+      "speaker": "James",
+      "formula": "according to the scripture",
+      "theme": [
+        "royal_law",
+        "love_neighbor"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-306",
+      "nt_ref": "Jas.2.11",
+      "ot_ref": "Exod.20.13-14",
+      "type": "direct_quote",
+      "speaker": "James",
+      "formula": "he that said",
+      "theme": [
+        "law",
+        "decalogue"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-307",
+      "nt_ref": "Jas.2.23",
+      "ot_ref": "Gen.15.6",
+      "type": "direct_quote",
+      "speaker": "James",
+      "formula": "the scripture was fulfilled which saith",
+      "theme": [
+        "faith_and_works",
+        "abraham"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-308",
+      "nt_ref": "Jas.3.9",
+      "ot_ref": "Gen.1.26-27",
+      "type": "clear_allusion",
+      "speaker": "James",
+      "formula": null,
+      "theme": [
+        "image_of_god",
+        "tongue"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-309",
+      "nt_ref": "Jas.4.6",
+      "ot_ref": "Prov.3.34",
+      "type": "direct_quote",
+      "speaker": "James",
+      "formula": "Wherefore he saith",
+      "theme": [
+        "humility",
+        "grace"
+      ],
+      "note": "Follows LXX Prov 3:34."
+    },
+    {
+      "id": "q-310",
+      "nt_ref": "1Pet.1.16",
+      "ot_ref": "Lev.11.44",
+      "type": "direct_quote",
+      "speaker": "Peter",
+      "formula": "Because it is written",
+      "theme": [
+        "holiness",
+        "sanctification"
+      ],
+      "note": "Also Lev 19:2; 20:7."
+    },
+    {
+      "id": "q-311",
+      "nt_ref": "1Pet.1.24-25",
+      "ot_ref": "Isa.40.6-8",
+      "type": "direct_quote",
+      "speaker": "Peter",
+      "formula": null,
+      "theme": [
+        "word_of_god",
+        "eternity"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-312",
+      "nt_ref": "1Pet.2.3",
+      "ot_ref": "Ps.34.8",
+      "type": "clear_allusion",
+      "speaker": "Peter",
+      "formula": null,
+      "theme": [
+        "grace",
+        "goodness_of_god"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-313",
+      "nt_ref": "1Pet.2.6",
+      "ot_ref": "Isa.28.16",
+      "type": "direct_quote",
+      "speaker": "Peter",
+      "formula": "Wherefore also it is contained in the scripture",
+      "theme": [
+        "cornerstone",
+        "messiah",
+        "faith"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-314",
+      "nt_ref": "1Pet.2.7",
+      "ot_ref": "Ps.118.22",
+      "type": "direct_quote",
+      "speaker": "Peter",
+      "formula": null,
+      "theme": [
+        "cornerstone",
+        "rejection"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-315",
+      "nt_ref": "1Pet.2.8",
+      "ot_ref": "Isa.8.14",
+      "type": "direct_quote",
+      "speaker": "Peter",
+      "formula": null,
+      "theme": [
+        "stumbling_stone",
+        "messiah"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-316",
+      "nt_ref": "1Pet.2.9",
+      "ot_ref": "Exod.19.5-6",
+      "type": "clear_allusion",
+      "speaker": "Peter",
+      "formula": null,
+      "theme": [
+        "royal_priesthood",
+        "church",
+        "covenant"
+      ],
+      "note": "Also Isa 43:20-21."
+    },
+    {
+      "id": "q-317",
+      "nt_ref": "1Pet.2.10",
+      "ot_ref": "Hos.2.23",
+      "type": "clear_allusion",
+      "speaker": "Peter",
+      "formula": null,
+      "theme": [
+        "mercy",
+        "people_of_god"
+      ],
+      "note": "Also Hos 1:9-10."
+    },
+    {
+      "id": "q-318",
+      "nt_ref": "1Pet.2.22",
+      "ot_ref": "Isa.53.9",
+      "type": "direct_quote",
+      "speaker": "Peter",
+      "formula": null,
+      "theme": [
+        "sinlessness_of_christ",
+        "suffering_servant"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-319",
+      "nt_ref": "1Pet.2.24-25",
+      "ot_ref": "Isa.53.4-6",
+      "type": "clear_allusion",
+      "speaker": "Peter",
+      "formula": null,
+      "theme": [
+        "atonement",
+        "suffering_servant",
+        "shepherd"
+      ],
+      "note": "Also Isa 53:12."
+    },
+    {
+      "id": "q-320",
+      "nt_ref": "1Pet.3.10-12",
+      "ot_ref": "Ps.34.12-16",
+      "type": "direct_quote",
+      "speaker": "Peter",
+      "formula": null,
+      "theme": [
+        "ethics",
+        "peace",
+        "righteousness"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-321",
+      "nt_ref": "1Pet.3.14-15",
+      "ot_ref": "Isa.8.12-13",
+      "type": "clear_allusion",
+      "speaker": "Peter",
+      "formula": null,
+      "theme": [
+        "courage",
+        "lordship",
+        "apologetics"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-322",
+      "nt_ref": "1Pet.4.8",
+      "ot_ref": "Prov.10.12",
+      "type": "clear_allusion",
+      "speaker": "Peter",
+      "formula": null,
+      "theme": [
+        "love",
+        "forgiveness"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-323",
+      "nt_ref": "1Pet.4.18",
+      "ot_ref": "Prov.11.31",
+      "type": "direct_quote",
+      "speaker": "Peter",
+      "formula": null,
+      "theme": [
+        "judgment",
+        "perseverance"
+      ],
+      "note": "Follows LXX Prov 11:31."
+    },
+    {
+      "id": "q-324",
+      "nt_ref": "1Pet.5.5",
+      "ot_ref": "Prov.3.34",
+      "type": "direct_quote",
+      "speaker": "Peter",
+      "formula": null,
+      "theme": [
+        "humility",
+        "grace"
+      ],
+      "note": "Follows LXX Prov 3:34."
+    },
+    {
+      "id": "q-325",
+      "nt_ref": "2Pet.2.22",
+      "ot_ref": "Prov.26.11",
+      "type": "direct_quote",
+      "speaker": "Peter",
+      "formula": "according to the true proverb",
+      "theme": [
+        "apostasy",
+        "warning"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-326",
+      "nt_ref": "2Pet.3.8",
+      "ot_ref": "Ps.90.4",
+      "type": "clear_allusion",
+      "speaker": "Peter",
+      "formula": null,
+      "theme": [
+        "second_coming",
+        "patience_of_god"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-327",
+      "nt_ref": "2Pet.3.13",
+      "ot_ref": "Isa.65.17",
+      "type": "clear_allusion",
+      "speaker": "Peter",
+      "formula": null,
+      "theme": [
+        "new_heaven_new_earth",
+        "righteousness"
+      ],
+      "note": "Also Isa 66:22."
+    },
+    {
+      "id": "q-328",
+      "nt_ref": "Jude.1.5",
+      "ot_ref": "Num.14.29-35",
+      "type": "clear_allusion",
+      "speaker": "Jude",
+      "formula": null,
+      "theme": [
+        "unbelief",
+        "exodus",
+        "warning"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-329",
+      "nt_ref": "Jude.1.7",
+      "ot_ref": "Gen.19.24-25",
+      "type": "clear_allusion",
+      "speaker": "Jude",
+      "formula": null,
+      "theme": [
+        "judgment",
+        "sodom_gomorrah"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-330",
+      "nt_ref": "Jude.1.9",
+      "ot_ref": "Zech.3.2",
+      "type": "clear_allusion",
+      "speaker": "Jude",
+      "formula": null,
+      "theme": [
+        "angels",
+        "rebuke"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-331",
+      "nt_ref": "Rev.1.7",
+      "ot_ref": "Dan.7.13",
+      "type": "clear_allusion",
+      "speaker": "John",
+      "formula": null,
+      "theme": [
+        "second_coming",
+        "son_of_man"
+      ],
+      "note": "Combined with Zech 12:10 in the same verse."
+    },
+    {
+      "id": "q-332",
+      "nt_ref": "Rev.1.7",
+      "ot_ref": "Zech.12.10",
+      "type": "clear_allusion",
+      "speaker": "John",
+      "formula": null,
+      "theme": [
+        "second_coming",
+        "pierced"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-333",
+      "nt_ref": "Rev.1.13-15",
+      "ot_ref": "Dan.7.9",
+      "type": "clear_allusion",
+      "speaker": "John",
+      "formula": null,
+      "theme": [
+        "son_of_man",
+        "glory"
+      ],
+      "note": "Also Dan 10:5-6; Ezek 1:24."
+    },
+    {
+      "id": "q-334",
+      "nt_ref": "Rev.2.7",
+      "ot_ref": "Gen.2.9",
+      "type": "clear_allusion",
+      "speaker": "Jesus",
+      "formula": null,
+      "theme": [
+        "tree_of_life",
+        "paradise"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-335",
+      "nt_ref": "Rev.2.27",
+      "ot_ref": "Ps.2.8-9",
+      "type": "clear_allusion",
+      "speaker": "Jesus",
+      "formula": null,
+      "theme": [
+        "messiah",
+        "rod_of_iron",
+        "victory"
+      ],
+      "note": "Also Rev 12:5; 19:15."
+    },
+    {
+      "id": "q-336",
+      "nt_ref": "Rev.3.7",
+      "ot_ref": "Isa.22.22",
+      "type": "clear_allusion",
+      "speaker": "Jesus",
+      "formula": null,
+      "theme": [
+        "key_of_david",
+        "authority"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-337",
+      "nt_ref": "Rev.4.6-8",
+      "ot_ref": "Isa.6.2-3",
+      "type": "clear_allusion",
+      "speaker": "John",
+      "formula": null,
+      "theme": [
+        "throne_room",
+        "holiness",
+        "worship"
+      ],
+      "note": "Combines Isa 6:2-3 ('Holy, holy, holy') with Ezek 1:5-10 (four living creatures)."
+    },
+    {
+      "id": "q-338",
+      "nt_ref": "Rev.5.5",
+      "ot_ref": "Gen.49.9-10",
+      "type": "clear_allusion",
+      "speaker": "One of the elders",
+      "formula": null,
+      "theme": [
+        "lion_of_judah",
+        "messiah"
+      ],
+      "note": "Paired with Isa 11:1, 10 ('Root of David')."
+    },
+    {
+      "id": "q-339",
+      "nt_ref": "Rev.7.16-17",
+      "ot_ref": "Isa.49.10",
+      "type": "clear_allusion",
+      "speaker": "One of the elders",
+      "formula": null,
+      "theme": [
+        "shepherd",
+        "new_creation",
+        "comfort"
+      ],
+      "note": "Combined with Isa 25:8 ('wipe away all tears')."
+    },
+    {
+      "id": "q-340",
+      "nt_ref": "Rev.11.15",
+      "ot_ref": "Dan.7.14",
+      "type": "clear_allusion",
+      "speaker": "Great voices in heaven",
+      "formula": null,
+      "theme": [
+        "kingdom_of_god",
+        "eternal_reign"
+      ],
+      "note": "Also Ps 2:2; Exod 15:18."
+    },
+    {
+      "id": "q-341",
+      "nt_ref": "Rev.13.1-2",
+      "ot_ref": "Dan.7.3-7",
+      "type": "clear_allusion",
+      "speaker": "John",
+      "formula": null,
+      "theme": [
+        "beast",
+        "apocalyptic"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-342",
+      "nt_ref": "Rev.14.8",
+      "ot_ref": "Isa.21.9",
+      "type": "clear_allusion",
+      "speaker": "Angel",
+      "formula": null,
+      "theme": [
+        "babylon",
+        "judgment"
+      ],
+      "note": "Also Jer 51:8; repeated in Rev 18:2."
+    },
+    {
+      "id": "q-343",
+      "nt_ref": "Rev.15.3-4",
+      "ot_ref": "Exod.15.1",
+      "type": "clear_allusion",
+      "speaker": "Victors over the beast",
+      "formula": null,
+      "theme": [
+        "song_of_moses",
+        "worship",
+        "nations"
+      ],
+      "note": "Also Ps 86:9; Jer 10:7."
+    },
+    {
+      "id": "q-344",
+      "nt_ref": "Rev.19.15",
+      "ot_ref": "Isa.63.3",
+      "type": "clear_allusion",
+      "speaker": "John",
+      "formula": null,
+      "theme": [
+        "second_coming",
+        "winepress",
+        "judgment"
+      ],
+      "note": "Combined with Ps 2:9 ('rule them with a rod of iron')."
+    },
+    {
+      "id": "q-345",
+      "nt_ref": "Rev.20.8",
+      "ot_ref": "Ezek.38.2",
+      "type": "clear_allusion",
+      "speaker": "John",
+      "formula": null,
+      "theme": [
+        "gog_magog",
+        "final_battle"
+      ],
+      "note": "Also Ezek 39:1-6."
+    },
+    {
+      "id": "q-346",
+      "nt_ref": "Rev.21.1",
+      "ot_ref": "Isa.65.17",
+      "type": "clear_allusion",
+      "speaker": "John",
+      "formula": null,
+      "theme": [
+        "new_heaven_new_earth",
+        "new_creation"
+      ],
+      "note": "Also Isa 66:22."
+    },
+    {
+      "id": "q-347",
+      "nt_ref": "Rev.21.3",
+      "ot_ref": "Ezek.37.27",
+      "type": "clear_allusion",
+      "speaker": "Great voice out of heaven",
+      "formula": null,
+      "theme": [
+        "tabernacle",
+        "gods_presence",
+        "covenant"
+      ],
+      "note": "Also Lev 26:11-12."
+    },
+    {
+      "id": "q-348",
+      "nt_ref": "Rev.21.4",
+      "ot_ref": "Isa.25.8",
+      "type": "clear_allusion",
+      "speaker": "Great voice out of heaven",
+      "formula": null,
+      "theme": [
+        "no_more_tears",
+        "victory_over_death"
+      ],
+      "note": null
+    },
+    {
+      "id": "q-349",
+      "nt_ref": "Rev.21.23-26",
+      "ot_ref": "Isa.60.1-3",
+      "type": "clear_allusion",
+      "speaker": "John",
+      "formula": null,
+      "theme": [
+        "new_jerusalem",
+        "glory",
+        "nations"
+      ],
+      "note": "Also Isa 60:11, 19."
+    },
+    {
+      "id": "q-350",
+      "nt_ref": "Rev.22.1-2",
+      "ot_ref": "Ezek.47.1-12",
+      "type": "clear_allusion",
+      "speaker": "John",
+      "formula": null,
+      "theme": [
+        "river_of_life",
+        "tree_of_life",
+        "healing"
+      ],
+      "note": "Also Gen 2:9-10."
+    }
+  ],
+  "by_nt": {
+    "Matt.1.23": [
+      "q-001"
+    ],
+    "Matt.2.6": [
+      "q-002"
+    ],
+    "Matt.2.15": [
+      "q-003"
+    ],
+    "Matt.2.18": [
+      "q-004"
+    ],
+    "Matt.3.3": [
+      "q-005"
+    ],
+    "Matt.4.4": [
+      "q-006"
+    ],
+    "Matt.4.6": [
+      "q-007"
+    ],
+    "Matt.4.7": [
+      "q-008"
+    ],
+    "Matt.4.10": [
+      "q-009"
+    ],
+    "Matt.4.15": [
+      "q-010"
+    ],
+    "Matt.4.16": [
+      "q-010"
+    ],
+    "Matt.5.5": [
+      "q-011"
+    ],
+    "Matt.5.21": [
+      "q-012"
+    ],
+    "Matt.5.27": [
+      "q-013"
+    ],
+    "Matt.5.31": [
+      "q-014"
+    ],
+    "Matt.5.33": [
+      "q-015"
+    ],
+    "Matt.5.38": [
+      "q-016"
+    ],
+    "Matt.5.43": [
+      "q-017"
+    ],
+    "Matt.7.23": [
+      "q-018"
+    ],
+    "Matt.8.17": [
+      "q-019"
+    ],
+    "Matt.9.13": [
+      "q-020"
+    ],
+    "Matt.10.35": [
+      "q-021"
+    ],
+    "Matt.10.36": [
+      "q-021"
+    ],
+    "Matt.11.5": [
+      "q-022",
+      "q-023"
+    ],
+    "Matt.11.10": [
+      "q-024"
+    ],
+    "Matt.11.14": [
+      "q-025"
+    ],
+    "Matt.12.7": [
+      "q-026"
+    ],
+    "Matt.12.18": [
+      "q-027"
+    ],
+    "Matt.12.19": [
+      "q-027"
+    ],
+    "Matt.12.20": [
+      "q-027"
+    ],
+    "Matt.12.21": [
+      "q-027"
+    ],
+    "Matt.12.40": [
+      "q-028"
+    ],
+    "Matt.13.14": [
+      "q-029"
+    ],
+    "Matt.13.15": [
+      "q-029"
+    ],
+    "Matt.13.35": [
+      "q-030"
+    ],
+    "Matt.15.4": [
+      "q-031",
+      "q-032"
+    ],
+    "Matt.15.8": [
+      "q-033"
+    ],
+    "Matt.15.9": [
+      "q-033"
+    ],
+    "Matt.18.16": [
+      "q-034"
+    ],
+    "Matt.19.4": [
+      "q-035"
+    ],
+    "Matt.19.5": [
+      "q-036"
+    ],
+    "Matt.19.18": [
+      "q-037"
+    ],
+    "Matt.19.19": [
+      "q-037",
+      "q-038"
+    ],
+    "Matt.21.5": [
+      "q-039"
+    ],
+    "Matt.21.9": [
+      "q-040"
+    ],
+    "Matt.21.13": [
+      "q-041",
+      "q-042"
+    ],
+    "Matt.21.16": [
+      "q-043"
+    ],
+    "Matt.21.33": [
+      "q-044"
+    ],
+    "Matt.21.42": [
+      "q-045"
+    ],
+    "Matt.22.24": [
+      "q-046"
+    ],
+    "Matt.22.32": [
+      "q-047"
+    ],
+    "Matt.22.37": [
+      "q-048"
+    ],
+    "Matt.22.39": [
+      "q-049"
+    ],
+    "Matt.22.44": [
+      "q-050"
+    ],
+    "Matt.23.39": [
+      "q-051"
+    ],
+    "Matt.24.15": [
+      "q-052"
+    ],
+    "Matt.24.29": [
+      "q-053"
+    ],
+    "Matt.24.30": [
+      "q-054"
+    ],
+    "Matt.26.31": [
+      "q-055"
+    ],
+    "Matt.26.64": [
+      "q-056",
+      "q-057"
+    ],
+    "Matt.27.9": [
+      "q-058"
+    ],
+    "Matt.27.10": [
+      "q-058"
+    ],
+    "Matt.27.35": [
+      "q-059"
+    ],
+    "Matt.27.43": [
+      "q-060"
+    ],
+    "Matt.27.46": [
+      "q-061"
+    ],
+    "Mark.1.2": [
+      "q-062"
+    ],
+    "Mark.1.3": [
+      "q-063"
+    ],
+    "Mark.4.12": [
+      "q-064"
+    ],
+    "Mark.7.6": [
+      "q-065"
+    ],
+    "Mark.7.7": [
+      "q-065"
+    ],
+    "Mark.7.10": [
+      "q-066",
+      "q-067"
+    ],
+    "Mark.9.48": [
+      "q-068"
+    ],
+    "Mark.10.6": [
+      "q-069"
+    ],
+    "Mark.10.7": [
+      "q-070"
+    ],
+    "Mark.10.8": [
+      "q-070"
+    ],
+    "Mark.10.19": [
+      "q-071"
+    ],
+    "Mark.11.9": [
+      "q-072"
+    ],
+    "Mark.11.10": [
+      "q-072"
+    ],
+    "Mark.11.17": [
+      "q-073",
+      "q-074"
+    ],
+    "Mark.12.10": [
+      "q-075"
+    ],
+    "Mark.12.11": [
+      "q-075"
+    ],
+    "Mark.12.19": [
+      "q-076"
+    ],
+    "Mark.12.26": [
+      "q-077"
+    ],
+    "Mark.12.29": [
+      "q-078"
+    ],
+    "Mark.12.30": [
+      "q-078"
+    ],
+    "Mark.12.31": [
+      "q-079"
+    ],
+    "Mark.12.36": [
+      "q-080"
+    ],
+    "Mark.13.14": [
+      "q-081"
+    ],
+    "Mark.13.26": [
+      "q-082"
+    ],
+    "Mark.14.27": [
+      "q-083"
+    ],
+    "Mark.14.62": [
+      "q-084",
+      "q-085"
+    ],
+    "Mark.15.24": [
+      "q-086"
+    ],
+    "Mark.15.28": [
+      "q-087"
+    ],
+    "Mark.15.34": [
+      "q-088"
+    ],
+    "Luke.1.17": [
+      "q-089"
+    ],
+    "Luke.1.46": [
+      "q-090"
+    ],
+    "Luke.1.47": [
+      "q-090"
+    ],
+    "Luke.1.48": [
+      "q-090"
+    ],
+    "Luke.1.49": [
+      "q-090"
+    ],
+    "Luke.1.50": [
+      "q-090"
+    ],
+    "Luke.1.51": [
+      "q-090"
+    ],
+    "Luke.1.52": [
+      "q-090"
+    ],
+    "Luke.1.53": [
+      "q-090"
+    ],
+    "Luke.1.54": [
+      "q-090"
+    ],
+    "Luke.1.55": [
+      "q-090"
+    ],
+    "Luke.2.23": [
+      "q-091"
+    ],
+    "Luke.2.24": [
+      "q-092"
+    ],
+    "Luke.3.4": [
+      "q-093"
+    ],
+    "Luke.3.5": [
+      "q-093"
+    ],
+    "Luke.3.6": [
+      "q-093"
+    ],
+    "Luke.4.4": [
+      "q-094"
+    ],
+    "Luke.4.8": [
+      "q-095"
+    ],
+    "Luke.4.10": [
+      "q-096"
+    ],
+    "Luke.4.11": [
+      "q-096"
+    ],
+    "Luke.4.12": [
+      "q-097"
+    ],
+    "Luke.4.18": [
+      "q-098"
+    ],
+    "Luke.4.19": [
+      "q-098"
+    ],
+    "Luke.7.27": [
+      "q-099"
+    ],
+    "Luke.8.10": [
+      "q-100"
+    ],
+    "Luke.10.27": [
+      "q-101",
+      "q-102"
+    ],
+    "Luke.13.35": [
+      "q-103"
+    ],
+    "Luke.18.20": [
+      "q-104"
+    ],
+    "Luke.19.38": [
+      "q-105"
+    ],
+    "Luke.19.46": [
+      "q-106",
+      "q-107"
+    ],
+    "Luke.20.17": [
+      "q-108"
+    ],
+    "Luke.20.28": [
+      "q-109"
+    ],
+    "Luke.20.37": [
+      "q-110"
+    ],
+    "Luke.20.42": [
+      "q-111"
+    ],
+    "Luke.20.43": [
+      "q-111"
+    ],
+    "Luke.21.27": [
+      "q-112"
+    ],
+    "Luke.22.37": [
+      "q-113"
+    ],
+    "Luke.23.30": [
+      "q-114"
+    ],
+    "Luke.23.46": [
+      "q-115"
+    ],
+    "John.1.23": [
+      "q-116"
+    ],
+    "John.1.51": [
+      "q-117"
+    ],
+    "John.2.17": [
+      "q-118"
+    ],
+    "John.3.14": [
+      "q-119"
+    ],
+    "John.6.31": [
+      "q-120"
+    ],
+    "John.6.45": [
+      "q-121"
+    ],
+    "John.7.38": [
+      "q-122"
+    ],
+    "John.8.17": [
+      "q-123"
+    ],
+    "John.10.34": [
+      "q-124"
+    ],
+    "John.12.13": [
+      "q-125"
+    ],
+    "John.12.15": [
+      "q-126"
+    ],
+    "John.12.38": [
+      "q-127"
+    ],
+    "John.12.40": [
+      "q-128"
+    ],
+    "John.13.18": [
+      "q-129"
+    ],
+    "John.15.25": [
+      "q-130"
+    ],
+    "John.19.24": [
+      "q-131"
+    ],
+    "John.19.28": [
+      "q-132"
+    ],
+    "John.19.29": [
+      "q-132"
+    ],
+    "John.19.36": [
+      "q-133"
+    ],
+    "John.19.37": [
+      "q-134"
+    ],
+    "Acts.1.20": [
+      "q-135",
+      "q-136"
+    ],
+    "Acts.2.17": [
+      "q-137"
+    ],
+    "Acts.2.18": [
+      "q-137"
+    ],
+    "Acts.2.19": [
+      "q-137"
+    ],
+    "Acts.2.20": [
+      "q-137"
+    ],
+    "Acts.2.21": [
+      "q-137"
+    ],
+    "Acts.2.25": [
+      "q-138"
+    ],
+    "Acts.2.26": [
+      "q-138"
+    ],
+    "Acts.2.27": [
+      "q-138"
+    ],
+    "Acts.2.28": [
+      "q-138"
+    ],
+    "Acts.2.34": [
+      "q-139"
+    ],
+    "Acts.2.35": [
+      "q-139"
+    ],
+    "Acts.3.22": [
+      "q-140"
+    ],
+    "Acts.3.23": [
+      "q-140"
+    ],
+    "Acts.3.25": [
+      "q-141"
+    ],
+    "Acts.4.11": [
+      "q-142"
+    ],
+    "Acts.4.25": [
+      "q-143"
+    ],
+    "Acts.4.26": [
+      "q-143"
+    ],
+    "Acts.7.3": [
+      "q-144"
+    ],
+    "Acts.7.6": [
+      "q-145"
+    ],
+    "Acts.7.7": [
+      "q-145"
+    ],
+    "Acts.7.27": [
+      "q-146"
+    ],
+    "Acts.7.28": [
+      "q-146"
+    ],
+    "Acts.7.32": [
+      "q-147"
+    ],
+    "Acts.7.33": [
+      "q-148"
+    ],
+    "Acts.7.34": [
+      "q-148"
+    ],
+    "Acts.7.37": [
+      "q-149"
+    ],
+    "Acts.7.40": [
+      "q-150"
+    ],
+    "Acts.7.42": [
+      "q-151"
+    ],
+    "Acts.7.43": [
+      "q-151"
+    ],
+    "Acts.7.49": [
+      "q-152"
+    ],
+    "Acts.7.50": [
+      "q-152"
+    ],
+    "Acts.8.32": [
+      "q-153"
+    ],
+    "Acts.8.33": [
+      "q-153"
+    ],
+    "Acts.13.22": [
+      "q-154"
+    ],
+    "Acts.13.33": [
+      "q-155"
+    ],
+    "Acts.13.34": [
+      "q-156"
+    ],
+    "Acts.13.35": [
+      "q-157"
+    ],
+    "Acts.13.41": [
+      "q-158"
+    ],
+    "Acts.13.47": [
+      "q-159"
+    ],
+    "Acts.15.16": [
+      "q-160"
+    ],
+    "Acts.15.17": [
+      "q-160"
+    ],
+    "Acts.23.5": [
+      "q-161"
+    ],
+    "Acts.28.26": [
+      "q-162"
+    ],
+    "Acts.28.27": [
+      "q-162"
+    ],
+    "Rom.1.17": [
+      "q-163"
+    ],
+    "Rom.2.6": [
+      "q-164"
+    ],
+    "Rom.2.24": [
+      "q-165"
+    ],
+    "Rom.3.4": [
+      "q-166"
+    ],
+    "Rom.3.10": [
+      "q-167"
+    ],
+    "Rom.3.11": [
+      "q-167"
+    ],
+    "Rom.3.12": [
+      "q-167"
+    ],
+    "Rom.3.13": [
+      "q-168",
+      "q-169"
+    ],
+    "Rom.3.14": [
+      "q-170"
+    ],
+    "Rom.3.15": [
+      "q-171"
+    ],
+    "Rom.3.16": [
+      "q-171"
+    ],
+    "Rom.3.17": [
+      "q-171"
+    ],
+    "Rom.3.18": [
+      "q-172"
+    ],
+    "Rom.4.3": [
+      "q-173"
+    ],
+    "Rom.4.7": [
+      "q-174"
+    ],
+    "Rom.4.8": [
+      "q-174"
+    ],
+    "Rom.4.17": [
+      "q-175"
+    ],
+    "Rom.4.18": [
+      "q-176"
+    ],
+    "Rom.7.7": [
+      "q-177"
+    ],
+    "Rom.8.36": [
+      "q-178"
+    ],
+    "Rom.9.7": [
+      "q-179"
+    ],
+    "Rom.9.9": [
+      "q-180"
+    ],
+    "Rom.9.12": [
+      "q-181"
+    ],
+    "Rom.9.13": [
+      "q-182"
+    ],
+    "Rom.9.15": [
+      "q-183"
+    ],
+    "Rom.9.17": [
+      "q-184"
+    ],
+    "Rom.9.25": [
+      "q-185"
+    ],
+    "Rom.9.26": [
+      "q-186"
+    ],
+    "Rom.9.27": [
+      "q-187"
+    ],
+    "Rom.9.28": [
+      "q-187"
+    ],
+    "Rom.9.29": [
+      "q-188"
+    ],
+    "Rom.9.33": [
+      "q-189",
+      "q-190"
+    ],
+    "Rom.10.5": [
+      "q-191"
+    ],
+    "Rom.10.6": [
+      "q-192"
+    ],
+    "Rom.10.7": [
+      "q-192"
+    ],
+    "Rom.10.8": [
+      "q-192"
+    ],
+    "Rom.10.11": [
+      "q-193"
+    ],
+    "Rom.10.13": [
+      "q-194"
+    ],
+    "Rom.10.15": [
+      "q-195"
+    ],
+    "Rom.10.16": [
+      "q-196"
+    ],
+    "Rom.10.18": [
+      "q-197"
+    ],
+    "Rom.10.19": [
+      "q-198"
+    ],
+    "Rom.10.20": [
+      "q-199"
+    ],
+    "Rom.10.21": [
+      "q-200"
+    ],
+    "Rom.11.3": [
+      "q-201"
+    ],
+    "Rom.11.4": [
+      "q-202"
+    ],
+    "Rom.11.8": [
+      "q-203",
+      "q-204"
+    ],
+    "Rom.11.9": [
+      "q-205"
+    ],
+    "Rom.11.10": [
+      "q-205"
+    ],
+    "Rom.11.26": [
+      "q-206"
+    ],
+    "Rom.11.27": [
+      "q-206"
+    ],
+    "Rom.11.34": [
+      "q-207"
+    ],
+    "Rom.11.35": [
+      "q-208"
+    ],
+    "Rom.12.19": [
+      "q-209"
+    ],
+    "Rom.12.20": [
+      "q-210"
+    ],
+    "Rom.13.9": [
+      "q-211",
+      "q-212"
+    ],
+    "Rom.14.11": [
+      "q-213"
+    ],
+    "Rom.15.3": [
+      "q-214"
+    ],
+    "Rom.15.9": [
+      "q-215"
+    ],
+    "Rom.15.10": [
+      "q-216"
+    ],
+    "Rom.15.11": [
+      "q-217"
+    ],
+    "Rom.15.12": [
+      "q-218"
+    ],
+    "Rom.15.21": [
+      "q-219"
+    ],
+    "1Cor.1.19": [
+      "q-220"
+    ],
+    "1Cor.1.31": [
+      "q-221"
+    ],
+    "1Cor.2.9": [
+      "q-222"
+    ],
+    "1Cor.2.16": [
+      "q-223"
+    ],
+    "1Cor.3.19": [
+      "q-224"
+    ],
+    "1Cor.3.20": [
+      "q-225"
+    ],
+    "1Cor.5.13": [
+      "q-226"
+    ],
+    "1Cor.6.16": [
+      "q-227"
+    ],
+    "1Cor.9.9": [
+      "q-228"
+    ],
+    "1Cor.10.7": [
+      "q-229"
+    ],
+    "1Cor.10.26": [
+      "q-230"
+    ],
+    "1Cor.14.21": [
+      "q-231"
+    ],
+    "1Cor.15.27": [
+      "q-232"
+    ],
+    "1Cor.15.32": [
+      "q-233"
+    ],
+    "1Cor.15.45": [
+      "q-234"
+    ],
+    "1Cor.15.54": [
+      "q-235"
+    ],
+    "1Cor.15.55": [
+      "q-236"
+    ],
+    "2Cor.3.3": [
+      "q-237"
+    ],
+    "2Cor.4.6": [
+      "q-238"
+    ],
+    "2Cor.4.13": [
+      "q-239"
+    ],
+    "2Cor.6.2": [
+      "q-240"
+    ],
+    "2Cor.6.16": [
+      "q-241"
+    ],
+    "2Cor.6.17": [
+      "q-242"
+    ],
+    "2Cor.6.18": [
+      "q-243"
+    ],
+    "2Cor.8.15": [
+      "q-244"
+    ],
+    "2Cor.9.9": [
+      "q-245"
+    ],
+    "2Cor.10.17": [
+      "q-246"
+    ],
+    "2Cor.13.1": [
+      "q-247"
+    ],
+    "Gal.3.6": [
+      "q-248"
+    ],
+    "Gal.3.8": [
+      "q-249"
+    ],
+    "Gal.3.10": [
+      "q-250"
+    ],
+    "Gal.3.11": [
+      "q-251"
+    ],
+    "Gal.3.12": [
+      "q-252"
+    ],
+    "Gal.3.13": [
+      "q-253"
+    ],
+    "Gal.3.16": [
+      "q-254"
+    ],
+    "Gal.4.27": [
+      "q-255"
+    ],
+    "Gal.4.30": [
+      "q-256"
+    ],
+    "Gal.5.14": [
+      "q-257"
+    ],
+    "Eph.1.22": [
+      "q-258"
+    ],
+    "Eph.2.17": [
+      "q-259"
+    ],
+    "Eph.4.8": [
+      "q-260"
+    ],
+    "Eph.4.25": [
+      "q-261"
+    ],
+    "Eph.4.26": [
+      "q-262"
+    ],
+    "Eph.5.14": [
+      "q-263"
+    ],
+    "Eph.5.31": [
+      "q-264"
+    ],
+    "Eph.6.2": [
+      "q-265"
+    ],
+    "Eph.6.3": [
+      "q-265"
+    ],
+    "Eph.6.14": [
+      "q-266"
+    ],
+    "Eph.6.15": [
+      "q-266"
+    ],
+    "Eph.6.16": [
+      "q-266"
+    ],
+    "Eph.6.17": [
+      "q-266"
+    ],
+    "Phil.1.19": [
+      "q-267"
+    ],
+    "Phil.2.10": [
+      "q-268"
+    ],
+    "Phil.2.11": [
+      "q-268"
+    ],
+    "2Thess.1.8": [
+      "q-269"
+    ],
+    "2Thess.2.8": [
+      "q-270"
+    ],
+    "1Tim.5.18": [
+      "q-271"
+    ],
+    "2Tim.2.19": [
+      "q-272"
+    ],
+    "2Tim.4.14": [
+      "q-273"
+    ],
+    "Heb.1.5": [
+      "q-274",
+      "q-275"
+    ],
+    "Heb.1.6": [
+      "q-276"
+    ],
+    "Heb.1.7": [
+      "q-277"
+    ],
+    "Heb.1.8": [
+      "q-278"
+    ],
+    "Heb.1.9": [
+      "q-278"
+    ],
+    "Heb.1.10": [
+      "q-279"
+    ],
+    "Heb.1.11": [
+      "q-279"
+    ],
+    "Heb.1.12": [
+      "q-279"
+    ],
+    "Heb.1.13": [
+      "q-280"
+    ],
+    "Heb.2.6": [
+      "q-281"
+    ],
+    "Heb.2.7": [
+      "q-281"
+    ],
+    "Heb.2.8": [
+      "q-281"
+    ],
+    "Heb.2.12": [
+      "q-282"
+    ],
+    "Heb.2.13": [
+      "q-283"
+    ],
+    "Heb.3.7": [
+      "q-284"
+    ],
+    "Heb.3.8": [
+      "q-284"
+    ],
+    "Heb.3.9": [
+      "q-284"
+    ],
+    "Heb.3.10": [
+      "q-284"
+    ],
+    "Heb.3.11": [
+      "q-284"
+    ],
+    "Heb.4.4": [
+      "q-285"
+    ],
+    "Heb.5.5": [
+      "q-286"
+    ],
+    "Heb.5.6": [
+      "q-287"
+    ],
+    "Heb.6.14": [
+      "q-288"
+    ],
+    "Heb.7.17": [
+      "q-289"
+    ],
+    "Heb.8.5": [
+      "q-290"
+    ],
+    "Heb.8.8": [
+      "q-291"
+    ],
+    "Heb.8.9": [
+      "q-291"
+    ],
+    "Heb.8.10": [
+      "q-291"
+    ],
+    "Heb.8.11": [
+      "q-291"
+    ],
+    "Heb.8.12": [
+      "q-291"
+    ],
+    "Heb.9.20": [
+      "q-292"
+    ],
+    "Heb.10.5": [
+      "q-293"
+    ],
+    "Heb.10.6": [
+      "q-293"
+    ],
+    "Heb.10.7": [
+      "q-293"
+    ],
+    "Heb.10.16": [
+      "q-294"
+    ],
+    "Heb.10.17": [
+      "q-294"
+    ],
+    "Heb.10.30": [
+      "q-295"
+    ],
+    "Heb.10.37": [
+      "q-296"
+    ],
+    "Heb.10.38": [
+      "q-296"
+    ],
+    "Heb.11.18": [
+      "q-297"
+    ],
+    "Heb.12.5": [
+      "q-298"
+    ],
+    "Heb.12.6": [
+      "q-298"
+    ],
+    "Heb.12.20": [
+      "q-299"
+    ],
+    "Heb.12.21": [
+      "q-300"
+    ],
+    "Heb.12.26": [
+      "q-301"
+    ],
+    "Heb.12.29": [
+      "q-302"
+    ],
+    "Heb.13.5": [
+      "q-303"
+    ],
+    "Heb.13.6": [
+      "q-304"
+    ],
+    "Jas.2.8": [
+      "q-305"
+    ],
+    "Jas.2.11": [
+      "q-306"
+    ],
+    "Jas.2.23": [
+      "q-307"
+    ],
+    "Jas.3.9": [
+      "q-308"
+    ],
+    "Jas.4.6": [
+      "q-309"
+    ],
+    "1Pet.1.16": [
+      "q-310"
+    ],
+    "1Pet.1.24": [
+      "q-311"
+    ],
+    "1Pet.1.25": [
+      "q-311"
+    ],
+    "1Pet.2.3": [
+      "q-312"
+    ],
+    "1Pet.2.6": [
+      "q-313"
+    ],
+    "1Pet.2.7": [
+      "q-314"
+    ],
+    "1Pet.2.8": [
+      "q-315"
+    ],
+    "1Pet.2.9": [
+      "q-316"
+    ],
+    "1Pet.2.10": [
+      "q-317"
+    ],
+    "1Pet.2.22": [
+      "q-318"
+    ],
+    "1Pet.2.24": [
+      "q-319"
+    ],
+    "1Pet.2.25": [
+      "q-319"
+    ],
+    "1Pet.3.10": [
+      "q-320"
+    ],
+    "1Pet.3.11": [
+      "q-320"
+    ],
+    "1Pet.3.12": [
+      "q-320"
+    ],
+    "1Pet.3.14": [
+      "q-321"
+    ],
+    "1Pet.3.15": [
+      "q-321"
+    ],
+    "1Pet.4.8": [
+      "q-322"
+    ],
+    "1Pet.4.18": [
+      "q-323"
+    ],
+    "1Pet.5.5": [
+      "q-324"
+    ],
+    "2Pet.2.22": [
+      "q-325"
+    ],
+    "2Pet.3.8": [
+      "q-326"
+    ],
+    "2Pet.3.13": [
+      "q-327"
+    ],
+    "Jude.1.5": [
+      "q-328"
+    ],
+    "Jude.1.7": [
+      "q-329"
+    ],
+    "Jude.1.9": [
+      "q-330"
+    ],
+    "Rev.1.7": [
+      "q-331",
+      "q-332"
+    ],
+    "Rev.1.13": [
+      "q-333"
+    ],
+    "Rev.1.14": [
+      "q-333"
+    ],
+    "Rev.1.15": [
+      "q-333"
+    ],
+    "Rev.2.7": [
+      "q-334"
+    ],
+    "Rev.2.27": [
+      "q-335"
+    ],
+    "Rev.3.7": [
+      "q-336"
+    ],
+    "Rev.4.6": [
+      "q-337"
+    ],
+    "Rev.4.7": [
+      "q-337"
+    ],
+    "Rev.4.8": [
+      "q-337"
+    ],
+    "Rev.5.5": [
+      "q-338"
+    ],
+    "Rev.7.16": [
+      "q-339"
+    ],
+    "Rev.7.17": [
+      "q-339"
+    ],
+    "Rev.11.15": [
+      "q-340"
+    ],
+    "Rev.13.1": [
+      "q-341"
+    ],
+    "Rev.13.2": [
+      "q-341"
+    ],
+    "Rev.14.8": [
+      "q-342"
+    ],
+    "Rev.15.3": [
+      "q-343"
+    ],
+    "Rev.15.4": [
+      "q-343"
+    ],
+    "Rev.19.15": [
+      "q-344"
+    ],
+    "Rev.20.8": [
+      "q-345"
+    ],
+    "Rev.21.1": [
+      "q-346"
+    ],
+    "Rev.21.3": [
+      "q-347"
+    ],
+    "Rev.21.4": [
+      "q-348"
+    ],
+    "Rev.21.23": [
+      "q-349"
+    ],
+    "Rev.21.24": [
+      "q-349"
+    ],
+    "Rev.21.25": [
+      "q-349"
+    ],
+    "Rev.21.26": [
+      "q-349"
+    ],
+    "Rev.22.1": [
+      "q-350"
+    ],
+    "Rev.22.2": [
+      "q-350"
+    ]
+  },
+  "by_ot": {
+    "Gen.1.3": [
+      "q-238"
+    ],
+    "Gen.1.26": [
+      "q-308"
+    ],
+    "Gen.1.27": [
+      "q-035",
+      "q-069",
+      "q-308"
+    ],
+    "Gen.2.2": [
+      "q-285"
+    ],
+    "Gen.2.7": [
+      "q-234"
+    ],
+    "Gen.2.9": [
+      "q-334"
+    ],
+    "Gen.2.24": [
+      "q-036",
+      "q-070",
+      "q-227",
+      "q-264"
+    ],
+    "Gen.12.1": [
+      "q-144"
+    ],
+    "Gen.12.3": [
+      "q-249"
+    ],
+    "Gen.12.7": [
+      "q-254"
+    ],
+    "Gen.15.5": [
+      "q-176"
+    ],
+    "Gen.15.6": [
+      "q-173",
+      "q-248",
+      "q-307"
+    ],
+    "Gen.15.13": [
+      "q-145"
+    ],
+    "Gen.15.14": [
+      "q-145"
+    ],
+    "Gen.17.5": [
+      "q-175"
+    ],
+    "Gen.18.10": [
+      "q-180"
+    ],
+    "Gen.19.24": [
+      "q-329"
+    ],
+    "Gen.19.25": [
+      "q-329"
+    ],
+    "Gen.21.10": [
+      "q-256"
+    ],
+    "Gen.21.12": [
+      "q-179",
+      "q-297"
+    ],
+    "Gen.22.16": [
+      "q-288"
+    ],
+    "Gen.22.17": [
+      "q-288"
+    ],
+    "Gen.22.18": [
+      "q-141"
+    ],
+    "Gen.25.23": [
+      "q-181"
+    ],
+    "Gen.28.12": [
+      "q-117"
+    ],
+    "Gen.49.9": [
+      "q-338"
+    ],
+    "Gen.49.10": [
+      "q-338"
+    ],
+    "Exod.2.14": [
+      "q-146"
+    ],
+    "Exod.3.5": [
+      "q-148"
+    ],
+    "Exod.3.6": [
+      "q-047",
+      "q-077",
+      "q-110",
+      "q-147",
+      "q-148"
+    ],
+    "Exod.3.7": [
+      "q-148"
+    ],
+    "Exod.3.8": [
+      "q-148"
+    ],
+    "Exod.3.9": [
+      "q-148"
+    ],
+    "Exod.3.10": [
+      "q-148"
+    ],
+    "Exod.9.16": [
+      "q-184"
+    ],
+    "Exod.12.46": [
+      "q-133"
+    ],
+    "Exod.13.2": [
+      "q-091"
+    ],
+    "Exod.15.1": [
+      "q-343"
+    ],
+    "Exod.16.18": [
+      "q-244"
+    ],
+    "Exod.19.5": [
+      "q-316"
+    ],
+    "Exod.19.6": [
+      "q-316"
+    ],
+    "Exod.19.12": [
+      "q-299"
+    ],
+    "Exod.19.13": [
+      "q-299"
+    ],
+    "Exod.20.12": [
+      "q-031",
+      "q-037",
+      "q-066",
+      "q-071",
+      "q-104",
+      "q-265"
+    ],
+    "Exod.20.13": [
+      "q-012",
+      "q-037",
+      "q-071",
+      "q-104",
+      "q-211",
+      "q-306"
+    ],
+    "Exod.20.14": [
+      "q-013",
+      "q-037",
+      "q-071",
+      "q-104",
+      "q-211",
+      "q-306"
+    ],
+    "Exod.20.15": [
+      "q-037",
+      "q-071",
+      "q-104",
+      "q-211"
+    ],
+    "Exod.20.16": [
+      "q-037",
+      "q-071",
+      "q-104",
+      "q-211"
+    ],
+    "Exod.20.17": [
+      "q-177",
+      "q-211"
+    ],
+    "Exod.21.17": [
+      "q-032",
+      "q-067"
+    ],
+    "Exod.21.24": [
+      "q-016"
+    ],
+    "Exod.22.28": [
+      "q-161"
+    ],
+    "Exod.24.8": [
+      "q-292"
+    ],
+    "Exod.25.40": [
+      "q-290"
+    ],
+    "Exod.32.1": [
+      "q-150"
+    ],
+    "Exod.32.6": [
+      "q-229"
+    ],
+    "Exod.33.19": [
+      "q-183"
+    ],
+    "Lev.11.44": [
+      "q-310"
+    ],
+    "Lev.12.8": [
+      "q-092"
+    ],
+    "Lev.18.5": [
+      "q-191",
+      "q-252"
+    ],
+    "Lev.19.12": [
+      "q-015"
+    ],
+    "Lev.19.18": [
+      "q-017",
+      "q-038",
+      "q-049",
+      "q-079",
+      "q-102",
+      "q-212",
+      "q-257",
+      "q-305"
+    ],
+    "Lev.26.11": [
+      "q-241"
+    ],
+    "Lev.26.12": [
+      "q-241"
+    ],
+    "Num.14.29": [
+      "q-328"
+    ],
+    "Num.14.30": [
+      "q-328"
+    ],
+    "Num.14.31": [
+      "q-328"
+    ],
+    "Num.14.32": [
+      "q-328"
+    ],
+    "Num.14.33": [
+      "q-328"
+    ],
+    "Num.14.34": [
+      "q-328"
+    ],
+    "Num.14.35": [
+      "q-328"
+    ],
+    "Num.16.5": [
+      "q-272"
+    ],
+    "Num.21.8": [
+      "q-119"
+    ],
+    "Num.21.9": [
+      "q-119"
+    ],
+    "Deut.4.24": [
+      "q-302"
+    ],
+    "Deut.6.4": [
+      "q-078"
+    ],
+    "Deut.6.5": [
+      "q-048",
+      "q-078",
+      "q-101"
+    ],
+    "Deut.6.13": [
+      "q-009",
+      "q-095"
+    ],
+    "Deut.6.16": [
+      "q-008",
+      "q-097"
+    ],
+    "Deut.8.3": [
+      "q-006",
+      "q-094"
+    ],
+    "Deut.9.19": [
+      "q-300"
+    ],
+    "Deut.17.7": [
+      "q-226"
+    ],
+    "Deut.18.15": [
+      "q-140",
+      "q-149"
+    ],
+    "Deut.18.16": [
+      "q-140"
+    ],
+    "Deut.18.17": [
+      "q-140"
+    ],
+    "Deut.18.18": [
+      "q-140"
+    ],
+    "Deut.18.19": [
+      "q-140"
+    ],
+    "Deut.19.15": [
+      "q-034",
+      "q-123",
+      "q-247"
+    ],
+    "Deut.21.23": [
+      "q-253"
+    ],
+    "Deut.24.1": [
+      "q-014"
+    ],
+    "Deut.25.4": [
+      "q-228",
+      "q-271"
+    ],
+    "Deut.25.5": [
+      "q-046",
+      "q-076",
+      "q-109"
+    ],
+    "Deut.27.26": [
+      "q-250"
+    ],
+    "Deut.29.4": [
+      "q-204"
+    ],
+    "Deut.30.12": [
+      "q-192"
+    ],
+    "Deut.30.13": [
+      "q-192"
+    ],
+    "Deut.30.14": [
+      "q-192"
+    ],
+    "Deut.31.6": [
+      "q-303"
+    ],
+    "Deut.32.21": [
+      "q-198"
+    ],
+    "Deut.32.35": [
+      "q-209",
+      "q-295"
+    ],
+    "Deut.32.36": [
+      "q-295"
+    ],
+    "Deut.32.43": [
+      "q-216",
+      "q-276"
+    ],
+    "1Sam.2.1": [
+      "q-090"
+    ],
+    "1Sam.2.2": [
+      "q-090"
+    ],
+    "1Sam.2.3": [
+      "q-090"
+    ],
+    "1Sam.2.4": [
+      "q-090"
+    ],
+    "1Sam.2.5": [
+      "q-090"
+    ],
+    "1Sam.2.6": [
+      "q-090"
+    ],
+    "1Sam.2.7": [
+      "q-090"
+    ],
+    "1Sam.2.8": [
+      "q-090"
+    ],
+    "1Sam.2.9": [
+      "q-090"
+    ],
+    "1Sam.2.10": [
+      "q-090"
+    ],
+    "1Sam.13.14": [
+      "q-154"
+    ],
+    "2Sam.7.14": [
+      "q-243",
+      "q-275"
+    ],
+    "1Kgs.19.10": [
+      "q-201"
+    ],
+    "1Kgs.19.18": [
+      "q-202"
+    ],
+    "Job.5.13": [
+      "q-224"
+    ],
+    "Job.13.16": [
+      "q-267"
+    ],
+    "Job.41.11": [
+      "q-208"
+    ],
+    "Ps.2.1": [
+      "q-143"
+    ],
+    "Ps.2.2": [
+      "q-143"
+    ],
+    "Ps.2.7": [
+      "q-155",
+      "q-274",
+      "q-286"
+    ],
+    "Ps.2.8": [
+      "q-335"
+    ],
+    "Ps.2.9": [
+      "q-335"
+    ],
+    "Ps.4.4": [
+      "q-262"
+    ],
+    "Ps.5.9": [
+      "q-168"
+    ],
+    "Ps.6.8": [
+      "q-018"
+    ],
+    "Ps.8.2": [
+      "q-043"
+    ],
+    "Ps.8.4": [
+      "q-281"
+    ],
+    "Ps.8.5": [
+      "q-281"
+    ],
+    "Ps.8.6": [
+      "q-232",
+      "q-258",
+      "q-281"
+    ],
+    "Ps.10.7": [
+      "q-170"
+    ],
+    "Ps.14.1": [
+      "q-167"
+    ],
+    "Ps.14.2": [
+      "q-167"
+    ],
+    "Ps.14.3": [
+      "q-167"
+    ],
+    "Ps.16.8": [
+      "q-138"
+    ],
+    "Ps.16.9": [
+      "q-138"
+    ],
+    "Ps.16.10": [
+      "q-138",
+      "q-157"
+    ],
+    "Ps.16.11": [
+      "q-138"
+    ],
+    "Ps.18.49": [
+      "q-215"
+    ],
+    "Ps.19.4": [
+      "q-197"
+    ],
+    "Ps.22.1": [
+      "q-061",
+      "q-088"
+    ],
+    "Ps.22.8": [
+      "q-060"
+    ],
+    "Ps.22.18": [
+      "q-059",
+      "q-086",
+      "q-131"
+    ],
+    "Ps.22.22": [
+      "q-282"
+    ],
+    "Ps.24.1": [
+      "q-230"
+    ],
+    "Ps.31.5": [
+      "q-115"
+    ],
+    "Ps.32.1": [
+      "q-174"
+    ],
+    "Ps.32.2": [
+      "q-174"
+    ],
+    "Ps.34.8": [
+      "q-312"
+    ],
+    "Ps.34.12": [
+      "q-320"
+    ],
+    "Ps.34.13": [
+      "q-320"
+    ],
+    "Ps.34.14": [
+      "q-320"
+    ],
+    "Ps.34.15": [
+      "q-320"
+    ],
+    "Ps.34.16": [
+      "q-320"
+    ],
+    "Ps.35.19": [
+      "q-130"
+    ],
+    "Ps.36.1": [
+      "q-172"
+    ],
+    "Ps.37.11": [
+      "q-011"
+    ],
+    "Ps.40.6": [
+      "q-293"
+    ],
+    "Ps.40.7": [
+      "q-293"
+    ],
+    "Ps.40.8": [
+      "q-293"
+    ],
+    "Ps.41.9": [
+      "q-129"
+    ],
+    "Ps.44.22": [
+      "q-178"
+    ],
+    "Ps.45.6": [
+      "q-278"
+    ],
+    "Ps.45.7": [
+      "q-278"
+    ],
+    "Ps.51.4": [
+      "q-166"
+    ],
+    "Ps.62.12": [
+      "q-164",
+      "q-273"
+    ],
+    "Ps.68.18": [
+      "q-260"
+    ],
+    "Ps.69.9": [
+      "q-118",
+      "q-214"
+    ],
+    "Ps.69.21": [
+      "q-132"
+    ],
+    "Ps.69.22": [
+      "q-205"
+    ],
+    "Ps.69.23": [
+      "q-205"
+    ],
+    "Ps.69.25": [
+      "q-135"
+    ],
+    "Ps.78.2": [
+      "q-030"
+    ],
+    "Ps.78.24": [
+      "q-120"
+    ],
+    "Ps.82.6": [
+      "q-124"
+    ],
+    "Ps.90.4": [
+      "q-326"
+    ],
+    "Ps.91.11": [
+      "q-007",
+      "q-096"
+    ],
+    "Ps.91.12": [
+      "q-007",
+      "q-096"
+    ],
+    "Ps.94.11": [
+      "q-225"
+    ],
+    "Ps.95.7": [
+      "q-284"
+    ],
+    "Ps.95.8": [
+      "q-284"
+    ],
+    "Ps.95.9": [
+      "q-284"
+    ],
+    "Ps.95.10": [
+      "q-284"
+    ],
+    "Ps.95.11": [
+      "q-284"
+    ],
+    "Ps.102.25": [
+      "q-279"
+    ],
+    "Ps.102.26": [
+      "q-279"
+    ],
+    "Ps.102.27": [
+      "q-279"
+    ],
+    "Ps.104.4": [
+      "q-277"
+    ],
+    "Ps.109.8": [
+      "q-136"
+    ],
+    "Ps.110.1": [
+      "q-050",
+      "q-056",
+      "q-080",
+      "q-084",
+      "q-111",
+      "q-139",
+      "q-280"
+    ],
+    "Ps.110.4": [
+      "q-287",
+      "q-289"
+    ],
+    "Ps.112.9": [
+      "q-245"
+    ],
+    "Ps.116.10": [
+      "q-239"
+    ],
+    "Ps.117.1": [
+      "q-217"
+    ],
+    "Ps.118.6": [
+      "q-304"
+    ],
+    "Ps.118.22": [
+      "q-045",
+      "q-075",
+      "q-108",
+      "q-142",
+      "q-314"
+    ],
+    "Ps.118.23": [
+      "q-045",
+      "q-075"
+    ],
+    "Ps.118.25": [
+      "q-040",
+      "q-072",
+      "q-125"
+    ],
+    "Ps.118.26": [
+      "q-040",
+      "q-051",
+      "q-072",
+      "q-103",
+      "q-105",
+      "q-125"
+    ],
+    "Ps.140.3": [
+      "q-169"
+    ],
+    "Prov.3.11": [
+      "q-298"
+    ],
+    "Prov.3.12": [
+      "q-298"
+    ],
+    "Prov.3.34": [
+      "q-309",
+      "q-324"
+    ],
+    "Prov.10.12": [
+      "q-322"
+    ],
+    "Prov.11.31": [
+      "q-323"
+    ],
+    "Prov.25.21": [
+      "q-210"
+    ],
+    "Prov.25.22": [
+      "q-210"
+    ],
+    "Prov.26.11": [
+      "q-325"
+    ],
+    "Isa.1.9": [
+      "q-188"
+    ],
+    "Isa.5.1": [
+      "q-044"
+    ],
+    "Isa.5.2": [
+      "q-044"
+    ],
+    "Isa.6.2": [
+      "q-337"
+    ],
+    "Isa.6.3": [
+      "q-337"
+    ],
+    "Isa.6.9": [
+      "q-029",
+      "q-064",
+      "q-100",
+      "q-162"
+    ],
+    "Isa.6.10": [
+      "q-029",
+      "q-064",
+      "q-128",
+      "q-162"
+    ],
+    "Isa.7.14": [
+      "q-001"
+    ],
+    "Isa.8.12": [
+      "q-321"
+    ],
+    "Isa.8.13": [
+      "q-321"
+    ],
+    "Isa.8.14": [
+      "q-190",
+      "q-315"
+    ],
+    "Isa.8.17": [
+      "q-283"
+    ],
+    "Isa.8.18": [
+      "q-283"
+    ],
+    "Isa.9.1": [
+      "q-010"
+    ],
+    "Isa.9.2": [
+      "q-010"
+    ],
+    "Isa.10.22": [
+      "q-187"
+    ],
+    "Isa.10.23": [
+      "q-187"
+    ],
+    "Isa.11.4": [
+      "q-270"
+    ],
+    "Isa.11.10": [
+      "q-218"
+    ],
+    "Isa.13.10": [
+      "q-053"
+    ],
+    "Isa.21.9": [
+      "q-342"
+    ],
+    "Isa.22.13": [
+      "q-233"
+    ],
+    "Isa.22.22": [
+      "q-336"
+    ],
+    "Isa.25.8": [
+      "q-235",
+      "q-348"
+    ],
+    "Isa.28.11": [
+      "q-231"
+    ],
+    "Isa.28.12": [
+      "q-231"
+    ],
+    "Isa.28.16": [
+      "q-189",
+      "q-193",
+      "q-313"
+    ],
+    "Isa.29.10": [
+      "q-203"
+    ],
+    "Isa.29.13": [
+      "q-033",
+      "q-065"
+    ],
+    "Isa.29.14": [
+      "q-220"
+    ],
+    "Isa.35.5": [
+      "q-022"
+    ],
+    "Isa.35.6": [
+      "q-022"
+    ],
+    "Isa.40.3": [
+      "q-005",
+      "q-063",
+      "q-093",
+      "q-116"
+    ],
+    "Isa.40.4": [
+      "q-093"
+    ],
+    "Isa.40.5": [
+      "q-093"
+    ],
+    "Isa.40.6": [
+      "q-311"
+    ],
+    "Isa.40.7": [
+      "q-311"
+    ],
+    "Isa.40.8": [
+      "q-311"
+    ],
+    "Isa.40.13": [
+      "q-207",
+      "q-223"
+    ],
+    "Isa.42.1": [
+      "q-027"
+    ],
+    "Isa.42.2": [
+      "q-027"
+    ],
+    "Isa.42.3": [
+      "q-027"
+    ],
+    "Isa.42.4": [
+      "q-027"
+    ],
+    "Isa.45.23": [
+      "q-213",
+      "q-268"
+    ],
+    "Isa.49.6": [
+      "q-159"
+    ],
+    "Isa.49.8": [
+      "q-240"
+    ],
+    "Isa.49.10": [
+      "q-339"
+    ],
+    "Isa.52.5": [
+      "q-165"
+    ],
+    "Isa.52.7": [
+      "q-195"
+    ],
+    "Isa.52.11": [
+      "q-242"
+    ],
+    "Isa.52.15": [
+      "q-219"
+    ],
+    "Isa.53.1": [
+      "q-127",
+      "q-196"
+    ],
+    "Isa.53.4": [
+      "q-019",
+      "q-319"
+    ],
+    "Isa.53.5": [
+      "q-319"
+    ],
+    "Isa.53.6": [
+      "q-319"
+    ],
+    "Isa.53.7": [
+      "q-153"
+    ],
+    "Isa.53.8": [
+      "q-153"
+    ],
+    "Isa.53.9": [
+      "q-318"
+    ],
+    "Isa.53.12": [
+      "q-087",
+      "q-113"
+    ],
+    "Isa.54.1": [
+      "q-255"
+    ],
+    "Isa.54.13": [
+      "q-121"
+    ],
+    "Isa.55.3": [
+      "q-156"
+    ],
+    "Isa.56.7": [
+      "q-041",
+      "q-073",
+      "q-106"
+    ],
+    "Isa.57.19": [
+      "q-259"
+    ],
+    "Isa.58.11": [
+      "q-122"
+    ],
+    "Isa.59.7": [
+      "q-171"
+    ],
+    "Isa.59.8": [
+      "q-171"
+    ],
+    "Isa.59.17": [
+      "q-266"
+    ],
+    "Isa.59.20": [
+      "q-206"
+    ],
+    "Isa.59.21": [
+      "q-206"
+    ],
+    "Isa.60.1": [
+      "q-263",
+      "q-349"
+    ],
+    "Isa.60.2": [
+      "q-349"
+    ],
+    "Isa.60.3": [
+      "q-349"
+    ],
+    "Isa.61.1": [
+      "q-023",
+      "q-098"
+    ],
+    "Isa.61.2": [
+      "q-098"
+    ],
+    "Isa.63.3": [
+      "q-344"
+    ],
+    "Isa.64.4": [
+      "q-222"
+    ],
+    "Isa.65.1": [
+      "q-199"
+    ],
+    "Isa.65.2": [
+      "q-200"
+    ],
+    "Isa.65.17": [
+      "q-327",
+      "q-346"
+    ],
+    "Isa.66.1": [
+      "q-152"
+    ],
+    "Isa.66.2": [
+      "q-152"
+    ],
+    "Isa.66.15": [
+      "q-269"
+    ],
+    "Isa.66.24": [
+      "q-068"
+    ],
+    "Jer.7.11": [
+      "q-042",
+      "q-074",
+      "q-107"
+    ],
+    "Jer.9.24": [
+      "q-221",
+      "q-246"
+    ],
+    "Jer.31.15": [
+      "q-004"
+    ],
+    "Jer.31.31": [
+      "q-291"
+    ],
+    "Jer.31.32": [
+      "q-291"
+    ],
+    "Jer.31.33": [
+      "q-237",
+      "q-291",
+      "q-294"
+    ],
+    "Jer.31.34": [
+      "q-291",
+      "q-294"
+    ],
+    "Ezek.37.27": [
+      "q-347"
+    ],
+    "Ezek.38.2": [
+      "q-345"
+    ],
+    "Ezek.47.1": [
+      "q-350"
+    ],
+    "Ezek.47.2": [
+      "q-350"
+    ],
+    "Ezek.47.3": [
+      "q-350"
+    ],
+    "Ezek.47.4": [
+      "q-350"
+    ],
+    "Ezek.47.5": [
+      "q-350"
+    ],
+    "Ezek.47.6": [
+      "q-350"
+    ],
+    "Ezek.47.7": [
+      "q-350"
+    ],
+    "Ezek.47.8": [
+      "q-350"
+    ],
+    "Ezek.47.9": [
+      "q-350"
+    ],
+    "Ezek.47.10": [
+      "q-350"
+    ],
+    "Ezek.47.11": [
+      "q-350"
+    ],
+    "Ezek.47.12": [
+      "q-350"
+    ],
+    "Dan.7.3": [
+      "q-341"
+    ],
+    "Dan.7.4": [
+      "q-341"
+    ],
+    "Dan.7.5": [
+      "q-341"
+    ],
+    "Dan.7.6": [
+      "q-341"
+    ],
+    "Dan.7.7": [
+      "q-341"
+    ],
+    "Dan.7.9": [
+      "q-333"
+    ],
+    "Dan.7.13": [
+      "q-054",
+      "q-057",
+      "q-082",
+      "q-085",
+      "q-112",
+      "q-331"
+    ],
+    "Dan.7.14": [
+      "q-340"
+    ],
+    "Dan.9.27": [
+      "q-052",
+      "q-081"
+    ],
+    "Hos.1.10": [
+      "q-186"
+    ],
+    "Hos.2.23": [
+      "q-185",
+      "q-317"
+    ],
+    "Hos.6.6": [
+      "q-020",
+      "q-026"
+    ],
+    "Hos.10.8": [
+      "q-114"
+    ],
+    "Hos.11.1": [
+      "q-003"
+    ],
+    "Hos.13.14": [
+      "q-236"
+    ],
+    "Joel.2.28": [
+      "q-137"
+    ],
+    "Joel.2.29": [
+      "q-137"
+    ],
+    "Joel.2.30": [
+      "q-137"
+    ],
+    "Joel.2.31": [
+      "q-137"
+    ],
+    "Joel.2.32": [
+      "q-137",
+      "q-194"
+    ],
+    "Amos.5.25": [
+      "q-151"
+    ],
+    "Amos.5.26": [
+      "q-151"
+    ],
+    "Amos.5.27": [
+      "q-151"
+    ],
+    "Amos.9.11": [
+      "q-160"
+    ],
+    "Amos.9.12": [
+      "q-160"
+    ],
+    "Jonah.1.17": [
+      "q-028"
+    ],
+    "Mic.5.2": [
+      "q-002"
+    ],
+    "Mic.7.6": [
+      "q-021"
+    ],
+    "Hab.1.5": [
+      "q-158"
+    ],
+    "Hab.2.3": [
+      "q-296"
+    ],
+    "Hab.2.4": [
+      "q-163",
+      "q-251",
+      "q-296"
+    ],
+    "Hag.2.6": [
+      "q-301"
+    ],
+    "Zech.3.2": [
+      "q-330"
+    ],
+    "Zech.8.16": [
+      "q-261"
+    ],
+    "Zech.9.9": [
+      "q-039",
+      "q-126"
+    ],
+    "Zech.11.12": [
+      "q-058"
+    ],
+    "Zech.11.13": [
+      "q-058"
+    ],
+    "Zech.12.10": [
+      "q-134",
+      "q-332"
+    ],
+    "Zech.13.7": [
+      "q-055",
+      "q-083"
+    ],
+    "Mal.1.2": [
+      "q-182"
+    ],
+    "Mal.1.3": [
+      "q-182"
+    ],
+    "Mal.3.1": [
+      "q-024",
+      "q-062",
+      "q-099"
+    ],
+    "Mal.4.5": [
+      "q-025",
+      "q-089"
+    ],
+    "Mal.4.6": [
+      "q-089"
+    ]
+  }
+}

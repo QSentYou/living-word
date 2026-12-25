@@ -73,8 +73,8 @@ textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:#000
 .page{max-width:880px;margin:0 auto;padding:18px 20px}.ptitle{font-weight:400;font-size:clamp(28px,6vw,42px);margin:4px 0 12px;color:#fff3d6}
 .sform{display:flex;gap:8px;flex-wrap:wrap}.sform input{flex:1;min-width:180px;font:inherit;font-size:17px;color:var(--ink);background:#00000055;border:1px solid #d9b56a55;border-radius:999px;padding:12px 18px}
 .sitem{display:flex;gap:8px;align-items:center}.sitem .xr{flex:1}
-.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}.pcard{display:flex;flex-direction:column;border-radius:18px;overflow:hidden;border:1px solid #d9b56a33;background:#ffffff05}.pcard img,.pinit{width:100%;aspect-ratio:3/4;object-fit:cover;display:grid;place-items:center;font-size:54px;color:var(--gold2);background:radial-gradient(circle at 50% 40%,#3a2c18,#0d0b08)}.pcard b{font-weight:400;font-size:19px;padding:10px 12px 0;color:#fff3d6}.pcard small{padding:2px 12px 12px;color:var(--dim);font-size:13px}
-.phero{display:grid;grid-template-columns:minmax(140px,300px) 1fr;gap:22px;align-items:start;margin-top:16px}.portrait{width:100%;border-radius:20px;border:1px solid #d9b56a55;box-shadow:0 20px 60px #000b}.display.sm{font-size:clamp(38px,8vw,60px)}.meaning{color:var(--gold);font-style:italic}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}.pcard{display:flex;flex-direction:column;border-radius:18px;overflow:hidden;border:1px solid #d9b56a33;background:#ffffff05}.pcard img,.pinit{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 0%;display:grid;place-items:center;font-size:54px;color:var(--gold2);background:radial-gradient(circle at 50% 40%,#3a2c18,#0d0b08)}.pcard b{font-weight:400;font-size:19px;padding:10px 12px 0;color:#fff3d6}.pcard small{padding:2px 12px 12px;color:var(--dim);font-size:13px}
+.phero{display:grid;grid-template-columns:minmax(140px,300px) 1fr;gap:22px;align-items:start;margin-top:16px}.portrait{width:100%;object-fit:cover;object-position:50% 0%;border-radius:20px;border:1px solid #d9b56a55;box-shadow:0 20px 60px #000b}.display.sm{font-size:clamp(38px,8vw,60px)}.meaning{color:var(--gold);font-style:italic}
 @media(max-width:600px){.phero{grid-template-columns:1fr}.portrait{max-width:300px;margin:0 auto}}
 .chips{display:flex;gap:8px;flex-wrap:wrap}.chip{padding:9px 16px;border-radius:999px;border:1px solid #d9b56a44;font-family:var(--sans);font-size:13px}.chip.on{background:linear-gradient(180deg,#f3dca6,#c99a4c);color:#1a1206}
 .stage{display:grid;grid-template-columns:240px 1fr;gap:18px;margin-top:16px;align-items:start}.stage canvas{width:100%;border-radius:18px;border:1px solid #d9b56a33}.stage dl{margin:0;display:grid;grid-template-columns:90px 1fr;gap:8px 12px}.stage dt{font-family:var(--sans);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);padding-top:4px}.stage dd{margin:0;line-height:1.5}.stage .cap{grid-column:1/-1}
@@ -1181,7 +1181,7 @@ html.ht-scenes .htsw-home .htswb{background:#0b0a08cc}
 .pcprof a.pcplace small{display:block;color:#d9b56a;letter-spacing:.1em;font-size:10px;text-transform:uppercase}
 .pcprof .pcrels{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .pcprof .pcrels a.rel{display:flex;align-items:center;gap:8px;padding:6px;border-radius:14px;background:#120f0c;border:1px solid #d9b56a61}
-.pcprof .pcface{width:48px;height:60px;object-fit:cover;border-radius:8px;flex:0 0 auto}
+.pcprof .pcface{width:48px;height:60px;object-fit:cover;object-position:50% 0%;border-radius:8px;flex:0 0 auto}
 .pcprof .pcmono{display:grid;place-items:center;background:#241c12;color:#d9b56a;border:1px solid #d9b56a55;font-size:20px}
 .pcprof .pcspec{display:grid;gap:8px;width:100%}
 .pcprof .pcgrp{background:linear-gradient(180deg,#241c12,#15110d);border:1px solid #d9b56a61;border-radius:14px;padding:8px 12px}
@@ -1323,3 +1323,200 @@ body.tbaron #view{padding-bottom:60px}
 .plin .plreg{transform:translate(-50%,-50%)}
 .plmap{overflow:auto!important;scrollbar-width:none}
 .plmap::-webkit-scrollbar{display:none}
+
+/* 0.1.75: Standalone Bible Mode & Reader text-size controls */
+.reader .v{font-size:var(--rfs,19px)}
+.fctrl{display:inline-flex;align-items:center;gap:4px}
+.rltog.fbtn{padding:4px 9px;min-height:32px;font-weight:600;letter-spacing:.02em}
+.hmode{display:flex;justify-content:center;margin:14px auto 4px;max-width:720px}
+.hmode-btn{display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:8px 16px;border-radius:999px;border:1px solid #d9b56a38;background:#ffffff06;color:#d8cfbd;font-family:var(--sans);font-size:12.5px;letter-spacing:.04em;cursor:pointer;transition:border-color .18s,color .18s,background .18s}
+.hmode-btn:hover,.hmode-btn:focus-visible{border-color:#d9b56a88;color:#f8e7bc;background:#d9b56a12}
+.hmode-dot{width:8px;height:8px;border-radius:50%;border:1.5px solid #d9b56a99;display:inline-block}
+html.ht-scenes .hmode-btn{background:#0d0a07d6;border-color:#d9b56a55}
+.setrow.setrow-hi{border-color:#d9b56a88;background:#d9b56a0e}
+body.standalone .reader .rbar span.home{font-family:var(--serif);font-size:18px;color:#f3dca6;letter-spacing:.02em}
+body.standalone .scard a[href^="#/scene/"],body.standalone .scard a[href="#/map"]{display:none}
+
+/* Wave 1 Theology UI: Passage Study tabs, Word Lab, Strong's search, Study Desk */
+.pstabs{display:flex;gap:6px;margin:10px 0 14px;border-bottom:1px solid #d9b56a28;padding-bottom:8px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.pstabs::-webkit-scrollbar{display:none}
+.pstab{flex:1 0 auto;min-height:36px;padding:6px 10px;border-radius:999px;border:1px solid #d9b56a38;background:#ffffff06;color:var(--dim);font:500 12px/1.2 var(--sans);cursor:pointer;white-space:nowrap;text-align:center}
+.pstab.on{background:#d9b56a24;border-color:#d9b56aaa;color:#f5dea2}
+.pstab-panel{min-height:120px}
+.psback{display:inline-flex;align-items:center;gap:4px;margin:0 0 10px;padding:6px 10px;border-radius:999px;border:1px solid #d9b56a38;background:#ffffff06;color:#e7c980;font:500 12px/1.2 var(--sans);cursor:pointer}
+.wlist{display:flex;flex-direction:column;gap:8px;margin-top:8px}
+.wcard{padding:11px 13px;border-radius:14px;border:1px solid #d9b56a28;background:#ffffff05;cursor:pointer}
+.wcard:hover,.wcard:focus-visible{border-color:#d9b56a88;background:#d9b56a10;outline:none}
+.wcard-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.wcard-top b{font-size:15px;color:var(--ink)}
+.wcode{font:600 11px/1 var(--sans);letter-spacing:.04em;padding:3px 7px;border-radius:999px;background:#d9b56a1f;color:#e7c980;border:1px solid #d9b56a44}
+.wdeep-pill{margin-left:auto;font:600 11px/1 var(--sans);padding:4px 8px;border-radius:999px;background:#d9b56a;color:#141008;text-decoration:none}
+.wcard-orig{margin-top:5px;font-size:16px;color:#f1d79a}
+.wcard-orig i{font-size:13px;color:var(--dim);font-style:italic;margin-left:4px}
+.wcard-gloss{margin:4px 0 0;font-size:13px;line-height:1.45;color:var(--dim)}
+.wldeep{display:block;padding:11px 13px;margin:10px 0;border-radius:14px;border:1px solid #d9b56a66;background:#d9b56a16;text-decoration:none}
+.wldeep b{display:block;color:#f5dea2;font-size:14px}
+.wldeep small{display:block;color:var(--dim);font-size:12px;margin-top:2px}
+.wlacts{margin:12px 0 6px}
+.wlrend{margin-top:6px}
+.wlpill{background:#ffffff07;border:1px solid #d9b56a2c;color:var(--ink);font-size:12px}
+.wlpill b{color:#e7c980;margin-left:4px;font-weight:600}
+.xrrow{display:flex;align-items:stretch;gap:6px;margin:0 0 8px}
+.xrrow .xr{flex:1;min-width:0;margin:0}
+.xrdk{flex:none;align-self:center;padding:6px 9px!important;font-size:11px!important;white-space:nowrap}
+.xrdk.on,.btn.on{border-color:#d9b56a99!important;background:#d9b56a22!important;color:#f5dea2!important}
+.ctxsub{font:600 12px/1.2 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--dim);margin:12px 0 6px}
+.mhsub{font-size:15px;color:#f1d79a;margin:12px 0 6px;font-weight:500}
+.sstrong-hdr{padding:14px 16px;margin:0 0 14px;border-radius:16px;border:1px solid #d9b56a44;background:#d9b56a0e}
+.sstrong-hdr .sorig{margin:4px 0 6px}
+.ssmore{margin:14px 0 24px;text-align:center}
+.rltog.dk svg{width:14px;height:14px;stroke:var(--gold);fill:none;stroke-width:1.8}
+.rltog.dk .dkcnt{display:inline-flex;align-items:center;justify-content:center;min-width:17px;height:17px;padding:0 5px;border-radius:999px;background:#d9b56a;color:#141008;font:700 11px/1 var(--sans)}
+.dkbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}
+.dksel{flex:1 1 160px;min-width:0;padding:8px 10px;border-radius:12px;border:1px solid #d9b56a44;background:#12151e;color:var(--ink);font:500 14px/1.3 var(--sans)}
+.dkform{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 12px;padding:10px 12px;border-radius:14px;border:1px solid #d9b56a38;background:#ffffff06}
+.dkform input{flex:1 1 160px;min-width:0;padding:8px 10px;border-radius:10px;border:1px solid #d9b56a38;background:#0c0e14;color:var(--ink);font:400 14px/1.3 var(--sans)}
+.dkadd{margin:10px 0 16px}
+.dkadd textarea{width:100%;box-sizing:border-box;padding:10px 12px;border-radius:12px;border:1px solid #d9b56a38;background:#0c0e14;color:var(--ink);font:400 14px/1.45 var(--sans)}
+.dklist{display:flex;flex-direction:column;gap:10px}
+.dkitem{padding:11px 13px;border-radius:14px;border:1px solid #d9b56a2c;background:#ffffff05}
+.dkitem-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px}
+.dkbadge{font:600 10px/1 var(--sans);letter-spacing:.07em;text-transform:uppercase;padding:4px 8px;border-radius:999px;background:#d9b56a1f;color:#e7c980;border:1px solid #d9b56a38}
+.dkacts{display:inline-flex;gap:4px}
+.dkmv{min-width:30px;height:30px;border-radius:8px;border:1px solid #d9b56a30;background:#ffffff06;color:var(--dim);font:600 13px/1 var(--sans);cursor:pointer}
+.dkmv:disabled{opacity:.35;cursor:default}
+.dkmv:not(:disabled):hover{border-color:#d9b56a88;color:var(--ink)}
+.dklink{display:block;width:100%;text-align:left;background:none;border:0;padding:0;color:inherit;text-decoration:none;cursor:pointer;font:inherit}
+.dklink b{display:block;color:#f5dea2;font-size:14px;margin-bottom:3px}
+.dklink span{display:block;color:var(--dim);font-size:13px;line-height:1.45;word-break:break-word}
+.dknote-t{color:var(--ink)!important;white-space:pre-wrap}
+.dkexp{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 8px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+
+/* ---- Wave 2 Theology UI (Typology/Prophecy, Rich Book Intros, Parallels & Compare) ---- */
+.par-ctrl{display:flex;flex-direction:column;gap:8px;margin:10px 0 12px}
+.par-q{width:100%;box-sizing:border-box;padding:9px 12px;border-radius:12px;border:1px solid #d9b56a38;background:#0c0e14;color:var(--ink);font:400 14px/1.35 var(--sans)}
+.par-q:focus{outline:none;border-color:#d9b56a99}
+.par-cnt{margin:0 0 10px}
+.par-list{display:flex;flex-direction:column;gap:10px}
+.parcard{padding:12px 14px;border-radius:14px;border:1px solid #d9b56a2e;background:#ffffff05}
+.parcard-hd{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;margin-bottom:4px}
+.parcard-t{display:flex;align-items:baseline;gap:6px;min-width:0;flex:1}
+.parcard-t b{color:#f5dea2;font-size:15px;line-height:1.35;word-break:break-word}
+.parnum{font:600 11px/1 var(--sans);color:var(--dim);flex-shrink:0}
+.parsub{margin:0 0 8px}
+.parnote{margin:8px 0 0;font-style:italic}
+.ctxpar{margin:0 0 14px}
+.ctxpar-top{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:6px}
+.ctxpar-top .sh3{margin:0}
+.parbox{padding:10px 12px;border-radius:12px;border:1px solid #d9b56a30;background:#d9b56a0a;margin-bottom:8px}
+.parbox-hd{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;margin-bottom:4px}
+.parbox-hd b{color:#f5dea2;font-size:14px;line-height:1.35;word-break:break-word}
+.chip.conn.on{border-color:#d9b56a;background:#d9b56a28;color:#fff3d1;font-weight:600}
+.ctxtp{margin:0 0 14px}
+.ctxchain{display:block;margin-bottom:8px}
+.ctxchain-hd{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px;margin-bottom:4px}
+.ctxchain-hd b{color:#f5dea2;font-size:14px;line-height:1.3}
+.ctxbi-vd{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-top:6px;font-size:12px;color:#e7c980}
+.thtag.typological,.thtag.cat-typology{border-color:#9b7bd966;background:#9b7bd91f;color:#d8c4ff}
+.thtag.cat-covenant{border-color:#d9b56a88;background:#d9b56a22;color:#f5dea2}
+.thtag.cat-prophecy{border-color:#6aa8d966;background:#6aa8d91c;color:#bce0ff}
+.thtag.cat-theme{border-color:#6ad9a866;background:#6ad9a81c;color:#baf5da}
+.thsig{padding:11px 13px;border-radius:12px;border:1px solid #d9b56a30;background:#d9b56a0a;margin:10px 0 14px}
+.thsig p:last-child{margin:4px 0 0;font-size:14px;line-height:1.5;color:var(--ink)}
+.thref-hd{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:4px}
+.thref-note{margin:0 0 6px}
+.thchain{display:flex;flex-direction:column;gap:10px;margin:10px 0 16px}
+.bi-card{margin:12px 0}
+.bi-list{display:flex;flex-direction:column;gap:8px;margin:8px 0 16px}
+.bi-item,.bi-kv,.bi-osec{display:block;padding:11px 13px;border-radius:12px;border:1px solid #d9b56a2c;background:#ffffff05;text-decoration:none;color:inherit}
+.bi-item b,.bi-kv b,.bi-osec b{color:#f5dea2;font-size:14px;line-height:1.35}
+.bi-item p,.bi-kv p,.bi-osec p{margin:5px 0 0;font-size:13px;line-height:1.45}
+.bi-kv:hover,.bi-osec:hover{border-color:#d9b56a88;background:#d9b56a0d}
+.bi-outline{display:flex;flex-direction:column;gap:8px;margin:8px 0 16px}
+.bi-osec-hd{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.bi-vd{margin:8px 0;border-radius:12px;border:1px solid #d9b56a34;background:#ffffff04;padding:8px 12px}
+.bi-vd summary{display:flex;flex-wrap:wrap;align-items:center;gap:8px;cursor:pointer;list-style:none;font-size:14px;color:var(--ink)}
+.bi-vd summary::-webkit-details-marker{display:none}
+.bi-vd-t{font-weight:600;color:#f5dea2}
+.bi-vd-body{margin-top:10px;display:flex;flex-direction:column;gap:8px;border-top:1px solid #d9b56a22;padding-top:8px}
+.bi-vd-row b{display:block;font-size:13px;color:#e7c980;margin-bottom:2px}
+.bi-vd-row p{margin:0;font-size:13px;line-height:1.45;color:var(--dim)}
+.hchip.bi-rich{border-color:#d9b56a66;color:#f5dea2}
+.thbook-rich{border-color:#d9b56a44}
+.cmpwrap{min-width:0}
+.cmpgrid{display:grid;grid-template-columns:1fr;gap:12px;margin-top:10px}
+@media(min-width:680px){.cmpgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.cmpcol{border-radius:12px;border:1px solid #d9b56a30;background:#ffffff05;padding:10px 12px;min-width:0}
+.cmpcol-hd{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px;padding-bottom:6px;border-bottom:1px solid #d9b56a22}
+.cmplink{font:600 14px/1.3 var(--sans);color:#f5dea2;text-decoration:none}
+.cmplink:hover{text-decoration:underline}
+.cmpv{margin:0 0 6px;font-size:14px;line-height:1.5;color:var(--ink);word-break:break-word}
+.cmpvn{font-size:10px;color:#d9b56a;margin-right:4px;font-weight:600}
+.cmpnote{margin-top:10px;font-style:italic}
+
+/* ---- Wave 3A Theology UI (OT-in-NT Quotations) ---- */
+.ctxq{margin:0 0 14px}
+.qbox-t{display:flex;flex-wrap:wrap;align-items:center;gap:6px;min-width:0;flex:1}
+.qbox-prev{margin:6px 0;font-size:13.5px;line-height:1.5;color:var(--ink);word-break:break-word}
+.qbox-acts{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.qsel-row{display:grid;grid-template-columns:1fr;gap:8px}
+@media(min-width:480px){.qsel-row{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.qsel{width:100%;min-width:0;box-sizing:border-box;padding:8px 10px;border-radius:12px;border:1px solid #d9b56a38;background:#12151e;color:var(--ink);font:500 13.5px/1.3 var(--sans)}
+.qcard-hd{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px}
+.qcard-refs{display:flex;flex-wrap:wrap;align-items:center;gap:6px;min-width:0;flex:1}
+.qarr{font-weight:700;color:#d9b56a}
+.qthemes{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+.qtheme{font:500 11px/1.1 var(--sans);padding:3px 7px;border-radius:999px;border:1px solid #d9b56a2a;background:#ffffff06;color:var(--dim)}
+.thtag.q-direct{border-color:#d9b56a88;background:#d9b56a22;color:#f5dea2}
+.thtag.q-allusion{border-color:#6aa8d966;background:#6aa8d91c;color:#bce0ff}
+
+/* Wave 3B: Doctrine & Apologetics Study Paths, Verse-by-Verse Guided Walkthroughs, Context Walkthrough pill */
+.w3-pfilt{margin:10px 0 14px}
+.w3-pfilt .hchip{cursor:pointer;background:none;font:inherit}
+.w3-pfilt .hchip.on{border-color:#d9b56a;background:#d9b56a22;color:#f5dea2}
+.w3-pmeta{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-bottom:4px}
+.w3-ul{margin:6px 0 0;padding-left:18px;display:flex;flex-direction:column;gap:5px;color:var(--dim);font-size:14px;line-height:1.45}
+.w3-subeye{margin-top:12px;margin-bottom:4px}
+.w3-qbox{margin:8px 0;padding:10px 12px;border-left:2px solid #d9b56a88;border-radius:0 10px 10px 0;background:#d9b56a0c}
+.w3-qref{display:inline-block;font:600 12.5px/1.2 var(--sans);color:#f5dea2;text-decoration:none;margin-bottom:4px}
+.w3-qref:hover{text-decoration:underline}
+.w3-qtxt{margin:0;font-size:14px;line-height:1.5;color:var(--ink)}
+.w3-quote{margin:8px 0;padding:10px 12px;border-left:2px solid #d9b56a88;border-radius:0 10px 10px 0;background:#d9b56a0c;font-size:14.5px;line-height:1.55;color:var(--ink)}
+.w3-strongs{display:flex;flex-direction:column;gap:6px;margin:10px 0}
+.w3-sa{display:flex;flex-direction:column;gap:2px;padding:8px 10px;border-radius:10px;border:1px solid #d9b56a30;background:#ffffff05;text-decoration:none;color:var(--ink)}
+.w3-sa:hover{border-color:#d9b56a88;background:#d9b56a12}
+.w3-satop{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;font-size:13.5px}
+.w3-satop b{color:#f5dea2;font-family:var(--sans)}
+.w3-salem{font-size:16px;color:#fff}
+.w3-satr{color:#d8c48c;font-style:italic}
+.w3-sadesc{color:var(--dim);font-size:12.5px;line-height:1.4}
+.w3-obj{margin:10px 0;padding:10px 12px;border-radius:12px;border:1px solid #6aa8d944;background:#6aa8d90f}
+.w3-obj p{margin:4px 0}
+.w3-chains{display:flex;flex-direction:column;gap:8px;margin:8px 0 12px}
+.w3-vbar{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 6px}
+.w3-vbar .hchip{cursor:pointer;background:none;font:inherit;min-height:32px}
+.w3-vbar .hchip.on{border-color:#d9b56a;background:#d9b56a24;color:#f5dea2}
+.w3-vcard{padding:12px 13px;margin:10px 0;border-radius:14px;border:1px solid #d9b56a26;background:#ffffff04}
+.w3-vcard.on{border-color:#d9b56a88;background:#d9b56a0e}
+.w3-vhd{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:4px}
+.w3-vref{font:700 15px/1.2 var(--sans);color:#f5dea2;text-decoration:none}
+.w3-vref:hover{text-decoration:underline}
+.w3-take{margin-top:16px}
+.ctxwk{margin-bottom:10px}
+.ctxwalk{border-color:#d9b56a66;background:#d9b56a12}
+.vpt a.pn,.vq a.pn,.mpq a.pn,.pcquote a.pn{color:#ffd98a;text-decoration:underline dotted #ffd98a99;text-underline-offset:4px}
+.pcast img{object-fit:cover;object-position:50% 0%}
+
+/* QF-68 People: compact Biblical Index A-Z rows */
+.pix{display:flex;flex-direction:column;border:1px solid #d9b56a33;border-radius:14px;overflow:hidden;background:linear-gradient(180deg,#ffffff06,#ffffff02);margin:4px 0 8px}
+.pixh{margin:16px 2px 8px;font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#d9b56a}
+.pixl{padding:7px 12px 3px;font-family:var(--serif);font-size:15px;color:#d9b56a;background:#d9b56a12;border-top:1px solid #d9b56a22}
+.pix>:first-child{border-top:0}
+.pixrow{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"n v" "r v";align-items:center;column-gap:10px;min-height:52px;padding:7px 12px;text-decoration:none;color:var(--ink);border-top:1px solid #d9b56a1f}
+.pixn{grid-area:n;font-family:var(--serif);font-weight:500;font-size:17px;line-height:1.2;color:#f6e6bd;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pixr{grid-area:r;font-family:var(--sans);font-size:12px;line-height:1.3;color:#cbbd9e;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pixv{grid-area:v;font-family:var(--sans);font-size:12px;color:#e6c98a;white-space:nowrap;text-align:right}
+.pixrow:hover,.pixrow:focus-visible{background:#d9b56a14;outline:none}
+.pixrow:active{background:#d9b56a22}
+@media(min-width:680px){.pix{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:0}.pixl{grid-column:1/-1}.pixrow{border-right:1px solid #d9b56a14}}

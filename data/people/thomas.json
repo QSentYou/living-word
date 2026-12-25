@@ -1,100 +1,101 @@
 {
- "scenes": [
-  "john-11-lazarus",
-  "john-20-resurrection"
- ],
- "id": "thomas",
- "portrait": "art/stages/thomas-apostle.webp",
- "name": "Thomas",
- "names": [
-  "Thomas"
- ],
- "title": "Apostle",
- "meaning": "A twin",
- "summary": "Apostle who doubted and then believed.",
- "keyVerses": [
-  "John.11.16",
-  "John.20.24"
- ],
- "lifeStages": [
-  {
-   "id": "apostle",
-   "label": "With the risen Lord",
-   "age": "A grown man, about 35 (artist estimate; not stated)",
-   "build": "Tall and lanky",
-   "heightCm": 180,
-   "hair": "Short, straight black hair",
-   "beard": "Close-cropped black beard",
-   "skin": "Warm olive-brown",
-   "clothing": "Rust-red wool mantle over a grey tunic",
-   "props": [
-    "None named in Scripture"
-   ],
-   "palette": "Rust-red, grey",
-   "marks": "“Except I shall see in his hands the print of the nails… I will not believe” (John 20:25); then “My Lord and my God” (John 20:28). Distinct from Peter (greying curls, full grey beard), John (young, long wavy hair, blue mantle) and Jesus",
-   "face": "Angular face, long straight nose, heavy dark brows, dark eyes",
-   "promptTag": "Thomas, With the risen Lord, A grown man, about 35, Tall and lanky, Short, straight black hair, Close-cropped black beard, Angular face, long straight nose, heavy dark brows, dark eyes, Rust-red wool mantle over a grey tunic",
-   "portrait": "art/stages/thomas-apostle.webp"
+  "scenes": [
+    "john-11-lazarus",
+    "john-20-resurrection"
+  ],
+  "id": "thomas",
+  "portrait": "art/stages/thomas-apostle.webp",
+  "name": "Thomas",
+  "names": [
+    "Thomas",
+    "Didymus"
+  ],
+  "title": "Apostle",
+  "meaning": "A twin",
+  "summary": "One of the twelve apostles, called Didymus, who declared his readiness to go and die with Jesus before Lazarus was raised (John 11:16). Absent on resurrection evening, he doubted until the risen Lord showed him his hands and side, moving Thomas to confess, 'My Lord and my God' (John 20:24–28).",
+  "keyVerses": [
+    "John.11.16",
+    "John.20.24"
+  ],
+  "lifeStages": [
+    {
+      "id": "apostle",
+      "label": "With the risen Lord",
+      "age": "A grown man, about 35 (artist estimate; not stated)",
+      "build": "Tall and lanky",
+      "heightCm": 180,
+      "hair": "Short, straight black hair",
+      "beard": "Close-cropped black beard",
+      "skin": "Warm olive-brown",
+      "clothing": "Rust-red wool mantle over a grey tunic",
+      "props": [
+        "None named in Scripture"
+      ],
+      "palette": "Rust-red, grey",
+      "marks": "“Except I shall see in his hands the print of the nails… I will not believe” (John 20:25); then “My Lord and my God” (John 20:28). Distinct from Peter (greying curls, full grey beard), John (young, long wavy hair, blue mantle) and Jesus",
+      "face": "Angular face, long straight nose, heavy dark brows, dark eyes",
+      "promptTag": "Thomas, With the risen Lord, A grown man, about 35, Tall and lanky, Short, straight black hair, Close-cropped black beard, Angular face, long straight nose, heavy dark brows, dark eyes, Rust-red wool mantle over a grey tunic",
+      "portrait": "art/stages/thomas-apostle.webp"
+    }
+  ],
+  "timeline": [
+    {
+      "ref": "John.11.16",
+      "label": "Then said Thomas, which is called Didymus, unto his fellowdisciples…"
+    },
+    {
+      "ref": "John.20.24",
+      "label": "Thomas, one of the twelve…",
+      "scene": "john-20-resurrection",
+      "stage": "apostle"
+    }
+  ],
+  "related": [
+    {
+      "id": "jesus",
+      "rel": "Said to him, My Lord and my God (John 20:28)"
+    },
+    {
+      "id": "peter",
+      "rel": "Fellow apostle (Matt 10:3)"
+    }
+  ],
+  "verses": [
+    "Acts.1.13",
+    "Mark.3.18",
+    "Luke.6.15",
+    "Matt.10.3",
+    "John.11.15",
+    "John.11.16",
+    "John.14.5",
+    "John.20.24",
+    "John.20.26",
+    "John.20.27",
+    "John.20.28",
+    "John.20.29",
+    "John.21.2"
+  ],
+  "nameVerses": [
+    "Acts.1.13",
+    "Mark.3.18",
+    "Luke.6.15",
+    "Matt.10.3",
+    "John.11.16",
+    "John.14.5",
+    "John.20.24",
+    "John.20.26",
+    "John.20.27",
+    "John.20.28",
+    "John.20.29",
+    "John.21.2"
+  ],
+  "notes": "Scripture gives no complete physical description. Where the text is silent, this look is a reverent reconstruction from the approved art; it is the one canonical look scenes use, aged consistently from stage to stage.",
+  "family": [],
+  "easton": "Thomas",
+  "eastonSense": null,
+  "nave": "Thomas",
+  "quoteRef": "John.11.16",
+  "sceneStages": {
+    "john-11-lazarus": "apostle"
   }
- ],
- "timeline": [
-  {
-   "ref": "John.11.16",
-   "label": "Then said Thomas, which is called Didymus, unto his fellowdisciples…"
-  },
-  {
-   "ref": "John.20.24",
-   "label": "Thomas, one of the twelve…",
-   "scene": "john-20-resurrection",
-   "stage": "apostle"
-  }
- ],
- "related": [
-  {
-   "id": "jesus",
-   "rel": "Said to him, My Lord and my God (John 20:28)"
-  },
-  {
-   "id": "peter",
-   "rel": "Fellow apostle (Matt 10:3)"
-  }
- ],
- "verses": [
-  "Acts.1.13",
-  "Mark.3.18",
-  "Luke.6.15",
-  "Matt.10.3",
-  "John.11.15",
-  "John.11.16",
-  "John.14.5",
-  "John.20.24",
-  "John.20.26",
-  "John.20.27",
-  "John.20.28",
-  "John.20.29",
-  "John.21.2"
- ],
- "nameVerses": [
-  "Acts.1.13",
-  "Mark.3.18",
-  "Luke.6.15",
-  "Matt.10.3",
-  "John.11.16",
-  "John.14.5",
-  "John.20.24",
-  "John.20.26",
-  "John.20.27",
-  "John.20.28",
-  "John.20.29",
-  "John.21.2"
- ],
- "notes": "Scripture gives no complete physical description. Where the text is silent, this look is a reverent reconstruction from the approved art; it is the one canonical look scenes use, aged consistently from stage to stage.",
- "family": [],
- "easton": "Thomas",
- "eastonSense": null,
- "nave": "Thomas",
- "quoteRef": "John.11.16",
- "sceneStages": {
-  "john-11-lazarus": "apostle"
- }
 }

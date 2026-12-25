@@ -1,60 +1,60 @@
 {
- "scenes": [
-  "john-20-resurrection",
-  "matt-26-27-crucifixion"
- ],
- "id": "mary-clopas",
- "name": "Mary",
- "names": [
-  "Mary"
- ],
- "title": "Wife of Clopas",
- "meaning": "Same as Miriam",
- "summary": "Mary the wife of Clopas, who stood by the cross of Jesus (John 19:25).",
- "label": "Wife of Clopas",
- "notes": "Scripture gives no complete physical description. Where the text is silent, this look is a reverent reconstruction from the approved scene art and identity sheet; it is the one canonical look scenes use.",
- "keyVerses": [
-  "John.19.25"
- ],
- "lifeStages": [
-  {
-   "id": "cross",
-   "label": "By the cross",
-   "age": "A grown woman, about 45 (artist estimate; not stated)",
-   "build": "Heavier build",
-   "heightCm": 160,
-   "hair": "Dark hair with grey under a terracotta headscarf",
-   "beard": "None",
-   "skin": "Olive",
-   "clothing": "Ochre-brown mantle, terracotta/rust headscarf (reverent reconstruction)",
-   "props": [
-    "None named in Scripture"
-   ],
-   "palette": "Ochre, rust, brown",
-   "marks": "Mary the wife of Clopas (John 19:25); identification with Mary the mother of James is traditional",
-   "face": "Round face, dark brows",
-   "portrait": "art/stages/mary-clopas.webp",
-   "promptTag": "Mary, By the cross, A grown woman, about 45, Heavier build, Dark hair with grey under a terracotta headscarf, no beard, Round face, dark brows, Ochre-brown mantle, terracotta/rust headscarf"
-  }
- ],
- "timeline": [
-  {
-   "ref": "John.19.25",
-   "label": "Now there stood by the cross of Jesus his mother,…",
-   "stage": "cross"
-  }
- ],
- "related": [],
- "verses": [
-  "John.19.25"
- ],
- "nameVerses": [
-  "John.19.25"
- ],
- "portrait": "art/stages/mary-clopas.webp",
- "stub": false,
- "family": [],
- "easton": "Mary",
- "eastonSense": 4,
- "nave": "Mary"
+  "scenes": [
+    "john-20-resurrection",
+    "matt-26-27-crucifixion"
+  ],
+  "id": "mary-clopas",
+  "name": "Mary",
+  "names": [
+    "Mary"
+  ],
+  "title": "Wife of Clopas",
+  "meaning": "Same as Miriam",
+  "summary": "Mary the wife of Cleophas (Clopas), one of the faithful women who stood by the cross of Jesus alongside his mother and Mary Magdalene (John 19:25). She remained near the Lord in his suffering when most of the disciples had fled.",
+  "label": "Wife of Clopas",
+  "notes": "Scripture gives no complete physical description. Where the text is silent, this look is a reverent reconstruction from the approved scene art and identity sheet; it is the one canonical look scenes use.",
+  "keyVerses": [
+    "John.19.25"
+  ],
+  "lifeStages": [
+    {
+      "id": "cross",
+      "label": "By the cross",
+      "age": "A grown woman, about 45 (artist estimate; not stated)",
+      "build": "Heavier build",
+      "heightCm": 160,
+      "hair": "Dark hair with grey under a terracotta headscarf",
+      "beard": "None",
+      "skin": "Olive",
+      "clothing": "Ochre-brown mantle, terracotta/rust headscarf (reverent reconstruction)",
+      "props": [
+        "None named in Scripture"
+      ],
+      "palette": "Ochre, rust, brown",
+      "marks": "Mary the wife of Clopas (John 19:25); identification with Mary the mother of James is traditional",
+      "face": "Round face, dark brows",
+      "portrait": "art/stages/mary-clopas.webp",
+      "promptTag": "Mary, By the cross, A grown woman, about 45, Heavier build, Dark hair with grey under a terracotta headscarf, no beard, Round face, dark brows, Ochre-brown mantle, terracotta/rust headscarf"
+    }
+  ],
+  "timeline": [
+    {
+      "ref": "John.19.25",
+      "label": "Now there stood by the cross of Jesus his mother,…",
+      "stage": "cross"
+    }
+  ],
+  "related": [],
+  "verses": [
+    "John.19.25"
+  ],
+  "nameVerses": [
+    "John.19.25"
+  ],
+  "portrait": "art/stages/mary-clopas.webp",
+  "stub": false,
+  "family": [],
+  "easton": "Mary",
+  "eastonSense": 4,
+  "nave": "Mary"
 }

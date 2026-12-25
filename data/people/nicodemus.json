@@ -1,73 +1,73 @@
 {
- "scenes": [
-  "matt-26-27-crucifixion"
- ],
- "id": "nicodemus",
- "name": "Nicodemus",
- "names": [
-  "Nicodemus"
- ],
- "title": "Pharisee",
- "meaning": "Victory of the people",
- "summary": "Ruler who came to Jesus by night.",
- "label": "",
- "notes": "Scripture gives no complete physical description. Where the text is silent, this look is a reverent reconstruction from the approved scene art and identity sheet; it is the one canonical look scenes use.",
- "keyVerses": [
-  "John.3.1",
-  "John.19.39"
- ],
- "lifeStages": [
-  {
-   "id": "burial",
-   "label": "At the burial of Jesus",
-   "age": "An older man; a ruler of the Jews (John 3:1); age not stated",
-   "build": "Slender, slightly stooped",
-   "heightCm": 172,
-   "hair": "White hair under a white head covering",
-   "beard": "Long white beard",
-   "skin": "Olive, lined",
-   "clothing": "Blue mantle, white head covering and stole (reverent reconstruction)",
-   "props": [
-    "Myrrh and aloes, about an hundred pound weight (John 19:39)"
-   ],
-   "palette": "Blue, white",
-   "marks": "Came to Jesus by night (John 3:2)",
-   "face": "Long gentle face, soft eyes",
-   "portrait": "art/stages/nicodemus.webp",
-   "promptTag": "Nicodemus, At the burial of Jesus, An older man, Slender, slightly stooped, White hair under a white head covering, Long white beard, Long gentle face, soft eyes, Blue mantle, white head covering and stole"
-  }
- ],
- "timeline": [
-  {
-   "ref": "John.3.1",
-   "label": "There was a man of the Pharisees…",
-   "stage": "burial"
-  },
-  {
-   "ref": "John.19.39",
-   "label": "There came also Nicodemus, which at the first came to Jesus…",
-   "stage": "burial"
-  }
- ],
- "related": [],
- "verses": [
-  "John.3.1",
-  "John.3.4",
-  "John.3.9",
-  "John.7.50",
-  "John.19.39"
- ],
- "nameVerses": [
-  "John.3.1",
-  "John.3.4",
-  "John.3.9",
-  "John.7.50",
-  "John.19.39"
- ],
- "portrait": "art/stages/nicodemus.webp",
- "stub": false,
- "family": [],
- "easton": "Nicodemus",
- "eastonSense": null,
- "nave": "Nicodemus"
+  "scenes": [
+    "matt-26-27-crucifixion"
+  ],
+  "id": "nicodemus",
+  "name": "Nicodemus",
+  "names": [
+    "Nicodemus"
+  ],
+  "title": "Pharisee",
+  "meaning": "Victory of the people",
+  "summary": "Pharisee and ruler of the Jews who came to Jesus by night and heard his teaching on being born again and God's love in giving his only begotten Son (John 3:1–16). He later spoke up for a fair hearing before the council and brought myrrh and aloes with Joseph of Arimathaea to bury Jesus (John 7:50–51; 19:39–40).",
+  "label": "",
+  "notes": "Scripture gives no complete physical description. Where the text is silent, this look is a reverent reconstruction from the approved scene art and identity sheet; it is the one canonical look scenes use.",
+  "keyVerses": [
+    "John.3.1",
+    "John.19.39"
+  ],
+  "lifeStages": [
+    {
+      "id": "burial",
+      "label": "At the burial of Jesus",
+      "age": "An older man; a ruler of the Jews (John 3:1); age not stated",
+      "build": "Slender, slightly stooped",
+      "heightCm": 172,
+      "hair": "White hair under a white head covering",
+      "beard": "Long white beard",
+      "skin": "Olive, lined",
+      "clothing": "Blue mantle, white head covering and stole (reverent reconstruction)",
+      "props": [
+        "Myrrh and aloes, about an hundred pound weight (John 19:39)"
+      ],
+      "palette": "Blue, white",
+      "marks": "Came to Jesus by night (John 3:2)",
+      "face": "Long gentle face, soft eyes",
+      "portrait": "art/stages/nicodemus.webp",
+      "promptTag": "Nicodemus, At the burial of Jesus, An older man, Slender, slightly stooped, White hair under a white head covering, Long white beard, Long gentle face, soft eyes, Blue mantle, white head covering and stole"
+    }
+  ],
+  "timeline": [
+    {
+      "ref": "John.3.1",
+      "label": "There was a man of the Pharisees…",
+      "stage": "burial"
+    },
+    {
+      "ref": "John.19.39",
+      "label": "There came also Nicodemus, which at the first came to Jesus…",
+      "stage": "burial"
+    }
+  ],
+  "related": [],
+  "verses": [
+    "John.3.1",
+    "John.3.4",
+    "John.3.9",
+    "John.7.50",
+    "John.19.39"
+  ],
+  "nameVerses": [
+    "John.3.1",
+    "John.3.4",
+    "John.3.9",
+    "John.7.50",
+    "John.19.39"
+  ],
+  "portrait": "art/stages/nicodemus.webp",
+  "stub": false,
+  "family": [],
+  "easton": "Nicodemus",
+  "eastonSense": null,
+  "nave": "Nicodemus"
 }
