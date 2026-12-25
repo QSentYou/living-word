@@ -1,4 +1,368 @@
 {
+ "zacchaeus": {
+  "id": "zacchaeus",
+  "name": "Zacchaeus",
+  "title": "Tax collector",
+  "names": [
+   "Zacchaeus"
+  ],
+  "aliases": [],
+  "role": "tax collector",
+  "meaning": "Pure; innocent",
+  "summary": "Tax collector who climbed a tree to see Jesus.",
+  "testament": "NT",
+  "era": "Gospels",
+  "books": [
+   "Luke"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "Luke.19.1",
+    "label": "Jesus entered and passed through Jericho"
+   },
+   {
+    "ref": "Luke.19.12",
+    "label": "He said therefore, A certain nobleman went into a far country…"
+   }
+  ],
+  "easton": "Zacchaeus",
+  "eastonSense": null,
+  "nave": null,
+  "keyRefs": [
+   "Luke.19.1",
+   "Luke.19.12"
+  ],
+  "label": "",
+  "verses": [
+   "Luke.19.2",
+   "Luke.19.5",
+   "Luke.19.6",
+   "Luke.19.8"
+  ],
+  "nameVerses": [
+   "Luke.19.2",
+   "Luke.19.5",
+   "Luke.19.6",
+   "Luke.19.8"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And, behold, there was a man named Zaccheus, which was the chief among the publicans, and he was rich.” (Luke 19:2); “And Zaccheus stood, and said unto the Lord; Behold, Lord, the half of my goods I give to the poor; and if I have taken any thing from any man by false accusation, I restore him fourfold.” (Luke 19:8)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "zadok": {
+  "id": "zadok",
+  "name": "Zadok",
+  "title": "High priest under David and Solomon",
+  "names": [
+   "Zadok"
+  ],
+  "aliases": [],
+  "role": "High priest under David and Solomon",
+  "meaning": "Just; justified",
+  "summary": "Faithful priest who stayed loyal to David and anointed Solomon king (2Sam 15:24, 1Kgs 1:39).",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "1Kgs",
+   "2Sam",
+   "1Chr"
+  ],
+  "family": [
+   {
+    "id": "david",
+    "rel": "Served"
+   },
+   {
+    "id": "solomon",
+    "rel": "Anointed"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "2Sam.8.17",
+    "label": "Zadok the son of Ahitub…"
+   },
+   {
+    "ref": "2Sam.15.24",
+    "label": "Lo Zadok also, and all the Levites were with him…"
+   },
+   {
+    "ref": "2Sam.15.35",
+    "label": "Hast thou not there with thee Zadok and Abiathar the priests?…"
+   },
+   {
+    "ref": "2Sam.17.15",
+    "label": "Said Hushai unto Zadok and to Abiathar the priests…"
+   },
+   {
+    "ref": "2Sam.19.11",
+    "label": "King David sent to Zadok and to Abiathar the priests…"
+   },
+   {
+    "ref": "1Kgs.1.26",
+    "label": "Me, even me thy servant…"
+   },
+   {
+    "ref": "1Kgs.1.39",
+    "label": "Zadok the priest took an horn of oil out of the tabernacle…"
+   },
+   {
+    "ref": "1Kgs.1.45",
+    "label": "Zadok the priest and Nathan the prophet have anointed him king…"
+   },
+   {
+    "ref": "1Kgs.2.35",
+    "label": "Zadok the priest did the king put in the room of…"
+   }
+  ],
+  "easton": "Zadok",
+  "eastonSense": null,
+  "nave": "Zadok",
+  "keyRefs": [
+   "2Sam.15.24",
+   "1Kgs.1.39",
+   "1Kgs.4.4",
+   "1Kgs.2.27",
+   "1Kgs.2.35",
+   "1Kgs.4.2"
+  ],
+  "label": "",
+  "verses": [
+   "2Sam.8.17",
+   "2Sam.15.24",
+   "2Sam.15.25",
+   "2Sam.15.27",
+   "2Sam.15.29",
+   "2Sam.15.35",
+   "2Sam.15.36",
+   "2Sam.17.15",
+   "2Sam.18.19",
+   "2Sam.18.22",
+   "2Sam.18.27",
+   "2Sam.19.11",
+   "2Sam.20.25",
+   "1Kgs.1.8",
+   "1Kgs.1.26",
+   "1Kgs.1.32",
+   "1Kgs.1.34",
+   "1Kgs.1.38",
+   "1Kgs.1.39",
+   "1Kgs.1.44",
+   "1Kgs.1.45",
+   "1Kgs.2.35",
+   "1Kgs.4.2",
+   "1Kgs.4.4",
+   "1Chr.6.8",
+   "1Chr.6.12",
+   "1Chr.6.53",
+   "1Chr.9.11",
+   "1Chr.12.28",
+   "1Chr.15.11",
+   "1Chr.16.39",
+   "1Chr.18.16",
+   "1Chr.24.3",
+   "1Chr.24.6",
+   "1Chr.24.31",
+   "1Chr.27.17",
+   "1Chr.29.22"
+  ],
+  "nameVerses": [
+   "2Sam.8.17",
+   "2Sam.15.24",
+   "2Sam.15.25",
+   "2Sam.15.27",
+   "2Sam.15.29",
+   "2Sam.15.35",
+   "2Sam.15.36",
+   "2Sam.17.15",
+   "2Sam.18.19",
+   "2Sam.18.22",
+   "2Sam.18.27",
+   "2Sam.19.11",
+   "2Sam.20.25",
+   "1Kgs.1.8",
+   "1Kgs.1.26",
+   "1Kgs.1.32",
+   "1Kgs.1.34",
+   "1Kgs.1.38",
+   "1Kgs.1.39",
+   "1Kgs.1.44",
+   "1Kgs.1.45",
+   "1Kgs.2.35",
+   "1Kgs.4.2",
+   "1Kgs.4.4",
+   "1Chr.6.8",
+   "1Chr.6.12",
+   "1Chr.6.53",
+   "1Chr.9.11",
+   "1Chr.12.28",
+   "1Chr.15.11",
+   "1Chr.16.39",
+   "1Chr.18.16",
+   "1Chr.24.3",
+   "1Chr.24.6",
+   "1Chr.24.31",
+   "1Chr.27.17",
+   "1Chr.29.22"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And Zadok the son of Ahitub, and Ahimelech the son of Abiathar, were the priests; and Seraiah was the scribe;” (2 Sam 8:17); “And lo Zadok also, and all the Levites were with him, bearing the ark of the covenant of God: and they set down the ark of God; and Abiathar went up…” (2 Sam 15:24)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "zebedee": {
+  "id": "zebedee",
+  "name": "Zebedee",
+  "title": "Father of James and John",
+  "names": [
+   "Zebedee"
+  ],
+  "aliases": [],
+  "role": "Father of James and John",
+  "meaning": "Abundant; portion",
+  "summary": "Fisherman, father of the apostles James and John, who left him in the boat to follow Jesus (Matt 4:21).",
+  "testament": "NT",
+  "era": "Gospels",
+  "books": [
+   "Matt",
+   "Mark",
+   "Luke"
+  ],
+  "family": [
+   {
+    "id": "james-zebedee",
+    "rel": "Son"
+   },
+   {
+    "id": "john",
+    "rel": "Son"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Matt.4.21",
+    "label": "Going on from thence, he saw other two brethren…"
+   },
+   {
+    "ref": "Matt.20.20",
+    "label": "Came to him the mother of Zebedee’s children with her sons…"
+   },
+   {
+    "ref": "Matt.27.56",
+    "label": "Among which was Mary Magdalene…"
+   },
+   {
+    "ref": "Mark.1.20",
+    "label": "They left their father Zebedee in the ship with the hired servants…"
+   },
+   {
+    "ref": "Mark.15.40",
+    "label": "There were also women looking on afar off…"
+   }
+  ],
+  "easton": "Zebedee",
+  "eastonSense": null,
+  "nave": "Zebedee",
+  "keyRefs": [
+   "Matt.4.21",
+   "Matt.27.56",
+   "Matt.20.20"
+  ],
+  "label": "",
+  "verses": [
+   "Matt.4.21",
+   "Matt.10.2",
+   "Matt.20.20",
+   "Matt.26.37",
+   "Matt.27.56",
+   "Mark.1.19",
+   "Mark.1.20",
+   "Mark.3.17",
+   "Mark.10.35",
+   "Luke.5.10"
+  ],
+  "nameVerses": [
+   "Matt.4.21",
+   "Matt.10.2",
+   "Matt.20.20",
+   "Matt.26.37",
+   "Matt.27.56",
+   "Mark.1.19",
+   "Mark.1.20",
+   "Mark.3.17",
+   "Mark.10.35",
+   "Luke.5.10"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And going on from thence, he saw other two brethren, James the son of Zebedee, and John his brother, in a ship with Zebedee their father, mending…” (Matt 4:21); “Then came to him the mother of Zebedee’s children with her sons, worshipping him, and desiring a certain thing of him.” (Matt 20:20)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "zebulun": {
+  "id": "zebulun",
+  "name": "Zebulun",
+  "title": "Patriarch",
+  "names": [
+   "Zebulun"
+  ],
+  "aliases": [],
+  "role": "patriarch",
+  "meaning": "Zebulon, dwelling; habitation",
+  "summary": "Son of Jacob.",
+  "testament": "OT",
+  "era": "Patriarchs",
+  "books": [
+   "Gen"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "Gen.30.20",
+    "label": "She called his name Zebulun"
+   }
+  ],
+  "easton": "Zebulun",
+  "eastonSense": null,
+  "nave": "Zebulun",
+  "keyRefs": [
+   "Gen.30.20"
+  ],
+  "label": "",
+  "verses": [
+   "Gen.30.20",
+   "Gen.35.23",
+   "Gen.46.14",
+   "Gen.49.13"
+  ],
+  "nameVerses": [
+   "Gen.30.20",
+   "Gen.35.23",
+   "Gen.46.14",
+   "Gen.49.13"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And Leah said, God hath endued me with a good dowry; now will my husband dwell with me, because I have born him six sons: and she called his name…” (Gen 30:20); “The sons of Leah; Reuben, Jacob’s firstborn, and Simeon, and Levi, and Judah, and Issachar, and Zebulun:” (Gen 35:23)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
  "zechariah-priest": {
   "id": "zechariah-priest",
   "name": "Zechariah",
@@ -101,172 +465,73 @@
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
  },
- "zacchaeus": {
-  "id": "zacchaeus",
-  "name": "Zacchaeus",
-  "title": "Tax collector",
+ "zechariah-prophet": {
+  "id": "zechariah-prophet",
+  "name": "Zechariah",
+  "title": "Prophet",
   "names": [
-   "Zacchaeus"
+   "Zechariah"
   ],
   "aliases": [],
-  "role": "tax collector",
-  "meaning": "Pure; innocent",
-  "summary": "Tax collector who climbed a tree to see Jesus.",
-  "testament": "NT",
-  "era": "Gospels",
+  "role": "prophet",
+  "meaning": "Same as Zachariah",
+  "summary": "Prophet of visions after the exile.",
+  "testament": "OT",
+  "era": "Return",
   "books": [
-   "Luke"
+   "Ezra",
+   "Zech"
   ],
   "family": [],
   "timeline": [
    {
-    "ref": "Luke.19.1",
-    "label": "Jesus entered and passed through Jericho"
+    "ref": "Ezra.5.1",
+    "label": "Then the prophets, Haggai the prophet, and Zechariah the son…"
    },
    {
-    "ref": "Luke.19.12",
-    "label": "He said therefore, A certain nobleman went into a far country…"
+    "ref": "Ezra.6.14",
+    "label": "And the elders of the Jews builded, and they prospered…"
+   },
+   {
+    "ref": "Zech.1.1",
+    "label": "In the eighth month, in the second year of Darius,…"
+   },
+   {
+    "ref": "Zech.7.8",
+    "label": "And the word of the Lord came unto Zechariah, saying,"
    }
   ],
-  "easton": "Zacchaeus",
-  "eastonSense": null,
-  "nave": null,
+  "easton": "Zechariah",
+  "eastonSense": 1,
+  "nave": "Zachariah",
   "keyRefs": [
-   "Luke.19.1",
-   "Luke.19.12"
+   "Ezra.5.1",
+   "Ezra.6.14",
+   "Zech.1.1",
+   "Zech.7.8"
   ],
-  "label": "",
+  "label": "prophet",
   "verses": [
-   "Luke.19.2",
-   "Luke.19.5",
-   "Luke.19.6",
-   "Luke.19.8"
+   "Ezra.5.1",
+   "Ezra.6.14",
+   "Zech.1.1",
+   "Zech.1.7",
+   "Zech.7.1",
+   "Zech.7.8"
   ],
   "nameVerses": [
-   "Luke.19.2",
-   "Luke.19.5",
-   "Luke.19.6",
-   "Luke.19.8"
+   "Ezra.5.1",
+   "Ezra.6.14",
+   "Zech.1.1",
+   "Zech.1.7",
+   "Zech.7.1",
+   "Zech.7.8"
   ],
   "lifeStages": [
    {
     "id": "life",
     "label": "As Scripture tells it",
-    "marks": "“And, behold, there was a man named Zaccheus, which was the chief among the publicans, and he was rich.” (Luke 19:2); “And Zaccheus stood, and said unto the Lord; Behold, Lord, the half of my goods I give to the poor; and if I have taken any thing from any man by false accusation, I restore him fourfold.” (Luke 19:8)"
-   }
-  ],
-  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
- },
- "zebulun": {
-  "id": "zebulun",
-  "name": "Zebulun",
-  "title": "Patriarch",
-  "names": [
-   "Zebulun"
-  ],
-  "aliases": [],
-  "role": "patriarch",
-  "meaning": "Zebulon, dwelling; habitation",
-  "summary": "Son of Jacob.",
-  "testament": "OT",
-  "era": "Patriarchs",
-  "books": [
-   "Gen"
-  ],
-  "family": [],
-  "timeline": [
-   {
-    "ref": "Gen.30.20",
-    "label": "She called his name Zebulun"
-   }
-  ],
-  "easton": "Zebulun",
-  "eastonSense": null,
-  "nave": "Zebulun",
-  "keyRefs": [
-   "Gen.30.20"
-  ],
-  "label": "",
-  "verses": [
-   "Gen.30.20",
-   "Gen.35.23",
-   "Gen.46.14",
-   "Gen.49.13"
-  ],
-  "nameVerses": [
-   "Gen.30.20",
-   "Gen.35.23",
-   "Gen.46.14",
-   "Gen.49.13"
-  ],
-  "lifeStages": [
-   {
-    "id": "life",
-    "label": "As Scripture tells it",
-    "marks": "“And Leah said, God hath endued me with a good dowry; now will my husband dwell with me, because I have born him six sons: and she called his name…” (Gen 30:20); “The sons of Leah; Reuben, Jacob’s firstborn, and Simeon, and Levi, and Judah, and Issachar, and Zebulun:” (Gen 35:23)"
-   }
-  ],
-  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
- },
- "zipporah": {
-  "id": "zipporah",
-  "name": "Zipporah",
-  "title": "Wife of Moses",
-  "names": [
-   "Zipporah"
-  ],
-  "aliases": [],
-  "role": "wife of Moses",
-  "meaning": "Beauty; trumpet; mourning",
-  "summary": "Wife of Moses.",
-  "testament": "OT",
-  "era": "Wilderness",
-  "books": [
-   "Exod"
-  ],
-  "family": [
-   {
-    "rel": "Spouse",
-    "id": "moses"
-   },
-   {
-    "rel": "Parent",
-    "id": "jethro"
-   }
-  ],
-  "timeline": [
-   {
-    "ref": "Exod.2.21",
-    "label": "He gave Moses Zipporah his daughter"
-   },
-   {
-    "ref": "Exod.4.24",
-    "label": "It came to pass by the way in the inn…"
-   }
-  ],
-  "easton": "Zipporah",
-  "eastonSense": null,
-  "nave": "Zipporah",
-  "keyRefs": [
-   "Exod.2.21",
-   "Exod.4.24"
-  ],
-  "label": "",
-  "verses": [
-   "Exod.2.21",
-   "Exod.4.25",
-   "Exod.18.2"
-  ],
-  "nameVerses": [
-   "Exod.2.21",
-   "Exod.4.25",
-   "Exod.18.2"
-  ],
-  "lifeStages": [
-   {
-    "id": "life",
-    "label": "As Scripture tells it",
-    "marks": "“And Moses was content to dwell with the man: and he gave Moses Zipporah his daughter.” (Exod 2:21); “Then Zipporah took a sharp stone, and cut off the foreskin of her son, and cast it at his feet, and said, Surely a bloody husband art thou to me.” (Exod 4:25)"
+    "marks": "“Then the prophets, Haggai the prophet, and Zechariah the son of Iddo, prophesied unto the Jews that were in Judah and Jerusalem in the name of the…” (Ezra 5:1); “And the elders of the Jews builded, and they prospered through the prophesying of Haggai the prophet and Zechariah the son of Iddo. And they builded…” (Ezra 6:14)"
    }
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
@@ -468,6 +733,166 @@
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
  },
+ "zelophehad": {
+  "id": "zelophehad",
+  "name": "Zelophehad",
+  "title": "Father of five daughters",
+  "names": [
+   "Zelophehad"
+  ],
+  "aliases": [],
+  "role": "Father of five daughters",
+  "meaning": "The shade or tingling of fear",
+  "summary": "Manassehite who died with no sons; his daughters asked for and received his inheritance (Num 27:1–7).",
+  "testament": "OT",
+  "era": "Wilderness",
+  "books": [
+   "Num",
+   "Josh",
+   "1Chr"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "Num.27.1",
+    "label": "Came the daughters of Zelophehad…"
+   },
+   {
+    "ref": "Josh.17.3",
+    "label": "Zelophehad, the son of Hepher…"
+   }
+  ],
+  "easton": "Zelophehad",
+  "eastonSense": null,
+  "nave": "Zelophehad",
+  "keyRefs": [
+   "Num.27.1",
+   "Josh.17.3",
+   "1Chr.7.15"
+  ],
+  "label": "",
+  "verses": [
+   "Num.26.33",
+   "Num.27.1",
+   "Num.27.7",
+   "Num.36.2",
+   "Num.36.6",
+   "Num.36.10",
+   "Num.36.11",
+   "Josh.17.3",
+   "1Chr.7.15"
+  ],
+  "nameVerses": [
+   "Num.26.33",
+   "Num.27.1",
+   "Num.27.7",
+   "Num.36.2",
+   "Num.36.6",
+   "Num.36.10",
+   "Num.36.11",
+   "Josh.17.3",
+   "1Chr.7.15"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“Then came the daughters of Zelophehad, the son of Hepher, the son of Gilead, the son of Machir, the son of Manasseh, of the families of Manasseh the…” (Num 27:1); “But Zelophehad, the son of Hepher, the son of Gilead, the son of Machir, the son of Manasseh, had no sons, but daughters: and these are the names of…” (Josh 17:3)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "zenas": {
+  "id": "zenas",
+  "name": "Zenas",
+  "title": "Lawyer",
+  "names": [
+   "Zenas"
+  ],
+  "aliases": [],
+  "role": "Lawyer",
+  "meaning": "Living",
+  "summary": "Lawyer whom Paul asked Titus to help on his journey (Titus 3:13).",
+  "testament": "NT",
+  "era": "Church",
+  "books": [
+   "Titus"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "Titus.3.13",
+    "label": "Bring Zenas the lawyer and Apollos on their journey diligently…"
+   }
+  ],
+  "easton": "Zenas",
+  "eastonSense": null,
+  "nave": "Zenas",
+  "keyRefs": [
+   "Titus.3.13"
+  ],
+  "label": "",
+  "verses": [
+   "Titus.3.13"
+  ],
+  "nameVerses": [
+   "Titus.3.13"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“Bring Zenas the lawyer and Apollos on their journey diligently, that nothing be wanting unto them.” (Titus 3:13)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "zephaniah": {
+  "id": "zephaniah",
+  "name": "Zephaniah",
+  "title": "Prophet",
+  "names": [
+   "Zephaniah"
+  ],
+  "aliases": [],
+  "role": "prophet",
+  "meaning": "The Lord is my secret",
+  "summary": "Prophet of the day of the LORD.",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "Zeph"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "Zeph.1.1",
+    "label": "The word of the Lord which came unto…"
+   }
+  ],
+  "easton": "Zephaniah",
+  "eastonSense": null,
+  "nave": "Zephaniah",
+  "keyRefs": [
+   "Zeph.1.1"
+  ],
+  "label": "",
+  "verses": [
+   "Zeph.1.1"
+  ],
+  "nameVerses": [
+   "Zeph.1.1"
+  ],
+  "quoteRef": "Zeph.1.1",
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“The word of the Lord which came unto Zephaniah the son of Cushi, the son of Gedaliah, the son of Amariah, the son of Hizkiah, in the days of Josiah the son of Amon, king of Judah.” (Zeph 1:1)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
  "zerubbabel": {
   "id": "zerubbabel",
   "name": "Zerubbabel",
@@ -572,211 +997,180 @@
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
  },
- "zechariah-prophet": {
-  "id": "zechariah-prophet",
-  "name": "Zechariah",
-  "title": "Prophet",
+ "zerubbabel-luke": {
+  "id": "zerubbabel-luke",
+  "name": "Zorobabel (Luke 3:27)",
+  "title": "Ancestor of Jesus in Luke's genealogy",
   "names": [
-   "Zechariah"
+   "Zorobabel (Luke 3:27)",
+   "Zorobabel",
+   "Zerubbabel"
   ],
-  "aliases": [],
-  "role": "prophet",
-  "meaning": "Same as Zachariah",
-  "summary": "Prophet of visions after the exile.",
-  "testament": "OT",
-  "era": "Return",
-  "books": [
-   "Ezra",
-   "Zech"
+  "aliases": [
+   "Zorobabel",
+   "Zerubbabel"
   ],
-  "family": [],
-  "timeline": [
-   {
-    "ref": "Ezra.5.1",
-    "label": "Then the prophets, Haggai the prophet, and Zechariah the son…"
-   },
-   {
-    "ref": "Ezra.6.14",
-    "label": "And the elders of the Jews builded, and they prospered…"
-   },
-   {
-    "ref": "Zech.1.1",
-    "label": "In the eighth month, in the second year of Darius,…"
-   },
-   {
-    "ref": "Zech.7.8",
-    "label": "And the word of the Lord came unto Zechariah, saying,"
-   }
-  ],
-  "easton": "Zechariah",
-  "eastonSense": 1,
-  "nave": "Zachariah",
-  "keyRefs": [
-   "Ezra.5.1",
-   "Ezra.6.14",
-   "Zech.1.1",
-   "Zech.7.8"
-  ],
-  "label": "prophet",
-  "verses": [
-   "Ezra.5.1",
-   "Ezra.6.14",
-   "Zech.1.1",
-   "Zech.1.7",
-   "Zech.7.1",
-   "Zech.7.8"
-  ],
-  "nameVerses": [
-   "Ezra.5.1",
-   "Ezra.6.14",
-   "Zech.1.1",
-   "Zech.1.7",
-   "Zech.7.1",
-   "Zech.7.8"
-  ],
-  "lifeStages": [
-   {
-    "id": "life",
-    "label": "As Scripture tells it",
-    "marks": "“Then the prophets, Haggai the prophet, and Zechariah the son of Iddo, prophesied unto the Jews that were in Judah and Jerusalem in the name of the…” (Ezra 5:1); “And the elders of the Jews builded, and they prospered through the prophesying of Haggai the prophet and Zechariah the son of Iddo. And they builded…” (Ezra 6:14)"
-   }
-  ],
-  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
- },
- "zephaniah": {
-  "id": "zephaniah",
-  "name": "Zephaniah",
-  "title": "Prophet",
-  "names": [
-   "Zephaniah"
-  ],
-  "aliases": [],
-  "role": "prophet",
-  "meaning": "The Lord is my secret",
-  "summary": "Prophet of the day of the LORD.",
-  "testament": "OT",
-  "era": "Kingdom",
-  "books": [
-   "Zeph"
-  ],
-  "family": [],
-  "timeline": [
-   {
-    "ref": "Zeph.1.1",
-    "label": "The word of the Lord which came unto…"
-   }
-  ],
-  "easton": "Zephaniah",
-  "eastonSense": null,
-  "nave": "Zephaniah",
-  "keyRefs": [
-   "Zeph.1.1"
-  ],
-  "label": "",
-  "verses": [
-   "Zeph.1.1"
-  ],
-  "nameVerses": [
-   "Zeph.1.1"
-  ],
-  "quoteRef": "Zeph.1.1",
-  "lifeStages": [
-   {
-    "id": "life",
-    "label": "As Scripture tells it",
-    "marks": "“The word of the Lord which came unto Zephaniah the son of Cushi, the son of Gedaliah, the son of Amariah, the son of Hizkiah, in the days of Josiah the son of Amon, king of Judah.” (Zeph 1:1)"
-   }
-  ],
-  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
- },
- "zebedee": {
-  "id": "zebedee",
-  "name": "Zebedee",
-  "title": "Father of James and John",
-  "names": [
-   "Zebedee"
-  ],
-  "aliases": [],
-  "role": "Father of James and John",
-  "meaning": "Abundant; portion",
-  "summary": "Fisherman, father of the apostles James and John, who left him in the boat to follow Jesus (Matt 4:21).",
+  "role": "Ancestor of Jesus in Luke's genealogy",
+  "meaning": "",
+  "summary": "Son of Salathiel and father of Rhesa in Luke's genealogy (Luke 3:27). DISPUTED: whether this is the Zerubbabel of Matt 1:12, Ezra 3:2 and Hag 1:1.",
   "testament": "NT",
   "era": "Gospels",
   "books": [
-   "Matt",
-   "Mark",
    "Luke"
   ],
   "family": [
    {
-    "id": "james-zebedee",
-    "rel": "Son"
+    "rel": "Father",
+    "id": "shealtiel-luke"
    },
    {
-    "id": "john",
-    "rel": "Son"
+    "rel": "Son",
+    "id": "rhesa"
    }
   ],
   "timeline": [
    {
-    "ref": "Matt.4.21",
-    "label": "Going on from thence, he saw other two brethren…"
-   },
-   {
-    "ref": "Matt.20.20",
-    "label": "Came to him the mother of Zebedee’s children with her sons…"
-   },
-   {
-    "ref": "Matt.27.56",
-    "label": "Among which was Mary Magdalene…"
-   },
-   {
-    "ref": "Mark.1.20",
-    "label": "They left their father Zebedee in the ship with the hired servants…"
-   },
-   {
-    "ref": "Mark.15.40",
-    "label": "There were also women looking on afar off…"
+    "ref": "Luke.3.27",
+    "label": "Which was the son of Joanna, which was the son of Rhesa, which was the son of Zorobabel…"
    }
   ],
-  "easton": "Zebedee",
+  "easton": null,
   "eastonSense": null,
-  "nave": "Zebedee",
+  "nave": null,
   "keyRefs": [
-   "Matt.4.21",
-   "Matt.27.56",
-   "Matt.20.20"
+   "Luke.3.27"
   ],
   "label": "",
   "verses": [
-   "Matt.4.21",
-   "Matt.10.2",
-   "Matt.20.20",
-   "Matt.26.37",
-   "Matt.27.56",
-   "Mark.1.19",
-   "Mark.1.20",
-   "Mark.3.17",
-   "Mark.10.35",
-   "Luke.5.10"
+   "Luke.3.27"
   ],
   "nameVerses": [
-   "Matt.4.21",
-   "Matt.10.2",
-   "Matt.20.20",
-   "Matt.26.37",
-   "Matt.27.56",
-   "Mark.1.19",
-   "Mark.1.20",
-   "Mark.3.17",
-   "Mark.10.35",
-   "Luke.5.10"
+   "Luke.3.27"
   ],
   "lifeStages": [
    {
     "id": "life",
     "label": "As Scripture tells it",
-    "marks": "“And going on from thence, he saw other two brethren, James the son of Zebedee, and John his brother, in a ship with Zebedee their father, mending…” (Matt 4:21); “Then came to him the mother of Zebedee’s children with her sons, worshipping him, and desiring a certain thing of him.” (Matt 20:20)"
+    "marks": "“Which was the son of Joanna, which was the son of Rhesa, which was the son of Zorobabel, which was the son of Salathiel, which was the son of Neri,” (Luke 3:27)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "zeruiah": {
+  "id": "zeruiah",
+  "name": "Zeruiah",
+  "title": "Mother of Joab",
+  "names": [
+   "Zeruiah"
+  ],
+  "aliases": [],
+  "role": "Mother of Joab",
+  "meaning": "Pain or tribulation of the Lord",
+  "summary": "Sister of David and mother of Joab, Abishai and Asahel (1Chr 2:16).",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "2Sam",
+   "1Chr"
+  ],
+  "family": [
+   {
+    "id": "david",
+    "rel": "Brother"
+   },
+   {
+    "id": "joab",
+    "rel": "Son"
+   },
+   {
+    "id": "abishai",
+    "rel": "Son"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "2Sam.2.18",
+    "label": "There were three sons of Zeruiah there…"
+   },
+   {
+    "ref": "2Sam.3.39",
+    "label": "These men the sons of Zeruiah be too hard for me…"
+   },
+   {
+    "ref": "2Sam.16.9",
+    "label": "Said Abishai the son of Zeruiah unto the king…"
+   },
+   {
+    "ref": "2Sam.17.25",
+    "label": "Which Amasa was a man’s son…"
+   },
+   {
+    "ref": "1Chr.2.16",
+    "label": "Whose sisters were Zeruiah, and Abigail. And the sons of Zeruiah…"
+   }
+  ],
+  "easton": "Zeruiah",
+  "eastonSense": null,
+  "nave": "Zeruiah",
+  "keyRefs": [
+   "1Chr.2.16",
+   "2Sam.2.18",
+   "2Sam.3.39",
+   "2Sam.16.9",
+   "2Sam.17.25"
+  ],
+  "label": "",
+  "verses": [
+   "2Sam.2.13",
+   "2Sam.2.18",
+   "2Sam.3.39",
+   "2Sam.8.16",
+   "2Sam.14.1",
+   "2Sam.16.9",
+   "2Sam.16.10",
+   "2Sam.17.25",
+   "2Sam.18.2",
+   "2Sam.19.21",
+   "2Sam.19.22",
+   "2Sam.21.17",
+   "2Sam.23.18",
+   "2Sam.23.37",
+   "1Chr.2.16",
+   "1Chr.11.6",
+   "1Chr.11.39",
+   "1Chr.18.12",
+   "1Chr.18.15",
+   "1Chr.26.28",
+   "1Chr.27.24"
+  ],
+  "nameVerses": [
+   "2Sam.2.13",
+   "2Sam.2.18",
+   "2Sam.3.39",
+   "2Sam.8.16",
+   "2Sam.14.1",
+   "2Sam.16.9",
+   "2Sam.16.10",
+   "2Sam.17.25",
+   "2Sam.18.2",
+   "2Sam.19.21",
+   "2Sam.19.22",
+   "2Sam.21.17",
+   "2Sam.23.18",
+   "2Sam.23.37",
+   "1Chr.2.16",
+   "1Chr.11.6",
+   "1Chr.11.39",
+   "1Chr.18.12",
+   "1Chr.18.15",
+   "1Chr.26.28",
+   "1Chr.27.24"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And there were three sons of Zeruiah there, Joab, and Abishai, and Asahel: and Asahel was as light of foot as a wild roe.” (2 Sam 2:18); “And I am this day weak, though anointed king; and these men the sons of Zeruiah be too hard for me: the Lord shall reward the doer of evil according…” (2 Sam 3:39)"
    }
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
@@ -951,355 +1345,65 @@
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
  },
- "zelophehad": {
-  "id": "zelophehad",
-  "name": "Zelophehad",
-  "title": "Father of five daughters",
+ "zipporah": {
+  "id": "zipporah",
+  "name": "Zipporah",
+  "title": "Wife of Moses",
   "names": [
-   "Zelophehad"
+   "Zipporah"
   ],
   "aliases": [],
-  "role": "Father of five daughters",
-  "meaning": "The shade or tingling of fear",
-  "summary": "Manassehite who died with no sons; his daughters asked for and received his inheritance (Num 27:1–7).",
+  "role": "wife of Moses",
+  "meaning": "Beauty; trumpet; mourning",
+  "summary": "Wife of Moses.",
   "testament": "OT",
   "era": "Wilderness",
   "books": [
-   "Num",
-   "Josh",
-   "1Chr"
-  ],
-  "family": [],
-  "timeline": [
-   {
-    "ref": "Num.27.1",
-    "label": "Came the daughters of Zelophehad…"
-   },
-   {
-    "ref": "Josh.17.3",
-    "label": "Zelophehad, the son of Hepher…"
-   }
-  ],
-  "easton": "Zelophehad",
-  "eastonSense": null,
-  "nave": "Zelophehad",
-  "keyRefs": [
-   "Num.27.1",
-   "Josh.17.3",
-   "1Chr.7.15"
-  ],
-  "label": "",
-  "verses": [
-   "Num.26.33",
-   "Num.27.1",
-   "Num.27.7",
-   "Num.36.2",
-   "Num.36.6",
-   "Num.36.10",
-   "Num.36.11",
-   "Josh.17.3",
-   "1Chr.7.15"
-  ],
-  "nameVerses": [
-   "Num.26.33",
-   "Num.27.1",
-   "Num.27.7",
-   "Num.36.2",
-   "Num.36.6",
-   "Num.36.10",
-   "Num.36.11",
-   "Josh.17.3",
-   "1Chr.7.15"
-  ],
-  "lifeStages": [
-   {
-    "id": "life",
-    "label": "As Scripture tells it",
-    "marks": "“Then came the daughters of Zelophehad, the son of Hepher, the son of Gilead, the son of Machir, the son of Manasseh, of the families of Manasseh the…” (Num 27:1); “But Zelophehad, the son of Hepher, the son of Gilead, the son of Machir, the son of Manasseh, had no sons, but daughters: and these are the names of…” (Josh 17:3)"
-   }
-  ],
-  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
- },
- "zadok": {
-  "id": "zadok",
-  "name": "Zadok",
-  "title": "High priest under David and Solomon",
-  "names": [
-   "Zadok"
-  ],
-  "aliases": [],
-  "role": "High priest under David and Solomon",
-  "meaning": "Just; justified",
-  "summary": "Faithful priest who stayed loyal to David and anointed Solomon king (2Sam 15:24, 1Kgs 1:39).",
-  "testament": "OT",
-  "era": "Kingdom",
-  "books": [
-   "1Kgs",
-   "2Sam",
-   "1Chr"
+   "Exod"
   ],
   "family": [
    {
-    "id": "david",
-    "rel": "Served"
+    "rel": "Spouse",
+    "id": "moses"
    },
    {
-    "id": "solomon",
-    "rel": "Anointed"
+    "rel": "Parent",
+    "id": "jethro"
    }
   ],
   "timeline": [
    {
-    "ref": "2Sam.8.17",
-    "label": "Zadok the son of Ahitub…"
+    "ref": "Exod.2.21",
+    "label": "He gave Moses Zipporah his daughter"
    },
    {
-    "ref": "2Sam.15.24",
-    "label": "Lo Zadok also, and all the Levites were with him…"
-   },
-   {
-    "ref": "2Sam.15.35",
-    "label": "Hast thou not there with thee Zadok and Abiathar the priests?…"
-   },
-   {
-    "ref": "2Sam.17.15",
-    "label": "Said Hushai unto Zadok and to Abiathar the priests…"
-   },
-   {
-    "ref": "2Sam.19.11",
-    "label": "King David sent to Zadok and to Abiathar the priests…"
-   },
-   {
-    "ref": "1Kgs.1.26",
-    "label": "Me, even me thy servant…"
-   },
-   {
-    "ref": "1Kgs.1.39",
-    "label": "Zadok the priest took an horn of oil out of the tabernacle…"
-   },
-   {
-    "ref": "1Kgs.1.45",
-    "label": "Zadok the priest and Nathan the prophet have anointed him king…"
-   },
-   {
-    "ref": "1Kgs.2.35",
-    "label": "Zadok the priest did the king put in the room of…"
+    "ref": "Exod.4.24",
+    "label": "It came to pass by the way in the inn…"
    }
   ],
-  "easton": "Zadok",
+  "easton": "Zipporah",
   "eastonSense": null,
-  "nave": "Zadok",
+  "nave": "Zipporah",
   "keyRefs": [
-   "2Sam.15.24",
-   "1Kgs.1.39",
-   "1Kgs.4.4",
-   "1Kgs.2.27",
-   "1Kgs.2.35",
-   "1Kgs.4.2"
+   "Exod.2.21",
+   "Exod.4.24"
   ],
   "label": "",
   "verses": [
-   "2Sam.8.17",
-   "2Sam.15.24",
-   "2Sam.15.25",
-   "2Sam.15.27",
-   "2Sam.15.29",
-   "2Sam.15.35",
-   "2Sam.15.36",
-   "2Sam.17.15",
-   "2Sam.18.19",
-   "2Sam.18.22",
-   "2Sam.18.27",
-   "2Sam.19.11",
-   "2Sam.20.25",
-   "1Kgs.1.8",
-   "1Kgs.1.26",
-   "1Kgs.1.32",
-   "1Kgs.1.34",
-   "1Kgs.1.38",
-   "1Kgs.1.39",
-   "1Kgs.1.44",
-   "1Kgs.1.45",
-   "1Kgs.2.35",
-   "1Kgs.4.2",
-   "1Kgs.4.4",
-   "1Chr.6.8",
-   "1Chr.6.12",
-   "1Chr.6.53",
-   "1Chr.9.11",
-   "1Chr.12.28",
-   "1Chr.15.11",
-   "1Chr.16.39",
-   "1Chr.18.16",
-   "1Chr.24.3",
-   "1Chr.24.6",
-   "1Chr.24.31",
-   "1Chr.27.17",
-   "1Chr.29.22"
+   "Exod.2.21",
+   "Exod.4.25",
+   "Exod.18.2"
   ],
   "nameVerses": [
-   "2Sam.8.17",
-   "2Sam.15.24",
-   "2Sam.15.25",
-   "2Sam.15.27",
-   "2Sam.15.29",
-   "2Sam.15.35",
-   "2Sam.15.36",
-   "2Sam.17.15",
-   "2Sam.18.19",
-   "2Sam.18.22",
-   "2Sam.18.27",
-   "2Sam.19.11",
-   "2Sam.20.25",
-   "1Kgs.1.8",
-   "1Kgs.1.26",
-   "1Kgs.1.32",
-   "1Kgs.1.34",
-   "1Kgs.1.38",
-   "1Kgs.1.39",
-   "1Kgs.1.44",
-   "1Kgs.1.45",
-   "1Kgs.2.35",
-   "1Kgs.4.2",
-   "1Kgs.4.4",
-   "1Chr.6.8",
-   "1Chr.6.12",
-   "1Chr.6.53",
-   "1Chr.9.11",
-   "1Chr.12.28",
-   "1Chr.15.11",
-   "1Chr.16.39",
-   "1Chr.18.16",
-   "1Chr.24.3",
-   "1Chr.24.6",
-   "1Chr.24.31",
-   "1Chr.27.17",
-   "1Chr.29.22"
+   "Exod.2.21",
+   "Exod.4.25",
+   "Exod.18.2"
   ],
   "lifeStages": [
    {
     "id": "life",
     "label": "As Scripture tells it",
-    "marks": "“And Zadok the son of Ahitub, and Ahimelech the son of Abiathar, were the priests; and Seraiah was the scribe;” (2 Sam 8:17); “And lo Zadok also, and all the Levites were with him, bearing the ark of the covenant of God: and they set down the ark of God; and Abiathar went up…” (2 Sam 15:24)"
-   }
-  ],
-  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
- },
- "zeruiah": {
-  "id": "zeruiah",
-  "name": "Zeruiah",
-  "title": "Mother of Joab",
-  "names": [
-   "Zeruiah"
-  ],
-  "aliases": [],
-  "role": "Mother of Joab",
-  "meaning": "Pain or tribulation of the Lord",
-  "summary": "Sister of David and mother of Joab, Abishai and Asahel (1Chr 2:16).",
-  "testament": "OT",
-  "era": "Kingdom",
-  "books": [
-   "2Sam",
-   "1Chr"
-  ],
-  "family": [
-   {
-    "id": "david",
-    "rel": "Brother"
-   },
-   {
-    "id": "joab",
-    "rel": "Son"
-   },
-   {
-    "id": "abishai",
-    "rel": "Son"
-   }
-  ],
-  "timeline": [
-   {
-    "ref": "2Sam.2.18",
-    "label": "There were three sons of Zeruiah there…"
-   },
-   {
-    "ref": "2Sam.3.39",
-    "label": "These men the sons of Zeruiah be too hard for me…"
-   },
-   {
-    "ref": "2Sam.16.9",
-    "label": "Said Abishai the son of Zeruiah unto the king…"
-   },
-   {
-    "ref": "2Sam.17.25",
-    "label": "Which Amasa was a man’s son…"
-   },
-   {
-    "ref": "1Chr.2.16",
-    "label": "Whose sisters were Zeruiah, and Abigail. And the sons of Zeruiah…"
-   }
-  ],
-  "easton": "Zeruiah",
-  "eastonSense": null,
-  "nave": "Zeruiah",
-  "keyRefs": [
-   "1Chr.2.16",
-   "2Sam.2.18",
-   "2Sam.3.39",
-   "2Sam.16.9",
-   "2Sam.17.25"
-  ],
-  "label": "",
-  "verses": [
-   "2Sam.2.13",
-   "2Sam.2.18",
-   "2Sam.3.39",
-   "2Sam.8.16",
-   "2Sam.14.1",
-   "2Sam.16.9",
-   "2Sam.16.10",
-   "2Sam.17.25",
-   "2Sam.18.2",
-   "2Sam.19.21",
-   "2Sam.19.22",
-   "2Sam.21.17",
-   "2Sam.23.18",
-   "2Sam.23.37",
-   "1Chr.2.16",
-   "1Chr.11.6",
-   "1Chr.11.39",
-   "1Chr.18.12",
-   "1Chr.18.15",
-   "1Chr.26.28",
-   "1Chr.27.24"
-  ],
-  "nameVerses": [
-   "2Sam.2.13",
-   "2Sam.2.18",
-   "2Sam.3.39",
-   "2Sam.8.16",
-   "2Sam.14.1",
-   "2Sam.16.9",
-   "2Sam.16.10",
-   "2Sam.17.25",
-   "2Sam.18.2",
-   "2Sam.19.21",
-   "2Sam.19.22",
-   "2Sam.21.17",
-   "2Sam.23.18",
-   "2Sam.23.37",
-   "1Chr.2.16",
-   "1Chr.11.6",
-   "1Chr.11.39",
-   "1Chr.18.12",
-   "1Chr.18.15",
-   "1Chr.26.28",
-   "1Chr.27.24"
-  ],
-  "lifeStages": [
-   {
-    "id": "life",
-    "label": "As Scripture tells it",
-    "marks": "“And there were three sons of Zeruiah there, Joab, and Abishai, and Asahel: and Asahel was as light of foot as a wild roe.” (2 Sam 2:18); “And I am this day weak, though anointed king; and these men the sons of Zeruiah be too hard for me: the Lord shall reward the doer of evil according…” (2 Sam 3:39)"
+    "marks": "“And Moses was content to dwell with the man: and he gave Moses Zipporah his daughter.” (Exod 2:21); “Then Zipporah took a sharp stone, and cut off the foreskin of her son, and cast it at his feet, and said, Surely a bloody husband art thou to me.” (Exod 4:25)"
    }
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
@@ -1372,51 +1476,6 @@
     "id": "life",
     "label": "As Scripture tells it",
     "marks": "“Now when Job’s three friends heard of all this evil that was come upon him, they came every one from his own place; Eliphaz the Temanite, and Bildad…” (Job 2:11); “Then answered Zophar the Naamathite, and said,” (Job 11:1)"
-   }
-  ],
-  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
- },
- "zenas": {
-  "id": "zenas",
-  "name": "Zenas",
-  "title": "Lawyer",
-  "names": [
-   "Zenas"
-  ],
-  "aliases": [],
-  "role": "Lawyer",
-  "meaning": "Living",
-  "summary": "Lawyer whom Paul asked Titus to help on his journey (Titus 3:13).",
-  "testament": "NT",
-  "era": "Church",
-  "books": [
-   "Titus"
-  ],
-  "family": [],
-  "timeline": [
-   {
-    "ref": "Titus.3.13",
-    "label": "Bring Zenas the lawyer and Apollos on their journey diligently…"
-   }
-  ],
-  "easton": "Zenas",
-  "eastonSense": null,
-  "nave": "Zenas",
-  "keyRefs": [
-   "Titus.3.13"
-  ],
-  "label": "",
-  "verses": [
-   "Titus.3.13"
-  ],
-  "nameVerses": [
-   "Titus.3.13"
-  ],
-  "lifeStages": [
-   {
-    "id": "life",
-    "label": "As Scripture tells it",
-    "marks": "“Bring Zenas the lawyer and Apollos on their journey diligently, that nothing be wanting unto them.” (Titus 3:13)"
    }
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."

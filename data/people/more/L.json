@@ -1,519 +1,4 @@
 {
- "leah": {
-  "id": "leah",
-  "name": "Leah",
-  "title": "Matriarch",
-  "names": [
-   "Leah"
-  ],
-  "aliases": [],
-  "role": "matriarch",
-  "meaning": "Weary; tired",
-  "summary": "Wife of Jacob.",
-  "testament": "OT",
-  "era": "Patriarchs",
-  "books": [
-   "Gen"
-  ],
-  "family": [
-   {
-    "rel": "Spouse",
-    "id": "jacob"
-   },
-   {
-    "rel": "Sibling",
-    "id": "rachel"
-   },
-   {
-    "rel": "Child",
-    "id": "judah"
-   },
-   {
-    "rel": "Child",
-    "id": "reuben"
-   },
-   {
-    "rel": "Child",
-    "id": "levi"
-   },
-   {
-    "rel": "Child",
-    "id": "dinah"
-   }
-  ],
-  "timeline": [
-   {
-    "ref": "Gen.29.16",
-    "label": "The name of the elder was Leah…"
-   },
-   {
-    "ref": "Gen.29.23",
-    "label": "It came to pass in the evening…"
-   }
-  ],
-  "easton": "Leah",
-  "eastonSense": null,
-  "nave": "Leah",
-  "keyRefs": [
-   "Gen.29.16",
-   "Gen.29.23"
-  ],
-  "label": "",
-  "verses": [
-   "Gen.29.16",
-   "Gen.29.17",
-   "Gen.29.23",
-   "Gen.29.24",
-   "Gen.29.25",
-   "Gen.29.30",
-   "Gen.29.31",
-   "Gen.29.32",
-   "Gen.29.34",
-   "Gen.29.35",
-   "Gen.30.9",
-   "Gen.30.10",
-   "Gen.30.11",
-   "Gen.30.12",
-   "Gen.30.13",
-   "Gen.30.14",
-   "Gen.30.15",
-   "Gen.30.16",
-   "Gen.30.17",
-   "Gen.30.18",
-   "Gen.30.19",
-   "Gen.30.20",
-   "Gen.30.21",
-   "Gen.31.4",
-   "Gen.31.14",
-   "Gen.31.33",
-   "Gen.33.1",
-   "Gen.33.2",
-   "Gen.33.7",
-   "Gen.34.1",
-   "Gen.35.23",
-   "Gen.35.26",
-   "Gen.46.15",
-   "Gen.46.18",
-   "Gen.49.31"
-  ],
-  "nameVerses": [
-   "Gen.29.16",
-   "Gen.29.17",
-   "Gen.29.23",
-   "Gen.29.24",
-   "Gen.29.25",
-   "Gen.29.30",
-   "Gen.29.31",
-   "Gen.29.32",
-   "Gen.29.34",
-   "Gen.29.35",
-   "Gen.30.9",
-   "Gen.30.10",
-   "Gen.30.11",
-   "Gen.30.12",
-   "Gen.30.13",
-   "Gen.30.14",
-   "Gen.30.15",
-   "Gen.30.16",
-   "Gen.30.17",
-   "Gen.30.18",
-   "Gen.30.19",
-   "Gen.30.20",
-   "Gen.30.21",
-   "Gen.31.4",
-   "Gen.31.14",
-   "Gen.31.33",
-   "Gen.33.1",
-   "Gen.33.2",
-   "Gen.33.7",
-   "Gen.34.1",
-   "Gen.35.23",
-   "Gen.35.26",
-   "Gen.46.15",
-   "Gen.46.18",
-   "Gen.49.31"
-  ],
-  "lifeStages": [
-   {
-    "id": "life",
-    "label": "As Scripture tells it",
-    "marks": "“And Laban had two daughters: the name of the elder was Leah, and the name of the younger was Rachel.” (Gen 29:16); “And it came to pass in the evening, that he took Leah his daughter, and brought her to him; and he went in unto her.” (Gen 29:23)"
-   }
-  ],
-  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
- },
- "lazarus": {
-  "id": "lazarus",
-  "name": "Lazarus",
-  "title": "Friend of Jesus",
-  "names": [
-   "Lazarus"
-  ],
-  "aliases": [],
-  "role": "friend of Jesus",
-  "meaning": "Assistance of God",
-  "summary": "Brother of Martha and Mary, raised from the dead.",
-  "testament": "NT",
-  "era": "Gospels",
-  "books": [
-   "John",
-   "Luke"
-  ],
-  "family": [
-   {
-    "rel": "Sibling",
-    "id": "martha"
-   },
-   {
-    "rel": "Sibling",
-    "id": "mary-bethany"
-   }
-  ],
-  "timeline": [
-   {
-    "ref": "John.11.1",
-    "label": "A certain man was sick…"
-   },
-   {
-    "ref": "Luke.16.19",
-    "label": "There was a certain rich man…"
-   }
-  ],
-  "easton": "Lazarus",
-  "eastonSense": null,
-  "nave": "Lazarus",
-  "keyRefs": [
-   "John.11.1",
-   "Luke.16.19"
-  ],
-  "label": "",
-  "verses": [
-   "Luke.16.27",
-   "John.11.1",
-   "John.11.2",
-   "John.11.5",
-   "John.11.6",
-   "John.11.11",
-   "John.11.13",
-   "John.11.14",
-   "John.11.17",
-   "John.11.37",
-   "John.11.43",
-   "John.12.1",
-   "John.12.2",
-   "John.12.9",
-   "John.12.10",
-   "John.12.17"
-  ],
-  "nameVerses": [
-   "Luke.16.27",
-   "John.11.1",
-   "John.11.2",
-   "John.11.5",
-   "John.11.6",
-   "John.11.11",
-   "John.11.13",
-   "John.11.14",
-   "John.11.17",
-   "John.11.37",
-   "John.11.43",
-   "John.12.1",
-   "John.12.2",
-   "John.12.9",
-   "John.12.10",
-   "John.12.17"
-  ],
-  "quoteRef": "John.11.1",
-  "lifeStages": [
-   {
-    "id": "life",
-    "label": "As Scripture tells it",
-    "marks": "“Now a certain man was sick, named Lazarus, of Bethany, the town of Mary and her sister Martha.” (John 11:1)"
-   }
-  ],
-  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
- },
- "luke": {
-  "id": "luke",
-  "name": "Luke",
-  "title": "Physician",
-  "names": [
-   "Luke"
-  ],
-  "aliases": [],
-  "role": "physician",
-  "meaning": "Luminous; white",
-  "summary": "Physician and companion of Paul.",
-  "testament": "NT",
-  "era": "Church",
-  "books": [
-   "Luke",
-   "Acts",
-   "Phlm",
-   "Col",
-   "2Tim"
-  ],
-  "family": [],
-  "timeline": [
-   {
-    "ref": "Phlm.1.1",
-    "label": "Paul, a prisoner of Jesus Christ…"
-   },
-   {
-    "ref": "Luke.1.2",
-    "label": "Even as they delivered them unto us…"
-   },
-   {
-    "ref": "2Tim.4.11",
-    "label": "Only Luke is with me. Take Mark…"
-   },
-   {
-    "ref": "Col.4.14",
-    "label": "Luke, the beloved physician, and Demas…"
-   },
-   {
-    "ref": "Acts.17.1",
-    "label": "When they had passed through Amphipolis and Apollonia…"
-   }
-  ],
-  "easton": "Luke",
-  "eastonSense": null,
-  "nave": "Luke",
-  "keyRefs": [
-   "Luke.1.2",
-   "Acts.17.1",
-   "Phlm.1.1",
-   "Col.4.14",
-   "2Tim.4.11"
-  ],
-  "label": "",
-  "verses": [
-   "Col.4.14",
-   "2Tim.4.11",
-   "Phlm.1.24"
-  ],
-  "nameVerses": [
-   "Col.4.14",
-   "2Tim.4.11",
-   "Phlm.1.24"
-  ],
-  "quoteRef": "Col.4.14",
-  "lifeStages": [
-   {
-    "id": "life",
-    "label": "As Scripture tells it",
-    "marks": "“Only Luke is with me. Take Mark, and bring him with thee: for he is profitable to me for the ministry.” (2 Tim 4:11); “Luke, the beloved physician, and Demas, greet you.” (Col 4:14)"
-   }
-  ],
-  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
- },
- "lydia": {
-  "id": "lydia",
-  "name": "Lydia",
-  "title": "Believer",
-  "names": [
-   "Lydia"
-  ],
-  "aliases": [],
-  "role": "believer",
-  "meaning": "From Lydia, a region of Asia Minor",
-  "summary": "Seller of purple who hosted Paul.",
-  "testament": "NT",
-  "era": "Church",
-  "books": [
-   "Acts",
-   "Ezek",
-   "Gen"
-  ],
-  "family": [],
-  "timeline": [
-   {
-    "ref": "Gen.10.22",
-    "label": "The children of Shem; Elam…"
-   },
-   {
-    "ref": "Acts.16.14",
-    "label": "A certain woman named Lydia…"
-   },
-   {
-    "ref": "Acts.16.15",
-    "label": "When she was baptized, and her household…"
-   }
-  ],
-  "easton": "Lydia",
-  "eastonSense": null,
-  "nave": "Lydia",
-  "keyRefs": [
-   "Acts.16.14",
-   "Acts.16.15",
-   "Gen.10.22"
-  ],
-  "label": "",
-  "verses": [
-   "Ezek.27.10",
-   "Acts.16.14",
-   "Acts.16.40"
-  ],
-  "nameVerses": [
-   "Ezek.27.10",
-   "Acts.16.14",
-   "Acts.16.40"
-  ],
-  "quoteRef": "Acts.16.14",
-  "lifeStages": [
-   {
-    "id": "life",
-    "label": "As Scripture tells it",
-    "marks": "“And a certain woman named Lydia, a seller of purple, of the city of Thyatira, which worshipped God, heard us: whose heart the Lord opened, that she…” (Acts 16:14)"
-   }
-  ],
-  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
- },
- "levi": {
-  "id": "levi",
-  "name": "Levi",
-  "title": "Patriarch",
-  "names": [
-   "Levi"
-  ],
-  "aliases": [],
-  "role": "patriarch",
-  "meaning": "Associated with him",
-  "summary": "Son of Jacob, ancestor of the priests.",
-  "testament": "OT",
-  "era": "Patriarchs",
-  "books": [
-   "Gen",
-   "Exod"
-  ],
-  "family": [],
-  "timeline": [
-   {
-    "ref": "Gen.29.34",
-    "label": "And she conceived again, and bare a son; and said,…"
-   },
-   {
-    "ref": "Gen.34.25",
-    "label": "And it came to pass on the third day, when…"
-   },
-   {
-    "ref": "Exod.6.16",
-    "label": "And these are the names of the sons of Levi…"
-   }
-  ],
-  "easton": "Levi",
-  "eastonSense": null,
-  "nave": "Levi",
-  "keyRefs": [
-   "Gen.29.34",
-   "Gen.34.25",
-   "Exod.6.16"
-  ],
-  "label": "",
-  "verses": [
-   "Gen.29.34",
-   "Gen.34.25",
-   "Gen.34.30",
-   "Gen.35.23",
-   "Gen.46.11",
-   "Gen.49.5",
-   "Exod.1.2",
-   "Exod.2.1",
-   "Exod.6.16",
-   "Exod.6.19",
-   "Exod.32.26",
-   "Exod.32.28"
-  ],
-  "nameVerses": [
-   "Gen.29.34",
-   "Gen.34.25",
-   "Gen.34.30",
-   "Gen.35.23",
-   "Gen.46.11",
-   "Gen.49.5",
-   "Exod.1.2",
-   "Exod.2.1",
-   "Exod.6.16",
-   "Exod.6.19",
-   "Exod.32.26",
-   "Exod.32.28"
-  ],
-  "lifeStages": [
-   {
-    "id": "life",
-    "label": "As Scripture tells it",
-    "marks": "“And she conceived again, and bare a son; and said, Now this time will my husband be joined unto me, because I have born him three sons: therefore was…” (Gen 29:34); “And it came to pass on the third day, when they were sore, that two of the sons of Jacob, Simeon and Levi, Dinah’s brethren, took each man his sword…” (Gen 34:25)"
-   }
-  ],
-  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
- },
- "lamech": {
-  "id": "lamech",
-  "name": "Lamech",
-  "title": "Patriarch",
-  "names": [
-   "Lamech"
-  ],
-  "aliases": [],
-  "role": "patriarch",
-  "meaning": "Poor; made low",
-  "summary": "Father of Noah.",
-  "testament": "OT",
-  "era": "Before the Flood",
-  "books": [
-   "Gen",
-   "Luke"
-  ],
-  "family": [
-   {
-    "rel": "Child",
-    "id": "noah"
-   }
-  ],
-  "timeline": [
-   {
-    "ref": "Luke.3.36",
-    "label": "Which was the son of Cainan…"
-   },
-   {
-    "ref": "Gen.5.25",
-    "label": "Methuselah lived an hundred eighty and seven years…"
-   }
-  ],
-  "easton": "Lamech",
-  "eastonSense": null,
-  "nave": "Lamech",
-  "keyRefs": [
-   "Gen.5.25",
-   "Luke.3.36"
-  ],
-  "label": "",
-  "verses": [
-   "Gen.5.25",
-   "Gen.5.26",
-   "Gen.5.28",
-   "Gen.5.30",
-   "Gen.5.31",
-   "Luke.3.36"
-  ],
-  "nameVerses": [
-   "Gen.5.25",
-   "Gen.5.26",
-   "Gen.5.28",
-   "Gen.5.30",
-   "Gen.5.31",
-   "Luke.3.36"
-  ],
-  "quoteRef": "Gen.5.28",
-  "lifeStages": [
-   {
-    "id": "life",
-    "label": "As Scripture tells it",
-    "marks": "“Which was the son of Cainan, which was the son of Arphaxad, which was the son of Sem, which was the son of Noe, which was the son of Lamech,” (Luke 3:36); “And Methuselah lived an hundred eighty and seven years, and begat Lamech:” (Gen 5:25)"
-   }
-  ],
-  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
- },
  "laban": {
   "id": "laban",
   "name": "Laban",
@@ -718,6 +203,396 @@
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
  },
+ "lamech": {
+  "id": "lamech",
+  "name": "Lamech",
+  "title": "Patriarch",
+  "names": [
+   "Lamech"
+  ],
+  "aliases": [],
+  "role": "patriarch",
+  "meaning": "Poor; made low",
+  "summary": "Father of Noah.",
+  "testament": "OT",
+  "era": "Before the Flood",
+  "books": [
+   "Gen",
+   "Luke"
+  ],
+  "family": [
+   {
+    "rel": "Child",
+    "id": "noah"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Luke.3.36",
+    "label": "Which was the son of Cainan…"
+   },
+   {
+    "ref": "Gen.5.25",
+    "label": "Methuselah lived an hundred eighty and seven years…"
+   }
+  ],
+  "easton": "Lamech",
+  "eastonSense": null,
+  "nave": "Lamech",
+  "keyRefs": [
+   "Gen.5.25",
+   "Luke.3.36"
+  ],
+  "label": "",
+  "verses": [
+   "Gen.5.25",
+   "Gen.5.26",
+   "Gen.5.28",
+   "Gen.5.30",
+   "Gen.5.31",
+   "Luke.3.36"
+  ],
+  "nameVerses": [
+   "Gen.5.25",
+   "Gen.5.26",
+   "Gen.5.28",
+   "Gen.5.30",
+   "Gen.5.31",
+   "Luke.3.36"
+  ],
+  "quoteRef": "Gen.5.28",
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“Which was the son of Cainan, which was the son of Arphaxad, which was the son of Sem, which was the son of Noe, which was the son of Lamech,” (Luke 3:36); “And Methuselah lived an hundred eighty and seven years, and begat Lamech:” (Gen 5:25)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "lamech-cain": {
+  "id": "lamech-cain",
+  "name": "Lamech (son of Methusael)",
+  "title": "Descendant of Cain",
+  "names": [
+   "Lamech (son of Methusael)",
+   "Lamech"
+  ],
+  "aliases": [
+   "Lamech"
+  ],
+  "role": "Descendant of Cain",
+  "meaning": "",
+  "summary": "Son of Methusael in Cain's line who took two wives, Adah and Zillah, fathered Jabal, Jubal, Tubal-cain, and Naamah, and boasted to his wives of slaying a man to his wounding (Gen 4:18-24). Distinct from Lamech son of Methuselah and father of Noah.",
+  "testament": "OT",
+  "era": "Before the Flood",
+  "books": [
+   "Gen"
+  ],
+  "family": [
+   {
+    "rel": "Father",
+    "id": "methushael"
+   },
+   {
+    "rel": "Son",
+    "id": "jabal"
+   },
+   {
+    "rel": "Son",
+    "id": "jubal"
+   },
+   {
+    "rel": "Son",
+    "id": "tubal-cain"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Gen.4.18",
+    "label": "And unto Enoch was born Irad: and Irad begat Mehujael: and Mehujael begat Methusael: and…"
+   },
+   {
+    "ref": "Gen.4.19",
+    "label": "And Lamech took unto him two wives: the name of the one was Adah, and the name of the other…"
+   },
+   {
+    "ref": "Gen.4.23",
+    "label": "And Lamech said unto his wives, Adah and Zillah, Hear my voice; ye wives of Lamech, hearken…"
+   },
+   {
+    "ref": "Gen.4.24",
+    "label": "If Cain shall be avenged sevenfold, truly Lamech seventy and sevenfold."
+   }
+  ],
+  "easton": null,
+  "eastonSense": null,
+  "nave": null,
+  "keyRefs": [
+   "Gen.4.18",
+   "Gen.4.19",
+   "Gen.4.23",
+   "Gen.4.24"
+  ],
+  "label": "",
+  "verses": [
+   "Gen.4.18",
+   "Gen.4.19",
+   "Gen.4.23",
+   "Gen.4.24"
+  ],
+  "nameVerses": [
+   "Gen.4.18",
+   "Gen.4.19",
+   "Gen.4.23",
+   "Gen.4.24"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And Lamech took unto him two wives: the name of the one was Adah, and the name of the other Zillah.” (Gen 4:19); “And Lamech said unto his wives, Adah and Zillah, Hear my voice; ye wives of Lamech, hearken unto my speech: for I have slain a man to my wounding, and a young man to my hurt.” (Gen 4:23)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "lazarus": {
+  "id": "lazarus",
+  "name": "Lazarus",
+  "title": "Friend of Jesus",
+  "names": [
+   "Lazarus"
+  ],
+  "aliases": [],
+  "role": "friend of Jesus",
+  "meaning": "Assistance of God",
+  "summary": "Brother of Martha and Mary of Bethany, raised from the dead by Jesus.",
+  "testament": "NT",
+  "era": "Gospels",
+  "books": [
+   "John"
+  ],
+  "family": [
+   {
+    "rel": "Sibling",
+    "id": "martha"
+   },
+   {
+    "rel": "Sibling",
+    "id": "mary-bethany"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "John.11.1",
+    "label": "A certain man was sick, named Lazarus, of Bethany…"
+   },
+   {
+    "ref": "John.11.43",
+    "label": "He cried with a loud voice, Lazarus, come forth."
+   },
+   {
+    "ref": "John.12.1",
+    "label": "Where Lazarus was which had been dead, whom he raised from the dead."
+   }
+  ],
+  "easton": "Lazarus",
+  "eastonSense": null,
+  "nave": "Lazarus",
+  "keyRefs": [
+   "John.11.1",
+   "John.11.43",
+   "John.12.1"
+  ],
+  "label": "",
+  "verses": [
+   "John.11.1",
+   "John.11.2",
+   "John.11.5",
+   "John.11.6",
+   "John.11.11",
+   "John.11.13",
+   "John.11.14",
+   "John.11.17",
+   "John.11.37",
+   "John.11.43",
+   "John.12.1",
+   "John.12.2",
+   "John.12.9",
+   "John.12.10",
+   "John.12.17"
+  ],
+  "nameVerses": [
+   "John.11.1",
+   "John.11.2",
+   "John.11.5",
+   "John.11.6",
+   "John.11.11",
+   "John.11.13",
+   "John.11.14",
+   "John.11.17",
+   "John.11.37",
+   "John.11.43",
+   "John.12.1",
+   "John.12.2",
+   "John.12.9",
+   "John.12.10",
+   "John.12.17"
+  ],
+  "quoteRef": "John.11.1",
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“Now a certain man was sick, named Lazarus, of Bethany, the town of Mary and her sister Martha.” (John 11:1)",
+    "portrait": "art/stages/lazarus-life.webp"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "leah": {
+  "id": "leah",
+  "name": "Leah",
+  "title": "Matriarch",
+  "names": [
+   "Leah"
+  ],
+  "aliases": [],
+  "role": "matriarch",
+  "meaning": "Weary; tired",
+  "summary": "Wife of Jacob.",
+  "testament": "OT",
+  "era": "Patriarchs",
+  "books": [
+   "Gen"
+  ],
+  "family": [
+   {
+    "rel": "Spouse",
+    "id": "jacob"
+   },
+   {
+    "rel": "Sibling",
+    "id": "rachel"
+   },
+   {
+    "rel": "Child",
+    "id": "judah"
+   },
+   {
+    "rel": "Child",
+    "id": "reuben"
+   },
+   {
+    "rel": "Child",
+    "id": "levi"
+   },
+   {
+    "rel": "Child",
+    "id": "dinah"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Gen.29.16",
+    "label": "The name of the elder was Leah…"
+   },
+   {
+    "ref": "Gen.29.23",
+    "label": "It came to pass in the evening…"
+   }
+  ],
+  "easton": "Leah",
+  "eastonSense": null,
+  "nave": "Leah",
+  "keyRefs": [
+   "Gen.29.16",
+   "Gen.29.23"
+  ],
+  "label": "",
+  "verses": [
+   "Gen.29.16",
+   "Gen.29.17",
+   "Gen.29.23",
+   "Gen.29.24",
+   "Gen.29.25",
+   "Gen.29.30",
+   "Gen.29.31",
+   "Gen.29.32",
+   "Gen.29.34",
+   "Gen.29.35",
+   "Gen.30.9",
+   "Gen.30.10",
+   "Gen.30.11",
+   "Gen.30.12",
+   "Gen.30.13",
+   "Gen.30.14",
+   "Gen.30.15",
+   "Gen.30.16",
+   "Gen.30.17",
+   "Gen.30.18",
+   "Gen.30.19",
+   "Gen.30.20",
+   "Gen.30.21",
+   "Gen.31.4",
+   "Gen.31.14",
+   "Gen.31.33",
+   "Gen.33.1",
+   "Gen.33.2",
+   "Gen.33.7",
+   "Gen.34.1",
+   "Gen.35.23",
+   "Gen.35.26",
+   "Gen.46.15",
+   "Gen.46.18",
+   "Gen.49.31"
+  ],
+  "nameVerses": [
+   "Gen.29.16",
+   "Gen.29.17",
+   "Gen.29.23",
+   "Gen.29.24",
+   "Gen.29.25",
+   "Gen.29.30",
+   "Gen.29.31",
+   "Gen.29.32",
+   "Gen.29.34",
+   "Gen.29.35",
+   "Gen.30.9",
+   "Gen.30.10",
+   "Gen.30.11",
+   "Gen.30.12",
+   "Gen.30.13",
+   "Gen.30.14",
+   "Gen.30.15",
+   "Gen.30.16",
+   "Gen.30.17",
+   "Gen.30.18",
+   "Gen.30.19",
+   "Gen.30.20",
+   "Gen.30.21",
+   "Gen.31.4",
+   "Gen.31.14",
+   "Gen.31.33",
+   "Gen.33.1",
+   "Gen.33.2",
+   "Gen.33.7",
+   "Gen.34.1",
+   "Gen.35.23",
+   "Gen.35.26",
+   "Gen.46.15",
+   "Gen.46.18",
+   "Gen.49.31"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And Laban had two daughters: the name of the elder was Leah, and the name of the younger was Rachel.” (Gen 29:16); “And it came to pass in the evening, that he took Leah his daughter, and brought her to him; and he went in unto her.” (Gen 29:23)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
  "lemuel": {
   "id": "lemuel",
   "name": "Lemuel",
@@ -766,6 +641,198 @@
     "id": "life",
     "label": "As Scripture tells it",
     "marks": "“The words of king Lemuel, the prophecy that his mother taught him.” (Prov 31:1); “It is not for kings, O Lemuel, it is not for kings to drink wine; nor for princes strong drink:” (Prov 31:4)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "levi": {
+  "id": "levi",
+  "name": "Levi",
+  "title": "Patriarch",
+  "names": [
+   "Levi"
+  ],
+  "aliases": [],
+  "role": "patriarch",
+  "meaning": "Associated with him",
+  "summary": "Son of Jacob, ancestor of the priests.",
+  "testament": "OT",
+  "era": "Patriarchs",
+  "books": [
+   "Gen",
+   "Exod"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "Gen.29.34",
+    "label": "And she conceived again, and bare a son; and said,…"
+   },
+   {
+    "ref": "Gen.34.25",
+    "label": "And it came to pass on the third day, when…"
+   },
+   {
+    "ref": "Exod.6.16",
+    "label": "And these are the names of the sons of Levi…"
+   }
+  ],
+  "easton": "Levi",
+  "eastonSense": null,
+  "nave": "Levi",
+  "keyRefs": [
+   "Gen.29.34",
+   "Gen.34.25",
+   "Exod.6.16"
+  ],
+  "label": "",
+  "verses": [
+   "Gen.29.34",
+   "Gen.34.25",
+   "Gen.34.30",
+   "Gen.35.23",
+   "Gen.46.11",
+   "Gen.49.5",
+   "Exod.1.2",
+   "Exod.2.1",
+   "Exod.6.16",
+   "Exod.6.19",
+   "Exod.32.26",
+   "Exod.32.28"
+  ],
+  "nameVerses": [
+   "Gen.29.34",
+   "Gen.34.25",
+   "Gen.34.30",
+   "Gen.35.23",
+   "Gen.46.11",
+   "Gen.49.5",
+   "Exod.1.2",
+   "Exod.2.1",
+   "Exod.6.16",
+   "Exod.6.19",
+   "Exod.32.26",
+   "Exod.32.28"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And she conceived again, and bare a son; and said, Now this time will my husband be joined unto me, because I have born him three sons: therefore was…” (Gen 29:34); “And it came to pass on the third day, when they were sore, that two of the sons of Jacob, Simeon and Levi, Dinah’s brethren, took each man his sword…” (Gen 34:25)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "levi-melchi": {
+  "id": "levi-melchi",
+  "name": "Levi (son of Melchi)",
+  "title": "Ancestor of Jesus",
+  "names": [
+   "Levi (son of Melchi)",
+   "Levi"
+  ],
+  "aliases": [
+   "Levi"
+  ],
+  "role": "Ancestor of Jesus",
+  "meaning": "",
+  "summary": "Son of Melchi and father of Matthat in Luke's genealogy of Jesus Christ (Luke 3:24). Distinct from patriarch Levi, Matthew/Levi, and Levi son of Simeon.",
+  "testament": "NT",
+  "era": "Gospels",
+  "books": [
+   "Luke"
+  ],
+  "family": [
+   {
+    "rel": "Father",
+    "id": "melchi-janna"
+   },
+   {
+    "rel": "Son",
+    "id": "matthat-heli"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Luke.3.24",
+    "label": "Which was the son of Matthat, which was the son of Levi, which was the son of Melchi, which…"
+   }
+  ],
+  "easton": null,
+  "eastonSense": null,
+  "nave": null,
+  "keyRefs": [
+   "Luke.3.24"
+  ],
+  "label": "",
+  "verses": [
+   "Luke.3.24"
+  ],
+  "nameVerses": [
+   "Luke.3.24"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“Which was the son of Matthat, which was the son of Levi, which was the son of Melchi, which was the son of Janna, which was the son of Joseph,” (Luke 3:24)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "levi-simeon": {
+  "id": "levi-simeon",
+  "name": "Levi (son of Simeon)",
+  "title": "Ancestor of Jesus",
+  "names": [
+   "Levi (son of Simeon)",
+   "Levi"
+  ],
+  "aliases": [
+   "Levi"
+  ],
+  "role": "Ancestor of Jesus",
+  "meaning": "",
+  "summary": "Son of Simeon and father of Matthat in Luke's genealogy of Jesus Christ (Luke 3:29-30). Distinct from patriarch Levi, Matthew/Levi, and Levi son of Melchi.",
+  "testament": "NT",
+  "era": "Gospels",
+  "books": [
+   "Luke"
+  ],
+  "family": [
+   {
+    "rel": "Father",
+    "id": "simeon-juda"
+   },
+   {
+    "rel": "Son",
+    "id": "matthat-levi"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Luke.3.29",
+    "label": "Which was the son of Jose, which was the son of Eliezer, which was the son of Jorim, which…"
+   }
+  ],
+  "easton": null,
+  "eastonSense": null,
+  "nave": null,
+  "keyRefs": [
+   "Luke.3.29"
+  ],
+  "label": "",
+  "verses": [
+   "Luke.3.29"
+  ],
+  "nameVerses": [
+   "Luke.3.29"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“Which was the son of Jose, which was the son of Eliezer, which was the son of Jorim, which was the son of Matthat, which was the son of Levi,” (Luke 3:29)"
    }
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
@@ -873,6 +940,140 @@
     "id": "life",
     "label": "As Scripture tells it",
     "marks": "“Now there were in the church that was at Antioch certain prophets and teachers; as Barnabas, and Simeon that was called Niger, and Lucius of Cyrene…” (Acts 13:1); “Timotheus my workfellow, and Lucius, and Jason, and Sosipater, my kinsmen, salute you.” (Rom 16:21)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "luke": {
+  "id": "luke",
+  "name": "Luke",
+  "title": "Physician",
+  "names": [
+   "Luke"
+  ],
+  "aliases": [],
+  "role": "physician",
+  "meaning": "Luminous; white",
+  "summary": "Physician and companion of Paul.",
+  "testament": "NT",
+  "era": "Church",
+  "books": [
+   "Luke",
+   "Acts",
+   "Phlm",
+   "Col",
+   "2Tim"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "Phlm.1.1",
+    "label": "Paul, a prisoner of Jesus Christ…"
+   },
+   {
+    "ref": "Luke.1.2",
+    "label": "Even as they delivered them unto us…"
+   },
+   {
+    "ref": "2Tim.4.11",
+    "label": "Only Luke is with me. Take Mark…"
+   },
+   {
+    "ref": "Col.4.14",
+    "label": "Luke, the beloved physician, and Demas…"
+   },
+   {
+    "ref": "Acts.17.1",
+    "label": "When they had passed through Amphipolis and Apollonia…"
+   }
+  ],
+  "easton": "Luke",
+  "eastonSense": null,
+  "nave": "Luke",
+  "keyRefs": [
+   "Luke.1.2",
+   "Acts.17.1",
+   "Phlm.1.1",
+   "Col.4.14",
+   "2Tim.4.11"
+  ],
+  "label": "",
+  "verses": [
+   "Col.4.14",
+   "2Tim.4.11",
+   "Phlm.1.24"
+  ],
+  "nameVerses": [
+   "Col.4.14",
+   "2Tim.4.11",
+   "Phlm.1.24"
+  ],
+  "quoteRef": "Col.4.14",
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“Only Luke is with me. Take Mark, and bring him with thee: for he is profitable to me for the ministry.” (2 Tim 4:11); “Luke, the beloved physician, and Demas, greet you.” (Col 4:14)",
+    "portrait": "art/stages/luke-life.webp"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "lydia": {
+  "id": "lydia",
+  "name": "Lydia",
+  "title": "Believer",
+  "names": [
+   "Lydia"
+  ],
+  "aliases": [],
+  "role": "believer",
+  "meaning": "From Lydia, a region of Asia Minor",
+  "summary": "Seller of purple of Thyatira who hosted Paul and the brethren in Philippi.",
+  "testament": "NT",
+  "era": "Church",
+  "books": [
+   "Acts"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "Acts.16.14",
+    "label": "A certain woman named Lydia…"
+   },
+   {
+    "ref": "Acts.16.15",
+    "label": "When she was baptized, and her household…"
+   },
+   {
+    "ref": "Acts.16.40",
+    "label": "They went out of the prison, and entered into the house of Lydia…"
+   }
+  ],
+  "easton": "Lydia",
+  "eastonSense": null,
+  "nave": "Lydia",
+  "keyRefs": [
+   "Acts.16.14",
+   "Acts.16.15",
+   "Acts.16.40"
+  ],
+  "label": "",
+  "verses": [
+   "Acts.16.14",
+   "Acts.16.15",
+   "Acts.16.40"
+  ],
+  "nameVerses": [
+   "Acts.16.14",
+   "Acts.16.40"
+  ],
+  "quoteRef": "Acts.16.14",
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And a certain woman named Lydia, a seller of purple, of the city of Thyatira, which worshipped God, heard us: whose heart the Lord opened, that she…” (Acts 16:14)"
    }
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."

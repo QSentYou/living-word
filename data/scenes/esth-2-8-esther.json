@@ -1,0 +1,473 @@
+{
+ "id": "esth-2-8-esther",
+ "version": 1,
+ "title": "Esther Saves Her People",
+ "ref": "Esther 2, 4–8",
+ "deepLink": "#/scene/esth-2-8-esther",
+ "picker": "beats",
+ "end": {
+  "eyebrow": "Esther 2, 4–8",
+  "title": "Light, and gladness, and joy, and honour",
+  "read": "Read Esther 2"
+ },
+ "book": "Esth",
+ "bookName": "Esther",
+ "shots": [
+  {
+   "id": "b1",
+   "label": "He Brought Up Hadassah, That Is, Esther",
+   "sub": "Esther 2:5–8",
+   "art": "art/esther/esther-b1.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Esth.2.5",
+    "Esth.2.6",
+    "Esth.2.7",
+    "Esth.2.8"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    8,
+    92,
+    86
+   ]
+  },
+  {
+   "id": "b2",
+   "label": "He Set the Royal Crown upon Her Head",
+   "sub": "Esther 2:15–18",
+   "art": "art/esther/esther-b2.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Esth.2.15",
+    "Esth.2.16",
+    "Esth.2.17",
+    "Esth.2.18"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    18,
+    10,
+    64,
+    86
+   ]
+  },
+  {
+   "id": "b3",
+   "label": "Sackcloth with Ashes",
+   "sub": "Esther 4:1–4",
+   "art": "art/esther/esther-b3.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Esth.4.1",
+    "Esth.4.2",
+    "Esth.4.3",
+    "Esth.4.4"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    8,
+    90,
+    88
+   ]
+  },
+  {
+   "id": "b4",
+   "label": "For Such a Time as This",
+   "sub": "Esther 4:5–14",
+   "art": "art/esther/esther-b4.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Esth.4.5",
+    "Esth.4.6",
+    "Esth.4.7",
+    "Esth.4.8",
+    "Esth.4.9",
+    "Esth.4.10",
+    "Esth.4.11",
+    "Esth.4.12",
+    "Esth.4.13",
+    "Esth.4.14"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    16,
+    8,
+    72,
+    88
+   ]
+  },
+  {
+   "id": "b5",
+   "label": "If I Perish, I Perish",
+   "sub": "Esther 4:15–17",
+   "art": "art/esther/esther-b5.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Esth.4.15",
+    "Esth.4.16",
+    "Esth.4.17"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    6,
+    8,
+    86,
+    88
+   ]
+  },
+  {
+   "id": "b6",
+   "label": "The King Held Out to Esther the Golden Sceptre",
+   "sub": "Esther 5:1–3",
+   "art": "art/esther/esther-b6.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Esth.5.1",
+    "Esth.5.2",
+    "Esth.5.3"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    10,
+    8,
+    82,
+    88
+   ]
+  },
+  {
+   "id": "b7",
+   "label": "Let the King and Haman Come to the Banquet",
+   "sub": "Esther 5:4–9",
+   "art": "art/esther/esther-b7.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Esth.5.4",
+    "Esth.5.5",
+    "Esth.5.6",
+    "Esth.5.7",
+    "Esth.5.8",
+    "Esth.5.9"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    8,
+    12,
+    84,
+    84
+   ]
+  },
+  {
+   "id": "b8",
+   "label": "Thus Shall It Be Done to the Man whom the King Delighteth to Honour",
+   "sub": "Esther 6:1–11",
+   "art": "art/esther/esther-b8.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Esth.6.1",
+    "Esth.6.2",
+    "Esth.6.3",
+    "Esth.6.4",
+    "Esth.6.5",
+    "Esth.6.6",
+    "Esth.6.7",
+    "Esth.6.8",
+    "Esth.6.9",
+    "Esth.6.10",
+    "Esth.6.11"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    10,
+    8,
+    80,
+    88
+   ]
+  },
+  {
+   "id": "b9",
+   "label": "The Adversary and Enemy Is This Wicked Haman",
+   "sub": "Esther 7:1–6",
+   "art": "art/esther/esther-b9.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Esth.7.1",
+    "Esth.7.2",
+    "Esth.7.3",
+    "Esth.7.4",
+    "Esth.7.5",
+    "Esth.7.6"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    8,
+    12,
+    84,
+    84
+   ]
+  },
+  {
+   "id": "b10",
+   "label": "They Covered Haman’s Face",
+   "sub": "Esther 7:7–10",
+   "art": "art/esther/esther-b10.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Esth.7.7",
+    "Esth.7.8",
+    "Esth.7.9",
+    "Esth.7.10"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    10,
+    92,
+    86
+   ]
+  },
+  {
+   "id": "b11",
+   "label": "The King Took Off His Ring, and Gave It unto Mordecai",
+   "sub": "Esther 8:1–8",
+   "art": "art/esther/esther-b11.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Esth.8.1",
+    "Esth.8.2",
+    "Esth.8.3",
+    "Esth.8.4",
+    "Esth.8.5",
+    "Esth.8.6",
+    "Esth.8.7",
+    "Esth.8.8"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    14,
+    10,
+    74,
+    86
+   ]
+  },
+  {
+   "id": "b12",
+   "label": "Light, and Gladness, and Joy, and Honour",
+   "sub": "Esther 8:9–17",
+   "art": "art/esther/esther-b12.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Esth.8.9",
+    "Esth.8.10",
+    "Esth.8.11",
+    "Esth.8.12",
+    "Esth.8.13",
+    "Esth.8.14",
+    "Esth.8.15",
+    "Esth.8.16",
+    "Esth.8.17"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    8,
+    90,
+    88
+   ]
+  }
+ ]
+}

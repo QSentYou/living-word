@@ -1,0 +1,353 @@
+{
+ "id": "matt-3-4-baptism-temptation",
+ "version": 1,
+ "title": "The Baptism & Temptation of Jesus",
+ "ref": "Matthew 3:13 – 4:11",
+ "deepLink": "#/scene/matt-3-4-baptism-temptation",
+ "picker": "beats",
+ "end": {
+  "eyebrow": "Matthew 3:13 – 4:11",
+  "title": "This is my beloved Son, in whom I am well pleased",
+  "read": "Read Matthew 3"
+ },
+ "book": "Matt",
+ "bookName": "Matthew",
+ "shots": [
+  {
+   "id": "b1",
+   "label": "Then Cometh Jesus from Galilee to Jordan",
+   "sub": "Matthew 3:13–14",
+   "art": "art/baptism-temptation/baptism-temptation-b1.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Matt.3.13",
+    "Matt.3.14"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    14,
+    6,
+    70,
+    90
+   ]
+  },
+  {
+   "id": "b2",
+   "label": "Suffer It to Be So Now",
+   "sub": "Matthew 3:15",
+   "art": "art/baptism-temptation/baptism-temptation-b2.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Matt.3.15"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    20,
+    8,
+    60,
+    88
+   ]
+  },
+  {
+   "id": "b3",
+   "label": "This Is My Beloved Son",
+   "sub": "Matthew 3:16–17",
+   "art": "art/baptism-temptation/baptism-temptation-b3.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Matt.3.16",
+    "Matt.3.17"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    18,
+    4,
+    64,
+    92
+   ]
+  },
+  {
+   "id": "b4",
+   "label": "Led Up of the Spirit into the Wilderness",
+   "sub": "Matthew 4:1–2",
+   "art": "art/baptism-temptation/baptism-temptation-b4.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Matt.4.1",
+    "Matt.4.2"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    20,
+    10,
+    56,
+    86
+   ]
+  },
+  {
+   "id": "b5",
+   "label": "Command That These Stones Be Made Bread",
+   "sub": "Matthew 4:3",
+   "art": "art/baptism-temptation/baptism-temptation-b5.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Matt.4.3"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    16,
+    8,
+    68,
+    88
+   ]
+  },
+  {
+   "id": "b6",
+   "label": "Man Shall Not Live by Bread Alone",
+   "sub": "Matthew 4:4",
+   "art": "art/baptism-temptation/baptism-temptation-b6.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Matt.4.4"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    16,
+    8,
+    68,
+    88
+   ]
+  },
+  {
+   "id": "b7",
+   "label": "On a Pinnacle of the Temple",
+   "sub": "Matthew 4:5–7",
+   "art": "art/baptism-temptation/baptism-temptation-b7.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Matt.4.5",
+    "Matt.4.6",
+    "Matt.4.7"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    18,
+    8,
+    56,
+    88
+   ]
+  },
+  {
+   "id": "b8",
+   "label": "All the Kingdoms of the World",
+   "sub": "Matthew 4:8–9",
+   "art": "art/baptism-temptation/baptism-temptation-b8.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Matt.4.8",
+    "Matt.4.9"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    26,
+    6,
+    48,
+    86
+   ]
+  },
+  {
+   "id": "b9",
+   "label": "Get Thee Hence, Satan",
+   "sub": "Matthew 4:10",
+   "art": "art/baptism-temptation/baptism-temptation-b9.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Matt.4.10"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    24,
+    6,
+    52,
+    86
+   ]
+  },
+  {
+   "id": "b10",
+   "label": "Angels Came and Ministered unto Him",
+   "sub": "Matthew 4:11",
+   "art": "art/baptism-temptation/baptism-temptation-b10.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Matt.4.11"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    18,
+    10,
+    68,
+    86
+   ]
+  }
+ ]
+}

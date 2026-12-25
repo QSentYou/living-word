@@ -428,6 +428,45 @@
     "file": "data/scenes/1kgs-18-elijah-carmel.json"
   },
   {
+    "id": "esth-2-8-esther",
+    "title": "Esther Saves Her People",
+    "status": "ready",
+    "ranges": [
+      [
+        "Esth",
+        2,
+        5,
+        2,
+        18
+      ],
+      [
+        "Esth",
+        4,
+        1,
+        8,
+        17
+      ]
+    ],
+    "deepLink": "#/scene/esth-2-8-esther",
+    "file": "data/scenes/esth-2-8-esther.json"
+  },
+  {
+    "id": "dan-3-fiery-furnace",
+    "title": "The Fiery Furnace",
+    "status": "ready",
+    "ranges": [
+      [
+        "Dan",
+        3,
+        1,
+        3,
+        30
+      ]
+    ],
+    "deepLink": "#/scene/dan-3-fiery-furnace",
+    "file": "data/scenes/dan-3-fiery-furnace.json"
+  },
+  {
     "id": "dan-6-daniel",
     "title": "Daniel in the Lions’ Den",
     "status": "ready",
@@ -474,6 +513,54 @@
     ],
     "deepLink": "#/scene/luke-2-nativity",
     "file": "data/scenes/luke-2-nativity.json"
+  },
+  {
+    "id": "matt-3-4-baptism-temptation",
+    "title": "The Baptism & Temptation of Jesus",
+    "status": "ready",
+    "ranges": [
+      [
+        "Matt",
+        3,
+        13,
+        4,
+        11
+      ]
+    ],
+    "deepLink": "#/scene/matt-3-4-baptism-temptation",
+    "file": "data/scenes/matt-3-4-baptism-temptation.json"
+  },
+  {
+    "id": "matt-14-feeding-walking-water",
+    "title": "Feeding the 5,000 & Walking on Water",
+    "status": "ready",
+    "ranges": [
+      [
+        "Matt",
+        14,
+        13,
+        14,
+        33
+      ]
+    ],
+    "deepLink": "#/scene/matt-14-feeding-walking-water",
+    "file": "data/scenes/matt-14-feeding-walking-water.json"
+  },
+  {
+    "id": "john-11-lazarus",
+    "title": "The Raising of Lazarus",
+    "status": "ready",
+    "ranges": [
+      [
+        "John",
+        11,
+        1,
+        11,
+        45
+      ]
+    ],
+    "deepLink": "#/scene/john-11-lazarus",
+    "file": "data/scenes/john-11-lazarus.json"
   },
   {
     "id": "john-19-crucifixion",
@@ -535,6 +622,54 @@
     "deepLink": "#/scene/john-20-resurrection"
   },
   {
+    "id": "acts-2-pentecost",
+    "title": "The Day of Pentecost",
+    "status": "ready",
+    "ranges": [
+      [
+        "Acts",
+        2,
+        1,
+        2,
+        47
+      ]
+    ],
+    "deepLink": "#/scene/acts-2-pentecost",
+    "file": "data/scenes/acts-2-pentecost.json"
+  },
+  {
+    "id": "acts-9-damascus-road",
+    "title": "The Road to Damascus",
+    "status": "ready",
+    "ranges": [
+      [
+        "Acts",
+        9,
+        1,
+        9,
+        22
+      ]
+    ],
+    "deepLink": "#/scene/acts-9-damascus-road",
+    "file": "data/scenes/acts-9-damascus-road.json"
+  },
+  {
+    "id": "acts-16-philippi-prison",
+    "title": "Paul and Silas in Philippi",
+    "status": "ready",
+    "ranges": [
+      [
+        "Acts",
+        16,
+        16,
+        16,
+        40
+      ]
+    ],
+    "deepLink": "#/scene/acts-16-philippi-prison",
+    "file": "data/scenes/acts-16-philippi-prison.json"
+  },
+  {
     "id": "acts-19-ephesus",
     "title": "Paul at Ephesus",
     "status": "ready",
@@ -549,6 +684,22 @@
       ]
     ],
     "deepLink": "#/scene/acts-19-ephesus"
+  },
+  {
+    "id": "acts-27-paul-shipwreck",
+    "title": "Paul’s Shipwreck on Melita",
+    "status": "ready",
+    "ranges": [
+      [
+        "Acts",
+        27,
+        1,
+        28,
+        10
+      ]
+    ],
+    "deepLink": "#/scene/acts-27-paul-shipwreck",
+    "file": "data/scenes/acts-27-paul-shipwreck.json"
   },
   {
     "id": "gen-37-45-joseph",
@@ -588,5 +739,21 @@
       ]
     ],
     "deepLink": "#/scene/matt-26-27-crucifixion"
+  },
+  {
+    "id": "rev-21-new-jerusalem",
+    "title": "The New Jerusalem",
+    "status": "ready",
+    "ranges": [
+      [
+        "Rev",
+        21,
+        1,
+        22,
+        5
+      ]
+    ],
+    "deepLink": "#/scene/rev-21-new-jerusalem",
+    "file": "data/scenes/rev-21-new-jerusalem.json"
   }
 ]

@@ -1,0 +1,369 @@
+{
+ "id": "rev-21-new-jerusalem",
+ "version": 1,
+ "title": "The New Jerusalem",
+ "ref": "Rev 21:1 – 22:5",
+ "deepLink": "#/scene/rev-21-new-jerusalem",
+ "picker": "beats",
+ "end": {
+  "eyebrow": "Rev 21:1 – 22:5",
+  "title": "Behold, I make all things new",
+  "read": "Read Revelation 21"
+ },
+ "book": "Rev",
+ "bookName": "Revelation",
+ "shots": [
+  {
+   "id": "b1",
+   "label": "A New Heaven and a New Earth",
+   "sub": "Rev 21:1",
+   "art": "art/new-jerusalem/new-jerusalem-b1.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Rev.21.1"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    8,
+    92,
+    88
+   ]
+  },
+  {
+   "id": "b2",
+   "label": "The Holy City, New Jerusalem",
+   "sub": "Rev 21:2",
+   "art": "art/new-jerusalem/new-jerusalem-b2.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Rev.21.2"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    8,
+    92,
+    88
+   ]
+  },
+  {
+   "id": "b3",
+   "label": "God Shall Wipe Away All Tears",
+   "sub": "Rev 21:3–4",
+   "art": "art/new-jerusalem/new-jerusalem-b3.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Rev.21.3",
+    "Rev.21.4"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    10,
+    92,
+    86
+   ]
+  },
+  {
+   "id": "b4",
+   "label": "Behold, I Make All Things New",
+   "sub": "Rev 21:5–8",
+   "art": "art/new-jerusalem/new-jerusalem-b4.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Rev.21.5",
+    "Rev.21.6",
+    "Rev.21.7",
+    "Rev.21.8"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    10,
+    92,
+    86
+   ]
+  },
+  {
+   "id": "b5",
+   "label": "Come Hither, I Will Shew Thee the Bride",
+   "sub": "Rev 21:9–11",
+   "art": "art/new-jerusalem/new-jerusalem-b5.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Rev.21.9",
+    "Rev.21.10",
+    "Rev.21.11"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    8,
+    92,
+    88
+   ]
+  },
+  {
+   "id": "b6",
+   "label": "Twelve Gates and Twelve Foundations",
+   "sub": "Rev 21:12–14",
+   "art": "art/new-jerusalem/new-jerusalem-b6.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Rev.21.12",
+    "Rev.21.13",
+    "Rev.21.14"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    8,
+    92,
+    88
+   ]
+  },
+  {
+   "id": "b7",
+   "label": "Pure Gold, like unto Clear Glass",
+   "sub": "Rev 21:15–21",
+   "art": "art/new-jerusalem/new-jerusalem-b7.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Rev.21.15",
+    "Rev.21.16",
+    "Rev.21.17",
+    "Rev.21.18",
+    "Rev.21.19",
+    "Rev.21.20",
+    "Rev.21.21"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    10,
+    92,
+    86
+   ]
+  },
+  {
+   "id": "b8",
+   "label": "The Lord God Almighty and the Lamb Are the Temple of It",
+   "sub": "Rev 21:22–23",
+   "art": "art/new-jerusalem/new-jerusalem-b8.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Rev.21.22",
+    "Rev.21.23"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    8,
+    92,
+    88
+   ]
+  },
+  {
+   "id": "b9",
+   "label": "The Nations Shall Walk in the Light of It",
+   "sub": "Rev 21:24–27",
+   "art": "art/new-jerusalem/new-jerusalem-b9.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Rev.21.24",
+    "Rev.21.25",
+    "Rev.21.26",
+    "Rev.21.27"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    10,
+    92,
+    86
+   ]
+  },
+  {
+   "id": "b10",
+   "label": "They Shall Reign for Ever and Ever",
+   "sub": "Rev 22:1–5",
+   "art": "art/new-jerusalem/new-jerusalem-b10.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Rev.22.1",
+    "Rev.22.2",
+    "Rev.22.3",
+    "Rev.22.4",
+    "Rev.22.5"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    10,
+    92,
+    86
+   ]
+  }
+ ]
+}

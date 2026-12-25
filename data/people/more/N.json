@@ -1,93 +1,883 @@
 {
- "nehemiah": {
-  "id": "nehemiah",
-  "name": "Nehemiah",
-  "title": "Governor",
+ "naaman": {
+  "id": "naaman",
+  "name": "Naaman",
+  "title": "Commander",
   "names": [
-   "Nehemiah"
+   "Naaman"
   ],
   "aliases": [],
-  "role": "governor",
-  "meaning": "Consolation; repentance of the Lord",
-  "summary": "Governor who rebuilt Jerusalem's walls.",
+  "role": "commander",
+  "meaning": "Pleasantness",
+  "summary": "Syrian commander healed of leprosy.",
   "testament": "OT",
-  "era": "Return",
+  "era": "Kingdom",
   "books": [
-   "Neh",
-   "Ezra"
+   "2Kgs",
+   "Luke"
   ],
   "family": [],
   "timeline": [
    {
-    "ref": "Neh.1.1",
-    "label": "The words of Nehemiah the son of Hachaliah. And it came…",
-    "stage": "cupbearer"
-   },
-   {
-    "ref": "Neh.1.2",
-    "label": "That Hanani, one of my brethren…",
-    "stage": "cupbearer"
-   },
-   {
-    "ref": "Neh.2.3",
-    "label": "Said unto the king, Let the king live for ever…",
-    "stage": "cupbearer"
-   },
-   {
-    "ref": "Neh.7.7",
-    "label": "Who came with Zerubbabel, Jeshua…",
-    "stage": "cupbearer"
-   },
-   {
-    "ref": "Neh.13.11",
-    "label": "Contended I with the rulers…",
-    "stage": "builder"
+    "ref": "Luke.4.27",
+    "label": "None of them was cleansed…"
    }
   ],
-  "easton": "Nehemiah",
+  "easton": "Naaman",
   "eastonSense": null,
-  "nave": "Nehemiah",
+  "nave": "Naaman",
   "keyRefs": [
-   "Neh.7.7",
-   "Neh.1.1",
-   "Neh.2.3",
-   "Neh.1.2",
-   "Neh.13.11"
+   "Luke.4.27"
   ],
   "label": "",
-  "lifeStages": [
-   {
-    "id": "cupbearer",
-    "label": "Cupbearer to the king",
-    "portrait": "art/stages/nehemiah-governor.webp",
-    "marks": "“O Lord, I beseech thee, let now thine ear be attentive to the prayer of thy servant, and to the prayer of thy servants, who desire to fear thy name…” (Neh 1:11)"
-   },
-   {
-    "id": "builder",
-    "label": "Rebuilding Jerusalem",
-    "portrait": "art/stages/nehemiah-builder.webp",
-    "marks": "“Then said I unto them, Ye see the distress that we are in, how Jerusalem lieth waste, and the gates thereof are burned with fire: come, and let us…” (Neh 2:17)"
-   }
-  ],
   "verses": [
-   "Ezra.2.2",
-   "Neh.1.1",
-   "Neh.7.7",
-   "Neh.8.9",
-   "Neh.8.10",
-   "Neh.10.1",
-   "Neh.12.26",
-   "Neh.12.47"
+   "2Kgs.5.1",
+   "2Kgs.5.2",
+   "2Kgs.5.4",
+   "2Kgs.5.5",
+   "2Kgs.5.6",
+   "2Kgs.5.9",
+   "2Kgs.5.11",
+   "2Kgs.5.13",
+   "2Kgs.5.14",
+   "2Kgs.5.15",
+   "2Kgs.5.16",
+   "2Kgs.5.17",
+   "2Kgs.5.19",
+   "2Kgs.5.20",
+   "2Kgs.5.21",
+   "2Kgs.5.23",
+   "2Kgs.5.27",
+   "Luke.4.27"
   ],
   "nameVerses": [
-   "Ezra.2.2",
-   "Neh.1.1",
-   "Neh.7.7",
-   "Neh.8.9",
-   "Neh.8.10",
-   "Neh.10.1",
-   "Neh.12.26",
-   "Neh.12.47"
+   "2Kgs.5.1",
+   "2Kgs.5.2",
+   "2Kgs.5.4",
+   "2Kgs.5.5",
+   "2Kgs.5.6",
+   "2Kgs.5.9",
+   "2Kgs.5.11",
+   "2Kgs.5.13",
+   "2Kgs.5.14",
+   "2Kgs.5.15",
+   "2Kgs.5.16",
+   "2Kgs.5.17",
+   "2Kgs.5.19",
+   "2Kgs.5.20",
+   "2Kgs.5.21",
+   "2Kgs.5.23",
+   "2Kgs.5.27",
+   "Luke.4.27"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And many lepers were in Israel in the time of Eliseus the prophet; and none of them was cleansed, saving Naaman the Syrian.” (Luke 4:27); “Now Naaman, captain of the host of the king of Syria, was a great man with his master, and honourable, because by him the Lord had given deliverance…” (2 Kgs 5:1)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "nabal": {
+  "id": "nabal",
+  "name": "Nabal",
+  "title": "Husband of Abigail",
+  "names": [
+   "Nabal"
+  ],
+  "aliases": [],
+  "role": "Husband of Abigail",
+  "meaning": "Fool; senseless",
+  "summary": "Wealthy but harsh man of Carmel who insulted David; Abigail's wisdom saved his household (1Sam 25).",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "1Sam"
+  ],
+  "family": [
+   {
+    "id": "abigail",
+    "rel": "Wife"
+   },
+   {
+    "id": "david",
+    "rel": "Insulted"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "1Sam.25.1",
+    "label": "Samuel died; and all the Israelites were gathered together…"
+   },
+   {
+    "ref": "1Sam.25.2",
+    "label": "There was a man in Maon…"
+   },
+   {
+    "ref": "1Sam.25.10",
+    "label": "Nabal answered David’s servants, and said…"
+   },
+   {
+    "ref": "1Sam.25.11",
+    "label": "Shall I then take my bread…"
+   },
+   {
+    "ref": "1Sam.25.37",
+    "label": "It came to pass in the morning…"
+   },
+   {
+    "ref": "1Sam.25.38",
+    "label": "It came to pass about ten days after…"
+   }
+  ],
+  "easton": "Nabal",
+  "eastonSense": null,
+  "nave": "Nabal",
+  "keyRefs": [
+   "1Sam.25.1",
+   "1Sam.25.10",
+   "1Sam.25.11",
+   "1Sam.25.37",
+   "1Sam.25.38",
+   "1Sam.25.2"
+  ],
+  "label": "",
+  "verses": [
+   "1Sam.25.3",
+   "1Sam.25.4",
+   "1Sam.25.5",
+   "1Sam.25.9",
+   "1Sam.25.10",
+   "1Sam.25.14",
+   "1Sam.25.19",
+   "1Sam.25.22",
+   "1Sam.25.25",
+   "1Sam.25.26",
+   "1Sam.25.34",
+   "1Sam.25.36",
+   "1Sam.25.37",
+   "1Sam.25.38",
+   "1Sam.25.39",
+   "1Sam.27.3",
+   "1Sam.30.5"
+  ],
+  "nameVerses": [
+   "1Sam.25.3",
+   "1Sam.25.4",
+   "1Sam.25.5",
+   "1Sam.25.9",
+   "1Sam.25.10",
+   "1Sam.25.14",
+   "1Sam.25.19",
+   "1Sam.25.22",
+   "1Sam.25.25",
+   "1Sam.25.26",
+   "1Sam.25.34",
+   "1Sam.25.36",
+   "1Sam.25.37",
+   "1Sam.25.38",
+   "1Sam.25.39",
+   "1Sam.27.3",
+   "1Sam.30.5"
+  ],
+  "quoteRef": "1Sam.25.3",
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And Nabal answered David’s servants, and said, Who is David? and who is the son of Jesse? there be many servants now a days that break away every man…” (1 Sam 25:10); “But it came to pass in the morning, when the wine was gone out of Nabal, and his wife had told him these things, that his heart died within him, and…” (1 Sam 25:37)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "naboth": {
+  "id": "naboth",
+  "name": "Naboth",
+  "title": "Owner of a vineyard",
+  "names": [
+   "Naboth"
+  ],
+  "aliases": [],
+  "role": "Owner of a vineyard",
+  "meaning": "Words; prophecies",
+  "summary": "Jezreelite stoned on Jezebel's false charges so Ahab could take his vineyard (1Kgs 21).",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "1Kgs",
+   "2Kgs"
+  ],
+  "family": [
+   {
+    "id": "ahab",
+    "rel": "Killed for"
+   },
+   {
+    "id": "jezebel",
+    "rel": "Killed for"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "1Kgs.21.1",
+    "label": "It came to pass after these things…"
+   },
+   {
+    "ref": "1Kgs.21.2",
+    "label": "Ahab spake unto Naboth, saying…"
+   },
+   {
+    "ref": "1Kgs.21.17",
+    "label": "The word of the Lord came to Elijah the Tishbite…"
+   },
+   {
+    "ref": "1Kgs.21.19",
+    "label": "Thou shalt speak unto him…"
+   },
+   {
+    "ref": "1Kgs.21.28",
+    "label": "The word of the Lord came to Elijah the Tishbite…"
+   },
+   {
+    "ref": "1Kgs.21.29",
+    "label": "Seest thou how Ahab humbleth himself before me? because he humbleth…"
+   },
+   {
+    "ref": "2Kgs.9.21",
+    "label": "Joram king of Israel and Ahaziah king of Judah went out…"
+   },
+   {
+    "ref": "2Kgs.9.25",
+    "label": "Said Jehu to Bidkar his captain…"
+   }
+  ],
+  "easton": "Naboth",
+  "eastonSense": null,
+  "nave": "Naboth",
+  "keyRefs": [
+   "1Kgs.21.1",
+   "1Kgs.21.2",
+   "1Kgs.21.19",
+   "1Kgs.21.17",
+   "1Kgs.21.28",
+   "1Kgs.21.29"
+  ],
+  "label": "",
+  "verses": [
+   "1Kgs.21.1",
+   "1Kgs.21.2",
+   "1Kgs.21.3",
+   "1Kgs.21.4",
+   "1Kgs.21.6",
+   "1Kgs.21.7",
+   "1Kgs.21.8",
+   "1Kgs.21.9",
+   "1Kgs.21.11",
+   "1Kgs.21.12",
+   "1Kgs.21.13",
+   "1Kgs.21.14",
+   "1Kgs.21.15",
+   "1Kgs.21.16",
+   "1Kgs.21.18",
+   "1Kgs.21.19",
+   "2Kgs.9.21",
+   "2Kgs.9.25",
+   "2Kgs.9.26"
+  ],
+  "nameVerses": [
+   "1Kgs.21.1",
+   "1Kgs.21.2",
+   "1Kgs.21.3",
+   "1Kgs.21.4",
+   "1Kgs.21.6",
+   "1Kgs.21.7",
+   "1Kgs.21.8",
+   "1Kgs.21.9",
+   "1Kgs.21.11",
+   "1Kgs.21.12",
+   "1Kgs.21.13",
+   "1Kgs.21.14",
+   "1Kgs.21.15",
+   "1Kgs.21.16",
+   "1Kgs.21.18",
+   "1Kgs.21.19",
+   "2Kgs.9.21",
+   "2Kgs.9.25",
+   "2Kgs.9.26"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And it came to pass after these things, that Naboth the Jezreelite had a vineyard, which was in Jezreel, hard by the palace of Ahab king of Samaria.” (1 Kgs 21:1); “And Ahab spake unto Naboth, saying, Give me thy vineyard, that I may have it for a garden of herbs, because it is near unto my house: and I will give…” (1 Kgs 21:2)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "naggai": {
+  "id": "naggai",
+  "name": "Naggai",
+  "title": "Ancestor of Jesus",
+  "names": [
+   "Naggai",
+   "Nagge"
+  ],
+  "aliases": [
+   "Nagge"
+  ],
+  "role": "Ancestor of Jesus",
+  "meaning": "",
+  "summary": "Son of Maath and father of Esli in Luke's genealogy of Jesus Christ; spelled Nagge in the KJV (Luke 3:25-26).",
+  "testament": "NT",
+  "era": "Gospels",
+  "books": [
+   "Luke"
+  ],
+  "family": [
+   {
+    "rel": "Father",
+    "id": "maath"
+   },
+   {
+    "rel": "Son",
+    "id": "esli"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Luke.3.25",
+    "label": "Which was the son of Mattathias, which was the son of Amos, which was the son of Naum…"
+   }
+  ],
+  "easton": null,
+  "eastonSense": null,
+  "nave": null,
+  "keyRefs": [
+   "Luke.3.25"
+  ],
+  "label": "",
+  "verses": [
+   "Luke.3.25"
+  ],
+  "nameVerses": [
+   "Luke.3.25"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“Which was the son of Mattathias, which was the son of Amos, which was the son of Naum, which was the son of Esli, which was the son of Nagge,” (Luke 3:25)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "nahor": {
+  "id": "nahor",
+  "name": "Nahor",
+  "title": "Brother of Abraham",
+  "names": [
+   "Nahor"
+  ],
+  "aliases": [],
+  "role": "Brother of Abraham",
+  "meaning": "Hoarse; dry; hot",
+  "summary": "Brother of Abram whose family stayed in Mesopotamia; his granddaughter Rebekah became Isaac's wife (Gen 11, 22, 24).",
+  "testament": "OT",
+  "era": "Patriarchs",
+  "books": [
+   "Gen",
+   "Josh"
+  ],
+  "family": [
+   {
+    "id": "abraham",
+    "rel": "Brother"
+   },
+   {
+    "id": "terah",
+    "rel": "Father"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Gen.11.1",
+    "label": "The whole earth was of one language…"
+   },
+   {
+    "ref": "Gen.11.27",
+    "label": "Terah begat Abram, Nahor, and Haran…"
+   },
+   {
+    "ref": "Gen.11.29",
+    "label": "Abram and Nahor took them wives…"
+   },
+   {
+    "ref": "Gen.22.1",
+    "label": "It came to pass after these things…"
+   },
+   {
+    "ref": "Gen.22.20",
+    "label": "It came to pass after these things…"
+   },
+   {
+    "ref": "Gen.24.1",
+    "label": "Abraham was old, and well stricken in age…"
+   },
+   {
+    "ref": "Gen.24.24",
+    "label": "She said unto him, I am the daughter of Bethuel the…"
+   },
+   {
+    "ref": "Gen.31.55",
+    "label": "Early in the morning Laban rose up…"
+   }
+  ],
+  "easton": "Nahor",
+  "eastonSense": null,
+  "nave": "Nahor",
+  "keyRefs": [
+   "Gen.11.1",
+   "Gen.22.1",
+   "Gen.24.1",
+   "Gen.11.26",
+   "Gen.11.27"
+  ],
+  "label": "",
+  "verses": [
+   "Gen.11.26",
+   "Gen.11.27",
+   "Gen.11.29",
+   "Gen.22.20",
+   "Gen.22.23",
+   "Gen.22.24",
+   "Gen.24.10",
+   "Gen.24.15",
+   "Gen.24.24",
+   "Gen.24.47",
+   "Gen.29.5",
+   "Gen.31.53",
+   "Josh.24.2"
+  ],
+  "nameVerses": [
+   "Gen.11.26",
+   "Gen.11.27",
+   "Gen.11.29",
+   "Gen.22.20",
+   "Gen.22.23",
+   "Gen.22.24",
+   "Gen.24.10",
+   "Gen.24.15",
+   "Gen.24.24",
+   "Gen.24.47",
+   "Gen.29.5",
+   "Gen.31.53",
+   "Josh.24.2"
+  ],
+  "quoteRef": "Gen.11.26",
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“Now these are the generations of Terah: Terah begat Abram, Nahor, and Haran; and Haran begat Lot.” (Gen 11:27)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "nahor-serug": {
+  "id": "nahor-serug",
+  "name": "Nahor (son of Serug)",
+  "title": "Son of Serug",
+  "names": [
+   "Nahor (son of Serug)",
+   "Nahor",
+   "Nachor"
+  ],
+  "aliases": [
+   "Nahor",
+   "Nachor"
+  ],
+  "role": "Son of Serug",
+  "meaning": "",
+  "summary": "Son of Serug and father of Terah, and grandfather of Abraham, in the line from Shem to Abraham (Gen 11:22-25; 1 Chr 1:26; called Nachor in Luke 3:34). Distinct from Nahor, the brother of Abraham and son of Terah (Gen 11:26-27).",
+  "testament": "OT",
+  "era": "Patriarchs",
+  "books": [
+   "Gen",
+   "Luke",
+   "1Chr"
+  ],
+  "family": [
+   {
+    "rel": "Father",
+    "id": "serug"
+   },
+   {
+    "rel": "Son",
+    "id": "terah"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Gen.11.22",
+    "label": "And Serug lived thirty years, and begat Nahor:"
+   },
+   {
+    "ref": "Gen.11.24",
+    "label": "And Nahor lived nine and twenty years, and begat Terah:"
+   },
+   {
+    "ref": "Luke.3.34",
+    "label": "Which was the son of Jacob, which was the son of Isaac, which was the son of Abraham, which…"
+   }
+  ],
+  "easton": null,
+  "eastonSense": null,
+  "nave": null,
+  "keyRefs": [
+   "Gen.11.22",
+   "Gen.11.24",
+   "Luke.3.34"
+  ],
+  "label": "",
+  "verses": [
+   "Gen.11.22",
+   "Gen.11.23",
+   "Gen.11.24",
+   "Gen.11.25",
+   "1Chr.1.26",
+   "Luke.3.34"
+  ],
+  "nameVerses": [
+   "Gen.11.22",
+   "Gen.11.23",
+   "Gen.11.24",
+   "Gen.11.25",
+   "1Chr.1.26",
+   "Luke.3.34"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And Serug lived thirty years, and begat Nahor:” (Gen 11:22); “And Nahor lived nine and twenty years, and begat Terah:” (Gen 11:24)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "nahshon": {
+  "id": "nahshon",
+  "name": "Nahshon",
+  "title": "Prince of the children of Judah",
+  "names": [
+   "Nahshon",
+   "Naasson",
+   "Naashon"
+  ],
+  "aliases": [
+   "Naasson",
+   "Naashon"
+  ],
+  "role": "Prince of the children of Judah",
+  "meaning": "",
+  "summary": "Son of Amminadab and prince of the tribe of Judah during the wilderness numbering and tabernacle dedication, and father of Salmon (Num 1:7; 2:3; 7:12; Ruth 4:20; called Naasson in Matt 1:4 and Luke 3:32).",
+  "testament": "OT",
+  "era": "Wilderness",
+  "books": [
+   "Num",
+   "Ruth",
+   "Matt",
+   "Exod",
+   "1Chr",
+   "Luke"
+  ],
+  "family": [
+   {
+    "rel": "Father",
+    "id": "amminadab"
+   },
+   {
+    "rel": "Son",
+    "id": "salmon"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Num.1.7",
+    "label": "Of Judah; Nahshon the son of Amminadab."
+   },
+   {
+    "ref": "Num.2.3",
+    "label": "And on the east side toward the rising of the sun shall they of the standard of the camp of…"
+   },
+   {
+    "ref": "Num.7.12",
+    "label": "And he that offered his offering the first day was Nahshon the son of Amminadab, of the…"
+   },
+   {
+    "ref": "Ruth.4.20",
+    "label": "And Amminadab begat Nahshon, and Nahshon begat Salmon,"
+   },
+   {
+    "ref": "Matt.1.4",
+    "label": "And Aram begat Aminadab; and Aminadab begat Naasson; and Naasson begat Salmon;"
+   }
+  ],
+  "easton": null,
+  "eastonSense": null,
+  "nave": null,
+  "keyRefs": [
+   "Num.1.7",
+   "Num.2.3",
+   "Num.7.12",
+   "Ruth.4.20",
+   "Matt.1.4"
+  ],
+  "label": "",
+  "verses": [
+   "Exod.6.23",
+   "Num.1.7",
+   "Num.2.3",
+   "Num.7.12",
+   "Num.10.14",
+   "Ruth.4.20",
+   "1Chr.2.10",
+   "1Chr.2.11",
+   "Matt.1.4",
+   "Luke.3.32"
+  ],
+  "nameVerses": [
+   "Exod.6.23",
+   "Num.1.7",
+   "Num.2.3",
+   "Num.7.12",
+   "Num.10.14",
+   "Ruth.4.20",
+   "1Chr.2.10",
+   "1Chr.2.11",
+   "Matt.1.4",
+   "Luke.3.32"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And on the east side toward the rising of the sun shall they of the standard of the camp of Judah pitch throughout their armies: and Nahshon the son of Amminadab shall be captain of the children of Judah.” (Num 2:3); “And Amminadab begat Nahshon, and Nahshon begat Salmon,” (Ruth 4:20)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "nahum": {
+  "id": "nahum",
+  "name": "Nahum",
+  "title": "Prophet",
+  "names": [
+   "Nahum"
+  ],
+  "aliases": [],
+  "role": "prophet",
+  "meaning": "Comforter; penitent",
+  "summary": "Prophet against Nineveh.",
+  "testament": "OT",
+  "era": "Kingdom",
+  "books": [
+   "Nah"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "Nah.1.1",
+    "label": "The book of the vision of Nahum the Elkoshite"
+   }
+  ],
+  "easton": "Nahum",
+  "eastonSense": null,
+  "nave": "Nahum",
+  "keyRefs": [
+   "Nah.1.1"
+  ],
+  "label": "",
+  "verses": [
+   "Nah.1.1"
+  ],
+  "nameVerses": [
+   "Nah.1.1"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“The burden of Nineveh. The book of the vision of Nahum the Elkoshite.” (Nah 1:1)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "naomi": {
+  "id": "naomi",
+  "name": "Naomi",
+  "title": "Mother-in-law",
+  "names": [
+   "Naomi"
+  ],
+  "aliases": [],
+  "role": "mother-in-law",
+  "meaning": "Beautiful; agreeable",
+  "summary": "Ruth's mother-in-law.",
+  "testament": "OT",
+  "era": "Judges",
+  "books": [
+   "Ruth"
+  ],
+  "family": [
+   {
+    "rel": "Daughter-in-law",
+    "id": "ruth"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Ruth.1.2",
+    "label": "The name of the man was Elimelech…"
+   },
+   {
+    "ref": "Ruth.1.20",
+    "label": "She said unto them, Call me not Naomi…"
+   },
+   {
+    "ref": "Ruth.4.16",
+    "label": "Naomi took the child, and laid it in her bosom…"
+   }
+  ],
+  "easton": "Naomi",
+  "eastonSense": null,
+  "nave": "Naomi",
+  "keyRefs": [
+   "Ruth.1.2",
+   "Ruth.1.20",
+   "Ruth.4.16"
+  ],
+  "label": "",
+  "verses": [
+   "Ruth.1.2",
+   "Ruth.1.3",
+   "Ruth.1.5",
+   "Ruth.1.6",
+   "Ruth.1.8",
+   "Ruth.1.11",
+   "Ruth.1.15",
+   "Ruth.1.18",
+   "Ruth.1.19",
+   "Ruth.1.20",
+   "Ruth.1.21",
+   "Ruth.1.22",
+   "Ruth.2.1",
+   "Ruth.2.2",
+   "Ruth.2.6",
+   "Ruth.2.18",
+   "Ruth.2.20",
+   "Ruth.2.22",
+   "Ruth.3.1",
+   "Ruth.3.16",
+   "Ruth.3.18",
+   "Ruth.4.3",
+   "Ruth.4.5",
+   "Ruth.4.9",
+   "Ruth.4.14",
+   "Ruth.4.16",
+   "Ruth.4.17"
+  ],
+  "nameVerses": [
+   "Ruth.1.2",
+   "Ruth.1.3",
+   "Ruth.1.5",
+   "Ruth.1.6",
+   "Ruth.1.8",
+   "Ruth.1.11",
+   "Ruth.1.15",
+   "Ruth.1.18",
+   "Ruth.1.19",
+   "Ruth.1.20",
+   "Ruth.1.21",
+   "Ruth.1.22",
+   "Ruth.2.1",
+   "Ruth.2.2",
+   "Ruth.2.6",
+   "Ruth.2.18",
+   "Ruth.2.20",
+   "Ruth.2.22",
+   "Ruth.3.1",
+   "Ruth.3.16",
+   "Ruth.3.18",
+   "Ruth.4.3",
+   "Ruth.4.5",
+   "Ruth.4.9",
+   "Ruth.4.14",
+   "Ruth.4.16",
+   "Ruth.4.17"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "portrait": "art/stages/naomi-life.webp",
+    "marks": "“And the name of the man was Elimelech, and the name of his wife Naomi, and the name of his two sons Mahlon and Chilion, Ephrathites of…” (Ruth 1:2); “And she said unto them, Call me not Naomi, call me Mara: for the Almighty hath dealt very bitterly with me.” (Ruth 1:20)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "naphtali": {
+  "id": "naphtali",
+  "name": "Naphtali",
+  "title": "Patriarch",
+  "names": [
+   "Naphtali"
+  ],
+  "aliases": [],
+  "role": "patriarch",
+  "meaning": "That struggles or fights",
+  "summary": "Son of Jacob.",
+  "testament": "OT",
+  "era": "Patriarchs",
+  "books": [
+   "Gen"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "Gen.30.8",
+    "label": "She called his name Naphtali"
+   },
+   {
+    "ref": "Gen.46.24",
+    "label": "The sons of Naphtali; Jahzeel…"
+   }
+  ],
+  "easton": "Naphtali",
+  "eastonSense": null,
+  "nave": "Naphtali",
+  "keyRefs": [
+   "Gen.30.8",
+   "Gen.46.24"
+  ],
+  "label": "",
+  "verses": [
+   "Gen.30.8",
+   "Gen.35.25",
+   "Gen.46.24",
+   "Gen.49.21"
+  ],
+  "nameVerses": [
+   "Gen.30.8",
+   "Gen.35.25",
+   "Gen.46.24",
+   "Gen.49.21"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And Rachel said, With great wrestlings have I wrestled with my sister, and I have prevailed: and she called his name Naphtali.” (Gen 30:8); “And the sons of Naphtali; Jahzeel, and Guni, and Jezer, and Shillem.” (Gen 46:24)"
+   }
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
  },
@@ -206,115 +996,196 @@
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
  },
- "naomi": {
-  "id": "naomi",
-  "name": "Naomi",
-  "title": "Mother-in-law",
+ "nathan-david": {
+  "id": "nathan-david",
+  "name": "Nathan (son of David)",
+  "title": "Son of David",
   "names": [
-   "Naomi"
+   "Nathan (son of David)",
+   "Nathan"
   ],
-  "aliases": [],
-  "role": "mother-in-law",
-  "meaning": "Beautiful; agreeable",
-  "summary": "Ruth's mother-in-law.",
+  "aliases": [
+   "Nathan"
+  ],
+  "role": "Son of David",
+  "meaning": "",
+  "summary": "Son of David and Bath-shua (Bathsheba) born in Jerusalem, through whom Luke traces the genealogy of Jesus Christ (2 Sam 5:14; 1 Chr 3:5; Luke 3:31). Distinct from Nathan the prophet.",
   "testament": "OT",
-  "era": "Judges",
+  "era": "Kingdom",
   "books": [
-   "Ruth"
+   "2Sam",
+   "1Chr",
+   "Luke"
   ],
   "family": [
    {
-    "rel": "Daughter-in-law",
-    "id": "ruth"
+    "rel": "Father",
+    "id": "david"
+   },
+   {
+    "rel": "Son",
+    "id": "mattatha"
    }
   ],
   "timeline": [
    {
-    "ref": "Ruth.1.2",
-    "label": "The name of the man was Elimelech…"
+    "ref": "2Sam.5.14",
+    "label": "And these be the names of those that were born unto him in Jerusalem; Shammua, and Shobab…"
    },
    {
-    "ref": "Ruth.1.20",
-    "label": "She said unto them, Call me not Naomi…"
+    "ref": "1Chr.3.5",
+    "label": "And these were born unto him in Jerusalem; Shimea, and Shobab, and Nathan, and Solomon…"
    },
    {
-    "ref": "Ruth.4.16",
-    "label": "Naomi took the child, and laid it in her bosom…"
+    "ref": "Luke.3.31",
+    "label": "Which was the son of Melea, which was the son of Menan, which was the son of Mattatha…"
    }
   ],
-  "easton": "Naomi",
+  "easton": null,
   "eastonSense": null,
-  "nave": "Naomi",
+  "nave": null,
   "keyRefs": [
-   "Ruth.1.2",
-   "Ruth.1.20",
-   "Ruth.4.16"
+   "2Sam.5.14",
+   "1Chr.3.5",
+   "Luke.3.31"
   ],
   "label": "",
   "verses": [
-   "Ruth.1.2",
-   "Ruth.1.3",
-   "Ruth.1.5",
-   "Ruth.1.6",
-   "Ruth.1.8",
-   "Ruth.1.11",
-   "Ruth.1.15",
-   "Ruth.1.18",
-   "Ruth.1.19",
-   "Ruth.1.20",
-   "Ruth.1.21",
-   "Ruth.1.22",
-   "Ruth.2.1",
-   "Ruth.2.2",
-   "Ruth.2.6",
-   "Ruth.2.18",
-   "Ruth.2.20",
-   "Ruth.2.22",
-   "Ruth.3.1",
-   "Ruth.3.16",
-   "Ruth.3.18",
-   "Ruth.4.3",
-   "Ruth.4.5",
-   "Ruth.4.9",
-   "Ruth.4.14",
-   "Ruth.4.16",
-   "Ruth.4.17"
+   "2Sam.5.14",
+   "1Chr.3.5",
+   "1Chr.14.4",
+   "Luke.3.31"
   ],
   "nameVerses": [
-   "Ruth.1.2",
-   "Ruth.1.3",
-   "Ruth.1.5",
-   "Ruth.1.6",
-   "Ruth.1.8",
-   "Ruth.1.11",
-   "Ruth.1.15",
-   "Ruth.1.18",
-   "Ruth.1.19",
-   "Ruth.1.20",
-   "Ruth.1.21",
-   "Ruth.1.22",
-   "Ruth.2.1",
-   "Ruth.2.2",
-   "Ruth.2.6",
-   "Ruth.2.18",
-   "Ruth.2.20",
-   "Ruth.2.22",
-   "Ruth.3.1",
-   "Ruth.3.16",
-   "Ruth.3.18",
-   "Ruth.4.3",
-   "Ruth.4.5",
-   "Ruth.4.9",
-   "Ruth.4.14",
-   "Ruth.4.16",
-   "Ruth.4.17"
+   "2Sam.5.14",
+   "1Chr.3.5",
+   "1Chr.14.4",
+   "Luke.3.31"
   ],
   "lifeStages": [
    {
     "id": "life",
     "label": "As Scripture tells it",
-    "portrait": "art/stages/naomi-life.webp",
-    "marks": "“And the name of the man was Elimelech, and the name of his wife Naomi, and the name of his two sons Mahlon and Chilion, Ephrathites of…” (Ruth 1:2); “And she said unto them, Call me not Naomi, call me Mara: for the Almighty hath dealt very bitterly with me.” (Ruth 1:20)"
+    "marks": "“And these be the names of those that were born unto him in Jerusalem; Shammua, and Shobab, and Nathan, and Solomon,” (2 Sam 5:14); “Which was the son of Melea, which was the son of Menan, which was the son of Mattatha, which was the son of Nathan, which was the son of David,” (Luke 3:31)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "nathanael": {
+  "id": "nathanael",
+  "name": "Nathanael",
+  "title": "Disciple of Jesus",
+  "names": [
+   "Nathanael"
+  ],
+  "aliases": [],
+  "role": "Disciple of Jesus",
+  "meaning": "The gift of God",
+  "summary": "Brought to Jesus by Philip; Jesus called him an Israelite in whom is no guile (John 1:45–49).",
+  "testament": "NT",
+  "era": "Gospels",
+  "books": [
+   "John"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "John.1.45",
+    "label": "Philip findeth Nathanael, and saith unto him…"
+   },
+   {
+    "ref": "John.21.2",
+    "label": "There were together Simon Peter…"
+   }
+  ],
+  "easton": "Nathanael",
+  "eastonSense": null,
+  "nave": "Nathanael",
+  "keyRefs": [
+   "John.1.45",
+   "John.21.2"
+  ],
+  "label": "",
+  "verses": [
+   "John.1.45",
+   "John.1.46",
+   "John.1.47",
+   "John.1.48",
+   "John.1.49",
+   "John.21.2"
+  ],
+  "nameVerses": [
+   "John.1.45",
+   "John.1.46",
+   "John.1.47",
+   "John.1.48",
+   "John.1.49",
+   "John.21.2"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“Philip findeth Nathanael, and saith unto him, We have found him, of whom Moses in the law, and the prophets, did write, Jesus of Nazareth, the son of…” (John 1:45); “There were together Simon Peter, and Thomas called Didymus, and Nathanael of Cana in Galilee, and the sons of Zebedee, and two other of his disciples.” (John 21:2)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "naum-esli": {
+  "id": "naum-esli",
+  "name": "Nahum (son of Esli)",
+  "title": "Ancestor of Jesus",
+  "names": [
+   "Nahum (son of Esli)",
+   "Naum",
+   "Nahum"
+  ],
+  "aliases": [
+   "Naum",
+   "Nahum"
+  ],
+  "role": "Ancestor of Jesus",
+  "meaning": "",
+  "summary": "Son of Esli and father of Amos in Luke's genealogy of Jesus Christ; spelled Naum in the KJV (Luke 3:25). Distinct from Nahum the prophet.",
+  "testament": "NT",
+  "era": "Gospels",
+  "books": [
+   "Luke"
+  ],
+  "family": [
+   {
+    "rel": "Father",
+    "id": "esli"
+   },
+   {
+    "rel": "Son",
+    "id": "amos-naum"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Luke.3.25",
+    "label": "Which was the son of Mattathias, which was the son of Amos, which was the son of Naum…"
+   }
+  ],
+  "easton": null,
+  "eastonSense": null,
+  "nave": null,
+  "keyRefs": [
+   "Luke.3.25"
+  ],
+  "label": "",
+  "verses": [
+   "Luke.3.25"
+  ],
+  "nameVerses": [
+   "Luke.3.25"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“Which was the son of Mattathias, which was the son of Amos, which was the son of Naum, which was the son of Esli, which was the son of Nagge,” (Luke 3:25)"
    }
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
@@ -571,698 +1442,148 @@
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
  },
- "naphtali": {
-  "id": "naphtali",
-  "name": "Naphtali",
-  "title": "Patriarch",
+ "nehemiah": {
+  "id": "nehemiah",
+  "name": "Nehemiah",
+  "title": "Governor",
   "names": [
-   "Naphtali"
+   "Nehemiah"
   ],
   "aliases": [],
-  "role": "patriarch",
-  "meaning": "That struggles or fights",
-  "summary": "Son of Jacob.",
+  "role": "governor",
+  "meaning": "Consolation; repentance of the Lord",
+  "summary": "Governor who rebuilt Jerusalem's walls.",
   "testament": "OT",
-  "era": "Patriarchs",
+  "era": "Return",
   "books": [
-   "Gen"
+   "Neh",
+   "Ezra"
   ],
   "family": [],
   "timeline": [
    {
-    "ref": "Gen.30.8",
-    "label": "She called his name Naphtali"
+    "ref": "Neh.1.1",
+    "label": "The words of Nehemiah the son of Hachaliah. And it came…",
+    "stage": "cupbearer"
    },
    {
-    "ref": "Gen.46.24",
-    "label": "The sons of Naphtali; Jahzeel…"
+    "ref": "Neh.1.2",
+    "label": "That Hanani, one of my brethren…",
+    "stage": "cupbearer"
+   },
+   {
+    "ref": "Neh.2.3",
+    "label": "Said unto the king, Let the king live for ever…",
+    "stage": "cupbearer"
+   },
+   {
+    "ref": "Neh.7.7",
+    "label": "Who came with Zerubbabel, Jeshua…",
+    "stage": "cupbearer"
+   },
+   {
+    "ref": "Neh.13.11",
+    "label": "Contended I with the rulers…",
+    "stage": "builder"
    }
   ],
-  "easton": "Naphtali",
+  "easton": "Nehemiah",
   "eastonSense": null,
-  "nave": "Naphtali",
+  "nave": "Nehemiah",
   "keyRefs": [
-   "Gen.30.8",
-   "Gen.46.24"
+   "Neh.7.7",
+   "Neh.1.1",
+   "Neh.2.3",
+   "Neh.1.2",
+   "Neh.13.11"
   ],
   "label": "",
-  "verses": [
-   "Gen.30.8",
-   "Gen.35.25",
-   "Gen.46.24",
-   "Gen.49.21"
-  ],
-  "nameVerses": [
-   "Gen.30.8",
-   "Gen.35.25",
-   "Gen.46.24",
-   "Gen.49.21"
-  ],
   "lifeStages": [
    {
-    "id": "life",
-    "label": "As Scripture tells it",
-    "marks": "“And Rachel said, With great wrestlings have I wrestled with my sister, and I have prevailed: and she called his name Naphtali.” (Gen 30:8); “And the sons of Naphtali; Jahzeel, and Guni, and Jezer, and Shillem.” (Gen 46:24)"
+    "id": "cupbearer",
+    "label": "Cupbearer to the king",
+    "portrait": "art/stages/nehemiah-governor.webp",
+    "marks": "“O Lord, I beseech thee, let now thine ear be attentive to the prayer of thy servant, and to the prayer of thy servants, who desire to fear thy name…” (Neh 1:11)"
+   },
+   {
+    "id": "builder",
+    "label": "Rebuilding Jerusalem",
+    "portrait": "art/stages/nehemiah-builder.webp",
+    "marks": "“Then said I unto them, Ye see the distress that we are in, how Jerusalem lieth waste, and the gates thereof are burned with fire: come, and let us…” (Neh 2:17)"
    }
+  ],
+  "verses": [
+   "Ezra.2.2",
+   "Neh.1.1",
+   "Neh.7.7",
+   "Neh.8.9",
+   "Neh.8.10",
+   "Neh.10.1",
+   "Neh.12.26",
+   "Neh.12.47"
+  ],
+  "nameVerses": [
+   "Ezra.2.2",
+   "Neh.1.1",
+   "Neh.7.7",
+   "Neh.8.9",
+   "Neh.8.10",
+   "Neh.10.1",
+   "Neh.12.26",
+   "Neh.12.47"
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
  },
- "nahum": {
-  "id": "nahum",
-  "name": "Nahum",
-  "title": "Prophet",
+ "neri": {
+  "id": "neri",
+  "name": "Neri",
+  "title": "Ancestor of Jesus",
   "names": [
-   "Nahum"
+   "Neri"
   ],
   "aliases": [],
-  "role": "prophet",
-  "meaning": "Comforter; penitent",
-  "summary": "Prophet against Nineveh.",
-  "testament": "OT",
-  "era": "Kingdom",
-  "books": [
-   "Nah"
-  ],
-  "family": [],
-  "timeline": [
-   {
-    "ref": "Nah.1.1",
-    "label": "The book of the vision of Nahum the Elkoshite"
-   }
-  ],
-  "easton": "Nahum",
-  "eastonSense": null,
-  "nave": "Nahum",
-  "keyRefs": [
-   "Nah.1.1"
-  ],
-  "label": "",
-  "verses": [
-   "Nah.1.1"
-  ],
-  "nameVerses": [
-   "Nah.1.1"
-  ],
-  "lifeStages": [
-   {
-    "id": "life",
-    "label": "As Scripture tells it",
-    "marks": "“The burden of Nineveh. The book of the vision of Nahum the Elkoshite.” (Nah 1:1)"
-   }
-  ],
-  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
- },
- "naaman": {
-  "id": "naaman",
-  "name": "Naaman",
-  "title": "Commander",
-  "names": [
-   "Naaman"
-  ],
-  "aliases": [],
-  "role": "commander",
-  "meaning": "Pleasantness",
-  "summary": "Syrian commander healed of leprosy.",
-  "testament": "OT",
-  "era": "Kingdom",
-  "books": [
-   "2Kgs",
-   "Luke"
-  ],
-  "family": [],
-  "timeline": [
-   {
-    "ref": "Luke.4.27",
-    "label": "None of them was cleansed…"
-   }
-  ],
-  "easton": "Naaman",
-  "eastonSense": null,
-  "nave": "Naaman",
-  "keyRefs": [
-   "Luke.4.27"
-  ],
-  "label": "",
-  "verses": [
-   "2Kgs.5.1",
-   "2Kgs.5.2",
-   "2Kgs.5.4",
-   "2Kgs.5.5",
-   "2Kgs.5.6",
-   "2Kgs.5.9",
-   "2Kgs.5.11",
-   "2Kgs.5.13",
-   "2Kgs.5.14",
-   "2Kgs.5.15",
-   "2Kgs.5.16",
-   "2Kgs.5.17",
-   "2Kgs.5.19",
-   "2Kgs.5.20",
-   "2Kgs.5.21",
-   "2Kgs.5.23",
-   "2Kgs.5.27",
-   "Luke.4.27"
-  ],
-  "nameVerses": [
-   "2Kgs.5.1",
-   "2Kgs.5.2",
-   "2Kgs.5.4",
-   "2Kgs.5.5",
-   "2Kgs.5.6",
-   "2Kgs.5.9",
-   "2Kgs.5.11",
-   "2Kgs.5.13",
-   "2Kgs.5.14",
-   "2Kgs.5.15",
-   "2Kgs.5.16",
-   "2Kgs.5.17",
-   "2Kgs.5.19",
-   "2Kgs.5.20",
-   "2Kgs.5.21",
-   "2Kgs.5.23",
-   "2Kgs.5.27",
-   "Luke.4.27"
-  ],
-  "lifeStages": [
-   {
-    "id": "life",
-    "label": "As Scripture tells it",
-    "marks": "“And many lepers were in Israel in the time of Eliseus the prophet; and none of them was cleansed, saving Naaman the Syrian.” (Luke 4:27); “Now Naaman, captain of the host of the king of Syria, was a great man with his master, and honourable, because by him the Lord had given deliverance…” (2 Kgs 5:1)"
-   }
-  ],
-  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
- },
- "nathanael": {
-  "id": "nathanael",
-  "name": "Nathanael",
-  "title": "Disciple of Jesus",
-  "names": [
-   "Nathanael"
-  ],
-  "aliases": [],
-  "role": "Disciple of Jesus",
-  "meaning": "The gift of God",
-  "summary": "Brought to Jesus by Philip; Jesus called him an Israelite in whom is no guile (John 1:45–49).",
+  "role": "Ancestor of Jesus",
+  "meaning": "",
+  "summary": "Son of Melchi and father of Salathiel (Shealtiel) in Luke's genealogy of Jesus Christ (Luke 3:27-28).",
   "testament": "NT",
   "era": "Gospels",
   "books": [
-   "John"
-  ],
-  "family": [],
-  "timeline": [
-   {
-    "ref": "John.1.45",
-    "label": "Philip findeth Nathanael, and saith unto him…"
-   },
-   {
-    "ref": "John.21.2",
-    "label": "There were together Simon Peter…"
-   }
-  ],
-  "easton": "Nathanael",
-  "eastonSense": null,
-  "nave": "Nathanael",
-  "keyRefs": [
-   "John.1.45",
-   "John.21.2"
-  ],
-  "label": "",
-  "verses": [
-   "John.1.45",
-   "John.1.46",
-   "John.1.47",
-   "John.1.48",
-   "John.1.49",
-   "John.21.2"
-  ],
-  "nameVerses": [
-   "John.1.45",
-   "John.1.46",
-   "John.1.47",
-   "John.1.48",
-   "John.1.49",
-   "John.21.2"
-  ],
-  "lifeStages": [
-   {
-    "id": "life",
-    "label": "As Scripture tells it",
-    "marks": "“Philip findeth Nathanael, and saith unto him, We have found him, of whom Moses in the law, and the prophets, did write, Jesus of Nazareth, the son of…” (John 1:45); “There were together Simon Peter, and Thomas called Didymus, and Nathanael of Cana in Galilee, and the sons of Zebedee, and two other of his disciples.” (John 21:2)"
-   }
-  ],
-  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
- },
- "nahor": {
-  "id": "nahor",
-  "name": "Nahor",
-  "title": "Brother of Abraham",
-  "names": [
-   "Nahor"
-  ],
-  "aliases": [],
-  "role": "Brother of Abraham",
-  "meaning": "Hoarse; dry; hot",
-  "summary": "Brother of Abram whose family stayed in Mesopotamia; his granddaughter Rebekah became Isaac's wife (Gen 11, 22, 24).",
-  "testament": "OT",
-  "era": "Patriarchs",
-  "books": [
-   "Gen",
-   "Josh"
+   "Luke"
   ],
   "family": [
    {
-    "id": "abraham",
-    "rel": "Brother"
+    "rel": "Father",
+    "id": "melchi-addi"
    },
    {
-    "id": "terah",
-    "rel": "Father"
+    "rel": "Son",
+    "id": "shealtiel-luke"
    }
   ],
   "timeline": [
    {
-    "ref": "Gen.11.1",
-    "label": "The whole earth was of one language…"
-   },
-   {
-    "ref": "Gen.11.27",
-    "label": "Terah begat Abram, Nahor, and Haran…"
-   },
-   {
-    "ref": "Gen.11.29",
-    "label": "Abram and Nahor took them wives…"
-   },
-   {
-    "ref": "Gen.22.1",
-    "label": "It came to pass after these things…"
-   },
-   {
-    "ref": "Gen.22.20",
-    "label": "It came to pass after these things…"
-   },
-   {
-    "ref": "Gen.24.1",
-    "label": "Abraham was old, and well stricken in age…"
-   },
-   {
-    "ref": "Gen.24.24",
-    "label": "She said unto him, I am the daughter of Bethuel the…"
-   },
-   {
-    "ref": "Gen.31.55",
-    "label": "Early in the morning Laban rose up…"
+    "ref": "Luke.3.27",
+    "label": "Which was the son of Joanna, which was the son of Rhesa, which was the son of Zorobabel…"
    }
   ],
-  "easton": "Nahor",
+  "easton": null,
   "eastonSense": null,
-  "nave": "Nahor",
+  "nave": null,
   "keyRefs": [
-   "Gen.11.1",
-   "Gen.22.1",
-   "Gen.24.1",
-   "Gen.11.26",
-   "Gen.11.27"
+   "Luke.3.27"
   ],
   "label": "",
   "verses": [
-   "Gen.11.26",
-   "Gen.11.27",
-   "Gen.11.29",
-   "Gen.22.20",
-   "Gen.22.23",
-   "Gen.22.24",
-   "Gen.24.10",
-   "Gen.24.15",
-   "Gen.24.24",
-   "Gen.24.47",
-   "Gen.29.5",
-   "Gen.31.53",
-   "Josh.24.2"
+   "Luke.3.27"
   ],
   "nameVerses": [
-   "Gen.11.26",
-   "Gen.11.27",
-   "Gen.11.29",
-   "Gen.22.20",
-   "Gen.22.23",
-   "Gen.22.24",
-   "Gen.24.10",
-   "Gen.24.15",
-   "Gen.24.24",
-   "Gen.24.47",
-   "Gen.29.5",
-   "Gen.31.53",
-   "Josh.24.2"
-  ],
-  "quoteRef": "Gen.11.26",
-  "lifeStages": [
-   {
-    "id": "life",
-    "label": "As Scripture tells it",
-    "marks": "“Now these are the generations of Terah: Terah begat Abram, Nahor, and Haran; and Haran begat Lot.” (Gen 11:27)"
-   }
-  ],
-  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
- },
- "naboth": {
-  "id": "naboth",
-  "name": "Naboth",
-  "title": "Owner of a vineyard",
-  "names": [
-   "Naboth"
-  ],
-  "aliases": [],
-  "role": "Owner of a vineyard",
-  "meaning": "Words; prophecies",
-  "summary": "Jezreelite stoned on Jezebel's false charges so Ahab could take his vineyard (1Kgs 21).",
-  "testament": "OT",
-  "era": "Kingdom",
-  "books": [
-   "1Kgs",
-   "2Kgs"
-  ],
-  "family": [
-   {
-    "id": "ahab",
-    "rel": "Killed for"
-   },
-   {
-    "id": "jezebel",
-    "rel": "Killed for"
-   }
-  ],
-  "timeline": [
-   {
-    "ref": "1Kgs.21.1",
-    "label": "It came to pass after these things…"
-   },
-   {
-    "ref": "1Kgs.21.2",
-    "label": "Ahab spake unto Naboth, saying…"
-   },
-   {
-    "ref": "1Kgs.21.17",
-    "label": "The word of the Lord came to Elijah the Tishbite…"
-   },
-   {
-    "ref": "1Kgs.21.19",
-    "label": "Thou shalt speak unto him…"
-   },
-   {
-    "ref": "1Kgs.21.28",
-    "label": "The word of the Lord came to Elijah the Tishbite…"
-   },
-   {
-    "ref": "1Kgs.21.29",
-    "label": "Seest thou how Ahab humbleth himself before me? because he humbleth…"
-   },
-   {
-    "ref": "2Kgs.9.21",
-    "label": "Joram king of Israel and Ahaziah king of Judah went out…"
-   },
-   {
-    "ref": "2Kgs.9.25",
-    "label": "Said Jehu to Bidkar his captain…"
-   }
-  ],
-  "easton": "Naboth",
-  "eastonSense": null,
-  "nave": "Naboth",
-  "keyRefs": [
-   "1Kgs.21.1",
-   "1Kgs.21.2",
-   "1Kgs.21.19",
-   "1Kgs.21.17",
-   "1Kgs.21.28",
-   "1Kgs.21.29"
-  ],
-  "label": "",
-  "verses": [
-   "1Kgs.21.1",
-   "1Kgs.21.2",
-   "1Kgs.21.3",
-   "1Kgs.21.4",
-   "1Kgs.21.6",
-   "1Kgs.21.7",
-   "1Kgs.21.8",
-   "1Kgs.21.9",
-   "1Kgs.21.11",
-   "1Kgs.21.12",
-   "1Kgs.21.13",
-   "1Kgs.21.14",
-   "1Kgs.21.15",
-   "1Kgs.21.16",
-   "1Kgs.21.18",
-   "1Kgs.21.19",
-   "2Kgs.9.21",
-   "2Kgs.9.25",
-   "2Kgs.9.26"
-  ],
-  "nameVerses": [
-   "1Kgs.21.1",
-   "1Kgs.21.2",
-   "1Kgs.21.3",
-   "1Kgs.21.4",
-   "1Kgs.21.6",
-   "1Kgs.21.7",
-   "1Kgs.21.8",
-   "1Kgs.21.9",
-   "1Kgs.21.11",
-   "1Kgs.21.12",
-   "1Kgs.21.13",
-   "1Kgs.21.14",
-   "1Kgs.21.15",
-   "1Kgs.21.16",
-   "1Kgs.21.18",
-   "1Kgs.21.19",
-   "2Kgs.9.21",
-   "2Kgs.9.25",
-   "2Kgs.9.26"
+   "Luke.3.27"
   ],
   "lifeStages": [
    {
     "id": "life",
     "label": "As Scripture tells it",
-    "marks": "“And it came to pass after these things, that Naboth the Jezreelite had a vineyard, which was in Jezreel, hard by the palace of Ahab king of Samaria.” (1 Kgs 21:1); “And Ahab spake unto Naboth, saying, Give me thy vineyard, that I may have it for a garden of herbs, because it is near unto my house: and I will give…” (1 Kgs 21:2)"
-   }
-  ],
-  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
- },
- "nimrod": {
-  "id": "nimrod",
-  "name": "Nimrod",
-  "title": "Mighty hunter",
-  "names": [
-   "Nimrod"
-  ],
-  "aliases": [],
-  "role": "Mighty hunter",
-  "meaning": "Rebellion (but probably an unknown Assyrian word)",
-  "summary": "Mighty hunter before the LORD, whose kingdom began at Babel (Gen 10:8–10).",
-  "testament": "OT",
-  "era": "Before the Flood",
-  "books": [
-   "Gen",
-   "Mic",
-   "1Chr"
-  ],
-  "family": [],
-  "timeline": [
-   {
-    "ref": "Gen.10.8",
-    "label": "Cush begat Nimrod: he began to be a mighty one in…"
-   },
-   {
-    "ref": "Gen.10.9",
-    "label": "Wherefore it is said, Even as Nimrod the mighty hunter before…"
-   },
-   {
-    "ref": "Mic.5.6",
-    "label": "They shall waste the land of Assyria with the sword…"
-   }
-  ],
-  "easton": "Nimrod",
-  "eastonSense": null,
-  "nave": "Nimrod",
-  "keyRefs": [
-   "Gen.10.8",
-   "Gen.10.9"
-  ],
-  "label": "",
-  "verses": [
-   "Gen.10.8",
-   "Gen.10.9",
-   "1Chr.1.10",
-   "Mic.5.6"
-  ],
-  "nameVerses": [
-   "Gen.10.8",
-   "Gen.10.9",
-   "1Chr.1.10",
-   "Mic.5.6"
-  ],
-  "lifeStages": [
-   {
-    "id": "life",
-    "label": "As Scripture tells it",
-    "marks": "“And Cush begat Nimrod: he began to be a mighty one in the earth.” (Gen 10:8); “He was a mighty hunter before the Lord: wherefore it is said, Even as Nimrod the mighty hunter before the Lord.” (Gen 10:9)"
-   }
-  ],
-  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
- },
- "nabal": {
-  "id": "nabal",
-  "name": "Nabal",
-  "title": "Husband of Abigail",
-  "names": [
-   "Nabal"
-  ],
-  "aliases": [],
-  "role": "Husband of Abigail",
-  "meaning": "Fool; senseless",
-  "summary": "Wealthy but harsh man of Carmel who insulted David; Abigail's wisdom saved his household (1Sam 25).",
-  "testament": "OT",
-  "era": "Kingdom",
-  "books": [
-   "1Sam"
-  ],
-  "family": [
-   {
-    "id": "abigail",
-    "rel": "Wife"
-   },
-   {
-    "id": "david",
-    "rel": "Insulted"
-   }
-  ],
-  "timeline": [
-   {
-    "ref": "1Sam.25.1",
-    "label": "Samuel died; and all the Israelites were gathered together…"
-   },
-   {
-    "ref": "1Sam.25.2",
-    "label": "There was a man in Maon…"
-   },
-   {
-    "ref": "1Sam.25.10",
-    "label": "Nabal answered David’s servants, and said…"
-   },
-   {
-    "ref": "1Sam.25.11",
-    "label": "Shall I then take my bread…"
-   },
-   {
-    "ref": "1Sam.25.37",
-    "label": "It came to pass in the morning…"
-   },
-   {
-    "ref": "1Sam.25.38",
-    "label": "It came to pass about ten days after…"
-   }
-  ],
-  "easton": "Nabal",
-  "eastonSense": null,
-  "nave": "Nabal",
-  "keyRefs": [
-   "1Sam.25.1",
-   "1Sam.25.10",
-   "1Sam.25.11",
-   "1Sam.25.37",
-   "1Sam.25.38",
-   "1Sam.25.2"
-  ],
-  "label": "",
-  "verses": [
-   "1Sam.25.3",
-   "1Sam.25.4",
-   "1Sam.25.5",
-   "1Sam.25.9",
-   "1Sam.25.10",
-   "1Sam.25.14",
-   "1Sam.25.19",
-   "1Sam.25.22",
-   "1Sam.25.25",
-   "1Sam.25.26",
-   "1Sam.25.34",
-   "1Sam.25.36",
-   "1Sam.25.37",
-   "1Sam.25.38",
-   "1Sam.25.39",
-   "1Sam.27.3",
-   "1Sam.30.5"
-  ],
-  "nameVerses": [
-   "1Sam.25.3",
-   "1Sam.25.4",
-   "1Sam.25.5",
-   "1Sam.25.9",
-   "1Sam.25.10",
-   "1Sam.25.14",
-   "1Sam.25.19",
-   "1Sam.25.22",
-   "1Sam.25.25",
-   "1Sam.25.26",
-   "1Sam.25.34",
-   "1Sam.25.36",
-   "1Sam.25.37",
-   "1Sam.25.38",
-   "1Sam.25.39",
-   "1Sam.27.3",
-   "1Sam.30.5"
-  ],
-  "quoteRef": "1Sam.25.3",
-  "lifeStages": [
-   {
-    "id": "life",
-    "label": "As Scripture tells it",
-    "marks": "“And Nabal answered David’s servants, and said, Who is David? and who is the son of Jesse? there be many servants now a days that break away every man…” (1 Sam 25:10); “But it came to pass in the morning, when the wine was gone out of Nabal, and his wife had told him these things, that his heart died within him, and…” (1 Sam 25:37)"
-   }
-  ],
-  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
- },
- "nympha": {
-  "id": "nympha",
-  "name": "Nymphas",
-  "title": "Host of a church",
-  "names": [
-   "Nymphas"
-  ],
-  "aliases": [],
-  "role": "Host of a church",
-  "meaning": "Spouse; bridegroom",
-  "summary": "Believer in whose house a church met (Col 4:15).",
-  "testament": "NT",
-  "era": "Church",
-  "books": [
-   "Col"
-  ],
-  "family": [],
-  "timeline": [
-   {
-    "ref": "Col.4.15",
-    "label": "Salute the brethren which are in Laodicea…"
-   }
-  ],
-  "easton": "Nymphas",
-  "eastonSense": null,
-  "nave": "Nymphas",
-  "keyRefs": [
-   "Col.4.15"
-  ],
-  "label": "",
-  "verses": [
-   "Col.4.15"
-  ],
-  "nameVerses": [
-   "Col.4.15"
-  ],
-  "lifeStages": [
-   {
-    "id": "life",
-    "label": "As Scripture tells it",
-    "marks": "“Salute the brethren which are in Laodicea, and Nymphas, and the church which is in his house.” (Col 4:15)"
+    "marks": "“Which was the son of Joanna, which was the son of Rhesa, which was the son of Zorobabel, which was the son of Salathiel, which was the son of Neri,” (Luke 3:27)"
    }
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
@@ -1364,6 +1685,113 @@
     "id": "life",
     "label": "As Scripture tells it",
     "marks": "“And the saying pleased the whole multitude: and they chose Stephen, a man full of faith and of the Holy Ghost, and Philip, and Prochorus, and Nicanor, and Timon, and Parmenas, and Nicolas a proselyte of Antioch:” (Acts 6:5)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "nimrod": {
+  "id": "nimrod",
+  "name": "Nimrod",
+  "title": "Mighty hunter",
+  "names": [
+   "Nimrod"
+  ],
+  "aliases": [],
+  "role": "Mighty hunter",
+  "meaning": "Rebellion (but probably an unknown Assyrian word)",
+  "summary": "Mighty hunter before the LORD, whose kingdom began at Babel (Gen 10:8–10).",
+  "testament": "OT",
+  "era": "Before the Flood",
+  "books": [
+   "Gen",
+   "Mic",
+   "1Chr"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "Gen.10.8",
+    "label": "Cush begat Nimrod: he began to be a mighty one in…"
+   },
+   {
+    "ref": "Gen.10.9",
+    "label": "Wherefore it is said, Even as Nimrod the mighty hunter before…"
+   },
+   {
+    "ref": "Mic.5.6",
+    "label": "They shall waste the land of Assyria with the sword…"
+   }
+  ],
+  "easton": "Nimrod",
+  "eastonSense": null,
+  "nave": "Nimrod",
+  "keyRefs": [
+   "Gen.10.8",
+   "Gen.10.9"
+  ],
+  "label": "",
+  "verses": [
+   "Gen.10.8",
+   "Gen.10.9",
+   "1Chr.1.10",
+   "Mic.5.6"
+  ],
+  "nameVerses": [
+   "Gen.10.8",
+   "Gen.10.9",
+   "1Chr.1.10",
+   "Mic.5.6"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And Cush begat Nimrod: he began to be a mighty one in the earth.” (Gen 10:8); “He was a mighty hunter before the Lord: wherefore it is said, Even as Nimrod the mighty hunter before the Lord.” (Gen 10:9)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "nympha": {
+  "id": "nympha",
+  "name": "Nymphas",
+  "title": "Host of a church",
+  "names": [
+   "Nymphas"
+  ],
+  "aliases": [],
+  "role": "Host of a church",
+  "meaning": "Spouse; bridegroom",
+  "summary": "Believer in whose house a church met (Col 4:15).",
+  "testament": "NT",
+  "era": "Church",
+  "books": [
+   "Col"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "Col.4.15",
+    "label": "Salute the brethren which are in Laodicea…"
+   }
+  ],
+  "easton": "Nymphas",
+  "eastonSense": null,
+  "nave": "Nymphas",
+  "keyRefs": [
+   "Col.4.15"
+  ],
+  "label": "",
+  "verses": [
+   "Col.4.15"
+  ],
+  "nameVerses": [
+   "Col.4.15"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“Salute the brethren which are in Laodicea, and Nymphas, and the church which is in his house.” (Col 4:15)"
    }
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."

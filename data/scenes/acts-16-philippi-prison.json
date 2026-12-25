@@ -1,0 +1,362 @@
+{
+ "id": "acts-16-philippi-prison",
+ "version": 1,
+ "title": "Paul and Silas in Philippi",
+ "ref": "Acts 16:16 – 16:40",
+ "deepLink": "#/scene/acts-16-philippi-prison",
+ "picker": "beats",
+ "end": {
+  "eyebrow": "Acts 16:16 – 16:40",
+  "title": "Believe on the Lord Jesus Christ, and thou shalt be saved",
+  "read": "Read Acts 16"
+ },
+ "book": "Acts",
+ "bookName": "Acts",
+ "shots": [
+  {
+   "id": "b1",
+   "label": "The Damsel with a Spirit of Divination",
+   "sub": "Acts 16:16–18",
+   "art": "art/philippi-prison/philippi-prison-b1.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Acts.16.16",
+    "Acts.16.17",
+    "Acts.16.18"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    8,
+    92,
+    88
+   ]
+  },
+  {
+   "id": "b2",
+   "label": "Drawn into the Marketplace",
+   "sub": "Acts 16:19–21",
+   "art": "art/philippi-prison/philippi-prison-b2.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Acts.16.19",
+    "Acts.16.20",
+    "Acts.16.21"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    10,
+    92,
+    86
+   ]
+  },
+  {
+   "id": "b3",
+   "label": "Cast into the Inner Prison",
+   "sub": "Acts 16:22–24",
+   "art": "art/philippi-prison/philippi-prison-b3.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Acts.16.22",
+    "Acts.16.23",
+    "Acts.16.24"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    10,
+    92,
+    86
+   ]
+  },
+  {
+   "id": "b4",
+   "label": "Prayers and Praises at Midnight",
+   "sub": "Acts 16:25",
+   "art": "art/philippi-prison/philippi-prison-b4.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Acts.16.25"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    10,
+    92,
+    86
+   ]
+  },
+  {
+   "id": "b5",
+   "label": "A Great Earthquake",
+   "sub": "Acts 16:26",
+   "art": "art/philippi-prison/philippi-prison-b5.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Acts.16.26"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    10,
+    92,
+    86
+   ]
+  },
+  {
+   "id": "b6",
+   "label": "Do Thyself No Harm",
+   "sub": "Acts 16:27–28",
+   "art": "art/philippi-prison/philippi-prison-b6.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Acts.16.27",
+    "Acts.16.28"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    10,
+    92,
+    86
+   ]
+  },
+  {
+   "id": "b7",
+   "label": "What Must I Do to Be Saved?",
+   "sub": "Acts 16:29–31",
+   "art": "art/philippi-prison/philippi-prison-b7.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Acts.16.29",
+    "Acts.16.30",
+    "Acts.16.31"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    10,
+    92,
+    86
+   ]
+  },
+  {
+   "id": "b8",
+   "label": "Washed, Baptized, and Rejoicing",
+   "sub": "Acts 16:32–34",
+   "art": "art/philippi-prison/philippi-prison-b8.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Acts.16.32",
+    "Acts.16.33",
+    "Acts.16.34"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    10,
+    92,
+    86
+   ]
+  },
+  {
+   "id": "b9",
+   "label": "Let Them Come Themselves",
+   "sub": "Acts 16:35–37",
+   "art": "art/philippi-prison/philippi-prison-b9.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Acts.16.35",
+    "Acts.16.36",
+    "Acts.16.37"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    10,
+    92,
+    86
+   ]
+  },
+  {
+   "id": "b10",
+   "label": "Into the House of Lydia",
+   "sub": "Acts 16:38–40",
+   "art": "art/philippi-prison/philippi-prison-b10.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Acts.16.38",
+    "Acts.16.39",
+    "Acts.16.40"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    10,
+    92,
+    86
+   ]
+  }
+ ]
+}

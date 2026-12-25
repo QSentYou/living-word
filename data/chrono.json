@@ -1,1 +1,3792 @@
-{"lanes":[["begin","Before the flood"],["patri","Patriarchs"],["exod","Exodus"],["judg","Judges"],["uk","United kingdom"],["judah","Kings of Judah"],["israel","Kings of Israel"],["proph","Prophets"],["exile","Exile"],["return","Return"],["nt","New Testament"]],"people":[{"id":"adam","name":"Adam","lane":"begin","b":4004,"d":3074,"note":"Lived 930 years (Gen 5:5)","p":"adam"},{"id":"seth","name":"Seth","lane":"begin","b":3874,"d":2962,"note":"Lived 912 years (Gen 5:8)","p":"seth"},{"id":"enos","name":"Enos","lane":"begin","b":3769,"d":2864,"note":"Lived 905 years (Gen 5:11)","p":"enos"},{"id":"cainan","name":"Cainan","lane":"begin","b":3679,"d":2769,"note":"Lived 910 years (Gen 5:14)","p":null},{"id":"mahalaleel","name":"Mahalaleel","lane":"begin","b":3609,"d":2714,"note":"Lived 895 years (Gen 5:17)","p":null},{"id":"jared","name":"Jared","lane":"begin","b":3544,"d":2582,"note":"Lived 962 years (Gen 5:20)","p":null},{"id":"enoch","name":"Enoch","lane":"begin","b":3382,"d":3017,"note":"Walked with God; 365 years (Gen 5:23-24)","p":"enoch"},{"id":"methuselah","name":"Methuselah","lane":"begin","b":3317,"d":2348,"note":"Lived 969 years (Gen 5:27)","p":null},{"id":"lamech","name":"Lamech","lane":"begin","b":3130,"d":2353,"note":"Lived 777 years (Gen 5:31)","p":"lamech"},{"id":"noah","name":"Noah","lane":"begin","b":2948,"d":1998,"note":"Lived 950 years (Gen 9:29)","p":"noah"},{"id":"shem","name":"Shem","lane":"begin","b":2446,"d":1846,"note":"Lived 600 years (Gen 11:10-11)","p":"shem"},{"id":"abraham","name":"Abraham","lane":"patri","b":1996,"d":1821,"note":"Lived 175 years (Gen 25:7)","p":"abraham"},{"id":"isaac","name":"Isaac","lane":"patri","b":1896,"d":1716,"note":"Lived 180 years (Gen 35:28)","p":"isaac"},{"id":"jacob","name":"Jacob","lane":"patri","b":1836,"d":1689,"note":"Lived 147 years (Gen 47:28)","p":"jacob"},{"id":"joseph","name":"Joseph","lane":"patri","b":1745,"d":1635,"note":"Lived 110 years (Gen 50:26)","p":"joseph"},{"id":"job","name":"Job","lane":"patri","b":1520,"d":null,"note":"Date uncertain","p":null},{"id":"moses","name":"Moses","lane":"exod","b":1571,"d":1451,"note":"Lived 120 years (Deut 34:7)","p":"moses"},{"id":"aaron","name":"Aaron","lane":"exod","b":1574,"d":1451,"note":"Lived 123 years (Num 33:39)","p":"aaron"},{"id":"joshua","name":"Joshua","lane":"exod","b":1530,"d":1420,"note":"Lived 110 years (Josh 24:29)","p":"joshua"},{"id":"deborah","name":"Deborah","lane":"judg","b":1250,"d":null,"note":"Date uncertain","p":"deborah"},{"id":"gideon","name":"Gideon","lane":"judg","b":1240,"d":null,"note":"Date uncertain","p":"gideon"},{"id":"samson","name":"Samson","lane":"judg","b":1120,"d":null,"note":"Date uncertain","p":"samson"},{"id":"ruth","name":"Ruth","lane":"judg","b":1160,"d":null,"note":"Date uncertain","p":"ruth"},{"id":"samuel","name":"Samuel","lane":"judg","b":1100,"d":1015,"note":"","p":"samuel"},{"id":"saul","name":"Saul","lane":"uk","b":1080,"d":1055,"note":"Reigned about 40 years","p":"saul-king"},{"id":"david","name":"David","lane":"uk","b":1040,"d":970,"note":"Reigned 40 years (2 Sam 5:4)","p":"david"},{"id":"solomon","name":"Solomon","lane":"uk","b":990,"d":930,"note":"Reigned 40 years (1 Kgs 11:42)","p":"solomon"},{"id":"rehoboam","name":"Rehoboam","lane":"judah","b":975,"d":913,"note":"","p":"rehoboam"},{"id":"abijah","name":"Abijah","lane":"judah","b":913,"d":911,"note":"","p":null},{"id":"asa","name":"Asa","lane":"judah","b":911,"d":870,"note":"","p":"asa"},{"id":"jehoshaphat","name":"Jehoshaphat","lane":"judah","b":870,"d":848,"note":"","p":"jehoshaphat"},{"id":"jehoram","name":"Jehoram","lane":"judah","b":848,"d":841,"note":"","p":"jehoram-judah"},{"id":"ahaziah","name":"Ahaziah","lane":"judah","b":841,"d":841,"note":"","p":"ahaziah-judah"},{"id":"athaliah","name":"Athaliah","lane":"judah","b":841,"d":835,"note":"","p":"athaliah"},{"id":"joash","name":"Joash","lane":"judah","b":835,"d":796,"note":"","p":"joash-judah"},{"id":"amaziah","name":"Amaziah","lane":"judah","b":796,"d":767,"note":"","p":"amaziah"},{"id":"uzziah","name":"Uzziah","lane":"judah","b":767,"d":740,"note":"","p":"uzziah"},{"id":"jotham","name":"Jotham","lane":"judah","b":740,"d":732,"note":"","p":null},{"id":"ahaz","name":"Ahaz","lane":"judah","b":732,"d":716,"note":"","p":"ahaz"},{"id":"hezekiah","name":"Hezekiah","lane":"judah","b":716,"d":687,"note":"","p":"hezekiah"},{"id":"manasseh","name":"Manasseh","lane":"judah","b":687,"d":642,"note":"","p":"manasseh-king"},{"id":"amon","name":"Amon","lane":"judah","b":642,"d":640,"note":"","p":"amon-king"},{"id":"josiah","name":"Josiah","lane":"judah","b":640,"d":609,"note":"","p":"josiah"},{"id":"jehoiakim","name":"Jehoiakim","lane":"judah","b":609,"d":598,"note":"","p":"jehoiakim"},{"id":"zedekiah","name":"Zedekiah","lane":"judah","b":597,"d":586,"note":"","p":"zedekiah"},{"id":"jeroboam1","name":"Jeroboam I","lane":"israel","b":931,"d":910,"note":"","p":"jeroboam"},{"id":"baasha","name":"Baasha","lane":"israel","b":909,"d":886,"note":"","p":"baasha"},{"id":"omri","name":"Omri","lane":"israel","b":885,"d":874,"note":"","p":"omri"},{"id":"ahab","name":"Ahab","lane":"israel","b":874,"d":853,"note":"","p":"ahab"},{"id":"jehu","name":"Jehu","lane":"israel","b":841,"d":814,"note":"","p":"jehu"},{"id":"jeroboam2","name":"Jeroboam II","lane":"israel","b":793,"d":753,"note":"","p":null},{"id":"hoshea","name":"Hoshea","lane":"israel","b":732,"d":722,"note":"","p":null},{"id":"elijah","name":"Elijah","lane":"proph","b":875,"d":848,"note":"","p":"elijah"},{"id":"elisha","name":"Elisha","lane":"proph","b":850,"d":800,"note":"","p":"elisha"},{"id":"jonah","name":"Jonah","lane":"proph","b":785,"d":750,"note":"","p":"jonah"},{"id":"amos","name":"Amos","lane":"proph","b":765,"d":750,"note":"","p":"amos"},{"id":"hosea","name":"Hosea","lane":"proph","b":755,"d":715,"note":"","p":"hosea"},{"id":"isaiah","name":"Isaiah","lane":"proph","b":740,"d":681,"note":"","p":"isaiah"},{"id":"micah","name":"Micah","lane":"proph","b":735,"d":700,"note":"","p":"micah"},{"id":"jeremiah","name":"Jeremiah","lane":"proph","b":627,"d":580,"note":"","p":"jeremiah"},{"id":"daniel","name":"Daniel","lane":"exile","b":605,"d":535,"note":"","p":"daniel"},{"id":"ezekiel","name":"Ezekiel","lane":"exile","b":593,"d":570,"note":"","p":"ezekiel"},{"id":"haggai","name":"Haggai","lane":"return","b":520,"d":515,"note":"","p":"haggai"},{"id":"zechariah","name":"Zechariah","lane":"return","b":520,"d":480,"note":"","p":"zechariah-prophet"},{"id":"ezra","name":"Ezra","lane":"return","b":480,"d":440,"note":"","p":"ezra"},{"id":"nehemiah","name":"Nehemiah","lane":"return","b":465,"d":420,"note":"","p":"nehemiah"},{"id":"malachi","name":"Malachi","lane":"return","b":450,"d":400,"note":"","p":"malachi"},{"id":"mary","name":"Mary","lane":"nt","b":20,"d":-50,"note":"","p":"mary"},{"id":"jesus","name":"Jesus","lane":"nt","b":4,"d":-30,"note":"Born about 4 BC","p":"jesus"},{"id":"peter","name":"Peter","lane":"nt","b":-1,"d":-64,"note":"","p":"peter"},{"id":"paul","name":"Paul","lane":"nt","b":-5,"d":-65,"note":"","p":"paul"},{"id":"john","name":"John","lane":"nt","b":-6,"d":-98,"note":"","p":"john"}],"events":[{"name":"Creation","label":"4004 BC","y":4004,"scene":"gen-1-creation","refs":["Gen.1.1-31","Gen.2.1-3"],"people":["adam","eve"],"place":"eden","dating":"traditional"},{"name":"The Flood","label":"2349 BC","y":2349,"scene":"gen-6-noah","refs":["Gen.7.11-24","Gen.8.13-14"],"people":["noah"],"place":"ararat","dating":"traditional"},{"name":"The Tower of Babel","label":"about 2247 BC","y":2247,"scene":"gen-11-babel","refs":["Gen.11.1-9"],"people":["nimrod"],"place":"babylon","dating":"disputed"},{"name":"Abraham called","label":"1921 BC","y":1921,"scene":null,"refs":["Gen.12.1-6"],"people":["abraham","sarah","lot"],"place":"haran","dating":"traditional"},{"name":"Abram rescues Lot","label":"1912 BC","y":1912,"scene":null,"refs":["Gen.14.1-16"],"people":["abraham","lot","melchizedek"],"place":null,"dating":"traditional"},{"name":"Sodom and Gomorrah destroyed","label":"1897 BC","y":1897,"scene":null,"refs":["Gen.19.24-25"],"people":[],"place":"sodom","dating":"traditional"},{"name":"Isaac born","label":"1896 BC","y":1896,"scene":null,"refs":["Gen.21.1-5"],"people":["abraham","sarah","isaac"],"place":null,"dating":"traditional"},{"name":"Abraham offers Isaac","label":"1871 BC","y":1871,"scene":"gen-22-abraham-isaac","refs":["Gen.22.1-14"],"people":["abraham","isaac"],"place":null,"dating":"traditional"},{"name":"Jacob and Esau born","label":"1836 BC","y":1836,"scene":null,"refs":["Gen.25.24-26"],"people":["isaac","rebekah","jacob","esau"],"place":null,"dating":"traditional"},{"name":"Jacob's dream at Bethel","label":"1760 BC","y":1760,"scene":null,"refs":["Gen.28.10-19"],"people":["jacob"],"place":"bethel","dating":"traditional"},{"name":"Joseph sold into Egypt","label":"1728 BC","y":1728,"scene":null,"refs":["Gen.37.23-28"],"people":["joseph"],"place":null,"dating":"traditional"},{"name":"Jacob's family goes down to Egypt","label":"1706 BC","y":1706,"scene":null,"refs":["Gen.46.1-7","Gen.47.11"],"people":["jacob","joseph"],"place":"goshen","dating":"traditional"},{"name":"Moses born","label":"1571 BC","y":1571,"scene":null,"refs":["Exod.2.1-10"],"people":["moses","jochebed","miriam"],"place":null,"dating":"traditional"},{"name":"The burning bush","label":"1491 BC","y":1491,"scene":null,"refs":["Exod.3.1-10"],"people":["moses"],"place":"sinai","dating":"traditional"},{"name":"The Exodus and Red Sea","label":"1491 BC","y":1491,"scene":"exod-14-red-sea","refs":["Exod.12.37-42","Exod.14.21-31"],"people":["moses","aaron"],"place":"red-sea","dating":"disputed"},{"name":"The Law given at Sinai","label":"1491 BC","y":1491,"scene":null,"refs":["Exod.19.1-6","Exod.20.1-17"],"people":["moses"],"place":"sinai","dating":"disputed"},{"name":"Moses dies on Mount Nebo","label":"1451 BC","y":1451,"scene":null,"refs":["Deut.34.1-7"],"people":["moses"],"place":"nebo","dating":"traditional"},{"name":"Israel crosses the Jordan","label":"1451 BC","y":1451,"scene":null,"refs":["Josh.3.14-17","Josh.4.19"],"people":["joshua"],"place":"jordan","dating":"disputed"},{"name":"The fall of Jericho","label":"1451 BC","y":1451,"scene":null,"refs":["Josh.6.1-27"],"people":["joshua","rahab"],"place":"jericho","dating":"disputed"},{"name":"Othniel delivers Israel","label":"1405 BC","y":1405,"scene":null,"refs":["Judg.3.9-11"],"people":["othniel"],"place":null,"dating":"traditional"},{"name":"Deborah and Barak defeat Sisera","label":"1285 BC","y":1285,"scene":null,"refs":["Judg.4.1-24"],"people":["deborah","barak","jael","sisera"],"place":"megiddo","dating":"traditional"},{"name":"Saul made king","label":"1095 BC","y":1095,"scene":null,"refs":["1Sam.10.1","1Sam.10.24"],"people":["saul-king","samuel"],"place":null,"dating":"traditional"},{"name":"Samuel anoints David","label":"1063 BC","y":1063,"scene":null,"refs":["1Sam.16.1-13"],"people":["david","samuel"],"place":"bethlehem","dating":"traditional"},{"name":"Saul dies at Mount Gilboa","label":"1055 BC","y":1055,"scene":null,"refs":["1Sam.31.1-6"],"people":["saul-king","jonathan"],"place":"gilboa","dating":"traditional"},{"name":"David king over Judah at Hebron","label":"1055 BC","y":1055,"scene":null,"refs":["2Sam.2.1-4"],"people":["david"],"place":"hebron","dating":"traditional"},{"name":"David takes Jerusalem and reigns over all Israel","label":"1048 BC","y":1048,"scene":null,"refs":["2Sam.5.1-9"],"people":["david","joab"],"place":"jerusalem","dating":"traditional"},{"name":"Solomon lays the foundation of the Temple","label":"1012 BC","y":1012,"scene":null,"refs":["1Kgs.6.1","1Kgs.6.37"],"people":["solomon"],"place":"jerusalem","dating":"traditional"},{"name":"The kingdom divided","label":"975 BC","y":975,"scene":null,"refs":["1Kgs.12.1-20"],"people":["rehoboam","jeroboam"],"place":"shechem","dating":"disputed"},{"name":"Shishak invades Judah","label":"971 BC","y":971,"scene":null,"refs":["1Kgs.14.25-26","2Chr.12.2-9"],"people":["rehoboam"],"place":"jerusalem","dating":"traditional"},{"name":"Elijah taken up into heaven","label":"896 BC","y":896,"scene":null,"refs":["2Kgs.2.1-11"],"people":["elijah"],"place":null,"dating":"traditional"},{"name":"Jehu anointed king and the house of Ahab ended","label":"884 BC","y":884,"scene":null,"refs":["2Kgs.9.1-10","2Kgs.9.24-27"],"people":["jehu","elisha"],"place":"jezreel","dating":"traditional"},{"name":"Samaria falls to Assyria","label":"721 BC","y":721,"scene":null,"refs":["2Kgs.17.5-6","2Kgs.18.9-11"],"people":[],"place":"samaria","dating":"disputed"},{"name":"Sennacherib invades Judah","label":"713 BC","y":713,"scene":null,"refs":["2Kgs.18.13","2Kgs.19.35-36"],"people":["hezekiah","isaiah","sennacherib"],"place":"jerusalem","dating":"disputed"},{"name":"Josiah killed at Megiddo","label":"610 BC","y":610,"scene":null,"refs":["2Kgs.23.29-30"],"people":["josiah"],"place":"megiddo","dating":"disputed"},{"name":"Daniel and others taken to Babylon","label":"607 BC","y":607,"scene":null,"refs":["Dan.1.1-6"],"people":["daniel","nebuchadnezzar"],"place":"babylon","dating":"disputed"},{"name":"Jehoiachin taken captive to Babylon","label":"599 BC","y":599,"scene":null,"refs":["2Kgs.24.10-16"],"people":["jehoiachin","nebuchadnezzar"],"place":"jerusalem","dating":"disputed"},{"name":"Jerusalem falls and the Temple is burned","label":"588 BC","y":588,"scene":null,"refs":["2Kgs.25.1-10","Jer.52.12-13"],"people":["zedekiah","nebuchadnezzar","jeremiah"],"place":"jerusalem","dating":"disputed"},{"name":"Babylon falls; Belshazzar slain","label":"538 BC","y":538,"scene":null,"refs":["Dan.5.30-31"],"people":["belshazzar","daniel"],"place":"babylon","dating":"disputed"},{"name":"Cyrus' decree and the return from exile","label":"537 BC","y":537,"scene":null,"refs":["Ezra.1.1-5","2Chr.36.22-23"],"people":["cyrus","zerubbabel"],"place":"jerusalem","dating":"disputed"},{"name":"Foundation of the second Temple laid","label":"535 BC","y":535,"scene":null,"refs":["Ezra.3.8-13"],"people":["zerubbabel"],"place":"jerusalem","dating":"traditional"},{"name":"The second Temple finished","label":"515 BC","y":515,"scene":null,"refs":["Ezra.6.15"],"people":["zerubbabel"],"place":"jerusalem","dating":"traditional"},{"name":"Haman's plot against the Jews","label":"514 BC","y":514,"scene":null,"refs":["Esth.3.7-13","Esth.9.1-2"],"people":["esther","mordecai","haman"],"place":"susa","dating":"disputed"},{"name":"Ezra comes to Jerusalem","label":"467 BC","y":467,"scene":null,"refs":["Ezra.7.6-9"],"people":["ezra"],"place":"jerusalem","dating":"disputed"},{"name":"Nehemiah rebuilds the wall of Jerusalem","label":"454 BC","y":454,"scene":null,"refs":["Neh.2.1-8","Neh.6.15"],"people":["nehemiah","artaxerxes"],"place":"jerusalem","dating":"disputed"},{"name":"The Temple rededicated (Hanukkah)","label":"165 BC","y":165,"scene":null,"refs":["John.10.22"],"people":[],"place":"jerusalem","dating":"traditional"},{"name":"Birth of Jesus","label":"5 BC","y":5,"scene":null,"refs":["Luke.2.1-7","Matt.2.1"],"people":["jesus","mary","joseph-husband","herod-great"],"place":"bethlehem","dating":"disputed"},{"name":"Jesus baptized by John","label":"AD 27","y":-26,"scene":null,"refs":["Matt.3.13-17","Luke.3.21-22"],"people":["jesus","john-baptist"],"place":"jordan","dating":"traditional"},{"name":"The crucifixion and resurrection","label":"AD 33","y":-32,"scene":null,"refs":["Matt.27.33-50","Matt.28.1-6"],"people":["jesus","pilate","caiaphas"],"place":"jerusalem","dating":"disputed"},{"name":"The ascension","label":"AD 33","y":-32,"scene":null,"refs":["Acts.1.9-11","Luke.24.50-51"],"people":["jesus"],"place":null,"dating":"traditional"},{"name":"Pentecost: the Spirit poured out","label":"AD 33","y":-32,"scene":null,"refs":["Acts.2.1-4"],"people":["peter"],"place":"jerusalem","dating":"disputed"},{"name":"Stephen martyred","label":"AD 33","y":-32,"scene":null,"refs":["Acts.7.54-60"],"people":["stephen","paul"],"place":"jerusalem","dating":"traditional"},{"name":"Saul converted on the road to Damascus","label":"AD 35","y":-34,"scene":null,"refs":["Acts.9.1-9"],"people":["paul"],"place":"damascus","dating":"traditional"},{"name":"Peter and Cornelius: Gentiles receive the Spirit","label":"AD 40","y":-39,"scene":null,"refs":["Acts.10.1-48"],"people":["peter","cornelius"],"place":"caesarea","dating":"traditional"},{"name":"James the brother of John killed","label":"AD 44","y":-43,"scene":null,"refs":["Acts.12.1-2"],"people":["james-zebedee","peter","herod-agrippa"],"place":"jerusalem","dating":"traditional"},{"name":"The council at Jerusalem","label":"AD 52","y":-51,"scene":null,"refs":["Acts.15.1-29"],"people":["paul","barnabas","peter"],"place":"jerusalem","dating":"traditional"},{"name":"Paul before Gallio at Corinth","label":"AD 54","y":-53,"scene":null,"refs":["Acts.18.12-17"],"people":["paul","gallio"],"place":"corinth","dating":"traditional"},{"name":"Paul arrives in Rome","label":"AD 63","y":-62,"scene":null,"refs":["Acts.28.14-16"],"people":["paul"],"place":null,"dating":"traditional"},{"name":"Jerusalem and the Temple destroyed by Rome","label":"AD 70","y":-69,"scene":null,"refs":["Luke.21.5-6","Matt.24.1-2"],"people":[],"place":"jerusalem","dating":"traditional"}],"tree":{"nodes":[{"id":"adam","name":"Adam","p":"adam","g":"main","eraId":"primeval","era":"begin","refs":["Gen.2.7","Gen.5.5"],"eraPersonId":"adam"},{"id":"seth","name":"Seth","p":"seth","g":"main","eraId":"primeval","era":"begin","refs":["Gen.4.25"],"eraPersonId":"seth"},{"id":"enos","name":"Enos","p":"enos","g":"main","eraId":"primeval","era":"begin","refs":["Gen.4.26"],"eraPersonId":"enos"},{"id":"cainan","name":"Cainan","p":null,"g":"main","eraId":"primeval","era":"begin","refs":["Gen.5.9"],"eraPersonId":"cainan"},{"id":"mahalaleel","name":"Mahalaleel","p":null,"g":"main","eraId":"primeval","era":"begin","refs":["Gen.5.12"],"eraPersonId":"mahalaleel"},{"id":"jared","name":"Jared","p":null,"g":"main","eraId":"primeval","era":"begin","refs":["Gen.5.15"],"eraPersonId":"jared"},{"id":"enoch","name":"Enoch","p":"enoch","g":"main","eraId":"primeval","era":"begin","refs":["Gen.5.21"],"eraPersonId":"enoch"},{"id":"methuselah","name":"Methuselah","p":null,"g":"main","eraId":"primeval","era":"begin","refs":["Gen.5.21"],"eraPersonId":"methuselah"},{"id":"lamech","name":"Lamech","p":"lamech","g":"main","eraId":"primeval","era":"begin","refs":["Gen.5.25"],"eraPersonId":"lamech"},{"id":"noah","name":"Noah","p":"noah","g":"main","eraId":"primeval","era":"begin","refs":["Gen.6.8","Gen.7.11-13"],"eraPersonId":"noah"},{"id":"shem","name":"Shem","p":"shem","g":"main","eraId":"primeval","era":"begin","refs":["Gen.5.32","Gen.7.13"],"eraPersonId":"shem"},{"id":"arphaxad","name":"Arphaxad","p":null,"g":"main","eraId":"patriarchs","era":"patri","refs":["Gen.11.10"]},{"id":"shelah","name":"Shelah","p":null,"g":"main","eraId":"patriarchs","era":"patri","refs":["Gen.11.12"]},{"id":"eber","name":"Eber","p":null,"g":"main","eraId":"patriarchs","era":"patri","refs":["Gen.11.14"]},{"id":"peleg","name":"Peleg","p":null,"g":"main","eraId":"patriarchs","era":"patri","refs":["Gen.11.16"]},{"id":"reu","name":"Reu","p":null,"g":"main","eraId":"patriarchs","era":"patri","refs":["Gen.11.18"]},{"id":"serug","name":"Serug","p":null,"g":"main","eraId":"patriarchs","era":"patri","refs":["Gen.11.20"]},{"id":"nahor","name":"Nahor","p":"nahor","g":"main","eraId":"patriarchs","era":"patri","refs":["Gen.11.27","Gen.11.29"],"eraPersonId":"nahor"},{"id":"terah","name":"Terah","p":"terah","g":"main","eraId":"patriarchs","era":"patri","refs":["Gen.11.27","Gen.11.31"],"eraPersonId":"terah"},{"id":"abraham","name":"Abraham","p":"abraham","g":"main","eraId":"patriarchs","era":"patri","refs":["Gen.12.1-4"],"eraPersonId":"abraham"},{"id":"isaac","name":"Isaac","p":"isaac","g":"main","eraId":"patriarchs","era":"patri","refs":["Gen.21.2-3"],"eraPersonId":"isaac"},{"id":"jacob","name":"Jacob","p":"jacob","g":"main","eraId":"patriarchs","era":"patri","refs":["Gen.25.26"],"eraPersonId":"jacob"},{"id":"judah","name":"Judah","p":"judah","g":"main","eraId":"patriarchs","era":"patri","refs":["Gen.29.35"],"eraPersonId":"judah"},{"id":"perez","name":"Perez","p":null,"g":"main","eraId":"patriarchs","era":"patri","refs":["Gen.38.29"]},{"id":"hezron","name":"Hezron","p":null,"g":"main"},{"id":"ram","name":"Ram","p":null,"g":"main"},{"id":"amminadab","name":"Amminadab","p":null,"g":"main"},{"id":"nahshon","name":"Nahshon","p":null,"g":"main"},{"id":"salmon","name":"Salmon","p":null,"g":"main"},{"id":"boaz","name":"Boaz","p":"boaz","g":"main","eraId":"judges","era":"judg","refs":["Ruth.2.1"],"eraPersonId":"boaz"},{"id":"obed","name":"Obed","p":null,"g":"main","eraId":"judges","era":"judg","refs":["Ruth.4.17"],"eraPersonId":"obed"},{"id":"jesse","name":"Jesse","p":"jesse","g":"main","eraId":"united-kingdom","era":"uk","refs":["1Sam.17.12"],"eraPersonId":"jesse"},{"id":"david","name":"David","p":"david","g":"main","eraId":"united-kingdom","era":"uk","refs":["1Sam.16.13","2Sam.5.3"],"eraPersonId":"david"},{"id":"eve","name":"Eve","p":"eve","g":"spouse","eraId":"primeval","era":"begin","refs":["Gen.2.22","Gen.3.20"],"eraPersonId":"eve"},{"id":"sarah","name":"Sarah","p":"sarah","g":"spouse","eraId":"patriarchs","era":"patri","refs":["Gen.11.31","Gen.17.15"],"eraPersonId":"sarah"},{"id":"rebekah","name":"Rebekah","p":"rebekah","g":"spouse","eraId":"patriarchs","era":"patri","refs":["Gen.24.67"],"eraPersonId":"rebekah"},{"id":"ruth","name":"Ruth","p":"ruth","g":"spouse","eraId":"judges","era":"judg","refs":["Ruth.1.1","Ruth.4.13"],"eraPersonId":"ruth"},{"id":"bathsheba","name":"Bathsheba","p":"bathsheba","g":"spouse","eraId":"united-kingdom","era":"uk","refs":["2Sam.11.3","2Sam.12.24"],"eraPersonId":"bathsheba"},{"id":"cain","name":"Cain","p":"cain","g":"cain","eraId":"primeval","era":"begin","refs":["Gen.4.1","Gen.4.8"],"eraPersonId":"cain"},{"id":"abel","name":"Abel","p":"abel","g":"cain","eraId":"primeval","era":"begin","refs":["Gen.4.2","Gen.4.8"],"eraPersonId":"abel"},{"id":"cain-enoch","name":"Enoch","p":null,"g":"cain"},{"id":"irad","name":"Irad","p":null,"g":"cain"},{"id":"mehujael","name":"Mehujael","p":null,"g":"cain"},{"id":"methushael","name":"Methushael","p":null,"g":"cain"},{"id":"cain-lamech","name":"Lamech","p":null,"g":"cain"},{"id":"jabal","name":"Jabal","p":null,"g":"cain","eraId":"primeval","era":"begin","refs":["Gen.4.20"],"eraPersonId":"jabal"},{"id":"jubal","name":"Jubal","p":null,"g":"cain","eraId":"primeval","era":"begin","refs":["Gen.4.21"],"eraPersonId":"jubal"},{"id":"tubal-cain","name":"Tubal-cain","p":null,"g":"cain","eraId":"primeval","era":"begin","refs":["Gen.4.22"],"eraPersonId":"tubal-cain"},{"id":"ham","name":"Ham","p":"ham","g":"noah","eraId":"primeval","era":"begin","refs":["Gen.5.32","Gen.7.13"],"eraPersonId":"ham"},{"id":"japheth","name":"Japheth","p":"japheth","g":"noah","eraId":"primeval","era":"begin","refs":["Gen.5.32","Gen.7.13"],"eraPersonId":"japheth"},{"id":"cush","name":"Cush","p":null,"g":"noah"},{"id":"mizraim","name":"Mizraim","p":null,"g":"noah"},{"id":"canaan","name":"Canaan","p":null,"g":"noah"},{"id":"gomer","name":"Gomer","p":null,"g":"noah"},{"id":"magog","name":"Magog","p":null,"g":"noah"},{"id":"javan","name":"Javan","p":null,"g":"noah"},{"id":"nimrod","name":"Nimrod","p":"nimrod","g":"noah","eraId":"patriarchs","era":"patri","refs":["Gen.10.8","Gen.10.10"],"eraPersonId":"nimrod"},{"id":"ishmael","name":"Ishmael","p":"ishmael","g":"abr","eraId":"patriarchs","era":"patri","refs":["Gen.16.15"],"eraPersonId":"ishmael"},{"id":"lot","name":"Lot","p":"lot","g":"abr","eraId":"patriarchs","era":"patri","refs":["Gen.12.4-5","Gen.13.1"],"eraPersonId":"lot"},{"id":"reuben","name":"Reuben","p":"reuben","g":"jacob","eraId":"patriarchs","era":"patri","refs":["Gen.29.32"],"eraPersonId":"reuben"},{"id":"simeon","name":"Simeon","p":"simeon-patriarch","g":"jacob","eraId":"patriarchs","era":"patri","refs":["Gen.29.33"],"eraPersonId":"simeon-patriarch"},{"id":"levi","name":"Levi","p":"levi","g":"jacob","eraId":"patriarchs","era":"patri","refs":["Gen.29.34"],"eraPersonId":"levi"},{"id":"dan","name":"Dan","p":"dan","g":"jacob","eraId":"patriarchs","era":"patri","refs":["Gen.30.6"],"eraPersonId":"dan"},{"id":"naphtali","name":"Naphtali","p":"naphtali","g":"jacob","eraId":"patriarchs","era":"patri","refs":["Gen.30.8"],"eraPersonId":"naphtali"},{"id":"gad","name":"Gad","p":"gad","g":"jacob","eraId":"patriarchs","era":"patri","refs":["Gen.30.11"],"eraPersonId":"gad"},{"id":"asher","name":"Asher","p":"asher","g":"jacob","eraId":"patriarchs","era":"patri","refs":["Gen.30.13"],"eraPersonId":"asher"},{"id":"issachar","name":"Issachar","p":"issachar","g":"jacob","eraId":"patriarchs","era":"patri","refs":["Gen.30.18"],"eraPersonId":"issachar"},{"id":"zebulun","name":"Zebulun","p":"zebulun","g":"jacob","eraId":"patriarchs","era":"patri","refs":["Gen.30.20"],"eraPersonId":"zebulun"},{"id":"joseph","name":"Joseph","p":"joseph","g":"jacob","eraId":"patriarchs","era":"patri","refs":["Gen.37.2","Gen.37.28"],"eraPersonId":"joseph"},{"id":"benjamin","name":"Benjamin","p":"benjamin","g":"jacob","eraId":"patriarchs","era":"patri","refs":["Gen.35.18"],"eraPersonId":"benjamin"},{"id":"dinah","name":"Dinah","p":"dinah","g":"jacob","eraId":"patriarchs","era":"patri","refs":["Gen.30.21","Gen.34.1"],"eraPersonId":"dinah"},{"id":"esau","name":"Esau","p":"esau","g":"jacob","eraId":"patriarchs","era":"patri","refs":["Gen.25.25"],"eraPersonId":"esau"},{"id":"ephraim","name":"Ephraim","p":null,"g":"jacob"},{"id":"manasseh-j","name":"Manasseh","p":null,"g":"jacob"},{"id":"solomon","name":"Solomon","p":"solomon","g":"matt","eraId":"united-kingdom","era":"uk","refs":["1Kgs.1.39","1Kgs.11.42"],"eraPersonId":"solomon"},{"id":"rehoboam","name":"Rehoboam","p":"rehoboam","g":"matt","eraId":"divided-kingdom","refs":["1Kgs.12.1","1Kgs.12.16-20"],"eraPersonId":"rehoboam"},{"id":"abijah","name":"Abijah","p":null,"g":"matt","eraId":"divided-kingdom","refs":["1Kgs.14.31"]},{"id":"asa","name":"Asa","p":"asa","g":"matt","eraId":"divided-kingdom","refs":["1Kgs.15.8","2Chr.16.1"],"eraPersonId":"asa"},{"id":"jehoshaphat","name":"Jehoshaphat","p":"jehoshaphat","g":"matt","eraId":"divided-kingdom","refs":["2Chr.17.1"],"eraPersonId":"jehoshaphat"},{"id":"jehoram","name":"Jehoram","p":"jehoram-judah","g":"matt","eraId":"divided-kingdom","refs":["2Kgs.8.16","2Chr.21.5"],"eraPersonId":"jehoram-judah"},{"id":"uzziah","name":"Uzziah","p":"uzziah","g":"matt","eraId":"divided-kingdom","refs":["2Chr.26.1","2Chr.26.2"],"eraPersonId":"uzziah"},{"id":"jotham","name":"Jotham","p":null,"g":"matt","eraId":"divided-kingdom","refs":["2Kgs.15.32"]},{"id":"ahaz","name":"Ahaz","p":"ahaz","g":"matt","eraId":"divided-kingdom","refs":["2Kgs.15.38","2Kgs.16.1"],"eraPersonId":"ahaz"},{"id":"hezekiah","name":"Hezekiah","p":"hezekiah","g":"matt","eraId":"divided-kingdom","refs":["2Kgs.18.1","2Kgs.18.13"],"eraPersonId":"hezekiah"},{"id":"manasseh","name":"Manasseh","p":"manasseh-king","g":"matt","eraId":"divided-kingdom","refs":["2Kgs.21.1"],"eraPersonId":"manasseh-king"},{"id":"amon","name":"Amon","p":"amon-king","g":"matt","eraId":"divided-kingdom","refs":["2Kgs.21.18","2Kgs.21.19"],"eraPersonId":"amon-king"},{"id":"josiah","name":"Josiah","p":"josiah","g":"matt","eraId":"divided-kingdom","refs":["2Kgs.22.1","Jer.25.3"],"eraPersonId":"josiah"},{"id":"jeconiah","name":"Jeconiah","p":null,"g":"matt","eraId":"exile","era":"exile","refs":["2Kgs.24.12","2Kgs.24.15"]},{"id":"shealtiel","name":"Shealtiel","p":null,"g":"matt","eraId":"exile","era":"exile","refs":["1Chr.3.17"]},{"id":"zerubbabel","name":"Zerubbabel","p":"zerubbabel","g":"matt","eraId":"return","era":"return","refs":["Ezra.2.2","Hag.1.1"],"eraPersonId":"zerubbabel"},{"id":"abiud","name":"Abiud","p":null,"g":"matt"},{"id":"eliakim-m","name":"Eliakim","p":null,"g":"matt"},{"id":"azor","name":"Azor","p":null,"g":"matt"},{"id":"zadok","name":"Zadok","p":null,"g":"matt","eraId":"united-kingdom","era":"uk","refs":["2Sam.15.24","1Kgs.1.39"],"eraPersonId":"zadok"},{"id":"achim","name":"Achim","p":null,"g":"matt"},{"id":"eliud","name":"Eliud","p":null,"g":"matt"},{"id":"eleazar","name":"Eleazar","p":null,"g":"matt","eraId":"egypt-exodus","era":"exod","refs":["Num.20.25-26"],"eraPersonId":"eleazar"},{"id":"matthan","name":"Matthan","p":null,"g":"matt"},{"id":"jacob-m","name":"Jacob","p":null,"g":"matt"},{"id":"joseph-m","name":"Joseph","p":"joseph-husband","g":"matt","eraId":"life-of-christ","era":"nt","refs":["Matt.1.16","Matt.1.18"],"eraPersonId":"joseph-husband"},{"id":"nathan","name":"Nathan","p":null,"g":"luke","eraId":"united-kingdom","era":"uk","refs":["2Sam.7.2"],"eraPersonId":"nathan"},{"id":"mattatha","name":"Mattatha","p":null,"g":"luke"},{"id":"menna","name":"Menna","p":null,"g":"luke"},{"id":"melea","name":"Melea","p":null,"g":"luke"},{"id":"eliakim-l","name":"Eliakim","p":null,"g":"luke"},{"id":"jonam","name":"Jonam","p":null,"g":"luke"},{"id":"joseph-l","name":"Joseph","p":null,"g":"luke"},{"id":"judah-l","name":"Judah","p":null,"g":"luke"},{"id":"simeon-l","name":"Simeon","p":null,"g":"luke"},{"id":"levi-l","name":"Levi","p":null,"g":"luke"},{"id":"matthat-l","name":"Matthat","p":null,"g":"luke"},{"id":"jorim","name":"Jorim","p":null,"g":"luke"},{"id":"eliezer","name":"Eliezer","p":null,"g":"luke"},{"id":"joshua-l","name":"Joshua","p":null,"g":"luke"},{"id":"er","name":"Er","p":null,"g":"luke"},{"id":"elmadam","name":"Elmadam","p":null,"g":"luke"},{"id":"cosam","name":"Cosam","p":null,"g":"luke"},{"id":"addi","name":"Addi","p":null,"g":"luke"},{"id":"melchi-l","name":"Melchi","p":null,"g":"luke"},{"id":"neri","name":"Neri","p":null,"g":"luke"},{"id":"shealtiel-l","name":"Shealtiel","p":null,"g":"luke","eraId":"exile","era":"exile","refs":["1Chr.3.17"]},{"id":"zerubbabel-l","name":"Zerubbabel","p":null,"g":"luke"},{"id":"rhesa","name":"Rhesa","p":null,"g":"luke"},{"id":"joanan","name":"Joanan","p":null,"g":"luke"},{"id":"joda","name":"Joda","p":null,"g":"luke"},{"id":"josech","name":"Josech","p":null,"g":"luke"},{"id":"semein","name":"Semein","p":null,"g":"luke"},{"id":"mattathias-l","name":"Mattathias","p":null,"g":"luke"},{"id":"maath","name":"Maath","p":null,"g":"luke"},{"id":"naggai","name":"Naggai","p":null,"g":"luke"},{"id":"esli","name":"Esli","p":null,"g":"luke"},{"id":"nahum-l","name":"Nahum","p":null,"g":"luke"},{"id":"amos-l","name":"Amos","p":null,"g":"luke"},{"id":"mattathias2","name":"Mattathias","p":null,"g":"luke"},{"id":"joseph2","name":"Joseph","p":null,"g":"luke"},{"id":"jannai","name":"Jannai","p":null,"g":"luke"},{"id":"melchi2","name":"Melchi","p":null,"g":"luke"},{"id":"levi2","name":"Levi","p":null,"g":"luke"},{"id":"matthat2","name":"Matthat","p":null,"g":"luke"},{"id":"heli","name":"Heli","p":null,"g":"luke"},{"id":"joseph-l2","name":"Joseph","p":null,"g":"luke"},{"id":"mary","name":"Mary","p":"mary","g":"spouse","eraId":"life-of-christ","era":"nt","refs":["Luke.1.27","Luke.2.7"],"eraPersonId":"mary"},{"id":"jesus","name":"Jesus","p":"jesus","g":"main","eraId":"life-of-christ","era":"nt","refs":["Luke.2.6-7","Acts.1.9"],"eraPersonId":"jesus"}],"edges":[["adam","seth","p"],["seth","enos","p"],["enos","cainan","p"],["cainan","mahalaleel","p"],["mahalaleel","jared","p"],["jared","enoch","p"],["enoch","methuselah","p"],["methuselah","lamech","p"],["lamech","noah","p"],["noah","shem","p"],["shem","arphaxad","p"],["arphaxad","shelah","p"],["shelah","eber","p"],["eber","peleg","p"],["peleg","reu","p"],["reu","serug","p"],["serug","nahor","p"],["nahor","terah","p"],["terah","abraham","p"],["abraham","isaac","p"],["isaac","jacob","p"],["jacob","judah","p"],["judah","perez","p"],["perez","hezron","p"],["hezron","ram","p"],["ram","amminadab","p"],["amminadab","nahshon","p"],["nahshon","salmon","p"],["salmon","boaz","p"],["boaz","obed","p"],["obed","jesse","p"],["jesse","david","p"],["adam","eve","s"],["adam","cain","b"],["adam","abel","b"],["cain","cain-enoch","p"],["cain-enoch","irad","p"],["irad","mehujael","p"],["mehujael","methushael","p"],["methushael","cain-lamech","p"],["cain-lamech","jabal","b"],["cain-lamech","jubal","b"],["cain-lamech","tubal-cain","b"],["noah","ham","b"],["noah","japheth","b"],["ham","cush","b"],["ham","mizraim","b"],["ham","canaan","b"],["cush","nimrod","p"],["japheth","gomer","b"],["japheth","magog","b"],["japheth","javan","b"],["abraham","sarah","s"],["isaac","rebekah","s"],["abraham","lot","b"],["abraham","ishmael","b"],["isaac","esau","b"],["jacob","reuben","b"],["jacob","simeon","b"],["jacob","levi","b"],["jacob","dan","b"],["jacob","naphtali","b"],["jacob","gad","b"],["jacob","asher","b"],["jacob","issachar","b"],["jacob","zebulun","b"],["jacob","joseph","b"],["jacob","benjamin","b"],["jacob","dinah","b"],["joseph","ephraim","b"],["joseph","manasseh-j","b"],["boaz","ruth","s"],["david","bathsheba","s"],["david","solomon","m"],["solomon","rehoboam","m"],["rehoboam","abijah","m"],["abijah","asa","m"],["asa","jehoshaphat","m"],["jehoshaphat","jehoram","m"],["jehoram","uzziah","m"],["uzziah","jotham","m"],["jotham","ahaz","m"],["ahaz","hezekiah","m"],["hezekiah","manasseh","m"],["manasseh","amon","m"],["amon","josiah","m"],["josiah","jeconiah","m"],["jeconiah","shealtiel","m"],["shealtiel","zerubbabel","m"],["zerubbabel","abiud","m"],["abiud","eliakim-m","m"],["eliakim-m","azor","m"],["azor","zadok","m"],["zadok","achim","m"],["achim","eliud","m"],["eliud","eleazar","m"],["eleazar","matthan","m"],["matthan","jacob-m","m"],["jacob-m","joseph-m","m"],["david","nathan","l"],["nathan","mattatha","l"],["mattatha","menna","l"],["menna","melea","l"],["melea","eliakim-l","l"],["eliakim-l","jonam","l"],["jonam","joseph-l","l"],["joseph-l","judah-l","l"],["judah-l","simeon-l","l"],["simeon-l","levi-l","l"],["levi-l","matthat-l","l"],["matthat-l","jorim","l"],["jorim","eliezer","l"],["eliezer","joshua-l","l"],["joshua-l","er","l"],["er","elmadam","l"],["elmadam","cosam","l"],["cosam","addi","l"],["addi","melchi-l","l"],["melchi-l","neri","l"],["neri","shealtiel-l","l"],["shealtiel-l","zerubbabel-l","l"],["zerubbabel-l","rhesa","l"],["rhesa","joanan","l"],["joanan","joda","l"],["joda","josech","l"],["josech","semein","l"],["semein","mattathias-l","l"],["mattathias-l","maath","l"],["maath","naggai","l"],["naggai","esli","l"],["esli","nahum-l","l"],["nahum-l","amos-l","l"],["amos-l","mattathias2","l"],["mattathias2","joseph2","l"],["joseph2","jannai","l"],["jannai","melchi2","l"],["melchi2","levi2","l"],["levi2","matthat2","l"],["matthat2","heli","l"],["heli","joseph-l2","l"],["joseph-m","jesus","m"],["joseph-l2","jesus","l"],["mary","jesus","s"]]},"eras":[{"id":"primeval","order":1,"name":"Creation to the Flood","refs":["Gen.1.1","Gen.7.11-12"],"startEvent":"creation","endEvent":"the-flood","from":4004,"to":2349,"note":"From creation to the Flood. The Flood marks the end; the years after it up to Abraham are included in the Patriarchs band."},{"id":"patriarchs","order":2,"name":"Patriarchs","refs":["Gen.8.15-16","Gen.12.1-4","Gen.37.28"],"startEvent":"the-flood","endEvent":"joseph-sold","from":2349,"to":1728,"note":"Begins after the Flood and includes Babel."},{"id":"egypt-exodus","order":3,"name":"Egypt and Exodus","refs":["Gen.37.28","Exod.12.40-41","Deut.34.5"],"startEvent":"joseph-sold","endEvent":"moses-dies","from":1728,"to":1451,"note":null},{"id":"judges","order":4,"name":"Judges","refs":["Josh.3.14-17","Judg.2.16","1Sam.8.5"],"startEvent":"entry-into-canaan","endEvent":"saul-made-king","from":1451,"to":1095,"note":null},{"id":"united-kingdom","order":5,"name":"United Kingdom","refs":["1Sam.10.24","2Sam.5.3-5","1Kgs.11.42-43"],"startEvent":"saul-made-king","endEvent":"kingdom-divided","from":1095,"to":975,"note":null},{"id":"divided-kingdom","order":6,"name":"Divided Kingdom","refs":["1Kgs.12.16-20","2Kgs.17.6"],"startEvent":"kingdom-divided","endEvent":"jerusalem-falls","from":975,"to":588,"note":null},{"id":"exile","order":7,"name":"Exile","refs":["2Kgs.25.8-11","Ps.137.1"],"startEvent":"jerusalem-falls","endEvent":"return-from-exile","from":588,"to":537,"note":null},{"id":"return","order":8,"name":"Return","refs":["Ezra.1.1-3","Neh.6.15"],"startEvent":"return-from-exile","endEvent":"nehemiah-rebuilds-wall","from":537,"to":454,"note":"Ends with the rebuilding of the wall under Nehemiah."},{"id":"intertestamental","order":9,"name":"Intertestamental","refs":["Mal.4.5-6","Luke.1.5"],"startEvent":"nehemiah-rebuilds-wall","endEvent":"birth-of-jesus","from":454,"to":5,"note":"The time between the last Old Testament prophets and the birth of Jesus."},{"id":"life-of-christ","order":10,"name":"Life of Christ","refs":["Luke.2.6-7","Acts.1.9"],"startEvent":"birth-of-jesus","endEvent":"ascension","from":5,"to":-32,"note":null},{"id":"early-church","order":11,"name":"Early Church","refs":["Acts.2.1-4","Acts.28.30-31"],"startEvent":"pentecost","endEvent":"jerusalem-destroyed-70","from":-32,"to":-69,"note":"Ends with the destruction of Jerusalem in AD 70."}]}
+{
+  "lanes": [
+    [
+      "begin",
+      "Before the flood"
+    ],
+    [
+      "patri",
+      "Patriarchs"
+    ],
+    [
+      "exod",
+      "Exodus"
+    ],
+    [
+      "judg",
+      "Judges"
+    ],
+    [
+      "uk",
+      "United kingdom"
+    ],
+    [
+      "judah",
+      "Kings of Judah"
+    ],
+    [
+      "israel",
+      "Kings of Israel"
+    ],
+    [
+      "proph",
+      "Prophets"
+    ],
+    [
+      "exile",
+      "Exile"
+    ],
+    [
+      "return",
+      "Return"
+    ],
+    [
+      "nt",
+      "New Testament"
+    ]
+  ],
+  "people": [
+    {
+      "id": "adam",
+      "name": "Adam",
+      "lane": "begin",
+      "b": 4004,
+      "d": 3074,
+      "note": "Lived 930 years (Gen 5:5)",
+      "p": "adam"
+    },
+    {
+      "id": "seth",
+      "name": "Seth",
+      "lane": "begin",
+      "b": 3874,
+      "d": 2962,
+      "note": "Lived 912 years (Gen 5:8)",
+      "p": "seth"
+    },
+    {
+      "id": "enos",
+      "name": "Enos",
+      "lane": "begin",
+      "b": 3769,
+      "d": 2864,
+      "note": "Lived 905 years (Gen 5:11)",
+      "p": "enos"
+    },
+    {
+      "id": "cainan",
+      "name": "Cainan",
+      "lane": "begin",
+      "b": 3679,
+      "d": 2769,
+      "note": "Lived 910 years (Gen 5:14)",
+      "p": "cainan"
+    },
+    {
+      "id": "mahalaleel",
+      "name": "Mahalaleel",
+      "lane": "begin",
+      "b": 3609,
+      "d": 2714,
+      "note": "Lived 895 years (Gen 5:17)",
+      "p": "mahalaleel"
+    },
+    {
+      "id": "jared",
+      "name": "Jared",
+      "lane": "begin",
+      "b": 3544,
+      "d": 2582,
+      "note": "Lived 962 years (Gen 5:20)",
+      "p": "jared"
+    },
+    {
+      "id": "enoch",
+      "name": "Enoch",
+      "lane": "begin",
+      "b": 3382,
+      "d": 3017,
+      "note": "Walked with God; 365 years (Gen 5:23-24)",
+      "p": "enoch"
+    },
+    {
+      "id": "methuselah",
+      "name": "Methuselah",
+      "lane": "begin",
+      "b": 3317,
+      "d": 2348,
+      "note": "Lived 969 years (Gen 5:27)",
+      "p": "methuselah"
+    },
+    {
+      "id": "lamech",
+      "name": "Lamech",
+      "lane": "begin",
+      "b": 3130,
+      "d": 2353,
+      "note": "Lived 777 years (Gen 5:31)",
+      "p": "lamech"
+    },
+    {
+      "id": "noah",
+      "name": "Noah",
+      "lane": "begin",
+      "b": 2948,
+      "d": 1998,
+      "note": "Lived 950 years (Gen 9:29)",
+      "p": "noah"
+    },
+    {
+      "id": "shem",
+      "name": "Shem",
+      "lane": "begin",
+      "b": 2446,
+      "d": 1846,
+      "note": "Lived 600 years (Gen 11:10-11)",
+      "p": "shem"
+    },
+    {
+      "id": "abraham",
+      "name": "Abraham",
+      "lane": "patri",
+      "b": 1996,
+      "d": 1821,
+      "note": "Lived 175 years (Gen 25:7)",
+      "p": "abraham"
+    },
+    {
+      "id": "isaac",
+      "name": "Isaac",
+      "lane": "patri",
+      "b": 1896,
+      "d": 1716,
+      "note": "Lived 180 years (Gen 35:28)",
+      "p": "isaac"
+    },
+    {
+      "id": "jacob",
+      "name": "Jacob",
+      "lane": "patri",
+      "b": 1836,
+      "d": 1689,
+      "note": "Lived 147 years (Gen 47:28)",
+      "p": "jacob"
+    },
+    {
+      "id": "joseph",
+      "name": "Joseph",
+      "lane": "patri",
+      "b": 1745,
+      "d": 1635,
+      "note": "Lived 110 years (Gen 50:26)",
+      "p": "joseph"
+    },
+    {
+      "id": "job",
+      "name": "Job",
+      "lane": "patri",
+      "b": 1520,
+      "d": null,
+      "note": "Date uncertain",
+      "p": "job"
+    },
+    {
+      "id": "moses",
+      "name": "Moses",
+      "lane": "exod",
+      "b": 1571,
+      "d": 1451,
+      "note": "Lived 120 years (Deut 34:7)",
+      "p": "moses"
+    },
+    {
+      "id": "aaron",
+      "name": "Aaron",
+      "lane": "exod",
+      "b": 1574,
+      "d": 1451,
+      "note": "Lived 123 years (Num 33:39)",
+      "p": "aaron"
+    },
+    {
+      "id": "joshua",
+      "name": "Joshua",
+      "lane": "exod",
+      "b": 1530,
+      "d": 1420,
+      "note": "Lived 110 years (Josh 24:29)",
+      "p": "joshua"
+    },
+    {
+      "id": "deborah",
+      "name": "Deborah",
+      "lane": "judg",
+      "b": 1250,
+      "d": null,
+      "note": "Date uncertain",
+      "p": "deborah"
+    },
+    {
+      "id": "gideon",
+      "name": "Gideon",
+      "lane": "judg",
+      "b": 1240,
+      "d": null,
+      "note": "Date uncertain",
+      "p": "gideon"
+    },
+    {
+      "id": "samson",
+      "name": "Samson",
+      "lane": "judg",
+      "b": 1120,
+      "d": null,
+      "note": "Date uncertain",
+      "p": "samson"
+    },
+    {
+      "id": "ruth",
+      "name": "Ruth",
+      "lane": "judg",
+      "b": 1160,
+      "d": null,
+      "note": "Date uncertain",
+      "p": "ruth"
+    },
+    {
+      "id": "samuel",
+      "name": "Samuel",
+      "lane": "judg",
+      "b": 1100,
+      "d": 1015,
+      "note": "",
+      "p": "samuel"
+    },
+    {
+      "id": "saul",
+      "name": "Saul",
+      "lane": "uk",
+      "b": 1080,
+      "d": 1055,
+      "note": "Reigned about 40 years",
+      "p": "saul-king"
+    },
+    {
+      "id": "david",
+      "name": "David",
+      "lane": "uk",
+      "b": 1040,
+      "d": 970,
+      "note": "Reigned 40 years (2 Sam 5:4)",
+      "p": "david"
+    },
+    {
+      "id": "solomon",
+      "name": "Solomon",
+      "lane": "uk",
+      "b": 990,
+      "d": 930,
+      "note": "Reigned 40 years (1 Kgs 11:42)",
+      "p": "solomon"
+    },
+    {
+      "id": "rehoboam",
+      "name": "Rehoboam",
+      "lane": "judah",
+      "b": 975,
+      "d": 913,
+      "note": "",
+      "p": "rehoboam"
+    },
+    {
+      "id": "abijah",
+      "name": "Abijah",
+      "lane": "judah",
+      "b": 913,
+      "d": 911,
+      "note": "",
+      "p": "abijah-judah"
+    },
+    {
+      "id": "asa",
+      "name": "Asa",
+      "lane": "judah",
+      "b": 911,
+      "d": 870,
+      "note": "",
+      "p": "asa"
+    },
+    {
+      "id": "jehoshaphat",
+      "name": "Jehoshaphat",
+      "lane": "judah",
+      "b": 870,
+      "d": 848,
+      "note": "",
+      "p": "jehoshaphat"
+    },
+    {
+      "id": "jehoram",
+      "name": "Jehoram",
+      "lane": "judah",
+      "b": 848,
+      "d": 841,
+      "note": "",
+      "p": "jehoram-judah"
+    },
+    {
+      "id": "ahaziah",
+      "name": "Ahaziah",
+      "lane": "judah",
+      "b": 841,
+      "d": 841,
+      "note": "",
+      "p": "ahaziah-judah"
+    },
+    {
+      "id": "athaliah",
+      "name": "Athaliah",
+      "lane": "judah",
+      "b": 841,
+      "d": 835,
+      "note": "",
+      "p": "athaliah"
+    },
+    {
+      "id": "joash",
+      "name": "Joash",
+      "lane": "judah",
+      "b": 835,
+      "d": 796,
+      "note": "",
+      "p": "joash-judah"
+    },
+    {
+      "id": "amaziah",
+      "name": "Amaziah",
+      "lane": "judah",
+      "b": 796,
+      "d": 767,
+      "note": "",
+      "p": "amaziah"
+    },
+    {
+      "id": "uzziah",
+      "name": "Uzziah",
+      "lane": "judah",
+      "b": 767,
+      "d": 740,
+      "note": "",
+      "p": "uzziah"
+    },
+    {
+      "id": "jotham",
+      "name": "Jotham",
+      "lane": "judah",
+      "b": 740,
+      "d": 732,
+      "note": "",
+      "p": "jotham-judah"
+    },
+    {
+      "id": "ahaz",
+      "name": "Ahaz",
+      "lane": "judah",
+      "b": 732,
+      "d": 716,
+      "note": "",
+      "p": "ahaz"
+    },
+    {
+      "id": "hezekiah",
+      "name": "Hezekiah",
+      "lane": "judah",
+      "b": 716,
+      "d": 687,
+      "note": "",
+      "p": "hezekiah"
+    },
+    {
+      "id": "manasseh",
+      "name": "Manasseh",
+      "lane": "judah",
+      "b": 687,
+      "d": 642,
+      "note": "",
+      "p": "manasseh-king"
+    },
+    {
+      "id": "amon",
+      "name": "Amon",
+      "lane": "judah",
+      "b": 642,
+      "d": 640,
+      "note": "",
+      "p": "amon-king"
+    },
+    {
+      "id": "josiah",
+      "name": "Josiah",
+      "lane": "judah",
+      "b": 640,
+      "d": 609,
+      "note": "",
+      "p": "josiah"
+    },
+    {
+      "id": "jehoiakim",
+      "name": "Jehoiakim",
+      "lane": "judah",
+      "b": 609,
+      "d": 598,
+      "note": "",
+      "p": "jehoiakim"
+    },
+    {
+      "id": "zedekiah",
+      "name": "Zedekiah",
+      "lane": "judah",
+      "b": 597,
+      "d": 586,
+      "note": "",
+      "p": "zedekiah"
+    },
+    {
+      "id": "jeroboam1",
+      "name": "Jeroboam I",
+      "lane": "israel",
+      "b": 931,
+      "d": 910,
+      "note": "",
+      "p": "jeroboam"
+    },
+    {
+      "id": "baasha",
+      "name": "Baasha",
+      "lane": "israel",
+      "b": 909,
+      "d": 886,
+      "note": "",
+      "p": "baasha"
+    },
+    {
+      "id": "omri",
+      "name": "Omri",
+      "lane": "israel",
+      "b": 885,
+      "d": 874,
+      "note": "",
+      "p": "omri"
+    },
+    {
+      "id": "ahab",
+      "name": "Ahab",
+      "lane": "israel",
+      "b": 874,
+      "d": 853,
+      "note": "",
+      "p": "ahab"
+    },
+    {
+      "id": "jehu",
+      "name": "Jehu",
+      "lane": "israel",
+      "b": 841,
+      "d": 814,
+      "note": "",
+      "p": "jehu"
+    },
+    {
+      "id": "jeroboam2",
+      "name": "Jeroboam II",
+      "lane": "israel",
+      "b": 793,
+      "d": 753,
+      "note": "",
+      "p": "jeroboam-ii"
+    },
+    {
+      "id": "hoshea",
+      "name": "Hoshea",
+      "lane": "israel",
+      "b": 732,
+      "d": 722,
+      "note": "",
+      "p": "hoshea-king"
+    },
+    {
+      "id": "elijah",
+      "name": "Elijah",
+      "lane": "proph",
+      "b": 875,
+      "d": 848,
+      "note": "",
+      "p": "elijah"
+    },
+    {
+      "id": "elisha",
+      "name": "Elisha",
+      "lane": "proph",
+      "b": 850,
+      "d": 800,
+      "note": "",
+      "p": "elisha"
+    },
+    {
+      "id": "jonah",
+      "name": "Jonah",
+      "lane": "proph",
+      "b": 785,
+      "d": 750,
+      "note": "",
+      "p": "jonah"
+    },
+    {
+      "id": "amos",
+      "name": "Amos",
+      "lane": "proph",
+      "b": 765,
+      "d": 750,
+      "note": "",
+      "p": "amos"
+    },
+    {
+      "id": "hosea",
+      "name": "Hosea",
+      "lane": "proph",
+      "b": 755,
+      "d": 715,
+      "note": "",
+      "p": "hosea"
+    },
+    {
+      "id": "isaiah",
+      "name": "Isaiah",
+      "lane": "proph",
+      "b": 740,
+      "d": 681,
+      "note": "",
+      "p": "isaiah"
+    },
+    {
+      "id": "micah",
+      "name": "Micah",
+      "lane": "proph",
+      "b": 735,
+      "d": 700,
+      "note": "",
+      "p": "micah"
+    },
+    {
+      "id": "jeremiah",
+      "name": "Jeremiah",
+      "lane": "proph",
+      "b": 627,
+      "d": 580,
+      "note": "",
+      "p": "jeremiah"
+    },
+    {
+      "id": "daniel",
+      "name": "Daniel",
+      "lane": "exile",
+      "b": 605,
+      "d": 535,
+      "note": "",
+      "p": "daniel"
+    },
+    {
+      "id": "ezekiel",
+      "name": "Ezekiel",
+      "lane": "exile",
+      "b": 593,
+      "d": 570,
+      "note": "",
+      "p": "ezekiel"
+    },
+    {
+      "id": "haggai",
+      "name": "Haggai",
+      "lane": "return",
+      "b": 520,
+      "d": 515,
+      "note": "",
+      "p": "haggai"
+    },
+    {
+      "id": "zechariah",
+      "name": "Zechariah",
+      "lane": "return",
+      "b": 520,
+      "d": 480,
+      "note": "",
+      "p": "zechariah-prophet"
+    },
+    {
+      "id": "ezra",
+      "name": "Ezra",
+      "lane": "return",
+      "b": 480,
+      "d": 440,
+      "note": "",
+      "p": "ezra"
+    },
+    {
+      "id": "nehemiah",
+      "name": "Nehemiah",
+      "lane": "return",
+      "b": 465,
+      "d": 420,
+      "note": "",
+      "p": "nehemiah"
+    },
+    {
+      "id": "malachi",
+      "name": "Malachi",
+      "lane": "return",
+      "b": 450,
+      "d": 400,
+      "note": "",
+      "p": "malachi"
+    },
+    {
+      "id": "mary",
+      "name": "Mary",
+      "lane": "nt",
+      "b": 20,
+      "d": -50,
+      "note": "",
+      "p": "mary"
+    },
+    {
+      "id": "jesus",
+      "name": "Jesus",
+      "lane": "nt",
+      "b": 4,
+      "d": -30,
+      "note": "Born about 4 BC",
+      "p": "jesus"
+    },
+    {
+      "id": "peter",
+      "name": "Peter",
+      "lane": "nt",
+      "b": -1,
+      "d": -64,
+      "note": "",
+      "p": "peter"
+    },
+    {
+      "id": "paul",
+      "name": "Paul",
+      "lane": "nt",
+      "b": -5,
+      "d": -65,
+      "note": "",
+      "p": "paul"
+    },
+    {
+      "id": "john",
+      "name": "John",
+      "lane": "nt",
+      "b": -6,
+      "d": -98,
+      "note": "",
+      "p": "john"
+    }
+  ],
+  "events": [
+    {
+      "name": "Creation",
+      "label": "4004 BC",
+      "y": 4004,
+      "scene": "gen-1-creation",
+      "refs": [
+        "Gen.1.1-31",
+        "Gen.2.1-3"
+      ],
+      "people": [
+        "adam",
+        "eve"
+      ],
+      "place": "eden",
+      "dating": "traditional"
+    },
+    {
+      "name": "The Flood",
+      "label": "2349 BC",
+      "y": 2349,
+      "scene": "gen-6-noah",
+      "refs": [
+        "Gen.7.11-24",
+        "Gen.8.13-14"
+      ],
+      "people": [
+        "noah"
+      ],
+      "place": "ararat",
+      "dating": "traditional"
+    },
+    {
+      "name": "The Tower of Babel",
+      "label": "about 2247 BC",
+      "y": 2247,
+      "scene": "gen-11-babel",
+      "refs": [
+        "Gen.11.1-9"
+      ],
+      "people": [
+        "nimrod"
+      ],
+      "place": "babylon",
+      "dating": "disputed"
+    },
+    {
+      "name": "Abraham called",
+      "label": "1921 BC",
+      "y": 1921,
+      "scene": null,
+      "refs": [
+        "Gen.12.1-6"
+      ],
+      "people": [
+        "abraham",
+        "sarah",
+        "lot"
+      ],
+      "place": "haran",
+      "dating": "traditional"
+    },
+    {
+      "name": "Abram rescues Lot",
+      "label": "1912 BC",
+      "y": 1912,
+      "scene": null,
+      "refs": [
+        "Gen.14.1-16"
+      ],
+      "people": [
+        "abraham",
+        "lot",
+        "melchizedek"
+      ],
+      "place": null,
+      "dating": "traditional"
+    },
+    {
+      "name": "Sodom and Gomorrah destroyed",
+      "label": "1897 BC",
+      "y": 1897,
+      "scene": null,
+      "refs": [
+        "Gen.19.24-25"
+      ],
+      "people": [],
+      "place": "sodom",
+      "dating": "traditional"
+    },
+    {
+      "name": "Isaac born",
+      "label": "1896 BC",
+      "y": 1896,
+      "scene": null,
+      "refs": [
+        "Gen.21.1-5"
+      ],
+      "people": [
+        "abraham",
+        "sarah",
+        "isaac"
+      ],
+      "place": null,
+      "dating": "traditional"
+    },
+    {
+      "name": "Abraham offers Isaac",
+      "label": "1871 BC",
+      "y": 1871,
+      "scene": "gen-22-abraham-isaac",
+      "refs": [
+        "Gen.22.1-14"
+      ],
+      "people": [
+        "abraham",
+        "isaac"
+      ],
+      "place": null,
+      "dating": "traditional"
+    },
+    {
+      "name": "Jacob and Esau born",
+      "label": "1836 BC",
+      "y": 1836,
+      "scene": null,
+      "refs": [
+        "Gen.25.24-26"
+      ],
+      "people": [
+        "isaac",
+        "rebekah",
+        "jacob",
+        "esau"
+      ],
+      "place": null,
+      "dating": "traditional"
+    },
+    {
+      "name": "Jacob's dream at Bethel",
+      "label": "1760 BC",
+      "y": 1760,
+      "scene": null,
+      "refs": [
+        "Gen.28.10-19"
+      ],
+      "people": [
+        "jacob"
+      ],
+      "place": "bethel",
+      "dating": "traditional"
+    },
+    {
+      "name": "Joseph sold into Egypt",
+      "label": "1728 BC",
+      "y": 1728,
+      "scene": null,
+      "refs": [
+        "Gen.37.23-28"
+      ],
+      "people": [
+        "joseph"
+      ],
+      "place": null,
+      "dating": "traditional"
+    },
+    {
+      "name": "Jacob's family goes down to Egypt",
+      "label": "1706 BC",
+      "y": 1706,
+      "scene": null,
+      "refs": [
+        "Gen.46.1-7",
+        "Gen.47.11"
+      ],
+      "people": [
+        "jacob",
+        "joseph"
+      ],
+      "place": "goshen",
+      "dating": "traditional"
+    },
+    {
+      "name": "Moses born",
+      "label": "1571 BC",
+      "y": 1571,
+      "scene": null,
+      "refs": [
+        "Exod.2.1-10"
+      ],
+      "people": [
+        "moses",
+        "jochebed",
+        "miriam"
+      ],
+      "place": null,
+      "dating": "traditional"
+    },
+    {
+      "name": "The burning bush",
+      "label": "1491 BC",
+      "y": 1491,
+      "scene": null,
+      "refs": [
+        "Exod.3.1-10"
+      ],
+      "people": [
+        "moses"
+      ],
+      "place": "sinai",
+      "dating": "traditional"
+    },
+    {
+      "name": "The Exodus and Red Sea",
+      "label": "1491 BC",
+      "y": 1491,
+      "scene": "exod-14-red-sea",
+      "refs": [
+        "Exod.12.37-42",
+        "Exod.14.21-31"
+      ],
+      "people": [
+        "moses",
+        "aaron"
+      ],
+      "place": "red-sea",
+      "dating": "disputed"
+    },
+    {
+      "name": "The Law given at Sinai",
+      "label": "1491 BC",
+      "y": 1491,
+      "scene": null,
+      "refs": [
+        "Exod.19.1-6",
+        "Exod.20.1-17"
+      ],
+      "people": [
+        "moses"
+      ],
+      "place": "sinai",
+      "dating": "disputed"
+    },
+    {
+      "name": "Moses dies on Mount Nebo",
+      "label": "1451 BC",
+      "y": 1451,
+      "scene": null,
+      "refs": [
+        "Deut.34.1-7"
+      ],
+      "people": [
+        "moses"
+      ],
+      "place": "nebo",
+      "dating": "traditional"
+    },
+    {
+      "name": "Israel crosses the Jordan",
+      "label": "1451 BC",
+      "y": 1451,
+      "scene": null,
+      "refs": [
+        "Josh.3.14-17",
+        "Josh.4.19"
+      ],
+      "people": [
+        "joshua"
+      ],
+      "place": "jordan",
+      "dating": "disputed"
+    },
+    {
+      "name": "The fall of Jericho",
+      "label": "1451 BC",
+      "y": 1451,
+      "scene": null,
+      "refs": [
+        "Josh.6.1-27"
+      ],
+      "people": [
+        "joshua",
+        "rahab"
+      ],
+      "place": "jericho",
+      "dating": "disputed"
+    },
+    {
+      "name": "Othniel delivers Israel",
+      "label": "1405 BC",
+      "y": 1405,
+      "scene": null,
+      "refs": [
+        "Judg.3.9-11"
+      ],
+      "people": [
+        "othniel"
+      ],
+      "place": null,
+      "dating": "traditional"
+    },
+    {
+      "name": "Deborah and Barak defeat Sisera",
+      "label": "1285 BC",
+      "y": 1285,
+      "scene": null,
+      "refs": [
+        "Judg.4.1-24"
+      ],
+      "people": [
+        "deborah",
+        "barak",
+        "jael",
+        "sisera"
+      ],
+      "place": "megiddo",
+      "dating": "traditional"
+    },
+    {
+      "name": "Saul made king",
+      "label": "1095 BC",
+      "y": 1095,
+      "scene": null,
+      "refs": [
+        "1Sam.10.1",
+        "1Sam.10.24"
+      ],
+      "people": [
+        "saul-king",
+        "samuel"
+      ],
+      "place": null,
+      "dating": "traditional"
+    },
+    {
+      "name": "Samuel anoints David",
+      "label": "1063 BC",
+      "y": 1063,
+      "scene": null,
+      "refs": [
+        "1Sam.16.1-13"
+      ],
+      "people": [
+        "david",
+        "samuel"
+      ],
+      "place": "bethlehem",
+      "dating": "traditional"
+    },
+    {
+      "name": "Saul dies at Mount Gilboa",
+      "label": "1055 BC",
+      "y": 1055,
+      "scene": null,
+      "refs": [
+        "1Sam.31.1-6"
+      ],
+      "people": [
+        "saul-king",
+        "jonathan"
+      ],
+      "place": "gilboa",
+      "dating": "traditional"
+    },
+    {
+      "name": "David king over Judah at Hebron",
+      "label": "1055 BC",
+      "y": 1055,
+      "scene": null,
+      "refs": [
+        "2Sam.2.1-4"
+      ],
+      "people": [
+        "david"
+      ],
+      "place": "hebron",
+      "dating": "traditional"
+    },
+    {
+      "name": "David takes Jerusalem and reigns over all Israel",
+      "label": "1048 BC",
+      "y": 1048,
+      "scene": null,
+      "refs": [
+        "2Sam.5.1-9"
+      ],
+      "people": [
+        "david",
+        "joab"
+      ],
+      "place": "jerusalem",
+      "dating": "traditional"
+    },
+    {
+      "name": "Solomon lays the foundation of the Temple",
+      "label": "1012 BC",
+      "y": 1012,
+      "scene": null,
+      "refs": [
+        "1Kgs.6.1",
+        "1Kgs.6.37"
+      ],
+      "people": [
+        "solomon"
+      ],
+      "place": "jerusalem",
+      "dating": "traditional"
+    },
+    {
+      "name": "The kingdom divided",
+      "label": "975 BC",
+      "y": 975,
+      "scene": null,
+      "refs": [
+        "1Kgs.12.1-20"
+      ],
+      "people": [
+        "rehoboam",
+        "jeroboam"
+      ],
+      "place": "shechem",
+      "dating": "disputed"
+    },
+    {
+      "name": "Shishak invades Judah",
+      "label": "971 BC",
+      "y": 971,
+      "scene": null,
+      "refs": [
+        "1Kgs.14.25-26",
+        "2Chr.12.2-9"
+      ],
+      "people": [
+        "rehoboam"
+      ],
+      "place": "jerusalem",
+      "dating": "traditional"
+    },
+    {
+      "name": "Elijah taken up into heaven",
+      "label": "896 BC",
+      "y": 896,
+      "scene": null,
+      "refs": [
+        "2Kgs.2.1-11"
+      ],
+      "people": [
+        "elijah"
+      ],
+      "place": null,
+      "dating": "traditional"
+    },
+    {
+      "name": "Jehu anointed king and the house of Ahab ended",
+      "label": "884 BC",
+      "y": 884,
+      "scene": null,
+      "refs": [
+        "2Kgs.9.1-10",
+        "2Kgs.9.24-27"
+      ],
+      "people": [
+        "jehu",
+        "elisha"
+      ],
+      "place": "jezreel",
+      "dating": "traditional"
+    },
+    {
+      "name": "Samaria falls to Assyria",
+      "label": "721 BC",
+      "y": 721,
+      "scene": null,
+      "refs": [
+        "2Kgs.17.5-6",
+        "2Kgs.18.9-11"
+      ],
+      "people": [],
+      "place": "samaria",
+      "dating": "disputed"
+    },
+    {
+      "name": "Sennacherib invades Judah",
+      "label": "713 BC",
+      "y": 713,
+      "scene": null,
+      "refs": [
+        "2Kgs.18.13",
+        "2Kgs.19.35-36"
+      ],
+      "people": [
+        "hezekiah",
+        "isaiah",
+        "sennacherib"
+      ],
+      "place": "jerusalem",
+      "dating": "disputed"
+    },
+    {
+      "name": "Josiah killed at Megiddo",
+      "label": "610 BC",
+      "y": 610,
+      "scene": null,
+      "refs": [
+        "2Kgs.23.29-30"
+      ],
+      "people": [
+        "josiah"
+      ],
+      "place": "megiddo",
+      "dating": "disputed"
+    },
+    {
+      "name": "Daniel and others taken to Babylon",
+      "label": "607 BC",
+      "y": 607,
+      "scene": null,
+      "refs": [
+        "Dan.1.1-6"
+      ],
+      "people": [
+        "daniel",
+        "nebuchadnezzar"
+      ],
+      "place": "babylon",
+      "dating": "disputed"
+    },
+    {
+      "name": "Jehoiachin taken captive to Babylon",
+      "label": "599 BC",
+      "y": 599,
+      "scene": null,
+      "refs": [
+        "2Kgs.24.10-16"
+      ],
+      "people": [
+        "jehoiachin",
+        "nebuchadnezzar"
+      ],
+      "place": "jerusalem",
+      "dating": "disputed"
+    },
+    {
+      "name": "Jerusalem falls and the Temple is burned",
+      "label": "588 BC",
+      "y": 588,
+      "scene": null,
+      "refs": [
+        "2Kgs.25.1-10",
+        "Jer.52.12-13"
+      ],
+      "people": [
+        "zedekiah",
+        "nebuchadnezzar",
+        "jeremiah"
+      ],
+      "place": "jerusalem",
+      "dating": "disputed"
+    },
+    {
+      "name": "Babylon falls; Belshazzar slain",
+      "label": "538 BC",
+      "y": 538,
+      "scene": null,
+      "refs": [
+        "Dan.5.30-31"
+      ],
+      "people": [
+        "belshazzar",
+        "daniel"
+      ],
+      "place": "babylon",
+      "dating": "disputed"
+    },
+    {
+      "name": "Cyrus' decree and the return from exile",
+      "label": "537 BC",
+      "y": 537,
+      "scene": null,
+      "refs": [
+        "Ezra.1.1-5",
+        "2Chr.36.22-23"
+      ],
+      "people": [
+        "cyrus",
+        "zerubbabel"
+      ],
+      "place": "jerusalem",
+      "dating": "disputed"
+    },
+    {
+      "name": "Foundation of the second Temple laid",
+      "label": "535 BC",
+      "y": 535,
+      "scene": null,
+      "refs": [
+        "Ezra.3.8-13"
+      ],
+      "people": [
+        "zerubbabel"
+      ],
+      "place": "jerusalem",
+      "dating": "traditional"
+    },
+    {
+      "name": "The second Temple finished",
+      "label": "515 BC",
+      "y": 515,
+      "scene": null,
+      "refs": [
+        "Ezra.6.15"
+      ],
+      "people": [
+        "zerubbabel"
+      ],
+      "place": "jerusalem",
+      "dating": "traditional"
+    },
+    {
+      "name": "Haman's plot against the Jews",
+      "label": "514 BC",
+      "y": 514,
+      "scene": null,
+      "refs": [
+        "Esth.3.7-13",
+        "Esth.9.1-2"
+      ],
+      "people": [
+        "esther",
+        "mordecai",
+        "haman"
+      ],
+      "place": "susa",
+      "dating": "disputed"
+    },
+    {
+      "name": "Ezra comes to Jerusalem",
+      "label": "467 BC",
+      "y": 467,
+      "scene": null,
+      "refs": [
+        "Ezra.7.6-9"
+      ],
+      "people": [
+        "ezra"
+      ],
+      "place": "jerusalem",
+      "dating": "disputed"
+    },
+    {
+      "name": "Nehemiah rebuilds the wall of Jerusalem",
+      "label": "454 BC",
+      "y": 454,
+      "scene": null,
+      "refs": [
+        "Neh.2.1-8",
+        "Neh.6.15"
+      ],
+      "people": [
+        "nehemiah",
+        "artaxerxes"
+      ],
+      "place": "jerusalem",
+      "dating": "disputed"
+    },
+    {
+      "name": "The Temple rededicated (Hanukkah)",
+      "label": "165 BC",
+      "y": 165,
+      "scene": null,
+      "refs": [
+        "John.10.22"
+      ],
+      "people": [],
+      "place": "jerusalem",
+      "dating": "traditional"
+    },
+    {
+      "name": "Birth of Jesus",
+      "label": "5 BC",
+      "y": 5,
+      "scene": null,
+      "refs": [
+        "Luke.2.1-7",
+        "Matt.2.1"
+      ],
+      "people": [
+        "jesus",
+        "mary",
+        "joseph-husband",
+        "herod-great"
+      ],
+      "place": "bethlehem",
+      "dating": "disputed"
+    },
+    {
+      "name": "Jesus baptized by John",
+      "label": "AD 27",
+      "y": -26,
+      "scene": null,
+      "refs": [
+        "Matt.3.13-17",
+        "Luke.3.21-22"
+      ],
+      "people": [
+        "jesus",
+        "john-baptist"
+      ],
+      "place": "jordan",
+      "dating": "traditional"
+    },
+    {
+      "name": "The crucifixion and resurrection",
+      "label": "AD 33",
+      "y": -32,
+      "scene": null,
+      "refs": [
+        "Matt.27.33-50",
+        "Matt.28.1-6"
+      ],
+      "people": [
+        "jesus",
+        "pilate",
+        "caiaphas"
+      ],
+      "place": "jerusalem",
+      "dating": "disputed"
+    },
+    {
+      "name": "The ascension",
+      "label": "AD 33",
+      "y": -32,
+      "scene": null,
+      "refs": [
+        "Acts.1.9-11",
+        "Luke.24.50-51"
+      ],
+      "people": [
+        "jesus"
+      ],
+      "place": null,
+      "dating": "traditional"
+    },
+    {
+      "name": "Pentecost: the Spirit poured out",
+      "label": "AD 33",
+      "y": -32,
+      "scene": null,
+      "refs": [
+        "Acts.2.1-4"
+      ],
+      "people": [
+        "peter"
+      ],
+      "place": "jerusalem",
+      "dating": "disputed"
+    },
+    {
+      "name": "Stephen martyred",
+      "label": "AD 33",
+      "y": -32,
+      "scene": null,
+      "refs": [
+        "Acts.7.54-60"
+      ],
+      "people": [
+        "stephen",
+        "paul"
+      ],
+      "place": "jerusalem",
+      "dating": "traditional"
+    },
+    {
+      "name": "Saul converted on the road to Damascus",
+      "label": "AD 35",
+      "y": -34,
+      "scene": null,
+      "refs": [
+        "Acts.9.1-9"
+      ],
+      "people": [
+        "paul"
+      ],
+      "place": "damascus",
+      "dating": "traditional"
+    },
+    {
+      "name": "Peter and Cornelius: Gentiles receive the Spirit",
+      "label": "AD 40",
+      "y": -39,
+      "scene": null,
+      "refs": [
+        "Acts.10.1-48"
+      ],
+      "people": [
+        "peter",
+        "cornelius"
+      ],
+      "place": "caesarea",
+      "dating": "traditional"
+    },
+    {
+      "name": "James the brother of John killed",
+      "label": "AD 44",
+      "y": -43,
+      "scene": null,
+      "refs": [
+        "Acts.12.1-2"
+      ],
+      "people": [
+        "james-zebedee",
+        "peter",
+        "herod-agrippa"
+      ],
+      "place": "jerusalem",
+      "dating": "traditional"
+    },
+    {
+      "name": "The council at Jerusalem",
+      "label": "AD 52",
+      "y": -51,
+      "scene": null,
+      "refs": [
+        "Acts.15.1-29"
+      ],
+      "people": [
+        "paul",
+        "barnabas",
+        "peter"
+      ],
+      "place": "jerusalem",
+      "dating": "traditional"
+    },
+    {
+      "name": "Paul before Gallio at Corinth",
+      "label": "AD 54",
+      "y": -53,
+      "scene": null,
+      "refs": [
+        "Acts.18.12-17"
+      ],
+      "people": [
+        "paul",
+        "gallio"
+      ],
+      "place": "corinth",
+      "dating": "traditional"
+    },
+    {
+      "name": "Paul arrives in Rome",
+      "label": "AD 63",
+      "y": -62,
+      "scene": null,
+      "refs": [
+        "Acts.28.14-16"
+      ],
+      "people": [
+        "paul"
+      ],
+      "place": null,
+      "dating": "traditional"
+    },
+    {
+      "name": "Jerusalem and the Temple destroyed by Rome",
+      "label": "AD 70",
+      "y": -69,
+      "scene": null,
+      "refs": [
+        "Luke.21.5-6",
+        "Matt.24.1-2"
+      ],
+      "people": [],
+      "place": "jerusalem",
+      "dating": "traditional"
+    }
+  ],
+  "tree": {
+    "nodes": [
+      {
+        "id": "adam",
+        "name": "Adam",
+        "p": "adam",
+        "g": "main",
+        "eraId": "primeval",
+        "era": "begin",
+        "refs": [
+          "Gen.2.7",
+          "Gen.5.5"
+        ],
+        "eraPersonId": "adam"
+      },
+      {
+        "id": "seth",
+        "name": "Seth",
+        "p": "seth",
+        "g": "main",
+        "eraId": "primeval",
+        "era": "begin",
+        "refs": [
+          "Gen.4.25"
+        ],
+        "eraPersonId": "seth"
+      },
+      {
+        "id": "enos",
+        "name": "Enos",
+        "p": "enos",
+        "g": "main",
+        "eraId": "primeval",
+        "era": "begin",
+        "refs": [
+          "Gen.4.26"
+        ],
+        "eraPersonId": "enos"
+      },
+      {
+        "id": "cainan",
+        "name": "Cainan",
+        "p": "cainan",
+        "g": "main",
+        "eraId": "primeval",
+        "era": "begin",
+        "refs": [
+          "Gen.5.9"
+        ],
+        "eraPersonId": "cainan"
+      },
+      {
+        "id": "mahalaleel",
+        "name": "Mahalaleel",
+        "p": "mahalaleel",
+        "g": "main",
+        "eraId": "primeval",
+        "era": "begin",
+        "refs": [
+          "Gen.5.12"
+        ],
+        "eraPersonId": "mahalaleel"
+      },
+      {
+        "id": "jared",
+        "name": "Jared",
+        "p": "jared",
+        "g": "main",
+        "eraId": "primeval",
+        "era": "begin",
+        "refs": [
+          "Gen.5.15"
+        ],
+        "eraPersonId": "jared"
+      },
+      {
+        "id": "enoch",
+        "name": "Enoch",
+        "p": "enoch",
+        "g": "main",
+        "eraId": "primeval",
+        "era": "begin",
+        "refs": [
+          "Gen.5.21"
+        ],
+        "eraPersonId": "enoch"
+      },
+      {
+        "id": "methuselah",
+        "name": "Methuselah",
+        "p": "methuselah",
+        "g": "main",
+        "eraId": "primeval",
+        "era": "begin",
+        "refs": [
+          "Gen.5.21"
+        ],
+        "eraPersonId": "methuselah"
+      },
+      {
+        "id": "lamech",
+        "name": "Lamech",
+        "p": "lamech",
+        "g": "main",
+        "eraId": "primeval",
+        "era": "begin",
+        "refs": [
+          "Gen.5.25"
+        ],
+        "eraPersonId": "lamech"
+      },
+      {
+        "id": "noah",
+        "name": "Noah",
+        "p": "noah",
+        "g": "main",
+        "eraId": "primeval",
+        "era": "begin",
+        "refs": [
+          "Gen.6.8",
+          "Gen.7.11-13"
+        ],
+        "eraPersonId": "noah"
+      },
+      {
+        "id": "shem",
+        "name": "Shem",
+        "p": "shem",
+        "g": "main",
+        "eraId": "primeval",
+        "era": "begin",
+        "refs": [
+          "Gen.5.32",
+          "Gen.7.13"
+        ],
+        "eraPersonId": "shem"
+      },
+      {
+        "id": "arphaxad",
+        "name": "Arphaxad",
+        "p": "arphaxad",
+        "g": "main",
+        "eraId": "patriarchs",
+        "era": "patri",
+        "refs": [
+          "Gen.11.10"
+        ]
+      },
+      {
+        "id": "shelah",
+        "name": "Shelah",
+        "p": "shelah",
+        "g": "main",
+        "eraId": "patriarchs",
+        "era": "patri",
+        "refs": [
+          "Gen.11.12"
+        ]
+      },
+      {
+        "id": "eber",
+        "name": "Eber",
+        "p": "eber",
+        "g": "main",
+        "eraId": "patriarchs",
+        "era": "patri",
+        "refs": [
+          "Gen.11.14"
+        ]
+      },
+      {
+        "id": "peleg",
+        "name": "Peleg",
+        "p": "peleg",
+        "g": "main",
+        "eraId": "patriarchs",
+        "era": "patri",
+        "refs": [
+          "Gen.11.16"
+        ]
+      },
+      {
+        "id": "reu",
+        "name": "Reu",
+        "p": "reu",
+        "g": "main",
+        "eraId": "patriarchs",
+        "era": "patri",
+        "refs": [
+          "Gen.11.18"
+        ]
+      },
+      {
+        "id": "serug",
+        "name": "Serug",
+        "p": "serug",
+        "g": "main",
+        "eraId": "patriarchs",
+        "era": "patri",
+        "refs": [
+          "Gen.11.20"
+        ]
+      },
+      {
+        "id": "nahor",
+        "name": "Nahor",
+        "p": "nahor-serug",
+        "g": "main",
+        "eraId": "patriarchs",
+        "era": "patri",
+        "refs": [
+          "Gen.11.22",
+          "Gen.11.24"
+        ]
+      },
+      {
+        "id": "terah",
+        "name": "Terah",
+        "p": "terah",
+        "g": "main",
+        "eraId": "patriarchs",
+        "era": "patri",
+        "refs": [
+          "Gen.11.27",
+          "Gen.11.31"
+        ],
+        "eraPersonId": "terah"
+      },
+      {
+        "id": "abraham",
+        "name": "Abraham",
+        "p": "abraham",
+        "g": "main",
+        "eraId": "patriarchs",
+        "era": "patri",
+        "refs": [
+          "Gen.12.1-4"
+        ],
+        "eraPersonId": "abraham"
+      },
+      {
+        "id": "isaac",
+        "name": "Isaac",
+        "p": "isaac",
+        "g": "main",
+        "eraId": "patriarchs",
+        "era": "patri",
+        "refs": [
+          "Gen.21.2-3"
+        ],
+        "eraPersonId": "isaac"
+      },
+      {
+        "id": "jacob",
+        "name": "Jacob",
+        "p": "jacob",
+        "g": "main",
+        "eraId": "patriarchs",
+        "era": "patri",
+        "refs": [
+          "Gen.25.26"
+        ],
+        "eraPersonId": "jacob"
+      },
+      {
+        "id": "judah",
+        "name": "Judah",
+        "p": "judah",
+        "g": "main",
+        "eraId": "patriarchs",
+        "era": "patri",
+        "refs": [
+          "Gen.29.35"
+        ],
+        "eraPersonId": "judah"
+      },
+      {
+        "id": "perez",
+        "name": "Perez",
+        "p": "perez",
+        "g": "main",
+        "eraId": "patriarchs",
+        "era": "patri",
+        "refs": [
+          "Gen.38.29"
+        ]
+      },
+      {
+        "id": "hezron",
+        "name": "Hezron",
+        "p": "hezron",
+        "g": "main"
+      },
+      {
+        "id": "ram",
+        "name": "Ram",
+        "p": "ram",
+        "g": "main"
+      },
+      {
+        "id": "amminadab",
+        "name": "Amminadab",
+        "p": "amminadab",
+        "g": "main"
+      },
+      {
+        "id": "nahshon",
+        "name": "Nahshon",
+        "p": "nahshon",
+        "g": "main"
+      },
+      {
+        "id": "salmon",
+        "name": "Salmon",
+        "p": "salmon",
+        "g": "main"
+      },
+      {
+        "id": "boaz",
+        "name": "Boaz",
+        "p": "boaz",
+        "g": "main",
+        "eraId": "judges",
+        "era": "judg",
+        "refs": [
+          "Ruth.2.1"
+        ],
+        "eraPersonId": "boaz"
+      },
+      {
+        "id": "obed",
+        "name": "Obed",
+        "p": "obed",
+        "g": "main",
+        "eraId": "judges",
+        "era": "judg",
+        "refs": [
+          "Ruth.4.17"
+        ],
+        "eraPersonId": "obed"
+      },
+      {
+        "id": "jesse",
+        "name": "Jesse",
+        "p": "jesse",
+        "g": "main",
+        "eraId": "united-kingdom",
+        "era": "uk",
+        "refs": [
+          "1Sam.17.12"
+        ],
+        "eraPersonId": "jesse"
+      },
+      {
+        "id": "david",
+        "name": "David",
+        "p": "david",
+        "g": "main",
+        "eraId": "united-kingdom",
+        "era": "uk",
+        "refs": [
+          "1Sam.16.13",
+          "2Sam.5.3"
+        ],
+        "eraPersonId": "david"
+      },
+      {
+        "id": "eve",
+        "name": "Eve",
+        "p": "eve",
+        "g": "spouse",
+        "eraId": "primeval",
+        "era": "begin",
+        "refs": [
+          "Gen.2.22",
+          "Gen.3.20"
+        ],
+        "eraPersonId": "eve"
+      },
+      {
+        "id": "sarah",
+        "name": "Sarah",
+        "p": "sarah",
+        "g": "spouse",
+        "eraId": "patriarchs",
+        "era": "patri",
+        "refs": [
+          "Gen.11.31",
+          "Gen.17.15"
+        ],
+        "eraPersonId": "sarah"
+      },
+      {
+        "id": "rebekah",
+        "name": "Rebekah",
+        "p": "rebekah",
+        "g": "spouse",
+        "eraId": "patriarchs",
+        "era": "patri",
+        "refs": [
+          "Gen.24.67"
+        ],
+        "eraPersonId": "rebekah"
+      },
+      {
+        "id": "ruth",
+        "name": "Ruth",
+        "p": "ruth",
+        "g": "spouse",
+        "eraId": "judges",
+        "era": "judg",
+        "refs": [
+          "Ruth.1.1",
+          "Ruth.4.13"
+        ],
+        "eraPersonId": "ruth"
+      },
+      {
+        "id": "bathsheba",
+        "name": "Bathsheba",
+        "p": "bathsheba",
+        "g": "spouse",
+        "eraId": "united-kingdom",
+        "era": "uk",
+        "refs": [
+          "2Sam.11.3",
+          "2Sam.12.24"
+        ],
+        "eraPersonId": "bathsheba"
+      },
+      {
+        "id": "cain",
+        "name": "Cain",
+        "p": "cain",
+        "g": "cain",
+        "eraId": "primeval",
+        "era": "begin",
+        "refs": [
+          "Gen.4.1",
+          "Gen.4.8"
+        ],
+        "eraPersonId": "cain"
+      },
+      {
+        "id": "abel",
+        "name": "Abel",
+        "p": "abel",
+        "g": "cain",
+        "eraId": "primeval",
+        "era": "begin",
+        "refs": [
+          "Gen.4.2",
+          "Gen.4.8"
+        ],
+        "eraPersonId": "abel"
+      },
+      {
+        "id": "cain-enoch",
+        "name": "Enoch",
+        "p": "enoch-cain",
+        "g": "cain"
+      },
+      {
+        "id": "irad",
+        "name": "Irad",
+        "p": "irad",
+        "g": "cain"
+      },
+      {
+        "id": "mehujael",
+        "name": "Mehujael",
+        "p": "mehujael",
+        "g": "cain"
+      },
+      {
+        "id": "methushael",
+        "name": "Methushael",
+        "p": "methushael",
+        "g": "cain"
+      },
+      {
+        "id": "cain-lamech",
+        "name": "Lamech",
+        "p": "lamech-cain",
+        "g": "cain"
+      },
+      {
+        "id": "jabal",
+        "name": "Jabal",
+        "p": "jabal",
+        "g": "cain",
+        "eraId": "primeval",
+        "era": "begin",
+        "refs": [
+          "Gen.4.20"
+        ],
+        "eraPersonId": "jabal"
+      },
+      {
+        "id": "jubal",
+        "name": "Jubal",
+        "p": "jubal",
+        "g": "cain",
+        "eraId": "primeval",
+        "era": "begin",
+        "refs": [
+          "Gen.4.21"
+        ],
+        "eraPersonId": "jubal"
+      },
+      {
+        "id": "tubal-cain",
+        "name": "Tubal-cain",
+        "p": "tubal-cain",
+        "g": "cain",
+        "eraId": "primeval",
+        "era": "begin",
+        "refs": [
+          "Gen.4.22"
+        ],
+        "eraPersonId": "tubal-cain"
+      },
+      {
+        "id": "ham",
+        "name": "Ham",
+        "p": "ham",
+        "g": "noah",
+        "eraId": "primeval",
+        "era": "begin",
+        "refs": [
+          "Gen.5.32",
+          "Gen.7.13"
+        ],
+        "eraPersonId": "ham"
+      },
+      {
+        "id": "japheth",
+        "name": "Japheth",
+        "p": "japheth",
+        "g": "noah",
+        "eraId": "primeval",
+        "era": "begin",
+        "refs": [
+          "Gen.5.32",
+          "Gen.7.13"
+        ],
+        "eraPersonId": "japheth"
+      },
+      {
+        "id": "cush",
+        "name": "Cush",
+        "p": "cush",
+        "g": "noah"
+      },
+      {
+        "id": "mizraim",
+        "name": "Mizraim",
+        "p": "mizraim",
+        "g": "noah"
+      },
+      {
+        "id": "canaan",
+        "name": "Canaan",
+        "p": "canaan",
+        "g": "noah"
+      },
+      {
+        "id": "gomer",
+        "name": "Gomer",
+        "p": "gomer",
+        "g": "noah"
+      },
+      {
+        "id": "magog",
+        "name": "Magog",
+        "p": "magog",
+        "g": "noah"
+      },
+      {
+        "id": "javan",
+        "name": "Javan",
+        "p": "javan",
+        "g": "noah"
+      },
+      {
+        "id": "nimrod",
+        "name": "Nimrod",
+        "p": "nimrod",
+        "g": "noah",
+        "eraId": "patriarchs",
+        "era": "patri",
+        "refs": [
+          "Gen.10.8",
+          "Gen.10.10"
+        ],
+        "eraPersonId": "nimrod"
+      },
+      {
+        "id": "ishmael",
+        "name": "Ishmael",
+        "p": "ishmael",
+        "g": "abr",
+        "eraId": "patriarchs",
+        "era": "patri",
+        "refs": [
+          "Gen.16.15"
+        ],
+        "eraPersonId": "ishmael"
+      },
+      {
+        "id": "lot",
+        "name": "Lot",
+        "p": "lot",
+        "g": "abr",
+        "eraId": "patriarchs",
+        "era": "patri",
+        "refs": [
+          "Gen.12.4-5",
+          "Gen.13.1"
+        ],
+        "eraPersonId": "lot"
+      },
+      {
+        "id": "reuben",
+        "name": "Reuben",
+        "p": "reuben",
+        "g": "jacob",
+        "eraId": "patriarchs",
+        "era": "patri",
+        "refs": [
+          "Gen.29.32"
+        ],
+        "eraPersonId": "reuben"
+      },
+      {
+        "id": "simeon",
+        "name": "Simeon",
+        "p": "simeon-patriarch",
+        "g": "jacob",
+        "eraId": "patriarchs",
+        "era": "patri",
+        "refs": [
+          "Gen.29.33"
+        ],
+        "eraPersonId": "simeon-patriarch"
+      },
+      {
+        "id": "levi",
+        "name": "Levi",
+        "p": "levi",
+        "g": "jacob",
+        "eraId": "patriarchs",
+        "era": "patri",
+        "refs": [
+          "Gen.29.34"
+        ],
+        "eraPersonId": "levi"
+      },
+      {
+        "id": "dan",
+        "name": "Dan",
+        "p": "dan",
+        "g": "jacob",
+        "eraId": "patriarchs",
+        "era": "patri",
+        "refs": [
+          "Gen.30.6"
+        ],
+        "eraPersonId": "dan"
+      },
+      {
+        "id": "naphtali",
+        "name": "Naphtali",
+        "p": "naphtali",
+        "g": "jacob",
+        "eraId": "patriarchs",
+        "era": "patri",
+        "refs": [
+          "Gen.30.8"
+        ],
+        "eraPersonId": "naphtali"
+      },
+      {
+        "id": "gad",
+        "name": "Gad",
+        "p": "gad",
+        "g": "jacob",
+        "eraId": "patriarchs",
+        "era": "patri",
+        "refs": [
+          "Gen.30.11"
+        ],
+        "eraPersonId": "gad"
+      },
+      {
+        "id": "asher",
+        "name": "Asher",
+        "p": "asher",
+        "g": "jacob",
+        "eraId": "patriarchs",
+        "era": "patri",
+        "refs": [
+          "Gen.30.13"
+        ],
+        "eraPersonId": "asher"
+      },
+      {
+        "id": "issachar",
+        "name": "Issachar",
+        "p": "issachar",
+        "g": "jacob",
+        "eraId": "patriarchs",
+        "era": "patri",
+        "refs": [
+          "Gen.30.18"
+        ],
+        "eraPersonId": "issachar"
+      },
+      {
+        "id": "zebulun",
+        "name": "Zebulun",
+        "p": "zebulun",
+        "g": "jacob",
+        "eraId": "patriarchs",
+        "era": "patri",
+        "refs": [
+          "Gen.30.20"
+        ],
+        "eraPersonId": "zebulun"
+      },
+      {
+        "id": "joseph",
+        "name": "Joseph",
+        "p": "joseph",
+        "g": "jacob",
+        "eraId": "patriarchs",
+        "era": "patri",
+        "refs": [
+          "Gen.37.2",
+          "Gen.37.28"
+        ],
+        "eraPersonId": "joseph"
+      },
+      {
+        "id": "benjamin",
+        "name": "Benjamin",
+        "p": "benjamin",
+        "g": "jacob",
+        "eraId": "patriarchs",
+        "era": "patri",
+        "refs": [
+          "Gen.35.18"
+        ],
+        "eraPersonId": "benjamin"
+      },
+      {
+        "id": "dinah",
+        "name": "Dinah",
+        "p": "dinah",
+        "g": "jacob",
+        "eraId": "patriarchs",
+        "era": "patri",
+        "refs": [
+          "Gen.30.21",
+          "Gen.34.1"
+        ],
+        "eraPersonId": "dinah"
+      },
+      {
+        "id": "esau",
+        "name": "Esau",
+        "p": "esau",
+        "g": "jacob",
+        "eraId": "patriarchs",
+        "era": "patri",
+        "refs": [
+          "Gen.25.25"
+        ],
+        "eraPersonId": "esau"
+      },
+      {
+        "id": "ephraim",
+        "name": "Ephraim",
+        "p": "ephraim",
+        "g": "jacob"
+      },
+      {
+        "id": "manasseh-j",
+        "name": "Manasseh",
+        "p": "manasseh-joseph",
+        "g": "jacob"
+      },
+      {
+        "id": "solomon",
+        "name": "Solomon",
+        "p": "solomon",
+        "g": "matt",
+        "eraId": "united-kingdom",
+        "era": "uk",
+        "refs": [
+          "1Kgs.1.39",
+          "1Kgs.11.42"
+        ],
+        "eraPersonId": "solomon"
+      },
+      {
+        "id": "rehoboam",
+        "name": "Rehoboam",
+        "p": "rehoboam",
+        "g": "matt",
+        "eraId": "divided-kingdom",
+        "refs": [
+          "1Kgs.12.1",
+          "1Kgs.12.16-20"
+        ],
+        "eraPersonId": "rehoboam"
+      },
+      {
+        "id": "abijah",
+        "name": "Abijah",
+        "p": "abijah-judah",
+        "g": "matt",
+        "eraId": "divided-kingdom",
+        "refs": [
+          "1Kgs.14.31"
+        ]
+      },
+      {
+        "id": "asa",
+        "name": "Asa",
+        "p": "asa",
+        "g": "matt",
+        "eraId": "divided-kingdom",
+        "refs": [
+          "1Kgs.15.8",
+          "2Chr.16.1"
+        ],
+        "eraPersonId": "asa"
+      },
+      {
+        "id": "jehoshaphat",
+        "name": "Jehoshaphat",
+        "p": "jehoshaphat",
+        "g": "matt",
+        "eraId": "divided-kingdom",
+        "refs": [
+          "2Chr.17.1"
+        ],
+        "eraPersonId": "jehoshaphat"
+      },
+      {
+        "id": "jehoram",
+        "name": "Jehoram",
+        "p": "jehoram-judah",
+        "g": "matt",
+        "eraId": "divided-kingdom",
+        "refs": [
+          "2Kgs.8.16",
+          "2Chr.21.5"
+        ],
+        "eraPersonId": "jehoram-judah"
+      },
+      {
+        "id": "uzziah",
+        "name": "Uzziah",
+        "p": "uzziah",
+        "g": "matt",
+        "eraId": "divided-kingdom",
+        "refs": [
+          "2Chr.26.1",
+          "2Chr.26.2"
+        ],
+        "eraPersonId": "uzziah"
+      },
+      {
+        "id": "jotham",
+        "name": "Jotham",
+        "p": "jotham-judah",
+        "g": "matt",
+        "eraId": "divided-kingdom",
+        "refs": [
+          "2Kgs.15.32"
+        ]
+      },
+      {
+        "id": "ahaz",
+        "name": "Ahaz",
+        "p": "ahaz",
+        "g": "matt",
+        "eraId": "divided-kingdom",
+        "refs": [
+          "2Kgs.15.38",
+          "2Kgs.16.1"
+        ],
+        "eraPersonId": "ahaz"
+      },
+      {
+        "id": "hezekiah",
+        "name": "Hezekiah",
+        "p": "hezekiah",
+        "g": "matt",
+        "eraId": "divided-kingdom",
+        "refs": [
+          "2Kgs.18.1",
+          "2Kgs.18.13"
+        ],
+        "eraPersonId": "hezekiah"
+      },
+      {
+        "id": "manasseh",
+        "name": "Manasseh",
+        "p": "manasseh-king",
+        "g": "matt",
+        "eraId": "divided-kingdom",
+        "refs": [
+          "2Kgs.21.1"
+        ],
+        "eraPersonId": "manasseh-king"
+      },
+      {
+        "id": "amon",
+        "name": "Amon",
+        "p": "amon-king",
+        "g": "matt",
+        "eraId": "divided-kingdom",
+        "refs": [
+          "2Kgs.21.18",
+          "2Kgs.21.19"
+        ],
+        "eraPersonId": "amon-king"
+      },
+      {
+        "id": "josiah",
+        "name": "Josiah",
+        "p": "josiah",
+        "g": "matt",
+        "eraId": "divided-kingdom",
+        "refs": [
+          "2Kgs.22.1",
+          "Jer.25.3"
+        ],
+        "eraPersonId": "josiah"
+      },
+      {
+        "id": "jeconiah",
+        "name": "Jeconiah",
+        "p": "jehoiachin",
+        "g": "matt",
+        "eraId": "exile",
+        "era": "exile",
+        "refs": [
+          "2Kgs.24.12",
+          "2Kgs.24.15"
+        ]
+      },
+      {
+        "id": "shealtiel",
+        "name": "Shealtiel",
+        "p": "shealtiel",
+        "g": "matt",
+        "eraId": "exile",
+        "era": "exile",
+        "refs": [
+          "1Chr.3.17"
+        ]
+      },
+      {
+        "id": "zerubbabel",
+        "name": "Zerubbabel",
+        "p": "zerubbabel",
+        "g": "matt",
+        "eraId": "return",
+        "era": "return",
+        "refs": [
+          "Ezra.2.2",
+          "Hag.1.1"
+        ],
+        "eraPersonId": "zerubbabel"
+      },
+      {
+        "id": "abiud",
+        "name": "Abiud",
+        "p": "abiud",
+        "g": "matt"
+      },
+      {
+        "id": "eliakim-m",
+        "name": "Eliakim",
+        "p": "eliakim-abiud",
+        "g": "matt"
+      },
+      {
+        "id": "azor",
+        "name": "Azor",
+        "p": "azor",
+        "g": "matt"
+      },
+      {
+        "id": "zadok",
+        "name": "Zadok",
+        "p": "sadoc-matthew",
+        "g": "matt",
+        "eraId": "intertestamental",
+        "era": "nt",
+        "refs": [
+          "Matt.1.14"
+        ]
+      },
+      {
+        "id": "achim",
+        "name": "Achim",
+        "p": "achim",
+        "g": "matt"
+      },
+      {
+        "id": "eliud",
+        "name": "Eliud",
+        "p": "eliud",
+        "g": "matt"
+      },
+      {
+        "id": "eleazar",
+        "name": "Eleazar",
+        "p": "eleazar-matthew",
+        "g": "matt",
+        "eraId": "intertestamental",
+        "era": "nt",
+        "refs": [
+          "Matt.1.15"
+        ]
+      },
+      {
+        "id": "matthan",
+        "name": "Matthan",
+        "p": "matthan",
+        "g": "matt"
+      },
+      {
+        "id": "jacob-m",
+        "name": "Jacob",
+        "p": "jacob-matthan",
+        "g": "matt"
+      },
+      {
+        "id": "joseph-m",
+        "name": "Joseph",
+        "p": "joseph-husband",
+        "g": "matt",
+        "eraId": "life-of-christ",
+        "era": "nt",
+        "refs": [
+          "Matt.1.16",
+          "Matt.1.18"
+        ],
+        "eraPersonId": "joseph-husband"
+      },
+      {
+        "id": "nathan",
+        "name": "Nathan",
+        "p": "nathan-david",
+        "g": "luke",
+        "eraId": "united-kingdom",
+        "refs": [
+          "2Sam.5.14",
+          "1Chr.3.5",
+          "Luke.3.31"
+        ]
+      },
+      {
+        "id": "mattatha",
+        "name": "Mattatha",
+        "p": "mattatha",
+        "g": "luke"
+      },
+      {
+        "id": "menna",
+        "name": "Menna",
+        "p": "menna",
+        "g": "luke"
+      },
+      {
+        "id": "melea",
+        "name": "Melea",
+        "p": "melea",
+        "g": "luke"
+      },
+      {
+        "id": "eliakim-l",
+        "name": "Eliakim",
+        "p": "eliakim-melea",
+        "g": "luke"
+      },
+      {
+        "id": "jonam",
+        "name": "Jonam",
+        "p": "jonam",
+        "g": "luke"
+      },
+      {
+        "id": "joseph-l",
+        "name": "Joseph",
+        "p": "joseph-jonan",
+        "g": "luke"
+      },
+      {
+        "id": "judah-l",
+        "name": "Judah",
+        "p": "juda-joseph",
+        "g": "luke"
+      },
+      {
+        "id": "simeon-l",
+        "name": "Simeon",
+        "p": "simeon-juda",
+        "g": "luke"
+      },
+      {
+        "id": "levi-l",
+        "name": "Levi",
+        "p": "levi-simeon",
+        "g": "luke"
+      },
+      {
+        "id": "matthat-l",
+        "name": "Matthat",
+        "p": "matthat-levi",
+        "g": "luke"
+      },
+      {
+        "id": "jorim",
+        "name": "Jorim",
+        "p": "jorim",
+        "g": "luke"
+      },
+      {
+        "id": "eliezer",
+        "name": "Eliezer",
+        "p": "eliezer-jorim",
+        "g": "luke"
+      },
+      {
+        "id": "joshua-l",
+        "name": "Joshua",
+        "p": "jose-eliezer",
+        "g": "luke"
+      },
+      {
+        "id": "er",
+        "name": "Er",
+        "p": "er-jose",
+        "g": "luke"
+      },
+      {
+        "id": "elmadam",
+        "name": "Elmadam",
+        "p": "elmadam",
+        "g": "luke"
+      },
+      {
+        "id": "cosam",
+        "name": "Cosam",
+        "p": "cosam",
+        "g": "luke"
+      },
+      {
+        "id": "addi",
+        "name": "Addi",
+        "p": "addi",
+        "g": "luke"
+      },
+      {
+        "id": "melchi-l",
+        "name": "Melchi",
+        "p": "melchi-addi",
+        "g": "luke"
+      },
+      {
+        "id": "neri",
+        "name": "Neri",
+        "p": "neri",
+        "g": "luke"
+      },
+      {
+        "id": "shealtiel-l",
+        "name": "Shealtiel",
+        "p": "shealtiel-luke",
+        "g": "luke",
+        "eraId": "exile",
+        "era": "exile",
+        "refs": [
+          "Luke.3.27"
+        ]
+      },
+      {
+        "id": "zerubbabel-l",
+        "name": "Zerubbabel",
+        "p": "zerubbabel-luke",
+        "g": "luke"
+      },
+      {
+        "id": "rhesa",
+        "name": "Rhesa",
+        "p": "rhesa",
+        "g": "luke"
+      },
+      {
+        "id": "joanan",
+        "name": "Joanan",
+        "p": "joanan-rhesa",
+        "g": "luke"
+      },
+      {
+        "id": "joda",
+        "name": "Joda",
+        "p": "joda-joanan",
+        "g": "luke"
+      },
+      {
+        "id": "josech",
+        "name": "Josech",
+        "p": "josech-joda",
+        "g": "luke"
+      },
+      {
+        "id": "semein",
+        "name": "Semein",
+        "p": "semein",
+        "g": "luke"
+      },
+      {
+        "id": "mattathias-l",
+        "name": "Mattathias",
+        "p": "mattathias-semei",
+        "g": "luke"
+      },
+      {
+        "id": "maath",
+        "name": "Maath",
+        "p": "maath",
+        "g": "luke"
+      },
+      {
+        "id": "naggai",
+        "name": "Naggai",
+        "p": "naggai",
+        "g": "luke"
+      },
+      {
+        "id": "esli",
+        "name": "Esli",
+        "p": "esli",
+        "g": "luke"
+      },
+      {
+        "id": "nahum-l",
+        "name": "Nahum",
+        "p": "naum-esli",
+        "g": "luke"
+      },
+      {
+        "id": "amos-l",
+        "name": "Amos",
+        "p": "amos-naum",
+        "g": "luke"
+      },
+      {
+        "id": "mattathias2",
+        "name": "Mattathias",
+        "p": "mattathias-amos",
+        "g": "luke"
+      },
+      {
+        "id": "joseph2",
+        "name": "Joseph",
+        "p": "joseph-mattathias",
+        "g": "luke"
+      },
+      {
+        "id": "jannai",
+        "name": "Jannai",
+        "p": "jannai",
+        "g": "luke"
+      },
+      {
+        "id": "melchi2",
+        "name": "Melchi",
+        "p": "melchi-janna",
+        "g": "luke"
+      },
+      {
+        "id": "levi2",
+        "name": "Levi",
+        "p": "levi-melchi",
+        "g": "luke"
+      },
+      {
+        "id": "matthat2",
+        "name": "Matthat",
+        "p": "matthat-heli",
+        "g": "luke"
+      },
+      {
+        "id": "heli",
+        "name": "Heli",
+        "p": "heli",
+        "g": "luke"
+      },
+      {
+        "id": "joseph-l2",
+        "name": "Joseph",
+        "p": "joseph-husband",
+        "g": "luke"
+      },
+      {
+        "id": "mary",
+        "name": "Mary",
+        "p": "mary",
+        "g": "spouse",
+        "eraId": "life-of-christ",
+        "era": "nt",
+        "refs": [
+          "Luke.1.27",
+          "Luke.2.7"
+        ],
+        "eraPersonId": "mary"
+      },
+      {
+        "id": "jesus",
+        "name": "Jesus",
+        "p": "jesus",
+        "g": "main",
+        "eraId": "life-of-christ",
+        "era": "nt",
+        "refs": [
+          "Luke.2.6-7",
+          "Acts.1.9"
+        ],
+        "eraPersonId": "jesus"
+      }
+    ],
+    "edges": [
+      [
+        "adam",
+        "seth",
+        "p"
+      ],
+      [
+        "seth",
+        "enos",
+        "p"
+      ],
+      [
+        "enos",
+        "cainan",
+        "p"
+      ],
+      [
+        "cainan",
+        "mahalaleel",
+        "p"
+      ],
+      [
+        "mahalaleel",
+        "jared",
+        "p"
+      ],
+      [
+        "jared",
+        "enoch",
+        "p"
+      ],
+      [
+        "enoch",
+        "methuselah",
+        "p"
+      ],
+      [
+        "methuselah",
+        "lamech",
+        "p"
+      ],
+      [
+        "lamech",
+        "noah",
+        "p"
+      ],
+      [
+        "noah",
+        "shem",
+        "p"
+      ],
+      [
+        "shem",
+        "arphaxad",
+        "p"
+      ],
+      [
+        "arphaxad",
+        "shelah",
+        "p"
+      ],
+      [
+        "shelah",
+        "eber",
+        "p"
+      ],
+      [
+        "eber",
+        "peleg",
+        "p"
+      ],
+      [
+        "peleg",
+        "reu",
+        "p"
+      ],
+      [
+        "reu",
+        "serug",
+        "p"
+      ],
+      [
+        "serug",
+        "nahor",
+        "p"
+      ],
+      [
+        "nahor",
+        "terah",
+        "p"
+      ],
+      [
+        "terah",
+        "abraham",
+        "p"
+      ],
+      [
+        "abraham",
+        "isaac",
+        "p"
+      ],
+      [
+        "isaac",
+        "jacob",
+        "p"
+      ],
+      [
+        "jacob",
+        "judah",
+        "p"
+      ],
+      [
+        "judah",
+        "perez",
+        "p"
+      ],
+      [
+        "perez",
+        "hezron",
+        "p"
+      ],
+      [
+        "hezron",
+        "ram",
+        "p"
+      ],
+      [
+        "ram",
+        "amminadab",
+        "p"
+      ],
+      [
+        "amminadab",
+        "nahshon",
+        "p"
+      ],
+      [
+        "nahshon",
+        "salmon",
+        "p"
+      ],
+      [
+        "salmon",
+        "boaz",
+        "p"
+      ],
+      [
+        "boaz",
+        "obed",
+        "p"
+      ],
+      [
+        "obed",
+        "jesse",
+        "p"
+      ],
+      [
+        "jesse",
+        "david",
+        "p"
+      ],
+      [
+        "adam",
+        "eve",
+        "s"
+      ],
+      [
+        "adam",
+        "cain",
+        "b"
+      ],
+      [
+        "adam",
+        "abel",
+        "b"
+      ],
+      [
+        "cain",
+        "cain-enoch",
+        "p"
+      ],
+      [
+        "cain-enoch",
+        "irad",
+        "p"
+      ],
+      [
+        "irad",
+        "mehujael",
+        "p"
+      ],
+      [
+        "mehujael",
+        "methushael",
+        "p"
+      ],
+      [
+        "methushael",
+        "cain-lamech",
+        "p"
+      ],
+      [
+        "cain-lamech",
+        "jabal",
+        "b"
+      ],
+      [
+        "cain-lamech",
+        "jubal",
+        "b"
+      ],
+      [
+        "cain-lamech",
+        "tubal-cain",
+        "b"
+      ],
+      [
+        "noah",
+        "ham",
+        "b"
+      ],
+      [
+        "noah",
+        "japheth",
+        "b"
+      ],
+      [
+        "ham",
+        "cush",
+        "b"
+      ],
+      [
+        "ham",
+        "mizraim",
+        "b"
+      ],
+      [
+        "ham",
+        "canaan",
+        "b"
+      ],
+      [
+        "cush",
+        "nimrod",
+        "p"
+      ],
+      [
+        "japheth",
+        "gomer",
+        "b"
+      ],
+      [
+        "japheth",
+        "magog",
+        "b"
+      ],
+      [
+        "japheth",
+        "javan",
+        "b"
+      ],
+      [
+        "abraham",
+        "sarah",
+        "s"
+      ],
+      [
+        "isaac",
+        "rebekah",
+        "s"
+      ],
+      [
+        "abraham",
+        "lot",
+        "b"
+      ],
+      [
+        "abraham",
+        "ishmael",
+        "b"
+      ],
+      [
+        "isaac",
+        "esau",
+        "b"
+      ],
+      [
+        "jacob",
+        "reuben",
+        "b"
+      ],
+      [
+        "jacob",
+        "simeon",
+        "b"
+      ],
+      [
+        "jacob",
+        "levi",
+        "b"
+      ],
+      [
+        "jacob",
+        "dan",
+        "b"
+      ],
+      [
+        "jacob",
+        "naphtali",
+        "b"
+      ],
+      [
+        "jacob",
+        "gad",
+        "b"
+      ],
+      [
+        "jacob",
+        "asher",
+        "b"
+      ],
+      [
+        "jacob",
+        "issachar",
+        "b"
+      ],
+      [
+        "jacob",
+        "zebulun",
+        "b"
+      ],
+      [
+        "jacob",
+        "joseph",
+        "b"
+      ],
+      [
+        "jacob",
+        "benjamin",
+        "b"
+      ],
+      [
+        "jacob",
+        "dinah",
+        "b"
+      ],
+      [
+        "joseph",
+        "ephraim",
+        "b"
+      ],
+      [
+        "joseph",
+        "manasseh-j",
+        "b"
+      ],
+      [
+        "boaz",
+        "ruth",
+        "s"
+      ],
+      [
+        "david",
+        "bathsheba",
+        "s"
+      ],
+      [
+        "david",
+        "solomon",
+        "m"
+      ],
+      [
+        "solomon",
+        "rehoboam",
+        "m"
+      ],
+      [
+        "rehoboam",
+        "abijah",
+        "m"
+      ],
+      [
+        "abijah",
+        "asa",
+        "m"
+      ],
+      [
+        "asa",
+        "jehoshaphat",
+        "m"
+      ],
+      [
+        "jehoshaphat",
+        "jehoram",
+        "m"
+      ],
+      [
+        "jehoram",
+        "uzziah",
+        "m"
+      ],
+      [
+        "uzziah",
+        "jotham",
+        "m"
+      ],
+      [
+        "jotham",
+        "ahaz",
+        "m"
+      ],
+      [
+        "ahaz",
+        "hezekiah",
+        "m"
+      ],
+      [
+        "hezekiah",
+        "manasseh",
+        "m"
+      ],
+      [
+        "manasseh",
+        "amon",
+        "m"
+      ],
+      [
+        "amon",
+        "josiah",
+        "m"
+      ],
+      [
+        "josiah",
+        "jeconiah",
+        "m"
+      ],
+      [
+        "jeconiah",
+        "shealtiel",
+        "m"
+      ],
+      [
+        "shealtiel",
+        "zerubbabel",
+        "m"
+      ],
+      [
+        "zerubbabel",
+        "abiud",
+        "m"
+      ],
+      [
+        "abiud",
+        "eliakim-m",
+        "m"
+      ],
+      [
+        "eliakim-m",
+        "azor",
+        "m"
+      ],
+      [
+        "azor",
+        "zadok",
+        "m"
+      ],
+      [
+        "zadok",
+        "achim",
+        "m"
+      ],
+      [
+        "achim",
+        "eliud",
+        "m"
+      ],
+      [
+        "eliud",
+        "eleazar",
+        "m"
+      ],
+      [
+        "eleazar",
+        "matthan",
+        "m"
+      ],
+      [
+        "matthan",
+        "jacob-m",
+        "m"
+      ],
+      [
+        "jacob-m",
+        "joseph-m",
+        "m"
+      ],
+      [
+        "david",
+        "nathan",
+        "l"
+      ],
+      [
+        "nathan",
+        "mattatha",
+        "l"
+      ],
+      [
+        "mattatha",
+        "menna",
+        "l"
+      ],
+      [
+        "menna",
+        "melea",
+        "l"
+      ],
+      [
+        "melea",
+        "eliakim-l",
+        "l"
+      ],
+      [
+        "eliakim-l",
+        "jonam",
+        "l"
+      ],
+      [
+        "jonam",
+        "joseph-l",
+        "l"
+      ],
+      [
+        "joseph-l",
+        "judah-l",
+        "l"
+      ],
+      [
+        "judah-l",
+        "simeon-l",
+        "l"
+      ],
+      [
+        "simeon-l",
+        "levi-l",
+        "l"
+      ],
+      [
+        "levi-l",
+        "matthat-l",
+        "l"
+      ],
+      [
+        "matthat-l",
+        "jorim",
+        "l"
+      ],
+      [
+        "jorim",
+        "eliezer",
+        "l"
+      ],
+      [
+        "eliezer",
+        "joshua-l",
+        "l"
+      ],
+      [
+        "joshua-l",
+        "er",
+        "l"
+      ],
+      [
+        "er",
+        "elmadam",
+        "l"
+      ],
+      [
+        "elmadam",
+        "cosam",
+        "l"
+      ],
+      [
+        "cosam",
+        "addi",
+        "l"
+      ],
+      [
+        "addi",
+        "melchi-l",
+        "l"
+      ],
+      [
+        "melchi-l",
+        "neri",
+        "l"
+      ],
+      [
+        "neri",
+        "shealtiel-l",
+        "l"
+      ],
+      [
+        "shealtiel-l",
+        "zerubbabel-l",
+        "l"
+      ],
+      [
+        "zerubbabel-l",
+        "rhesa",
+        "l"
+      ],
+      [
+        "rhesa",
+        "joanan",
+        "l"
+      ],
+      [
+        "joanan",
+        "joda",
+        "l"
+      ],
+      [
+        "joda",
+        "josech",
+        "l"
+      ],
+      [
+        "josech",
+        "semein",
+        "l"
+      ],
+      [
+        "semein",
+        "mattathias-l",
+        "l"
+      ],
+      [
+        "mattathias-l",
+        "maath",
+        "l"
+      ],
+      [
+        "maath",
+        "naggai",
+        "l"
+      ],
+      [
+        "naggai",
+        "esli",
+        "l"
+      ],
+      [
+        "esli",
+        "nahum-l",
+        "l"
+      ],
+      [
+        "nahum-l",
+        "amos-l",
+        "l"
+      ],
+      [
+        "amos-l",
+        "mattathias2",
+        "l"
+      ],
+      [
+        "mattathias2",
+        "joseph2",
+        "l"
+      ],
+      [
+        "joseph2",
+        "jannai",
+        "l"
+      ],
+      [
+        "jannai",
+        "melchi2",
+        "l"
+      ],
+      [
+        "melchi2",
+        "levi2",
+        "l"
+      ],
+      [
+        "levi2",
+        "matthat2",
+        "l"
+      ],
+      [
+        "matthat2",
+        "heli",
+        "l"
+      ],
+      [
+        "heli",
+        "joseph-l2",
+        "l"
+      ],
+      [
+        "joseph-m",
+        "jesus",
+        "m"
+      ],
+      [
+        "joseph-l2",
+        "jesus",
+        "l"
+      ],
+      [
+        "mary",
+        "jesus",
+        "s"
+      ]
+    ]
+  },
+  "eras": [
+    {
+      "id": "primeval",
+      "order": 1,
+      "name": "Creation to the Flood",
+      "refs": [
+        "Gen.1.1",
+        "Gen.7.11-12"
+      ],
+      "startEvent": "creation",
+      "endEvent": "the-flood",
+      "from": 4004,
+      "to": 2349,
+      "note": "From creation to the Flood. The Flood marks the end; the years after it up to Abraham are included in the Patriarchs band."
+    },
+    {
+      "id": "patriarchs",
+      "order": 2,
+      "name": "Patriarchs",
+      "refs": [
+        "Gen.8.15-16",
+        "Gen.12.1-4",
+        "Gen.37.28"
+      ],
+      "startEvent": "the-flood",
+      "endEvent": "joseph-sold",
+      "from": 2349,
+      "to": 1728,
+      "note": "Begins after the Flood and includes Babel."
+    },
+    {
+      "id": "egypt-exodus",
+      "order": 3,
+      "name": "Egypt and Exodus",
+      "refs": [
+        "Gen.37.28",
+        "Exod.12.40-41",
+        "Deut.34.5"
+      ],
+      "startEvent": "joseph-sold",
+      "endEvent": "moses-dies",
+      "from": 1728,
+      "to": 1451,
+      "note": null
+    },
+    {
+      "id": "judges",
+      "order": 4,
+      "name": "Judges",
+      "refs": [
+        "Josh.3.14-17",
+        "Judg.2.16",
+        "1Sam.8.5"
+      ],
+      "startEvent": "entry-into-canaan",
+      "endEvent": "saul-made-king",
+      "from": 1451,
+      "to": 1095,
+      "note": null
+    },
+    {
+      "id": "united-kingdom",
+      "order": 5,
+      "name": "United Kingdom",
+      "refs": [
+        "1Sam.10.24",
+        "2Sam.5.3-5",
+        "1Kgs.11.42-43"
+      ],
+      "startEvent": "saul-made-king",
+      "endEvent": "kingdom-divided",
+      "from": 1095,
+      "to": 975,
+      "note": null
+    },
+    {
+      "id": "divided-kingdom",
+      "order": 6,
+      "name": "Divided Kingdom",
+      "refs": [
+        "1Kgs.12.16-20",
+        "2Kgs.17.6"
+      ],
+      "startEvent": "kingdom-divided",
+      "endEvent": "jerusalem-falls",
+      "from": 975,
+      "to": 588,
+      "note": null
+    },
+    {
+      "id": "exile",
+      "order": 7,
+      "name": "Exile",
+      "refs": [
+        "2Kgs.25.8-11",
+        "Ps.137.1"
+      ],
+      "startEvent": "jerusalem-falls",
+      "endEvent": "return-from-exile",
+      "from": 588,
+      "to": 537,
+      "note": null
+    },
+    {
+      "id": "return",
+      "order": 8,
+      "name": "Return",
+      "refs": [
+        "Ezra.1.1-3",
+        "Neh.6.15"
+      ],
+      "startEvent": "return-from-exile",
+      "endEvent": "nehemiah-rebuilds-wall",
+      "from": 537,
+      "to": 454,
+      "note": "Ends with the rebuilding of the wall under Nehemiah."
+    },
+    {
+      "id": "intertestamental",
+      "order": 9,
+      "name": "Intertestamental",
+      "refs": [
+        "Mal.4.5-6",
+        "Luke.1.5"
+      ],
+      "startEvent": "nehemiah-rebuilds-wall",
+      "endEvent": "birth-of-jesus",
+      "from": 454,
+      "to": 5,
+      "note": "The time between the last Old Testament prophets and the birth of Jesus."
+    },
+    {
+      "id": "life-of-christ",
+      "order": 10,
+      "name": "Life of Christ",
+      "refs": [
+        "Luke.2.6-7",
+        "Acts.1.9"
+      ],
+      "startEvent": "birth-of-jesus",
+      "endEvent": "ascension",
+      "from": 5,
+      "to": -32,
+      "note": null
+    },
+    {
+      "id": "early-church",
+      "order": 11,
+      "name": "Early Church",
+      "refs": [
+        "Acts.2.1-4",
+        "Acts.28.30-31"
+      ],
+      "startEvent": "pentecost",
+      "endEvent": "jerusalem-destroyed-70",
+      "from": -32,
+      "to": -69,
+      "note": "Ends with the destruction of Jerusalem in AD 70."
+    }
+  ]
+}

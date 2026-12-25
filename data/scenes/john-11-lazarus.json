@@ -1,0 +1,414 @@
+{
+ "id": "john-11-lazarus",
+ "version": 1,
+ "title": "The Raising of Lazarus",
+ "ref": "John 11:1 – 11:45",
+ "deepLink": "#/scene/john-11-lazarus",
+ "picker": "beats",
+ "end": {
+  "eyebrow": "John 11:1 – 11:45",
+  "title": "I am the resurrection, and the life",
+  "read": "Read John 11"
+ },
+ "book": "John",
+ "bookName": "John",
+ "shots": [
+  {
+   "id": "b1",
+   "label": "This Sickness Is Not unto Death",
+   "sub": "John 11:1–6",
+   "art": "art/lazarus/lazarus-b1.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "John.11.1",
+    "John.11.2",
+    "John.11.3",
+    "John.11.4",
+    "John.11.5",
+    "John.11.6"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    8,
+    92,
+    88
+   ]
+  },
+  {
+   "id": "b2",
+   "label": "Our Friend Lazarus Sleepeth",
+   "sub": "John 11:7–16",
+   "art": "art/lazarus/lazarus-b2.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "John.11.7",
+    "John.11.8",
+    "John.11.9",
+    "John.11.10",
+    "John.11.11",
+    "John.11.12",
+    "John.11.13",
+    "John.11.14",
+    "John.11.15",
+    "John.11.16"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    8,
+    92,
+    88
+   ]
+  },
+  {
+   "id": "b3",
+   "label": "He Had Lain in the Grave Four Days Already",
+   "sub": "John 11:17–19",
+   "art": "art/lazarus/lazarus-b3.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "John.11.17",
+    "John.11.18",
+    "John.11.19"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    12,
+    92,
+    84
+   ]
+  },
+  {
+   "id": "b4",
+   "label": "Lord, If Thou Hadst Been Here",
+   "sub": "John 11:20–24",
+   "art": "art/lazarus/lazarus-b4.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "John.11.20",
+    "John.11.21",
+    "John.11.22",
+    "John.11.23",
+    "John.11.24"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    12,
+    6,
+    76,
+    90
+   ]
+  },
+  {
+   "id": "b5",
+   "label": "I Am the Resurrection, and the Life",
+   "sub": "John 11:25–27",
+   "art": "art/lazarus/lazarus-b5.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "John.11.25",
+    "John.11.26",
+    "John.11.27"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    10,
+    6,
+    80,
+    90
+   ]
+  },
+  {
+   "id": "b6",
+   "label": "The Master Is Come, and Calleth for Thee",
+   "sub": "John 11:28–32",
+   "art": "art/lazarus/lazarus-b6.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "John.11.28",
+    "John.11.29",
+    "John.11.30",
+    "John.11.31",
+    "John.11.32"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    8,
+    8,
+    84,
+    88
+   ]
+  },
+  {
+   "id": "b7",
+   "label": "Jesus Wept",
+   "sub": "John 11:33–37",
+   "art": "art/lazarus/lazarus-b7.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "John.11.33",
+    "John.11.34",
+    "John.11.35",
+    "John.11.36",
+    "John.11.37"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    8,
+    92,
+    88
+   ]
+  },
+  {
+   "id": "b8",
+   "label": "Take Ye Away the Stone",
+   "sub": "John 11:38–40",
+   "art": "art/lazarus/lazarus-b8.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "John.11.38",
+    "John.11.39",
+    "John.11.40"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    10,
+    92,
+    86
+   ]
+  },
+  {
+   "id": "b9",
+   "label": "Father, I Thank Thee That Thou Hast Heard Me",
+   "sub": "John 11:41–42",
+   "art": "art/lazarus/lazarus-b9.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "John.11.41",
+    "John.11.42"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    10,
+    92,
+    86
+   ]
+  },
+  {
+   "id": "b10",
+   "label": "Lazarus, Come Forth",
+   "sub": "John 11:43–44",
+   "art": "art/lazarus/lazarus-b10.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "John.11.43",
+    "John.11.44"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    10,
+    92,
+    86
+   ]
+  },
+  {
+   "id": "b11",
+   "label": "Many Believed on Him",
+   "sub": "John 11:45",
+   "art": "art/lazarus/lazarus-b11.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "John.11.45"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    10,
+    92,
+    86
+   ]
+  }
+ ]
+}

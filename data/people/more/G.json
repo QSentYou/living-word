@@ -1,183 +1,58 @@
 {
- "gideon": {
-  "id": "gideon",
-  "name": "Gideon",
-  "title": "Judge",
+ "gabriel": {
+  "id": "gabriel",
+  "name": "Gabriel",
+  "title": "Angel",
   "names": [
-   "Gideon"
+   "Gabriel"
   ],
   "aliases": [],
-  "role": "judge",
-  "meaning": "He that bruises or breaks; a destroyer",
-  "summary": "Judge who defeated Midian.",
+  "role": "angel",
+  "meaning": "God is my strength",
+  "summary": "Angel who announced John's and Jesus' births.",
   "testament": "OT",
-  "era": "Judges",
+  "era": "Return",
   "books": [
-   "Judg",
-   "1Sam"
+   "Dan",
+   "Luke"
   ],
   "family": [],
   "timeline": [
    {
-    "ref": "Judg.6.11",
-    "label": "His son Gideon threshed wheat by the winepress…",
-    "stage": "young"
+    "ref": "Luke.1.11",
+    "label": "There appeared unto him an angel of the Lord standing on…"
    },
    {
-    "ref": "Judg.6.29",
-    "label": "They said one to another…",
-    "stage": "young"
-   },
-   {
-    "ref": "Judg.6.32",
-    "label": "On that day he called him Jerubbaal…",
-    "stage": "young"
-   },
-   {
-    "ref": "Judg.7.18",
-    "label": "When I blow with a trumpet…",
-    "stage": "young"
+    "ref": "Dan.9.21",
+    "label": "Whiles I was speaking in prayer…"
    }
   ],
-  "easton": "Gideon",
+  "easton": "Gabriel",
   "eastonSense": null,
-  "nave": "Gideon",
+  "nave": "Gabriel",
   "keyRefs": [
-   "Judg.6.29",
-   "Judg.6.32",
-   "Judg.6.11",
-   "Judg.7.18"
+   "Dan.9.21",
+   "Luke.1.11"
   ],
   "label": "",
-  "lifeStages": [
-   {
-    "id": "young",
-    "label": "Young and threshing",
-    "portrait": "art/stages/gideon-young.webp",
-    "marks": "“And he said unto him, Oh my Lord, wherewith shall I save Israel? behold, my family is poor in Manasseh, and I am the least in my father’s house.” (Judg 6:15)"
-   },
-   {
-    "id": "judge",
-    "label": "Leading Israel",
-    "portrait": "art/stages/gideon-judge.webp",
-    "marks": "“Then the men of Israel said unto Gideon, Rule thou over us, both thou, and thy son, and thy son’s son also: for thou hast delivered us from the hand…” (Judg 8:22)"
-   }
-  ],
   "verses": [
-   "Judg.6.11",
-   "Judg.6.12",
-   "Judg.6.13",
-   "Judg.6.15",
-   "Judg.6.17",
-   "Judg.6.19",
-   "Judg.6.20",
-   "Judg.6.22",
-   "Judg.6.24",
-   "Judg.6.25",
-   "Judg.6.27",
-   "Judg.6.29",
-   "Judg.6.32",
-   "Judg.6.34",
-   "Judg.6.35",
-   "Judg.6.36",
-   "Judg.6.38",
-   "Judg.6.39",
-   "Judg.7.1",
-   "Judg.7.2",
-   "Judg.7.4",
-   "Judg.7.5",
-   "Judg.7.7",
-   "Judg.7.8",
-   "Judg.7.9",
-   "Judg.7.13",
-   "Judg.7.14",
-   "Judg.7.15",
-   "Judg.7.17",
-   "Judg.7.18",
-   "Judg.7.19",
-   "Judg.7.20",
-   "Judg.7.24",
-   "Judg.7.25",
-   "Judg.8.1",
-   "Judg.8.2",
-   "Judg.8.4",
-   "Judg.8.5",
-   "Judg.8.7",
-   "Judg.8.9",
-   "Judg.8.11",
-   "Judg.8.12",
-   "Judg.8.13",
-   "Judg.8.15",
-   "Judg.8.18",
-   "Judg.8.19",
-   "Judg.8.21",
-   "Judg.8.22",
-   "Judg.8.23",
-   "Judg.8.24",
-   "Judg.8.27",
-   "Judg.8.28",
-   "Judg.8.30",
-   "Judg.8.32",
-   "Judg.8.33",
-   "Judg.8.35"
+   "Dan.8.16",
+   "Dan.9.21",
+   "Luke.1.19",
+   "Luke.1.26"
   ],
   "nameVerses": [
-   "Judg.6.11",
-   "Judg.6.12",
-   "Judg.6.13",
-   "Judg.6.15",
-   "Judg.6.17",
-   "Judg.6.19",
-   "Judg.6.20",
-   "Judg.6.22",
-   "Judg.6.24",
-   "Judg.6.25",
-   "Judg.6.27",
-   "Judg.6.29",
-   "Judg.6.32",
-   "Judg.6.34",
-   "Judg.6.35",
-   "Judg.6.36",
-   "Judg.6.38",
-   "Judg.6.39",
-   "Judg.7.1",
-   "Judg.7.2",
-   "Judg.7.4",
-   "Judg.7.5",
-   "Judg.7.7",
-   "Judg.7.8",
-   "Judg.7.9",
-   "Judg.7.13",
-   "Judg.7.14",
-   "Judg.7.15",
-   "Judg.7.17",
-   "Judg.7.18",
-   "Judg.7.19",
-   "Judg.7.20",
-   "Judg.7.24",
-   "Judg.7.25",
-   "Judg.8.1",
-   "Judg.8.2",
-   "Judg.8.4",
-   "Judg.8.5",
-   "Judg.8.7",
-   "Judg.8.9",
-   "Judg.8.11",
-   "Judg.8.12",
-   "Judg.8.13",
-   "Judg.8.15",
-   "Judg.8.18",
-   "Judg.8.19",
-   "Judg.8.21",
-   "Judg.8.22",
-   "Judg.8.23",
-   "Judg.8.24",
-   "Judg.8.27",
-   "Judg.8.28",
-   "Judg.8.30",
-   "Judg.8.32",
-   "Judg.8.33",
-   "Judg.8.35"
+   "Dan.8.16",
+   "Dan.9.21",
+   "Luke.1.19",
+   "Luke.1.26"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“Yea, whiles I was speaking in prayer, even the man Gabriel, whom I had seen in the vision at the beginning, being caused to fly swiftly, touched me…” (Dan 9:21); “And I heard a man’s voice between the banks of Ulai, which called, and said, Gabriel, make this man to understand the vision.” (Dan 8:16)"
+   }
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
  },
@@ -350,59 +225,155 @@
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
  },
- "gabriel": {
-  "id": "gabriel",
-  "name": "Gabriel",
-  "title": "Angel",
+ "gaius-corinth": {
+  "id": "gaius-corinth",
+  "name": "Gaius",
+  "title": "Host of Paul at Corinth",
   "names": [
-   "Gabriel"
+   "Gaius"
   ],
   "aliases": [],
-  "role": "angel",
-  "meaning": "God is my strength",
-  "summary": "Angel who announced John's and Jesus' births.",
-  "testament": "OT",
-  "era": "Return",
+  "role": "Host of Paul at Corinth",
+  "meaning": "Lord; an earthly man",
+  "summary": "Believer at Corinth, baptized by Paul, who hosted Paul and the whole church (Rom 16:23, 1Cor 1:14).",
+  "testament": "NT",
+  "era": "Church",
   "books": [
-   "Dan",
-   "Luke"
+   "Rom",
+   "1Cor",
+   "3John"
   ],
   "family": [],
   "timeline": [
    {
-    "ref": "Luke.1.11",
-    "label": "There appeared unto him an angel of the Lord standing on…"
+    "ref": "Rom.16.23",
+    "label": "Gaius mine host, and of the whole church…"
    },
    {
-    "ref": "Dan.9.21",
-    "label": "Whiles I was speaking in prayer…"
+    "ref": "1Cor.1.14",
+    "label": "I thank God that I baptized none of you…"
    }
   ],
-  "easton": "Gabriel",
+  "easton": "Gaius",
   "eastonSense": null,
-  "nave": "Gabriel",
+  "nave": "Gaius",
   "keyRefs": [
-   "Dan.9.21",
-   "Luke.1.11"
+   "Rom.16.23",
+   "1Cor.1.14"
   ],
-  "label": "",
+  "label": "Host of Paul at Corinth",
   "verses": [
-   "Dan.8.16",
-   "Dan.9.21",
-   "Luke.1.19",
-   "Luke.1.26"
+   "Rom.16.23",
+   "1Cor.1.14"
   ],
   "nameVerses": [
-   "Dan.8.16",
-   "Dan.9.21",
-   "Luke.1.19",
-   "Luke.1.26"
+   "Rom.16.23",
+   "1Cor.1.14"
   ],
   "lifeStages": [
    {
     "id": "life",
     "label": "As Scripture tells it",
-    "marks": "“Yea, whiles I was speaking in prayer, even the man Gabriel, whom I had seen in the vision at the beginning, being caused to fly swiftly, touched me…” (Dan 9:21); “And I heard a man’s voice between the banks of Ulai, which called, and said, Gabriel, make this man to understand the vision.” (Dan 8:16)"
+    "marks": "“Gaius mine host, and of the whole church, saluteth you. Erastus the chamberlain of the city saluteth you, and Quartus a brother.” (Rom 16:23); “I thank God that I baptized none of you, but Crispus and Gaius;” (1 Cor 1:14)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "gaius-john": {
+  "id": "gaius-john",
+  "name": "Gaius",
+  "title": "Beloved friend of John",
+  "names": [
+   "Gaius"
+  ],
+  "aliases": [],
+  "role": "Beloved friend of John",
+  "meaning": "Lord; an earthly man",
+  "summary": "Beloved believer to whom John wrote his third letter (3John 1).",
+  "testament": "NT",
+  "era": "Church",
+  "books": [
+   "3John"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "3John.1.1",
+    "label": "The elder unto the wellbeloved Gaius…"
+   }
+  ],
+  "easton": "Gaius",
+  "eastonSense": 3,
+  "nave": "Gaius",
+  "keyRefs": [
+   "3John.1.1"
+  ],
+  "label": "Beloved friend of John",
+  "verses": [
+   "3John.1.1"
+  ],
+  "nameVerses": [
+   "3John.1.1"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“The elder unto the wellbeloved Gaius, whom I love in the truth.” (3 John 1:1)"
+   }
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "gallio": {
+  "id": "gallio",
+  "name": "Gallio",
+  "title": "Proconsul of Achaia",
+  "names": [
+   "Gallio"
+  ],
+  "aliases": [],
+  "role": "Proconsul of Achaia",
+  "meaning": "Who sucks, or lives on milk",
+  "summary": "Roman proconsul at Corinth who refused to judge charges against Paul (Acts 18:12–17).",
+  "testament": "NT",
+  "era": "Church",
+  "books": [
+   "Acts"
+  ],
+  "family": [
+   {
+    "id": "paul",
+    "rel": "Judged"
+   }
+  ],
+  "timeline": [
+   {
+    "ref": "Acts.18.12",
+    "label": "When Gallio was the deputy of Achaia…"
+   }
+  ],
+  "easton": "Gallio",
+  "eastonSense": null,
+  "nave": "Gallio",
+  "keyRefs": [
+   "Acts.18.12"
+  ],
+  "label": "",
+  "verses": [
+   "Acts.18.12",
+   "Acts.18.14",
+   "Acts.18.17"
+  ],
+  "nameVerses": [
+   "Acts.18.12",
+   "Acts.18.14",
+   "Acts.18.17"
+  ],
+  "lifeStages": [
+   {
+    "id": "life",
+    "label": "As Scripture tells it",
+    "marks": "“And when Gallio was the deputy of Achaia, the Jews made insurrection with one accord against Paul, and brought him to the judgment seat,” (Acts 18:12); “And when Paul was now about to open his mouth, Gallio said unto the Jews, If it were a matter of wrong or wicked lewdness, O ye Jews, reason would…” (Acts 18:14)"
    }
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
@@ -707,155 +678,251 @@
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
  },
- "gallio": {
-  "id": "gallio",
-  "name": "Gallio",
-  "title": "Proconsul of Achaia",
+ "gideon": {
+  "id": "gideon",
+  "name": "Gideon",
+  "title": "Judge",
   "names": [
-   "Gallio"
+   "Gideon"
   ],
   "aliases": [],
-  "role": "Proconsul of Achaia",
-  "meaning": "Who sucks, or lives on milk",
-  "summary": "Roman proconsul at Corinth who refused to judge charges against Paul (Acts 18:12–17).",
-  "testament": "NT",
-  "era": "Church",
+  "role": "judge",
+  "meaning": "He that bruises or breaks; a destroyer",
+  "summary": "Judge who defeated Midian.",
+  "testament": "OT",
+  "era": "Judges",
   "books": [
-   "Acts"
+   "Judg",
+   "1Sam"
+  ],
+  "family": [],
+  "timeline": [
+   {
+    "ref": "Judg.6.11",
+    "label": "His son Gideon threshed wheat by the winepress…",
+    "stage": "young"
+   },
+   {
+    "ref": "Judg.6.29",
+    "label": "They said one to another…",
+    "stage": "young"
+   },
+   {
+    "ref": "Judg.6.32",
+    "label": "On that day he called him Jerubbaal…",
+    "stage": "young"
+   },
+   {
+    "ref": "Judg.7.18",
+    "label": "When I blow with a trumpet…",
+    "stage": "young"
+   }
+  ],
+  "easton": "Gideon",
+  "eastonSense": null,
+  "nave": "Gideon",
+  "keyRefs": [
+   "Judg.6.29",
+   "Judg.6.32",
+   "Judg.6.11",
+   "Judg.7.18"
+  ],
+  "label": "",
+  "lifeStages": [
+   {
+    "id": "young",
+    "label": "Young and threshing",
+    "portrait": "art/stages/gideon-young.webp",
+    "marks": "“And he said unto him, Oh my Lord, wherewith shall I save Israel? behold, my family is poor in Manasseh, and I am the least in my father’s house.” (Judg 6:15)"
+   },
+   {
+    "id": "judge",
+    "label": "Leading Israel",
+    "portrait": "art/stages/gideon-judge.webp",
+    "marks": "“Then the men of Israel said unto Gideon, Rule thou over us, both thou, and thy son, and thy son’s son also: for thou hast delivered us from the hand…” (Judg 8:22)"
+   }
+  ],
+  "verses": [
+   "Judg.6.11",
+   "Judg.6.12",
+   "Judg.6.13",
+   "Judg.6.15",
+   "Judg.6.17",
+   "Judg.6.19",
+   "Judg.6.20",
+   "Judg.6.22",
+   "Judg.6.24",
+   "Judg.6.25",
+   "Judg.6.27",
+   "Judg.6.29",
+   "Judg.6.32",
+   "Judg.6.34",
+   "Judg.6.35",
+   "Judg.6.36",
+   "Judg.6.38",
+   "Judg.6.39",
+   "Judg.7.1",
+   "Judg.7.2",
+   "Judg.7.4",
+   "Judg.7.5",
+   "Judg.7.7",
+   "Judg.7.8",
+   "Judg.7.9",
+   "Judg.7.13",
+   "Judg.7.14",
+   "Judg.7.15",
+   "Judg.7.17",
+   "Judg.7.18",
+   "Judg.7.19",
+   "Judg.7.20",
+   "Judg.7.24",
+   "Judg.7.25",
+   "Judg.8.1",
+   "Judg.8.2",
+   "Judg.8.4",
+   "Judg.8.5",
+   "Judg.8.7",
+   "Judg.8.9",
+   "Judg.8.11",
+   "Judg.8.12",
+   "Judg.8.13",
+   "Judg.8.15",
+   "Judg.8.18",
+   "Judg.8.19",
+   "Judg.8.21",
+   "Judg.8.22",
+   "Judg.8.23",
+   "Judg.8.24",
+   "Judg.8.27",
+   "Judg.8.28",
+   "Judg.8.30",
+   "Judg.8.32",
+   "Judg.8.33",
+   "Judg.8.35"
+  ],
+  "nameVerses": [
+   "Judg.6.11",
+   "Judg.6.12",
+   "Judg.6.13",
+   "Judg.6.15",
+   "Judg.6.17",
+   "Judg.6.19",
+   "Judg.6.20",
+   "Judg.6.22",
+   "Judg.6.24",
+   "Judg.6.25",
+   "Judg.6.27",
+   "Judg.6.29",
+   "Judg.6.32",
+   "Judg.6.34",
+   "Judg.6.35",
+   "Judg.6.36",
+   "Judg.6.38",
+   "Judg.6.39",
+   "Judg.7.1",
+   "Judg.7.2",
+   "Judg.7.4",
+   "Judg.7.5",
+   "Judg.7.7",
+   "Judg.7.8",
+   "Judg.7.9",
+   "Judg.7.13",
+   "Judg.7.14",
+   "Judg.7.15",
+   "Judg.7.17",
+   "Judg.7.18",
+   "Judg.7.19",
+   "Judg.7.20",
+   "Judg.7.24",
+   "Judg.7.25",
+   "Judg.8.1",
+   "Judg.8.2",
+   "Judg.8.4",
+   "Judg.8.5",
+   "Judg.8.7",
+   "Judg.8.9",
+   "Judg.8.11",
+   "Judg.8.12",
+   "Judg.8.13",
+   "Judg.8.15",
+   "Judg.8.18",
+   "Judg.8.19",
+   "Judg.8.21",
+   "Judg.8.22",
+   "Judg.8.23",
+   "Judg.8.24",
+   "Judg.8.27",
+   "Judg.8.28",
+   "Judg.8.30",
+   "Judg.8.32",
+   "Judg.8.33",
+   "Judg.8.35"
+  ],
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+ },
+ "gomer": {
+  "id": "gomer",
+  "name": "Gomer",
+  "title": "Son of Japheth",
+  "names": [
+   "Gomer"
+  ],
+  "aliases": [],
+  "role": "Son of Japheth",
+  "meaning": "",
+  "summary": "First-listed son of Japheth in the Table of Nations and father of Ashkenaz, Riphath, and Togarmah (Gen 10:2-3; 1 Chr 1:5-6).",
+  "testament": "OT",
+  "era": "The Flood",
+  "books": [
+   "Gen",
+   "1Chr"
   ],
   "family": [
    {
-    "id": "paul",
-    "rel": "Judged"
+    "rel": "Father",
+    "id": "japheth"
    }
   ],
   "timeline": [
    {
-    "ref": "Acts.18.12",
-    "label": "When Gallio was the deputy of Achaia…"
+    "ref": "Gen.10.2",
+    "label": "The sons of Japheth; Gomer, and Magog, and Madai, and Javan, and Tubal, and Meshech, and…"
+   },
+   {
+    "ref": "Gen.10.3",
+    "label": "And the sons of Gomer; Ashkenaz, and Riphath, and Togarmah."
+   },
+   {
+    "ref": "1Chr.1.5",
+    "label": "The sons of Japheth; Gomer, and Magog, and Madai, and Javan, and Tubal, and Meshech, and…"
    }
   ],
-  "easton": "Gallio",
+  "easton": null,
   "eastonSense": null,
-  "nave": "Gallio",
+  "nave": null,
   "keyRefs": [
-   "Acts.18.12"
+   "Gen.10.2",
+   "Gen.10.3",
+   "1Chr.1.5"
   ],
   "label": "",
   "verses": [
-   "Acts.18.12",
-   "Acts.18.14",
-   "Acts.18.17"
+   "Gen.10.2",
+   "Gen.10.3",
+   "1Chr.1.5",
+   "1Chr.1.6"
   ],
   "nameVerses": [
-   "Acts.18.12",
-   "Acts.18.14",
-   "Acts.18.17"
+   "Gen.10.2",
+   "Gen.10.3",
+   "1Chr.1.5",
+   "1Chr.1.6"
   ],
   "lifeStages": [
    {
     "id": "life",
     "label": "As Scripture tells it",
-    "marks": "“And when Gallio was the deputy of Achaia, the Jews made insurrection with one accord against Paul, and brought him to the judgment seat,” (Acts 18:12); “And when Paul was now about to open his mouth, Gallio said unto the Jews, If it were a matter of wrong or wicked lewdness, O ye Jews, reason would…” (Acts 18:14)"
-   }
-  ],
-  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
- },
- "gaius-corinth": {
-  "id": "gaius-corinth",
-  "name": "Gaius",
-  "title": "Host of Paul at Corinth",
-  "names": [
-   "Gaius"
-  ],
-  "aliases": [],
-  "role": "Host of Paul at Corinth",
-  "meaning": "Lord; an earthly man",
-  "summary": "Believer at Corinth, baptized by Paul, who hosted Paul and the whole church (Rom 16:23, 1Cor 1:14).",
-  "testament": "NT",
-  "era": "Church",
-  "books": [
-   "Rom",
-   "1Cor",
-   "3John"
-  ],
-  "family": [],
-  "timeline": [
-   {
-    "ref": "Rom.16.23",
-    "label": "Gaius mine host, and of the whole church…"
-   },
-   {
-    "ref": "1Cor.1.14",
-    "label": "I thank God that I baptized none of you…"
-   }
-  ],
-  "easton": "Gaius",
-  "eastonSense": null,
-  "nave": "Gaius",
-  "keyRefs": [
-   "Rom.16.23",
-   "1Cor.1.14"
-  ],
-  "label": "Host of Paul at Corinth",
-  "verses": [
-   "Rom.16.23",
-   "1Cor.1.14"
-  ],
-  "nameVerses": [
-   "Rom.16.23",
-   "1Cor.1.14"
-  ],
-  "lifeStages": [
-   {
-    "id": "life",
-    "label": "As Scripture tells it",
-    "marks": "“Gaius mine host, and of the whole church, saluteth you. Erastus the chamberlain of the city saluteth you, and Quartus a brother.” (Rom 16:23); “I thank God that I baptized none of you, but Crispus and Gaius;” (1 Cor 1:14)"
-   }
-  ],
-  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
- },
- "gaius-john": {
-  "id": "gaius-john",
-  "name": "Gaius",
-  "title": "Beloved friend of John",
-  "names": [
-   "Gaius"
-  ],
-  "aliases": [],
-  "role": "Beloved friend of John",
-  "meaning": "Lord; an earthly man",
-  "summary": "Beloved believer to whom John wrote his third letter (3John 1).",
-  "testament": "NT",
-  "era": "Church",
-  "books": [
-   "3John"
-  ],
-  "family": [],
-  "timeline": [
-   {
-    "ref": "3John.1.1",
-    "label": "The elder unto the wellbeloved Gaius…"
-   }
-  ],
-  "easton": "Gaius",
-  "eastonSense": 3,
-  "nave": "Gaius",
-  "keyRefs": [
-   "3John.1.1"
-  ],
-  "label": "Beloved friend of John",
-  "verses": [
-   "3John.1.1"
-  ],
-  "nameVerses": [
-   "3John.1.1"
-  ],
-  "lifeStages": [
-   {
-    "id": "life",
-    "label": "As Scripture tells it",
-    "marks": "“The elder unto the wellbeloved Gaius, whom I love in the truth.” (3 John 1:1)"
+    "marks": "“The sons of Japheth; Gomer, and Magog, and Madai, and Javan, and Tubal, and Meshech, and Tiras.” (Gen 10:2); “And the sons of Gomer; Ashkenaz, and Riphath, and Togarmah.” (Gen 10:3)"
    }
   ],
   "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."

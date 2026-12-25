@@ -1,0 +1,384 @@
+{
+ "id": "acts-2-pentecost",
+ "version": 1,
+ "title": "The Day of Pentecost",
+ "ref": "Acts 2:1 – 2:47",
+ "deepLink": "#/scene/acts-2-pentecost",
+ "picker": "beats",
+ "end": {
+  "eyebrow": "Acts 2:1 – 2:47",
+  "title": "They were all filled with the Holy Ghost",
+  "read": "Read Acts 2"
+ },
+ "book": "Acts",
+ "bookName": "Acts",
+ "shots": [
+  {
+   "id": "b1",
+   "label": "The Day of Pentecost Was Fully Come",
+   "sub": "Acts 2:1–2",
+   "art": "art/pentecost/pentecost-b1.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Acts.2.1",
+    "Acts.2.2"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    10,
+    92,
+    86
+   ]
+  },
+  {
+   "id": "b2",
+   "label": "Cloven Tongues Like as of Fire",
+   "sub": "Acts 2:3–4",
+   "art": "art/pentecost/pentecost-b2.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Acts.2.3",
+    "Acts.2.4"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    8,
+    92,
+    88
+   ]
+  },
+  {
+   "id": "b3",
+   "label": "Every Man Heard Them Speak in His Own Language",
+   "sub": "Acts 2:5–13",
+   "art": "art/pentecost/pentecost-b3.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Acts.2.5",
+    "Acts.2.6",
+    "Acts.2.7",
+    "Acts.2.8",
+    "Acts.2.9",
+    "Acts.2.10",
+    "Acts.2.11",
+    "Acts.2.12",
+    "Acts.2.13"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    10,
+    92,
+    86
+   ]
+  },
+  {
+   "id": "b4",
+   "label": "This Is That Which Was Spoken by the Prophet Joel",
+   "sub": "Acts 2:14–21",
+   "art": "art/pentecost/pentecost-b4.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Acts.2.14",
+    "Acts.2.15",
+    "Acts.2.16",
+    "Acts.2.17",
+    "Acts.2.18",
+    "Acts.2.19",
+    "Acts.2.20",
+    "Acts.2.21"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    8,
+    92,
+    88
+   ]
+  },
+  {
+   "id": "b5",
+   "label": "Jesus of Nazareth, Whom God Hath Raised Up",
+   "sub": "Acts 2:22–24",
+   "art": "art/pentecost/pentecost-b5.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Acts.2.22",
+    "Acts.2.23",
+    "Acts.2.24"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    6,
+    8,
+    88,
+    88
+   ]
+  },
+  {
+   "id": "b6",
+   "label": "This Jesus Hath God Raised Up, Whereof We All Are Witnesses",
+   "sub": "Acts 2:25–32",
+   "art": "art/pentecost/pentecost-b6.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Acts.2.25",
+    "Acts.2.26",
+    "Acts.2.27",
+    "Acts.2.28",
+    "Acts.2.29",
+    "Acts.2.30",
+    "Acts.2.31",
+    "Acts.2.32"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    10,
+    92,
+    86
+   ]
+  },
+  {
+   "id": "b7",
+   "label": "God Hath Made That Same Jesus Both Lord and Christ",
+   "sub": "Acts 2:33–36",
+   "art": "art/pentecost/pentecost-b7.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Acts.2.33",
+    "Acts.2.34",
+    "Acts.2.35",
+    "Acts.2.36"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    8,
+    92,
+    88
+   ]
+  },
+  {
+   "id": "b8",
+   "label": "Repent, and Be Baptized Every One of You",
+   "sub": "Acts 2:37–40",
+   "art": "art/pentecost/pentecost-b8.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Acts.2.37",
+    "Acts.2.38",
+    "Acts.2.39",
+    "Acts.2.40"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    10,
+    92,
+    86
+   ]
+  },
+  {
+   "id": "b9",
+   "label": "About Three Thousand Souls",
+   "sub": "Acts 2:41",
+   "art": "art/pentecost/pentecost-b9.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Acts.2.41"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    10,
+    92,
+    86
+   ]
+  },
+  {
+   "id": "b10",
+   "label": "They Continued Stedfastly",
+   "sub": "Acts 2:42–47",
+   "art": "art/pentecost/pentecost-b10.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Acts.2.42",
+    "Acts.2.43",
+    "Acts.2.44",
+    "Acts.2.45",
+    "Acts.2.46",
+    "Acts.2.47"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    10,
+    92,
+    86
+   ]
+  }
+ ]
+}

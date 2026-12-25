@@ -1,0 +1,359 @@
+{
+ "id": "acts-9-damascus-road",
+ "version": 1,
+ "title": "The Road to Damascus",
+ "ref": "Acts 9:1 – 9:22",
+ "deepLink": "#/scene/acts-9-damascus-road",
+ "picker": "beats",
+ "end": {
+  "eyebrow": "Acts 9:1 – 9:22",
+  "title": "He is a chosen vessel unto me",
+  "read": "Read Acts 9"
+ },
+ "book": "Acts",
+ "bookName": "Acts",
+ "shots": [
+  {
+   "id": "b1",
+   "label": "Letters to Damascus",
+   "sub": "Acts 9:1–2",
+   "art": "art/damascus-road/damascus-road-b1.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Acts.9.1",
+    "Acts.9.2"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    10,
+    92,
+    86
+   ]
+  },
+  {
+   "id": "b2",
+   "label": "A Light from Heaven",
+   "sub": "Acts 9:3–4",
+   "art": "art/damascus-road/damascus-road-b2.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Acts.9.3",
+    "Acts.9.4"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    10,
+    92,
+    86
+   ]
+  },
+  {
+   "id": "b3",
+   "label": "Who Art Thou, Lord?",
+   "sub": "Acts 9:5–6",
+   "art": "art/damascus-road/damascus-road-b3.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Acts.9.5",
+    "Acts.9.6"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    10,
+    92,
+    86
+   ]
+  },
+  {
+   "id": "b4",
+   "label": "Led by the Hand into Damascus",
+   "sub": "Acts 9:7–8",
+   "art": "art/damascus-road/damascus-road-b4.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Acts.9.7",
+    "Acts.9.8"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    10,
+    92,
+    86
+   ]
+  },
+  {
+   "id": "b5",
+   "label": "Three Days without Sight",
+   "sub": "Acts 9:9",
+   "art": "art/damascus-road/damascus-road-b5.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Acts.9.9"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    12,
+    8,
+    76,
+    88
+   ]
+  },
+  {
+   "id": "b6",
+   "label": "Arise, and Go into the Street Called Straight",
+   "sub": "Acts 9:10–12",
+   "art": "art/damascus-road/damascus-road-b6.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Acts.9.10",
+    "Acts.9.11",
+    "Acts.9.12"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    12,
+    8,
+    76,
+    88
+   ]
+  },
+  {
+   "id": "b7",
+   "label": "He Is a Chosen Vessel unto Me",
+   "sub": "Acts 9:13–16",
+   "art": "art/damascus-road/damascus-road-b7.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Acts.9.13",
+    "Acts.9.14",
+    "Acts.9.15",
+    "Acts.9.16"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    12,
+    8,
+    76,
+    88
+   ]
+  },
+  {
+   "id": "b8",
+   "label": "Brother Saul",
+   "sub": "Acts 9:17",
+   "art": "art/damascus-road/damascus-road-b8.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Acts.9.17"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    10,
+    8,
+    80,
+    88
+   ]
+  },
+  {
+   "id": "b9",
+   "label": "He Received Sight Forthwith",
+   "sub": "Acts 9:18–19",
+   "art": "art/damascus-road/damascus-road-b9.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Acts.9.18",
+    "Acts.9.19"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    10,
+    92,
+    86
+   ]
+  },
+  {
+   "id": "b10",
+   "label": "Straightway He Preached Christ",
+   "sub": "Acts 9:20–22",
+   "art": "art/damascus-road/damascus-road-b10.jpg",
+   "camera": {
+    "from": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    },
+    "to": {
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.0
+    }
+   },
+   "captions": [
+    "Acts.9.20",
+    "Acts.9.21",
+    "Acts.9.22"
+   ],
+   "capStart": 3,
+   "layers": [
+    {
+     "kit": "image"
+    }
+   ],
+   "subject": [
+    4,
+    10,
+    92,
+    86
+   ]
+  }
+ ]
+}
