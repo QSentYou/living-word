@@ -1523,3 +1523,44 @@ body.standalone .scard a[href^="#/scene/"],body.standalone .scard a[href="#/map"
 /* QF-73: people and places share the same dotted-gold underline in the Reader and in verse popups/sheets/quotes */
 .reader .v .t a.pn{text-decoration:underline dotted #d9b56a99;text-underline-offset:4px;text-decoration-thickness:1px}
 .vpt a.plk,.vq a.plk,.mpq a.plk,.pcquote a.plk,.vpt a.pn,.vq a.pn,.mpq a.pn,.pcquote a.pn{text-decoration:underline dotted #d9b56a99;text-underline-offset:4px;text-decoration-thickness:1px}
+
+/* QF-75: Reader header on narrow screens. The translation control gets its own row so KJV/BSB/Both never clip; the book/chapter pill stays one line and ellipsizes long names. */
+.reader .rbar .pickb .pickt{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.reader .rbar .pickb{min-width:0}
+@media(max-width:720px){
+ .reader .rbar{flex-wrap:wrap;gap:6px 8px;padding:4px 0 8px}
+ .reader .rbar>.home{flex:0 0 auto;white-space:nowrap}
+ .reader .rbar>.pickb{flex:1 1 0;min-width:0;max-width:max-content;height:38px;justify-content:center;padding:0 12px;gap:6px;font-size:15px;white-space:nowrap;overflow:hidden}
+ .reader .rbar>.pickb svg{flex:0 0 auto;width:18px;height:18px}
+ .reader .rbar>.cog{flex:0 0 44px;margin-left:auto}
+ .reader .rbar>.cog~.cog{margin-left:0}
+ .reader .rbar::after{content:"";order:5;flex:0 0 100%;height:0}
+ .reader .rbar>.pickb{order:6}
+ .reader .rbar>.seg{order:7;flex:0 0 auto;margin-left:auto;min-width:0}
+ .reader .rbar>.seg button{padding:8px 14px;letter-spacing:.1em;white-space:nowrap;min-height:36px}
+}
+@media(max-width:360px){
+ .reader .rbar>.pickb{padding:0 10px;font-size:14px}
+ .reader .rbar>.pickb svg{display:none}
+ .reader .rbar>.home{letter-spacing:.18em}
+}
+
+/* QF-76: place links in scene captions are tappable (the caption itself ignores pointers) */
+.p-cap .plk{pointer-events:auto;cursor:pointer}
+/* 0.1.78 Find It in the Bible */
+.fi{overflow-x:hidden}.fif input{min-width:0}.fichips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}
+.fichip{min-height:40px;padding:6px 14px;border-radius:999px;border:1px solid #d9b56a66;background:linear-gradient(180deg,#2a2314,#14110b);color:#f1d99a;font:inherit;font-family:var(--sans);font-size:14px;letter-spacing:.04em;cursor:pointer}
+.fichip:active,.fichip:hover{border-color:#d9b56a;box-shadow:0 0 14px #d9b56a44}
+.fig{margin-top:22px}.fih{font-weight:400;color:var(--gold2);font-size:22px;margin:0 0 10px}.fih small{font-size:13px;font-family:var(--sans)}
+.fic,.fix{border:1px solid #d9b56a33;border-radius:16px;padding:14px 14px 10px;margin:0 0 12px;background:linear-gradient(180deg,#ffffff07,#ffffff02)}
+.fich{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap}.fich h3{margin:0;font-weight:400;font-size:21px;color:#fff3d6}
+.ficat{font-family:var(--sans);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#d9b56a;border:1px solid #d9b56a55;border-radius:999px;padding:3px 9px;white-space:nowrap}
+.fisum{color:#e4dccb;line-height:1.55;margin:8px 0 10px}.fivs .xr{background:#00000033}
+.fiv .fib{display:inline-block;text-decoration:none}.fiv .fib b{display:block}.fitr,.fialt small{font-family:var(--sans);font-size:10px;letter-spacing:.14em;color:#d9b56a99;margin-left:6px}
+.fialtw{margin-top:-4px;border-style:dashed}.fialt{display:block;color:#cfc6b4;font-size:15px;line-height:1.55}
+.fips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px}
+.fip{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:5px 12px;border-radius:999px;border:1px solid #d9b56a55;color:#f1d99a;background:#d9b56a0f;font-family:var(--sans);font-size:13px;text-decoration:none;cursor:pointer;max-width:100%}
+.fip small{opacity:.7;font-size:10px;letter-spacing:.1em;text-transform:uppercase}.fip[aria-expanded="true"]{border-color:#d9b56a;background:#d9b56a22}
+.fixinl{flex-basis:100%;width:100%}.fixinl .fix{margin-top:4px}
+.fi .pn,.fi .fit a.pn{color:#ffd98a;text-decoration:underline dotted #ffd98a99;text-underline-offset:4px}
+.fi .lxp{line-height:1.55;color:#d8cfbd}

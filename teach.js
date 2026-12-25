@@ -1,4 +1,4 @@
-import {settingsRow as homeThemeRow} from './hometheme.js?v=0.1.77-907592ee';
+import {settingsRow as homeThemeRow} from './hometheme.js?v=0.1.78-af6a60cc';
 let C=null;
 const E=s=>C.esc(s);
 const XC=back=>'<a class="xclose" href="'+back+'" aria-label="Close">'+C.I.x+'</a>';

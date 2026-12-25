@@ -37,6 +37,8 @@ function wrapWS(root){const made=[];const segs=[];let str='';const w=document.cr
  const loc=(off,end)=>{for(let i=segs.length-1;i>=0;i--){const s=segs[i],len=s.n.nodeValue.length;if(off>s.at&&off<s.at+len)return [s.n,off-s.at];if(off===s.at&&!end)return [s.n,0];if(off===s.at+len&&end)return [s.n,len]}return null};
  for(const h of hits.reverse()){const S=loc(h.a,false),E=loc(h.b,true);if(!S||!E)continue;try{const r=document.createRange();r.setStart(S[0],S[1]);r.setEnd(E[0],E[1]);if(r.toString()!==h.txt)continue;const a=document.createElement('a');a.className='plk';a.href='#/map/'+h.pid;a.setAttribute('aria-label',h.txt+' on the map');a.appendChild(r.extractContents());r.insertNode(a);made.push(a)}catch(e){}}
  return made}
+/* QF-76: scene captions. Places link with the caption's own verse ref (allowlist/exclusions apply); no 40 px drop, since a caption has no verse menu to move a dropped place into. Person links (.pn) are skipped, so a person always wins over a place. */
+export function linkCaptionPlaces(root,ref){if(!RE||!root)return;REF=ref||null;try{wrap(root)}finally{REF=null}}
 export function linkReader(view,b,c){const menu={};if(!RE)return menu;
  view.querySelectorAll('.v[data-v]').forEach(v=>{const t=v.querySelector('.t');if(!t)return;const key=b+'.'+c+'.'+v.dataset.v;REF=key;const ws=!!t.querySelector('.sw');const ids=blockedIn(t,ws);
   const made=ws?wrapWS(t):wrap(t);for(const a of made){if(tooClose(a,v,ws)){const id=a.getAttribute('href').slice(6);unwrap(a);if(!ids.includes(id))ids.push(id)}}
