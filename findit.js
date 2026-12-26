@@ -81,6 +81,20 @@ export function createFindIt(C){
   const B=META.books.find(b=>b.name.toLowerCase().replace(/\s+/g,'')===n||b.id.toLowerCase()===n)||(ABBR[n]?META.books.find(b=>b.id===ABBR[n]):null)||(n.length>=3?META.books.find(b=>b.name.toLowerCase().replace(/\s+/g,'').startsWith(n)):null);
   if(!B)return null;const c=+m[2];if(c<1||c>B.chapters)return null;return {b:B.id,c,v:m[3]?+m[3]:0,v2:m[5]?+m[5]:0,c2:m[4]?+m[4]:c}}
 
+
+ const connCard=(href,kind,name,sub,img)=>'<a class="ficc ficc-'+kind+'" href="'+href+'">'+(img?'<img src="'+esc(img)+'" alt="" loading="lazy" decoding="async">':'<span class="ficc-ph" aria-hidden="true">'+esc((name||'?').trim()[0]||'?')+'</span>')+'<span class="ficc-t"><small class="ficc-k">'+kind+'</small><b>'+esc(name)+'</b>'+(sub?'<small>'+esc(sub)+'</small>':'')+'</span></a>';
+ function connected(A,qn,scenes){
+  const terms=A.stems;if(!terms.length)return '';
+  const hit=(...names)=>{const ts=names.filter(Boolean).map(n=>stemText(n));return terms.every(w=>ts.some(t=>t.some(x=>x===w||(w.length>=3&&x.startsWith(w)))))};
+  const exact=n=>norm(n)===qn?0:1;
+  const ppl=(C.people()||[]).filter(p=>hit(p.name,...(p.names||[]),...(p.aliases||[]))).sort((a,b)=>exact(a.name)-exact(b.name)||a.name.length-b.name.length).slice(0,6);
+  const pls=(C.placesSync?C.placesSync():[]).filter(p=>hit(p.name,...(p.aliases||[]))).sort((a,b)=>exact(a.name)-exact(b.name)).slice(0,4);
+  const scs=scenes.filter(s=>s.status!=='coming'&&hit(s.title)).slice(0,4);
+  const cards=[...ppl.map(p=>connCard('#/person/'+p.id,'person',p.name,p.title||p.role||'',p.portrait||p.card||'')),
+   ...pls.map(p=>connCard('#/map/'+p.id,'place',p.name,p.region||'',p.art||p.img||'')),
+   ...scs.map(s=>connCard('#/scene/'+s.id,'scene',s.title,'Living Scene',''))].join('');
+  return cards?'<section class="fig" data-g="connected"><h2 class="h2 fih">People, Places &amp; Living Scenes</h2><div class="ficonn">'+cards+'</div></section>':'';
+ }
  async function run(q,root,alive){
   const ix=await loadIX();const tr=C.trans()==='bsb'?'bsb':'kjv';const scenes=(C.scenes()||[]).filter(s=>s.status!=='draft');
   const info=root.querySelector('.sinfo'),out=root.querySelector('.fires');
@@ -94,6 +108,8 @@ export function createFindIt(C){
   const A=analyze(q,ix);const qn=norm(q);
   if(!A.terms.length){info.textContent='Type a word or phrase to find it in the Bible.';out.innerHTML='';return}
   const cs=ix.concepts.map(c=>[scoreConcept(c,A,qn),c]).filter(x=>x[0]>=20).sort((a,b)=>b[0]-a[0]).slice(0,6);
+  if(C.placesSync&&!C.placesSync().length&&C.placesLoad)await C.placesLoad();
+  const conn=connected(A,qn,scenes);
   const [nvi,eai]=await Promise.all([loadLX('nave'),loadLX('easton')]);
   const lx=[...nvi.map(t=>[lxScore(t,A),'nave',t]),...eai.map(t=>[lxScore(t,A),'easton',t])].filter(x=>x[0]>=8).sort((a,b)=>b[0]-a[0]||a[2].length-b[2].length).slice(0,8);
   const nm=s=>{const t=norm(s),ts=stemText(s);let sc=0;if(A.core&&t===A.core)sc+=50;for(const w of A.stems)if(ts.includes(w))sc+=20;return sc};
@@ -103,9 +119,10 @@ export function createFindIt(C){
   books.forEach((bk,bi)=>{if(!bk)return;bk.ch.forEach((ch,ci)=>ch.forEach((t,vi)=>{if(!t)return;const ws=stemText(t);let sc=0,ph=0,sh=0;for(const w of prim)if(ws.includes(w))ph++;for(const w of syns)if(ws.includes(w))sh++;if(!ph&&!sh)return;sc+=ph*10+sh*3;if(ph===prim.length)sc+=10;for(const w of syns)if(ws.includes(w))sc+=2;if(A.core.includes(' ')&&hasPhrase(norm(t),A.core))sc+=20;vr.push([sc,META.books[bi].id,ci+1,vi+1,t])}))});
   vr.sort((a,b)=>b[0]-a[0]);const vtop=vr.slice(0,40);
   const parts=[];
+  if(conn)parts.push(conn);
   if(cs.length)parts.push('<section class="fig" data-g="curated"><h2 class="h2 fih">Topics, Feelings, Dreams &amp; Questions</h2>'+(await Promise.all(cs.map(x=>conceptCard(x[1],tr,scenes)))).join('')+'</section>');
   if(lx.length)parts.push('<section class="fig" data-g="lx"><h2 class="h2 fih">Nave\'s Topical Bible &amp; Easton\'s Bible Dictionary</h2>'+(await Promise.all(lx.map(x=>lxItem(x[1],x[2])))).join('')+'</section>');
-  if(rel.length)parts.push('<section class="fig" data-g="related"><h2 class="h2 fih">Related Scenes, People &amp; Places</h2><div class="fips">'+rel.map(([s,k,x])=>k==='scene'?pill('#/scene/'+x.id,x.title,'fisc'):k==='person'?pill('#/person/'+x.id,x.name,'fipe'):pill('#/map/'+x.id,x.name,'fipl')).join('')+'</div></section>');
+  if(rel.length&&!conn)parts.push('<section class="fig" data-g="related"><h2 class="h2 fih">Related Scenes, People &amp; Places</h2><div class="fips">'+rel.map(([s,k,x])=>k==='scene'?pill('#/scene/'+x.id,x.title,'fisc'):k==='person'?pill('#/person/'+x.id,x.name,'fipe'):pill('#/map/'+x.id,x.name,'fipl')).join('')+'</div></section>');
   if(vtop.length)parts.push('<section class="fig" data-g="verses"><h2 class="h2 fih">Matching '+tr.toUpperCase()+' Verses'+(vr.length>40?' <small class="dim">'+vr.length.toLocaleString()+' found · showing 40</small>':'')+'</h2>'+(await Promise.all(vtop.map(x=>renderVerse(x[1]+'.'+x[2]+'.'+x[3],tr)))).join('')+'</section>');
   if(!alive())return;
   out.innerHTML=parts.join('')||'<p class="dim">Nothing found for “'+esc(q)+'”. Try another word, a feeling, or a verse such as John 3:16.</p>';

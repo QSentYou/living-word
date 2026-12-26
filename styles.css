@@ -2150,3 +2150,59 @@ html[data-scenic="on"][data-app-theme="grace-rose"][data-color-mode="light"] :is
 html[data-scenic="on"][data-app-theme="radiant-crimson"][data-color-mode="light"] :is(.hh2,.reader,.page) :is(.eyebrow,.home,.hht,.ptitle,.display,h1,h2,.dim,.lede,.hmode,.htswl,.chap,.v,.tip,.rleg){text-shadow:0 0 4px rgba(255,250,250,.95),0 0 10px rgba(255,250,250,.85),0 0 18px rgba(255,250,250,.7)}
 html[data-scenic="on"][data-app-theme="grace-rose"][data-color-mode="light"] :is(.hh2,.reader,.page) :is(.hmode-btn,.htswl,.ghint,.ghint .tskip,.ptitle,h1.display.sm,.dim){color:#4a2238}
 html[data-scenic="on"][data-app-theme="radiant-crimson"][data-color-mode="light"] :is(.hh2,.reader,.page) :is(.hmode-btn,.htswl,.ghint,.ghint .tskip,.ptitle,h1.display.sm,.dim){color:#3a0d14}
+
+/* SEARCH-BAR-THEME-AND-READER-FX: every search/filter input follows the active theme tokens (all 7 themes, Dark & Light) */
+:root{--srch-bg:color-mix(in srgb,var(--bg) 86%,var(--ink) 7%);--srch-bd:color-mix(in srgb,var(--gold) 50%,transparent)}
+html[data-color-mode="light"]{--srch-bg:color-mix(in srgb,var(--bg) 55%,#ffffff)}
+.bsearch{background:linear-gradient(180deg,var(--bg) 80%,transparent)}
+html[data-app-theme] .bsearch{background:linear-gradient(180deg,color-mix(in srgb,var(--bg) 92%,var(--ink) 4%) 80%,transparent)}
+:is(.bsearch input,.sform input,.lq,.gsearch,.par-q,.thfind,input[type="search"]){background:var(--srch-bg);color:var(--ink);border:1px solid var(--srch-bd);caret-color:var(--gold)}
+:is(.bsearch input,.sform input,.lq,.gsearch,.par-q,.thfind,input[type="search"])::placeholder{color:var(--dim);opacity:1}
+:is(.bsearch input,.sform input,.lq,.gsearch,.par-q,.thfind,input[type="search"]):focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px color-mix(in srgb,var(--gold) 28%,transparent),0 0 16px color-mix(in srgb,var(--gold) 18%,transparent)}
+.thfind{width:100%;box-sizing:border-box;margin:8px 0 10px;padding:10px 14px;border-radius:12px;font:inherit;font-size:16px}
+input[type="search"]::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none;width:16px;height:16px;cursor:pointer;background:var(--dim);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3 3l10 10M13 3L3 13' stroke='%23000' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3 3l10 10M13 3L3 13' stroke='%23000' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") center/contain no-repeat}
+
+/* Ambient FX selector + dedicated FX canvas (fixed, non-interactive, beneath content) */
+.thfxrow{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px;min-height:36px}
+.thfxlbl{font:600 13px/1.2 var(--sans);color:var(--ink);letter-spacing:.02em}
+.thfxsel{flex:0 1 auto;max-width:62%;min-height:36px;padding:4px 30px 4px 12px;border-radius:999px;border:1px solid color-mix(in srgb,var(--gold) 40%,transparent);background-color:color-mix(in srgb,var(--gold) 8%,var(--bg));color:var(--ink);font:500 13px/1.2 var(--sans);appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--gold) 50%),linear-gradient(135deg,var(--gold) 50%,transparent 50%);background-position:calc(100% - 16px) 50%,calc(100% - 11px) 50%;background-size:5px 5px,5px 5px;background-repeat:no-repeat;cursor:pointer}
+.thfxsel:focus-visible{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px color-mix(in srgb,var(--gold) 28%,transparent)}
+.thfxsel option{background:var(--bg);color:var(--ink)}
+#lwfx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0;display:none}
+#lwfx.on{display:block}
+html[data-fxc="on"] #view,html[data-fx]:not([data-scenic="on"]):not([data-app-theme="campfire"]):not([data-app-theme="stable"]):not([data-app-theme="heavens"]):not([data-app-theme="still-waters"]) #view{position:relative;z-index:1}
+html[data-fx="off"] #cfembers,html[data-fxc="on"] #cfembers{opacity:0;visibility:hidden}
+body.playing #lwfx{visibility:hidden}
+
+/* CHAPTER-CHANGE-RANDOM-SCENE-CROSSFADE: outgoing painting layer holds its prior parallax position while it fades out */
+#cfbg .cf-img-prev{opacity:0;pointer-events:none;animation:none!important}
+
+/* SEARCH-CONNECTED-PROFILES-AND-PILLS: quick-topic pills use theme frosted surface + border tokens */
+html[data-app-theme] .fichip,html[data-app-theme][data-color-mode] .fichip{background:color-mix(in srgb,var(--bg) 62%,transparent);border:1px solid color-mix(in srgb,var(--gold) 48%,transparent);color:var(--gold2);backdrop-filter:blur(8px) saturate(1.1);-webkit-backdrop-filter:blur(8px) saturate(1.1);box-shadow:inset 0 1px 0 color-mix(in srgb,var(--ink) 6%,transparent)}
+html[data-app-theme][data-color-mode="light"] .fichip{background:color-mix(in srgb,#ffffff 62%,transparent);color:var(--gold2)}
+html[data-app-theme] .fichip:hover,html[data-app-theme] .fichip:active{border-color:var(--gold);box-shadow:0 0 14px color-mix(in srgb,var(--gold) 26%,transparent)}
+.ficonn{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin:8px 0 4px}
+.ficc{display:flex;align-items:center;gap:10px;min-height:60px;padding:7px 10px;border-radius:14px;border:1px solid color-mix(in srgb,var(--gold) 42%,transparent);background:color-mix(in srgb,var(--bg) 66%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:var(--ink);text-decoration:none;min-width:0}
+html[data-color-mode="light"] .ficc{background:color-mix(in srgb,#ffffff 66%,transparent)}
+.ficc:hover,.ficc:focus-visible{border-color:var(--gold)}
+.ficc img,.ficc .ficc-ph{flex:0 0 auto;width:44px;height:44px;border-radius:10px;object-fit:cover;object-position:center 20%;background:color-mix(in srgb,var(--gold) 14%,transparent);border:1px solid color-mix(in srgb,var(--gold) 35%,transparent)}
+.ficc .ficc-ph{display:grid;place-items:center;font:600 18px/1 var(--serif);color:var(--gold2)}
+.ficc span.ficc-t{display:flex;flex-direction:column;min-width:0}
+.ficc b{font-weight:600;font-size:15px;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ficc small{font:500 11px/1.3 var(--sans);color:var(--dim);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ficc small.ficc-k{color:var(--gold);text-transform:uppercase;letter-spacing:.08em;font-size:10px}
+
+/* READER-VEIL-TOGGLE: faint full-viewport Read tint between the theme painting and scripture (default ON) */
+#rdveil{position:fixed;inset:0;pointer-events:none;z-index:0;background:rgba(8,6,5,0.38);opacity:0;visibility:hidden;transition:opacity .25s ease}
+html[data-color-mode="light"] #rdveil{background:rgba(252,248,240,0.50)}
+html[data-read-veil="on"][data-reader="on"] #rdveil{opacity:1;visibility:visible}
+html[data-reader="on"] #view{position:relative;z-index:1}
+body.playing #rdveil{opacity:0!important;visibility:hidden!important}
+.rltog.rdveil{white-space:nowrap}
+
+/* READER-VEIL-DEFAULT-ON-AND-PILLS: Reader toolbar pills use translucent theme-matched frosted glass */
+html[data-app-theme] .reader :is(.rbar .pickb,.rltog,.rttog,.thpill,.seg),html[data-app-theme][data-color-mode] .reader :is(.rbar .pickb,.rltog,.rttog,.thpill,.seg){background:color-mix(in srgb,var(--bg) 46%,transparent);border-color:color-mix(in srgb,var(--gold) 46%,transparent);backdrop-filter:blur(10px) saturate(1.15);-webkit-backdrop-filter:blur(10px) saturate(1.15)}
+html[data-app-theme][data-color-mode="light"] .reader :is(.rbar .pickb,.rltog,.rttog,.thpill,.seg){background:color-mix(in srgb,#ffffff 52%,transparent)}
+html[data-app-theme] .reader .rbar .pickb{color:var(--ink)}
+html[data-app-theme] .reader .rltog.on,html[data-app-theme][data-color-mode] .reader .rltog.on{background:color-mix(in srgb,var(--gold) 22%,transparent);border-color:var(--gold);color:var(--gold2)}
+html[data-app-theme] .reader .seg button.on{background:color-mix(in srgb,var(--gold) 30%,transparent);color:var(--ink)}

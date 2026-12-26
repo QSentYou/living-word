@@ -103,17 +103,22 @@ export const ATMOS = {
   },
   stable: {
     label: 'Bethlehem Stable & Harvest', canvas: 'dust', music: 'Stable Music',
-    scenes: [{ id: 'stable-bethlehem', name: 'Bethlehem Stable', src: 'art/themes/nature/stable-bethlehem.jpg', tone: 'radial-gradient(ellipse 85% 65% at 50% 80%, #5a3a14 0%, #2a1c0e 45%, #140e0a 84%)' }],
+    scenes: [{ id: 'stable-bethlehem', name: 'Bethlehem Stable', src: 'art/themes/nature/stable-bethlehem.jpg', tone: 'radial-gradient(ellipse 85% 65% at 50% 80%, #5a3a14 0%, #2a1c0e 45%, #140e0a 84%)' },
+      { id: 'stable-harvest-fields', name: 'Harvest Fields', src: 'art/themes/nature/stable-harvest-fields.jpg', tone: 'radial-gradient(ellipse 85% 65% at 50% 80%, #5a3a14 0%, #2a1c0e 45%, #140e0a 84%)' },
+      { id: 'stable-shepherd-hillside', name: 'Shepherd Hillside', src: 'art/themes/nature/stable-shepherd-hillside.jpg', tone: 'radial-gradient(ellipse 85% 65% at 50% 80%, #5a3a14 0%, #2a1c0e 45%, #140e0a 84%)' }],
     tracks: [{ id: 'stable-evening', name: 'Stable Evening', src: 'audio/nature/stable-evening.mp3' }]
   },
   heavens: {
     label: 'Heavens Declare', canvas: 'stars', music: 'Starlight Music',
-    scenes: [{ id: 'stars-heavens', name: 'Starry Heavens', src: 'art/themes/nature/stars-heavens.jpg', tone: 'radial-gradient(ellipse 85% 65% at 50% 30%, #1b2547 0%, #0e1428 48%, #090d18 86%)' }],
+    scenes: [{ id: 'stars-heavens', name: 'Starry Heavens', src: 'art/themes/nature/stars-heavens.jpg', tone: 'radial-gradient(ellipse 85% 65% at 50% 30%, #1b2547 0%, #0e1428 48%, #090d18 86%)' },
+      { id: 'stars-milky-way-sinai', name: 'Milky Way over Sinai', src: 'art/themes/nature/stars-milky-way-sinai.jpg', tone: 'radial-gradient(ellipse 85% 65% at 50% 30%, #1b2547 0%, #0e1428 48%, #090d18 86%)' },
+      { id: 'stars-sea-of-galilee', name: 'Sea of Galilee at Night', src: 'art/themes/nature/stars-sea-of-galilee.jpg', tone: 'radial-gradient(ellipse 85% 65% at 50% 30%, #1b2547 0%, #0e1428 48%, #090d18 86%)' }],
     tracks: [{ id: 'stars-heavens', name: 'Heavens Declare', src: 'audio/nature/stars-heavens.mp3' }]
   },
   'still-waters': {
     label: 'Still Waters & Wild', canvas: 'mist', music: 'Waters Music',
-    scenes: [{ id: 'wild-still-waters', name: 'Still Waters', src: 'art/themes/nature/wild-still-waters.jpg', tone: 'radial-gradient(ellipse 85% 65% at 50% 70%, #1d3a2c 0%, #10201a 48%, #0b1411 86%)' }],
+    scenes: [{ id: 'wild-still-waters', name: 'Still Waters', src: 'art/themes/nature/wild-still-waters.jpg', tone: 'radial-gradient(ellipse 85% 65% at 50% 70%, #1d3a2c 0%, #10201a 48%, #0b1411 86%)' },
+      { id: 'wild-cedars-stream', name: 'Cedars by the Stream', src: 'art/themes/nature/wild-cedars-stream.jpg', tone: 'radial-gradient(ellipse 85% 65% at 50% 70%, #1d3a2c 0%, #10201a 48%, #0b1411 86%)' }],
     tracks: [{ id: 'wild-still-waters', name: 'Still Waters', src: 'audio/nature/wild-still-waters.mp3' }]
   }
 };
@@ -125,8 +130,10 @@ const isAtmos = id => Object.prototype.hasOwnProperty.call(ATMOS, id);
    both themes keep their pure palette. */
 const ROSE_CRIMSON_SCENIC = true;
 const ROSE_CRIMSON = {
-  'grace-rose': { id: 'grace-rose', name: 'Grace & Rose', src: 'art/themes/rose-crimson/grace-rose.jpg', tone: 'radial-gradient(ellipse 85% 65% at 50% 40%, #4a2238 0%, #2a1422 46%, #160d14 86%)' },
-  'radiant-crimson': { id: 'radiant-crimson', name: 'Radiant Crimson', src: 'art/themes/rose-crimson/radiant-crimson.jpg', tone: 'radial-gradient(ellipse 85% 65% at 50% 40%, #3a0d14 0%, #1c0a0e 46%, #0a0a0c 86%)' }
+  'grace-rose': [{ id: 'grace-rose', name: 'Grace & Rose', src: 'art/themes/rose-crimson/grace-rose.jpg', tone: 'radial-gradient(ellipse 85% 65% at 50% 40%, #4a2238 0%, #2a1422 46%, #160d14 86%)' },
+    { id: 'grace-rose-garden', name: 'Rose Garden', src: 'art/themes/rose-crimson/grace-rose-garden.jpg', tone: 'radial-gradient(ellipse 85% 65% at 50% 40%, #4a2238 0%, #2a1422 46%, #160d14 86%)' }],
+  'radiant-crimson': [{ id: 'radiant-crimson', name: 'Radiant Crimson', src: 'art/themes/rose-crimson/radiant-crimson.jpg', tone: 'radial-gradient(ellipse 85% 65% at 50% 40%, #3a0d14 0%, #1c0a0e 46%, #0a0a0c 86%)' },
+    { id: 'radiant-crimson-jerusalem', name: 'Jerusalem at Dawn', src: 'art/themes/rose-crimson/radiant-crimson-jerusalem.jpg', tone: 'radial-gradient(ellipse 85% 65% at 50% 40%, #3a0d14 0%, #1c0a0e 46%, #0a0a0c 86%)' }]
 };
 const isScenic = id => isAtmos(id) || (ROSE_CRIMSON_SCENIC && Object.prototype.hasOwnProperty.call(ROSE_CRIMSON, id));
 const bgPicOn = () => ls.get(KEY_BG_PIC) !== '0';
@@ -215,13 +222,13 @@ async function applyCampfireScene() {
   const th = currentTheme();
   if (!isScenic(th)) return;
   ensureCampfireDOM();
-  const sc = ROSE_CRIMSON[th] || currentCfScene(th);
+  const sc = activeScene(th);
   CF.bg.dataset.theme = th;
   CF.bg.dataset.canvas = atmosOf(th).canvas;
   CF.bg.dataset.scene = sc.id;
   CF.imgLayer.style.backgroundImage = sc.tone; /* keep CSS background-size:cover (shorthand would reset it to auto) */
   const ok = await loadCampfireImage(sc.src);
-  if (currentTheme() !== th || (ROSE_CRIMSON[th] || currentCfScene(th)).id !== sc.id) return;
+  if (currentTheme() !== th || activeScene(th).id !== sc.id) return;
   if (ok) {
     CF.imgLayer.style.backgroundImage = 'url("' + sc.src + '")';
     CF.imgLayer.classList.add('has-art');
@@ -601,7 +608,7 @@ function initParallax() {
 function startEmbers() {
   const th = currentTheme();
   if (!isAtmos(th)) return;
-  if (!bgPicOn()) { stopEmbers(); return; }
+  if (!bgPicOn() || fxChoice() !== 'auto') { stopEmbers(); return; }
   ensureCampfireDOM();
   const m = atmosOf(th).canvas;
   if (CF.mode !== m) { CF.mode = m; CF.particles = []; }
@@ -764,9 +771,11 @@ function pauseCampfireMusic(byScene) {
 export function onSceneStart() {
   pauseCampfireMusic(true);
   stopEmbers();
+  fxStop(false);
 }
 
 export function onSceneEnd() {
+  syncAmbientFx();
   if (isAtmos(currentTheme()) && !document.hidden) {
     startEmbers();
     if (AUD.pausedByScene && ls.get(KEY_CF_MUSIC) === 'on') {
@@ -812,9 +821,266 @@ function cycleCampfireScene(nextId) {
     nx = a.scenes[(idx + 1) % a.scenes.length];
   }
   ls.set(a.sceneKey, nx.id);
+  SCENE_NOW[th] = nx.id;
   applyCampfireScene();
   syncCampfireUI();
   if (CTX.toast) CTX.toast('Campfire scene: ' + nx.name);
+}
+
+
+/* ---- SEARCH-BAR-THEME-AND-READER-FX: optional Ambient FX (lw.fx) ---- */
+const KEY_FX = 'lw.fx';
+const FX_OPTS = [['auto', 'Theme default'], ['off', 'Off'], ['embers', 'Embers'], ['starlight', 'Starlight'], ['candlelight', 'Candlelight'], ['rain', 'Soft Rain'], ['motes', 'Golden Dust Motes'], ['snow', 'Gentle Snow'], ['petals', 'Rose Petals']];
+const fxChoice = () => { const v = ls.get(KEY_FX); return FX_OPTS.some(o => o[0] === v) ? v : 'auto'; };
+const AFX = { cv: null, ctx: null, raf: 0, running: false, mode: '', parts: [], extra: [], w: 0, h: 0, last: 0, t: 0, frames: 0, shoot: null };
+function fxEnsure() {
+  if (AFX.cv) return;
+  const cv = document.createElement('canvas');
+  cv.id = 'lwfx';
+  cv.setAttribute('aria-hidden', 'true');
+  document.body.appendChild(cv);
+  AFX.cv = cv; AFX.ctx = cv.getContext('2d');
+  addEventListener('resize', () => { if (AFX.mode) { fxResize(); if (!AFX.running) fxDraw(0); } }, { passive: true });
+}
+function fxInit(mode, w, h) {
+  const wide = w >= 840, arr = [], ex = [];
+  const N = (a, b) => wide ? b : a;
+  if (mode === 'embers') {
+    for (let i = 0; i < N(30, 48); i++) arr.push({ x: Math.random() * w, y: h * rnd(0.3, 1.05), r: rnd(0.8, 2.1), vy: rnd(12, 26), vx: rnd(-4, 6), ph: rnd(0, 6.28), a: rnd(0.35, 0.8), curl: rnd(0.6, 1.6) });
+  } else if (mode === 'starlight') {
+    for (let i = 0; i < N(80, 150); i++) arr.push({ x: Math.random() * w, y: Math.random() * h, r: rnd(0.5, 1.5), ph: rnd(0, 6.28), sp: rnd(0.6, 2.2), a: rnd(0.35, 0.85) });
+    AFX.shoot = { on: false, next: rnd(3, 7) };
+  } else if (mode === 'rain') {
+    for (let i = 0; i < N(46, 80); i++) arr.push({ x: Math.random() * w * 1.1, y: Math.random() * h, len: rnd(9, 20), vy: rnd(260, 420), a: rnd(0.10, 0.24) });
+  } else if (mode === 'motes') {
+    for (let i = 0; i < N(26, 44); i++) arr.push({ x: Math.random() * w, y: Math.random() * h, r: rnd(0.7, 2.0), vx: rnd(-4, 6), vy: rnd(-7, -2), ph: rnd(0, 6.28), a: rnd(0.25, 0.6) });
+  } else if (mode === 'snow') {
+    for (let i = 0; i < N(40, 70); i++) arr.push({ x: Math.random() * w, y: Math.random() * h, r: rnd(0.9, 2.6), vy: rnd(14, 34), ph: rnd(0, 6.28), sw: rnd(6, 18), a: rnd(0.35, 0.75) });
+  } else if (mode === 'petals') {
+    for (let i = 0; i < N(16, 26); i++) arr.push({ x: Math.random() * w, y: Math.random() * h, r: rnd(3.5, 6.5), vy: rnd(16, 30), ph: rnd(0, 6.28), sw: rnd(14, 30), rot: rnd(0, 6.28), vr: rnd(-0.8, 0.8), a: rnd(0.35, 0.62), tone: Math.random() });
+  }
+  AFX.parts = arr; AFX.extra = ex; AFX.mode = mode; AFX.pw = w; AFX.ph = h;
+}
+function fxResize() {
+  const dpr = Math.min(devicePixelRatio || 1, 2), w = innerWidth || 360, h = innerHeight || 640;
+  AFX.w = w; AFX.h = h;
+  AFX.cv.width = Math.round(w * dpr); AFX.cv.height = Math.round(h * dpr);
+  AFX.ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  if (AFX.pw !== w || AFX.ph !== h || !AFX.parts.length) fxInit(AFX.mode, w, h);
+}
+function fxDraw(dt) {
+  const c = AFX.ctx, w = AFX.w, h = AFX.h, m = AFX.mode, L = currentMode() === 'light';
+  if (!c || !m) return;
+  AFX.t += dt;
+  const t = AFX.t;
+  c.clearRect(0, 0, w, h);
+  const P = AFX.parts;
+  if (m === 'candlelight') {
+    const b = 0.5 + 0.5 * Math.sin(t * 0.9) * 0.7 + 0.15 * Math.sin(t * 2.3);
+    const a = (L ? 0.16 : 0.24) * (0.6 + 0.4 * b);
+    glow(c, 0, h, w * 0.7, '255,176,84', a);
+    glow(c, w, h, w * 0.7, '255,176,84', a);
+    glow(c, 0, 0, w * 0.45, '255,190,110', a * 0.45);
+    glow(c, w, 0, w * 0.45, '255,190,110', a * 0.45);
+  } else if (m === 'embers') {
+    const a = (L ? 0.12 : 0.2) * (0.8 + 0.2 * Math.sin(t * 1.3));
+    glow(c, w * 0.08, h, w * 0.6, '255,120,40', a);
+    glow(c, w * 0.92, h, w * 0.6, '255,120,40', a);
+    for (const p of P) {
+      p.y -= p.vy * dt; p.x += (p.vx + Math.sin(t * p.curl + p.ph) * 8) * dt;
+      if (p.y < -6) { p.y = h + 6; p.x = Math.random() * w; }
+      const fl = 0.65 + 0.35 * Math.sin(t * 3 + p.ph);
+      const al = p.a * fl * flank(p.x, w) * (L ? 0.8 : 1);
+      glow(c, p.x, p.y, p.r * 4, '255,140,50', al * 0.5);
+      c.fillStyle = (L ? 'rgba(196,84,16,' : 'rgba(255,186,96,') + al.toFixed(3) + ')';
+      c.beginPath(); c.arc(p.x, p.y, p.r, 0, 6.2832); c.fill();
+    }
+  } else if (m === 'starlight') {
+    for (const p of P) {
+      const tw = 0.45 + 0.55 * (0.5 + 0.5 * Math.sin(t * p.sp + p.ph));
+      const al = p.a * tw * (0.35 + 0.65 * flank(p.x, w)) * (L ? 0.7 : 1);
+      c.fillStyle = (L ? 'rgba(92,74,30,' : 'rgba(236,232,214,') + al.toFixed(3) + ')';
+      c.beginPath(); c.arc(p.x, p.y, p.r, 0, 6.2832); c.fill();
+    }
+    const s = AFX.shoot;
+    if (s) {
+      if (!s.on) { s.next -= dt; if (s.next <= 0 && dt > 0) { s.on = true; s.p = 0; s.x = rnd(0.1, 0.7) * w; s.y = rnd(0.04, 0.3) * h; } }
+      else {
+        s.p += dt / 0.9;
+        const sx = s.x + s.p * w * 0.35, sy = s.y + s.p * h * 0.12, fade = Math.sin(Math.min(1, s.p) * Math.PI) * (L ? 0.45 : 0.7);
+        const g = c.createLinearGradient(sx, sy, sx - 70, sy - 24);
+        g.addColorStop(0, (L ? 'rgba(120,96,40,' : 'rgba(255,250,230,') + fade.toFixed(3) + ')');
+        g.addColorStop(1, 'rgba(255,250,230,0)');
+        c.strokeStyle = g; c.lineWidth = 1.4; c.beginPath(); c.moveTo(sx, sy); c.lineTo(sx - 70, sy - 24); c.stroke();
+        if (s.p >= 1) { s.on = false; s.next = rnd(6, 12); }
+      }
+    }
+  } else if (m === 'rain') {
+    c.lineWidth = 1; c.lineCap = 'round';
+    for (const p of P) {
+      p.y += p.vy * dt; p.x -= p.vy * 0.18 * dt;
+      if (p.y > h + 20) { p.y = -20; p.x = Math.random() * w * 1.15; }
+      c.strokeStyle = (L ? 'rgba(60,80,110,' : 'rgba(190,210,235,') + (p.a * (L ? 1.1 : 1)).toFixed(3) + ')';
+      c.beginPath(); c.moveTo(p.x, p.y); c.lineTo(p.x + p.len * 0.18, p.y - p.len); c.stroke();
+    }
+  } else if (m === 'motes') {
+    for (const p of P) {
+      p.y += p.vy * dt; p.x += (p.vx + Math.sin(t * 0.6 + p.ph) * 5) * dt;
+      if (p.y < -6) { p.y = h + 6; p.x = Math.random() * w; }
+      if (p.x > w + 6) p.x = -6; else if (p.x < -6) p.x = w + 6;
+      const al = p.a * (0.6 + 0.4 * Math.sin(t * 1.1 + p.ph)) * (L ? 0.75 : 1);
+      glow(c, p.x, p.y, p.r * 3.5, L ? '190,140,40' : '255,214,130', al * 0.45);
+      c.fillStyle = (L ? 'rgba(170,120,30,' : 'rgba(255,226,160,') + al.toFixed(3) + ')';
+      c.beginPath(); c.arc(p.x, p.y, p.r, 0, 6.2832); c.fill();
+    }
+  } else if (m === 'snow') {
+    for (const p of P) {
+      p.y += p.vy * dt; p.x += Math.sin(t * 0.5 + p.ph) * p.sw * dt;
+      if (p.y > h + 6) { p.y = -6; p.x = Math.random() * w; }
+      const al = p.a * (L ? 0.7 : 0.85);
+      c.fillStyle = (L ? 'rgba(120,140,170,' : 'rgba(240,246,255,') + al.toFixed(3) + ')';
+      c.beginPath(); c.arc(p.x, p.y, p.r, 0, 6.2832); c.fill();
+    }
+  } else if (m === 'petals') {
+    for (const p of P) {
+      p.y += p.vy * dt; p.x += Math.sin(t * 0.7 + p.ph) * p.sw * dt; p.rot += p.vr * dt;
+      if (p.y > h + 10) { p.y = -10; p.x = Math.random() * w; }
+      c.save(); c.translate(p.x, p.y); c.rotate(p.rot); c.scale(1, 0.55 + 0.45 * Math.abs(Math.sin(t * 1.2 + p.ph)));
+      const al = p.a * (L ? 0.85 : 0.9);
+      c.fillStyle = (p.tone < 0.5 ? 'rgba(226,130,150,' : 'rgba(240,170,180,') + al.toFixed(3) + ')';
+      c.beginPath(); c.ellipse(0, 0, p.r, p.r * 0.8, 0, 0, 6.2832); c.fill();
+      c.restore();
+    }
+  }
+  AFX.frames++;
+}
+function fxStop(hide) {
+  AFX.running = false;
+  if (AFX.raf) { cancelAnimationFrame(AFX.raf); AFX.raf = 0; }
+  if (hide && AFX.cv) { AFX.cv.classList.remove('on'); AFX.ctx && AFX.ctx.clearRect(0, 0, AFX.w, AFX.h); }
+}
+function syncAmbientFx() {
+  const root = document.documentElement, fx = fxChoice();
+  root.dataset.fx = fx;
+  const custom = fx !== 'auto' && fx !== 'off';
+  root.dataset.fxc = custom ? 'on' : 'off';
+  if (!custom) { fxStop(true); AFX.mode = ''; return; }
+  fxEnsure();
+  if (AFX.mode !== fx) { AFX.mode = fx; AFX.parts = []; }
+  fxResize();
+  AFX.cv.classList.add('on');
+  if (reducedMotion()) { fxStop(false); fxDraw(0); return; } /* static frame, no animation */
+  if (document.hidden || document.body.classList.contains('playing')) { fxStop(false); return; }
+  if (AFX.running) return;
+  AFX.running = true; AFX.last = performance.now();
+  const tick = ts => {
+    if (!AFX.running) return;
+    const dt = Math.min(0.06, Math.max(0.001, (ts - AFX.last) / 1000));
+    AFX.last = ts;
+    fxDraw(dt);
+    AFX.raf = requestAnimationFrame(tick);
+  };
+  AFX.raf = requestAnimationFrame(tick);
+}
+function setFx(v) {
+  if (!FX_OPTS.some(o => o[0] === v)) return;
+  ls.set(KEY_FX, v);
+  syncAll();
+}
+function fxSelectHTML() {
+  const cur = fxChoice();
+  return '<label class="thfxrow"><span class="thfxlbl">Ambient FX</span><select class="thfxsel" data-fxsel="1" aria-label="Ambient FX">'
+    + FX_OPTS.map(o => '<option value="' + o[0] + '"' + (o[0] === cur ? ' selected' : '') + '>' + o[1] + '</option>').join('')
+    + '</select></label>';
+}
+
+
+/* ---- CHAPTER-CHANGE-RANDOM-SCENE-CROSSFADE ---- */
+function scenesOf(th) {
+  if (ATMOS[th]) return ATMOS[th].scenes || [];
+  const r = ROSE_CRIMSON[th];
+  if (!r) return [];
+  return Array.isArray(r) ? r : (Array.isArray(r.scenes) ? r.scenes : [r]);
+}
+const SCENE_NOW = {};
+function activeScene(th) {
+  const list = scenesOf(th);
+  const id = SCENE_NOW[th];
+  return list.find(s => s.id === id) || (ATMOS[th] ? currentCfScene(th) : list[0]) || list[0];
+}
+const PXSAVE = { t: '', bx: '', by: '', ok: false };
+function rememberPx() {
+  if (!CF.imgLayer || PXSAVE.freeze || scrollY <= 2) return;
+  PXSAVE.t = CF.imgLayer.style.transform; PXSAVE.bx = CF.imgLayer.style.backgroundPositionX; PXSAVE.by = CF.imgLayer.style.backgroundPositionY; PXSAVE.ok = true;
+}
+function freezePx() {
+  if (!CF.imgLayer || PXSAVE.freeze) return;
+  if (scrollY > 2) rememberPx();
+  if (PXSAVE.ok) { PXSAVE.freeze = true; setTimeout(() => { PXSAVE.freeze = false; }, 1500); }
+}
+function ensurePrevLayer() {
+  if (CF.prev || !CF.imgLayer) return;
+  const prev = document.createElement('div');
+  prev.className = 'cf-img cf-img-prev';
+  prev.setAttribute('aria-hidden', 'true');
+  CF.imgLayer.after(prev);
+  CF.prev = prev;
+}
+let XF_GEN = 0;
+async function crossfadeChapterScene() {
+  const th = currentTheme();
+  if (!isScenic(th) || !bgPicOn()) return;
+  ensureCampfireDOM(); ensurePrevLayer();
+  const list = scenesOf(th);
+  const cur = activeScene(th);
+  let nx = cur;
+  if (list.length > 1) { const o = list.filter(s => s.id !== (cur && cur.id)); nx = o[Math.floor(Math.random() * o.length)]; }
+  if (!nx) return;
+  const gen = ++XF_GEN, L = CF.imgLayer, prev = CF.prev;
+  /* outgoing layer: freeze the prior painting at its prior parallax position */
+  prev.style.transition = 'none';
+  prev.style.backgroundImage = L.style.backgroundImage;
+  prev.style.transform = (PXSAVE.ok && PXSAVE.t) ? PXSAVE.t : (L.style.transform || '');
+  prev.style.backgroundPositionX = (PXSAVE.ok && PXSAVE.bx) ? PXSAVE.bx : L.style.backgroundPositionX;
+  prev.style.backgroundPositionY = (PXSAVE.ok && PXSAVE.by) ? PXSAVE.by : L.style.backgroundPositionY;
+  prev.style.opacity = '1';
+  L.style.transition = 'none';
+  L.style.opacity = '0';
+  SCENE_NOW[th] = nx.id;
+  CF.lastPick = { theme: th, from: cur && cur.id, to: nx.id };
+  /* incoming layer starts parallax cleanly from the top of the new chapter */
+  if (PX.raf) { cancelAnimationFrame(PX.raf); PX.raf = 0; }
+  PX.x = PX.y = 0; PX.cx = PX.cy = undefined; PX.bx = PX.by = -1;
+  L.style.transform = ''; L.style.backgroundPosition = '';
+  PXSAVE.ok = false; PXSAVE.freeze = false;
+  await loadCampfireImage(nx.src);
+  if (gen !== XF_GEN) return;
+  await applyCampfireScene();
+  if (gen !== XF_GEN) return;
+  pxSync();
+  if (reducedMotion()) { L.style.opacity = ''; prev.style.opacity = '0'; return; }
+  requestAnimationFrame(() => requestAnimationFrame(() => {
+    if (gen !== XF_GEN) return;
+    L.style.transition = 'opacity .72s ease-in-out';
+    prev.style.transition = 'opacity .72s ease-in-out';
+    L.style.opacity = '1';
+    prev.style.opacity = '0';
+    setTimeout(() => { if (gen !== XF_GEN) return; L.style.transition = ''; L.style.opacity = ''; prev.style.transition = ''; }, 800);
+  }));
+}
+let LAST_READ = null;
+const readKey = h => { const m = /^#\/read\/([^\/?#]+)\/(\d+)/.exec(h || ''); return m ? m[1] + '/' + (+m[2]) : null; };
+function initChapterCrossfade() {
+  LAST_READ = readKey(location.hash);
+  addEventListener('scroll', rememberPx, { passive: true });
+  document.addEventListener('click', freezePx, true);
+  document.addEventListener('pointerdown', freezePx, true);
+  addEventListener('popstate', freezePx, true);
+  addEventListener('hashchange', () => {
+    const k = readKey(location.hash);
+    if (k && LAST_READ && k !== LAST_READ) crossfadeChapterScene();
+    if (k) LAST_READ = k;
+  });
 }
 
 /* ---- Core Theme Sync ---- */
@@ -867,6 +1133,7 @@ function syncAll() { initParallax(); pxSync();
   if (window.LW_homeTheme && typeof window.LW_homeTheme.sync === 'function') {
     window.LW_homeTheme.sync();
   }
+  syncAmbientFx();
   syncThemeControls();
   syncCampfireUI();
 }
@@ -936,6 +1203,7 @@ export function themeSettingsSection() {
     + '</div></div>'
     + '<div class="thgrid" role="group" aria-label="App theme">' + cards + '</div>'
     + '<div class="thbgslot">' + scenicTogglesHTML() + '</div>'
+    + fxSelectHTML()
     + '<div class="thcfslot">' + atmosControlsHTML('settings') + '</div>'
     + '</div>';
 }
@@ -1026,6 +1294,7 @@ function renderPopoverBody(el) {
     + '</div>'
     + '<div class="thgrid" role="group" aria-label="App theme">' + cards + '</div>'
     + scenicTogglesHTML()
+    + fxSelectHTML()
     + cfExtra;
 }
 
@@ -1070,6 +1339,9 @@ export function initThemes(ctx) {
       return;
     }
 
+    const fxB = e.target.closest && e.target.closest('[data-fxsel]');
+    if (fxB) return;
+
     const bgB = e.target.closest && e.target.closest('[data-bgtog]');
     if (bgB) { e.preventDefault(); if (!bgB.disabled) setBgToggle(bgB.dataset.bgtog); return; }
 
@@ -1090,6 +1362,7 @@ export function initThemes(ctx) {
   document.addEventListener('change', e => {
     const r = e.target;
     if (r && r.matches && r.matches('input[data-cfvol]')) setCfVol(r.value, r);
+    if (r && r.matches && r.matches('select[data-fxsel]')) setFx(r.value);
   });
 
   document.addEventListener('keydown', e => {
@@ -1097,8 +1370,8 @@ export function initThemes(ctx) {
   });
 
   document.addEventListener('visibilitychange', () => {
-    if (document.hidden) stopEmbers();
-    else if (isAtmos(currentTheme()) && !document.body.classList.contains('playing')) startEmbers();
+    if (document.hidden) { stopEmbers(); fxStop(false); }
+    else { syncAmbientFx(); if (isAtmos(currentTheme()) && !document.body.classList.contains('playing')) startEmbers(); }
   });
 
   /* Watch body.playing class as a belt-and-suspenders guard for Living Scenes */
@@ -1111,10 +1384,13 @@ export function initThemes(ctx) {
   addEventListener('storage', e => {
     if (e.key === KEY_THEME || e.key === KEY_MODE || e.key === KEY_CF_SCENE || e.key === KEY_CF_TRACK) syncAll();
     if (e.key === KEY_CF_VOL) { applyCfVol(); syncCfVolUI(); }
-    if (e.key === KEY_BG_PIC || e.key === KEY_BG_SCROLL) syncAll();
+    if (e.key === KEY_BG_PIC || e.key === KEY_BG_SCROLL || e.key === KEY_FX) syncAll();
   });
 
   window.LW_themes = {
+    sceneNow: () => { const t = currentTheme(); const s = activeScene(t); return s ? s.id : null; }, lastPick: () => CF.lastPick || null, scenesOf,
+    fx: fxChoice,
+    fxState: () => ({ choice: fxChoice(), custom: AFX.mode || null, running: AFX.running, frames: AFX.frames, visible: !!(AFX.cv && AFX.cv.classList.contains('on')), native: CF.running }),
     current: currentTheme,
     mode: currentMode,
     set: setAppTheme,
@@ -1136,5 +1412,6 @@ export function initThemes(ctx) {
     }
   };
 
+  initChapterCrossfade();
   syncAll();
 }
