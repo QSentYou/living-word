@@ -2048,3 +2048,105 @@ html[data-color-mode="light"][data-app-theme="campfire"] .reader .v,html[data-co
 .thcfslot:empty{display:none}
 .thcfslot .thcfbox{margin-top:14px}
 .thcfrow{align-items:center}
+
+/* HOME-BLUR-SEAM-FIX: page-level wrappers (.hh2 Home, .reader, .page Explore/Study/Search) no longer carry a tinted glass or blur that ends mid-screen; the painted backdrop stays crisp edge to edge. Frosted glass stays only on individual cards, buttons, pills and sheets. */
+html[data-app-theme="campfire"][data-color-mode] .reader,html[data-app-theme="campfire"][data-color-mode] .page,html[data-app-theme="campfire"][data-color-mode] .hh2,
+html[data-app-theme="stable"][data-color-mode] .reader,html[data-app-theme="stable"][data-color-mode] .page,html[data-app-theme="stable"][data-color-mode] .hh2,
+html[data-app-theme="heavens"][data-color-mode] .reader,html[data-app-theme="heavens"][data-color-mode] .page,html[data-app-theme="heavens"][data-color-mode] .hh2,
+html[data-app-theme="still-waters"][data-color-mode] .reader,html[data-app-theme="still-waters"][data-color-mode] .page,html[data-app-theme="still-waters"][data-color-mode] .hh2{background:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+@media(min-width:840px){
+ html[data-app-theme="campfire"][data-color-mode] .reader,html[data-app-theme="campfire"][data-color-mode] .page,html[data-app-theme="campfire"][data-color-mode] .hh2,
+ html[data-app-theme="stable"][data-color-mode] .reader,html[data-app-theme="stable"][data-color-mode] .page,html[data-app-theme="stable"][data-color-mode] .hh2,
+ html[data-app-theme="heavens"][data-color-mode] .reader,html[data-app-theme="heavens"][data-color-mode] .page,html[data-app-theme="heavens"][data-color-mode] .hh2,
+ html[data-app-theme="still-waters"][data-color-mode] .reader,html[data-app-theme="still-waters"][data-color-mode] .page,html[data-app-theme="still-waters"][data-color-mode] .hh2{border-color:transparent;box-shadow:none}
+}
+/* Bare text sitting directly on the painting keeps a soft halo for contrast; text inside cards, buttons and pills is untouched */
+html[data-app-theme="campfire"][data-color-mode="dark"] :is(.hh2,.reader,.page) :is(.eyebrow,.home,.hht,.ptitle,.display,h1,h2,.dim,.lede,.hmode,.htswl,.chap,.v,.tip,.rleg,.small,small.note),
+html[data-app-theme="stable"][data-color-mode="dark"] :is(.hh2,.reader,.page) :is(.eyebrow,.home,.hht,.ptitle,.display,h1,h2,.dim,.lede,.hmode,.htswl,.chap,.v,.tip,.rleg),
+html[data-app-theme="heavens"][data-color-mode="dark"] :is(.hh2,.reader,.page) :is(.eyebrow,.home,.hht,.ptitle,.display,h1,h2,.dim,.lede,.hmode,.htswl,.chap,.v,.tip,.rleg),
+html[data-app-theme="still-waters"][data-color-mode="dark"] :is(.hh2,.reader,.page) :is(.eyebrow,.home,.hht,.ptitle,.display,h1,h2,.dim,.lede,.hmode,.htswl,.chap,.v,.tip,.rleg){text-shadow:0 1px 2px rgba(0,0,0,.9),0 0 8px rgba(0,0,0,.75)}
+html[data-app-theme="campfire"][data-color-mode="light"] :is(.hh2,.reader,.page) :is(.eyebrow,.home,.hht,.ptitle,.display,h1,h2,.dim,.lede,.hmode,.htswl,.chap,.v,.tip,.rleg),
+html[data-app-theme="stable"][data-color-mode="light"] :is(.hh2,.reader,.page) :is(.eyebrow,.home,.hht,.ptitle,.display,h1,h2,.dim,.lede,.hmode,.htswl,.chap,.v,.tip,.rleg),
+html[data-app-theme="heavens"][data-color-mode="light"] :is(.hh2,.reader,.page) :is(.eyebrow,.home,.hht,.ptitle,.display,h1,h2,.dim,.lede,.hmode,.htswl,.chap,.v,.tip,.rleg),
+html[data-app-theme="still-waters"][data-color-mode="light"] :is(.hh2,.reader,.page) :is(.eyebrow,.home,.hht,.ptitle,.display,h1,h2,.dim,.lede,.hmode,.htswl,.chap,.v,.tip,.rleg){text-shadow:0 0 4px rgba(255,250,240,.95),0 0 10px rgba(255,250,240,.85),0 0 18px rgba(255,250,240,.7)}
+/* Light mode: bare labels/titles that were pale (made for the old light glass) switch to the theme's dark ink so they read over the painting */
+html[data-app-theme="campfire"][data-color-mode="light"] :is(.hh2,.reader,.page) :is(.hmode-btn,.htswl,.ghint,.ghint .tskip,.ptitle,h1.display.sm,.dim){color:#3a2412}
+html[data-app-theme="stable"][data-color-mode="light"] :is(.hh2,.reader,.page) :is(.hmode-btn,.htswl,.ghint,.ghint .tskip,.ptitle,h1.display.sm,.dim){color:#3a2412}
+html[data-app-theme="heavens"][data-color-mode="light"] :is(.hh2,.reader,.page) :is(.hmode-btn,.htswl,.ghint,.ghint .tskip,.ptitle,h1.display.sm,.dim){color:#1c2340}
+html[data-app-theme="still-waters"][data-color-mode="light"] :is(.hh2,.reader,.page) :is(.hmode-btn,.htswl,.ghint,.ghint .tskip,.ptitle,h1.display.sm,.dim){color:#1b2e26}
+
+/* POPUP-OPACITY-FIX: the "This verse" sheet card (.thsheet .thcard) shared the .thcard class with the theme-picker tiles, whose later rule made it 4% opaque, so Reader text bled through. Give popup/sheet cards a rich high-opacity surface + strong blur, and a darker scrim behind them. */
+.thsheet .thcard,html[data-color-mode] .thsheet .thcard{background:rgba(20,15,10,.95);backdrop-filter:blur(18px) saturate(1.1);-webkit-backdrop-filter:blur(18px) saturate(1.1)}
+html[data-app-theme="stable"] .thsheet .thcard{background:rgba(22,15,10,.95)}
+html[data-app-theme="heavens"] .thsheet .thcard{background:rgba(11,15,28,.95)}
+html[data-app-theme="still-waters"] .thsheet .thcard{background:rgba(12,21,18,.95)}
+html[data-color-mode="light"] .thsheet .thcard,html[data-color-mode="light"][data-app-theme] .thsheet .thcard{background:rgba(253,249,241,.96);color:var(--ink)}
+.thsheet .scrim,.tagcard .scrim,#sheet .scrim,.thscrim{background:rgba(0,0,0,.72);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+#sheet .scard,.thpop-card,#bugpanel .bugcard,.tagcard .tcard{backdrop-filter:blur(18px) saturate(1.1);-webkit-backdrop-filter:blur(18px) saturate(1.1)}
+html[data-color-mode="light"] .thsheet .thcard :is(.thsl,a,b,h3){color:#3a2412}
+html[data-color-mode="light"] .thsheet .thcard .thmeta{color:#5a4632}
+
+/* QF-86: collapsible Reader study-tool rows */
+.reader .rbar>.rttog{display:inline-flex;align-items:center;justify-content:center;gap:4px;flex:0 0 auto;height:32px;padding:0 9px;border-radius:999px;border:1px solid color-mix(in srgb,var(--gold) 38%,transparent);background:color-mix(in srgb,var(--gold) 8%,transparent);color:var(--gold2);font-family:var(--sans);font-size:11px;letter-spacing:.08em;white-space:nowrap;cursor:pointer;transition:border-color .18s,box-shadow .18s}
+.reader .rbar>.rttog svg{width:13px;height:13px;stroke:var(--gold);stroke-width:1.8;fill:none;stroke-linecap:round;stroke-linejoin:round;transition:transform .25s ease}
+.reader .rbar>.rttog[aria-expanded=false] svg{transform:rotate(-90deg)}
+.reader .rbar>.rttog:hover,.reader .rbar>.rttog:focus-visible,.reader .rbar>.rttog:active{border-color:var(--gold);box-shadow:0 0 10px color-mix(in srgb,var(--gold) 28%,transparent)}
+.reader .rlwrap{display:grid;grid-template-rows:1fr;opacity:1;overflow:hidden;transition:grid-template-rows .28s ease,opacity .22s ease}
+.reader .rlwrap>.rlbar{overflow:hidden;min-height:0}
+.reader.rtools-off .rlwrap{grid-template-rows:0fr;opacity:0}
+@media(max-width:720px){.reader .rbar>.rttog{order:1;height:30px;padding:0 8px}}
+.reader .rlwrap>.rlbar{margin-top:0;margin-bottom:0}
+.reader .rlwrap{margin:6px 0 2px}
+.reader.rtools-off .rlwrap{margin:0}
+@media(min-width:721px){.reader .rlwrap{margin:8px 0 2px}.reader.rtools-off .rlwrap{margin:0}.reader .rbar>.rttog span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.reader .rbar>.rttog{position:relative;width:34px;padding:0}.reader .rbar>.rttog svg{width:16px;height:16px}}
+@media(max-width:344px){.reader .rbar{column-gap:4px}.reader .rbar>.rttog{height:28px;padding:0 7px;font-size:10.5px;gap:2px}.reader .rbar>.rttog svg{width:11px;height:11px}}
+@media(max-width:360px){.reader .rbar>.rttog{height:28px;padding:0 7px;font-size:10.5px;letter-spacing:.05em}}
+@media (prefers-reduced-motion:reduce){.reader .rlwrap,.reader .rbar>.rttog svg{transition:none}}
+@media(min-width:721px){.reader .rbar{column-gap:6px}}
+
+/* THEME-SCROLL-PARALLAX: overscanned full-bleed painting; scroll drives pan + gentle parallax (themes.js) */
+#cfbg .cf-img{inset:-9%;will-change:transform,background-position;backface-visibility:hidden}
+#cfbg.live .cf-img,#cfbg .cf-img{animation:none}
+@media (prefers-reduced-motion:reduce){#cfbg .cf-img{transform:none!important}}
+
+/* THEME-TOGGLES-AND-ROSE-CRIMSON-PREP: Background picture / Scenery scroll toggles + Grace & Rose / Radiant Crimson scenic prep */
+.thbgslot:empty{display:none}
+.thbgtogs{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.thbgslot .thbgtogs{margin-top:14px}
+.thbgtog{display:inline-flex;align-items:center;justify-content:space-between;gap:10px;min-height:36px;padding:4px 6px 4px 12px;border-radius:999px;border:1px solid color-mix(in srgb,var(--gold) 32%,transparent);background:color-mix(in srgb,var(--gold) 7%,transparent);color:var(--ink);font-family:var(--sans);font-size:12px;letter-spacing:.04em;cursor:pointer;transition:border-color .18s,opacity .18s}
+.thbgtog .thbgsw{position:relative;flex:0 0 auto;width:30px;height:16px;border-radius:999px;background:color-mix(in srgb,var(--ink) 22%,transparent);transition:background .18s}
+.thbgtog .thbgsw::after{content:"";position:absolute;top:2px;left:2px;width:12px;height:12px;border-radius:50%;background:var(--bg);box-shadow:0 1px 2px #0006;transition:transform .18s}
+.thbgtog.on{border-color:color-mix(in srgb,var(--gold) 60%,transparent)}
+.thbgtog.on .thbgsw{background:var(--gold)}
+.thbgtog.on .thbgsw::after{transform:translateX(14px);background:#fff}
+.thbgtog:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.thbgtog:disabled{opacity:.42;cursor:default}
+html[data-color-mode="light"] .thbgtog .thbgsw::after{background:#fff}
+
+/* Background picture OFF: hide the painted backdrop layer; the pure theme palette (body background) shows */
+html[data-bg-pic="off"] #cfbg{opacity:0!important;visibility:hidden!important}
+/* Scenery scroll OFF: painting sits static and centered, no scroll parallax and no slow pan */
+html[data-bg-scroll="off"] #cfbg .cf-img,html[data-bg-scroll="off"] #cfbg.live .cf-img{animation:none!important;transform:none!important;background-position:50% 50%!important}
+
+/* Grace & Rose / Radiant Crimson scenic backgrounds (active only when html[data-scenic="on"], i.e. ROSE_CRIMSON_SCENIC in themes.js) */
+html[data-scenic="on"][data-app-theme="grace-rose"] #cfbg,html[data-scenic="on"][data-app-theme="radiant-crimson"] #cfbg{opacity:1;visibility:visible;transition:opacity .7s ease}
+html[data-scenic="on"][data-app-theme="grace-rose"] #view,html[data-scenic="on"][data-app-theme="radiant-crimson"] #view{position:relative;z-index:1}
+html[data-scenic="on"][data-app-theme="grace-rose"] #cfbg{background:#160d14}
+html[data-scenic="on"][data-app-theme="radiant-crimson"] #cfbg{background:#0a0a0c}
+html[data-scenic="on"][data-app-theme="grace-rose"] #cfbg .cf-img,html[data-scenic="on"][data-app-theme="radiant-crimson"] #cfbg .cf-img{background-size:cover}
+html[data-scenic="on"][data-app-theme="grace-rose"] #cfbg .cf-vignette{background:radial-gradient(ellipse 72% 86% at 50% 48%,rgba(22,13,20,.16) 0%,rgba(22,13,20,.06) 62%,rgba(12,6,11,.32) 100%)}
+html[data-scenic="on"][data-app-theme="radiant-crimson"] #cfbg .cf-vignette{background:radial-gradient(ellipse 72% 86% at 50% 48%,rgba(10,10,12,.16) 0%,rgba(10,10,12,.06) 62%,rgba(5,5,6,.34) 100%)}
+@media(min-width:840px){
+ html[data-scenic="on"][data-app-theme="grace-rose"] #cfbg .cf-vignette,html[data-scenic="on"][data-app-theme="radiant-crimson"] #cfbg .cf-vignette{background:radial-gradient(ellipse 48% 92% at 50% 50%,rgba(10,6,9,.30) 0%,rgba(10,6,9,.06) 66%,rgba(8,4,7,.22) 100%)}
+}
+html[data-scenic="on"][data-app-theme="grace-rose"][data-color-mode="light"] #cfbg .cf-vignette{background:radial-gradient(ellipse 72% 86% at 50% 48%,rgba(253,246,245,.48) 0%,rgba(253,246,245,.28) 64%,rgba(247,229,228,.52) 100%)}
+html[data-scenic="on"][data-app-theme="radiant-crimson"][data-color-mode="light"] #cfbg .cf-vignette{background:radial-gradient(ellipse 72% 86% at 50% 48%,rgba(250,250,250,.48) 0%,rgba(250,250,250,.28) 64%,rgba(245,228,230,.52) 100%)}
+/* zero-seam: page wrappers carry no tinted glass or blur over the painting */
+html[data-scenic="on"][data-app-theme="grace-rose"][data-color-mode] :is(.reader,.page,.hh2),html[data-scenic="on"][data-app-theme="radiant-crimson"][data-color-mode] :is(.reader,.page,.hh2){background:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+/* bare text halo for contrast (dark: dark halo, light: light halo) */
+html[data-scenic="on"][data-app-theme="grace-rose"][data-color-mode="dark"] :is(.hh2,.reader,.page) :is(.eyebrow,.home,.hht,.ptitle,.display,h1,h2,.dim,.lede,.hmode,.htswl,.chap,.v,.tip,.rleg),
+html[data-scenic="on"][data-app-theme="radiant-crimson"][data-color-mode="dark"] :is(.hh2,.reader,.page) :is(.eyebrow,.home,.hht,.ptitle,.display,h1,h2,.dim,.lede,.hmode,.htswl,.chap,.v,.tip,.rleg){text-shadow:0 1px 2px rgba(0,0,0,.9),0 0 8px rgba(0,0,0,.75)}
+html[data-scenic="on"][data-app-theme="grace-rose"][data-color-mode="light"] :is(.hh2,.reader,.page) :is(.eyebrow,.home,.hht,.ptitle,.display,h1,h2,.dim,.lede,.hmode,.htswl,.chap,.v,.tip,.rleg),
+html[data-scenic="on"][data-app-theme="radiant-crimson"][data-color-mode="light"] :is(.hh2,.reader,.page) :is(.eyebrow,.home,.hht,.ptitle,.display,h1,h2,.dim,.lede,.hmode,.htswl,.chap,.v,.tip,.rleg){text-shadow:0 0 4px rgba(255,250,250,.95),0 0 10px rgba(255,250,250,.85),0 0 18px rgba(255,250,250,.7)}
+html[data-scenic="on"][data-app-theme="grace-rose"][data-color-mode="light"] :is(.hh2,.reader,.page) :is(.hmode-btn,.htswl,.ghint,.ghint .tskip,.ptitle,h1.display.sm,.dim){color:#4a2238}
+html[data-scenic="on"][data-app-theme="radiant-crimson"][data-color-mode="light"] :is(.hh2,.reader,.page) :is(.hmode-btn,.htswl,.ghint,.ghint .tskip,.ptitle,h1.display.sm,.dim){color:#3a0d14}

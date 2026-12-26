@@ -1,6 +1,6 @@
 /* Prophecy, Theme, Typology & Covenant Chains (Wave 2: 103 chains) + Follow the thread. All text set safely. */
-import { loadTypologyProphecy, parseRange, rangeLabel, rangeHref } from './wave2.js?v=0.1.80-e060185e';
-import { addToDesk, hasDeskItem } from './desk.js?v=0.1.80-e060185e';
+import { loadTypologyProphecy, parseRange, rangeLabel, rangeHref } from './wave2.js?v=0.1.81-31a8a5f4';
+import { addToDesk, hasDeskItem } from './desk.js?v=0.1.81-31a8a5f4';
 
 let C=null,PT=null,FT=null,TP=null,FL={prophecy:true,follow:true};
 export function initThreads(ctx){C=ctx}

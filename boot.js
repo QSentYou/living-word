@@ -1,6 +1,6 @@
 /* Living Word boot: frame-buster, start-up fallback, footer toggle. External file so the CSP can keep script-src 'self'. */
 (function(){
-  try{var at=localStorage.getItem('lw.appTheme');document.documentElement.dataset.appTheme=(at==='grace-rose'||at==='radiant-crimson'||at==='campfire'||at==='stable'||at==='heavens'||at==='still-waters')?at:'classic';var cm=localStorage.getItem('lw.colorMode');document.documentElement.dataset.colorMode=(cm==='light')?'light':'dark'}catch(e){}
+  try{var at=localStorage.getItem('lw.appTheme');document.documentElement.dataset.appTheme=(at==='grace-rose'||at==='radiant-crimson'||at==='campfire'||at==='stable'||at==='heavens'||at==='still-waters')?at:'classic';var cm=localStorage.getItem('lw.colorMode');document.documentElement.dataset.colorMode=(cm==='light')?'light':'dark';if(localStorage.getItem('lw.bgPic')==='0')document.documentElement.dataset.bgPic='off';if(localStorage.getItem('lw.bgScroll')==='0')document.documentElement.dataset.bgScroll='off'}catch(e){}
   if(window.top!==window.self){document.documentElement.style.display='none';try{window.top.location=window.self.location.href}catch(e){}return}
   function fail(){var v=document.getElementById('view');if(!v)return;v.textContent='';
     var s=document.createElement('section');s.className='block lwfail';

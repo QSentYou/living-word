@@ -10,6 +10,8 @@ const KEY_CF_SCENE = 'lw.cfScene';
 const KEY_CF_TRACK = 'lw.cfTrack';
 const KEY_CF_MUSIC = 'lw.cfMusic';
 const KEY_CF_VOL = 'lw.cfVol';
+const KEY_BG_PIC = 'lw.bgPic';
+const KEY_BG_SCROLL = 'lw.bgScroll';
 
 export const APP_THEMES = [
   {
@@ -116,6 +118,19 @@ export const ATMOS = {
   }
 };
 const isAtmos = id => Object.prototype.hasOwnProperty.call(ATMOS, id);
+
+/* THEME-TOGGLES-AND-ROSE-CRIMSON-PREP: Grace & Rose / Radiant Crimson scenic paintings.
+   Set ROSE_CRIMSON_SCENIC = true once site/art/themes/rose-crimson/grace-rose.jpg and
+   radiant-crimson.jpg are in place. While false, no image request is made (no 404) and
+   both themes keep their pure palette. */
+const ROSE_CRIMSON_SCENIC = true;
+const ROSE_CRIMSON = {
+  'grace-rose': { id: 'grace-rose', name: 'Grace & Rose', src: 'art/themes/rose-crimson/grace-rose.jpg', tone: 'radial-gradient(ellipse 85% 65% at 50% 40%, #4a2238 0%, #2a1422 46%, #160d14 86%)' },
+  'radiant-crimson': { id: 'radiant-crimson', name: 'Radiant Crimson', src: 'art/themes/rose-crimson/radiant-crimson.jpg', tone: 'radial-gradient(ellipse 85% 65% at 50% 40%, #3a0d14 0%, #1c0a0e 46%, #0a0a0c 86%)' }
+};
+const isScenic = id => isAtmos(id) || (ROSE_CRIMSON_SCENIC && Object.prototype.hasOwnProperty.call(ROSE_CRIMSON, id));
+const bgPicOn = () => ls.get(KEY_BG_PIC) !== '0';
+const bgScrollOn = () => ls.get(KEY_BG_SCROLL) !== '0';
 const atmosOf = id => ATMOS[id] || ATMOS.campfire;
 
 const ls = {
@@ -198,15 +213,15 @@ function loadCampfireImage(src) {
 
 async function applyCampfireScene() {
   const th = currentTheme();
-  if (!isAtmos(th)) return;
+  if (!isScenic(th)) return;
   ensureCampfireDOM();
-  const sc = currentCfScene(th);
+  const sc = ROSE_CRIMSON[th] || currentCfScene(th);
   CF.bg.dataset.theme = th;
   CF.bg.dataset.canvas = atmosOf(th).canvas;
   CF.bg.dataset.scene = sc.id;
   CF.imgLayer.style.backgroundImage = sc.tone; /* keep CSS background-size:cover (shorthand would reset it to auto) */
   const ok = await loadCampfireImage(sc.src);
-  if (currentTheme() !== th || currentCfScene(th).id !== sc.id) return;
+  if (currentTheme() !== th || (ROSE_CRIMSON[th] || currentCfScene(th)).id !== sc.id) return;
   if (ok) {
     CF.imgLayer.style.backgroundImage = 'url("' + sc.src + '")';
     CF.imgLayer.classList.add('has-art');
@@ -214,6 +229,7 @@ async function applyCampfireScene() {
     CF.imgLayer.style.backgroundImage = sc.tone;
     CF.imgLayer.classList.remove('has-art');
   }
+  pxSync();
 }
 
 function glow(c, x, y, r, rgb, a) {
@@ -294,10 +310,10 @@ function paintPoint(fx, fy, w, h) {
     if (isFinite(a) && bp[0].indexOf('%') >= 0) px = a;
     if (isFinite(b) && bp[1] && bp[1].indexOf('%') >= 0) py = b;
   } catch (e) {}
-  const ew = w * 1.04, eh = h * 1.04;
+  const ew = w * 1.18, eh = h * 1.18;
   const sc = Math.max(ew / 1920, eh / 1080);
   const dw = 1920 * sc, dh = 1080 * sc;
-  return { x: -w * 0.02 + (ew - dw) * px / 100 + fx * dw, y: -h * 0.02 + (eh - dh) * py / 100 + fy * dh };
+  return { x: -w * 0.09 + (ew - dw) * px / 100 + fx * dw, y: -h * 0.09 + (eh - dh) * py / 100 + fy * dh };
 }
 function focusPoint(w, h, dx, dy) {
   const f = PAINT_FOCUS[CF.bg && CF.bg.dataset.scene];
@@ -522,9 +538,70 @@ function drawEmbersFrame(dt, nowSec) {
   CF.frames = (CF.frames || 0) + 1;
 }
 
+/* THEME-SCROLL-PARALLAX: scroll-linked, damped pan/parallax of the atmospheric painting */
+const PX = { raf: 0, x: 0, y: 0, bx: -1, by: -1, on: false };
+function pxProgress() {
+  const max = Math.max(0, document.documentElement.scrollHeight - innerHeight);
+  return max > 4 ? Math.min(1, Math.max(0, scrollY / max)) : 0;
+}
+function pxActive() {
+  return CF.imgLayer && isScenic(currentTheme()) && bgPicOn() && bgScrollOn() && !reducedMotion() && !document.hidden && !document.body.classList.contains('playing');
+}
+function pxApply(x, y, bx, by) {
+  const L = CF.imgLayer;
+  L.style.transform = 'translate3d(' + x.toFixed(2) + 'px,' + y.toFixed(2) + 'px,0)';
+  if (Math.abs(bx - PX.bx) > 0.05) { L.style.backgroundPositionX = bx.toFixed(2) + '%'; PX.bx = bx; }
+  if (Math.abs(by - PX.by) > 0.05) { L.style.backgroundPositionY = by.toFixed(2) + '%'; PX.by = by; }
+}
+function pxTick() {
+  PX.raf = 0;
+  if (!pxActive()) return;
+  const p = pxProgress(), w = innerWidth, h = innerHeight;
+  const tx = (0.5 - p) * w * 0.08, ty = (0.5 - p) * h * 0.10;
+  const portrait = w / h < 1.6;
+  const tbx = portrait ? p * 100 : 46 + p * 8;
+  const tby = portrait ? 50 + p * 16 : p * 100;
+  PX.x += (tx - PX.x) * 0.12; PX.y += (ty - PX.y) * 0.12;
+  PX.cx = (PX.cx === undefined ? tbx : PX.cx); PX.cy = (PX.cy === undefined ? tby : PX.cy);
+  PX.cx += (tbx - PX.cx) * 0.12; PX.cy += (tby - PX.cy) * 0.12;
+  pxApply(PX.x, PX.y, PX.cx, PX.cy);
+  if (Math.abs(tx - PX.x) > 0.05 || Math.abs(ty - PX.y) > 0.05 || Math.abs(tbx - PX.cx) > 0.02 || Math.abs(tby - PX.cy) > 0.02) PX.raf = requestAnimationFrame(pxTick);
+}
+function pxKick() { if (!PX.raf && pxActive()) PX.raf = requestAnimationFrame(pxTick); }
+function pxResetStatic() {
+  if (PX.raf) { cancelAnimationFrame(PX.raf); PX.raf = 0; }
+  const L = CF.imgLayer;
+  L.style.transform = 'none';
+  L.style.backgroundPosition = '50% 50%';
+  PX.bx = PX.by = -1; PX.cx = PX.cy = undefined; PX.x = PX.y = 0;
+}
+function pxSync() {
+  if (!CF.imgLayer) return;
+  if (!bgScrollOn() || !bgPicOn()) { pxResetStatic(); return; }
+  if (CF.imgLayer.style.transform === 'none') { CF.imgLayer.style.transform = ''; CF.imgLayer.style.backgroundPosition = ''; }
+  if (reducedMotion()) {
+    if (PX.raf) { cancelAnimationFrame(PX.raf); PX.raf = 0; }
+    CF.imgLayer.style.transform = ''; CF.imgLayer.style.backgroundPositionX = ''; CF.imgLayer.style.backgroundPositionY = '';
+    PX.bx = PX.by = -1; PX.cx = PX.cy = undefined; PX.x = PX.y = 0;
+    return;
+  }
+  pxKick();
+}
+function initParallax() {
+  if (PX.on) return; PX.on = true;
+  addEventListener('scroll', pxKick, { passive: true });
+  addEventListener('hashchange', () => setTimeout(pxKick, 60));
+  addEventListener('resize', pxKick, { passive: true });
+  document.addEventListener('visibilitychange', pxSync);
+  try { matchMedia('(prefers-reduced-motion: reduce)').addEventListener('change', pxSync); } catch (e) {}
+  new MutationObserver(pxSync).observe(document.body, { attributes: true, attributeFilter: ['class'] });
+  new MutationObserver(pxSync).observe(document.documentElement, { attributes: true, attributeFilter: ['data-app-theme'] });
+}
+
 function startEmbers() {
   const th = currentTheme();
   if (!isAtmos(th)) return;
+  if (!bgPicOn()) { stopEmbers(); return; }
   ensureCampfireDOM();
   const m = atmosOf(th).canvas;
   if (CF.mode !== m) { CF.mode = m; CF.particles = []; }
@@ -749,7 +826,7 @@ function updateMetaThemeColor(themeId, mode) {
 
 let LAST_THEME = null;
 
-function syncAll() {
+function syncAll() { initParallax(); pxSync();
   const t = currentTheme();
   const mode = currentMode();
   const root = document.documentElement;
@@ -758,10 +835,15 @@ function syncAll() {
   updateMetaThemeColor(t, mode);
 
   const atmos = isAtmos(t);
+  const scenic = isScenic(t);
+  root.dataset.scenic = scenic ? 'on' : 'off';
+  root.dataset.bgPic = bgPicOn() ? 'on' : 'off';
+  root.dataset.bgScroll = bgScrollOn() ? 'on' : 'off';
   const switched = LAST_THEME !== null && LAST_THEME !== t;
+  if (scenic && !atmos) applyCampfireScene();
   if (atmos) {
     applyCampfireScene();
-    if (!document.hidden && !document.body.classList.contains('playing')) startEmbers();
+    if (bgPicOn() && !document.hidden && !document.body.classList.contains('playing')) startEmbers();
     else stopEmbers();
     /* Switching between atmospheric themes while music plays: swap to the new track, no overlap */
     if (switched && isAtmos(LAST_THEME) && (AUD.playing || AUD.pausedByScene)) {
@@ -802,6 +884,21 @@ export function setColorMode(mode) {
 }
 
 /* ---- UI Builders ---- */
+function scenicTogglesHTML() {
+  if (!isScenic(currentTheme())) return '';
+  const pic = bgPicOn(), scr = bgScrollOn();
+  const row = (k, label, on, dis) => '<button type="button" class="thbgtog' + (on && !dis ? ' on' : '') + '" data-bgtog="' + k + '" role="switch" aria-checked="' + (on && !dis) + '"' + (dis ? ' disabled aria-disabled="true"' : '') + '><span>' + label + '</span><i class="thbgsw" aria-hidden="true"></i></button>';
+  return '<div class="thbgtogs" role="group" aria-label="Background options">'
+    + row('pic', 'Background picture', pic, false)
+    + row('scroll', 'Scenery scroll', scr, !pic)
+    + '</div>';
+}
+function setBgToggle(k) {
+  const key = k === 'pic' ? KEY_BG_PIC : KEY_BG_SCROLL;
+  if (k === 'scroll' && !bgPicOn()) return;
+  ls.set(key, ls.get(key) === '0' ? '1' : '0');
+  syncAll();
+}
 function atmosControlsHTML(where) {
   const cur = currentTheme();
   if (!isAtmos(cur)) return '';
@@ -838,6 +935,7 @@ export function themeSettingsSection() {
     + '<button type="button" data-cmode="light" class="' + (mode === 'light' ? 'on' : '') + '" aria-pressed="' + (mode === 'light') + '">' + IC_SUN + 'Light</button>'
     + '</div></div>'
     + '<div class="thgrid" role="group" aria-label="App theme">' + cards + '</div>'
+    + '<div class="thbgslot">' + scenicTogglesHTML() + '</div>'
     + '<div class="thcfslot">' + atmosControlsHTML('settings') + '</div>'
     + '</div>';
 }
@@ -877,6 +975,10 @@ function syncThemeControls() {
 function syncCampfireUI() {
   document.querySelectorAll('.thcfslot').forEach(slot => {
     const html = atmosControlsHTML('settings');
+    if (slot.innerHTML !== html) slot.innerHTML = html;
+  });
+  document.querySelectorAll('.thbgslot').forEach(slot => {
+    const html = scenicTogglesHTML();
     if (slot.innerHTML !== html) slot.innerHTML = html;
   });
   const pop = document.getElementById('thpop');
@@ -923,6 +1025,7 @@ function renderPopoverBody(el) {
     + '<button type="button" data-cmode="light" class="' + (mode === 'light' ? 'on' : '') + '" aria-pressed="' + (mode === 'light') + '">' + IC_SUN + 'Light</button>'
     + '</div>'
     + '<div class="thgrid" role="group" aria-label="App theme">' + cards + '</div>'
+    + scenicTogglesHTML()
     + cfExtra;
 }
 
@@ -967,6 +1070,9 @@ export function initThemes(ctx) {
       return;
     }
 
+    const bgB = e.target.closest && e.target.closest('[data-bgtog]');
+    if (bgB) { e.preventDefault(); if (!bgB.disabled) setBgToggle(bgB.dataset.bgtog); return; }
+
     const cfB = e.target.closest && e.target.closest('[data-cf]');
     if (cfB) {
       e.preventDefault();
@@ -1005,6 +1111,7 @@ export function initThemes(ctx) {
   addEventListener('storage', e => {
     if (e.key === KEY_THEME || e.key === KEY_MODE || e.key === KEY_CF_SCENE || e.key === KEY_CF_TRACK) syncAll();
     if (e.key === KEY_CF_VOL) { applyCfVol(); syncCfVolUI(); }
+    if (e.key === KEY_BG_PIC || e.key === KEY_BG_SCROLL) syncAll();
   });
 
   window.LW_themes = {
