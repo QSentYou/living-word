@@ -802,6 +802,23 @@ export function setColorMode(mode) {
 }
 
 /* ---- UI Builders ---- */
+function atmosControlsHTML(where) {
+  const cur = currentTheme();
+  if (!isAtmos(cur)) return '';
+  const sc = currentCfScene(cur);
+  const tr = currentCfTrack(cur);
+  const a = atmosOf(cur);
+  const on = AUD.playing;
+  return '<div class="thcfbox" data-cfwhere="' + where + '">'
+    + '<p class="eyebrow">' + a.label + '</p>'
+    + '<div class="thcfrow">'
+    + '<button type="button" class="cfbtn cfplay' + (on ? ' on' : '') + '" data-cf="toggle" aria-pressed="' + on + '" aria-label="' + (on ? 'Pause ' : 'Play ') + a.music + '">' + (on ? IC_PAUSE : IC_PLAY) + '<span>' + (on ? 'Pause ' : 'Play ') + a.music + '</span></button>'
+    + volSliderHTML('pop')
+    + '<button type="button" class="cfbtn cftrack" data-cf="track" aria-label="' + (a.tracks.length > 1 ? 'Switch music track' : 'Music track') + '"' + (a.tracks.length > 1 ? '' : ' disabled') + '>' + IC_MUSIC + '<span class="cflbl">' + tr.name + '</span></button>'
+    + (a.scenes.length > 1 ? '<button type="button" class="cfbtn cfscene" data-cf="scene" aria-label="Switch campfire scene" title="Switch backdrop">' + IC_IMG + '<span class="cflbl">' + sc.name + '</span></button>' : '')
+    + '</div></div>';
+}
+
 export function themeSettingsSection() {
   const cur = currentTheme();
   const mode = currentMode();
@@ -821,6 +838,7 @@ export function themeSettingsSection() {
     + '<button type="button" data-cmode="light" class="' + (mode === 'light' ? 'on' : '') + '" aria-pressed="' + (mode === 'light') + '">' + IC_SUN + 'Light</button>'
     + '</div></div>'
     + '<div class="thgrid" role="group" aria-label="App theme">' + cards + '</div>'
+    + '<div class="thcfslot">' + atmosControlsHTML('settings') + '</div>'
     + '</div>';
 }
 
@@ -831,24 +849,9 @@ export function readerThemePill() {
     + '<span class="thpillt">' + cur.short + '</span></button>';
 }
 
+/* THEMES-VISIBILITY-CLEANUP: atmospheric controls moved out of the Reader (now in Settings > App Theme and the quick Theme sheet) */
 export function campfireBarHTML() {
-  const th = currentTheme();
-  const a = atmosOf(th);
-  const sc = currentCfScene(th);
-  const tr = currentCfTrack(th);
-  const on = AUD.playing;
-  const multi = a.tracks.length > 1;
-  const multiS = a.scenes.length > 1;
-  return '<div class="cfbar" role="region" aria-label="' + a.label + ' controls">'
-    + '<button type="button" class="cfbtn cfplay' + (on ? ' on' : '') + '" data-cf="toggle" aria-pressed="' + on + '" aria-label="' + (on ? 'Pause ' : 'Play ') + a.music + '">'
-    + (on ? IC_PAUSE : IC_PLAY) + '<span>' + a.music + (on ? ' On' : '') + '</span></button>'
-    + volSliderHTML('bar')
-    + '<button type="button" class="cfbtn cftrack" data-cf="track" aria-label="' + (multi ? 'Switch music track' : 'Music track') + '" title="' + (multi ? 'Switch track' : 'Music track') + '"' + (multi ? '' : ' disabled') + '>'
-    + IC_MUSIC + '<span class="cflbl">' + tr.name + '</span></button>'
-    + (multiS ? '<button type="button" class="cfbtn cfscene" data-cf="scene" aria-label="Switch campfire scene" title="Switch backdrop">'
-    + IC_IMG + '<span class="cflbl">' + sc.name + '</span></button>' : '<span class="cfbtn cfscene cftag" aria-hidden="true">'
-    + IC_IMG + '<span class="cflbl">' + sc.name + '</span></span>')
-    + '</div>';
+  return '';
 }
 
 function syncThemeControls() {
@@ -872,47 +875,9 @@ function syncThemeControls() {
 }
 
 function syncCampfireUI() {
-  const th = currentTheme();
-  const a = atmosOf(th);
-  const sc = currentCfScene(th);
-  const tr = currentCfTrack(th);
-  const on = AUD.playing;
-  const multi = a.tracks.length > 1;
-  const multiS = a.scenes.length > 1;
-  document.querySelectorAll('.cfbar').forEach(bar => {
-    bar.setAttribute('aria-label', a.label + ' controls');
-    const pl0 = bar.querySelector('.cfplay');
-    if (pl0 && !bar.querySelector('input[data-cfvol]')) pl0.insertAdjacentHTML('afterend', volSliderHTML('bar'));
-    const pl = bar.querySelector('.cfplay');
-    if (pl) {
-      pl.classList.toggle('on', on);
-      pl.setAttribute('aria-pressed', String(on));
-      pl.setAttribute('aria-label', (on ? 'Pause ' : 'Play ') + a.music);
-      pl.innerHTML = (on ? IC_PAUSE : IC_PLAY) + '<span>' + a.music + (on ? ' On' : '') + '</span>';
-    }
-    const tb = bar.querySelector('.cftrack');
-    if (tb) {
-      tb.disabled = !multi;
-      tb.setAttribute('aria-label', multi ? 'Switch music track' : 'Music track');
-      const l = tb.querySelector('.cflbl');
-      if (l) l.textContent = tr.name;
-    }
-    const sb = bar.querySelector('.cfscene');
-    if (sb) {
-      /* Scene switcher only for Campfire (3 paintings); nature themes show their single backdrop name */
-      const wantTag = !multiS;
-      if (wantTag !== (sb.tagName === 'SPAN')) {
-        const n = document.createElement(wantTag ? 'span' : 'button');
-        if (!wantTag) { n.type = 'button'; n.dataset.cf = 'scene'; }
-        n.className = 'cfbtn cfscene' + (wantTag ? ' cftag' : '');
-        if (wantTag) n.setAttribute('aria-hidden', 'true');
-        else { n.setAttribute('aria-label', 'Switch campfire scene'); n.title = 'Switch backdrop'; }
-        n.innerHTML = IC_IMG + '<span class="cflbl"></span>';
-        sb.replaceWith(n);
-      }
-      const el = bar.querySelector('.cfscene .cflbl');
-      if (el) el.textContent = sc.name;
-    }
+  document.querySelectorAll('.thcfslot').forEach(slot => {
+    const html = atmosControlsHTML('settings');
+    if (slot.innerHTML !== html) slot.innerHTML = html;
   });
   const pop = document.getElementById('thpop');
   if (pop && !pop.hidden) renderPopoverBody(pop);
@@ -947,16 +912,7 @@ function renderPopoverBody(el) {
       + '</button>';
   }).join('');
 
-  const cfExtra = isAtmos(cur)
-    ? '<div class="thcfbox">'
-      + '<p class="eyebrow">' + a.label + '</p>'
-      + '<div class="thcfrow">'
-      + '<button type="button" class="cfbtn cfplay' + (AUD.playing ? ' on' : '') + '" data-cf="toggle">' + (AUD.playing ? IC_PAUSE : IC_PLAY) + '<span>' + (AUD.playing ? 'Pause ' : 'Play ') + a.music + '</span></button>'
-      + volSliderHTML('pop')
-      + '<button type="button" class="cfbtn" data-cf="track"' + (a.tracks.length > 1 ? '' : ' disabled') + '>' + IC_MUSIC + '<span>' + tr.name + '</span></button>'
-      + (a.scenes.length > 1 ? '<button type="button" class="cfbtn" data-cf="scene">' + IC_IMG + '<span>' + sc.name + '</span></button>' : '')
-      + '</div></div>'
-    : '';
+  const cfExtra = atmosControlsHTML('pop');
 
   el.querySelector('.thpop-card').innerHTML =
     '<button type="button" class="x thclose" data-thclose="1" aria-label="Close theme picker">' + (CTX.I && CTX.I.x ? CTX.I.x : '✕') + '</button>'
