@@ -1,4 +1,4 @@
-import { findChainsForVerse, loadRichBookIntros, getOutlineForChapter, findParallelsForVerse, openCompareSheet, rangeHref, rangeLabel, rangeContains, findQuotationsForVerse, loadKjvPreview, openQuotationCompare } from './wave2.js?v=0.1.83-e46f0c5c';
+import { findChainsForVerse, loadRichBookIntros, getOutlineForChapter, findParallelsForVerse, openCompareSheet, rangeHref, rangeLabel, rangeContains, findQuotationsForVerse, loadKjvPreview, openQuotationCompare } from './wave2.js?v=0.1.84-57add662';
 /* Wave 1 Theology UI: Reader Binder (Passage Study tabs), Word Lab, Strong\'s verse search, Study Desk (lw_study_desk). */
 let C = null;
 const DESK_KEY = 'lw_study_desk';
@@ -331,7 +331,7 @@ export function deskRoute() {
     + '<h2 class="h2">Collected items (' + s.items.length + ')</h2>'
     + '<div class="dklist">' + itemsHtml + '</div>'
     + (s.items.length ? '<div class="dkexp">'
-      + '<button type="button" class="btn sm" data-dk="copy-md">Copy Markdown</button>'
+      + '<button type="button" class="btn sm" data-dk="copy-md">Copy formatted</button>'
       + '<button type="button" class="btn sm" data-dk="copy-txt">Copy Text</button>'
       + '<button type="button" class="btn sm" data-dk="exp-md">Export .md</button>'
       + '<button type="button" class="btn sm" data-dk="exp-txt">Export .txt</button>'
@@ -445,7 +445,7 @@ export function deskRoute() {
       deskRoute();
       return;
     }
-    if (act === 'copy-md') { copyText(formatDeskExport(activeStudy(), 'md'), 'Copied Markdown study sheet'); return; }
+    if (act === 'copy-md') { copyText(formatDeskExport(activeStudy(), 'md'), 'Copied formatted study'); return; }
     if (act === 'copy-txt') { copyText(formatDeskExport(activeStudy(), 'txt'), 'Copied plain-text study sheet'); return; }
     if (act === 'exp-md') {
       const curS = activeStudy();

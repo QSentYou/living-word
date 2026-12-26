@@ -446,7 +446,7 @@ a.plk:hover{color:#ffd98a}
 .grow{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 .gsearch{width:100%;box-sizing:border-box;margin:10px 0;padding:10px 12px;border-radius:10px;border:1px solid #6b5a33;background:#1a160e;color:#f1e6c8;font:inherit}
 .gtour{margin:2px 0 6px}
-.tour{position:fixed;left:10px;bottom:10px;z-index:30;max-width:min(340px,calc(100% - 20px));background:#17130cf2;border:1px solid #d9b56a55;border-radius:12px;padding:10px 12px;box-shadow:0 6px 20px #000b;color:#efe4c6;font-size:15px}
+.tour{position:fixed;left:10px;bottom:10px;z-index:30;max-width:min(340px,calc(100% - 20px));background:#17130cf5;border:1px solid #d9b56a55;border-radius:12px;padding:10px 12px;box-shadow:0 6px 20px #000b;color:#efe4c6;font-size:15px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
 .tour p{margin:4px 0 8px}.tour .eyebrow{margin:0}
 .tskip{background:none;border:0;color:#bfb291;text-decoration:underline;font:inherit;font-size:14px;padding:8px 4px;cursor:pointer;min-height:40px}
 .ghint{display:flex;gap:10px;align-items:center;justify-content:space-between;border:1px dashed #d9b56a44;border-radius:10px;padding:6px 10px;margin:6px 0 10px;color:#cfc3a3;font-size:15px}
@@ -2211,3 +2211,12 @@ html[data-app-theme][data-color-mode="light"] .reader :is(.rbar .pickb,.rltog,.r
 html[data-app-theme] .reader .rbar .pickb{color:var(--ink)}
 html[data-app-theme] .reader .rltog.on,html[data-app-theme][data-color-mode] .reader .rltog.on{background:color-mix(in srgb,var(--gold) 22%,transparent);border-color:var(--gold);color:var(--gold2)}
 html[data-app-theme] .reader .seg button.on{background:color-mix(in srgb,var(--gold) 30%,transparent);color:var(--ink)}
+/* 0.1.84 TOUR-OPACITY: the tour card was ~95% opaque, so Home buttons (Map, People, Standalone Bible Mode) showed through it. Solid frosted surface: 96% dark, 97% light. */
+.tour{background:rgba(23,19,12,.96)!important}
+html[data-color-mode="light"] .tour{background:rgba(255,252,245,.97)!important;color:#221b12}
+html[data-color-mode="light"] .tour .eyebrow,html[data-color-mode="light"] .tour .tskip{color:#734e14}
+/* 0.1.84 BETHLEHEM-STABLE-PORTRAIT: on narrow portrait screens the centered crop showed only the dark empty middle archway. Frame the warm lantern-lit manger side on the left instead. */
+@media (orientation:portrait),(max-width:720px){
+html #cfbg[data-scene="stable-bethlehem"] .cf-img,html #cfbg[data-scene="stable-bethlehem"].live .cf-img{background-position:6% 64%}
+html[data-bg-scroll="off"] #cfbg[data-scene="stable-bethlehem"] .cf-img,html[data-bg-scroll="off"] #cfbg[data-scene="stable-bethlehem"].live .cf-img{background-position:6% 64%!important}
+}

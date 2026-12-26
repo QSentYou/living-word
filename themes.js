@@ -572,7 +572,9 @@ function pxTick() {
   /* 0.1.83: portrait/narrow stays centered horizontally (gentle 42%..58% pan, never the 0% left edge)
      and frames the lower-middle band vertically (64%..76%) instead of the upper sky */
   const portrait = h > w || w <= 720;
-  const tbx = portrait ? 42 + p * 16 : 46 + p * 8;
+  /* 0.1.84: Bethlehem Stable in portrait frames the warm lantern-lit manger on the left, not the dark center archway */
+  const stableLeft = portrait && CF.bg && CF.bg.dataset.scene === 'stable-bethlehem';
+  const tbx = stableLeft ? 2 + p * 8 : portrait ? 42 + p * 16 : 46 + p * 8;
   const tby = portrait ? 64 + p * 12 : 55 + p * 16;
   PX.x += (tx - PX.x) * 0.12; PX.y += (ty - PX.y) * 0.12;
   PX.cx = (PX.cx === undefined ? tbx : PX.cx); PX.cy = (PX.cy === undefined ? tby : PX.cy);
@@ -586,7 +588,7 @@ function pxResetStatic() {
   if (PX.raf) { cancelAnimationFrame(PX.raf); PX.raf = 0; }
   const L = CF.imgLayer;
   L.style.transform = 'none';
-  L.style.backgroundPosition = pxPortrait() ? '50% 68%' : '50% 50%';
+  L.style.backgroundPosition = pxPortrait() ? ((CF.bg && CF.bg.dataset.scene === 'stable-bethlehem') ? '6% 64%' : '50% 68%') : '50% 50%';
   PX.bx = PX.by = -1; PX.cx = PX.cy = undefined; PX.x = PX.y = 0;
 }
 function pxSync() {

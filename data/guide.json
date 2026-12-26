@@ -11,8 +11,8 @@
    "line": "Your starting place, with every part of Living Word one tap away.",
    "steps": [
     "Tap Read the Bible to open any book.",
-    "Tap a picture card to watch a scene.",
-    "Use the tiles to open People, Scenes, Map and more."
+    "Tap a scene picture to watch that scene.",
+    "Use the buttons to open People, Scenes, Map and more."
    ],
    "try": "#/"
   },
@@ -78,7 +78,7 @@
    "steps": [
     "Open People and search by name.",
     "Tap a person to open their profile.",
-    "Tap a place chip to see it on the Map, or a verse to read it."
+    "Tap a place name to see it on the Map, or a verse to read it."
    ],
    "try": "#/people"
   },
@@ -93,7 +93,7 @@
    "steps": [
     "Open Explore and tap Fear Not, then switch between KJV and BSB.",
     "Tap a verse reference to read it in the Reader; the gold X or Back returns to the same spot.",
-    "Tap a person chip to open their profile."
+    "Tap a person's name to open their profile."
    ],
    "try": "#/fear-not"
   },
@@ -168,7 +168,7 @@
    "line": "Doctrines, creeds, a Bible dictionary and a commentary.",
    "steps": [
     "Open Library.",
-    "Choose a shelf.",
+    "Choose a section.",
     "Tap a topic to read it."
    ],
    "try": "#/library"
@@ -259,7 +259,7 @@
    "line": "What the Bible says about angels, cherubim and seraphim.",
    "steps": [
     "Open Angels.",
-    "Tap a card.",
+    "Tap an entry to open it.",
     "Read the verses that describe them."
    ],
    "try": "#/angels"
@@ -301,7 +301,7 @@
   },
   {
    "id": "hubs",
-   "title": "Home hubs",
+   "title": "Home sections",
    "icon": "grid",
    "routes": [
     "hub-read",
@@ -311,9 +311,9 @@
    ],
    "line": "Read, Explore, Study and Teach each open a screen of their own.",
    "steps": [
-    "Tap a hub on Home or in the bottom bar.",
-    "Pick a tool on the hub screen.",
-    "Back returns to the hub."
+    "Tap Read, Explore, Study or Teach on Home or in the bottom bar.",
+    "Pick a tool on that screen.",
+    "Back returns to that screen."
    ],
    "try": "#/hub-study"
   },
@@ -361,7 +361,7 @@
   },
   {
    "title": "Map",
-   "text": "The Map shows the places of the Bible. Place chips in People, Battles and Dug up open it.",
+   "text": "The Map shows the places of the Bible. Tap any place name in People, Battles, or Dug Up to open it on the Map.",
    "go": "#/map"
   },
   {

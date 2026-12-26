@@ -1,5 +1,5 @@
 /* Battles and Dug up (0.1.38). All text is set with textContent. */
-import {addMarkerSource} from './threads.js?v=0.1.83-e46f0c5c';
+import {addMarkerSource} from './threads.js?v=0.1.84-57add662';
 let C=null,BT=null,DU=null,IMG={};
 export function initHistory(ctx){C=ctx}
 export async function loadHistory(){let f={};try{f=(await (await fetch('data/flags.json')).json()).on||{}}catch(e){}
@@ -108,7 +108,7 @@ function dugFind(id){const f=findOf(id);if(!f)return dugList();const i=DU.finds.
  // linked verse text inline
  const heads=[...s.querySelectorAll('h2.h2')].find(h=>h.textContent==='Linked verses');
  (async()=>{let after=heads;for(const r of f.refs){const blk=await refBlock(r);after.after(blk);after=blk}})()}
-function findItems(card,k){const ids=(DU&&DU.byRef[k])||[];const seen=new Set();for(const id of ids){if(seen.has(id))continue;seen.add(id);const f=findOf(id);if(!f)continue;const d=el('div','thsitem');d.appendChild(el('p','eyebrow','Dug up'));
+function findItems(card,k){const ids=(DU&&DU.byRef[k])||[];const seen=new Set();for(const id of ids){if(seen.has(id))continue;seen.add(id);const f=findOf(id);if(!f)continue;const d=el('div','thsitem');d.appendChild(el('p','eyebrow','Dug Up'));
   const a=el('a','thsl',f.name);a.href='#/dug-up/'+f.id;d.appendChild(a);d.appendChild(el('p','thmeta',f.shows));
   if(f.disputed){const tg=el('div','thtags');tg.appendChild(tag('Disputed','disp'));d.appendChild(tg)}card.appendChild(d)}}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-dugclear]');if(b){C.st.set('dugup.seen',[]);dugList()}});

@@ -1,5 +1,5 @@
 /* Living timeline and family tree. Dates are traditional (Ussher-style) and approximate. */
-import {panZoom,tweenZ} from './panzoom.js?v=0.1.83-e46f0c5c';
+import {panZoom,tweenZ} from './panzoom.js?v=0.1.84-57add662';
 let C=null,D=null;
 const E=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 export const initChrono=ctx=>{C=ctx};
@@ -77,7 +77,7 @@ function tlJump(y){const vp=C.view.querySelector('.tlvp'),inn=vp.querySelector('
 const CTL=(p)=>'<div class="chctl"><button data-ch="'+p+'+" aria-label="Zoom in">+</button><button data-ch="'+p+'-" aria-label="Zoom out">−</button><button data-ch="'+p+'rc" aria-label="Recenter"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></svg></button>'+(p==='tr'?'<button data-ch="trfit" aria-label="Fit the whole tree"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>':'')+'</div>';
 const INFO=t=>'<details class="chinfo"><summary aria-label="About this view">i</summary><p>'+t+'</p></details>';
 export async function timelineRoute(){await load();const ER=eras();
- C.view.innerHTML='<section class="page chron tlpage">'+C.top()+'<p class="eyebrow">History</p><div class="chhead"><h1 class="display sm">Living Timeline</h1>'+INFO('Lifespans and reigns of key people, on traditional dates (Ussher-style). All dates are approximate. Drag to move, pinch or use + and − to zoom. Tap a bar or an event for its card.')+'</div>'
+ C.view.innerHTML='<section class="page chron tlpage">'+C.top()+'<p class="eyebrow">History</p><div class="chhead"><h1 class="display sm">Living Timeline</h1>'+INFO('Lifespans and reigns of key people, on traditional dates (Ussher-style). All dates are approximate. Drag to move, pinch or use + and − to zoom. Tap a bar or an event to see its details.')+'</div>'
  +'<div class="tljump" role="group" aria-label="Jump to era">'+ER.map(e=>'<button class="chip" data-ch="tlj" data-y="'+e.from+'">'+E(e.name)+'</button>').join('')+'</div>'
  +'<div class="chwrap"><div class="tlvp" tabindex="0" aria-label="Timeline"><div class="tlin"></div></div>'+CTL('tl')+'</div>'
  +'<div class="tlscrub" aria-hidden="true">'+ER.map(e=>'<i style="flex:'+Math.max(1,e.from-e.to)+'"><b>'+E(e.name)+'</b></i>').join('')+'<span class="win"></span></div>'
@@ -184,7 +184,7 @@ function trZoom(z,cx,cy){const vp=C.view.querySelector('.trvp');if(!vp)return;co
  z=Math.max(.25,Math.min(2.5,z));if(Math.abs(z-TR.z)<.0005)return;TR.z=z;treeRender();const n=vp.querySelector('.trin');vp.scrollLeft=rx*n.offsetWidth-fx*vp.clientWidth;vp.scrollTop=ry*n.offsetHeight-fy*vp.clientHeight;trMini()}
 function trCenter(id){const vp=C.view.querySelector('.trvp'),L=layout(),p=L.pos[id];if(!p)return;vp.scrollLeft=(p.x+OX+L.NW/2)*TR.z-vp.clientWidth/2;vp.scrollTop=Math.max(0,(p.y+L.NH/2)*TR.z-vp.clientHeight/3)}
 export async function treeRoute(){await load();
- C.view.innerHTML='<section class="page chron trpage">'+C.top()+'<p class="eyebrow">Genealogy</p><div class="chhead"><h1 class="display sm">Family Tree</h1>'+INFO('From Adam to Jesus: the main line and key branches. Drag to move, pinch or use + and − to zoom. Tap a name for a short card; muted names have no profile yet.')+'</div>'
+ C.view.innerHTML='<section class="page chron trpage">'+C.top()+'<p class="eyebrow">Genealogy</p><div class="chhead"><h1 class="display sm">Family Tree</h1>'+INFO('From Adam to Jesus: the main line and key branches. Drag to move, pinch or use + and − to zoom. Tap a name for a short summary; muted names have no profile yet.')+'</div>'
  +'<div class="trtools"><button class="chip" data-ch="trml" aria-pressed="false">Line of the Messiah</button><details class="chkey"><summary>Key</summary><p><i class="lm"></i>Matthew 1 line (through Solomon)</p><p><i class="ll"></i>Luke 3 line (through Nathan)</p><p><i class="ls"></i>Spouse</p><p><i class="lk">'+'<svg viewBox="0 0 24 24"><path d="M3 17h18l-1.5-9-4.5 4-3-6-3 6-4.5-4z"/></svg></i>King</p><p><i class="lx"></i>No profile yet</p></details></div>'
  +'<div class="chwrap"><div class="trvp" tabindex="0" aria-label="Family tree"><div class="trin"></div></div>'+CTL('tr')+'<button class="trmini" data-ch="trmm" aria-label="Mini map: tap to move there"></button></div>'
  +'<p class="chlink"><a href="#/timeline">Open the Living Timeline</a></p>'

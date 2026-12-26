@@ -1,5 +1,5 @@
 /* Theology packs: glossary, walkthroughs (12), study paths (9), book intros (66/66 rich), word studies (67). All text set with textContent. */
-import { loadRichBookIntros, getOutlineForChapter, rangeHref, rangeLabel } from './wave2.js?v=0.1.83-e46f0c5c';
+import { loadRichBookIntros, getOutlineForChapter, rangeHref, rangeLabel } from './wave2.js?v=0.1.84-57add662';
 let C=null;const D={};
 export function initTheology(ctx){C=ctx}
 const j=async n=>D[n]||(D[n]=await (await fetch('data/theology/'+n+'.json')).json());
@@ -91,7 +91,7 @@ function typologyLinks(ids,tpMap){
 }
 
 /* hub */
-async function hub(){const s=page('#/','Study','Learn to study');s.appendChild(el('p','dim','Short, simple guides to reading the Bible well. Start simple, then turn on Advanced for more.'));s.appendChild(advToggle());const g=el('div','scards2');[['#/desk','Study Desk','Collect verses, word studies, cross-references and notes into one study.'],['#/prophecy','Prophecy & Typology','103 OT-to-NT prophecy, theme, typology, and covenant chains.'],['#/quotations','OT in the NT','350 Old Testament quotations and allusions in the New Testament.'],['#/parallels','Parallels & Harmony','Gospel Harmony (186 pericopes) and Old Testament parallels (112 groups).'],['#/about-book','Book introductions','All 66 rich book introductions, clickable chapter outlines, Christ thread & notes.'],['#/glossary','Glossary','Plain meanings of study words, with the verses behind them.'],['#/paths','Study paths','9 study paths: 4 foundations + 5 deep Doctrine & Apologetics paths.'],['#/walk','Walkthroughs','12 guided passage walkthroughs, verse by verse with notes.'],['#/words','Word studies','67 key Hebrew and Greek words, how often they occur, and cautions.']].forEach(([h,t,l])=>{const a=el('a','scard2');a.href=h;add(a,el('b',null,t),el('small',null,l));g.appendChild(a)});s.appendChild(g)}
+async function hub(){const s=page('#/','Study','Learn to study');s.appendChild(el('p','dim','Short, simple guides to reading the Bible well. Start simple, then turn on Advanced for more.'));s.appendChild(advToggle());const g=el('div','scards2');[['#/desk','Study Desk','Collect verses, word studies, cross-references and notes into one study.'],['#/prophecy','Prophecy & Typology','103 OT-to-NT prophecy, theme, typology, and covenant chains.'],['#/quotations','OT in the NT','350 Old Testament quotations and allusions in the New Testament.'],['#/parallels','Parallels & Harmony','Gospel Harmony (186 pericopes) and Old Testament parallels (112 groups).'],['#/about-book','Book introductions','All 66 book introductions, with chapter outlines you can tap, the Christ thread & notes.'],['#/glossary','Glossary','Plain meanings of study words, with the verses behind them.'],['#/paths','Study paths','9 study paths: 4 foundations + 5 deep Doctrine & Apologetics paths.'],['#/walk','Walkthroughs','12 guided passage walkthroughs, verse by verse with notes.'],['#/words','Word studies','67 key Hebrew and Greek words, how often they occur, and cautions.']].forEach(([h,t,l])=>{const a=el('a','scard2');a.href=h;add(a,el('b',null,t),el('small',null,l));g.appendChild(a)});s.appendChild(g)}
 
 /* glossary */
 async function glossary(p){const G=await j('glossary');
@@ -207,7 +207,7 @@ function renderVerseWalkthrough(w,targetVerse,tpMap){
 async function walk(p){const [W,G,tpMap]=await Promise.all([j('walkthroughs'),j('glossary').catch(()=>null),loadTypologyMap()]);
  if(!p[1]){
   const s=page('#/theology','Walkthroughs','Guided passage walkthroughs ('+W.walkthroughs.length+')');
-  s.appendChild(el('p','dim','Twelve guided studies through key chapters of Scripture. Verse-by-verse exegesis, Strong’s anchors, typology links, and notes.'));
+  s.appendChild(el('p','dim','Twelve guided studies through key chapters of Scripture. Verse-by-verse study, key Hebrew and Greek words, typology links, and notes.'));
   const g=el('div','scards2');
   W.walkthroughs.forEach(w=>{
    const isV2=Array.isArray(w.verses)&&w.verses.length>0;
