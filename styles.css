@@ -2127,6 +2127,11 @@ html[data-color-mode="light"] .thbgtog .thbgsw::after{background:#fff}
 html[data-bg-pic="off"] #cfbg{opacity:0!important;visibility:hidden!important}
 /* Scenery scroll OFF: painting sits static and centered, no scroll parallax and no slow pan */
 html[data-bg-scroll="off"] #cfbg .cf-img,html[data-bg-scroll="off"] #cfbg.live .cf-img{animation:none!important;transform:none!important;background-position:50% 50%!important}
+/* 0.1.83 PORTRAIT-BG-FRAMING: on portrait/narrow screens keep the painting centered horizontally and frame the lower-middle band (subjects sit low; the top is mostly sky). Slight zoom gives cover a vertical range to frame; still full-bleed, no empty bars. */
+@media (orientation:portrait),(max-width:720px){
+html #cfbg .cf-img,html #cfbg.live .cf-img{background-size:auto 150%!important;background-position:50% 68%}
+html[data-bg-scroll="off"] #cfbg .cf-img,html[data-bg-scroll="off"] #cfbg.live .cf-img{background-size:auto 150%!important;background-position:50% 68%!important}
+}
 
 /* Grace & Rose / Radiant Crimson scenic backgrounds (active only when html[data-scenic="on"], i.e. ROSE_CRIMSON_SCENIC in themes.js) */
 html[data-scenic="on"][data-app-theme="grace-rose"] #cfbg,html[data-scenic="on"][data-app-theme="radiant-crimson"] #cfbg{opacity:1;visibility:visible;transition:opacity .7s ease}

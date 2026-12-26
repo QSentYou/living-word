@@ -318,7 +318,11 @@ function paintPoint(fx, fy, w, h) {
     if (isFinite(b) && bp[1] && bp[1].indexOf('%') >= 0) py = b;
   } catch (e) {}
   const ew = w * 1.18, eh = h * 1.18;
-  const sc = Math.max(ew / 1920, eh / 1080);
+  let sc = Math.max(ew / 1920, eh / 1080);
+  try { /* 0.1.83: portrait zoom uses background-size:auto N% of the layer height */
+    const bs = getComputedStyle(CF.imgLayer).backgroundSize.split(' ');
+    if (bs[0] === 'auto' && bs[1] && bs[1].indexOf('px') > 0) { const zh = parseFloat(bs[1]); if (zh > 0) sc = zh / 1080; }
+  } catch (e) {}
   const dw = 1920 * sc, dh = 1080 * sc;
   return { x: -w * 0.09 + (ew - dw) * px / 100 + fx * dw, y: -h * 0.09 + (eh - dh) * py / 100 + fy * dh };
 }
@@ -565,9 +569,11 @@ function pxTick() {
   if (!pxActive()) return;
   const p = pxProgress(), w = innerWidth, h = innerHeight;
   const tx = (0.5 - p) * w * 0.08, ty = (0.5 - p) * h * 0.10;
-  const portrait = w / h < 1.6;
-  const tbx = portrait ? p * 100 : 46 + p * 8;
-  const tby = portrait ? 50 + p * 16 : p * 100;
+  /* 0.1.83: portrait/narrow stays centered horizontally (gentle 42%..58% pan, never the 0% left edge)
+     and frames the lower-middle band vertically (64%..76%) instead of the upper sky */
+  const portrait = h > w || w <= 720;
+  const tbx = portrait ? 42 + p * 16 : 46 + p * 8;
+  const tby = portrait ? 64 + p * 12 : 55 + p * 16;
   PX.x += (tx - PX.x) * 0.12; PX.y += (ty - PX.y) * 0.12;
   PX.cx = (PX.cx === undefined ? tbx : PX.cx); PX.cy = (PX.cy === undefined ? tby : PX.cy);
   PX.cx += (tbx - PX.cx) * 0.12; PX.cy += (tby - PX.cy) * 0.12;
@@ -575,11 +581,12 @@ function pxTick() {
   if (Math.abs(tx - PX.x) > 0.05 || Math.abs(ty - PX.y) > 0.05 || Math.abs(tbx - PX.cx) > 0.02 || Math.abs(tby - PX.cy) > 0.02) PX.raf = requestAnimationFrame(pxTick);
 }
 function pxKick() { if (!PX.raf && pxActive()) PX.raf = requestAnimationFrame(pxTick); }
+function pxPortrait() { return innerHeight > innerWidth || innerWidth <= 720; }
 function pxResetStatic() {
   if (PX.raf) { cancelAnimationFrame(PX.raf); PX.raf = 0; }
   const L = CF.imgLayer;
   L.style.transform = 'none';
-  L.style.backgroundPosition = '50% 50%';
+  L.style.backgroundPosition = pxPortrait() ? '50% 68%' : '50% 50%';
   PX.bx = PX.by = -1; PX.cx = PX.cy = undefined; PX.x = PX.y = 0;
 }
 function pxSync() {

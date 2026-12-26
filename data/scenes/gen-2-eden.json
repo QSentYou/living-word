@@ -37,7 +37,7 @@
     {
      "at": 0,
      "cue": "sfx",
-     "src": "audio/ed-b1.mp3",
+     "src": "audio/ed-scene.mp3",
      "vol": 0.42
     }
    ],
@@ -109,7 +109,7 @@
     {
      "at": 0,
      "cue": "sfx",
-     "src": "audio/ed-b2.mp3",
+     "src": "audio/ed-scene.mp3",
      "vol": 0.42
     }
    ],
@@ -185,7 +185,7 @@
     {
      "at": 0,
      "cue": "sfx",
-     "src": "audio/ed-b3.mp3",
+     "src": "audio/ed-scene.mp3",
      "vol": 0.42
     }
    ],
@@ -264,7 +264,7 @@
     {
      "at": 0,
      "cue": "sfx",
-     "src": "audio/ed-b4.mp3",
+     "src": "audio/ed-scene.mp3",
      "vol": 0.42
     }
    ],
@@ -344,7 +344,7 @@
     {
      "at": 0,
      "cue": "sfx",
-     "src": "audio/ed-b5.mp3",
+     "src": "audio/ed-scene.mp3",
      "vol": 0.42
     }
    ],
@@ -424,7 +424,7 @@
     {
      "at": 0,
      "cue": "sfx",
-     "src": "audio/ed-b6.mp3",
+     "src": "audio/ed-scene.mp3",
      "vol": 0.42
     }
    ],
@@ -505,7 +505,7 @@
     {
      "at": 0,
      "cue": "sfx",
-     "src": "audio/ed-b7.mp3",
+     "src": "audio/ed-scene.mp3",
      "vol": 0.42
     }
    ],
@@ -578,7 +578,7 @@
     {
      "at": 0,
      "cue": "sfx",
-     "src": "audio/ed-b8.mp3",
+     "src": "audio/ed-scene.mp3",
      "vol": 0.42
     }
    ],

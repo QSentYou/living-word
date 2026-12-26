@@ -1,4 +1,4 @@
-import {I} from './icons.js?v=0.1.82-d49e56bc';import {drawFigure} from './rig.js?v=0.1.82-d49e56bc';import {linkCaptionPlaces} from './placelinks.js?v=0.1.82-d49e56bc';
+import {I} from './icons.js?v=0.1.83-e46f0c5c';import {drawFigure} from './rig.js?v=0.1.83-e46f0c5c';import {linkCaptionPlaces} from './placelinks.js?v=0.1.83-e46f0c5c';
 /* kids mode (SIC, Fred 7:12 PM): kids is the default; adult only when chosen in Settings. In kids mode the replace beats show no adult painting until a kids painting passes art QA, and their beat sound is muted. */
 const KIDS_HIDE={'gen-4-cain-abel':['b4','b5'],'1sam-17-david-goliath':['b8','b9'],'matt-26-27-crucifixion':['b3','b4'],'exod-14-red-sea':['b7','b8'],'exod-19-32-sinai-golden-calf':['b11'],'gen-37-45-joseph':['b6'],'exod-7-12-plagues-passover':['b6'],'dan-6-daniel':['b10'],'josh-6-jericho':['b8','b10'],'josh-7-8-ai':['b2','b7','b8','b10','b11','b12'],'judg-13-16-samson':['b3','b5','b6','b10','b12'],'judg-6-7-gideon':['b11','b12'],'judg-4-5-deborah':['b7','b9','b10','b12'],'1kgs-3-8-solomon':['b5'],'1kgs-18-elijah-carmel':['b6','b11'],'esth-2-8-esther':['b10'],'dan-3-fiery-furnace':['b7','b8']};
 export function kidsOn(){try{return localStorage.getItem('lw.audience')!=='adult'}catch(e){return true}}
@@ -74,7 +74,7 @@ class Score{static seq=0;constructor(){this.n=[];this.muted=(window.LW_LS||{get:
  pluck(w,a){const n=a.n||8,st=a.step||.55;for(let k=0;k<n;k++){const m=a.notes[k%a.notes.length]+(k%a.notes.length===0&&k>0?12:0),f=440*Math.pow(2,(m-69)/12),t=w+k*st,g=this.c.createGain();g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(a.vol||.05,t+.015);g.gain.exponentialRampToValueAtTime(.0001,t+3.2);g.connect(this.bus);this.osc('triangle',f,t,t+3.4,g);this.osc('sine',f*2,t,t+1.5,g,.3)}}
  play(shots,t){this.ensure();const c=this.c,now=c.currentTime+.05;this.gen=(this.gen||0)+1;const gen=this.gen;this.voices=this.voices||[];
   /* Bed runs: consecutive beats whose lead sfx cue (at 0) shares one src play as ONE looping source on the scene clock, so the music carries across beats */
-  const runs=[];let run=null;for(const s of shots){const a=kidsHide(this.def,s)?null:(s.audio||[]).find(a=>a.cue==='sfx'&&!(a.at>0));if(a){if(run&&run.src===a.src)run.end=s.start+s.dur;else{run={src:a.src,vol:a.vol||.2,start:s.start,end:s.start+s.dur};runs.push(run)}}else run=null}
+  const runs=[];let run=null;for(const s of shots){const a=(s.audio||[]).find(a=>a.cue==='sfx'&&!(a.at>0));if(a){if(run&&run.src===a.src)run.end=s.start+s.dur;else{run={src:a.src,vol:a.vol||.2,start:s.start,end:s.start+s.dur};runs.push(run)}}else run=null}
   const cur=runs.find(r=>t>=r.start&&t<r.end)||null;let keep=null;
   for(const v of this.voices){if(!keep&&cur&&v.run.src===cur.src&&v.run.start===cur.start&&v.run.end===cur.end&&v.src===cur.src&&!v.stopped&&v.node&&v.node.context===c&&v.st<=c.currentTime)keep=v}
   for(const v of this.voices)if(v!==keep)this.fadeVoice(v,.45);

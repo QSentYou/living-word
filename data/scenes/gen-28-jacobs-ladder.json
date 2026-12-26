@@ -38,7 +38,7 @@
         {
           "at": 0,
           "cue": "sfx",
-          "src": "audio/jl-b1.mp3",
+          "src": "audio/jl-scene.mp3",
           "vol": 0.42
         }
       ],
@@ -103,7 +103,7 @@
         {
           "at": 0,
           "cue": "sfx",
-          "src": "audio/jl-b2.mp3",
+          "src": "audio/jl-scene.mp3",
           "vol": 0.42
         }
       ],
@@ -173,7 +173,7 @@
         {
           "at": 0,
           "cue": "sfx",
-          "src": "audio/jl-b3.mp3",
+          "src": "audio/jl-scene.mp3",
           "vol": 0.42
         }
       ],
@@ -251,7 +251,7 @@
         {
           "at": 0,
           "cue": "sfx",
-          "src": "audio/jl-b4.mp3",
+          "src": "audio/jl-scene.mp3",
           "vol": 0.42
         }
       ],
@@ -322,7 +322,7 @@
         {
           "at": 0,
           "cue": "sfx",
-          "src": "audio/jl-b5.mp3",
+          "src": "audio/jl-scene.mp3",
           "vol": 0.42
         }
       ],
@@ -389,7 +389,7 @@
         {
           "at": 0,
           "cue": "sfx",
-          "src": "audio/jl-b6.mp3",
+          "src": "audio/jl-scene.mp3",
           "vol": 0.42
         }
       ],
@@ -462,7 +462,7 @@
         {
           "at": 0,
           "cue": "sfx",
-          "src": "audio/jl-b7.mp3",
+          "src": "audio/jl-scene.mp3",
           "vol": 0.42
         }
       ],

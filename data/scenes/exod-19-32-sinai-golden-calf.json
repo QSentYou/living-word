@@ -44,7 +44,7 @@
         {
           "at": 0,
           "cue": "sfx",
-          "src": "audio/sg-b1.mp3",
+          "src": "audio/sg-scene.mp3",
           "vol": 0.42
         }
       ],
@@ -112,7 +112,7 @@
         {
           "at": 0,
           "cue": "sfx",
-          "src": "audio/sg-b3.mp3",
+          "src": "audio/sg-scene.mp3",
           "vol": 0.42
         }
       ],
@@ -178,7 +178,7 @@
         {
           "at": 0,
           "cue": "sfx",
-          "src": "audio/sg-b4.mp3",
+          "src": "audio/sg-scene.mp3",
           "vol": 0.42
         }
       ],
@@ -252,7 +252,7 @@
         {
           "at": 0,
           "cue": "sfx",
-          "src": "audio/sg-b5.mp3",
+          "src": "audio/sg-scene.mp3",
           "vol": 0.42
         }
       ],
@@ -316,7 +316,7 @@
         {
           "at": 0,
           "cue": "sfx",
-          "src": "audio/sg-b6.mp3",
+          "src": "audio/sg-scene.mp3",
           "vol": 0.42
         }
       ],
@@ -389,7 +389,7 @@
         {
           "at": 0,
           "cue": "sfx",
-          "src": "audio/sg-b7.mp3",
+          "src": "audio/sg-scene.mp3",
           "vol": 0.42
         }
       ],
@@ -452,7 +452,7 @@
         {
           "at": 0,
           "cue": "sfx",
-          "src": "audio/sg-b8.mp3",
+          "src": "audio/sg-scene.mp3",
           "vol": 0.42
         }
       ],
@@ -518,7 +518,7 @@
         {
           "at": 0,
           "cue": "sfx",
-          "src": "audio/sg-b9.mp3",
+          "src": "audio/sg-scene.mp3",
           "vol": 0.42
         }
       ],
@@ -583,7 +583,7 @@
         {
           "at": 0,
           "cue": "sfx",
-          "src": "audio/sg-b10.mp3",
+          "src": "audio/sg-scene.mp3",
           "vol": 0.42
         }
       ],
@@ -647,7 +647,7 @@
         {
           "at": 0,
           "cue": "sfx",
-          "src": "audio/sg-b11.mp3",
+          "src": "audio/sg-scene.mp3",
           "vol": 0.42
         }
       ],
@@ -705,7 +705,7 @@
         {
           "at": 0,
           "cue": "sfx",
-          "src": "audio/sg-b12.mp3",
+          "src": "audio/sg-scene.mp3",
           "vol": 0.42
         }
       ],

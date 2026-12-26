@@ -40,7 +40,7 @@
         {
           "at": 0,
           "cue": "sfx",
-          "src": "audio/rs-depart.mp3",
+          "src": "audio/rs-scene.mp3",
           "vol": 0.4
         }
       ],
@@ -118,7 +118,7 @@
         {
           "at": 0,
           "cue": "sfx",
-          "src": "audio/rs-dread.mp3",
+          "src": "audio/rs-scene.mp3",
           "vol": 0.4
         }
       ],
@@ -190,7 +190,7 @@
         {
           "at": 0,
           "cue": "sfx",
-          "src": "audio/rs-still.mp3",
+          "src": "audio/rs-scene.mp3",
           "vol": 0.4
         }
       ],
@@ -246,7 +246,7 @@
         {
           "at": 0,
           "cue": "sfx",
-          "src": "audio/rs-pillar.mp3",
+          "src": "audio/rs-scene.mp3",
           "vol": 0.4
         }
       ],
@@ -307,7 +307,7 @@
         {
           "at": 0,
           "cue": "sfx",
-          "src": "audio/rs-wind.mp3",
+          "src": "audio/rs-scene.mp3",
           "vol": 0.5
         }
       ],
@@ -366,7 +366,7 @@
         {
           "at": 0,
           "cue": "sfx",
-          "src": "audio/rs-walls.mp3",
+          "src": "audio/rs-scene.mp3",
           "vol": 0.45
         }
       ],
@@ -434,7 +434,7 @@
         {
           "at": 0,
           "cue": "sfx",
-          "src": "audio/rs-chariots.mp3",
+          "src": "audio/rs-scene.mp3",
           "vol": 0.4
         }
       ],
@@ -495,7 +495,7 @@
         {
           "at": 0,
           "cue": "sfx",
-          "src": "audio/rs-crash.mp3",
+          "src": "audio/rs-scene.mp3",
           "vol": 0.5
         }
       ],
@@ -561,7 +561,7 @@
         {
           "at": 0,
           "cue": "sfx",
-          "src": "audio/rs-shore.mp3",
+          "src": "audio/rs-scene.mp3",
           "vol": 0.4
         }
       ],
@@ -639,7 +639,7 @@
         {
           "at": 0,
           "cue": "sfx",
-          "src": "audio/rs-song.mp3",
+          "src": "audio/rs-scene.mp3",
           "vol": 0.4
         }
       ],
