@@ -1,326 +1,425 @@
 {
- "version": 1,
- "stub": true,
+ "version": 2,
+ "stub": false,
+ "source": "bezalel",
  "moods": {
   "peace": [
    {
-    "file": "art/themes/nature/wild-still-waters.jpg",
+    "file": "art/share-bg/peace/peace-01.jpg",
     "mood": "peace",
-    "source": "theme-stub",
-    "sha8": "7f2bce0c",
+    "source": "theme",
+    "sha8": "c3d55218",
     "kids": true
    },
    {
-    "file": "art/themes/nature/stars-sea-of-galilee.jpg",
+    "file": "art/share-bg/peace/peace-02.jpg",
     "mood": "peace",
-    "source": "theme-stub",
-    "sha8": "c34abe85",
+    "source": "theme",
+    "sha8": "fd38c053",
     "kids": true
    },
    {
-    "file": "art/themes/nature/wild-cedars-stream.jpg",
+    "file": "art/share-bg/peace/peace-03.jpg",
     "mood": "peace",
-    "source": "theme-stub",
-    "sha8": "5d52cde3",
+    "source": "scene",
+    "sha8": "a9e4b695",
+    "kids": true
+   },
+   {
+    "file": "art/share-bg/peace/peace-04.jpg",
+    "mood": "peace",
+    "source": "scene",
+    "sha8": "820c571b",
     "kids": true
    }
   ],
   "strength": [
    {
-    "file": "art/themes/nature/stars-milky-way-sinai.jpg",
+    "file": "art/share-bg/strength/strength-01.jpg",
     "mood": "strength",
-    "source": "theme-stub",
-    "sha8": "fb328076",
+    "source": "theme",
+    "sha8": "fae25f2f",
     "kids": true
    },
    {
-    "file": "art/themes/rose-crimson/radiant-crimson-jerusalem.jpg",
+    "file": "art/share-bg/strength/strength-02.jpg",
     "mood": "strength",
-    "source": "theme-stub",
-    "sha8": "1bb1290f",
+    "source": "scene",
+    "sha8": "ab587e12",
     "kids": true
    },
    {
-    "file": "art/themes/nature/stable-harvest-fields.jpg",
+    "file": "art/share-bg/strength/strength-03.jpg",
     "mood": "strength",
-    "source": "theme-stub",
-    "sha8": "9babf006",
+    "source": "scene",
+    "sha8": "93969cc0",
+    "kids": true
+   },
+   {
+    "file": "art/share-bg/strength/strength-04.jpg",
+    "mood": "strength",
+    "source": "scene",
+    "sha8": "f46f728e",
     "kids": true
    }
   ],
   "hope": [
    {
-    "file": "art/themes/nature/stable-harvest-fields.jpg",
+    "file": "art/share-bg/hope/hope-01.jpg",
     "mood": "hope",
-    "source": "theme-stub",
-    "sha8": "9babf006",
+    "source": "scene",
+    "sha8": "db1a03e9",
     "kids": true
    },
    {
-    "file": "art/themes/nature/stars-heavens.jpg",
+    "file": "art/share-bg/hope/hope-02.jpg",
     "mood": "hope",
-    "source": "theme-stub",
-    "sha8": "f9d3439e",
+    "source": "scene",
+    "sha8": "a19be875",
     "kids": true
    },
    {
-    "file": "art/themes/rose-crimson/radiant-crimson-jerusalem.jpg",
+    "file": "art/share-bg/hope/hope-03.jpg",
     "mood": "hope",
-    "source": "theme-stub",
-    "sha8": "1bb1290f",
+    "source": "scene",
+    "sha8": "0dd97203",
+    "kids": true
+   },
+   {
+    "file": "art/share-bg/hope/hope-04.jpg",
+    "mood": "hope",
+    "source": "scene",
+    "sha8": "03de350c",
     "kids": true
    }
   ],
   "grief-comfort": [
    {
-    "file": "art/themes/nature/wild-cedars-stream.jpg",
+    "file": "art/share-bg/grief-comfort/grief-comfort-01.jpg",
     "mood": "grief-comfort",
-    "source": "theme-stub",
-    "sha8": "5d52cde3",
+    "source": "theme",
+    "sha8": "e2a6f4a0",
     "kids": true
    },
    {
-    "file": "art/themes/nature/wild-still-waters.jpg",
+    "file": "art/share-bg/grief-comfort/grief-comfort-02.jpg",
     "mood": "grief-comfort",
-    "source": "theme-stub",
-    "sha8": "7f2bce0c",
+    "source": "scene",
+    "sha8": "f5669602",
     "kids": true
    },
    {
-    "file": "art/themes/nature/stars-heavens.jpg",
+    "file": "art/share-bg/grief-comfort/grief-comfort-03.jpg",
     "mood": "grief-comfort",
-    "source": "theme-stub",
-    "sha8": "f9d3439e",
+    "source": "theme",
+    "sha8": "f5281ae2",
+    "kids": true
+   },
+   {
+    "file": "art/share-bg/grief-comfort/grief-comfort-04.jpg",
+    "mood": "grief-comfort",
+    "source": "scene",
+    "sha8": "b24d7054",
     "kids": true
    }
   ],
   "fear-courage": [
    {
-    "file": "art/themes/nature/stars-heavens.jpg",
+    "file": "art/share-bg/fear-courage/fear-courage-01.jpg",
     "mood": "fear-courage",
-    "source": "theme-stub",
-    "sha8": "f9d3439e",
+    "source": "scene",
+    "sha8": "89e86344",
     "kids": true
    },
    {
-    "file": "art/themes/nature/stars-milky-way-sinai.jpg",
+    "file": "art/share-bg/fear-courage/fear-courage-02.jpg",
     "mood": "fear-courage",
-    "source": "theme-stub",
-    "sha8": "fb328076",
+    "source": "scene",
+    "sha8": "7cd4fcca",
     "kids": true
    },
    {
-    "file": "art/themes/rose-crimson/radiant-crimson-jerusalem.jpg",
+    "file": "art/share-bg/fear-courage/fear-courage-03.jpg",
     "mood": "fear-courage",
-    "source": "theme-stub",
-    "sha8": "1bb1290f",
+    "source": "scene",
+    "sha8": "29710484",
+    "kids": true
+   },
+   {
+    "file": "art/share-bg/fear-courage/fear-courage-04.jpg",
+    "mood": "fear-courage",
+    "source": "scene",
+    "sha8": "20bed52d",
     "kids": true
    }
   ],
-  "anxiety-worry": [
+  "anxiety": [
    {
-    "file": "art/themes/nature/wild-still-waters.jpg",
-    "mood": "anxiety-worry",
-    "source": "theme-stub",
-    "sha8": "7f2bce0c",
+    "file": "art/share-bg/anxiety/anxiety-01.jpg",
+    "mood": "anxiety",
+    "source": "scene",
+    "sha8": "a50117c5",
     "kids": true
    },
    {
-    "file": "art/themes/nature/wild-cedars-stream.jpg",
-    "mood": "anxiety-worry",
-    "source": "theme-stub",
-    "sha8": "5d52cde3",
+    "file": "art/share-bg/anxiety/anxiety-02.jpg",
+    "mood": "anxiety",
+    "source": "scene",
+    "sha8": "0e34c7ed",
     "kids": true
    },
    {
-    "file": "art/themes/nature/stars-sea-of-galilee.jpg",
-    "mood": "anxiety-worry",
-    "source": "theme-stub",
-    "sha8": "c34abe85",
+    "file": "art/share-bg/anxiety/anxiety-03.jpg",
+    "mood": "anxiety",
+    "source": "scene",
+    "sha8": "8e879122",
+    "kids": true
+   },
+   {
+    "file": "art/share-bg/anxiety/anxiety-04.jpg",
+    "mood": "anxiety",
+    "source": "scene",
+    "sha8": "f848a9a5",
     "kids": true
    }
   ],
   "anger": [
    {
-    "file": "art/themes/rose-crimson/radiant-crimson.jpg",
+    "file": "art/share-bg/anger/anger-01.jpg",
     "mood": "anger",
-    "source": "theme-stub",
-    "sha8": "0fbdf560",
+    "source": "scene",
+    "sha8": "cfab64ce",
     "kids": true
    },
    {
-    "file": "art/themes/rose-crimson/radiant-crimson-jerusalem.jpg",
+    "file": "art/share-bg/anger/anger-02.jpg",
     "mood": "anger",
-    "source": "theme-stub",
-    "sha8": "1bb1290f",
+    "source": "scene",
+    "sha8": "06925c65",
     "kids": true
    },
    {
-    "file": "art/themes/rose-crimson/grace-rose.jpg",
+    "file": "art/share-bg/anger/anger-03.jpg",
     "mood": "anger",
-    "source": "theme-stub",
-    "sha8": "90a47dcc",
+    "source": "scene",
+    "sha8": "a15d37c8",
+    "kids": true
+   },
+   {
+    "file": "art/share-bg/anger/anger-04.jpg",
+    "mood": "anger",
+    "source": "scene",
+    "sha8": "e266486d",
     "kids": true
    }
   ],
   "loneliness": [
    {
-    "file": "art/themes/nature/stars-sea-of-galilee.jpg",
+    "file": "art/share-bg/loneliness/loneliness-01.jpg",
     "mood": "loneliness",
-    "source": "theme-stub",
-    "sha8": "c34abe85",
+    "source": "scene",
+    "sha8": "d45fb4d2",
     "kids": true
    },
    {
-    "file": "art/themes/nature/stars-heavens.jpg",
+    "file": "art/share-bg/loneliness/loneliness-02.jpg",
     "mood": "loneliness",
-    "source": "theme-stub",
-    "sha8": "f9d3439e",
+    "source": "scene",
+    "sha8": "076e917e",
     "kids": true
    },
    {
-    "file": "art/themes/nature/wild-still-waters.jpg",
+    "file": "art/share-bg/loneliness/loneliness-03.jpg",
     "mood": "loneliness",
-    "source": "theme-stub",
-    "sha8": "7f2bce0c",
+    "source": "theme",
+    "sha8": "0b114435",
+    "kids": true
+   },
+   {
+    "file": "art/share-bg/loneliness/loneliness-04.jpg",
+    "mood": "loneliness",
+    "source": "scene",
+    "sha8": "a265aadd",
     "kids": true
    }
   ],
   "joy-gratitude": [
    {
-    "file": "art/themes/nature/stable-harvest-fields.jpg",
+    "file": "art/share-bg/joy-gratitude/joy-gratitude-01.jpg",
     "mood": "joy-gratitude",
-    "source": "theme-stub",
-    "sha8": "9babf006",
+    "source": "scene",
+    "sha8": "b799cf6d",
     "kids": true
    },
    {
-    "file": "art/themes/rose-crimson/grace-rose-garden.jpg",
+    "file": "art/share-bg/joy-gratitude/joy-gratitude-02.jpg",
     "mood": "joy-gratitude",
-    "source": "theme-stub",
-    "sha8": "60b5d3e8",
+    "source": "scene",
+    "sha8": "f2c38dce",
     "kids": true
    },
    {
-    "file": "art/themes/rose-crimson/radiant-crimson-jerusalem.jpg",
+    "file": "art/share-bg/joy-gratitude/joy-gratitude-03.jpg",
     "mood": "joy-gratitude",
-    "source": "theme-stub",
-    "sha8": "1bb1290f",
+    "source": "scene",
+    "sha8": "a1b73678",
+    "kids": true
+   },
+   {
+    "file": "art/share-bg/joy-gratitude/joy-gratitude-04.jpg",
+    "mood": "joy-gratitude",
+    "source": "scene",
+    "sha8": "e874941c",
     "kids": true
    }
   ],
   "guilt-forgiveness": [
    {
-    "file": "art/themes/rose-crimson/grace-rose-garden.jpg",
+    "file": "art/share-bg/guilt-forgiveness/guilt-forgiveness-01.jpg",
     "mood": "guilt-forgiveness",
-    "source": "theme-stub",
-    "sha8": "60b5d3e8",
+    "source": "scene",
+    "sha8": "d4f84f94",
     "kids": true
    },
    {
-    "file": "art/themes/rose-crimson/grace-rose.jpg",
+    "file": "art/share-bg/guilt-forgiveness/guilt-forgiveness-02.jpg",
     "mood": "guilt-forgiveness",
-    "source": "theme-stub",
-    "sha8": "90a47dcc",
+    "source": "scene",
+    "sha8": "7667759a",
     "kids": true
    },
    {
-    "file": "art/themes/nature/wild-still-waters.jpg",
+    "file": "art/share-bg/guilt-forgiveness/guilt-forgiveness-03.jpg",
     "mood": "guilt-forgiveness",
-    "source": "theme-stub",
-    "sha8": "7f2bce0c",
+    "source": "scene",
+    "sha8": "24db03d0",
+    "kids": true
+   },
+   {
+    "file": "art/share-bg/guilt-forgiveness/guilt-forgiveness-04.jpg",
+    "mood": "guilt-forgiveness",
+    "source": "scene",
+    "sha8": "0e3d63e9",
     "kids": true
    }
   ],
   "love": [
    {
-    "file": "art/themes/rose-crimson/grace-rose.jpg",
+    "file": "art/share-bg/love/love-01.jpg",
     "mood": "love",
-    "source": "theme-stub",
-    "sha8": "90a47dcc",
+    "source": "theme",
+    "sha8": "add5ba32",
     "kids": true
    },
    {
-    "file": "art/themes/rose-crimson/grace-rose-garden.jpg",
+    "file": "art/share-bg/love/love-02.jpg",
     "mood": "love",
-    "source": "theme-stub",
-    "sha8": "60b5d3e8",
+    "source": "theme",
+    "sha8": "6b2f2fe1",
     "kids": true
    },
    {
-    "file": "art/themes/rose-crimson/radiant-crimson.jpg",
+    "file": "art/share-bg/love/love-03.jpg",
     "mood": "love",
-    "source": "theme-stub",
-    "sha8": "0fbdf560",
+    "source": "scene",
+    "sha8": "3c296443",
+    "kids": true
+   },
+   {
+    "file": "art/share-bg/love/love-04.jpg",
+    "mood": "love",
+    "source": "scene",
+    "sha8": "2a43af80",
     "kids": true
    }
   ],
   "doubt-faith": [
    {
-    "file": "art/themes/nature/stars-heavens.jpg",
+    "file": "art/share-bg/doubt-faith/doubt-faith-01.jpg",
     "mood": "doubt-faith",
-    "source": "theme-stub",
-    "sha8": "f9d3439e",
+    "source": "theme",
+    "sha8": "4ac482d3",
     "kids": true
    },
    {
-    "file": "art/themes/nature/stars-milky-way-sinai.jpg",
+    "file": "art/share-bg/doubt-faith/doubt-faith-02.jpg",
     "mood": "doubt-faith",
-    "source": "theme-stub",
-    "sha8": "fb328076",
+    "source": "scene",
+    "sha8": "ea9becfc",
     "kids": true
    },
    {
-    "file": "art/themes/nature/wild-cedars-stream.jpg",
+    "file": "art/share-bg/doubt-faith/doubt-faith-03.jpg",
     "mood": "doubt-faith",
-    "source": "theme-stub",
-    "sha8": "5d52cde3",
+    "source": "scene",
+    "sha8": "41f65f93",
+    "kids": true
+   },
+   {
+    "file": "art/share-bg/doubt-faith/doubt-faith-04.jpg",
+    "mood": "doubt-faith",
+    "source": "scene",
+    "sha8": "2c9c3e8b",
     "kids": true
    }
   ],
   "weariness-rest": [
    {
-    "file": "art/themes/nature/wild-still-waters.jpg",
+    "file": "art/share-bg/weariness-rest/weariness-rest-01.jpg",
     "mood": "weariness-rest",
-    "source": "theme-stub",
-    "sha8": "7f2bce0c",
+    "source": "scene",
+    "sha8": "158e8095",
     "kids": true
    },
    {
-    "file": "art/themes/nature/wild-cedars-stream.jpg",
+    "file": "art/share-bg/weariness-rest/weariness-rest-02.jpg",
     "mood": "weariness-rest",
-    "source": "theme-stub",
-    "sha8": "5d52cde3",
+    "source": "theme",
+    "sha8": "42324fd8",
     "kids": true
    },
    {
-    "file": "art/themes/nature/stars-sea-of-galilee.jpg",
+    "file": "art/share-bg/weariness-rest/weariness-rest-03.jpg",
     "mood": "weariness-rest",
-    "source": "theme-stub",
-    "sha8": "c34abe85",
+    "source": "scene",
+    "sha8": "a29fd032",
+    "kids": true
+   },
+   {
+    "file": "art/share-bg/weariness-rest/weariness-rest-04.jpg",
+    "mood": "weariness-rest",
+    "source": "scene",
+    "sha8": "bb17f37b",
     "kids": true
    }
   ],
   "temptation": [
    {
-    "file": "art/themes/rose-crimson/radiant-crimson.jpg",
+    "file": "art/share-bg/temptation/temptation-01.jpg",
     "mood": "temptation",
-    "source": "theme-stub",
-    "sha8": "0fbdf560",
+    "source": "scene",
+    "sha8": "6651ba33",
     "kids": true
    },
    {
-    "file": "art/themes/nature/stars-milky-way-sinai.jpg",
+    "file": "art/share-bg/temptation/temptation-02.jpg",
     "mood": "temptation",
-    "source": "theme-stub",
-    "sha8": "fb328076",
+    "source": "scene",
+    "sha8": "f999cd7f",
     "kids": true
    },
    {
-    "file": "art/themes/nature/stars-heavens.jpg",
+    "file": "art/share-bg/temptation/temptation-03.jpg",
     "mood": "temptation",
-    "source": "theme-stub",
-    "sha8": "f9d3439e",
+    "source": "scene",
+    "sha8": "523a3d60",
+    "kids": true
+   },
+   {
+    "file": "art/share-bg/temptation/temptation-04.jpg",
+    "mood": "temptation",
+    "source": "scene",
+    "sha8": "9106caf3",
     "kids": true
    }
   ]
