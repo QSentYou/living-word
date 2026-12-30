@@ -1,0 +1,681 @@
+/* QF-91 Living Word: "What I'm feeling" verse finder + share image (still + Dawn Break / Living Scene animation). Offline. */
+import { addToDesk, hasDeskItem } from './desk.js?v=0.1.85-6fe96753';
+
+const LS = { get(k){try{return localStorage.getItem(k)}catch(e){return null}}, set(k,v){try{localStorage.setItem(k,v)}catch(e){}} };
+const J = (k, d) => { try { const v = JSON.parse(LS.get(k)); return v == null ? d : v; } catch (e) { return d; } };
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
+const norm = s => String(s || '').toLowerCase().replace(/[\u2018\u2019\u02bc]/g, "'").replace(/n't\b/g, " not").replace(/[^a-z0-9'\s]/g, ' ').replace(/'/g, '').replace(/\s+/g, ' ').trim();
+function stem(w){ if (w.length <= 3) return w; if (/ies$/.test(w) && w.length > 4) return w.slice(0, -3) + 'y'; if (/(sses|shes|ches|xes)$/.test(w)) return w.slice(0, -2); if (/s$/.test(w) && !/ss$/.test(w) && !/us$/.test(w)) w = w.slice(0, -1); if (/ing$/.test(w) && w.length > 5) w = w.slice(0, -3); else if (/ed$/.test(w) && w.length > 4) w = w.slice(0, -2); if (/([^aeiou])\1$/.test(w)) w = w.slice(0, -1); if (/i$/.test(w) && w.length > 3) w = w.slice(0, -1) + 'y'; return w; }
+const STOP = new Set('a an the about of to in on for my me i and or with is am are was be it that this what does do did say says bible god when who why how can cant you your we our at by from as so if but not have has had will would should there their them they he she his her im its some any all up out into over been being get got very really just also than then because like feel feeling feels felt lately today now much too lot always keep keeps stop'.split(' '));
+const words = s => norm(s).split(' ').filter(Boolean);
+const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
+const ease = x => { x = clamp(x, 0, 1); return x * x * (3 - 2 * x); };
+function hash(s){ let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return (h >>> 0).toString(36); }
+
+/* ---------- data ---------- */
+let FEEL = null, BGM = null, TONES = null, BOOKS = null;
+const bookCache = {};
+async function j(u){ const r = await fetch(u); if (!r.ok) throw new Error(u + ' ' + r.status); return r.json(); }
+async function feelings(){ if (!FEEL) { const d = await j('data/feelings.json'); FEEL = Array.isArray(d) ? { feelings: d, moods: [] } : d; FEEL.feelings = FEEL.feelings || []; } return FEEL; }
+async function bgManifest(){ if (!BGM) { try { BGM = await j('art/share-bg/manifest.json'); } catch (e) { BGM = { moods: {} }; } } return BGM; }
+async function tones(){ if (!TONES) { try { const r = await fetch('audio/share-tones/manifest.json'); TONES = r.ok ? await r.json() : {}; } catch (e) { TONES = {}; } } return TONES; }
+async function books(){ if (!BOOKS) { const d = await j('data/books.json'); BOOKS = {}; for (const b of d.books) BOOKS[b.id] = b.name.replace(/^III\s+/, '3 ').replace(/^II\s+/, '2 ').replace(/^I\s+/, '1 '); } return BOOKS; }
+async function kjv(b){ if (!bookCache[b]) bookCache[b] = j('data/kjv/' + b + '.json'); return bookCache[b]; }
+function refLabel(ref){ const [b, c, v, v2] = ref.split('.'); const n = b === 'Ps' ? 'Psalm' : ((BOOKS && BOOKS[b]) || b); return n + ' ' + c + ':' + v + (v2 ? '\u2013' + v2 : ''); }
+async function refText(ref){ const [b, c, v, v2] = ref.split('.'); try { const bk = await kjv(b); const ch = bk.ch[+c - 1] || []; const out = []; for (let k = +v; k <= +(v2 || v); k++) if (ch[k - 1]) out.push(String(ch[k - 1]).replace(/<[^>]*>/g, '')); return out.join(' '); } catch (e) { return ''; } }
+
+/* ---------- matching ---------- */
+function rank(q, F){
+  const qn = norm(q), qt = words(q), content = qt.filter(w => !STOP.has(w));
+  const qs = new Set(content.map(stem));
+  const res = [];
+  for (const f of F.feelings) {
+    let s = 0;
+    for (const p of f.phrases || []) { const pn = norm(p); if (pn && (' ' + qn + ' ').includes(' ' + pn + ' ')) s += 60 + 4 * pn.split(' ').length; }
+    const syn = new Set(), synP = [];
+    for (const x of [f.label, f.id.replace(/-/g, ' '), ...(f.synonyms || [])]) { const xn = norm(x); if (!xn) continue; if (xn.includes(' ')) synP.push(xn); else syn.add(stem(xn)); }
+    for (const p of synP) if ((' ' + qn + ' ').includes(' ' + p + ' ')) s += 30;
+    let hits = 0; for (const w of qs) if (syn.has(w)) { s += 20; hits++; }
+    if (hits > 1) s += 5 * (hits - 1);
+    if (s > 0) res.push({ f, s });
+  }
+  res.sort((a, b) => b.s - a.s);
+  return res.slice(0, 3);
+}
+function keyStems(f){ const S = new Set(); for (const x of [f.label, ...(f.synonyms || [])]) for (const w of words(x)) if (w.length >= 4 && !STOP.has(w)) S.add(stem(w)); return S; }
+
+/* ---------- backgrounds ---------- */
+async function bgList(mood){ const m = await bgManifest(); const L = (m.moods && (m.moods[mood] || m.moods[mood.replace(/-.*$/, '')])) || []; return L.filter(x => x && x.file && x.kids !== false); }
+function pickBg(fid, selKey, list, forceNext){
+  if (!list.length) return null;
+  const mem = J('lw.shareBg', {}); const m = mem[fid] || { last: -1, sel: {} };
+  let idx;
+  if (!forceNext && m.sel[selKey] != null && m.sel[selKey] < list.length) idx = m.sel[selKey];
+  else { idx = ((m.last == null ? -1 : m.last) + 1) % list.length; m.last = idx; m.sel[selKey] = idx; const ks = Object.keys(m.sel); if (ks.length > 40) delete m.sel[ks[0]]; }
+  mem[fid] = m; LS.set('lw.shareBg', JSON.stringify(mem));
+  return idx;
+}
+
+/* ---------- reveal engine: intro plugin + living-scene loop ---------- */
+const INTRO_S = 2.5, LOOP_S = 6;
+const REVEALS = {};
+function registerReveal(id, plugin){ REVEALS[id] = plugin; } /* hook: later variants register an intro plugin {dur, draw(ctx,S,p)} */
+function revealId(){ const v = LS.get('lw.shareReveal'); return v && REVEALS[v] ? v : 'dawn'; }
+
+registerReveal('dawn', { dur: INTRO_S, draw(c, S, p){
+  const { W, H } = S; const e = ease(p);
+  const edge = -0.35 + 1.7 * e; /* sweep position, fraction of W+H diagonal-ish */
+  const img = c.createLinearGradient(0, H, W, 0); const L = W + H;
+  /* darkness that lifts behind the band */
+  const g = c.createLinearGradient(0, H, W, 0);
+  const a0 = clamp(edge - 0.18, 0, 1), a1 = clamp(edge + 0.18, 0, 1);
+  g.addColorStop(0, 'rgba(255,196,120,0)');
+  if (a0 > 0) g.addColorStop(a0, 'rgba(10,6,4,0)');
+  g.addColorStop(clamp(edge, 0.001, 0.999), 'rgba(20,10,6,' + (0.62 * (1 - e * 0.3)).toFixed(3) + ')');
+  if (a1 < 1) g.addColorStop(a1, 'rgba(6,4,3,' + (0.74 * (1 - p)).toFixed(3) + ')');
+  g.addColorStop(1, 'rgba(6,4,3,' + (0.74 * (1 - p)).toFixed(3) + ')');
+  c.fillStyle = g; c.fillRect(0, 0, W, H);
+  /* warm sunrise band */
+  const band = Math.sin(Math.PI * clamp(p, 0, 1));
+  const b = c.createLinearGradient(0, H, W, 0);
+  const c0 = clamp(edge - 0.22, 0, 1), c1 = clamp(edge, 0, 1), c2 = clamp(edge + 0.22, 0, 1);
+  b.addColorStop(0, 'rgba(255,190,110,0)');
+  if (c0 > 0 && c0 < 1) b.addColorStop(c0, 'rgba(255,176,90,0)');
+  if (c1 > c0 && c1 < 1) b.addColorStop(c1, 'rgba(255,206,130,' + (0.34 * band).toFixed(3) + ')');
+  if (c2 > c1 && c2 < 1) b.addColorStop(c2, 'rgba(255,170,90,0)');
+  b.addColorStop(1, 'rgba(255,170,90,0)');
+  c.save(); c.globalCompositeOperation = 'screen'; c.fillStyle = b; c.fillRect(0, 0, W, H); c.restore();
+  S.sweepEdge = edge; S.sweepAmt = band;
+}});
+
+const MOOD_FX = { 'peace': 'ripples', 'hope': 'birds', 'doubt-faith': 'rays', 'strength': 'embers', 'fear-courage': 'embers', 'grief-comfort': 'rain', 'loneliness': 'rain', 'joy-gratitude': 'dust', 'love': 'dust', 'guilt-forgiveness': 'petals', 'anxiety-worry': 'ripples', 'anxiety': 'ripples', 'weariness-rest': 'stars', 'anger': 'mist', 'temptation': 'mist' };
+function rnd(seed){ let s = seed >>> 0; return () => { s = (s * 1664525 + 1013904223) >>> 0; return s / 4294967296; }; }
+function drawLoopFx(c, S, tl){
+  const { W, H } = S, fx = MOOD_FX[S.mood] || 'dust', u = tl / LOOP_S, TAU = Math.PI * 2;
+  const R = rnd(hash(S.mood) .split('').reduce((a, ch) => a + ch.charCodeAt(0), 7));
+  const k = W / 1080;
+  c.save();
+  if (fx === 'ripples') {
+    c.globalCompositeOperation = 'screen';
+    for (let i = 0; i < 5; i++) {
+      const ph = (u + i / 5) % 1, y = H * (0.70 + i * 0.05), rx = W * (0.08 + 0.42 * ph), ry = rx * 0.16;
+      c.strokeStyle = 'rgba(220,230,235,' + (0.16 * (1 - ph) * Math.sin(Math.PI * ph) * 2).toFixed(3) + ')'; c.lineWidth = 2 * k;
+      c.beginPath(); c.ellipse(W * (0.3 + i * 0.1), y, rx, ry, 0, 0, TAU); c.stroke();
+    }
+    const sh = c.createLinearGradient(0, H * 0.62, 0, H); sh.addColorStop(0, 'rgba(180,200,220,0)'); sh.addColorStop(1, 'rgba(180,200,220,' + (0.05 + 0.03 * Math.sin(TAU * u)).toFixed(3) + ')');
+    c.fillStyle = sh; c.fillRect(0, H * 0.62, W, H * 0.38);
+  } else if (fx === 'birds') {
+    c.strokeStyle = 'rgba(20,14,10,0.55)'; c.lineWidth = 3 * k; c.lineCap = 'round';
+    for (let i = 0; i < 4; i++) {
+      const ph = (u + i * 0.25) % 1, x = -W * 0.1 + ph * W * 1.2, y = H * (0.12 + i * 0.045) + Math.sin(TAU * (u * 2 + i)) * H * 0.008;
+      const s = (16 + i * 3) * k, flap = Math.sin(TAU * (u * 12 + i)) * s * 0.45;
+      c.beginPath(); c.moveTo(x - s, y - flap); c.quadraticCurveTo(x - s * 0.5, y - s * 0.35, x, y); c.quadraticCurveTo(x + s * 0.5, y - s * 0.35, x + s, y - flap); c.stroke();
+    }
+  } else if (fx === 'rays') {
+    c.globalCompositeOperation = 'screen';
+    for (let i = 0; i < 4; i++) {
+      const a = 0.10 + 0.07 * Math.sin(TAU * (u + i / 4)), x = W * (0.15 + i * 0.24) + Math.sin(TAU * u + i) * W * 0.04;
+      const g = c.createLinearGradient(x, 0, x + W * 0.2, H); g.addColorStop(0, 'rgba(255,226,160,' + a.toFixed(3) + ')'); g.addColorStop(1, 'rgba(255,226,160,0)');
+      c.fillStyle = g; c.beginPath(); c.moveTo(x, 0); c.lineTo(x + W * 0.10, 0); c.lineTo(x + W * 0.34, H); c.lineTo(x + W * 0.12, H); c.closePath(); c.fill();
+    }
+  } else if (fx === 'embers' || fx === 'dust' || fx === 'stars' || fx === 'petals' || fx === 'rain') {
+    const N = fx === 'rain' ? 70 : fx === 'stars' ? 60 : 34;
+    for (let i = 0; i < N; i++) {
+      const x0 = R(), y0 = R(), sp = 1 + Math.floor(R() * 2), ph = R(), sz = R();
+      if (fx === 'rain') {
+        const y = ((y0 + u * sp * 2) % 1) * (H + 40) - 20, x = x0 * W - y * 0.08;
+        c.strokeStyle = 'rgba(200,216,236,0.20)'; c.lineWidth = 1.4 * k; c.beginPath(); c.moveTo(x, y); c.lineTo(x + 4 * k, y - 18 * k); c.stroke();
+      } else if (fx === 'stars') {
+        const tw = 0.5 + 0.5 * Math.sin(TAU * (u * sp + ph)); c.fillStyle = 'rgba(240,236,220,' + (0.15 + 0.45 * tw).toFixed(3) + ')';
+        c.beginPath(); c.arc(x0 * W, y0 * H * 0.7, (0.8 + sz * 1.4) * k, 0, TAU); c.fill();
+      } else if (fx === 'petals') {
+        const y = ((y0 + u * sp) % 1) * (H + 30) - 15, x = x0 * W + Math.sin(TAU * (u * sp + ph)) * 30 * k;
+        c.save(); c.translate(x, y); c.rotate(TAU * (u * sp + ph)); c.fillStyle = 'rgba(232,150,166,0.55)'; c.beginPath(); c.ellipse(0, 0, (5 + sz * 4) * k, (3 + sz * 2) * k, 0, 0, TAU); c.fill(); c.restore();
+      } else {
+        const up = fx === 'embers' || fx === 'dust';
+        const y = ((y0 - u * sp * (fx === 'embers' ? 1 : 0.5)) % 1 + 1) % 1 * (H + 20) - 10, x = x0 * W + Math.sin(TAU * (u * sp + ph)) * 18 * k;
+        const tw = 0.6 + 0.4 * Math.sin(TAU * (u * 2 + ph)), r = (1 + sz * (fx === 'embers' ? 1.6 : 2)) * k;
+        const col = fx === 'embers' ? '255,170,80' : '255,220,150';
+        const g = c.createRadialGradient(x, y, 0, x, y, r * 4); g.addColorStop(0, 'rgba(' + col + ',' + (0.55 * tw).toFixed(3) + ')'); g.addColorStop(1, 'rgba(' + col + ',0)');
+        c.fillStyle = g; c.beginPath(); c.arc(x, y, r * 4, 0, TAU); c.fill();
+      }
+    }
+  } else { /* mist */
+    c.globalCompositeOperation = 'screen';
+    for (let i = 0; i < 3; i++) {
+      const x = ((i / 3 + u) % 1) * (W * 1.4) - W * 0.2, y = H * (0.55 + i * 0.14);
+      const g = c.createRadialGradient(x, y, 0, x, y, W * 0.45); g.addColorStop(0, 'rgba(210,200,190,0.10)'); g.addColorStop(1, 'rgba(210,200,190,0)');
+      c.fillStyle = g; c.fillRect(0, 0, W, H);
+    }
+  }
+  c.restore();
+}
+
+/* ---------- card drawing ---------- */
+const SERIF = '"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif';
+const SANS = 'system-ui,-apple-system,"Segoe UI",Roboto,sans-serif';
+function cover(c, img, W, H, S){
+  if (S) { const k = W + 'x' + H; if (!S._bg || S._bgK !== k || S._bgImg !== img) { const o = S._bg && S._bgK === k ? S._bg : document.createElement('canvas'); o.width = W; o.height = H; cover(o.getContext('2d'), img, W, H); S._bg = o; S._bgK = k; S._bgImg = img; } c.drawImage(S._bg, 0, 0); return; }
+  if (!img) { const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#1a140c'); g.addColorStop(1, '#070605'); c.fillStyle = g; c.fillRect(0, 0, W, H); return; }
+  const s = Math.max(W / img.width, H / img.height), w = img.width * s, h = img.height * s; c.drawImage(img, (W - w) / 2, (H - h) / 2, w, h);
+}
+function wrap(c, text, maxW){ const out = []; let line = ''; for (const w of text.split(/\s+/)) { const t = line ? line + ' ' + w : w; if (c.measureText(t).width > maxW && line) { out.push(line); line = w; } else line = t; } if (line) out.push(line); return out; }
+function layoutCard(c, S){
+  const lk = S.W + 'x' + S.H; if (S._lay && S._layK === lk) return S._lay;
+  const L0 = layoutCardRaw(c, S); S._lay = L0; S._layK = lk; return L0;
+}
+function layoutCardRaw(c, S){
+  const { W, H } = S, story = H > 1500, maxW = W * 0.80;
+  const n = S.verses.length; let fs = (story ? 60 : 56) - (n - 1) * 6;
+  let lines;
+  for (;;) {
+    c.font = fs + 'px ' + SERIF; lines = S.verses.map(v => wrap(c, '\u201C' + v.text + '\u201D', maxW));
+    const total = lines.reduce((a, l) => a + l.length * fs * 1.38 + fs * 1.5, 0);
+    if (total < H * (story ? 0.56 : 0.62) || fs < 30) break; fs -= 2;
+  }
+  return { fs, lines, maxW };
+}
+function drawCard(c, S, o){
+  o = o || {};
+  const { W, H } = S, L = layoutCard(c, S), fs = L.fs;
+  const lh = fs * 1.38, refH = fs * 1.5;
+  const total = L.lines.reduce((a, l) => a + l.length * lh + refH, 0);
+  const top = S.to || S.note ? H * 0.06 : 0;
+  let y = (H - total) / 2 + fs * 0.9 + top * 0.5;
+  /* soft veil behind text for legibility on any background */
+  const vy0 = y - fs * 1.6, vy1 = y + total + fs * 0.4;
+  const vk = [vy0, vy1, H].join(); let vg; if (S._vg && S._vgK === vk) vg = S._vg; else { vg = c.createLinearGradient(0, vy0 - H * 0.08, 0, vy1 + H * 0.08); S._vg = vg; S._vgK = vk; }
+  vg.addColorStop(0, 'rgba(6,4,3,0)'); vg.addColorStop(0.18, 'rgba(6,4,3,0.50)'); vg.addColorStop(0.82, 'rgba(6,4,3,0.50)'); vg.addColorStop(1, 'rgba(6,4,3,0)');
+  c.fillStyle = vg; c.fillRect(0, vy0 - H * 0.08, W, vy1 - vy0 + H * 0.16);
+  c.textAlign = 'center'; c.textBaseline = 'alphabetic';
+  if (S.to || S.note) {
+    let yy = H * 0.085;
+    if (S.to) { c.font = '500 ' + Math.round(fs * 0.62) + 'px ' + SANS; c.fillStyle = '#f3dca6'; c.shadowColor = 'rgba(0,0,0,.8)'; c.shadowBlur = 12; c.fillText('To: ' + S.to, W / 2, yy); yy += fs * 0.9; }
+    if (S.note) { c.font = 'italic ' + Math.round(fs * 0.66) + 'px ' + SERIF; c.fillStyle = '#f6ecd4'; c.shadowColor = 'rgba(0,0,0,.8)'; c.shadowBlur = 12; c.fillText(S.note, W / 2, yy, W * 0.84); }
+    c.shadowBlur = 0;
+  }
+  const keys = S.keys || new Set();
+  const revealP = o.inkP == null ? 1 : o.inkP;
+  S.verses.forEach((v, vi) => {
+    const lines = L.lines[vi];
+    c.font = fs + 'px ' + SERIF;
+    for (const ln of lines) {
+      const ws = ln.split(' '), widths = ws.map(w => c.measureText(w + ' ').width), tot = widths.reduce((a, b) => a + b, 0) - c.measureText(' ').width;
+      let x = W / 2 - tot / 2;
+      ws.forEach((w, wi) => {
+        const st = stem(norm(w)), isKey = keys.has(st);
+        let glow = 0;
+        if (isKey) {
+          if (o.sweepEdge != null) { const fx = (x + widths[wi] / 2) / W * 0.5 + (1 - y / H) * 0.5; glow = Math.max(0, 1 - Math.abs(fx - o.sweepEdge) / 0.16) * (o.sweepAmt || 0); glow = Math.max(glow, 0.35 * (o.sweepAmt || 0)); }
+          if (o.loopT != null) glow = Math.max(glow, 0.22 + 0.22 * (0.5 + 0.5 * Math.sin(Math.PI * 2 * o.loopT / LOOP_S + vi)));
+          if (o.still) glow = 0.25;
+        }
+        c.save(); c.shadowColor = 'rgba(0,0,0,.85)'; c.shadowBlur = fs * 0.22; c.shadowOffsetY = 2;
+        c.fillStyle = '#fbf4e4'; c.textAlign = 'left';
+        const alpha = o.textAlpha == null ? 1 : o.textAlpha; c.globalAlpha = alpha;
+        c.fillText(w, x, y);
+        if (glow > 0.01) { c.shadowColor = 'rgba(243,200,110,' + Math.min(1, glow * 1.4).toFixed(3) + ')'; c.shadowBlur = fs * (0.35 + 0.5 * glow); c.shadowOffsetY = 0; c.fillStyle = '#ffe6a8'; c.globalAlpha = alpha * Math.min(1, 0.35 + glow); c.fillText(w, x, y); c.fillText(w, x, y); }
+        c.restore();
+        x += widths[wi];
+      });
+      y += lh;
+    }
+    y += fs * 0.15;
+    c.save(); c.textAlign = 'center'; c.font = '500 ' + Math.round(fs * 0.58) + 'px ' + SANS; c.fillStyle = '#d9b56a'; c.shadowColor = 'rgba(0,0,0,.85)'; c.shadowBlur = 10;
+    c.globalAlpha = o.textAlpha == null ? 1 : o.textAlpha;
+    c.fillText(v.label.toUpperCase() + '  \u00B7  KJV', W / 2, y + fs * 0.2); c.restore();
+    y += refH;
+  });
+  if (S.from) { c.save(); c.textAlign = 'center'; c.font = 'italic ' + Math.round(fs * 0.6) + 'px ' + SERIF; c.fillStyle = '#f3dca6'; c.shadowColor = 'rgba(0,0,0,.8)'; c.shadowBlur = 10; c.fillText('\u2014 ' + S.from, W / 2, Math.min(H * 0.94, y + fs * 0.6)); c.restore(); }
+  /* thin gold frame */
+  c.save(); c.strokeStyle = 'rgba(217,181,106,0.55)'; c.lineWidth = Math.max(2, W / 360); const m = W * 0.035; c.strokeRect(m, m, W - 2 * m, H - 2 * m); c.restore();
+}
+
+/* t in seconds. Returns nothing; draws full frame. */
+function renderFrame(c, S, t, animated){
+  const { W, H } = S;
+  c.setTransform(1, 0, 0, 1, 0, 0);
+  cover(c, S.img, W, H, S);
+  const plugin = REVEALS[S.reveal] || REVEALS.dawn;
+  const intro = animated ? plugin.dur : 0;
+  if (animated && t < intro) {
+    c.save(); c.fillStyle = 'rgba(4,3,2,0.55)'; c.fillRect(0, 0, W, H); c.restore();
+    const p = t / intro;
+    drawCard(c, S, { textAlpha: 0.35 + 0.65 * ease(p) });
+    plugin.draw(c, S, p);
+    /* key-word glow during the sweep, drawn over the darkness so it reads */
+    if (S.sweepEdge != null) { c.save(); c.globalCompositeOperation = 'lighter'; drawKeyGlowOnly(c, S, S.sweepEdge, S.sweepAmt); c.restore(); }
+  } else {
+    const tl = animated ? (t - intro) % LOOP_S : 0;
+    if (animated) { /* gentle breathing light */
+      c.save(); c.globalCompositeOperation = 'screen'; c.fillStyle = 'rgba(255,210,140,' + (0.025 + 0.02 * Math.sin(Math.PI * 2 * tl / LOOP_S)).toFixed(3) + ')'; c.fillRect(0, 0, W, H); c.restore();
+      drawLoopFx(c, S, tl);
+    }
+    drawCard(c, S, animated ? { loopT: tl } : { still: false });
+  }
+}
+/* redraw key words with glow on top (positions recomputed identically) */
+function drawKeyGlowOnly(c, S, edge, amt){
+  if (!amt) return;
+  const { W, H } = S, L = layoutCard(c, S), fs = L.fs, lh = fs * 1.38, refH = fs * 1.5;
+  const total = L.lines.reduce((a, l) => a + l.length * lh + refH, 0);
+  const top = S.to || S.note ? H * 0.06 : 0;
+  let y = (H - total) / 2 + fs * 0.9 + top * 0.5;
+  const keys = S.keys || new Set();
+  c.font = fs + 'px ' + SERIF;
+  S.verses.forEach((v, vi) => {
+    for (const ln of L.lines[vi]) {
+      const ws = ln.split(' '), widths = ws.map(w => c.measureText(w + ' ').width), tot = widths.reduce((a, b) => a + b, 0) - c.measureText(' ').width;
+      let x = W / 2 - tot / 2;
+      ws.forEach((w, wi) => {
+        if (keys.has(stem(norm(w)))) {
+          const fx = (x + widths[wi] / 2) / W * 0.5 + (1 - y / H) * 0.5;
+          const g = Math.max(Math.max(0, 1 - Math.abs(fx - edge) / 0.18), 0.3) * amt;
+          c.save(); c.textAlign = 'left'; c.shadowColor = 'rgba(255,214,120,' + Math.min(1, g * 1.3).toFixed(3) + ')'; c.shadowBlur = fs * (0.4 + 0.6 * g); c.fillStyle = 'rgba(255,232,170,' + Math.min(1, g).toFixed(3) + ')'; c.fillText(w, x, y); c.restore();
+        }
+        x += widths[wi];
+      });
+      y += lh;
+    }
+    y += fs * 0.15 + refH;
+  });
+}
+const imgCache = {};
+function loadImg(src){ if (!src) return Promise.resolve(null); if (!imgCache[src]) imgCache[src] = new Promise(r => { const i = new Image(); i.onload = () => r(i); i.onerror = () => r(null); i.src = src; }); return imgCache[src]; }
+
+/* ---------- audio ---------- */
+let AC = null;
+const muted = () => LS.get('lw.shareMute') === '1';
+function actx(){ if (!AC) { const A = window.AudioContext || window.webkitAudioContext; if (A) AC = new A(); } if (AC && AC.state === 'suspended') AC.resume().catch(() => {}); return AC; }
+const toneCache = {};
+async function toneBuffer(mood){
+  const T = await tones(); const M = (T && T.moods) || T || {};
+  const ent = M[mood] || M[String(mood).split('-')[0]] || M.default;
+  if (!ent) return null;
+  const a = document.createElement('audio');
+  const order = a.canPlayType('audio/mp4; codecs="mp4a.40.2"') || a.canPlayType('audio/aac') ? ['m4a', 'ogg', 'file'] : ['ogg', 'm4a', 'file'];
+  const file = typeof ent === 'string' ? ent : order.map(k => ent[k]).find(Boolean);
+  if (!file) return null;
+  if (!toneCache[file]) toneCache[file] = (async () => { const r = await fetch('audio/share-tones/' + file.replace(/^.*share-tones\//, '')); if (!r.ok) throw new Error('tone'); return actx().decodeAudioData(await r.arrayBuffer()); })().catch(() => null);
+  try { return await toneCache[file]; } catch (e) { return null; }
+}
+/* returns a node to connect; stub = tiny synthesized soft swell */
+async function toneNode(ac, mood, dest){
+  const buf = await toneBuffer(mood);
+  if (buf) { const s = ac.createBufferSource(); s.buffer = buf; s.connect(dest); s.start(); window.LW_FEEL_TONE = { mood, dur: buf.duration, synth: false }; return; }
+  window.LW_FEEL_TONE = { mood, synth: true };
+  const t0 = ac.currentTime, g = ac.createGain();
+  g.gain.setValueAtTime(0.0001, t0); g.gain.exponentialRampToValueAtTime(0.07, t0 + 1.6); g.gain.exponentialRampToValueAtTime(0.0001, t0 + 3.0);
+  const lp = ac.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 1400;
+  [220, 277.18, 329.63].forEach((f, i) => { const o = ac.createOscillator(); o.type = 'sine'; o.frequency.value = f; const og = ac.createGain(); og.gain.value = i ? 0.45 : 1; o.connect(og); og.connect(lp); o.start(t0); o.stop(t0 + 3.1); });
+  lp.connect(g); g.connect(dest);
+}
+
+/* ---------- exports ---------- */
+function canvasBlob(cv, type, q){ return new Promise(r => cv.toBlob(r, type, q)); }
+function videoMime(){ if (!window.MediaRecorder) return null; for (const m of ['video/mp4;codecs=avc1', 'video/mp4', 'video/webm;codecs=vp9', 'video/webm;codecs=vp8', 'video/webm']) { try { if (MediaRecorder.isTypeSupported(m)) return m; } catch (e) {} } return null; }
+async function exportVideo(S, animated, withAudio){
+  const mime = videoMime(); if (!mime) throw new Error('Video export is not supported here');
+  const cv = document.createElement('canvas'); cv.width = S.W; cv.height = S.H; const c = cv.getContext('2d');
+  renderFrame(c, S, 0, animated);
+  const vs = cv.captureStream(30); const tracks = [...vs.getVideoTracks()];
+  let dest = null, ac = null;
+  if (withAudio && animated) { ac = actx(); dest = ac.createMediaStreamDestination(); await toneNode(ac, S.mood, dest); tracks.push(...dest.stream.getAudioTracks()); }
+  const rec = new MediaRecorder(new MediaStream(tracks), { mimeType: mime, videoBitsPerSecond: 6000000 });
+  const chunks = []; rec.ondataavailable = e => { if (e.data && e.data.size) chunks.push(e.data); };
+  const done = new Promise(r => { rec.onstop = r; });
+  const total = animated ? INTRO_S + LOOP_S : 1.0;
+  rec.start(200);
+  const t0 = performance.now();
+  await new Promise(res => { const step = () => { const t = (performance.now() - t0) / 1000; renderFrame(c, S, Math.min(t, total), animated); if (t >= total) res(); else requestAnimationFrame(step); }; step(); });
+  rec.stop(); await done; vs.getTracks().forEach(t => t.stop());
+  const type = mime.split(';')[0];
+  return { blob: new Blob(chunks, { type }), ext: type === 'video/mp4' ? 'mp4' : 'webm' };
+}
+async function exportGif(S, animated){
+  const { GIFEncoder, quantize, applyPalette } = await import('./vendor/gifenc.js');
+  const W = 540, H = Math.round(S.H * 540 / S.W);
+  const cv = document.createElement('canvas'); cv.width = W; cv.height = H; const c = cv.getContext('2d', { willReadFrequently: true });
+  const SS = Object.assign({}, S, { W, H });
+  const gif = GIFEncoder();
+  const intro = animated ? INTRO_S : 0, total = animated ? INTRO_S + LOOP_S : 0.1, fps = 10, n = Math.max(1, Math.round(total * fps));
+  for (let i = 0; i < n; i++) {
+    renderFrame(c, SS, i / fps, animated);
+    const d = c.getImageData(0, 0, W, H).data;
+    const pal = quantize(d, 128); const idx = applyPalette(d, pal);
+    gif.writeFrame(idx, W, H, { palette: pal, delay: Math.round(1000 / fps), repeat: 0 });
+    if (i % 5 === 0) await new Promise(r => setTimeout(r, 0));
+  }
+  gif.finish();
+  return { blob: new Blob([gif.bytes()], { type: 'image/gif' }), ext: 'gif' };
+}
+async function exportPng(S){
+  const cv = document.createElement('canvas'); cv.width = S.W; cv.height = S.H; renderFrame(cv.getContext('2d'), S, 99, false);
+  return { blob: await canvasBlob(cv, 'image/png'), ext: 'png' };
+}
+function download(blob, name){ const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1500); }
+async function copyText(t){ try { await navigator.clipboard.writeText(t); return true; } catch (e) { try { const ta = document.createElement('textarea'); ta.value = t; document.body.appendChild(ta); ta.select(); const ok = document.execCommand('copy'); ta.remove(); return ok; } catch (x) { return false; } } }
+async function shareOrDownload(blob, name, toast, link){
+  const file = new File([blob], name, { type: blob.type });
+  const line = 'Verses from Living Word';
+  if (navigator.share) {
+    if (navigator.canShare && navigator.canShare({ files: [file] })) {
+      try { await navigator.share({ title: 'Living Word', text: line + '\n' + link, url: link, files: [file] }); return 'shared'; }
+      catch (e) { if (e && e.name === 'AbortError') return 'cancel'; }
+      try { await navigator.share({ title: 'Living Word', text: line + '\n' + link, url: link }); download(blob, name); return 'shared-link'; }
+      catch (e) { if (e && e.name === 'AbortError') return 'cancel'; }
+    } else {
+      try { await navigator.share({ title: 'Living Word', text: line + '\n' + link, url: link }); download(blob, name); return 'shared-link'; }
+      catch (e) { if (e && e.name === 'AbortError') return 'cancel'; }
+    }
+  }
+  download(blob, name); const ok = await copyText(link); toast(ok ? 'Saved ' + name + '. Link copied.' : 'Saved ' + name);
+  return 'downloaded';
+}
+/* ---------- UI ---------- */
+const X_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';
+const DESK_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v16l-5-3.5L7 20z"/><path d="M12 8v5M9.5 10.5h5"/></svg>';
+let toastFn = m => { const t = document.getElementById('toast'); if (t) { t.textContent = m; t.className = 'show'; setTimeout(() => t.className = '', 1800); } };
+const F = { open: false, step: 'find', q: '', ranked: [], active: null, sel: [], data: {}, bgIdx: 0, bgs: [], size: 'post', anim: true, story: false, S: null, raf: 0, t0: 0, retY: 0, retFocus: null };
+
+function el(){ let e = document.getElementById('lwfeel'); if (e) return e; e = document.createElement('div'); e.id = 'lwfeel'; e.hidden = true; e.setAttribute('role', 'dialog'); e.setAttribute('aria-modal', 'true'); e.setAttribute('aria-label', "What I'm feeling"); document.body.appendChild(e); return e; }
+
+function entryBtn(cls){ return '<button type="button" class="feelent ' + cls + '" data-feelopen aria-label="What I\'m feeling"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><span>What I\'m feeling</span></button>'; }
+function placeEntries(){
+  const home = document.querySelector('#view .hh2');
+  if (home && !home.querySelector('.feelent')) { const v = home.querySelector('.votd'); const w = document.createElement('div'); w.innerHTML = entryBtn('feel-home'); (v || home.querySelector('.hcont') || home).insertAdjacentElement(v ? 'beforebegin' : 'afterend', w.firstChild); }
+  const fi = document.querySelector('#view .fi .fif');
+  if (fi && !fi.parentNode.querySelector('.feelent')) { const w = document.createElement('div'); w.innerHTML = entryBtn('feel-search'); fi.insertAdjacentElement('afterend', w.firstChild); }
+  const rl = document.querySelector('#view .reader .rlbar');
+  if (rl && !rl.querySelector('.feelent')) { const w = document.createElement('div'); w.innerHTML = entryBtn('rltog feel-reader'); const dk = rl.querySelector('.rltog.dk'); if (dk) dk.insertAdjacentElement('afterend', w.firstChild); else rl.appendChild(w.firstChild); }
+}
+
+async function openFinder(){
+  if (F.open) return;
+  F.open = true; F.step = 'find'; F.retY = scrollY; F.retFocus = document.activeElement;
+  history.pushState(Object.assign({}, history.state || {}, { lw: 'app', panel: 1, feel: 1 }), '');
+  const e = el(); e.hidden = false; document.body.classList.add('feelon');
+  await renderFind();
+}
+function closeAll(fromPop){
+  const e = el(); stopPreview(); e.hidden = true; e.innerHTML = ''; document.body.classList.remove('feelon'); F.open = false;
+  scrollTo(0, F.retY); try { if (F.retFocus && F.retFocus.focus) F.retFocus.focus({ preventScroll: true }); } catch (x) {}
+}
+function backOne(){ history.back(); }
+
+async function renderFind(){
+  const e = el();
+  e.innerHTML = '<div class="feelwrap"><div class="feelhd"><button type="button" class="feelback" data-feelback aria-label="Back">\u2039</button><h2>What I\'m feeling</h2><button type="button" class="feelx" data-feelclose aria-label="Close">' + X_SVG + '</button></div>'
+    + '<div class="feelbody"><form class="feelform" role="search"><label class="feellbl" for="feelq">Tell us in your own words</label><div class="feelrow"><input id="feelq" type="search" autocomplete="off" enterkeyhint="search" placeholder="For example: I can\'t stop worrying about bills" value="' + esc(F.q) + '"><button class="btn gold" type="submit">Find verses</button></div></form>'
+    + '<div class="feelmoods" aria-label="Feelings"></div><p class="dim feelinfo">' + (F.q ? '' : 'Write a sentence or tap a feeling. Everything works offline.') + '</p><div class="feelres"></div></div>'
+    + '<div class="feelbar" hidden><span class="feelcnt"></span><button type="button" class="btn gold feelmake" data-feelmake>Make share image</button></div></div>';
+  const D = await feelings();
+  const chips = D.feelings.map(f => '<button type="button" class="fichip feelchip" data-feelid="' + esc(f.id) + '">' + esc(f.label) + '</button>').join('');
+  e.querySelector('.feelmoods').innerHTML = chips;
+  if (F.q) await runFind(F.q, true); else if (F.active) await showFeeling(F.active, true);
+  const inp = e.querySelector('#feelq'); if (inp && !F.q) setTimeout(() => { try { inp.focus({ preventScroll: true }); } catch (x) {} }, 30);
+}
+async function versesFor(f){
+  if (F.data[f.id]) return F.data[f.id];
+  const out = [];
+  for (const r of f.refs || []) { const t = await refText(r); if (t) out.push({ ref: r, label: refLabel(r), text: t }); }
+  F.data[f.id] = out; return out;
+}
+async function runFind(q, keep){
+  F.q = q; const D = await feelings(); await books();
+  F.ranked = rank(q, D);
+  const e = el(), info = e.querySelector('.feelinfo'), out = e.querySelector('.feelres');
+  if (!F.ranked.length) { info.textContent = 'We could not match that yet. Try a few different words, or tap a feeling above.'; out.innerHTML = ''; F.active = null; updateBar(); return; }
+  F.active = F.ranked[0].f.id; if (!keep) F.sel = [];
+  info.textContent = 'Closest feelings for \u201C' + q + '\u201D';
+  await paintResults();
+}
+async function showFeeling(id, keep){ F.active = id; if (!keep) F.sel = []; F.ranked = []; const e = el(); e.querySelector('.feelinfo').textContent = ''; await paintResults(); }
+async function paintResults(){
+  const D = await feelings(), e = el(), out = e.querySelector('.feelres');
+  const ids = F.ranked.length ? F.ranked.map(r => r.f.id) : [F.active];
+  const tabs = ids.length > 1 ? '<div class="feeltabs" role="tablist">' + ids.map(id => { const f = D.feelings.find(x => x.id === id); return '<button type="button" role="tab" class="fichip' + (id === F.active ? ' on' : '') + '" data-feeltab="' + esc(id) + '" aria-selected="' + (id === F.active) + '">' + esc(f.label) + '</button>'; }).join('') + '</div>' : '';
+  const f = D.feelings.find(x => x.id === F.active); if (!f) return;
+  const vs = await versesFor(f);
+  const mood = (D.moods || []).find(m => m.id === f.mood);
+  out.innerHTML = tabs + '<section class="feelcard" data-feel="' + esc(f.id) + '" data-mood="' + esc(f.mood) + '"><p class="eyebrow">' + esc(mood ? mood.label : f.mood.replace(/-/g, ' ')) + '</p><h3 class="feelname">' + esc(f.label) + '</h3><p class="dim tiny">Tap up to 3 verses to make a share image.</p><div class="feelvs">'
+    + vs.map(v => '<div class="feelv' + (F.sel.includes(v.ref) ? ' on' : '') + '"><button type="button" class="feelpick" data-feelpick="' + esc(v.ref) + '" aria-pressed="' + F.sel.includes(v.ref) + '"><span class="feelck" aria-hidden="true"></span><span class="feelvt"><b>' + esc(v.label) + '</b><span>' + esc(v.text) + '</span></span></button><button type="button" class="dkadd" data-dkadd="' + esc(v.ref) + '" aria-label="Add ' + esc(v.label) + ' to Study Desk" title="Add to Study Desk">' + DESK_SVG + '</button></div>').join('')
+    + '</div></section>';
+  updateBar();
+}
+function updateBar(){ const e = el(), bar = e.querySelector('.feelbar'); if (!bar) return; bar.hidden = !F.sel.length; bar.querySelector('.feelcnt').textContent = F.sel.length + ' of 3 chosen'; }
+
+async function openShare(){
+  const D = await feelings(); const f = D.feelings.find(x => x.id === F.active); if (!f || !F.sel.length) return;
+  F.step = 'share';
+  history.pushState(Object.assign({}, history.state || {}, { lw: 'app', panel: 1, feel: 2 }), '');
+  const vs = (await versesFor(f)).filter(v => F.sel.includes(v.ref));
+  F.bgs = await bgList(f.mood);
+  const selKey = hash(F.sel.slice().sort().join('|'));
+  F.bgIdx = pickBg(f.id, selKey, F.bgs, false) || 0; F.selKey = selKey;
+  const img = F.bgs.length ? await loadImg(F.bgs[F.bgIdx].file) : null;
+  F.anim = LS.get('lw.shareAnim') !== '0';
+  F.S = { W: 1080, H: F.size === 'story' ? 1920 : 1350, verses: vs, img, mood: f.mood, keys: keyStems(f), to: '', note: '', from: '', reveal: revealId(), feeling: f };
+  renderShareUI();
+}
+function renderShareUI(){
+  const e = el(), S = F.S, rec = J('lw.shareTo', []);
+  e.innerHTML = '<div class="feelwrap feelshare"><div class="feelhd"><button type="button" class="feelback" data-feelback aria-label="Back">\u2039</button><h2>Share image</h2><button type="button" class="feelx" data-feelclose aria-label="Close">' + X_SVG + '</button></div>'
+    + '<div class="feelbody"><div class="feelprev"><canvas class="feelcv" width="' + S.W + '" height="' + S.H + '" aria-label="Preview"></canvas><button type="button" class="feelreplay" data-feelreplay aria-label="Replay preview" title="Replay">\u21bb</button></div>'
+    + '<div class="feelopts"><div class="feelseg" role="group" aria-label="Size"><button type="button" class="fichip' + (F.size === 'post' ? ' on' : '') + '" data-feelsize="post">Post 4:5</button><button type="button" class="fichip' + (F.size === 'story' ? ' on' : '') + '" data-feelsize="story">Story 9:16</button></div>'
+    + '<button type="button" class="fichip feeltog' + (F.anim ? ' on' : '') + '" data-feelanim aria-pressed="' + F.anim + '">Animated</button>'
+    + '<button type="button" class="fichip feeltog' + (muted() ? '' : ' on') + '" data-feelmute aria-pressed="' + (!muted()) + '">' + (muted() ? 'Sound off' : 'Sound on') + '</button></div>'
+    + '<p class="feellbl">Background</p><div class="feelbgrow"><div class="feelbgs">' + F.bgs.map((b, i) => '<button type="button" class="feelbg' + (i === F.bgIdx ? ' on' : '') + '" data-feelbg="' + i + '" aria-label="Background ' + (i + 1) + '"><img src="' + esc(b.file) + '" alt="" loading="lazy"></button>').join('') + '</div><button type="button" class="fichip" data-feelshuffle>Shuffle</button></div>'
+    + '<div class="feelpersonal"><label class="feellbl" for="feelto">To (optional)</label><input id="feelto" maxlength="28" list="feelrec" placeholder="A name" value="' + esc(S.to) + '"><datalist id="feelrec">' + rec.map(n => '<option value="' + esc(n) + '">').join('') + '</option></datalist>'
+    + '<label class="feellbl" for="feelnote">Short note (optional)</label><input id="feelnote" maxlength="48" placeholder="Thinking of you" value="' + esc(S.note) + '">'
+    + '<label class="feellbl" for="feelfrom">From (optional)</label><input id="feelfrom" maxlength="28" placeholder="Your name" value="' + esc(S.from) + '"></div>'
+    + '<div class="feelexp"><button type="button" class="btn gold" data-feelshare="auto">Share</button><button type="button" class="btn" data-feelexport="png">Save picture</button><button type="button" class="btn feelexanim" data-feelexport="video">Save video</button><button type="button" class="btn feelexanim" data-feelexport="gif">Save GIF</button></div>'
+    + '<p class="dim tiny feelstat" aria-live="polite"></p></div></div>';
+  syncAnimUI(); startPreview(true); e.scrollTop = 0;
+}
+function syncAnimUI(){ const e = el(); e.querySelectorAll('.feelexanim').forEach(b => b.hidden = !F.anim); const m = e.querySelector('[data-feelmute]'); if (m) m.hidden = !F.anim; const rp = e.querySelector('.feelreplay'); if (rp) rp.hidden = !F.anim; }
+function stopPreview(){ if (F.raf) cancelAnimationFrame(F.raf); F.raf = 0; }
+function startPreview(playTone){
+  stopPreview(); const cv = el().querySelector('.feelcv'); if (!cv || !F.S) return;
+  const S = F.S; cv.width = S.W; cv.height = S.H; const c = cv.getContext('2d');
+  if (!F.anim) { renderFrame(c, S, 99, false); F.lastT = 99; return; }
+  if (playTone && !muted()) { const ac = actx(); if (ac) toneNode(ac, S.mood, ac.destination).catch(() => {}); }
+  F.t0 = performance.now();
+  const step = () => { const t = (performance.now() - F.t0) / 1000; F.lastT = t; renderFrame(c, S, t, true); F.raf = requestAnimationFrame(step); };
+  step();
+}
+function setBg(i){ F.bgIdx = i; const mem = J('lw.shareBg', {}); const fid = F.S.feeling.id; const m = mem[fid] || { last: -1, sel: {} }; m.sel[F.selKey] = i; m.last = i; mem[fid] = m; LS.set('lw.shareBg', JSON.stringify(mem));
+  loadImg(F.bgs[i].file).then(im => { F.S.img = im; startPreview(false); });
+  el().querySelectorAll('.feelbg').forEach((b, k) => b.classList.toggle('on', k === i)); }
+function rememberTo(){ const n = (F.S.to || '').trim(); if (!n) return; let r = J('lw.shareTo', []).filter(x => x.toLowerCase() !== n.toLowerCase()); r.unshift(n); LS.set('lw.shareTo', JSON.stringify(r.slice(0, 8))); }
+
+async function doExport(kind, share){
+  const S = F.S, stat = el().querySelector('.feelstat'); const say = m => { if (stat) stat.textContent = m; };
+  rememberTo();
+  try {
+    say('Preparing\u2026');
+    let out;
+    if (kind === 'png' || !F.anim) out = await exportPng(S);
+    else if (kind === 'gif') out = await exportGif(S, true);
+    else out = await exportVideo(S, true, !muted());
+    const name = 'living-word-' + S.feeling.id + '-' + (S.H > 1500 ? 'story' : 'post') + '.' + out.ext;
+    window.LW_FEEL_LAST = { name, type: out.blob.type, size: out.blob.size };
+    if (share) await shareOrDownload(out.blob, name, toastFn, shareLink(S.verses.map(v => v.ref), S.feeling.id)); else download(out.blob, name);
+    say('Ready: ' + name + ' (' + Math.round(out.blob.size / 1024) + ' KB)');
+  } catch (err) { console.error(err); say('Could not make that file. Try Save picture.'); }
+}
+
+/* ---------- Study Desk buttons everywhere a verse appears ---------- */
+const REF_HREF = /^#\/read\/([1-3]?[A-Za-z]+)\/(\d+)\/(\d+)/;
+function deskBtn(ref, label){ const b = document.createElement('button'); b.type = 'button'; b.className = 'dkadd'; b.dataset.dkadd = ref; b.setAttribute('aria-label', 'Add ' + (label || 'verse') + ' to Study Desk'); b.title = 'Add to Study Desk'; b.innerHTML = DESK_SVG; return b; }
+function decorateDesk(root){
+  if (document.body.classList.contains('standalone')) return;
+  const scope = root && root.querySelectorAll ? root : document;
+  scope.querySelectorAll('a[href^="#/read/"]').forEach(a => {
+    if (a.dataset.dkd || a.closest('#lwfeel') || a.closest('.reader .v') || a.classList.contains('home') || a.classList.contains('votd') || a.closest('#bnav')) return;
+    const m = REF_HREF.exec(a.getAttribute('href') || ''); if (!m) return;
+    a.dataset.dkd = '1';
+    const host = a.closest('.thref-hd,.xr,.fiv') || a.parentElement;
+    if (host && host.querySelector('.xrdk,[data-dkadd],[data-ps-desk]')) return;
+    const btn = deskBtn(m[1] + '.' + m[2] + '.' + m[3], a.textContent.trim());
+    if (a.classList.contains('fib') || a.classList.contains('xlink') || a.classList.contains('pref') || a.classList.contains('mpref')) a.insertAdjacentElement('afterend', btn);
+    else a.insertAdjacentElement('afterend', btn);
+  });
+  scope.querySelectorAll('button.cref[data-b]').forEach(bt => {
+    if (bt.dataset.dkd) return; bt.dataset.dkd = '1';
+    const ref = bt.dataset.b + '.' + bt.dataset.c + '.' + bt.dataset.v;
+    bt.insertAdjacentElement('afterend', deskBtn(ref, bt.textContent.trim()));
+  });
+  scope.querySelectorAll('.scard .sbody').forEach(sb => {
+    const sh = sb.closest('.scard'); const key = document.getElementById('sheet') && document.getElementById('sheet').dataset.key;
+    if (!key || sb.querySelector('[data-dkadd]') || sb.querySelector('[data-ps-desk]')) return;
+    const ps = sb.querySelector('.pstabs'); if (!ps) return;
+    const tabs = sb.querySelector('.pstabs');
+    tabs.insertAdjacentElement('afterend', deskBtn(key, ''));
+  });
+}
+async function deskAdd(ref, btn){
+  const [b, c, v] = ref.split('.'); await books();
+  const text = await refText(ref);
+  const key = b + '.' + c + '.' + v; const had = hasDeskItem('verse', 'v:' + key);
+  if (!had) addToDesk({ kind: 'verse', ref: key, label: refLabel(key), text });
+  if (btn) btn.classList.add('on');
+  toastFn(had ? 'Already in Study Desk' : 'Added to Study Desk');
+}
+
+
+/* ---------- share links: https://qsentyou.github.io/living-word/v/?r=<ids>[&f=<feelingId>] ---------- */
+const SHARE_BASE = 'https://qsentyou.github.io/living-word/v/';
+const linkId = ref => { const [b, c, v, v2] = ref.split('.'); return b + '.' + c + '.' + v + (v2 ? '-' + v2 : ''); };
+function shareLink(refs, fid){ return SHARE_BASE + '?r=' + refs.map(linkId).join(',') + (fid ? '&f=' + encodeURIComponent(fid) : ''); }
+const ALIAS = { GEN:'Gen', EXO:'Exod', LEV:'Lev', NUM:'Num', DEU:'Deut', JOS:'Josh', JDG:'Judg', RUT:'Ruth', '1SA':'1Sam', '2SA':'2Sam', '1KI':'1Kgs', '2KI':'2Kgs', '1CH':'1Chr', '2CH':'2Chr', EZR:'Ezra', NEH:'Neh', EST:'Esth', JOB:'Job', PSA:'Ps', PRO:'Prov', ECC:'Eccl', SNG:'Song', ISA:'Isa', JER:'Jer', LAM:'Lam', EZK:'Ezek', DAN:'Dan', HOS:'Hos', JOL:'Joel', AMO:'Amos', OBA:'Obad', JON:'Jonah', MIC:'Mic', NAM:'Nah', HAB:'Hab', ZEP:'Zeph', HAG:'Hag', ZEC:'Zech', MAL:'Mal', MAT:'Matt', MRK:'Mark', LUK:'Luke', JHN:'John', ACT:'Acts', ROM:'Rom', '1CO':'1Cor', '2CO':'2Cor', GAL:'Gal', EPH:'Eph', PHP:'Phil', COL:'Col', '1TH':'1Thess', '2TH':'2Thess', '1TI':'1Tim', '2TI':'2Tim', TIT:'Titus', PHM:'Phlm', HEB:'Heb', JAS:'Jas', '1PE':'1Pet', '2PE':'2Pet', '1JN':'1John', '2JN':'2John', '3JN':'3John', JUD:'Jude', REV:'Rev' };
+async function parseIds(r){
+  await books(); const ok = [], bad = [];
+  const parts = String(r || '').split(',').map(x => x.trim()).filter(Boolean).slice(0, 12);
+  for (const p of parts) {
+    const m = /^([1-3]?[A-Za-z]+)\.(\d{1,3})\.(\d{1,3})(?:-(\d{1,3}))?$/.exec(p);
+    if (!m) { bad.push(p); continue; }
+    let b = m[1]; if (!BOOKS[b]) { const k = Object.keys(BOOKS).find(x => x.toLowerCase() === b.toLowerCase()); b = k || ALIAS[b.toUpperCase()] || b; }
+    if (!BOOKS[b]) { bad.push(p); continue; }
+    const ref = b + '.' + (+m[2]) + '.' + (+m[3]) + (m[4] && +m[4] > +m[3] ? '.' + (+m[4]) : '');
+    const t = await refText(ref); if (!t) { bad.push(p); continue; }
+    ok.push({ ref, label: refLabel(ref), text: t });
+  }
+  return { ok, bad };
+}
+const V = { open: false, retY: 0, refs: [] };
+async function openShared(r, fid){
+  const e = el();
+  if (!V.open && !F.open) V.retY = scrollY;
+  if (!V.open) history.pushState(Object.assign({}, history.state || {}, { lw: 'app', panel: 1, shared: 1 }), '');
+  V.open = true;
+  const { ok, bad } = await parseIds(r);
+  let fl = null; if (fid) { try { const D = await feelings(); fl = D.feelings.find(f => f.id === fid) || null; } catch (x) {} }
+  const first = ok[0];
+  e.hidden = false; document.body.classList.add('feelon'); e.scrollTop = 0;
+  e.innerHTML = '<div class="feelwrap feelshared"><div class="feelhd"><span class="feelback" aria-hidden="true"></span><h2>Shared with you</h2><button type="button" class="feelx" data-sharedclose aria-label="Close">' + X_SVG + '</button></div>'
+    + '<div class="feelbody"><section class="feelcard sharedcard">' + (fl ? '<p class="eyebrow">' + esc(fl.label) + '</p>' : '')
+    + (ok.length ? ok.map(v => '<div class="feelv sharedv"><div class="feelvt"><b>' + esc(v.label) + ' <small>KJV</small></b><span>' + esc(v.text) + '</span></div><button type="button" class="dkadd" data-dkadd="' + esc(v.ref.split('.').slice(0, 3).join('.')) + '" aria-label="Add ' + esc(v.label) + ' to Study Desk" title="Add to Study Desk">' + DESK_SVG + '</button></div>').join('')
+      : '<p class="sharedmiss">This shared link does not point to a verse we can show.</p>')
+    + (bad.length && ok.length ? '<p class="dim tiny">Some parts of this link could not be read.</p>' : '')
+    + '<div class="feelexp">' + (first ? '<a class="btn gold" data-sharedread href="#/read/' + first.ref.split('.').slice(0, 3).join('/') + '">Open in Reader</a><button type="button" class="btn" data-shareddesk>Add to Study Desk</button>' : '<a class="btn gold" data-sharedread href="#/">Go to Living Word</a>') + '</div></section></div></div>';
+  V.refs = ok.map(v => v.ref);
+  getAppVisit();
+}
+function closeShared(){ const e = el(); V.open = false; if (F.open) { F.step = 'find'; renderFind(); return; } e.hidden = true; e.innerHTML = ''; document.body.classList.remove('feelon'); scrollTo(0, V.retY); }
+function sharedFromHash(){
+  const h = location.hash || '';
+  const m = /^#\/v\/([^?]*)(?:\?(.*))?$/.exec(h);
+  if (m) {
+    const q = new URLSearchParams(m[2] || ''); let r = m[1] || ''; try { r = decodeURIComponent(r); } catch (x) {}
+    let f = q.get('f') || '';
+    const rf = /^(.*?)&f=([^&]*)$/.exec(r); if (rf) { r = rf[1]; f = f || rf[2]; }
+    return { r, f };
+  }
+  return null;
+}
+let lastShared = '';
+function checkShared(){ const x = sharedFromHash(); if (!x) { lastShared = ''; return; } const k = x.r + '|' + x.f; if (k === lastShared && V.open) return; lastShared = k; openShared(x.r, x.f); }
+
+/* ---------- GET-THE-APP prompt (flags in store.js, both OFF by default) ---------- */
+let STORE = { android: { enabled: false, url: '' }, ios: { enabled: false, url: '' } };
+async function loadStore(){ try { const m = await import('./store.js?v=0.1.85-6fe96753'); if (m.STORE) STORE = Object.assign(STORE, m.STORE); } catch (e) {} if (window.LW_STORE_TEST) STORE = window.LW_STORE_TEST; }
+function platform(){ const ua = navigator.userAgent || ''; if (/android/i.test(ua)) return 'android'; if (/iphone|ipad|ipod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) return 'ios'; return ''; }
+function inApp(){ try { if (matchMedia('(display-mode: standalone)').matches || navigator.standalone === true) return true; } catch (e) {} return !!(window.LW_APP || window.LWNative || window.AndroidBridge || /LivingWordApp/i.test(navigator.userAgent || '')); }
+const GA_WEEK = 7 * 864e5;
+let GA_T0 = 0, gaTimer = 0, gaScreens = 0, gaFromLink = false;
+function gaState(){ const s = J('lw.getApp', {}); return { visits: s.visits || 0, lastShown: s.lastShown || 0 }; }
+function getAppVisit(){
+  if (gaFromLink) return; gaFromLink = true; GA_T0 = Date.now();
+  const s = gaState(); s.visits++; LS.set('lw.getApp', JSON.stringify(s));
+  gaScreens = 0;
+  addEventListener('hashchange', () => { if (!/^#\/v\//.test(location.hash)) { gaScreens++; maybeGetApp(); } });
+  clearTimeout(gaTimer); gaTimer = setTimeout(maybeGetApp, 180000);
+  maybeGetApp();
+}
+async function maybeGetApp(){
+  if (!gaFromLink || document.getElementById('lwgetapp')) return;
+  await loadStore();
+  const p = platform(); const cfg = p && STORE[p];
+  if (!cfg || !cfg.enabled || !cfg.url || inApp()) return;
+  const s = gaState();
+  if (s.lastShown && Date.now() - s.lastShown < GA_WEEK) return;
+  if (!(s.visits >= 2 || gaScreens >= 2 || (GA_T0 && Date.now() - maybeGetApp.t0 >= 180000))) return;
+  s.lastShown = Date.now(); LS.set('lw.getApp', JSON.stringify(s));
+  const d = document.createElement('div'); d.id = 'lwgetapp'; d.setAttribute('role', 'complementary'); d.setAttribute('aria-label', 'Get the Living Word app');
+  d.innerHTML = '<div class="gacopy"><b>Get the Living Word app</b><span>' + (p === 'android' ? 'Free on Google Play' : 'On the App Store') + '</span></div><a class="btn gold" href="' + esc(cfg.url) + '" target="_blank" rel="noopener">Get the app</a><button type="button" class="feelx" data-gaclose aria-label="Dismiss">' + X_SVG + '</button>';
+  document.body.appendChild(d);
+}
+document.addEventListener('click', ev => { const x = ev.target.closest && ev.target.closest('[data-gaclose]'); if (x) { const d = document.getElementById('lwgetapp'); if (d) d.remove(); } }, true);
+
+/* ---------- events ---------- */
+document.addEventListener('click', async ev => {
+  const t = ev.target;
+  if (V.open && t.closest('[data-sharedclose]')) { ev.preventDefault(); history.back(); return; }
+  if (V.open && t.closest('[data-sharedread]')) { closeShared(); return; }
+  if (V.open && t.closest('[data-shareddesk]')) { ev.preventDefault(); (async () => { let added = 0; for (const r of V.refs || []) { const k = r.split('.').slice(0, 3).join('.'); if (!hasDeskItem('verse', 'v:' + k)) { const [b, c, v] = k.split('.'); addToDesk({ kind: 'verse', ref: k, label: refLabel(k), text: await refText(k) }); added++; } } toastFn(added ? 'Added to Study Desk' : 'Already in Study Desk'); })(); return; }
+  const op = t.closest('[data-feelopen]'); if (op) { ev.preventDefault(); openFinder(); return; }
+  const dk = t.closest('[data-dkadd]'); if (dk) { ev.preventDefault(); ev.stopPropagation(); deskAdd(dk.dataset.dkadd, dk); return; }
+  if (!F.open || !t.closest('#lwfeel')) return;
+  if (t.closest('[data-feelclose]') || t.closest('[data-feelback]')) { backOne(); return; }
+  const sub = t.closest('.feelform button'); if (sub) return;
+  const chip = t.closest('[data-feelid]'); if (chip) { const i = el().querySelector('#feelq'); if (i) i.value = ''; F.q = ''; await showFeeling(chip.dataset.feelid); return; }
+  const tab = t.closest('[data-feeltab]'); if (tab) { F.active = tab.dataset.feeltab; F.sel = []; await paintResults(); return; }
+  const pk = t.closest('[data-feelpick]'); if (pk) { const r = pk.dataset.feelpick; if (F.sel.includes(r)) F.sel = F.sel.filter(x => x !== r); else { if (F.sel.length >= 3) { toastFn('You can choose up to 3 verses'); return; } F.sel.push(r); } await paintResults(); return; }
+  if (t.closest('[data-feelmake]')) { openShare(); return; }
+  const sz = t.closest('[data-feelsize]'); if (sz) { F.size = sz.dataset.feelsize; F.S.H = F.size === 'story' ? 1920 : 1350; el().querySelectorAll('[data-feelsize]').forEach(b => b.classList.toggle('on', b === sz)); startPreview(false); return; }
+  if (t.closest('[data-feelanim]')) { F.anim = !F.anim; LS.set('lw.shareAnim', F.anim ? '1' : '0'); const b = t.closest('[data-feelanim]'); b.classList.toggle('on', F.anim); b.setAttribute('aria-pressed', F.anim); syncAnimUI(); startPreview(false); return; }
+  if (t.closest('[data-feelmute]')) { const m = !muted(); LS.set('lw.shareMute', m ? '1' : '0'); const b = t.closest('[data-feelmute]'); b.classList.toggle('on', !m); b.textContent = m ? 'Sound off' : 'Sound on'; b.setAttribute('aria-pressed', !m); return; }
+  if (t.closest('[data-feelreplay]')) { startPreview(true); return; }
+  const bg = t.closest('[data-feelbg]'); if (bg) { setBg(+bg.dataset.feelbg); return; }
+  if (t.closest('[data-feelshuffle]')) { if (F.bgs.length > 1) { let i = F.bgIdx; while (i === F.bgIdx) i = Math.floor(Math.random() * F.bgs.length); setBg(i); } return; }
+  const ex = t.closest('[data-feelexport]'); if (ex) { doExport(ex.dataset.feelexport, false); return; }
+  const sh = t.closest('[data-feelshare]'); if (sh) { doExport(F.anim ? 'video' : 'png', true); return; }
+}, true);
+document.addEventListener('submit', ev => { const f = ev.target.closest('.feelform'); if (!f) return; ev.preventDefault(); const q = f.querySelector('#feelq').value.trim(); if (q) runFind(q); }, true);
+document.addEventListener('input', ev => {
+  const t = ev.target; if (!F.S || !F.open) return;
+  if (t.id === 'feelto') F.S.to = t.value.trim(); else if (t.id === 'feelnote') F.S.note = t.value.trim(); else if (t.id === 'feelfrom') F.S.from = t.value.trim(); else return;
+  if (!F.anim) startPreview(false);
+});
+document.addEventListener('keydown', ev => { if (F.open && ev.key === 'Escape') { ev.preventDefault(); backOne(); } });
+addEventListener('popstate', ev => {
+  if (V.open && !(ev.state && ev.state.shared)) { closeShared(); if (!F.open) return; }
+  if (!F.open) return;
+  const f = ev.state && ev.state.feel;
+  if (f === 2) return;
+  if (f === 1) { if (F.step === 'share') { F.step = 'find'; stopPreview(); renderFind(); } return; }
+  if (F.step === 'share') { /* closed from share in one go only if history jumped */ }
+  closeAll(true);
+}, true);
+
+export function initFeelings(opts){
+  if (opts && opts.toast) toastFn = opts.toast;
+  books().catch(() => {});
+  addEventListener('hashchange', () => setTimeout(checkShared, 0));
+  setTimeout(checkShared, 0);
+  const mo = new MutationObserver(() => { placeEntries(); decorateDesk(document); });
+  mo.observe(document.body, { childList: true, subtree: true });
+  placeEntries(); decorateDesk(document);
+  window.LW_FEEL = { shareLink, openShared, rank: async q => rank(q, await feelings()), renderFrame, state: F, REVEALS, registerReveal, exportPng, exportGif, exportVideo };
+}

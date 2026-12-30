@@ -1,0 +1,33 @@
+[
+  {
+    "author": "Versilian Studios LLC (VSCO 2 Community Edition)",
+    "title": "VSCO 2 CE - Cello, Contrabass, Viola, Violin, Flute, Harp and soft Piano",
+    "url": "https://github.com/sgossner/VSCO-2-CE",
+    "license": "CC0 1.0",
+    "attribution_required": false,
+    "used_in": [
+      "tone-peace (cello, viola)",
+      "tone-strength (contrabass, cello, harp, viola)",
+      "tone-hope (cello, flute, harp, viola, violin)",
+      "tone-comfort (cello, piano, viola)",
+      "tone-calm (cello, flute, harp, viola)",
+      "tone-rest (cello, viola)",
+      "tone-light (cello, viola, violin)"
+    ]
+  },
+  {
+    "author": "Versilian Studios / Sam Gossner (Versilian Community Sample Library)",
+    "title": "VCSL - Folk Harp, Hand Chimes, Kalimba, Wine Glasses and Psaltery",
+    "url": "https://github.com/sgossner/VCSL",
+    "license": "CC0 1.0",
+    "attribution_required": false,
+    "used_in": [
+      "tone-peace (hand chimes, folk harp)",
+      "tone-strength (wine glasses)",
+      "tone-hope (hand chimes)",
+      "tone-calm (wine glasses)",
+      "tone-rest (hand chimes, kalimba)",
+      "tone-light (hand chimes, psaltery)"
+    ]
+  }
+]

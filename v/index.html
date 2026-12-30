@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Living Word</title>
+<script>
+(function(){var q=new URLSearchParams(location.search),r=q.get('r')||'',f=q.get('f')||'';
+if(!r&&location.hash){var h=location.hash.replace(/^#/,'');var hq=new URLSearchParams(h.charAt(0)==='?'?h.slice(1):h);r=hq.get('r')||(h.indexOf('=')<0?h:'');f=f||hq.get('f')||'';}
+r=String(r).replace(/[^A-Za-z0-9.,-]/g,'').slice(0,200);f=String(f).replace(/[^A-Za-z0-9-]/g,'').slice(0,60);
+location.replace('../#/v/'+r+(f?'?f='+f:''));})();
+</script></head>
+<body style="background:#0a0c12;color:#d9b56a;font-family:Georgia,serif;text-align:center;padding-top:20vh"><p>Opening Living Word…</p><p><a style="color:#d9b56a" href="../">Living Word</a></p></body></html>

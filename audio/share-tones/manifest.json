@@ -1,0 +1,90 @@
+{
+ "license": "CC0 1.0",
+ "source": "Asaph share-tones 0a3133e8",
+ "moods": {
+  "peace": {
+   "ogg": "tone-peace.ogg",
+   "m4a": "tone-peace.m4a",
+   "tone": "peace",
+   "license": "CC0 1.0 (original, Asaph)"
+  },
+  "strength": {
+   "ogg": "tone-strength.ogg",
+   "m4a": "tone-strength.m4a",
+   "tone": "strength",
+   "license": "CC0 1.0 (original, Asaph)"
+  },
+  "hope": {
+   "ogg": "tone-hope.ogg",
+   "m4a": "tone-hope.m4a",
+   "tone": "hope",
+   "license": "CC0 1.0 (original, Asaph)"
+  },
+  "grief-comfort": {
+   "ogg": "tone-comfort.ogg",
+   "m4a": "tone-comfort.m4a",
+   "tone": "comfort",
+   "license": "CC0 1.0 (original, Asaph)"
+  },
+  "fear-courage": {
+   "ogg": "tone-strength.ogg",
+   "m4a": "tone-strength.m4a",
+   "tone": "courage",
+   "license": "CC0 1.0 (original, Asaph)"
+  },
+  "anxiety-worry": {
+   "ogg": "tone-calm.ogg",
+   "m4a": "tone-calm.m4a",
+   "tone": "anxiety",
+   "license": "CC0 1.0 (original, Asaph)"
+  },
+  "anger": {
+   "ogg": "tone-light.ogg",
+   "m4a": "tone-light.m4a",
+   "tone": "anger",
+   "license": "CC0 1.0 (original, Asaph)"
+  },
+  "loneliness": {
+   "ogg": "tone-rest.ogg",
+   "m4a": "tone-rest.m4a",
+   "tone": "loneliness",
+   "license": "CC0 1.0 (original, Asaph)"
+  },
+  "joy-gratitude": {
+   "ogg": "tone-hope.ogg",
+   "m4a": "tone-hope.m4a",
+   "tone": "joy",
+   "license": "CC0 1.0 (original, Asaph)"
+  },
+  "guilt-forgiveness": {
+   "ogg": "tone-light.ogg",
+   "m4a": "tone-light.m4a",
+   "tone": "forgiveness",
+   "license": "CC0 1.0 (original, Asaph)"
+  },
+  "love": {
+   "ogg": "tone-peace.ogg",
+   "m4a": "tone-peace.m4a",
+   "tone": "love",
+   "license": "CC0 1.0 (original, Asaph)"
+  },
+  "doubt-faith": {
+   "ogg": "tone-light.ogg",
+   "m4a": "tone-light.m4a",
+   "tone": "faith",
+   "license": "CC0 1.0 (original, Asaph)"
+  },
+  "weariness-rest": {
+   "ogg": "tone-rest.ogg",
+   "m4a": "tone-rest.m4a",
+   "tone": "weariness",
+   "license": "CC0 1.0 (original, Asaph)"
+  },
+  "temptation": {
+   "ogg": "tone-light.ogg",
+   "m4a": "tone-light.m4a",
+   "tone": "temptation",
+   "license": "CC0 1.0 (original, Asaph)"
+  }
+ }
+}

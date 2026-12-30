@@ -1,0 +1,1714 @@
+{
+ "version": 1,
+ "source": "feelings.json",
+ "sha256": "7b88b5708fd89952349f8263acc65346cdc4481cfb0de11738f94030ba0f49cc",
+ "moods": [
+  {
+   "id": "peace",
+   "label": "Peace"
+  },
+  {
+   "id": "strength",
+   "label": "Strength"
+  },
+  {
+   "id": "hope",
+   "label": "Hope"
+  },
+  {
+   "id": "grief-comfort",
+   "label": "Grief & Comfort"
+  },
+  {
+   "id": "fear-courage",
+   "label": "Fear & Courage"
+  },
+  {
+   "id": "anxiety-worry",
+   "label": "Anxiety & Worry"
+  },
+  {
+   "id": "anger",
+   "label": "Anger"
+  },
+  {
+   "id": "loneliness",
+   "label": "Loneliness"
+  },
+  {
+   "id": "joy-gratitude",
+   "label": "Joy & Gratitude"
+  },
+  {
+   "id": "guilt-forgiveness",
+   "label": "Guilt & Forgiveness"
+  },
+  {
+   "id": "love",
+   "label": "Love"
+  },
+  {
+   "id": "doubt-faith",
+   "label": "Doubt & Faith"
+  },
+  {
+   "id": "weariness-rest",
+   "label": "Weariness & Rest"
+  },
+  {
+   "id": "temptation",
+   "label": "Temptation"
+  }
+ ],
+ "feelings": [
+  {
+   "id": "need-peace",
+   "mood": "peace",
+   "label": "I need peace",
+   "synonyms": [
+    "peace",
+    "inner peace",
+    "calm",
+    "tranquil",
+    "peace of mind",
+    "quiet heart",
+    "stillness",
+    "serenity",
+    "untroubled",
+    "peaceable",
+    "troubled heart"
+   ],
+   "phrases": [
+    "i need some peace",
+    "help me find peace",
+    "my heart is troubled",
+    "please calm my heart",
+    "i want peace of mind",
+    "how can i be at peace",
+    "i'm having trouble settling down"
+   ],
+   "refs": [
+    "John.14.27",
+    "Isa.26.3.4",
+    "Phil.4.6.7",
+    "Col.3.15",
+    "John.16.33",
+    "Rom.15.13",
+    "Ps.4.8",
+    "Num.6.24.26"
+   ]
+  },
+  {
+   "id": "restless",
+   "mood": "peace",
+   "label": "Restless",
+   "synonyms": [
+    "restless",
+    "restlessness",
+    "agitated",
+    "unsettled",
+    "fidgety",
+    "uneasy",
+    "disquieted",
+    "troubled",
+    "stirred up",
+    "on edge",
+    "jittery"
+   ],
+   "phrases": [
+    "i can't sit still",
+    "i feel so restless",
+    "my mind won't quiet down",
+    "i feel uneasy for no reason",
+    "i can't find any rest",
+    "why am i so restless",
+    "help me be still"
+   ],
+   "refs": [
+    "Ps.42.5",
+    "Ps.62.1.2",
+    "Ps.62.5",
+    "Ps.131.1.2",
+    "Ps.116.7",
+    "Matt.11.28.29",
+    "Ps.37.7",
+    "Lam.3.26"
+   ]
+  },
+  {
+   "id": "conflict-with-others",
+   "mood": "peace",
+   "label": "In conflict with others",
+   "synonyms": [
+    "conflict",
+    "fighting",
+    "arguing",
+    "strife",
+    "discord",
+    "quarrel",
+    "argument",
+    "division",
+    "contention",
+    "family conflict",
+    "peacemaking",
+    "tense relationship"
+   ],
+   "phrases": [
+    "i keep fighting with my family",
+    "we're always arguing",
+    "i want to make peace",
+    "things are tense at home",
+    "how do i stop the fighting",
+    "my friends are divided",
+    "help me get along with others"
+   ],
+   "refs": [
+    "Rom.12.18",
+    "Heb.12.14",
+    "Matt.5.9",
+    "Ps.133.1",
+    "Prov.15.1",
+    "Eph.4.2.3",
+    "Prov.17.14",
+    "Jas.3.17.18"
+   ]
+  },
+  {
+   "id": "need-strength",
+   "mood": "strength",
+   "label": "I need strength",
+   "synonyms": [
+    "need strength",
+    "strength",
+    "strengthen",
+    "help me",
+    "sustained",
+    "endurance",
+    "might",
+    "power",
+    "upheld",
+    "fortify",
+    "support me",
+    "lean on god"
+   ],
+   "phrases": [
+    "i need strength for today",
+    "give me strength lord",
+    "i can't do this on my own",
+    "help me stay strong",
+    "where can i find strength",
+    "i need god's help to keep going",
+    "please strengthen me"
+   ],
+   "refs": [
+    "Isa.40.29.31",
+    "Phil.4.12.13",
+    "Ps.46.1",
+    "Isa.41.10",
+    "Neh.8.10",
+    "Eph.3.16",
+    "Ps.28.7",
+    "Ps.73.26"
+   ]
+  },
+  {
+   "id": "weak",
+   "mood": "strength",
+   "label": "Weak or inadequate",
+   "synonyms": [
+    "weak",
+    "weakness",
+    "feeble",
+    "frail",
+    "inadequate",
+    "not strong enough",
+    "incapable",
+    "helpless",
+    "powerless",
+    "insufficient",
+    "faint",
+    "drained"
+   ],
+   "phrases": [
+    "i feel so weak",
+    "i'm not strong enough for this",
+    "i feel inadequate",
+    "i feel helpless",
+    "my strength is gone",
+    "i don't think i'm capable of this",
+    "i feel like i'm not enough"
+   ],
+   "refs": [
+    "2Cor.12.9.10",
+    "Isa.40.29.31",
+    "Ps.73.26",
+    "Heb.4.15.16",
+    "2Cor.3.5",
+    "Judg.6.14.16",
+    "Ps.18.32",
+    "Rom.8.26"
+   ]
+  },
+  {
+   "id": "sick",
+   "mood": "strength",
+   "label": "Sick or in pain",
+   "synonyms": [
+    "sick",
+    "illness",
+    "ill",
+    "sickness",
+    "pain",
+    "suffering",
+    "chronic illness",
+    "diseased",
+    "afflicted",
+    "unwell",
+    "infirmity",
+    "healing",
+    "diagnosed"
+   ],
+   "phrases": [
+    "i'm sick and scared",
+    "living with chronic pain",
+    "i just got a bad diagnosis",
+    "please heal me",
+    "i'm praying for someone who is ill",
+    "my body hurts",
+    "i'm tired of being sick"
+   ],
+   "refs": [
+    "Matt.8.16.17",
+    "Jas.5.14.15",
+    "Ps.103.2.3",
+    "2Cor.4.16.18",
+    "2Cor.12.9",
+    "Ps.30.2",
+    "Jer.17.14",
+    "Rev.21.4"
+   ]
+  },
+  {
+   "id": "hopeless",
+   "mood": "hope",
+   "label": "Hopeless",
+   "synonyms": [
+    "hopeless",
+    "hopelessness",
+    "despair",
+    "despairing",
+    "no hope",
+    "lost hope",
+    "desperate",
+    "bleak",
+    "desolate",
+    "disheartened",
+    "empty",
+    "forlorn"
+   ],
+   "phrases": [
+    "i feel hopeless",
+    "i've lost all hope",
+    "nothing will ever get better",
+    "i don't see a way out",
+    "everything feels dark right now",
+    "my life feels pointless",
+    "i need some hope",
+    "is there any hope for me"
+   ],
+   "refs": [
+    "Lam.3.21.24",
+    "Rom.15.13",
+    "Ps.42.11",
+    "Ps.34.18",
+    "Ps.40.1.3",
+    "2Cor.1.8.10",
+    "Ps.130.5.7",
+    "Heb.6.18.19"
+   ]
+  },
+  {
+   "id": "discouraged",
+   "mood": "hope",
+   "label": "Discouraged",
+   "synonyms": [
+    "discouraged",
+    "discouragement",
+    "downhearted",
+    "down",
+    "deflated",
+    "disappointed",
+    "demoralized",
+    "dispirited",
+    "blue",
+    "dejected",
+    "low",
+    "cast down"
+   ],
+   "phrases": [
+    "i'm feeling really discouraged",
+    "i'm so disappointed with how things went",
+    "i feel down today",
+    "nothing seems to be working out",
+    "i keep failing and i'm discouraged",
+    "cheer me up",
+    "i feel like my efforts don't matter"
+   ],
+   "refs": [
+    "Ps.42.5",
+    "Gal.6.9",
+    "2Cor.4.8.9",
+    "2Cor.4.16.18",
+    "Rom.5.3.5",
+    "Mic.7.8",
+    "Ps.30.5",
+    "Isa.40.31"
+   ]
+  },
+  {
+   "id": "waiting-on-god",
+   "mood": "hope",
+   "label": "Waiting on God",
+   "synonyms": [
+    "waiting",
+    "wait",
+    "patient",
+    "patience",
+    "impatient",
+    "unanswered prayer",
+    "delayed",
+    "longing",
+    "tarry",
+    "hoping",
+    "watch",
+    "anticipating"
+   ],
+   "phrases": [
+    "i'm still waiting on god",
+    "god hasn't answered my prayer",
+    "i'm tired of waiting",
+    "how long do i have to wait",
+    "help me be patient",
+    "i'm losing patience with this situation",
+    "when will things change"
+   ],
+   "refs": [
+    "Ps.27.14",
+    "Isa.40.31",
+    "Lam.3.25.26",
+    "Ps.130.5.6",
+    "Ps.37.7",
+    "Jas.5.7.8",
+    "Rom.8.24.25",
+    "Ps.62.5"
+   ]
+  },
+  {
+   "id": "grieving-loved-one",
+   "mood": "grief-comfort",
+   "label": "Grieving a loved one",
+   "synonyms": [
+    "grieving",
+    "grief",
+    "mourning",
+    "mourn",
+    "bereaved",
+    "loss",
+    "lost someone",
+    "bereavement",
+    "mourner",
+    "weeping",
+    "lament",
+    "funeral",
+    "sorrow"
+   ],
+   "phrases": [
+    "i lost someone i love",
+    "my mom passed away",
+    "my dad just died",
+    "i miss them so much",
+    "grieving the death of a friend",
+    "my spouse died",
+    "how do i cope with this loss",
+    "i can't stop crying since they died"
+   ],
+   "refs": [
+    "Ps.34.18",
+    "John.11.33.36",
+    "Matt.5.4",
+    "1Thess.4.13.14",
+    "2Sam.12.22.23",
+    "Rev.21.4",
+    "Ps.116.15",
+    "2Cor.1.3.4"
+   ]
+  },
+  {
+   "id": "heartbroken",
+   "mood": "grief-comfort",
+   "label": "Heartbroken",
+   "synonyms": [
+    "heartbroken",
+    "heartbreak",
+    "brokenhearted",
+    "broken heart",
+    "hurt",
+    "crushed",
+    "breakup",
+    "wounded",
+    "devastated",
+    "contrite",
+    "aching",
+    "shattered"
+   ],
+   "phrases": [
+    "my heart is broken",
+    "i just went through a breakup",
+    "someone really hurt me",
+    "i feel completely crushed inside",
+    "how do i heal from heartbreak",
+    "my heart aches",
+    "they left me and it hurts"
+   ],
+   "refs": [
+    "Ps.34.18",
+    "Ps.147.3",
+    "Ps.73.26",
+    "Isa.61.1.3",
+    "Ps.119.28",
+    "2Cor.1.3.4",
+    "Ps.56.8",
+    "2Cor.7.6"
+   ]
+  },
+  {
+   "id": "sad",
+   "mood": "grief-comfort",
+   "label": "Sad or depressed",
+   "synonyms": [
+    "sad",
+    "sadness",
+    "depressed",
+    "depression",
+    "downcast",
+    "unhappy",
+    "sorrowful",
+    "sorrow",
+    "melancholy",
+    "gloomy",
+    "miserable",
+    "heavy heart",
+    "crying",
+    "tears"
+   ],
+   "phrases": [
+    "i feel so sad",
+    "i think i'm depressed",
+    "i can't stop crying",
+    "i've lost interest in everything",
+    "why am i so downcast",
+    "i feel miserable",
+    "i just want some comfort",
+    "my soul feels heavy"
+   ],
+   "refs": [
+    "Ps.42.5.6",
+    "Ps.42.11",
+    "2Cor.7.6",
+    "Ps.30.5",
+    "Ps.56.8",
+    "Jer.31.25",
+    "1Kgs.19.4.8",
+    "Rom.12.15",
+    "Ps.34.18"
+   ]
+  },
+  {
+   "id": "afraid",
+   "mood": "fear-courage",
+   "label": "Afraid",
+   "synonyms": [
+    "afraid",
+    "fear",
+    "fearful",
+    "scared",
+    "frightened",
+    "terrified",
+    "dread",
+    "alarmed",
+    "nervous",
+    "fear not",
+    "intimidated"
+   ],
+   "phrases": [
+    "i'm really scared",
+    "i'm afraid of what might happen",
+    "fear has taken over",
+    "i feel unsafe",
+    "help me overcome my fear",
+    "i'm scared to be alone at night",
+    "something terrible might happen"
+   ],
+   "refs": [
+    "Isa.41.10",
+    "Isa.41.13",
+    "Ps.56.3.4",
+    "Ps.27.1",
+    "Ps.23.4",
+    "Ps.34.4",
+    "Deut.31.6",
+    "2Tim.1.7"
+   ]
+  },
+  {
+   "id": "afraid-of-death",
+   "mood": "fear-courage",
+   "label": "Afraid of death",
+   "synonyms": [
+    "afraid of death",
+    "fear of death",
+    "dying",
+    "death",
+    "mortality",
+    "end of life",
+    "afraid to die",
+    "terror of death",
+    "grave",
+    "terminal illness"
+   ],
+   "phrases": [
+    "i'm afraid of dying",
+    "i'm scared of death",
+    "what happens when i die",
+    "my loved one is dying",
+    "i'm afraid my time is running out",
+    "i fear death constantly",
+    "help me face the end of life"
+   ],
+   "refs": [
+    "Heb.2.14.15",
+    "Ps.23.4",
+    "John.11.25.26",
+    "1Cor.15.54.57",
+    "Phil.1.21.23",
+    "2Cor.5.8",
+    "John.14.1.3",
+    "Ps.116.15"
+   ]
+  },
+  {
+   "id": "need-courage",
+   "mood": "fear-courage",
+   "label": "I need courage",
+   "synonyms": [
+    "courage",
+    "courageous",
+    "brave",
+    "bravery",
+    "bold",
+    "boldness",
+    "confident",
+    "confidence",
+    "be strong",
+    "valiant",
+    "timid",
+    "cowardly",
+    "share my faith"
+   ],
+   "phrases": [
+    "i need courage",
+    "help me be brave",
+    "i'm nervous about taking this step",
+    "i'm afraid to speak up",
+    "give me boldness to share my faith",
+    "i feel too timid",
+    "starting something new scares me"
+   ],
+   "refs": [
+    "Josh.1.9",
+    "Deut.31.6",
+    "Deut.31.8",
+    "1Cor.16.13",
+    "Ps.27.14",
+    "Ps.31.24",
+    "Acts.4.29.31",
+    "2Tim.1.7"
+   ]
+  },
+  {
+   "id": "anxious",
+   "mood": "anxiety-worry",
+   "label": "Anxious",
+   "synonyms": [
+    "anxious",
+    "anxiety",
+    "worried",
+    "worry",
+    "worrying",
+    "uneasy",
+    "overthinking",
+    "stressed",
+    "careful",
+    "nervous",
+    "apprehensive",
+    "troubled thoughts",
+    "tense"
+   ],
+   "phrases": [
+    "i feel anxious all the time",
+    "i can't stop worrying",
+    "worried about the future",
+    "my mind won't stop racing",
+    "i keep overthinking everything",
+    "i'm so stressed out",
+    "how do i stop worrying",
+    "i'm worried about my family"
+   ],
+   "refs": [
+    "Phil.4.6.7",
+    "1Pet.5.7",
+    "Matt.6.25.27",
+    "Matt.6.31.34",
+    "Ps.55.22",
+    "Ps.94.19",
+    "John.14.1",
+    "Ps.112.7"
+   ]
+  },
+  {
+   "id": "worried-about-money",
+   "mood": "anxiety-worry",
+   "label": "Worried about money",
+   "synonyms": [
+    "money",
+    "finances",
+    "financial stress",
+    "bills",
+    "debt",
+    "poor",
+    "poverty",
+    "broke",
+    "unemployed",
+    "provision",
+    "mammon",
+    "daily needs",
+    "lack"
+   ],
+   "phrases": [
+    "can't stop worrying about money",
+    "i can't pay my bills",
+    "we don't have enough to eat",
+    "i lost my job and have no income",
+    "money is really tight",
+    "how will i provide for my family",
+    "i'm drowning in debt"
+   ],
+   "refs": [
+    "Matt.6.25.26",
+    "Matt.6.31.33",
+    "Phil.4.11.13",
+    "Phil.4.19",
+    "Heb.13.5.6",
+    "Ps.37.25",
+    "Matt.6.11",
+    "1Tim.6.8"
+   ]
+  },
+  {
+   "id": "panicking",
+   "mood": "anxiety-worry",
+   "label": "Panicking",
+   "synonyms": [
+    "panicking",
+    "panic",
+    "panic attack",
+    "terror",
+    "terrified",
+    "alarmed",
+    "frantic",
+    "hysterical",
+    "dismayed",
+    "overwhelmed by fear",
+    "crisis",
+    "frozen with fear"
+   ],
+   "phrases": [
+    "i'm panicking",
+    "i'm having a panic attack",
+    "everything is falling apart",
+    "i'm in the middle of a crisis",
+    "sudden fear came over me",
+    "i feel terrified right now",
+    "help me calm down right now"
+   ],
+   "refs": [
+    "Ps.46.1.3",
+    "Ps.56.3",
+    "Isa.41.10",
+    "Mark.4.38.40",
+    "Ps.121.1.2",
+    "Nah.1.7",
+    "Ps.34.4",
+    "Ps.112.7"
+   ]
+  },
+  {
+   "id": "overwhelmed",
+   "mood": "anxiety-worry",
+   "label": "Overwhelmed",
+   "synonyms": [
+    "overwhelmed",
+    "stressed",
+    "stress",
+    "under pressure",
+    "overload",
+    "burdened",
+    "burden",
+    "swamped",
+    "too much",
+    "heavy laden",
+    "can't cope",
+    "stretched thin"
+   ],
+   "phrases": [
+    "i'm completely overwhelmed",
+    "this is too much for me",
+    "i have so much to do",
+    "i can't cope anymore",
+    "the pressure is getting to me",
+    "i'm carrying too heavy a burden",
+    "everything is piling up"
+   ],
+   "refs": [
+    "Ps.61.2",
+    "Ps.55.22",
+    "1Pet.5.7",
+    "Matt.11.28.30",
+    "Ps.94.19",
+    "Ps.142.2.3",
+    "Luke.10.40.42",
+    "Exod.18.17.18"
+   ]
+  },
+  {
+   "id": "angry",
+   "mood": "anger",
+   "label": "Angry",
+   "synonyms": [
+    "angry",
+    "anger",
+    "mad",
+    "furious",
+    "rage",
+    "wrath",
+    "temper",
+    "irritated",
+    "annoyed",
+    "irate",
+    "indignant",
+    "livid",
+    "wroth",
+    "frustrated"
+   ],
+   "phrases": [
+    "i'm so angry right now",
+    "i lost my temper",
+    "how do i control my anger",
+    "i want to yell at someone",
+    "i'm furious about what happened",
+    "i keep getting irritated",
+    "help me calm my anger"
+   ],
+   "refs": [
+    "Eph.4.26.27",
+    "Eph.4.31",
+    "Jas.1.19.20",
+    "Prov.15.1",
+    "Prov.16.32",
+    "Prov.14.29",
+    "Ps.37.8",
+    "Eccl.7.9"
+   ]
+  },
+  {
+   "id": "bitter",
+   "mood": "anger",
+   "label": "Bitter",
+   "synonyms": [
+    "bitter",
+    "bitterness",
+    "resentful",
+    "resentment",
+    "grudge",
+    "sour",
+    "jaded",
+    "malice",
+    "harboring",
+    "unforgiving",
+    "sore",
+    "rancor"
+   ],
+   "phrases": [
+    "i'm so bitter about it",
+    "i can't let go of what they did",
+    "i'm holding a grudge",
+    "resentment is eating at me",
+    "i still feel bitter years later",
+    "how do i get rid of bitterness",
+    "i feel hardened toward people"
+   ],
+   "refs": [
+    "Heb.12.15",
+    "Eph.4.31.32",
+    "Col.3.12.13",
+    "Jas.3.14.16",
+    "Lev.19.18",
+    "Ruth.1.20.21",
+    "Prov.19.11"
+   ]
+  },
+  {
+   "id": "wanting-revenge",
+   "mood": "anger",
+   "label": "Wanting revenge",
+   "synonyms": [
+    "revenge",
+    "vengeance",
+    "avenge",
+    "retaliation",
+    "get even",
+    "payback",
+    "repay evil",
+    "retaliate",
+    "spite",
+    "spiteful",
+    "vindictive",
+    "injustice"
+   ],
+   "phrases": [
+    "i want to get back at them",
+    "they deserve to pay for this",
+    "i want revenge",
+    "should i get even",
+    "someone wronged me and it isn't fair",
+    "how do i respond to people who hurt me",
+    "i want them to suffer like i did"
+   ],
+   "refs": [
+    "Rom.12.17.21",
+    "1Pet.3.9",
+    "Prov.20.22",
+    "Prov.24.29",
+    "Lev.19.18",
+    "1Thess.5.15",
+    "Prov.25.21.22",
+    "Matt.5.38.39"
+   ]
+  },
+  {
+   "id": "lonely",
+   "mood": "loneliness",
+   "label": "Lonely",
+   "synonyms": [
+    "lonely",
+    "loneliness",
+    "alone",
+    "isolated",
+    "solitary",
+    "friendless",
+    "abandoned",
+    "forsaken",
+    "by myself",
+    "no friends",
+    "lonesome",
+    "desolate"
+   ],
+   "phrases": [
+    "i feel so lonely",
+    "i have no one",
+    "nobody cares about me",
+    "everyone has left me",
+    "i don't have any friends",
+    "i feel completely isolated",
+    "did god leave me too"
+   ],
+   "refs": [
+    "Ps.145.18",
+    "Heb.13.5",
+    "Ps.68.6",
+    "2Tim.4.16.17",
+    "Isa.41.10",
+    "Ps.25.16",
+    "John.14.18",
+    "Eccl.4.9.10"
+   ]
+  },
+  {
+   "id": "rejected",
+   "mood": "loneliness",
+   "label": "Rejected or betrayed",
+   "synonyms": [
+    "rejected",
+    "rejection",
+    "betrayed",
+    "betrayal",
+    "excluded",
+    "left out",
+    "unwanted",
+    "cast off",
+    "despised",
+    "shunned",
+    "backstabbed",
+    "hurt by friend"
+   ],
+   "phrases": [
+    "i feel rejected",
+    "nobody wants me around",
+    "my friend betrayed me",
+    "someone i trusted hurt me",
+    "i always get left out",
+    "my family rejected me",
+    "they turned their backs on me"
+   ],
+   "refs": [
+    "Isa.53.3",
+    "Ps.27.10",
+    "John.6.37",
+    "1Pet.2.4",
+    "Ps.55.12.14",
+    "Ps.142.4.5",
+    "John.15.18.19",
+    "Ps.145.18"
+   ]
+  },
+  {
+   "id": "forgotten",
+   "mood": "loneliness",
+   "label": "Forgotten or unseen",
+   "synonyms": [
+    "forgotten",
+    "unseen",
+    "invisible",
+    "ignored",
+    "overlooked",
+    "neglected",
+    "unnoticed",
+    "forsaken",
+    "abandoned by god",
+    "hidden",
+    "unimportant"
+   ],
+   "phrases": [
+    "i feel unseen",
+    "god has forgotten me",
+    "nobody notices me",
+    "i feel invisible",
+    "does anyone see what i'm going through",
+    "i feel forgotten by everyone",
+    "where is god when i need him"
+   ],
+   "refs": [
+    "Gen.16.13",
+    "Isa.49.14.16",
+    "Isa.40.27.28",
+    "Ps.139.1.3",
+    "Ps.13.1.2",
+    "Ps.13.5.6",
+    "Matt.10.29.31",
+    "Ps.9.18"
+   ]
+  },
+  {
+   "id": "thankful",
+   "mood": "joy-gratitude",
+   "label": "Thankful",
+   "synonyms": [
+    "thankful",
+    "thankfulness",
+    "grateful",
+    "gratitude",
+    "thanks",
+    "appreciate",
+    "appreciation",
+    "blessed",
+    "thanksgiving",
+    "give thanks",
+    "praise",
+    "indebted"
+   ],
+   "phrases": [
+    "i'm so thankful today",
+    "i want to give thanks",
+    "help me be more grateful",
+    "god has been so good to me",
+    "i want to praise god",
+    "how can i show gratitude",
+    "remind me to count my blessings"
+   ],
+   "refs": [
+    "1Thess.5.16.18",
+    "Ps.100.1.5",
+    "Ps.103.1.5",
+    "Col.3.15.17",
+    "Ps.107.1",
+    "Luke.17.15.16",
+    "Eph.5.19.20",
+    "Ps.92.1"
+   ]
+  },
+  {
+   "id": "joyful",
+   "mood": "joy-gratitude",
+   "label": "Joyful",
+   "synonyms": [
+    "joyful",
+    "joy",
+    "happy",
+    "happiness",
+    "glad",
+    "gladness",
+    "rejoice",
+    "rejoicing",
+    "delight",
+    "cheerful",
+    "celebrate",
+    "celebration",
+    "merry",
+    "elated"
+   ],
+   "phrases": [
+    "i feel so happy today",
+    "i want to rejoice with god",
+    "verses about joy",
+    "i'm full of joy",
+    "how can i have more joy",
+    "help me find joy again",
+    "this is a day to celebrate"
+   ],
+   "refs": [
+    "Ps.16.11",
+    "John.15.11",
+    "Neh.8.10",
+    "Gal.5.22",
+    "Rom.15.13",
+    "Phil.4.4",
+    "Ps.118.24",
+    "Hab.3.17.18"
+   ]
+  },
+  {
+   "id": "guilty",
+   "mood": "guilt-forgiveness",
+   "label": "Guilty",
+   "synonyms": [
+    "guilty",
+    "guilt",
+    "convicted",
+    "remorse",
+    "remorseful",
+    "sinful",
+    "condemned",
+    "sorry for my sin",
+    "iniquity",
+    "transgression",
+    "conscience",
+    "unforgiven",
+    "unworthy"
+   ],
+   "phrases": [
+    "i feel so guilty",
+    "will god forgive me",
+    "i've done something terrible",
+    "my sin is weighing on me",
+    "i can't forgive myself",
+    "i need to confess my sins",
+    "am i too far gone for god"
+   ],
+   "refs": [
+    "1John.1.9",
+    "Ps.51.1.4",
+    "Ps.32.3.5",
+    "Rom.8.1",
+    "Isa.1.18",
+    "Ps.103.10.12",
+    "Mic.7.18.19",
+    "Luke.15.20.24"
+   ]
+  },
+  {
+   "id": "ashamed",
+   "mood": "guilt-forgiveness",
+   "label": "Ashamed",
+   "synonyms": [
+    "ashamed",
+    "shame",
+    "shameful",
+    "humiliated",
+    "embarrassed",
+    "disgraced",
+    "guilty shame",
+    "humiliation",
+    "dishonored",
+    "worthless",
+    "unclean",
+    "exposed"
+   ],
+   "phrases": [
+    "i feel ashamed",
+    "i'm ashamed of my past",
+    "i feel humiliated",
+    "i want to hide from everyone",
+    "i'm embarrassed by what i did",
+    "i feel dirty and worthless",
+    "can i ever get past my shame"
+   ],
+   "refs": [
+    "Ps.34.5",
+    "Rom.10.11",
+    "Isa.61.7",
+    "Joel.2.25.26",
+    "Ps.25.2.3",
+    "Ezra.9.6",
+    "Luke.18.13.14",
+    "Isa.54.4"
+   ]
+  },
+  {
+   "id": "need-to-forgive",
+   "mood": "guilt-forgiveness",
+   "label": "I need to forgive someone",
+   "synonyms": [
+    "forgive",
+    "forgiveness",
+    "forgiving",
+    "pardon",
+    "let go",
+    "release",
+    "reconcile",
+    "reconciliation",
+    "unforgiveness",
+    "mercy",
+    "hurt by others"
+   ],
+   "phrases": [
+    "i can't forgive them",
+    "how do i forgive someone who hurt me",
+    "help me forgive my father",
+    "they keep hurting me",
+    "i want to let go and forgive",
+    "do i have to forgive again and again",
+    "i need help forgiving"
+   ],
+   "refs": [
+    "Eph.4.32",
+    "Col.3.13",
+    "Matt.18.21.22",
+    "Matt.6.14.15",
+    "Luke.6.37",
+    "Mark.11.25",
+    "Luke.23.34",
+    "Luke.17.3.4"
+   ]
+  },
+  {
+   "id": "unloved",
+   "mood": "love",
+   "label": "Unloved",
+   "synonyms": [
+    "unloved",
+    "unlovable",
+    "unwanted",
+    "worthless",
+    "not loved",
+    "neglected",
+    "undesirable",
+    "unimportant to others",
+    "self-worth",
+    "not good enough",
+    "unvalued"
+   ],
+   "phrases": [
+    "nobody loves me",
+    "i feel unloved",
+    "am i lovable",
+    "does god really love me",
+    "i feel worthless",
+    "i don't feel loved by anyone",
+    "i'm not good enough",
+    "remind me that god loves me"
+   ],
+   "refs": [
+    "Rom.5.8",
+    "Rom.8.38.39",
+    "John.3.16",
+    "1John.4.9.10",
+    "Jer.31.3",
+    "Zeph.3.17",
+    "1John.3.1",
+    "Ps.139.13.14"
+   ]
+  },
+  {
+   "id": "loving-difficult-person",
+   "mood": "love",
+   "label": "Loving a difficult person",
+   "synonyms": [
+    "difficult people",
+    "difficult person",
+    "enemies",
+    "enemy",
+    "hard to love",
+    "annoying person",
+    "unkind",
+    "hated",
+    "persecuted",
+    "love your enemies",
+    "hostile",
+    "mean person"
+   ],
+   "phrases": [
+    "how do i love someone difficult",
+    "someone hates me",
+    "my coworker is so hard to deal with",
+    "i struggle to love my neighbor",
+    "help me be kind to people who are mean",
+    "i have an enemy",
+    "how should i treat people who mistreat me"
+   ],
+   "refs": [
+    "Matt.5.43.45",
+    "Luke.6.27.28",
+    "Luke.6.35",
+    "Rom.12.20.21",
+    "1Pet.3.9",
+    "Prov.15.1",
+    "1Cor.13.4.7",
+    "1John.4.19.21"
+   ]
+  },
+  {
+   "id": "wanting-to-love",
+   "mood": "love",
+   "label": "Wanting to love others better",
+   "synonyms": [
+    "love",
+    "loving",
+    "affection",
+    "charity",
+    "kindness",
+    "compassion",
+    "caring",
+    "relationship",
+    "marriage",
+    "brotherly love",
+    "friendship",
+    "tenderhearted"
+   ],
+   "phrases": [
+    "how can i love people better",
+    "help me love my spouse",
+    "what does true love look like",
+    "i want to be more loving",
+    "teach me to care for others",
+    "i want to be a better friend",
+    "my love has grown cold"
+   ],
+   "refs": [
+    "1Cor.13.4.7",
+    "John.13.34.35",
+    "1John.4.7.8",
+    "1John.3.18",
+    "Eph.5.25",
+    "Col.3.12.14",
+    "Rom.12.9.10",
+    "1Pet.4.8"
+   ]
+  },
+  {
+   "id": "doubting-god",
+   "mood": "doubt-faith",
+   "label": "Doubting God",
+   "synonyms": [
+    "doubt",
+    "doubting",
+    "doubtful",
+    "uncertain",
+    "unbelief",
+    "skeptical",
+    "questioning",
+    "unsure",
+    "losing faith",
+    "distrust",
+    "unconvinced",
+    "wavering"
+   ],
+   "phrases": [
+    "i'm doubting god",
+    "is god really there",
+    "i'm losing my faith",
+    "i have so many doubts",
+    "i'm not sure i believe anymore",
+    "why can't i see god",
+    "help me with my unbelief"
+   ],
+   "refs": [
+    "Mark.9.24",
+    "John.20.27.29",
+    "Matt.14.30.31",
+    "Jas.1.5.6",
+    "Heb.11.1",
+    "Heb.11.6",
+    "Ps.73.21.23"
+   ]
+  },
+  {
+   "id": "need-faith",
+   "mood": "doubt-faith",
+   "label": "My faith feels weak",
+   "synonyms": [
+    "weak faith",
+    "faith",
+    "trust",
+    "believe",
+    "believing",
+    "reliance",
+    "lean on",
+    "confidence in god",
+    "spiritual dryness",
+    "struggling to trust",
+    "unsteady"
+   ],
+   "phrases": [
+    "i need more faith",
+    "help me trust god",
+    "my faith feels weak",
+    "i find it hard to trust",
+    "i feel distant from god",
+    "strengthen my faith",
+    "how do i grow in faith"
+   ],
+   "refs": [
+    "Prov.3.5.6",
+    "Ps.56.3.4",
+    "Rom.10.17",
+    "Isa.26.3.4",
+    "Luke.17.5.6",
+    "Heb.12.1.2",
+    "Ps.9.10",
+    "Rom.4.20.21"
+   ]
+  },
+  {
+   "id": "confused",
+   "mood": "doubt-faith",
+   "label": "Confused or needing guidance",
+   "synonyms": [
+    "confused",
+    "confusion",
+    "lost",
+    "unsure what to do",
+    "undecided",
+    "guidance",
+    "direction",
+    "decision",
+    "perplexed",
+    "bewildered",
+    "wisdom",
+    "crossroads"
+   ],
+   "phrases": [
+    "i don't know what to do",
+    "i need guidance",
+    "i'm so confused",
+    "help me make the right decision",
+    "which way should i go",
+    "what is god's will for me",
+    "i feel lost in life"
+   ],
+   "refs": [
+    "Prov.3.5.6",
+    "Jas.1.5",
+    "Ps.32.8",
+    "Ps.119.105",
+    "Isa.30.21",
+    "Ps.25.4.5",
+    "Ps.143.8",
+    "Ps.37.5"
+   ]
+  },
+  {
+   "id": "weary",
+   "mood": "weariness-rest",
+   "label": "Weary or burned out",
+   "synonyms": [
+    "weary",
+    "weariness",
+    "tired",
+    "exhausted",
+    "burned out",
+    "burnout",
+    "worn out",
+    "drained",
+    "fatigued",
+    "spent",
+    "run down",
+    "heavy laden",
+    "needing rest",
+    "faint"
+   ],
+   "phrases": [
+    "i'm burned out",
+    "i'm so exhausted",
+    "i have nothing left to give",
+    "i need rest",
+    "i'm tired of doing good",
+    "work has drained me completely",
+    "i feel worn out from serving"
+   ],
+   "refs": [
+    "Matt.11.28.30",
+    "Isa.40.28.31",
+    "Gal.6.9",
+    "1Kgs.19.4.8",
+    "Mark.6.31",
+    "2Thess.3.13",
+    "Ps.23.1.3",
+    "Jer.31.25"
+   ]
+  },
+  {
+   "id": "cant-sleep",
+   "mood": "weariness-rest",
+   "label": "Can't sleep",
+   "synonyms": [
+    "can't sleep",
+    "insomnia",
+    "sleepless",
+    "awake",
+    "restless night",
+    "nighttime",
+    "wakeful",
+    "bedtime",
+    "sleep",
+    "slumber",
+    "night watches",
+    "tossing and turning"
+   ],
+   "phrases": [
+    "i can't sleep",
+    "lying awake at night",
+    "my thoughts keep me up",
+    "i'm awake again in the middle of the night",
+    "help me fall asleep",
+    "i haven't slept well",
+    "i'm restless at night"
+   ],
+   "refs": [
+    "Ps.4.8",
+    "Ps.127.2",
+    "Prov.3.24.26",
+    "Ps.63.6.8",
+    "Ps.3.5",
+    "Ps.4.4",
+    "Ps.6.6.9",
+    "Ps.77.4.6"
+   ]
+  },
+  {
+   "id": "wanting-to-give-up",
+   "mood": "weariness-rest",
+   "label": "Wanting to give up",
+   "synonyms": [
+    "give up",
+    "giving up",
+    "quit",
+    "can't go on",
+    "done with everything",
+    "despair",
+    "exhausted of hope",
+    "suicidal",
+    "end it all",
+    "want to die",
+    "fainting",
+    "at the end"
+   ],
+   "phrases": [
+    "feel like giving up",
+    "i want to give up",
+    "i can't go on like this",
+    "i'm ready to quit",
+    "i don't want to be here anymore",
+    "life is too hard right now",
+    "i just want it all to stop",
+    "i'm at the end of my strength"
+   ],
+   "refs": [
+    "Ps.34.18",
+    "1Kgs.19.4.8",
+    "Isa.43.1.2",
+    "Ps.40.1.3",
+    "Lam.3.22.23",
+    "Isa.41.10",
+    "Ps.139.7.10",
+    "Matt.11.28",
+    "Rom.8.38.39"
+   ]
+  },
+  {
+   "id": "tempted",
+   "mood": "temptation",
+   "label": "Tempted",
+   "synonyms": [
+    "tempted",
+    "temptation",
+    "tempt",
+    "tempting",
+    "sin",
+    "urge",
+    "lure",
+    "snare",
+    "enticement",
+    "resist",
+    "backsliding",
+    "falling back",
+    "test"
+   ],
+   "phrases": [
+    "i'm being tempted",
+    "help me resist temptation",
+    "i'm about to do something wrong",
+    "i keep falling into the same sin",
+    "how do i overcome temptation",
+    "i feel an urge to sin",
+    "lead me away from temptation"
+   ],
+   "refs": [
+    "1Cor.10.12.13",
+    "Jas.1.12.15",
+    "Jas.4.7.8",
+    "Matt.26.41",
+    "Heb.4.15.16",
+    "Matt.4.3.4",
+    "Ps.119.11",
+    "Heb.2.18"
+   ]
+  },
+  {
+   "id": "lust",
+   "mood": "temptation",
+   "label": "Struggling with lust",
+   "synonyms": [
+    "lust",
+    "lustful",
+    "sexual temptation",
+    "impure thoughts",
+    "porn",
+    "pornography",
+    "adultery",
+    "fornication",
+    "desires of the flesh",
+    "carnal",
+    "lust of the flesh",
+    "purity"
+   ],
+   "phrases": [
+    "i'm struggling with lust",
+    "i can't stop watching porn",
+    "i keep having impure thoughts",
+    "help me stay pure",
+    "sexual temptation is strong",
+    "how do i flee lust",
+    "i want to honor god with my body"
+   ],
+   "refs": [
+    "Matt.5.28",
+    "1Cor.6.18.20",
+    "2Tim.2.22",
+    "1Thess.4.3.5",
+    "Job.31.1",
+    "Gal.5.16",
+    "Rom.13.13.14",
+    "1John.2.16"
+   ]
+  },
+  {
+   "id": "addiction",
+   "mood": "temptation",
+   "label": "Trapped in a harmful habit",
+   "synonyms": [
+    "addiction",
+    "addicted",
+    "addictive",
+    "bondage",
+    "habit",
+    "drinking",
+    "drunk",
+    "drunkenness",
+    "alcohol",
+    "substance abuse",
+    "enslaved",
+    "relapse",
+    "craving",
+    "can't stop"
+   ],
+   "phrases": [
+    "i'm addicted and can't stop",
+    "i can't break this habit",
+    "i relapsed again",
+    "help me stop drinking",
+    "i feel enslaved by this",
+    "i want to be free from addiction",
+    "the cravings won't go away"
+   ],
+   "refs": [
+    "John.8.34.36",
+    "1Cor.6.12",
+    "Rom.6.12.14",
+    "Prov.23.29.32",
+    "Eph.5.18",
+    "Heb.12.1.2",
+    "1Cor.10.13",
+    "Jas.5.16"
+   ]
+  },
+  {
+   "id": "envious",
+   "mood": "temptation",
+   "label": "Envious",
+   "synonyms": [
+    "envious",
+    "envy",
+    "jealous",
+    "jealousy",
+    "covetous",
+    "comparing",
+    "comparison",
+    "green with envy",
+    "coveting",
+    "rivalry",
+    "insecure",
+    "begrudging"
+   ],
+   "phrases": [
+    "i'm jealous of my friend",
+    "why does everyone else have more than me",
+    "i keep comparing myself to others",
+    "i envy their life",
+    "everyone seems better off than me",
+    "i'm jealous of someone else's success",
+    "help me stop comparing"
+   ],
+   "refs": [
+    "Prov.14.30",
+    "Gal.5.26",
+    "Jas.3.14.16",
+    "1Cor.13.4",
+    "Prov.23.17.18",
+    "Ps.73.2.3",
+    "Ps.37.1",
+    "1Pet.2.1",
+    "Exod.20.17"
+   ]
+  }
+ ]
+}
