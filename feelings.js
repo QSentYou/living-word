@@ -1,5 +1,5 @@
 /* QF-91 Living Word: "What I'm feeling" verse finder + share image (still + Dawn Break / Living Scene animation). Offline. */
-import { addToDesk, hasDeskItem } from './desk.js?v=0.1.86-9d664282';
+import { addToDesk, hasDeskItem } from './desk.js?v=0.1.87-be7ef535';
 
 const LS = { get(k){try{return localStorage.getItem(k)}catch(e){return null}}, set(k,v){try{localStorage.setItem(k,v)}catch(e){}} };
 const J = (k, d) => { try { const v = JSON.parse(LS.get(k)); return v == null ? d : v; } catch (e) { return d; } };
@@ -357,15 +357,14 @@ function download(blob, name){ const a = document.createElement('a'); a.href = U
 async function copyText(t){ try { await navigator.clipboard.writeText(t); return true; } catch (e) { try { const ta = document.createElement('textarea'); ta.value = t; document.body.appendChild(ta); ta.select(); const ok = document.execCommand('copy'); ta.remove(); return ok; } catch (x) { return false; } } }
 async function shareOrDownload(blob, name, toast, link){
   const file = new File([blob], name, { type: blob.type });
-  const line = 'Verses from Living Word';
   if (navigator.share) {
     if (navigator.canShare && navigator.canShare({ files: [file] })) {
-      try { await navigator.share({ title: 'Living Word', text: line + '\n' + link, url: link, files: [file] }); return 'shared'; }
+      try { await navigator.share({ text: link, url: link, files: [file] }); return 'shared'; }
       catch (e) { if (e && e.name === 'AbortError') return 'cancel'; }
-      try { await navigator.share({ title: 'Living Word', text: line + '\n' + link, url: link }); download(blob, name); return 'shared-link'; }
+      try { await navigator.share({ text: link, url: link }); download(blob, name); return 'shared-link'; }
       catch (e) { if (e && e.name === 'AbortError') return 'cancel'; }
     } else {
-      try { await navigator.share({ title: 'Living Word', text: line + '\n' + link, url: link }); download(blob, name); return 'shared-link'; }
+      try { await navigator.share({ text: link, url: link }); download(blob, name); return 'shared-link'; }
       catch (e) { if (e && e.name === 'AbortError') return 'cancel'; }
     }
   }
@@ -498,7 +497,7 @@ async function doExport(kind, share){
     if (kind === 'png' || !F.anim) out = await exportPng(S);
     else if (kind === 'gif') out = await exportGif(S, true);
     else out = await exportVideo(S, true, !muted());
-    const name = 'living-word-' + S.feeling.id + '-' + (S.H > 1500 ? 'story' : 'post') + '.' + out.ext;
+    const name = 'verses-' + S.feeling.id + '-' + (S.H > 1500 ? 'story' : 'post') + '.' + out.ext;
     window.LW_FEEL_LAST = { name, type: out.blob.type, size: out.blob.size };
     if (share) await shareOrDownload(out.blob, name, toastFn, shareLink(S.verses.map(v => v.ref), S.feeling.id)); else download(out.blob, name);
     say('Ready: ' + name + ' (' + Math.round(out.blob.size / 1024) + ' KB)');
@@ -599,7 +598,7 @@ function checkShared(){ const x = sharedFromHash(); if (!x) { lastShared = ''; r
 
 /* ---------- GET-THE-APP prompt (flags in store.js, both OFF by default) ---------- */
 let STORE = { android: { enabled: false, url: '' }, ios: { enabled: false, url: '' } };
-async function loadStore(){ try { const m = await import('./store.js?v=0.1.86-9d664282'); if (m.STORE) STORE = Object.assign(STORE, m.STORE); } catch (e) {} if (window.LW_STORE_TEST) STORE = window.LW_STORE_TEST; }
+async function loadStore(){ try { const m = await import('./store.js?v=0.1.87-be7ef535'); if (m.STORE) STORE = Object.assign(STORE, m.STORE); } catch (e) {} if (window.LW_STORE_TEST) STORE = window.LW_STORE_TEST; }
 function platform(){ const ua = navigator.userAgent || ''; if (/android/i.test(ua)) return 'android'; if (/iphone|ipad|ipod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) return 'ios'; return ''; }
 function inApp(){ try { if (matchMedia('(display-mode: standalone)').matches || navigator.standalone === true) return true; } catch (e) {} return !!(window.LW_APP || window.LWNative || window.AndroidBridge || /LivingWordApp/i.test(navigator.userAgent || '')); }
 const GA_WEEK = 7 * 864e5;
