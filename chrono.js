@@ -1,5 +1,5 @@
 /* Living timeline and family tree. Dates are traditional (Ussher-style) and approximate. */
-import {panZoom,tweenZ} from './panzoom.js?v=0.1.97-e8a46a21';
+import {panZoom,tweenZ} from './panzoom.js?v=0.1.98-19a9b894';
 let C=null,D=null;
 const E=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 export const initChrono=ctx=>{C=ctx};
