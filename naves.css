@@ -1,0 +1,67 @@
+/* Nave's Topical Bible redesign */
+.nvpage{position:relative;padding-right:26px}
+.nvpage>.nvx{position:absolute;top:8px;right:8px;z-index:6}
+html body .nvpage a.xclose.nvx{background:transparent!important;border:0!important;box-shadow:none!important;width:44px!important;height:44px!important}
+.nvpage a.xclose.nvx svg{stroke:#d9b56a!important;stroke-width:1.6!important}
+.nvpage a.xclose.nvx:active svg{filter:drop-shadow(0 0 6px #d9b56a)}
+.nvtitle{margin:4px 48px 6px 0}
+.nvsearch{position:relative;margin:4px 0 8px}
+.nvsearch input{width:100%;box-sizing:border-box;min-height:44px;padding:10px 14px;border-radius:12px;border:1px solid #d9b56a55;background:#ffffff0a;color:#fff3d6;font-size:16px}
+.nvsug{position:absolute;left:0;right:0;top:100%;z-index:20;margin-top:4px;background:#15110bf5;border:1px solid #d9b56a44;border-radius:12px;overflow:hidden;box-shadow:0 8px 24px #000a}
+.nvsug[hidden]{display:none}
+.nvsugitem{display:flex;align-items:center;min-height:40px;padding:6px 14px;color:#f1d38a;text-decoration:underline;text-decoration-color:#d9b56a;text-underline-offset:3px;border-bottom:1px solid #d9b56a1a}
+.nvflabel{margin:6px 0 4px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#d9b56a}
+.nvfcards{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scroll-snap-type:x proximity}
+.nvfcard{flex:0 0 104px;height:72px;border-radius:10px;background-size:cover;background-position:center;border:1px solid #d9b56a44;display:flex;align-items:flex-end;padding:6px 8px;box-sizing:border-box;text-decoration:none;scroll-snap-align:start}
+.nvfcard span{color:#f6e3b0;font-size:13px;font-weight:600;text-shadow:0 1px 3px #000}
+.nvcats{display:flex;gap:4px;overflow-x:auto;margin:8px 0 4px;padding-bottom:2px;scrollbar-width:none}
+.nvcat{flex:0 0 auto;min-height:40px;padding:6px 10px;border:0;border-bottom:2px solid transparent;background:transparent;color:#cdbf9f;font-size:13px;white-space:nowrap;cursor:pointer}
+.nvcat.on{color:#f1d38a;border-bottom-color:#d9b56a}
+.nvinfo{margin:2px 0 4px;font-size:12px}
+.nvletter{position:sticky;top:0;z-index:2;margin:6px 0 0;padding:4px 2px;font-size:13px;color:#d9b56a;background:#0d0b08e6;border-bottom:1px solid #d9b56a33}
+.nvrow{display:flex;align-items:center;gap:10px;min-height:42px;padding:2px 4px;border-bottom:1px solid #ffffff0d;color:#f3e8cf;text-decoration:none}
+.nvrow:active{background:#d9b56a14}
+.nvico{flex:0 0 20px;width:20px;height:20px;color:#d9b56a99}
+.nvico svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.nvico.nv-people,.nvico.nv-places{color:#d9b56a}
+.nvname{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:15px}
+.nvcount{flex:0 0 auto;font-size:12px;color:#a99c80}
+.nvrail{position:fixed;right:0;top:50%;transform:translateY(-50%);z-index:30;display:flex;flex-direction:column;align-items:center;padding:4px 0;border-radius:10px 0 0 10px;background:#0d0b08cc;touch-action:none;user-select:none}
+.nvrail span{display:flex;align-items:center;justify-content:center;width:22px;height:min(22px,3.2vh);font-size:10px;font-weight:600;color:#d9b56a;cursor:pointer}
+.nvrail span.off{color:#d9b56a44}
+.nvrail.drag{background:#1c160cf2}
+.nvrail.drag span{width:26px}
+.nvfoot{margin-top:14px}
+/* topic */
+.nvtopic h1{margin-right:44px}
+.nvtoolbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:6px 0 10px}
+.nvall{min-height:40px;padding:6px 14px;border-radius:999px;border:1px solid #d9b56a;background:linear-gradient(180deg,#e6c57c,#c9a256);color:#1a1408;font-weight:600;font-size:14px;cursor:pointer}
+.nvlink,.nvref{color:#f1d38a;text-decoration:underline;text-decoration-color:#d9b56a;text-underline-offset:3px}
+.nvref{background:none;border:0;padding:2px 1px;font:inherit;cursor:pointer;min-height:40px}
+.nvprof{display:inline-flex;align-items:center;min-height:40px}
+.nvsec{border-bottom:1px solid #d9b56a22}
+.nvsec>summary{display:flex;align-items:center;gap:8px;min-height:44px;padding:4px 2px;cursor:pointer;list-style:none;color:#f6e3b0}
+.nvsec>summary::-webkit-details-marker{display:none}
+.nvsec>summary::before{content:'';flex:0 0 8px;width:8px;height:8px;border-right:1.6px solid #d9b56a;border-bottom:1.6px solid #d9b56a;transform:rotate(-45deg);transition:transform .15s}
+.nvsec[open]>summary::before{transform:rotate(45deg)}
+.nvhead{flex:1;font-weight:600}
+.nvitem{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px;margin:0;padding:5px 2px 5px 18px;line-height:1.55;border-top:1px dashed #ffffff0a}
+.nvtext{flex:1 1 200px}
+.nvacts{display:inline-flex;flex-wrap:wrap;gap:4px}
+.nvheadacts{padding-top:0}
+.nvpair{display:inline-flex;align-items:center;gap:2px}
+.nvadd,.nvshare{min-width:40px;min-height:40px;border-radius:10px;border:1px solid #d9b56a44;background:#ffffff08;color:#f1d38a;font-size:13px;cursor:pointer}
+.nvadd{font-size:18px;line-height:1}
+.nvshare{padding:0 8px}
+.nvadd:active,.nvshare:active,.nvall:active{box-shadow:0 0 8px #d9b56a88}
+.nvsee{color:#cdbf9f}
+.nvrelh{margin-top:16px}
+.nvrelated{display:flex;flex-wrap:wrap;gap:4px 14px}
+.nvrel{display:inline-flex;align-items:center;min-height:40px}
+@media (min-width:720px){.nvpage{padding-right:34px}.nvfcard{flex-basis:128px;height:84px}.nvrail span{width:26px;font-size:11px}}
+.nvitem{display:block}
+.nvtext{display:block;color:#e8dcc0;padding:2px 0}
+.nvvlist{list-style:none;margin:2px 0 4px;padding:0}
+.nvv{display:flex;align-items:center;gap:6px;min-height:42px;border-top:1px solid #ffffff08}
+.nvv .nvref{flex:1;text-align:left;min-height:40px;font-size:15px}
+.nvheadacts{padding-left:18px}

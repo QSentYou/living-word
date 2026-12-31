@@ -373,6 +373,7 @@ function refresh() {
     if (el.hasAttribute('data-desk-reader')) text = on ? '✓ In study' : '+ Add to study';
     else if (compact) text = on ? '✓' : '+';
     else if (el.hasAttribute('data-sadd')) text = on ? '✓ Added' : '+ Add';
+    else if (el.classList.contains('nvall')) text = on ? '✓ All in Study Desk' : 'Add all to Study Desk';
     else if (el.hasAttribute('data-lt-addto')) text = on ? '✓ In study' : '+ Add here';
     else text = on ? '✓ Study Desk' : '+ Study Desk';
     if (el.textContent !== text || el.children.length) el.textContent = text;
