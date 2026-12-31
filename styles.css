@@ -2414,3 +2414,32 @@ html body .reader .v .t :is(.pn,.plk):not(.rl):not(.rl *){color:var(--reader-lin
 html body .reader .v .t .sw:not(.rl):not(.rl *){color:var(--ink)!important}
 html body .reader .v .t :is(.pn,.plk,.sw){text-decoration-line:underline!important;text-decoration-style:dotted!important;text-decoration-color:var(--reader-link)!important;text-underline-offset:4px}
 html body :is(.vpt,.vq,.mpq,.pcquote,.fi) :is(.pn,.plk,.sw):not(.rl):not(.rl *){color:var(--ink)!important;text-decoration-color:currentColor!important}
+
+/* 0.1.99 Reader on-demand About and flat app controls */
+html body .reader h1.chap{margin:6px 0 2px}
+html body .reader .chapabout{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:42px;margin:0;padding:0 10px;border:0;border-radius:8px;background:none;box-shadow:none;color:inherit;font:inherit;cursor:pointer}
+html body .reader .rabout,.rabout{padding:48px 0 8px}
+html body .reader a.banner.rwbox{box-sizing:border-box;display:flex;align-items:center;justify-content:flex-start;gap:7px;width:100%;min-height:40px;margin:2px 0 8px;padding:6px 2px;border:0;border-bottom:1px solid #d9b56a33;border-radius:0;background:none;box-shadow:none;color:#d9b56a;font:500 13px/1.2 var(--sans);text-decoration:none}
+html body .reader .rwbox svg{width:13px;height:13px;flex:none;fill:currentColor;stroke:none}
+html[data-color-mode="light"] body .reader .rwbox{color:#805b18}
+html body .reader .wscene{position:relative;display:inline-flex;align-items:center;gap:4px;box-sizing:border-box;min-height:40px;margin:0 0 0 4px;padding:0 9px;border:0;border-radius:8px;background:transparent;box-shadow:none;color:var(--gold2,#d9b56a);font:500 11px/1 var(--sans);vertical-align:middle;white-space:nowrap}
+html body .reader .wscene:before{content:"";position:absolute;inset:8px 0;border:1px solid #d9b56a77;border-radius:8px;background:#d9b56a14;pointer-events:none}
+
+html body :is(button,a):is(.cog,.gq,.pi,.feelreplay,.dkadd,.chctl>button,.plinfo>summary,.chinfo>summary,.thdot,.dkplus):not(.x):not(.xclose){
+ box-sizing:border-box;min-width:40px;min-height:40px;padding:8px;border:0!important;border-radius:8px!important;background:transparent!important;box-shadow:none!important;align-items:center;justify-content:center}
+html body :is(summary):is(.chinfo > summary,.plinfo > summary){border:0!important;border-radius:8px!important;background:none!important;box-shadow:none!important}
+html body .chinfo>summary::before{display:none}
+html body :is(.cog,.gq){width:40px;height:40px;flex:none;color:var(--gold,#d9b56a);opacity:1;font-size:17px}
+html body :is(button,a):is(.cog,.gq,.pi,.dkplus):not(.x):hover{background:#d9b56a14!important}
+html body :is(.cog,.gq,.pi):focus-visible{outline:2px solid #d9b56a;outline-offset:-2px}
+html body .banner .pl{width:20px;height:20px;background:none;border:0;border-radius:0;color:#d9b56a;box-shadow:none}
+html body :is(button,a).btn:not(.x):not(.xclose),
+html body button:is(.fip,.chip,.pickb,.rttog,.hmode-btn),
+html body a:is(.fip,.chip),
+html body .seg,
+html body .seg button{border-radius:8px!important}
+html body :is(button,a).btn:not(.x):not(.xclose){box-sizing:border-box;min-height:40px}
+html body .reader .rbar :is(.pickb,.rttog,.seg button){border-radius:8px!important}
+html body .player .p-days button{border-radius:6px!important;background:#0b0a0866!important;border:1px solid transparent!important;box-shadow:none!important;position:relative}
+html body .player .p-days button.on{background:#d9b56a33!important;border-color:#d9b56a99!important;color:#f3dca6!important}
+html body .thstep a{border-radius:8px!important;background:transparent!important}
