@@ -61,7 +61,7 @@ function gateOk(idx,kind,id){
 }
 async function timothyPack(idx){
  const t=idx&&idx.timothy;if(!t)return null;
- const [J,T,P]=await Promise.all([opt(t.journeys),opt(t.themes),opt(t.plans)]);
+ const [J,T]=await Promise.all([opt(t.journeys),opt(t.themes)]);const P=null;
  return {J,T,P};
 }
 function coverFor(steps){const sc=steps.find(s=>s.sceneId);return sc?{scene:sc.sceneId}:null}
@@ -89,10 +89,21 @@ function adaptPlan(p){
  });
  return {id:p.id,title:p.title,blurb:p.blurb||'',tag:p.tag||'',days,timothy:true};
 }
+let JIDX=null,LOADP=null,PLANSP=null;
 async function load(){
  if(DATA)return DATA;
+ if(!LOADP)LOADP=loadBase().catch(e=>{LOADP=null;throw e});
+ return LOADP;
+}
+async function loadPlans(){
+ const D=await load();
+ if(!PLANSP)PLANSP=(async()=>{const t=JIDX&&JIDX.timothy;if(t&&t.plans){const P=await opt(t.plans);const pp=((P&&P.plans)||[]).filter(p=>gateOk(JIDX,'plans',p.id)).map(adaptPlan);if(pp.length)D.plans=D.plans.concat(pp);}return D;})().catch(e=>{PLANSP=null;throw e});
+ return PLANSP;
+}
+async function loadBase(){
+ if(DATA)return DATA;
  await books();
- const idx=await opt('data/journeys/index.json');
+ const idx=JIDX=await opt('data/journeys/index.json');
  const journeys=[];
  for(const e of (idx&&idx.journeys)||[]){
   const ok=reviewed(e)||(e.source==='converted-fear-not');
@@ -153,7 +164,7 @@ function current(){
  return cands[0]||null;
 }
 window.lw=window.lw||{};
-window.lw.journeys={current:()=>{if(DATA)return current();return null},ready:()=>load().then(()=>current()),emit};
+window.lw.journeys={current:()=>{if(DATA)return current();return null},ready:()=>{const st=state(),pg=planProg();const needs=Object.keys(st.p||{}).length||Object.keys(pg||{}).length;return (needs?loadPlans():load()).then(()=>current())},emit};
 window.dispatchEvent(new CustomEvent('lw:journeys-ready'));
 
 /* ---------- navigation ---------- */
@@ -165,7 +176,7 @@ function bar(pct){return '<span class="jy-bar" aria-hidden="true"><i style="widt
 
 // One deduplicated list of reading plans on #/plans.
 async function unifiedPlans(){
- const D=await load(),seen=new Set(),out=[];
+ const D=await loadPlans(),seen=new Set(),out=[];
  for(const P of D.plans){
   const title=String(P.title||'').trim().toLowerCase().replace(/^advent:\s*/,'');
   const key=title==='the coming of the king'?'advent':title;
@@ -183,7 +194,7 @@ window.LW_JOURNEYS_PLANS=async()=>{
 };
 
 async function hub(){
- const D=await load();const v=document.getElementById('view');
+ const D=await loadPlans();const v=document.getElementById('view');
  const cards=D.journeys.map(J=>{
   const p=jprog(J.id),total=J.steps.length,done=(p.done||[]).length,pct=Math.round(done*100/total);
   const complete=done>=total&&total>0;
@@ -234,15 +245,30 @@ async function journey(id,entry){
 let SCENES=null,PLACES=null;
 function sceneTitle(id){const x=SCENES&&SCENES.find(s=>s.id===id);return x?x.title:id}
 async function placeName(id){if(!PLACES){PLACES={};const d=await opt('data/places.json');for(const p of (d&&(d.places||d))||[])PLACES[p.id]=p.name;const a=await opt('data/people-places/places-additions.json');for(const p of (a&&a.places)||[])if(p&&p.id&&!PLACES[p.id])PLACES[p.id]=p.name}return PLACES[id]||id}
-async function existingHTML(ec){
+const deskToggle=keys=>{keys=[...new Set(keys.filter(Boolean).map(String))];return keys.length?'<button type="button" class="dk-toggle jy-card-desk" data-desk-ref="'+esc(keys.join(';'))+'">+ Study Desk</button>':''};
+const normText=t=>String(t||'').replace(/\s+/g,' ').trim();
+function singleVerse(p,labels){
+ if(!p)return p;
+ const links=[...p.querySelectorAll(':scope > a.jy-vn')];
+ if(links.length!==1)return p;
+ const label=normText(links[0].textContent);
+ if(labels.some(x=>normText(x)===label)){links[0].remove();p.classList.add('jy-v-single')}
+ return p;
+}
+async function existingHTML(ec,shown=[]){
  if(!ec||!ec.data)return '';
  const D=await opt(String(ec.data).replace(/^site\//,''));if(!D)return '';
  const list=(D[ec.section]||[]).filter(e=>(ec.entryIds||[]).includes(e.id));
  if(!list.length)return '';
- const card=e=>{const context=dedupeCommentary(e.context,(e.verses||[]).map(v=>v.kjv));return '<article class="jy-exist" id="fn-'+esc(e.id)+'"><h3>'+esc(e.title)+'</h3>'
-  +'<p class="jy-refs">'+(e.refs||[]).map(r=>'<a class="jy-ref" href="'+refHash(r)+'" data-desk-range="'+esc(r)+'">'+esc(refText(r))+'</a>').join('')+'</p>'
-  +(e.verses||[]).map(v=>'<p class="jy-v"><a class="jy-vn" href="'+refHash(v.ref)+'">'+esc(refText(v.ref))+'</a> <span>'+esc(v.kjv)+'</span></p>').join('')
-  +(context?'<p class="jy-p">'+prose(context)+'</p>':'')+'</article>'};
+ const seen=new Set(shown.map(normText));
+ const card=e=>{const context=dedupeCommentary(e.context,(e.verses||[]).map(v=>v.kjv));
+  const vv=(e.verses||[]).filter(v=>{const t=normText(v.kjv);if(seen.has(t))return false;seen.add(t);return true});
+  const refs=(e.refs||[]).length?(e.refs||[]):(e.verses||[]).map(v=>v.ref);
+  let body=vv.map(v=>'<p class="jy-v"><a class="jy-vn" href="'+refHash(v.ref)+'" data-dkd="1">'+esc(refText(v.ref))+'</a> <span>'+esc(v.kjv)+'</span></p>').join('');
+  if(vv.length===1&&refs.length===1&&refText(vv[0].ref)===refText(refs[0]))body='<p class="jy-v jy-v-single"><span>'+esc(vv[0].kjv)+'</span></p>';
+  return '<article class="jy-exist" id="fn-'+esc(e.id)+'"><h3>'+esc(e.title)+'</h3>'
+  +'<p class="jy-refs">'+(e.refs||[]).map(r=>'<a class="jy-ref" href="'+refHash(r)+'" data-dkd="1" data-desk-range="'+esc(r)+'">'+esc(refText(r))+'</a>').join('')+deskToggle(refs)+'</p>'
+  +body+(context?'<p class="jy-p">'+prose(context)+'</p>':'')+'</article>'};
  return '<section class="jy-existing"><h2 class="jy-h2">The story of Timothy</h2>'+list.map(card).join('')+'</section>';
 }
 
@@ -266,8 +292,12 @@ async function step(id,n){
  const template=document.createElement('template');template.innerHTML=verses;
  const passageTexts=[...template.content.querySelectorAll('.jy-v > span')].map(e=>e.textContent);
  const commentary={};
+ const mainRefs=s.refs.map(r=>typeof r==='string'?r:r.b+'.'+r.c+(r.v1?'.'+r.v1+(r.v2>r.v1?'-'+r.v2:''):''));
+ const mainLabels=s.refs.map(r=>typeof r==='string'?refText(r):rLabel(r));
+ const mainVerses=[...template.content.querySelectorAll('.jy-v')];
+ if(mainVerses.length===1){singleVerse(mainVerses[0],mainLabels);verses=template.innerHTML;}
  for(const k of ['framing','intro','fearMoment','godsAnswer','note','context'])commentary[k]=dedupeCommentary(typeof s[k]==='string'?s[k]:'',passageTexts);
- const existing=s.existingContent?await existingHTML(s.existingContent):'';
+ const existing=s.existingContent?await existingHTML(s.existingContent,passageTexts):'';
  const stops=[];
  for(const st of s.stops||[]){
   if(st.kind==='scene')stops.push('<a class="jy-stop scene" href="#/scene/'+esc(st.id)+'"'+bg(st.id)+'><span><small>Scene</small><b>'+esc(st.title||sceneTitle(st.id))+'</b></span><i>▶</i></a>');
@@ -280,7 +310,7 @@ async function step(id,n){
   +bar(Math.round(done.size*100/total))
   +'<article class="jy-passage"><p class="jy-group">'+esc(s.group||'Passage')+(s.testament?' · '+(s.testament==='OT'?'Old Testament':'New Testament'):'')+'</p>'
   +'<h1 class="jy-title">'+esc(s.title)+'</h1>'
-  +'<p class="jy-refs">'+s.refs.map(r=>{const k=typeof r==='string'?r:r.b+'.'+r.c+(r.v1?'.'+r.v1+(r.v2>r.v1?'-'+r.v2:''):'');return '<button type="button" class="dk-toggle" data-desk-ref="'+esc(k)+'">+ Study Desk</button>';}).map((b,i)=>{const r=s.refs[i];return(typeof r==='string'?'<a class="jy-ref" href="'+refHash(r)+'" data-desk-range="'+esc(r)+'">'+esc(refText(r))+'</a>':'<a class="jy-ref" href="'+rHash(r)+'" data-desk-range="'+esc(r.b+'.'+r.c+(r.v1?'.'+r.v1+(r.v2>r.v1?'-'+r.v2:''):''))+'">'+esc(rLabel(r))+'</a>')+b;}).join('')+'</p>'
+  +'<p class="jy-refs">'+mainRefs.map((r,i)=>'<a class="jy-ref" href="'+(typeof s.refs[i]==='string'?refHash(r):rHash(s.refs[i])) +'" data-dkd="1" data-desk-range="'+esc(r)+'">'+esc(mainLabels[i])+'</a>').join('')+deskToggle(mainRefs)+'</p>'
   +'<div class="jy-vs">'+verses+'</div>'
   +(commentary.framing?'<p class="jy-p">'+prose(commentary.framing)+'</p>':'')
   +(commentary.intro?'<p class="jy-p">'+prose(commentary.intro)+'</p>':'')
@@ -322,7 +352,10 @@ async function theme(id){
  await Promise.all([...new Set(t.stops.map(s=>R(s).b))].map(async b=>{kjv[b]=await kjvBook(b)}));
  const row=s=>{const r=R(s);const v1=r.v1||1;const ch=kjv[r.b]&&kjv[r.b].ch[r.c-1]||[];let txt='';
   if(r.v1&&r.v2>r.v1)txt=ch.slice(v1-1,r.v2).join(' ');else txt=ch[v1-1]||'';
-  return '<a class="jy-tstop" data-ach-theme="'+esc(t.id)+'" href="'+rHash(r)+'"><b>'+esc(rLabel(r))+(s.typological?' <small>Typology</small>':'')+'</b>'+(txt?'<span>'+esc(txt)+'</span>':'')+(s.note?'<em>'+esc(s.note)+'</em>':'')+'</a>'};
+  const key=r.b+'.'+r.c+(r.v1?'.'+r.v1+(r.v2>r.v1?'-'+r.v2:''):'');
+  const attrs=' data-ach-theme="'+esc(t.id)+'" href="'+rHash(r)+'" data-dkd="1"';
+  return '<article class="jy-tcard"><header class="jy-cardhead"><a class="jy-tstop jy-thead"'+attrs+'><b>'+esc(rLabel(r))+(s.typological?' <small>Typology</small>':'')+'</b></a>'+deskToggle([key])+'</header>'
+   +(txt||s.note?'<a class="jy-tstop jy-tbody"'+attrs+'>'+(txt?'<span>'+esc(txt)+'</span>':'')+(s.note?'<em>'+esc(s.note)+'</em>':'')+'</a>':'')+'</article>'};
  const ot=t.stops.filter(s=>OT.has(R(s).b)),nt=t.stops.filter(s=>!OT.has(R(s).b));
  const q=t.title.replace(/^The /i,'');
  v.innerHTML='<section class="page jy jy-themeview">'+xbtn('#/journeys','Close')
@@ -373,7 +406,7 @@ function spanDeskRef(x){
 function spanLinks(list){return spans(list).map(x=>'<span class="jy-dayref"><a class="jy-ref" data-desk-range="'+esc(spanDeskRef(x))+'" href="#/read/'+x.b+'/'+x.c+(x.v1?'/'+x.v1:'')+'">'+esc(spanLabel(x))+'</a></span>').join('')}
 
 async function plan(id){
- const D=await load();const P=D.plans.find(x=>x.id===id);const v=document.getElementById('view');
+ const D=await loadPlans();const P=D.plans.find(x=>x.id===id);const v=document.getElementById('view');
  if(!P){location.replace('#/journeys');return}
  const d=new Set(planDays(id)),total=P.days.length;
  const all=[];for(const day of P.days){for(const r of day.r||[]){const n=normRef(r);if(n)all.push(n)}}
@@ -435,7 +468,6 @@ async function route(){
 addEventListener('hashchange',()=>setTimeout(route,0));
 addEventListener('DOMContentLoaded',()=>setTimeout(route,0));
 if(document.readyState!=='loading')setTimeout(route,0);
-load().then(()=>{});
 
 document.addEventListener('click',e=>{
  const b=e.target.closest('[data-jy-back]');

@@ -1,5 +1,5 @@
-import { recordExpansion, evaluateExpansion, backfillExpansion, readerBegin, readerRendered, clearExpansionCache, parseRef, testament } from './ach-expansion.js?v=0.1.126-ae85ff2c';
-import * as ENT from './ent.js?v=0.1.126-ae85ff2c';
+import { recordExpansion, evaluateExpansion, backfillExpansion, readerBegin, readerRendered, clearExpansionCache, parseRef, testament } from './ach-expansion.js?v=0.1.127-641b3d4b';
+import * as ENT from './ent.js?v=0.1.127-641b3d4b';
 /* Living Word — Achievements & Cosmetic FX Unlocks (offline, localStorage only) */
 /* RC test mode: set emberAlwaysOn to false to restore the achievement unlock gate. */
 window.lw = window.lw || {};
@@ -962,6 +962,37 @@ export function handleRewardsClick(btn) {
 }
 
 /* ---------- Achievements Grid UI (#/achievements) ---------- */
+
+function rewardLockedOn(rw) {
+  return !!(rw && rw.id === 'ambience-flame' && window.lw && window.lw.fx && window.lw.fx.emberAlwaysOn);
+}
+function rewardUseHtml(rw) {
+  const locked = rewardLockedOn(rw);
+  const on = locked || isRewardEnabled(rw.id);
+  return '<div class="ach-rw-use">'
+    + '<button type="button" class="btn' + (on ? ' gold' : '') + '" data-ach-use="' + esc(rw.id) + '" role="switch" aria-checked="' + (on ? 'true' : 'false') + '"'
+    + (locked ? ' disabled aria-disabled="true"' : '') + '>Use this reward: ' + (on ? 'On' : 'Off') + (locked ? ' · always on' : '') + '</button>'
+    + '<div class="ach-fx-prev' + (on ? ' on' : '') + '" data-fx="' + esc(rw.id) + '" aria-hidden="true"><span></span><i></i></div>'
+    + '</div>';
+}
+function syncRewardUse(btn) {
+  const id = btn.dataset.achUse;
+  const rw = DATA && DATA.rewards.find(r => r.id === id);
+  if (!rw) return;
+  const locked = rewardLockedOn(rw);
+  if (!locked) toggleReward(id);
+  const on = locked || isRewardEnabled(id);
+  btn.textContent = 'Use this reward: ' + (on ? 'On' : 'Off') + (locked ? ' · always on' : '');
+  btn.setAttribute('aria-checked', on ? 'true' : 'false');
+  btn.classList.toggle('gold', on);
+  const prev = btn.parentElement && btn.parentElement.querySelector('.ach-fx-prev');
+  if (prev) {
+    prev.classList.toggle('on', on);
+    prev.classList.remove('play');
+    if (on && !REDUCE_MOTION()) { void prev.offsetWidth; prev.classList.add('play'); }
+  }
+}
+
 function openDetail(achId) {
   if (!DATA) return;
   const ach = DATA.achievements.find(a => a.id === achId);
@@ -999,13 +1030,19 @@ function openDetail(achId) {
         ? '<div class="ach-actions"><a class="btn" href="' + esc(ach.route) + '">Go to this activity</a></div>'
         : '<div class="ach-actions"><a class="btn" href="' + esc(ach.route) + '"><span aria-hidden="true">🔒</span> ' + esc(tierLabel(ach.tier)) + '</a></div>') : '')
     + '<div class="ach-actions">'
-    + (rw && unlocked ? '<a class="btn gold" href="#/settings" data-ach-close>Manage in Settings</a>' : '')
+    + (rw && unlocked ? rewardUseHtml(rw) : '')
     + '<button type="button" class="btn" data-ach-close>Done</button>'
     + '</div></div>';
   const img = m.querySelector('img');
   img.addEventListener('error', () => { img.src = fallbackSealSvg(ach.seal); }, { once: true });
   m.hidden = false;
+  m.dataset.route = location.hash;
   if (C && C.pushPanel) C.pushPanel();
+}
+
+function dismissDetail() {
+  const m = document.getElementById('ach-modal');
+  if (m && !m.hidden) m.hidden = true;
 }
 
 function closeDetail() {
@@ -1017,6 +1054,7 @@ function closeDetail() {
 }
 
 export async function achievementsRoute() {
+  dismissDetail();
   await loadData();
   backfill();
   const st = loadState();
@@ -1098,7 +1136,7 @@ export async function achievementsRoute() {
     + '</div>'
     + (DATA.tiers ? '<div class="ach-filters" aria-label="Filter by edition">' + DATA.tiers.map(t => fltBtn('tier:' + t.id, esc(tierLabel(t.id)))).join('') + '</div>' : '')
     + sectionsHtml
-    + '<div class="row l" style="margin-top:16px"><a class="btn" href="#/settings">Manage Rewards in Settings</a></div>'
+    + '<div class="row l" style="margin-top:16px"><a class="btn" href="#/settings/rewards">Manage Rewards in Settings</a></div>'
     + '</section>';
 
   C.view.querySelectorAll('.ach-seal-img').forEach(img => {
@@ -1127,9 +1165,19 @@ export function initAchievements(ctx) {
   }).catch(() => {});
 
   addEventListener('hashchange', () => {
-    closeDetail();
+    dismissDetail();
     setTimeout(syncReaderAmbience, 60);
   });
+  addEventListener('popstate', () => {
+    const m = document.getElementById('ach-modal');
+    if (m && !m.hidden && (m.dataset.route !== location.hash || !(history.state && history.state.panel))) dismissDetail();
+  });
+  document.addEventListener('click', e => {
+    const m = document.getElementById('ach-modal');
+    if (!m || m.hidden) return;
+    const a = e.target.closest && e.target.closest('a[href^="#/"]');
+    if (a && !a.hasAttribute('data-ach-close')) dismissDetail();
+  }, true);
 
   addEventListener('scroll', () => {
     if (!(location.hash || '').startsWith('#/read/') || !lastReadChKey) return;
@@ -1153,6 +1201,8 @@ export function initAchievements(ctx) {
       openDetail(op.dataset.achOpen);
       return;
     }
+    const use = e.target.closest && e.target.closest('[data-ach-use]');
+    if (use) { syncRewardUse(use); return; }
     const cl = e.target.closest && e.target.closest('[data-ach-close]');
     if (cl) {
       closeDetail();

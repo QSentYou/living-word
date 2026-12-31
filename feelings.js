@@ -1,6 +1,6 @@
-import {drawLoopFx,MOOD_FX,LOOP_S as FX_LOOP_S} from './livingfx.js?v=0.1.126-ae85ff2c';
+import {drawLoopFx,MOOD_FX,LOOP_S as FX_LOOP_S} from './livingfx.js?v=0.1.127-641b3d4b';
 /* QF-91 Living Word: "What I'm feeling" verse finder + share image (still + Dawn Break / Living Scene animation). Offline. */
-import { addToDesk, hasDeskItem } from './desk.js?v=0.1.126-ae85ff2c';
+import { addToDesk, hasDeskItem } from './desk.js?v=0.1.127-641b3d4b';
 
 const LS = { get(k){try{return localStorage.getItem(k)}catch(e){return null}}, set(k,v){try{localStorage.setItem(k,v)}catch(e){}} };
 const J = (k, d) => { try { const v = JSON.parse(LS.get(k)); return v == null ? d : v; } catch (e) { return d; } };
@@ -372,6 +372,10 @@ async function paintResults(){
   out.innerHTML = tabs + '<section class="feelcard" data-feel="' + esc(f.id) + '" data-mood="' + esc(f.mood) + '"><p class="eyebrow">' + esc(mood ? mood.label : f.mood.replace(/-/g, ' ')) + '</p><h3 class="feelname">' + esc(f.label) + '</h3><p class="dim tiny">Tap up to 3 verses to make a share image.</p><div class="feelvs">'
     + vs.map(v => '<div class="feelv' + (F.sel.includes(v.ref) ? ' on' : '') + '"><button type="button" class="feelpick" data-feelpick="' + esc(v.ref) + '" aria-pressed="' + F.sel.includes(v.ref) + '"><span class="feelck" aria-hidden="true"></span><span class="feelvt"><b>' + esc(v.label) + '</b><span>' + esc(v.text) + '</span></span></button><button type="button" class="dkadd" data-dkadd="' + esc(v.ref) + '" aria-label="Add ' + esc(v.label) + ' to Study Desk" title="Add to Study Desk">' + DESK_SVG + '</button></div>').join('')
     + '</div>' + (vs.length ? '<p class="feel-read"><a class="btn sm" data-tgo data-ach-feel-read="' + esc(f.id) + '" href="#/read/' + esc(vs[0].ref.split('.').slice(0, 3).join('/')) + '" style="display:inline-flex;align-items:center;min-height:44px">Read ' + esc(vs[0].label) + ' in context</a></p>' : '') + '</section>';
+  const heading=e.querySelector('.feelhd h2'),inner=out.querySelector('.feelname');
+  if(heading&&inner){
+    if(heading.textContent.trim()!=="What I'm feeling"){heading.textContent=f.label;inner.remove();}
+  }
   updateBar();
 }
 function updateBar(){ const e = el(), bar = e.querySelector('.feelbar'); if (!bar) return; bar.hidden = !F.sel.length; bar.querySelector('.feelcnt').textContent = F.sel.length + ' of 3 chosen'; }
@@ -562,6 +566,111 @@ function decorateShare(root){
 /* ---------- Study Desk buttons everywhere a verse appears ---------- */
 const REF_HREF = /^#\/read\/([1-3]?[A-Za-z]+)\/(\d+)\/(\d+)/;
 function deskBtn(ref, label){ const b = document.createElement('button'); b.type = 'button'; b.className = 'dkadd'; b.dataset.dkadd = ref; b.dataset.deskRef = ref; b.setAttribute('aria-label', 'Add ' + (label || 'verse') + ' to Study Desk'); b.title = 'Add to Study Desk'; b.innerHTML = DESK_SVG; return b; }
+const DESK_ANY = '.xrdk,[data-dkadd],[data-ps-desk],[data-desk-ref]';
+function deskCard(a){
+ return a.closest('.jy-passage,.jy-exist,.jy-tcard,.jy-day,.pass,article,li,blockquote,details,.pcquote');
+}
+function labeledDesk(btn){
+ btn.classList.remove('dkadd','dk-toggle-compact');
+ btn.classList.add('dk-toggle');
+ btn.textContent='+ Study Desk';
+ btn.querySelectorAll('svg').forEach(x=>x.remove());
+ return btn;
+}
+function proseHost(a){
+ const p=a.parentElement;
+ if(!p)return false;
+ if(a.closest('.thref-hd,.xr,.fiv,.jy-dayref,.jy-refs,.pref,.dklinks') || p.matches('h1,h2,h3,h4,h5,h6'))return false;
+ if(p.matches('p,cite,blockquote,figcaption,li,dd,td,span,em,i,small,q')){
+   const own=[...p.childNodes].filter(n=>n!==a);
+   return own.some(n=>(n.textContent||'').trim().length>0);
+ }
+ return [...p.childNodes].some(n=>n.nodeType===3&&n.textContent.trim().length>0);
+}
+function headerDesk(a,btn){
+ const card=deskCard(a);
+ if(card){
+   if(card.querySelector(DESK_ANY))return;
+   // Keep the control with the card's heading or citation reference.
+   const existingHeader=card.querySelector(':scope > .dk-cardhead,:scope > .jy-refs,:scope > .jy-cardhead');
+   labeledDesk(btn);
+   if(existingHeader){existingHeader.appendChild(btn);return;}
+   const heading=card.querySelector(':scope > h2,:scope > h3,:scope > h4,:scope > h5');
+   const head=document.createElement(card.matches('p,cite,span')?'span':'div');
+   head.className='dk-cardhead';
+   if(heading){
+     heading.insertAdjacentElement('beforebegin',head);
+     head.append(heading,btn);
+   }else{
+     // Create a separate card header containing the first reference and its toggle.
+     const ref=document.createElement('a');
+     ref.href=a.getAttribute('href') || ('#/read/' + String(btn.dataset.deskRef||'').split('.').join('/'));
+     ref.dataset.dkd='1';
+     ref.className='dk-cardref';
+     ref.textContent=refLabelForDesk(btn.dataset.deskRef)||a.textContent.trim();
+     head.append(ref,btn);
+     card.prepend(head);
+   }
+   return;
+ }
+ // Theme journeys already provide one toggle on every verse card.
+ if(a.closest('.jy-themeview,.jy-player'))return;
+ // Citations outside a card belong to the nearest section or page heading.
+ const section=a.closest('#view .page,#view > *,#sheet .sbody,#modal > *,#sheet');
+ if(section){
+   let head=[...section.children].find(x=>x.classList.contains('dk-cardhead'));
+   if(head || section.querySelector(':scope > h1 [data-desk-ref]'))return;
+   labeledDesk(btn);
+   head=document.createElement('div');head.className='dk-cardhead';
+   const ref=document.createElement('a');ref.href=a.getAttribute('href') || ('#/read/' + String(btn.dataset.deskRef||'').split('.').join('/'));ref.dataset.dkd='1';ref.className='dk-cardref';
+   ref.textContent=refLabelForDesk(btn.dataset.deskRef)||a.textContent.trim();
+   head.append(ref,btn);
+   const h=section.querySelector(':scope > h1');
+   if(h)h.insertAdjacentElement('afterend',head);
+   else a.parentElement.insertAdjacentElement('beforebegin',head);
+ }
+}
+function refLabelForDesk(ref){
+ const [b,c,v]=String(ref||'').split('.');
+ let name=b;
+ try{const x=BOOKS && BOOKS[b];if(typeof x==='string')name=x;else if(x&&x.name)name=x.name;}catch(e){}
+ if(b==='Ps')name='Psalm';
+ return name?name+' '+c+(v?':'+v.replace('-', '–'):''):'';
+}
+function placeAutoDesk(a,btn){
+ // Existing journey cards own one toggle in their header.
+ const journey=a.closest('.jy');
+ if(journey){
+   const card=a.closest('article,.jy-passage,.jy-exist,.jy-tcard,.jy-day,.pass,li');
+   if(card&&card.querySelector(DESK_ANY))return;
+ }
+ if(a.closest('.thref-hd,.xr,.fiv')){a.insertAdjacentElement('afterend',btn);return;}
+ const reading=a.closest('.jy-dayref');
+ if(reading){
+   const day=reading.closest('.jy-day');
+   if(day&&day.querySelector(DESK_ANY))return;
+   reading.appendChild(btn);return;
+ }
+ if(proseHost(a)){
+   // Don't duplicate the same passage in a second header on the same page.
+   headerDesk(a,btn);return;
+ }
+ const display=getComputedStyle(a).display;
+ if(['block','flex','grid','list-item'].includes(display) && a.parentElement){
+   const parent=a.parentElement;
+   const ps=getComputedStyle(parent);
+   // A parent that is already a horizontal row keeps its existing arrangement.
+   const horizontal=(ps.display.includes('flex')&&!ps.flexDirection.startsWith('column'));
+   if(horizontal){a.insertAdjacentElement('afterend',btn);return;}
+   const row=document.createElement(parent.matches('p,span,cite')?'span':'div');
+   row.className='dk-toggle-row dk-auto-row';
+   a.insertAdjacentElement('beforebegin',row);
+   labeledDesk(btn);
+   row.append(a,btn);
+   return;
+ }
+ a.insertAdjacentElement('afterend',btn);
+}
 function decorateDesk(root){
   if (document.body.classList.contains('standalone')) return;
   const scope = root && root.querySelectorAll ? root : document;
@@ -570,24 +679,20 @@ function decorateDesk(root){
     const m = REF_HREF.exec(a.getAttribute('href') || ''); if (!m) return;
     a.dataset.dkd = '1';
     const host = a.closest('.thref-hd,.xr,.fiv') || a.parentElement;
-    if (host && host.querySelector('.xrdk,[data-dkadd],[data-ps-desk],[data-desk-ref]')) return;
-    const btn = deskBtn(a.getAttribute('data-desk-range') || (m[1] + '.' + m[2] + '.' + m[3]), a.textContent.trim());
-    const reading = a.closest('.jy-dayref');
-    if (reading) reading.appendChild(btn);
-    else if (a.closest('.jy-player, .jy-planview, .page.pset') && a.parentElement && a.parentElement.matches('.jy-p,.dvb,.dvpr,.meaning,.reading-note')) {
-      // Keep commentary text in normal flow; put its controls on a separate action row.
-      let actions = a.parentElement.querySelector(':scope > .reading-ref-action');
-      if (!actions) {
-        actions = document.createElement('span');
-        actions.className = 'reading-ref-action';
-        a.parentElement.appendChild(actions);
-      }
-      actions.appendChild(btn);
-    } else a.insertAdjacentElement('afterend', btn);
+    if (host && host.querySelector(DESK_ANY)) return;
+    const journeyCard=a.closest('.jy article,.jy .jy-day,.jy .pass,.page.pset > .pass');
+    if(journeyCard&&journeyCard.querySelector(DESK_ANY))return;
+    const hm=a.getAttribute('href').match(/^#\/read\/[^/]+\/\d+\/(\d+)-(\d+)/);
+    const ref=a.getAttribute('data-desk-range') || (m[1]+'.'+m[2]+'.'+m[3]+(hm&&+hm[2]>+hm[1]?'-'+hm[2]:''));
+    const btn=deskBtn(ref,a.textContent.trim());
+    placeAutoDesk(a,btn);
   });
   scope.querySelectorAll('button.cref[data-b]').forEach(bt => {
     if (bt.dataset.dkd) return; bt.dataset.dkd = '1';
     const ref = bt.dataset.b + '.' + bt.dataset.c + '.' + bt.dataset.v;
+    const card=deskCard(bt);
+    if(card&&card.querySelector(DESK_ANY))return;
+    if(proseHost(bt)){headerDesk(bt,deskBtn(ref,bt.textContent.trim()));return;}
     bt.insertAdjacentElement('afterend', deskBtn(ref, bt.textContent.trim()));
   });
   scope.querySelectorAll('.scard .sbody').forEach(sb => {
@@ -639,7 +744,7 @@ async function openShared(r, fid){
   e.hidden = false; document.body.classList.add('feelon'); e.scrollTop = 0;
   e.innerHTML = '<div class="feelwrap feelshared"><div class="feelhd"><span class="feelback" aria-hidden="true"></span><h2>Shared with you</h2><button type="button" class="feelx" data-sharedclose aria-label="Close">' + X_SVG + '</button></div>'
     + '<div class="feelbody"><section class="feelcard sharedcard">' + (fl ? '<p class="eyebrow">' + esc(fl.label) + '</p>' : '')
-    + (ok.length ? ok.map(v => '<div class="feelv sharedv"><div class="feelvt"><b>' + esc(v.label) + ' <small>KJV</small></b><span>' + esc(v.text) + '</span></div><button type="button" class="dkadd" data-dkadd="' + esc(v.ref.split('.').slice(0, 3).join('.')) + '" aria-label="Add ' + esc(v.label) + ' to Study Desk" title="Add to Study Desk">' + DESK_SVG + '</button></div>').join('')
+    + (ok.length ? ok.map(v => '<div class="feelv sharedv"><div class="feelvt"><b>' + esc(v.label) + ' <small>KJV</small></b><span>' + esc(v.text) + '</span></div></div>').join('')
       : '<p class="sharedmiss">This shared link does not point to a verse we can show.</p>')
     + (bad.length && ok.length ? '<p class="dim tiny">Some parts of this link could not be read.</p>' : '')
     + '<div class="feelexp">' + (first ? '<a class="btn gold" data-sharedread href="#/read/' + first.ref.split('.').slice(0, 3).join('/') + '">Open in Reader</a><button type="button" class="btn" data-shareddesk data-desk-tr="KJV" data-desk-ref="' + esc(ok.map(v => v.ref.split('.').slice(0, 3).join('.')).join(';')) + '">+ Study Desk</button>' : '<a class="btn gold" data-sharedread href="#/">Go to Living Word</a>') + '</div></section></div></div>';
@@ -663,7 +768,7 @@ function checkShared(){ const x = sharedFromHash(); if (!x) { lastShared = ''; r
 
 /* ---------- GET-THE-APP prompt (flags in store.js, both OFF by default) ---------- */
 let STORE = { android: { enabled: false, url: '' }, ios: { enabled: false, url: '' } };
-async function loadStore(){ try { const m = await import('./store.js?v=0.1.126-ae85ff2c'); if (m.STORE) STORE = Object.assign(STORE, m.STORE); } catch (e) {} if (window.LW_STORE_TEST) STORE = window.LW_STORE_TEST; }
+async function loadStore(){ try { const m = await import('./store.js?v=0.1.127-641b3d4b'); if (m.STORE) STORE = Object.assign(STORE, m.STORE); } catch (e) {} if (window.LW_STORE_TEST) STORE = window.LW_STORE_TEST; }
 function platform(){ const ua = navigator.userAgent || ''; if (/android/i.test(ua)) return 'android'; if (/iphone|ipad|ipod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) return 'ios'; return ''; }
 function inApp(){ try { if (matchMedia('(display-mode: standalone)').matches || navigator.standalone === true) return true; } catch (e) {} return !!(window.LW_APP || window.LWNative || window.AndroidBridge || /LivingWordApp/i.test(navigator.userAgent || '')); }
 const GA_WEEK = 7 * 864e5;

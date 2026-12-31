@@ -20,17 +20,72 @@ export async function guideRoute(){await loadGuide();const v=C.view;v.innerHTML=
  const draw=()=>{if(!list.isConnected)return;const w=q.value.trim().toLowerCase();list.replaceChildren();let n=0;for(const c of G.cards){if(c.id==='guide')continue;const txt=(c.title+' '+c.line+' '+c.steps.join(' ')).toLowerCase();if(w&&!txt.includes(w))continue;list.appendChild(cardEl(c,true));n++}if(!n)list.appendChild(none)};
  q.addEventListener('input',draw);draw()}
 /* tour: a small card in the corner; never covers the middle of the screen */
-let tourEl=null;
-export async function startTour(force){await loadGuide();if(!force&&C.st.get('tour.done',false))return;if(!G.tour.length)return;let i=C.st.get('tour.step',0);if(force||i>=G.tour.length)i=0;
- if(tourEl)tourEl.remove();tourEl=el('aside','tour');tourEl.setAttribute('aria-label','Tour');document.body.appendChild(tourEl);
- const draw=()=>{if(!tourEl||!tourEl.isConnected)return;C.st.set('tour.step',i);const s=G.tour[i];tourEl.replaceChildren();tourEl.appendChild(el('p','eyebrow','Tour '+(i+1)+' of '+G.tour.length));tourEl.appendChild(el('b','',s.title));tourEl.appendChild(el('p','',s.text));
+let tourEl=null,tourCleanup=null,tourStarting=false;
+export async function startTour(force){
+ if(!force&&(tourStarting||tourEl||C.st.get('tour.done',false)||C.st.get('tour.seen',false)))return;
+ if(!force)tourStarting=true;
+ try{await loadGuide();}finally{if(!force)tourStarting=false;}
+ if(!force&&(tourEl||C.st.get('tour.done',false)||C.st.get('tour.seen',false)))return;
+ if(!G.tour.length)return;
+ let i=0;
+ if(tourCleanup)tourCleanup();
+ if(tourEl)tourEl.remove();
+ tourEl=el('aside','tour');tourEl.setAttribute('aria-label','Tour');document.body.appendChild(tourEl);
+ C.st.set('tour.seen',true);
+ const panel=tourEl;
+ const draw=()=>{if(tourEl!==panel||!panel.isConnected)return;C.st.set('tour.step',i);const s=G.tour[i];panel.replaceChildren();panel.appendChild(el('p','eyebrow','Tour '+(i+1)+' of '+G.tour.length));panel.appendChild(el('b','',s.title));panel.appendChild(el('p','',s.text));
   const row=el('div','grow');const show=el('a','btn','Show me');show.href=s.go;row.appendChild(show);
   const nx=el('button','btn ghost',i<G.tour.length-1?'Next':'Done');nx.type='button';nx.addEventListener('click',()=>{if(i<G.tour.length-1){i++;draw()}else end()});row.appendChild(nx);
-  const sk=el('button','tskip','Skip tour');sk.type='button';sk.addEventListener('click',end);row.appendChild(sk);tourEl.appendChild(row)};
- const end=()=>{C.st.set('tour.done',true);C.st.set('tour.step',0);if(tourEl){tourEl.remove();tourEl=null}};draw()}
+  const sk=el('button','tskip','Skip tour');sk.type='button';sk.addEventListener('click',end);row.appendChild(sk);panel.appendChild(row)};
+ const cleanup=()=>{document.removeEventListener('pointerdown',outside,true);document.removeEventListener('click',outsideClick,true);document.removeEventListener('keydown',key,true);removeEventListener('hashchange',end);if(tourCleanup===cleanup)tourCleanup=null;};
+ function end(){if(tourEl!==panel)return;C.st.set('tour.done',true);C.st.set('tour.step',0);cleanup();panel.remove();tourEl=null;}
+ function outside(e){if(tourEl===panel&&!panel.contains(e.target))end();}
+ function outsideClick(e){
+   if(tourEl!==panel)return;
+   if(e.target.closest&&e.target.closest('.tour a')){setTimeout(end,0);return;}
+   if(!panel.contains(e.target))end();
+ }
+ function key(e){if(e.key==='Escape')end();}
+ document.addEventListener('pointerdown',outside,true);
+ document.addEventListener('click',outsideClick,true);
+ document.addEventListener('keydown',key,true);
+ addEventListener('hashchange',end);
+ tourCleanup=cleanup;
+ draw();
+}
 export function tourOpen(){return !!tourEl}
 /* one-time hints in the Reader, shown in the page flow */
-export async function readerHints(view){await loadGuide();const host=view.querySelector('.verses');if(!host)return;
- const show=(k)=>{const p=el('div','ghint');p.appendChild(el('span','',G.hints[k]));const b=el('button','tskip','Got it');b.type='button';b.addEventListener('click',()=>{C.st.set('hint.'+k,true);p.remove()});p.appendChild(b);host.parentNode.insertBefore(p,host)};
+export async function readerHints(view){syncReaderTips();await loadGuide();const host=view.querySelector('.verses');if(!host)return;
+ const show=(k)=>{const p=el('div','ghint');p.appendChild(el('span','',G.hints[k]));const b=el('button','tskip','Got it');b.type='button';b.addEventListener('click',()=>{C.st.set('hint.'+k,true);p.remove();syncReaderTips()});p.appendChild(b);host.parentNode.insertBefore(p,host);syncReaderTips()};
  if(!C.st.get('hint.verse',false))return show('verse');
  if(!C.st.get('hint.place',false)&&view.querySelector('.plk'))show('place')}
+
+const shortLandscape=matchMedia('(orientation: landscape) and (max-height: 520px)');
+function syncReaderTips(){
+ document.querySelectorAll('#view .reader').forEach(reader=>{
+  let box=reader.querySelector(':scope > .reader-tips');
+  const tips=[...reader.querySelectorAll(':scope > .rtip,:scope > .ghint')];
+  if(shortLandscape.matches){
+   if(!tips.length&&!box)return;
+   if(!box){
+    box=el('details','reader-tips');
+    box.appendChild(el('summary','','Tips'));
+    const anchor=reader.querySelector(':scope > h1.chap')||tips[0];
+    anchor.insertAdjacentElement('beforebegin',box);
+   }
+   tips.forEach(t=>box.appendChild(t));
+   if(!box.querySelector('.rtip,.ghint'))box.remove();
+  }else if(box){
+   const verses=reader.querySelector(':scope > .verses');
+   const chap=reader.querySelector(':scope > h1.chap');
+   [...box.querySelectorAll('.rtip,.ghint')].forEach(t=>{
+    if(t.matches('.rtip')&&chap)chap.insertAdjacentElement('beforebegin',t);
+    else if(verses)verses.insertAdjacentElement('beforebegin',t);
+    else box.insertAdjacentElement('beforebegin',t);
+   });
+   box.remove();
+  }
+ });
+}
+shortLandscape.addEventListener('change',syncReaderTips);
+export {syncReaderTips};

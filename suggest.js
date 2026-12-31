@@ -1,5 +1,5 @@
-import {SermonCard} from './sermoncard.js?v=0.1.126-ae85ff2c';
-import {loadTreeLinks,treeLink} from './treelinks.js?v=0.1.126-ae85ff2c';
+import {SermonCard} from './sermoncard.js?v=0.1.127-641b3d4b';
+import {loadTreeLinks,treeLink} from './treelinks.js?v=0.1.127-641b3d4b';
 /* Live offline suggestions for universal Search and the Study Desk. */
 const V=new URL(import.meta.url).search;
 const esc=s=>String(s??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
@@ -419,6 +419,25 @@ document.addEventListener('keydown',e=>{
   panel.querySelector('#lwsg-'+active)?.scrollIntoView({block:'nearest'});return;
  }
  if(e.key==='Tab'){close();return}
+ if(e.key==='Enter'&&e.target.id==='sq'){
+  e.preventDefault();e.stopImmediatePropagation();
+  const el=e.target,q=el.value.trim();clearTimeout(timer);seq++;close();
+  if(!q)return;
+  el.dataset.shortSearch='';
+  if(q.length===1){
+   el.dataset.shortSearch='1';
+   const out=el.closest('.fi-universal')?.querySelector('.fires');
+   const info=el.closest('.fi-universal')?.querySelector('.sinfo');
+   if(out){out.innerHTML='<div class="sp2-empty"><p class="dim" role="status">Type at least two letters to search for Bible verses.</p></div>';delete out.dataset.sp2dirty;}
+   if(info)info.textContent='';
+   el.blur();return;
+  }
+  remember(q,null);el.blur();
+  const h='#/search/'+encodeURIComponent(q);
+  if(location.hash!==h)location.hash=h;
+  else el.form?.requestSubmit();
+  return;
+ }
  if(e.key==='Enter'){
   const el=e.target,q=el.value.trim();
   if(!q&&(panel.hidden||active<0))return;

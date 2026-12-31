@@ -1,5 +1,5 @@
-import {SermonCard} from './sermoncard.js?v=0.1.126-ae85ff2c';
-import {loadTreeLinks,treeLink} from './treelinks.js?v=0.1.126-ae85ff2c';
+import {SermonCard} from './sermoncard.js?v=0.1.127-641b3d4b';
+import {loadTreeLinks,treeLink} from './treelinks.js?v=0.1.127-641b3d4b';
 /* 0.1.78 Find It in the Bible: offline smart search over the curated index, Nave's, Easton's, scenes, people, places and KJV/BSB verses. */
 const CATL={feeling:'Feeling','dream':'Dream & Symbol',situation:'Life Situation',question:'Question'};
 const CHIPS=['Anxious','Dreams & symbols','Idolatry','Forgiveness','Grief','Marriage','Strength'];
@@ -111,6 +111,12 @@ export function createFindIt(C){
  let seq=0;
 
  async function run(q,root,alive){
+  if(q.trim().length===1){
+   const info=root.querySelector('.sinfo'),out=root.querySelector('.fires');
+   if(info)info.textContent='';
+   if(out)out.innerHTML='<p class="dim">Type at least two letters to search for Bible verses.</p>';
+   return;
+  }
   const tr=C.trans()==='bsb'?'bsb':'kjv';
   const info=root.querySelector('.sinfo'),out=root.querySelector('.fires');
   const sa=!!(C.standalone&&C.standalone());
@@ -289,7 +295,7 @@ export function createFindIt(C){
    else if(pls.some(p=>norm(p.name)===qn))order=['places','scenes','timeline','people','verses','words','topics','sermons','notes','feelings'];
    else order=['verses','topics','people','places','scenes','words','notes','timeline','sermons','feelings'];
   }
-  if(feelingFirst)order=['feelings',...order.filter(k=>k!=='feelings')];
+   order=['verses',...order.filter(k=>k!=='verses')];
   const html=order.map(k=>G[k]).join('');
   out.innerHTML=html||'<p class="dim">Nothing found for “'+esc(q)+'”. Try another word, a feeling, or a verse such as John 3:16.</p>';
   const visible=order.filter(k=>G[k]);
@@ -329,7 +335,7 @@ export function createFindIt(C){
   if(ch&&ch.closest('.fi-universal')){const q=ch.dataset.fiq;remember(q);const h='#/search/'+encodeURIComponent(q);if(location.hash===h)C.rerun();else location.hash=h;return}
   if(e.target.closest('[data-usclear]')){try{localStorage.removeItem('lw.recentSearches')}catch(x){}const root=document.getElementById('view');await empty(root,++seq);return}
   const v=e.target.closest('[data-usverses]');if(v){e.preventDefault();document.querySelector('.fi-universal [data-g="verses"]')?.scrollIntoView({behavior:'smooth',block:'start'});return}
-  const f=e.target.closest('[data-usfeel]');if(f){e.preventDefault();if(window.LW_FEEL)await window.LW_FEEL.openFeeling(f.dataset.usfeel,f.dataset.usshare==='1');return}
+  const f=e.target.closest('[data-usfeel]');if(f){e.preventDefault();const door=document.querySelector('.fi-universal [data-sp2door="feelings"]');if(door)door.click();return}
   const b=e.target.closest('.filx');if(b){const nx=b.nextElementSibling;if(nx&&nx.classList.contains('fixinl')){nx.remove();b.setAttribute('aria-expanded','false');return}
    b.setAttribute('aria-expanded','true');const w=document.createElement('div');w.className='fixinl';w.innerHTML='<p class="dim tiny">Loading…</p>';b.after(w);w.innerHTML=await lxItem(b.dataset.lx,b.dataset.term);linkAll(w)}
  });

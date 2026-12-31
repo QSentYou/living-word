@@ -1,7 +1,7 @@
 /* Prophecy, Theme, Typology & Covenant Chains (Wave 2: 103 chains) + Follow the thread. All text set safely. */
-import { loadTypologyProphecy, parseRange, rangeLabel, rangeHref } from './wave2.js?v=0.1.126-ae85ff2c';
-import { addToDesk, hasDeskItem } from './desk.js?v=0.1.126-ae85ff2c';
-import { loadPassage, joinPassage } from './desk-common.js?v=0.1.126-ae85ff2c';
+import { loadTypologyProphecy, parseRange, rangeLabel, rangeHref } from './wave2.js?v=0.1.127-641b3d4b';
+import { addToDesk, hasDeskItem } from './desk.js?v=0.1.127-641b3d4b';
+import { loadPassage, joinPassage } from './desk-common.js?v=0.1.127-641b3d4b';
 
 let C=null,PT=null,FT=null,TP=null,FL={prophecy:true,follow:true};
 export function initThreads(ctx){C=ctx}
@@ -9,7 +9,7 @@ export async function loadThreads(){let f={};try{f=(await (await fetch('data/fla
  FL.prophecy=f['feature.prophecyThreads']!==false;FL.follow=f['feature.followTheThread']!==false;
  try{if(FL.prophecy)PT=await (await fetch('data/prophecy/prophecy-threads.json')).json()}catch(e){PT=null}
  try{if(FL.follow)FT=await (await fetch('data/threads/follow-the-thread.json')).json()}catch(e){FT=null}
- try{TP=await loadTypologyProphecy()}catch(e){TP=null}}
+}
 const MS=[];export function addMarkerSource(src){MS.push(src)}
 const extraHas=k=>MS.some(m=>{const r=m.refs(k);return r&&r.length});
 export const threadsOn=()=>({prophecy:!!(TP||PT),follow:!!FT});
@@ -56,6 +56,7 @@ const catOf=id=>PT&&PT.categories?PT.categories.find(c=>c.id===id):null;
 const thrOf=id=>PT&&PT.threads?PT.threads.find(t=>t.id===id):null;
 
 async function ensureTP(){if(!TP)TP=await loadTypologyProphecy();return TP}
+export async function ensureThreadData(){try{await ensureTP()}catch(e){TP=null}}
 
 function prophecyList(filter){
  const tp=TP;
@@ -64,7 +65,7 @@ function prophecyList(filter){
   return legacyProphecyList(filter);
  }
  const s=page('#/hub-study');
- add(s,el('p','eyebrow','Study'),el('h1','display sm','Prophecy & Typology Chains'),el('p','dim',tp.chains.length+' Old-to-New Testament prophecy, theme, typology, and covenant chains. Filter by type or tap any chain to trace its verses.'));
+ add(s,el('p','eyebrow','Study'),(()=>{const h=el('h1','display sm','Prophecy & Typology Chains');h.style.textWrap='balance';return h})(),el('p','dim',tp.chains.length+' Old-to-New Testament prophecy, theme, typology, and covenant chains. Filter by type or tap any chain to trace its verses.'));
 
  const counts={all:tp.chains.length,prophecy:0,theme:0,typology:0,covenant:0};
  tp.chains.forEach(c=>{if(counts[c.category]!=null)counts[c.category]++});

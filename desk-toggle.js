@@ -328,12 +328,32 @@ function adapt() {
   });
 
   // Journeys and reading plans.
+  // One labeled Study Desk toggle for each journey or reading-plan card header.
+  document.querySelectorAll('#view .jy .jy-refs, #view .jy-day').forEach(host => {
+    const links = [...host.querySelectorAll('a.jy-ref')].filter(a => a.closest('.jy-dayref') || host.matches('.jy-refs'));
+    if (!links.length) return;
+    const header = host.matches('.jy-day') ? (links[0].closest('.jy-dayref') || links[0].parentElement) : host;
+    if (host.querySelector('[data-dkadd],[data-desk-ref]')) return;
+    const refs = [...new Set(links.map(a => a.getAttribute('data-desk-range') || a.getAttribute('href')).map(normalize).filter(Boolean))];
+    if (!refs.length) return;
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'dk-toggle jy-card-desk';
+    b.setAttribute('data-desk-ref', refs.join(';'));
+    b.textContent = '+ Study Desk';
+    header.appendChild(b);
+    links.forEach(a => { a.dataset.deskAdapted = '1'; a.dataset.dkd = '1'; });
+  });
+
   document.querySelectorAll('#view .jy .jy-refs a.jy-ref, #view .jy-day a.jy-ref').forEach(a => {
     if (a.dataset.deskAdapted === '1') return;
     const host = a.parentElement;
+    if (host && host.matches('.jy-refs') && host.querySelector('[data-desk-ref]')) { a.dataset.deskAdapted = '1'; return; }
     const existing = a.nextElementSibling;
     if (existing && (existing.hasAttribute('data-dkadd') || existing.hasAttribute('data-desk-ref'))) return;
     a.dataset.deskAdapted = '1';
+    a.dataset.deskAdapted = '1';
+    const container = a.closest('.jy-day,.jy-refs');
+    if (container && container.querySelector('[data-desk-ref]')) return;
     const range = a.getAttribute('data-desk-range');
     addAfter(a, range || a.getAttribute('href'));
       });

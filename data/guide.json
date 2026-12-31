@@ -346,6 +346,81 @@
     "Write sermon notes under the video; they stay on this device."
    ],
    "try": "#/watch"
+  },
+  {
+   "id": "achievements",
+   "title": "Achievements",
+   "icon": "study",
+   "routes": [
+    "achievements"
+   ],
+   "line": "Milestones and subtle visual rewards.",
+   "steps": [
+    "Open Achievements from Explore.",
+    "See which milestones you have reached and what is still to do."
+   ],
+   "try": "#/achievements"
+  },
+  {
+   "id": "desk",
+   "title": "Study Desk",
+   "icon": "study",
+   "routes": [
+    "desk",
+    "study-desk"
+   ],
+   "line": "Collect verses, words, cross-references and notes.",
+   "steps": [
+    "Open Study Desk from Study.",
+    "Add a verse from the Reader using its Study Desk option.",
+    "Return to Study Desk to review your collected verses and notes."
+   ],
+   "try": "#/desk"
+  },
+  {
+   "id": "journeys",
+   "title": "Journeys",
+   "icon": "pin",
+   "routes": [
+    "journeys"
+   ],
+   "line": "Guided paths through Scripture.",
+   "steps": [
+    "Open Journeys from Explore.",
+    "Choose a journey or a theme.",
+    "Read each passage and continue to the next step."
+   ],
+   "try": "#/journeys"
+  },
+  {
+   "id": "parallels",
+   "title": "Parallels & Harmony",
+   "icon": "chain",
+   "routes": [
+    "parallels"
+   ],
+   "line": "Compare the Gospel Harmony and parallel passages in the Old Testament.",
+   "steps": [
+    "Open Parallels & Harmony from Explore.",
+    "Choose a Gospel Harmony entry or an Old Testament parallel.",
+    "Open a verse reference to read that passage in the Reader."
+   ],
+   "try": "#/parallels"
+  },
+  {
+   "id": "quotations",
+   "title": "OT in the NT",
+   "icon": "chain",
+   "routes": [
+    "quotations"
+   ],
+   "line": "Old Testament quotations and allusions in the New Testament.",
+   "steps": [
+    "Open OT in the NT from Explore.",
+    "Choose a quotation or allusion.",
+    "Open a verse reference to read that passage in the Reader."
+   ],
+   "try": "#/quotations"
   }
  ],
  "tour": [

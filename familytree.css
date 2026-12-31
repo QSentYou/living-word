@@ -84,3 +84,7 @@ a.lw-tree-link:hover,a.lw-tree-link:focus-visible{text-decoration:underline;back
 .lwsg-row.lw-tree-suggestion{flex-wrap:wrap}
 .lwsg-row.lw-tree-suggestion>.lw-tree-link{order:5;flex:0 0 100%;justify-content:flex-start;min-height:36px;padding:2px 8px 6px 48px;text-align:left}
 @media(max-width:420px){.lw-tree-result>a.lw-tree-link{max-width:100px}}
+@media(max-width:420px){
+ .ftpage .ftscr{box-sizing:border-box;width:100%;margin-left:0;margin-right:0;padding:4px;gap:4px;border:1px solid #d9b56a24;border-radius:10px;overflow-x:auto;scrollbar-width:none}
+ .ftpage .ftscr .ftsc{box-sizing:border-box;flex:1 0 auto;min-width:40px;padding:0 8px;white-space:nowrap}
+}

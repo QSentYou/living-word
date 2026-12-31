@@ -1,6 +1,6 @@
-import {settingsRow as homeThemeRow} from './hometheme.js?v=0.1.126-ae85ff2c';
-import {themeSettingsSection} from './themes.js?v=0.1.126-ae85ff2c';
-import {ensureAchievementsData,rewardsSettingsSection,handleRewardsClick} from './achievements.js?v=0.1.126-ae85ff2c';
+import {settingsRow as homeThemeRow} from './hometheme.js?v=0.1.127-641b3d4b';
+import {themeSettingsSection} from './themes.js?v=0.1.127-641b3d4b';
+import {ensureAchievementsData,rewardsSettingsSection,handleRewardsClick} from './achievements.js?v=0.1.127-641b3d4b';
 let C=null;
 const E=s=>C.esc(s);
 const XC=back=>'<a class="xclose" href="'+back+'" aria-label="Close">'+C.I.x+'</a>';
@@ -49,7 +49,9 @@ async function settings(){await ensureAchievementsData();const sa=!!(C.standalon
  +'<div class="setrow"><div><b>Guide</b><p class="dim">Short help for each part of Living Word, and the welcome tour.</p></div><a class="btn" href="#/guide">Open the Guide</a></div>'
  + '<div class="setrow"><div><b>Scene effects</b><p class="dim">Subtle light, weather, and movement at the edges of scenes. Turned off automatically when Reduce Motion is on.</p></div><button class="btn" data-tt="scenefx" role="switch" aria-checked="'+((()=>{try{return localStorage.getItem('lw.sceneFx')!=='off'}catch(e){return true}})()?'true':'false')+'">'+((()=>{try{return localStorage.getItem('lw.sceneFx')!=='off'}catch(e){return true}})()?'On':'Off')+'</button></div>'+ '<div class="setrow"><div><b>Show landscape hint</b><p class="dim">In portrait, scenes suggest turning the phone sideways, the first 3 times only.</p></div><button class="btn" data-tt="landhint" role="switch" aria-checked="'+((()=>{try{return localStorage.getItem('lw.landHint')!=='off'}catch(e){return true}})()?'true':'false')+'">'+((()=>{try{return localStorage.getItem('lw.landHint')!=='off'}catch(e){return true}})()?'On':'Off')+'</button></div>'
  +'<div class="setrow"><div><b>Kids mode</b><p class="dim">On: scenes leave out the paintings of violent moments, and the sounds of those moments are muted. Scripture stays the full KJV. Off: the full adult experience.</p></div><button class="btn" data-tt="kids" role="switch" aria-checked="'+((()=>{try{return localStorage.getItem('lw.audience')!=='adult'}catch(e){return true}})()?'true':'false')+'">'+((()=>{try{return localStorage.getItem('lw.audience')!=='adult'}catch(e){return true}})()?'On':'Off')+'</button></div>'
- +homeThemeRow()))+rewardsSettingsSection()+'<p class="dim tiny">About: Hebrew letters in Strong\'s Hebrew entries are from the Open Scriptures Hebrew Bible Project (HebrewLexicon, HebrewStrong.xml), CC BY 4.0. Verse previews: tap any verse reference to see its text.</p><details class="credl" id="credl"><summary>Credits &amp; Licenses</summary><div class="credbody"></div></details></section>'}
+ +homeThemeRow()))+rewardsSettingsSection()+'<p class="dim tiny">About: Hebrew letters in Strong\'s Hebrew entries are from the Open Scriptures Hebrew Bible Project (HebrewLexicon, HebrewStrong.xml), CC BY 4.0. Verse previews: tap any verse reference to see its text.</p><details class="credl" id="credl"><summary>Credits &amp; Licenses</summary><div class="credbody"></div></details></section>';
+ if(/^#\/settings\/rewards/.test(location.hash||'')){const el=C.view.querySelector('#ach-rewards');if(el){requestAnimationFrame(()=>{el.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});el.classList.add('ach-rw-flash');setTimeout(()=>el.classList.remove('ach-rw-flash'),1800);});}}
+}
 
 function act(b){const a=b.dataset.tt;if(a==='scenefx'){try{if(localStorage.getItem('lw.sceneFx')==='off')localStorage.removeItem('lw.sceneFx');else localStorage.setItem('lw.sceneFx','off')}catch(e){}return settings()}
  if(a==='startreader'){const nx=!(C.startInReaderOn&&C.startInReaderOn());if(C.setStartInReader)C.setStartInReader(nx);C.toast(nx?'Opens to Bible Reader on launch':'Opens to Home on launch');return settings()}

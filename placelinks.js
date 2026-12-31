@@ -15,7 +15,7 @@ export async function loadPlaceLinks(){if(PL)return;let g={autoLink:[]};try{PL=(
  RE=names.length?new RegExp('(?<![A-Za-z0-9\\-\u2010-\u2014])('+names.map(pat).join('|')+')(?![A-Za-z0-9\\-\u2010-\u2014])','g'):null}
 export const placeName=id=>{const p=PL&&PL.find(x=>x.id===id);return p?p.name:id};
 const hit=(word,ref)=>{const e=BYNAME.get(fold(word));if(!e)return null;if(e.only){return ref&&e.only.has(ref)?e.only.get(ref):null}if(ref){const bk=ref.split('.')[0];if(e.xb.has(bk)||e.xr.has(ref))return null}return e.id};
-const SKIP='a,button,input,textarea,select,svg,.sw,.pn,.vn,.thmark,.plk,.xclose,.tools,.rbar,.eyebrow,h1,h2,h3,.thtag,.hchip,.chip,.wscene,label,[data-a],[data-tt],[contenteditable]';
+const SKIP='.tl2page,a,button,input,textarea,select,svg,.sw,.pn,.vn,.thmark,.plk,.xclose,.tools,.rbar,.eyebrow,h1,h2,h3,.thtag,.hchip,.chip,.wscene,label,[data-a],[data-tt],[contenteditable]';
 const TAPS='a,button,.sw,[data-vn],.thmark';
 function textNodes(root){const out=[];const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:n=>{if(!n.nodeValue||!RE)return NodeFilter.FILTER_REJECT;RE.lastIndex=0;if(!RE.test(n.nodeValue))return NodeFilter.FILTER_SKIP;return NodeFilter.FILTER_ACCEPT}});let n;while((n=w.nextNode()))out.push(n);return out}
 function blockedIn(root,ws){const ids=[];root.querySelectorAll(ws?'.pn,a:not(.plk)':'.sw,.pn,a:not(.plk)').forEach(e=>{const t=e.textContent;RE.lastIndex=0;let m;while((m=RE.exec(t))){const id=hit(m[1],REF);if(id&&!ids.includes(id))ids.push(id)}});return ids}
@@ -29,7 +29,7 @@ function unwrap(a){const t=document.createTextNode(a.textContent);const p=a.pare
 export function linkPlaces(root){if(!RE||!root)return;REF=null;const made=wrap(root);for(const a of made){if(a.isConnected&&tooClose(a,a.closest('p,li,dd,div')||root,false,true))unwrap(a)}}
 /* Word Study wraps every word in its own .sw span, so a place name can be split across text nodes.
    Join the verse's text nodes (skipping links, person names and controls) and wrap matches with a Range. */
-const RSKIP='a,button,input,textarea,select,svg,.pn,.vn,.thmark,.plk,.xclose,.tools,.rbar,.eyebrow,h1,h2,h3,.thtag,.hchip,.chip,.wscene,label,[data-a],[data-tt],[contenteditable]';
+const RSKIP='.tl2page,a,button,input,textarea,select,svg,.pn,.vn,.thmark,.plk,.xclose,.tools,.rbar,.eyebrow,h1,h2,h3,.thtag,.hchip,.chip,.wscene,label,[data-a],[data-tt],[contenteditable]';
 function wrapWS(root){const made=[];const segs=[];let str='';const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);let n;
  while((n=w.nextNode())){const par=n.parentElement;if(!n.nodeValue||!par||par.closest(RSKIP)){if(str&&!str.endsWith('\u0000'))str+='\u0000';continue}segs.push({n,at:str.length});str+=n.nodeValue}
  if(!RE)return made;RE.lastIndex=0;let m;const hits=[];

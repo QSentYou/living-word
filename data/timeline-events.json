@@ -35,25 +35,21 @@
    "approximate": null,
    "disputed": false,
    "disputeNote": null,
-   "people": [
-    "adam",
-    "eve"
-   ],
-   "place": "eden",
+   "people": [],
+   "place": null,
    "scene": "gen-1-creation",
    "links": {
     "prophecyThreads": [],
     "battles": [],
     "dugUp": [],
-    "people": [
-     "adam",
-     "eve"
-    ],
-    "places": [
-     "eden"
-    ]
+    "people": [],
+    "places": []
    },
-   "note": "Traditional date from Ussher. No scholarly calendar date is given for creation."
+   "note": "Traditional date from Ussher. No scholarly calendar date is given for creation.",
+   "summary": "God creates heaven, earth, living creatures, and mankind in his own image, then rests on the seventh day and blesses it.",
+   "thumb": "gen-1-creation",
+   "thumb_type": "scene",
+   "thumbImage": "art/d0-void.jpg"
   },
   {
    "id": "the-flood",
@@ -81,22 +77,32 @@
    "disputed": false,
    "disputeNote": null,
    "people": [
-    "noah"
+    "noah",
+    "shem",
+    "ham",
+    "japheth",
+    "noahs-wife"
    ],
-   "place": "ararat",
+   "place": null,
    "scene": "gen-6-noah",
    "links": {
     "prophecyThreads": [],
     "battles": [],
     "dugUp": [],
     "people": [
-     "noah"
+     "noah",
+     "shem",
+     "ham",
+     "japheth",
+     "noahs-wife"
     ],
-    "places": [
-     "ararat"
-    ]
+    "places": []
    },
-   "note": "Ussher dates the Flood to 2349 BC; the ark left in the next year, which he labels 2348 BC (the year used by the app's current \"The Flood\" event)."
+   "note": "Ussher dates the Flood to 2349 BC; the ark left in the next year, which he labels 2348 BC (the year used by the app's current \"The Flood\" event).",
+   "summary": "A flood covers the earth and destroys life on dry land, while Noah and those with him remain alive in the ark until the ground dries.",
+   "thumb": "gen-6-noah",
+   "thumb_type": "scene",
+   "thumbImage": "art/noah/n4-door.jpg"
   },
   {
    "id": "babel",
@@ -122,23 +128,23 @@
    "approximate": null,
    "disputed": true,
    "disputeNote": "Ussher puts the building of Babel in the year of Peleg's birth (2247 BC) but notes that the dispersion led by Joktan's sons must have come some years later. The app's current event says \"about 2242 BC\".",
-   "people": [
-    "nimrod"
-   ],
+   "people": [],
    "place": "babylon",
    "scene": "gen-11-babel",
    "links": {
     "prophecyThreads": [],
     "battles": [],
     "dugUp": [],
-    "people": [
-     "nimrod"
-    ],
+    "people": [],
     "places": [
      "babylon"
     ]
    },
-   "note": null
+   "note": null,
+   "summary": "When people who share one language build a city and a tower in Shinar, the Lord confuses their speech and scatters them across the earth.",
+   "thumb": "gen-11-babel",
+   "thumb_type": "scene",
+   "thumbImage": "art/babel/k1-shinar.jpg"
   },
   {
    "id": "abraham-called",
@@ -184,7 +190,11 @@
      "haran"
     ]
    },
-   "note": null
+   "note": null,
+   "summary": "The Lord tells Abram to leave his country and family, promising to make him a great nation; Abram departs from Haran with Sarai and Lot and arrives in Canaan.",
+   "thumb": "gen-12-call-of-abram",
+   "thumb_type": "scene",
+   "thumbImage": "art/abram/ab3-call.jpg"
   },
   {
    "id": "abram-rescues-lot",
@@ -212,8 +222,7 @@
    "disputeNote": null,
    "people": [
     "abraham",
-    "lot",
-    "melchizedek"
+    "lot"
    ],
    "place": null,
    "scene": null,
@@ -225,12 +234,15 @@
     "dugUp": [],
     "people": [
      "abraham",
-     "lot",
-     "melchizedek"
+     "lot"
     ],
     "places": []
    },
-   "note": null
+   "note": null,
+   "summary": "After Lot is taken captive, Abram pursues the captors with his trained servants, strikes them by night, and brings back Lot and the captured goods.",
+   "thumb": "art/stages/abraham-called.webp",
+   "thumb_type": "portrait",
+   "thumbImage": "art/stages/abraham-called.webp"
   },
   {
    "id": "sodom-destroyed",
@@ -268,7 +280,11 @@
      "sodom"
     ]
    },
-   "note": null
+   "note": null,
+   "summary": "The Lord rains brimstone and fire on Sodom and Gomorrah, overthrowing the cities and the plain along with their inhabitants and vegetation.",
+   "thumb": "gen-18-19-sodom",
+   "thumb_type": "scene",
+   "thumbImage": "art/sodom/sd11-smoke.jpg"
   },
   {
    "id": "isaac-born",
@@ -312,7 +328,11 @@
     ],
     "places": []
    },
-   "note": null
+   "note": null,
+   "summary": "Sarah bears Abraham a son at the time God had spoken of; Abraham, a hundred years old, names him Isaac and circumcises him on the eighth day.",
+   "thumb": "art/stages/abraham-elder.webp",
+   "thumb_type": "portrait",
+   "thumbImage": "art/stages/abraham-elder.webp"
   },
   {
    "id": "abraham-offers-isaac",
@@ -342,7 +362,7 @@
     "abraham",
     "isaac"
    ],
-   "place": null,
+   "place": "moriah",
    "scene": "gen-22-abraham-isaac",
    "links": {
     "prophecyThreads": [],
@@ -352,9 +372,15 @@
      "abraham",
      "isaac"
     ],
-    "places": []
+    "places": [
+     "moriah"
+    ]
    },
-   "note": null
+   "note": null,
+   "summary": "God tells Abraham to offer Isaac; Abraham prepares to do so until the angel of the Lord stops him, and Abraham offers a ram in place of his son.",
+   "thumb": "gen-22-abraham-isaac",
+   "thumb_type": "scene",
+   "thumbImage": "art/isaac/ai1-call.jpg"
   },
   {
    "id": "jacob-and-esau-born",
@@ -382,7 +408,6 @@
    "disputeNote": null,
    "people": [
     "isaac",
-    "rebekah",
     "jacob",
     "esau"
    ],
@@ -394,13 +419,16 @@
     "dugUp": [],
     "people": [
      "isaac",
-     "rebekah",
      "jacob",
      "esau"
     ],
     "places": []
    },
-   "note": null
+   "note": null,
+   "summary": "Twin sons are born when Isaac is sixty: Esau is born first, and his brother follows holding Esau’s heel and is named Jacob.",
+   "thumb": null,
+   "thumb_type": null,
+   "thumbImage": null
   },
   {
    "id": "jacobs-ladder",
@@ -442,7 +470,11 @@
      "bethel"
     ]
    },
-   "note": null
+   "note": null,
+   "summary": "Jacob dreams of a ladder reaching to heaven, hears the Lord’s promises, and names the place Beth-el.",
+   "thumb": "gen-28-jacobs-ladder",
+   "thumb_type": "scene",
+   "thumbImage": "art/ladder/jl1-toward-haran.jpg"
   },
   {
    "id": "joseph-sold",
@@ -469,7 +501,8 @@
    "disputed": false,
    "disputeNote": null,
    "people": [
-    "joseph"
+    "joseph",
+    "judah"
    ],
    "place": null,
    "scene": null,
@@ -478,11 +511,16 @@
     "battles": [],
     "dugUp": [],
     "people": [
-     "joseph"
+     "joseph",
+     "judah"
     ],
     "places": []
    },
-   "note": null
+   "note": null,
+   "summary": "Joseph’s brothers throw him into an empty pit; after Judah urges them to sell him rather than kill him, Joseph is lifted out, sold to Ishmeelites for twenty pieces of silver, and brought to Egypt.",
+   "thumb": "gen-37-45-joseph",
+   "thumb_type": "scene",
+   "thumbImage": "art/joseph/jo4-pit.jpg"
   },
   {
    "id": "jacob-goes-to-egypt",
@@ -527,7 +565,11 @@
      "goshen"
     ]
    },
-   "note": "The app's current \"Joseph in Egypt\" event uses this same year."
+   "note": "The app's current \"Joseph in Egypt\" event uses this same year.",
+   "summary": "God tells Jacob not to be afraid to go to Egypt; Jacob travels there with his family, and Joseph gives them a possession in the land of Rameses.",
+   "thumb": "art/stages/jacob-elder.webp",
+   "thumb_type": "portrait",
+   "thumbImage": "art/stages/jacob-elder.webp"
   },
   {
    "id": "moses-born",
@@ -554,9 +596,7 @@
    "disputed": false,
    "disputeNote": null,
    "people": [
-    "moses",
-    "jochebed",
-    "miriam"
+    "moses"
    ],
    "place": null,
    "scene": null,
@@ -565,13 +605,15 @@
     "battles": [],
     "dugUp": [],
     "people": [
-     "moses",
-     "jochebed",
-     "miriam"
+     "moses"
     ],
     "places": []
    },
-   "note": null
+   "note": null,
+   "summary": "A Levite woman hides her newborn son and then places him among the reeds by the river; Pharaoh’s daughter takes him as her son and names him Moses.",
+   "thumb": "art/stages/moses-infant.webp",
+   "thumb_type": "portrait",
+   "thumbImage": "art/stages/moses-infant.webp"
   },
   {
    "id": "burning-bush",
@@ -598,7 +640,8 @@
    "disputed": false,
    "disputeNote": null,
    "people": [
-    "moses"
+    "moses",
+    "jethro"
    ],
    "place": "sinai",
    "scene": null,
@@ -607,13 +650,18 @@
     "battles": [],
     "dugUp": [],
     "people": [
-     "moses"
+     "moses",
+     "jethro"
     ],
     "places": [
      "sinai"
     ]
    },
-   "note": null
+   "note": null,
+   "summary": "At Horeb, the angel of the Lord appears to Moses in a burning bush that is not consumed, and the Lord sends Moses to Pharaoh to bring Israel out of Egypt.",
+   "thumb": "exod-3-burning-bush",
+   "thumb_type": "scene",
+   "thumbImage": "art/bush/bb1-desert.jpg"
   },
   {
    "id": "the-exodus",
@@ -642,7 +690,7 @@
    "disputeNote": "Scholars place the Exodus either in the 15th century BC (early date, about 1446 BC) or in the 13th century BC (late date, about the reign of Ramesses II). The date shown is Ussher's traditional date.",
    "people": [
     "moses",
-    "aaron"
+    "pharaoh"
    ],
    "place": "red-sea",
    "scene": "exod-14-red-sea",
@@ -654,13 +702,17 @@
     ],
     "people": [
      "moses",
-     "aaron"
+     "pharaoh"
     ],
     "places": [
      "red-sea"
     ]
    },
-   "note": null
+   "note": null,
+   "summary": "Israel leaves Egypt after four hundred and thirty years; the Israelites cross the sea on dry ground, and the returning waters cover Pharaoh’s pursuing army.",
+   "thumb": "exod-14-red-sea",
+   "thumb_type": "scene",
+   "thumbImage": "art/redsea/r5-wind.jpg"
   },
   {
    "id": "law-at-sinai",
@@ -703,7 +755,11 @@
      "sinai"
     ]
    },
-   "note": null
+   "note": null,
+   "summary": "While Israel camps before the mountain at Sinai, the Lord proposes a covenant through Moses, and God speaks his commandments.",
+   "thumb": "exod-19-32-sinai-golden-calf",
+   "thumb_type": "scene",
+   "thumbImage": "art/sinai/sg2-bounds.jpg"
   },
   {
    "id": "moses-dies",
@@ -745,7 +801,11 @@
      "nebo"
     ]
    },
-   "note": null
+   "note": null,
+   "summary": "The Lord shows Moses the promised land from Mount Nebo; Moses dies in the land of Moab at the age of one hundred and twenty.",
+   "thumb": "art/stages/moses-main.webp",
+   "thumb_type": "portrait",
+   "thumbImage": "art/stages/moses-main.webp"
   },
   {
    "id": "entry-into-canaan",
@@ -772,23 +832,23 @@
    "approximate": null,
    "disputed": true,
    "disputeNote": "Depends on the date of the Exodus (early or late date).",
-   "people": [
-    "joshua"
-   ],
+   "people": [],
    "place": "jordan",
    "scene": null,
    "links": {
     "prophecyThreads": [],
     "battles": [],
     "dugUp": [],
-    "people": [
-     "joshua"
-    ],
+    "people": [],
     "places": [
      "jordan"
     ]
    },
-   "note": null
+   "note": null,
+   "summary": "When the priests carrying the ark reach the Jordan, its waters are cut off; all Israel crosses on dry ground and camps at Gilgal.",
+   "thumb": null,
+   "thumb_type": null,
+   "thumbImage": null
   },
   {
    "id": "fall-of-jericho",
@@ -834,7 +894,11 @@
      "jericho"
     ]
    },
-   "note": null
+   "note": null,
+   "summary": "On the seventh day of circling Jericho, the people shout and the city’s wall falls flat; Israel takes the city, and Joshua spares Rahab and her household.",
+   "thumb": "josh-6-jericho",
+   "thumb_type": "scene",
+   "thumbImage": "art/jericho/josh-6-jericho-b1.jpg"
   },
   {
    "id": "othniel",
@@ -874,7 +938,11 @@
     ],
     "places": []
    },
-   "note": null
+   "note": null,
+   "summary": "The Lord raises up Othniel to deliver Israel; Othniel defeats Chushan-rishathaim, and the land has rest for forty years.",
+   "thumb": "art/stages/othniel.webp",
+   "thumb_type": "portrait",
+   "thumbImage": "art/stages/othniel.webp"
   },
   {
    "id": "deborah-and-barak",
@@ -903,10 +971,11 @@
    "people": [
     "deborah",
     "barak",
-    "jael",
-    "sisera"
+    "jabin",
+    "sisera",
+    "jael"
    ],
-   "place": "megiddo",
+   "place": "kishon",
    "scene": null,
    "links": {
     "prophecyThreads": [],
@@ -917,14 +986,19 @@
     "people": [
      "deborah",
      "barak",
-     "jael",
-     "sisera"
+     "jabin",
+     "sisera",
+     "jael"
     ],
     "places": [
-     "megiddo"
+     "kishon"
     ]
    },
-   "note": null
+   "note": null,
+   "summary": "Deborah goes with Barak, who goes down from Mount Tabor with ten thousand men; the Lord defeats Sisera’s army before Barak, and Jael kills Sisera when he flees to her tent.",
+   "thumb": "judg-4-5-deborah",
+   "thumb_type": "scene",
+   "thumbImage": "art/deborah/judg-4-5-deborah-b1.jpg"
   },
   {
    "id": "gideon",
@@ -944,7 +1018,7 @@
    "people": [
     "gideon"
    ],
-   "place": null,
+   "place": "well-of-harod",
    "scene": null,
    "links": {
     "prophecyThreads": [],
@@ -955,9 +1029,15 @@
     "people": [
      "gideon"
     ],
-    "places": []
+    "places": [
+     "well-of-harod"
+    ]
    },
-   "note": "No Ussher date verified for this event; placed by sequence."
+   "note": "No Ussher date verified for this event; placed by sequence.",
+   "summary": "The Lord reduces Gideon’s army to three hundred men; they blow trumpets and break pitchers around the Midianite camp, and the opposing army flees.",
+   "thumb": "judg-6-7-gideon",
+   "thumb_type": "scene",
+   "thumbImage": "art/gideon/judg-6-7-gideon-b8.jpg"
   },
   {
    "id": "samson",
@@ -991,7 +1071,11 @@
     ],
     "places": []
    },
-   "note": "No Ussher date verified for this event; placed by sequence."
+   "note": "No Ussher date verified for this event; placed by sequence.",
+   "summary": "Samson is born and blessed by the Lord; at his death he brings a house down on the Philistine lords and the people inside, killing more than he had killed during his life.",
+   "thumb": "judg-13-16-samson",
+   "thumb_type": "scene",
+   "thumbImage": "art/samson/judg-13-16-samson-b2.jpg"
   },
   {
    "id": "saul-made-king",
@@ -999,8 +1083,10 @@
    "name": "Saul made king",
    "era": "united-kingdom",
    "refs": [
+    "1Sam.9.27",
     "1Sam.10.1",
-    "1Sam.10.24"
+    "1Sam.10.24",
+    "1Sam.11.15"
    ],
    "dateBasis": "traditional",
    "y": 1095,
@@ -1022,7 +1108,7 @@
     "saul-king",
     "samuel"
    ],
-   "place": null,
+   "place": "gilgal",
    "scene": null,
    "links": {
     "prophecyThreads": [],
@@ -1032,9 +1118,15 @@
      "saul-king",
      "samuel"
     ],
-    "places": []
+    "places": [
+     "gilgal"
+    ]
    },
-   "note": null
+   "note": null,
+   "summary": "Samuel anoints Saul as captain over the Lord’s inheritance and presents him to the people, who acclaim him as king; at Gilgal the people make Saul king before the Lord.",
+   "thumb": "art/stages/saul-king-young.webp",
+   "thumb_type": "portrait",
+   "thumbImage": "art/stages/saul-king-young.webp"
   },
   {
    "id": "david-and-goliath",
@@ -1054,7 +1146,11 @@
    "people": [
     "david",
     "goliath",
-    "saul-king"
+    "saul-king",
+    "jesse",
+    "eliab",
+    "abinadab",
+    "shammah"
    ],
    "place": "elah",
    "scene": "1sam-17-david-goliath",
@@ -1067,13 +1163,21 @@
     "people": [
      "david",
      "goliath",
-     "saul-king"
+     "saul-king",
+     "jesse",
+     "eliab",
+     "abinadab",
+     "shammah"
     ],
     "places": [
      "elah"
     ]
    },
-   "note": "No separate Ussher date found; placed by sequence."
+   "note": "No separate Ussher date found; placed by sequence.",
+   "summary": "Saul’s army faces the Philistine champion Goliath by the valley of Elah; David strikes Goliath with a sling stone, kills him, and cuts off his head, and the Philistines flee.",
+   "thumb": "1sam-17-david-goliath",
+   "thumb_type": "scene",
+   "thumbImage": "art/goliath/dg1-elah.jpg"
   },
   {
    "id": "david-anointed",
@@ -1101,7 +1205,11 @@
    "disputeNote": null,
    "people": [
     "david",
-    "samuel"
+    "samuel",
+    "jesse",
+    "eliab",
+    "abinadab",
+    "shammah"
    ],
    "place": "bethlehem",
    "scene": null,
@@ -1111,13 +1219,21 @@
     "dugUp": [],
     "people": [
      "david",
-     "samuel"
+     "samuel",
+     "jesse",
+     "eliab",
+     "abinadab",
+     "shammah"
     ],
     "places": [
      "bethlehem"
     ]
    },
-   "note": null
+   "note": null,
+   "summary": "The Lord sends Samuel to Bethlehem, where Samuel anoints Jesse’s youngest son, David, after Jesse’s other sons are not chosen, and the Spirit of the Lord comes upon David.",
+   "thumb": "1sam-16-david-anointed",
+   "thumb_type": "scene",
+   "thumbImage": "art/david-anointed/1sam-16-david-anointed-b1.jpg"
   },
   {
    "id": "gilboa",
@@ -1163,7 +1279,11 @@
      "gilboa"
     ]
    },
-   "note": null
+   "note": null,
+   "summary": "The Philistines defeat Israel on Mount Gilboa and kill three of Saul’s sons; wounded by archers, Saul falls on his own sword and dies.",
+   "thumb": "art/stages/saul-king-elder.webp",
+   "thumb_type": "portrait",
+   "thumbImage": "art/stages/saul-king-elder.webp"
   },
   {
    "id": "david-king-over-judah",
@@ -1190,7 +1310,9 @@
    "disputed": false,
    "disputeNote": null,
    "people": [
-    "david"
+    "david",
+    "ahinoam",
+    "abigail"
    ],
    "place": "hebron",
    "scene": null,
@@ -1199,13 +1321,19 @@
     "battles": [],
     "dugUp": [],
     "people": [
-     "david"
+     "david",
+     "ahinoam",
+     "abigail"
     ],
     "places": [
      "hebron"
     ]
    },
-   "note": "The app's current \"David king\" event uses this year."
+   "note": "The app's current \"David king\" event uses this year.",
+   "summary": "After inquiring of the Lord, David goes to Hebron, where the men of Judah anoint him king over the house of Judah.",
+   "thumb": "art/stages/david-main.webp",
+   "thumb_type": "portrait",
+   "thumbImage": "art/stages/david-main.webp"
   },
   {
    "id": "david-takes-jerusalem",
@@ -1232,8 +1360,7 @@
    "disputed": false,
    "disputeNote": null,
    "people": [
-    "david",
-    "joab"
+    "david"
    ],
    "place": "jerusalem",
    "scene": null,
@@ -1242,14 +1369,17 @@
     "battles": [],
     "dugUp": [],
     "people": [
-     "david",
-     "joab"
+     "david"
     ],
     "places": [
      "jerusalem"
     ]
    },
-   "note": null
+   "note": null,
+   "summary": "The elders of Israel anoint David king over Israel at Hebron; David then takes the stronghold of Zion in Jerusalem and lives there.",
+   "thumb": "art/stages/david-main.webp",
+   "thumb_type": "portrait",
+   "thumbImage": "art/stages/david-main.webp"
   },
   {
    "id": "temple-foundation",
@@ -1279,7 +1409,7 @@
    "people": [
     "solomon"
    ],
-   "place": "jerusalem",
+   "place": null,
    "scene": null,
    "links": {
     "prophecyThreads": [],
@@ -1288,11 +1418,13 @@
     "people": [
      "solomon"
     ],
-    "places": [
-     "jerusalem"
-    ]
+    "places": []
    },
-   "note": null
+   "note": null,
+   "summary": "In the fourth year of his reign over Israel, in the month Zif, Solomon begins building the house of the Lord, and its foundation is laid that month.",
+   "thumb": "art/stages/solomon-young.webp",
+   "thumb_type": "portrait",
+   "thumbImage": "art/stages/solomon-young.webp"
   },
   {
    "id": "kingdom-divided",
@@ -1342,7 +1474,11 @@
      "shechem"
     ]
    },
-   "note": null
+   "note": null,
+   "summary": "Rehoboam refuses Israel’s request to ease its burden; Israel rebels and makes Jeroboam king over all Israel, and only the tribe of Judah follows the house of David.",
+   "thumb": "art/stages/rehoboam.webp",
+   "thumb_type": "portrait",
+   "thumbImage": "art/stages/rehoboam.webp"
   },
   {
    "id": "shishak-invades",
@@ -1385,7 +1521,11 @@
      "jerusalem"
     ]
    },
-   "note": null
+   "note": null,
+   "summary": "In Rehoboam’s fifth year, Shishak king of Egypt takes Judah’s fortified cities and comes to Jerusalem, carrying away the treasures of the Lord’s house and the king’s house.",
+   "thumb": "art/stages/rehoboam.webp",
+   "thumb_type": "portrait",
+   "thumbImage": "art/stages/rehoboam.webp"
   },
   {
    "id": "elijah-taken-up",
@@ -1412,7 +1552,8 @@
    "disputed": false,
    "disputeNote": null,
    "people": [
-    "elijah"
+    "elijah",
+    "elisha"
    ],
    "place": null,
    "scene": null,
@@ -1421,11 +1562,16 @@
     "battles": [],
     "dugUp": [],
     "people": [
-     "elijah"
+     "elijah",
+     "elisha"
     ],
     "places": []
    },
-   "note": null
+   "note": null,
+   "summary": "Elijah and Elisha cross the Jordan on dry ground; a chariot and horses of fire separate them, and Elijah goes up into heaven in a whirlwind.",
+   "thumb": "art/stages/elijah-elder.webp",
+   "thumb_type": "portrait",
+   "thumbImage": "art/stages/elijah-elder.webp"
   },
   {
    "id": "jehu-anointed",
@@ -1454,9 +1600,11 @@
    "disputeNote": null,
    "people": [
     "jehu",
-    "elisha"
+    "elisha",
+    "jehoram-israel",
+    "ahaziah-judah"
    ],
-   "place": "jezreel",
+   "place": "ramoth-gilead",
    "scene": null,
    "links": {
     "prophecyThreads": [],
@@ -1467,13 +1615,19 @@
     ],
     "people": [
      "jehu",
-     "elisha"
+     "elisha",
+     "jehoram-israel",
+     "ahaziah-judah"
     ],
     "places": [
-     "jezreel"
+     "ramoth-gilead"
     ]
    },
-   "note": null
+   "note": null,
+   "summary": "A prophet sent by Elisha anoints Jehu king over Israel at Ramoth-gilead; Jehu later kills Jehoram, son of Ahab, and Ahaziah king of Judah is struck and dies at Megiddo.",
+   "thumb": "art/stages/jehu.webp",
+   "thumb_type": "portrait",
+   "thumbImage": "art/stages/jehu.webp"
   },
   {
    "id": "samaria-falls",
@@ -1506,7 +1660,10 @@
    },
    "disputed": true,
    "disputeNote": "Commonly dated 722 BC, sometimes 721 BC.",
-   "people": [],
+   "people": [
+    "hoshea-king",
+    "hezekiah"
+   ],
    "place": "samaria",
    "scene": null,
    "links": {
@@ -1515,12 +1672,19 @@
     "dugUp": [
      "sargon-ii-inscriptions"
     ],
-    "people": [],
+    "people": [
+     "hoshea-king",
+     "hezekiah"
+    ],
     "places": [
      "samaria"
     ]
    },
-   "note": null
+   "note": null,
+   "summary": "Samaria is besieged for three years and taken by Assyria in Hoshea’s ninth year, and Israel is carried away into Assyria.",
+   "thumb": "art/stages/hoshea-king.webp",
+   "thumb_type": "portrait",
+   "thumbImage": "art/stages/hoshea-king.webp"
   },
   {
    "id": "sennacherib-invades",
@@ -1554,11 +1718,10 @@
    "disputed": true,
    "disputeNote": "The traditional date (713 BC) differs from the date derived from Assyrian records (701 BC).",
    "people": [
-    "hezekiah",
-    "isaiah",
-    "sennacherib"
+    "sennacherib",
+    "hezekiah"
    ],
-   "place": "jerusalem",
+   "place": null,
    "scene": null,
    "links": {
     "prophecyThreads": [],
@@ -1571,15 +1734,16 @@
      "hezekiahs-tunnel-siloam-inscription"
     ],
     "people": [
-     "hezekiah",
-     "isaiah",
-     "sennacherib"
+     "sennacherib",
+     "hezekiah"
     ],
-    "places": [
-     "jerusalem"
-    ]
+    "places": []
    },
-   "note": null
+   "note": null,
+   "summary": "Sennacherib king of Assyria takes the fortified cities of Judah; the angel of the Lord strikes down 185,000 in the Assyrian camp, and Sennacherib returns to Nineveh.",
+   "thumb": "art/stages/sennacherib.webp",
+   "thumb_type": "portrait",
+   "thumbImage": "art/stages/sennacherib.webp"
   },
   {
    "id": "josiah-killed",
@@ -1612,7 +1776,8 @@
    "disputed": true,
    "disputeNote": "The traditional date (610 BC) differs from the conventional scholarly date (609 BC).",
    "people": [
-    "josiah"
+    "josiah",
+    "jehoahaz"
    ],
    "place": "megiddo",
    "scene": null,
@@ -1621,13 +1786,18 @@
     "battles": [],
     "dugUp": [],
     "people": [
-     "josiah"
+     "josiah",
+     "jehoahaz"
     ],
     "places": [
      "megiddo"
     ]
    },
-   "note": null
+   "note": null,
+   "summary": "Josiah goes against Pharaoh-nechoh and is killed by him at Megiddo; his servants bury him in Jerusalem, and Jehoahaz becomes king in his place.",
+   "thumb": "art/stages/josiah.webp",
+   "thumb_type": "portrait",
+   "thumbImage": "art/stages/josiah.webp"
   },
   {
    "id": "daniel-taken-to-babylon",
@@ -1661,9 +1831,13 @@
    "disputeNote": "The traditional date (607 BC) differs from the conventional scholarly date (605 BC).",
    "people": [
     "daniel",
-    "nebuchadnezzar"
+    "nebuchadnezzar",
+    "jehoiakim",
+    "shadrach",
+    "meshach",
+    "abednego"
    ],
-   "place": "babylon",
+   "place": null,
    "scene": null,
    "links": {
     "prophecyThreads": [],
@@ -1671,13 +1845,19 @@
     "dugUp": [],
     "people": [
      "daniel",
-     "nebuchadnezzar"
+     "nebuchadnezzar",
+     "jehoiakim",
+     "shadrach",
+     "meshach",
+     "abednego"
     ],
-    "places": [
-     "babylon"
-    ]
+    "places": []
    },
-   "note": null
+   "note": null,
+   "summary": "Nebuchadnezzar besieges Jerusalem and carries away some vessels from God’s house; he orders young men to be brought into his service, among them Daniel, Hananiah, Mishael, and Azariah.",
+   "thumb": "art/stages/daniel-youth.webp",
+   "thumb_type": "portrait",
+   "thumbImage": "art/stages/daniel-youth.webp"
   },
   {
    "id": "jehoiachin-exiled",
@@ -1713,7 +1893,7 @@
     "jehoiachin",
     "nebuchadnezzar"
    ],
-   "place": "jerusalem",
+   "place": "babylon",
    "scene": null,
    "links": {
     "prophecyThreads": [],
@@ -1726,10 +1906,14 @@
      "nebuchadnezzar"
     ],
     "places": [
-     "jerusalem"
+     "babylon"
     ]
    },
-   "note": null
+   "note": null,
+   "summary": "Nebuchadnezzar besieges Jerusalem and takes Jehoiachin captive; Jehoiachin and many others are carried from Jerusalem to Babylon.",
+   "thumb": "art/stages/jehoiachin.webp",
+   "thumb_type": "portrait",
+   "thumbImage": "art/stages/jehoiachin.webp"
   },
   {
    "id": "jerusalem-falls",
@@ -1763,9 +1947,8 @@
    "disputed": true,
    "disputeNote": "The traditional date (588 BC) differs from the scholarly dates (587 or 586 BC).",
    "people": [
-    "zedekiah",
     "nebuchadnezzar",
-    "jeremiah"
+    "zedekiah"
    ],
    "place": "jerusalem",
    "scene": null,
@@ -1779,20 +1962,23 @@
      "ketef-hinnom-scrolls"
     ],
     "people": [
-     "zedekiah",
      "nebuchadnezzar",
-     "jeremiah"
+     "zedekiah"
     ],
     "places": [
      "jerusalem"
     ]
    },
-   "note": null
+   "note": null,
+   "summary": "Jerusalem’s defenses are broken during Nebuchadnezzar’s siege and Zedekiah is captured; Nebuzar-adan later burns the Lord’s house and other buildings in Jerusalem, and the army breaks down its walls.",
+   "thumb": "art/stages/zedekiah.webp",
+   "thumb_type": "portrait",
+   "thumbImage": "art/stages/zedekiah.webp"
   },
   {
    "id": "belshazzar-slain",
    "seq": 41,
-   "name": "Babylon falls; Belshazzar slain",
+   "name": "Belshazzar slain; Darius takes the kingdom",
    "era": "exile",
    "refs": [
     "Dan.5.30-31"
@@ -1815,9 +2001,9 @@
    "disputeNote": "Ussher dates the fall of Babylon to 538 BC; it is commonly dated October 539 BC.",
    "people": [
     "belshazzar",
-    "daniel"
+    "darius"
    ],
-   "place": "babylon",
+   "place": null,
    "scene": null,
    "links": {
     "prophecyThreads": [
@@ -1829,13 +2015,15 @@
     ],
     "people": [
      "belshazzar",
-     "daniel"
+     "darius"
     ],
-    "places": [
-     "babylon"
-    ]
+    "places": []
    },
-   "note": null
+   "note": null,
+   "summary": "Belshazzar, king of the Chaldeans, is killed at night, and Darius the Median takes the kingdom.",
+   "thumb": "art/stages/belshazzar.webp",
+   "thumb_type": "portrait",
+   "thumbImage": "art/stages/belshazzar.webp"
   },
   {
    "id": "return-from-exile",
@@ -1869,8 +2057,7 @@
    "disputed": true,
    "disputeNote": "Ussher puts the decree in 537 BC and the return journey in 536 BC (the year used by the app's current event); the decree is commonly dated 538 BC.",
    "people": [
-    "cyrus",
-    "zerubbabel"
+    "cyrus"
    ],
    "place": "jerusalem",
    "scene": null,
@@ -1884,14 +2071,17 @@
      "cyrus-cylinder"
     ],
     "people": [
-     "cyrus",
-     "zerubbabel"
+     "cyrus"
     ],
     "places": [
      "jerusalem"
     ]
    },
-   "note": null
+   "note": null,
+   "summary": "Cyrus king of Persia proclaims that the Lord has charged him to build a house at Jerusalem and calls on God’s people to go there; family heads, priests, and Levites rise to go.",
+   "thumb": "art/stages/cyrus.webp",
+   "thumb_type": "portrait",
+   "thumbImage": "art/stages/cyrus.webp"
   },
   {
    "id": "temple-foundation-laid-return",
@@ -1933,7 +2123,11 @@
      "jerusalem"
     ]
    },
-   "note": null
+   "note": null,
+   "summary": "At Jerusalem, Zerubbabel and Jeshua begin setting forward the work on God’s house; when the foundation is laid, many shout for joy while some who had seen the first house weep.",
+   "thumb": "art/stages/zerubbabel.webp",
+   "thumb_type": "portrait",
+   "thumbImage": "art/stages/zerubbabel.webp"
   },
   {
    "id": "temple-rebuilt",
@@ -1959,23 +2153,21 @@
    "approximate": null,
    "disputed": false,
    "disputeNote": null,
-   "people": [
-    "zerubbabel"
-   ],
-   "place": "jerusalem",
+   "people": [],
+   "place": null,
    "scene": null,
    "links": {
     "prophecyThreads": [],
     "battles": [],
     "dugUp": [],
-    "people": [
-     "zerubbabel"
-    ],
-    "places": [
-     "jerusalem"
-    ]
+    "people": [],
+    "places": []
    },
-   "note": null
+   "note": null,
+   "summary": "The house is completed on the third day of the month Adar, in the sixth year of King Darius’s reign.",
+   "thumb": null,
+   "thumb_type": null,
+   "thumbImage": null
   },
   {
    "id": "esther-and-haman",
@@ -2003,11 +2195,10 @@
    "disputed": true,
    "disputeNote": "The identity of Ahasuerus (Xerxes I or another Persian king) is debated.",
    "people": [
-    "esther",
-    "mordecai",
-    "haman"
+    "haman",
+    "ahasuerus"
    ],
-   "place": "susa",
+   "place": null,
    "scene": null,
    "links": {
     "prophecyThreads": [],
@@ -2016,15 +2207,16 @@
     ],
     "dugUp": [],
     "people": [
-     "esther",
-     "mordecai",
-     "haman"
+     "haman",
+     "ahasuerus"
     ],
-    "places": [
-     "susa"
-    ]
+    "places": []
    },
-   "note": null
+   "note": null,
+   "summary": "Haman gains King Ahasuerus’s permission to deal with the Jews as he pleases, and orders for their destruction are sent to every province; on the appointed day, the Jews instead gather against those seeking to harm them.",
+   "thumb": "art/stages/haman-life.webp",
+   "thumb_type": "portrait",
+   "thumbImage": "art/stages/haman-life.webp"
   },
   {
    "id": "ezra-comes-to-jerusalem",
@@ -2051,7 +2243,8 @@
    "disputed": true,
    "disputeNote": "Depends on whether Ezra's \"seventh year of Artaxerxes\" is 458 BC (Artaxerxes I, the usual view) or later.",
    "people": [
-    "ezra"
+    "ezra",
+    "artaxerxes"
    ],
    "place": "jerusalem",
    "scene": null,
@@ -2060,13 +2253,18 @@
     "battles": [],
     "dugUp": [],
     "people": [
-     "ezra"
+     "ezra",
+     "artaxerxes"
     ],
     "places": [
      "jerusalem"
     ]
    },
-   "note": null
+   "note": null,
+   "summary": "Ezra, a scribe skilled in the law of Moses, leaves Babylon and arrives in Jerusalem in the seventh year of King Artaxerxes.",
+   "thumb": "art/stages/ezra-scribe.webp",
+   "thumb_type": "portrait",
+   "thumbImage": "art/stages/ezra-scribe.webp"
   },
   {
    "id": "nehemiah-rebuilds-wall",
@@ -2075,7 +2273,9 @@
    "era": "return",
    "refs": [
     "Neh.2.1-8",
-    "Neh.6.15"
+    "Neh.2.17-18",
+    "Neh.6.15",
+    "Neh.1.1"
    ],
    "dateBasis": "traditional",
    "y": 454,
@@ -2119,7 +2319,11 @@
      "jerusalem"
     ]
    },
-   "note": null
+   "note": null,
+   "summary": "King Artaxerxes grants Nehemiah permission to rebuild the city of his fathers’ tombs; Nehemiah urges the people to rebuild the wall of Jerusalem, they agree to build, and the wall is finished in fifty-two days.",
+   "thumb": "art/stages/nehemiah-builder.webp",
+   "thumb_type": "portrait",
+   "thumbImage": "art/stages/nehemiah-builder.webp"
   },
   {
    "id": "temple-rededicated",
@@ -2127,7 +2331,7 @@
    "name": "The Temple rededicated (Hanukkah)",
    "era": "intertestamental",
    "refs": [
-    "John.10.22"
+    "John.10.22-23"
    ],
    "dateBasis": "traditional",
    "y": 165,
@@ -2145,19 +2349,28 @@
    "approximate": null,
    "disputed": false,
    "disputeNote": null,
-   "people": [],
+   "people": [
+    "jesus"
+   ],
    "place": "jerusalem",
    "scene": null,
    "links": {
     "prophecyThreads": [],
     "battles": [],
     "dugUp": [],
-    "people": [],
+    "people": [
+     "jesus"
+    ],
     "places": [
      "jerusalem"
     ]
    },
-   "note": "John 10:22 mentions the feast of the dedication; the event itself is recorded in 1 Maccabees 4."
+   "note": "Recorded in 1 Maccabees 4:52-59, a book included in Catholic and Orthodox Bibles but not in the Protestant canon.",
+   "summary": "John 10:22-23 mentions the feast of the dedication in winter, when Jesus walked in the temple in Solomon's porch. The rededication itself is recorded outside Scripture.",
+   "thumb": null,
+   "thumb_type": null,
+   "thumbImage": null,
+   "tag": "History outside Scripture"
   },
   {
    "id": "birth-of-jesus",
@@ -2214,7 +2427,11 @@
      "bethlehem"
     ]
    },
-   "note": null
+   "note": null,
+   "summary": "Joseph and Mary go to Bethlehem to be registered for taxation, and Mary gives birth to her firstborn son and lays him in a manger; Jesus is born in Bethlehem during the reign of King Herod.",
+   "thumb": "luke-2-nativity",
+   "thumb_type": "scene",
+   "thumbImage": "art/nativity/nat1-journey.jpg"
   },
   {
    "id": "jesus-baptized",
@@ -2259,7 +2476,11 @@
      "jordan"
     ]
    },
-   "note": null
+   "note": null,
+   "summary": "Jesus comes to the Jordan and is baptized by John; the Spirit of God descends like a dove, and a voice from heaven declares Jesus to be God’s beloved Son.",
+   "thumb": "matt-3-4-baptism-temptation",
+   "thumb_type": "scene",
+   "thumbImage": "art/baptism-temptation/baptism-temptation-b1.jpg"
   },
   {
    "id": "crucifixion",
@@ -2294,10 +2515,9 @@
    "disputeNote": "Commonly dated AD 30 or AD 33.",
    "people": [
     "jesus",
-    "pilate",
-    "caiaphas"
+    "mary-magdalene"
    ],
-   "place": "jerusalem",
+   "place": "golgotha",
    "scene": null,
    "links": {
     "prophecyThreads": [],
@@ -2308,14 +2528,17 @@
     ],
     "people": [
      "jesus",
-     "pilate",
-     "caiaphas"
+     "mary-magdalene"
     ],
     "places": [
-     "jerusalem"
+     "golgotha"
     ]
    },
-   "note": null
+   "note": null,
+   "summary": "Jesus is crucified at Golgotha and dies; at dawn on the first day of the week, an angel at the tomb tells Mary Magdalene and the other Mary that he has risen.",
+   "thumb": "matt-26-27-crucifixion",
+   "thumb_type": "scene",
+   "thumbImage": "art/passion/cx4-golgotha.jpg"
   },
   {
    "id": "ascension",
@@ -2345,7 +2568,7 @@
    "people": [
     "jesus"
    ],
-   "place": null,
+   "place": "bethany",
    "scene": null,
    "links": {
     "prophecyThreads": [],
@@ -2354,9 +2577,15 @@
     "people": [
      "jesus"
     ],
-    "places": []
+    "places": [
+     "bethany"
+    ]
    },
-   "note": null
+   "note": null,
+   "summary": "Jesus leads his followers out as far as Bethany and blesses them; he is taken up into heaven while they watch, and two men in white say that he will come again in the same way.",
+   "thumb": "john-20-resurrection",
+   "thumb_type": "scene",
+   "thumbImage": "art/resurrection/rz7-ascension.jpg"
   },
   {
    "id": "pentecost",
@@ -2382,10 +2611,8 @@
    "approximate": null,
    "disputed": true,
    "disputeNote": "Follows the date of the crucifixion (AD 30 or 33). The app's current event says \"about AD 30\".",
-   "people": [
-    "peter"
-   ],
-   "place": "jerusalem",
+   "people": [],
+   "place": null,
    "scene": null,
    "links": {
     "prophecyThreads": [
@@ -2393,14 +2620,14 @@
     ],
     "battles": [],
     "dugUp": [],
-    "people": [
-     "peter"
-    ],
-    "places": [
-     "jerusalem"
-    ]
+    "people": [],
+    "places": []
    },
-   "note": null
+   "note": null,
+   "summary": "On the day of Pentecost, a sound like a rushing mighty wind fills the house where the gathered group is sitting; they are filled with the Holy Ghost and begin to speak with other tongues.",
+   "thumb": "acts-2-pentecost",
+   "thumb_type": "scene",
+   "thumbImage": "art/pentecost/pentecost-b1.jpg"
   },
   {
    "id": "stephen-martyred",
@@ -2428,9 +2655,10 @@
    "disputeNote": null,
    "people": [
     "stephen",
-    "paul"
+    "paul",
+    "jesus"
    ],
-   "place": "jerusalem",
+   "place": null,
    "scene": null,
    "links": {
     "prophecyThreads": [],
@@ -2438,13 +2666,16 @@
     "dugUp": [],
     "people": [
      "stephen",
-     "paul"
+     "paul",
+     "jesus"
     ],
-    "places": [
-     "jerusalem"
-    ]
+    "places": []
    },
-   "note": null
+   "note": null,
+   "summary": "Stephen sees Jesus standing at God’s right hand; he is thrown out of the city and stoned to death, while the witnesses lay their clothes at the feet of a young man named Saul.",
+   "thumb": "art/stages/stephen-young.webp",
+   "thumb_type": "portrait",
+   "thumbImage": "art/stages/stephen-young.webp"
   },
   {
    "id": "saul-converted",
@@ -2471,7 +2702,8 @@
    "disputed": false,
    "disputeNote": null,
    "people": [
-    "paul"
+    "paul",
+    "jesus"
    ],
    "place": "damascus",
    "scene": null,
@@ -2480,13 +2712,18 @@
     "battles": [],
     "dugUp": [],
     "people": [
-     "paul"
+     "paul",
+     "jesus"
     ],
     "places": [
      "damascus"
     ]
    },
-   "note": null
+   "note": null,
+   "summary": "As Saul nears Damascus, a light from heaven shines around him, and Jesus asks why he is persecuting him; Saul is led into Damascus unable to see.",
+   "thumb": "acts-9-damascus-road",
+   "thumb_type": "scene",
+   "thumbImage": "art/damascus-road/damascus-road-b1.jpg"
   },
   {
    "id": "cornelius",
@@ -2513,8 +2750,9 @@
    "disputed": false,
    "disputeNote": null,
    "people": [
+    "cornelius",
     "peter",
-    "cornelius"
+    "jesus"
    ],
    "place": "caesarea",
    "scene": null,
@@ -2523,14 +2761,19 @@
     "battles": [],
     "dugUp": [],
     "people": [
+     "cornelius",
      "peter",
-     "cornelius"
+     "jesus"
     ],
     "places": [
      "caesarea"
     ]
    },
-   "note": null
+   "note": null,
+   "summary": "Cornelius sends for Peter after seeing an angel in a vision; while Peter is speaking at Cornelius’s house in Caesarea, the Holy Ghost falls on the Gentile listeners, and Peter commands that they be baptized.",
+   "thumb": "art/stages/cornelius.webp",
+   "thumb_type": "portrait",
+   "thumbImage": "art/stages/cornelius.webp"
   },
   {
    "id": "james-killed",
@@ -2558,10 +2801,9 @@
    "disputeNote": null,
    "people": [
     "james-zebedee",
-    "peter",
     "herod-agrippa"
    ],
-   "place": "jerusalem",
+   "place": null,
    "scene": null,
    "links": {
     "prophecyThreads": [],
@@ -2569,14 +2811,15 @@
     "dugUp": [],
     "people": [
      "james-zebedee",
-     "peter",
      "herod-agrippa"
     ],
-    "places": [
-     "jerusalem"
-    ]
+    "places": []
    },
-   "note": null
+   "note": null,
+   "summary": "King Herod moves against certain members of the church and kills James, the brother of John, with the sword.",
+   "thumb": "art/stages/james-zebedee.webp",
+   "thumb_type": "portrait",
+   "thumbImage": "art/stages/james-zebedee.webp"
   },
   {
    "id": "jerusalem-council",
@@ -2605,7 +2848,9 @@
    "people": [
     "paul",
     "barnabas",
-    "peter"
+    "peter",
+    "james-lord",
+    "silas"
    ],
    "place": "jerusalem",
    "scene": null,
@@ -2616,13 +2861,19 @@
     "people": [
      "paul",
      "barnabas",
-     "peter"
+     "peter",
+     "james-lord",
+     "silas"
     ],
     "places": [
      "jerusalem"
     ]
    },
-   "note": null
+   "note": null,
+   "summary": "After a dispute about whether Gentile believers must be circumcised, the apostles and elders meet in Jerusalem and decide to require Gentile believers only to abstain from food offered to idols, blood, strangled animals, and fornication.",
+   "thumb": "art/stages/paul-main.webp",
+   "thumb_type": "portrait",
+   "thumbImage": "art/stages/paul-main.webp"
   },
   {
    "id": "paul-before-gallio",
@@ -2650,9 +2901,10 @@
    "disputeNote": null,
    "people": [
     "paul",
-    "gallio"
+    "gallio",
+    "sosthenes"
    ],
-   "place": "corinth",
+   "place": null,
    "scene": null,
    "links": {
     "prophecyThreads": [],
@@ -2662,13 +2914,16 @@
     ],
     "people": [
      "paul",
-     "gallio"
+     "gallio",
+     "sosthenes"
     ],
-    "places": [
-     "corinth"
-    ]
+    "places": []
    },
-   "note": null
+   "note": null,
+   "summary": "Jews bring Paul before Gallio, who refuses to judge questions about their law and drives them from the judgment seat; the Greeks then beat Sosthenes, to which Gallio pays no heed.",
+   "thumb": "art/stages/paul-main.webp",
+   "thumb_type": "portrait",
+   "thumbImage": "art/stages/paul-main.webp"
   },
   {
    "id": "paul-arrives-in-rome",
@@ -2697,7 +2952,7 @@
    "people": [
     "paul"
    ],
-   "place": null,
+   "place": "rome",
    "scene": null,
    "links": {
     "prophecyThreads": [],
@@ -2706,9 +2961,15 @@
     "people": [
      "paul"
     ],
-    "places": []
+    "places": [
+     "rome"
+    ]
    },
-   "note": null
+   "note": null,
+   "summary": "Paul and his companions are met by brethren on the way toward Rome; after arriving in Rome, Paul is allowed to live by himself with a soldier guarding him.",
+   "thumb": "art/stages/paul-elder.webp",
+   "thumb_type": "portrait",
+   "thumbImage": "art/stages/paul-elder.webp"
   },
   {
    "id": "jerusalem-destroyed-70",
@@ -2716,8 +2977,10 @@
    "name": "Jerusalem and the Temple destroyed by Rome",
    "era": "early-church",
    "refs": [
-    "Luke.21.5-6",
-    "Matt.24.1-2"
+    "Luke.19.43-44",
+    "Luke.21.6",
+    "Luke.21.20-24",
+    "Matt.24.2"
    ],
    "dateBasis": "traditional",
    "y": -69,
@@ -2735,19 +2998,28 @@
    "approximate": null,
    "disputed": false,
    "disputeNote": null,
-   "people": [],
+   "people": [
+    "jesus"
+   ],
    "place": "jerusalem",
    "scene": null,
    "links": {
     "prophecyThreads": [],
     "battles": [],
     "dugUp": [],
-    "people": [],
+    "people": [
+     "jesus"
+    ],
     "places": [
      "jerusalem"
     ]
    },
-   "note": null
+   "note": "The Jewish historian Josephus, outside Scripture, records Rome's destruction of Jerusalem and the temple in AD 70. Christians widely see these words fulfilled then; views differ on whether parts of Luke 21 and Matthew 24 also look further ahead.",
+   "summary": "Jesus foretells that not one stone will be left upon another and that Jerusalem will be surrounded by armies and trodden down by the Gentiles, while its people are killed or led captive into all nations.",
+   "thumb": null,
+   "thumb_type": null,
+   "thumbImage": null,
+   "tag": "Prophecy"
   }
  ],
  "counts": {

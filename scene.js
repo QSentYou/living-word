@@ -1,5 +1,5 @@
-import {drawLivingFx,sceneFxEnabled,sceneFxScale,sceneFxVisible} from './livingfx.js?v=0.1.126-ae85ff2c';
-import {I} from './icons.js?v=0.1.126-ae85ff2c';import {drawFigure} from './rig.js?v=0.1.126-ae85ff2c';import {linkCaptionPlaces} from './placelinks.js?v=0.1.126-ae85ff2c';
+import {drawLivingFx,sceneFxEnabled,sceneFxScale,sceneFxVisible} from './livingfx.js?v=0.1.127-641b3d4b';
+import {I} from './icons.js?v=0.1.127-641b3d4b';import {drawFigure} from './rig.js?v=0.1.127-641b3d4b';import {linkCaptionPlaces} from './placelinks.js?v=0.1.127-641b3d4b';
 /* kids mode (SIC, Fred 7:12 PM): kids is the default; adult only when chosen in Settings. In kids mode the replace beats show no adult painting until a kids painting passes art QA, and their beat sound is muted. */
 const KIDS_HIDE={'gen-4-cain-abel':['b4','b5'],'1sam-17-david-goliath':['b8','b9'],'matt-26-27-crucifixion':['b3','b4'],'exod-14-red-sea':['b7','b8'],'exod-19-32-sinai-golden-calf':['b11'],'gen-37-45-joseph':['b6'],'exod-7-12-plagues-passover':['b6'],'dan-6-daniel':['b10'],'josh-6-jericho':['b8','b10'],'josh-7-8-ai':['b2','b7','b8','b10','b11','b12'],'judg-13-16-samson':['b3','b5','b6','b10','b12'],'judg-6-7-gideon':['b11','b12'],'judg-4-5-deborah':['b7','b9','b10','b12'],'1kgs-3-8-solomon':['b5'],'1kgs-18-elijah-carmel':['b6','b11'],'esth-2-8-esther':['b10'],'dan-3-fiery-furnace':['b7','b8']};
 export function kidsOn(){try{return localStorage.getItem('lw.audience')!=='adult'}catch(e){return true}}
@@ -309,7 +309,7 @@ export class ScenePlayer{
   const h=this.el.querySelector('.p-rot');h.style.visibility='hidden';/* 0.1.58: shown only once render() has placed it for this beat */h.hidden=false;h.classList.remove('out');this._hintOn=true;clearTimeout(this._hintT);this._hintT=setTimeout(()=>this.hideHint(),3000)}
  hideHint(){const h=this.el.querySelector('.p-rot');if(!h||h.hidden)return;this._hintOn=false;h.classList.add('out');clearTimeout(this._hintT);clearTimeout(this._hintT2);this._hintT2=setTimeout(()=>{h.hidden=true},450)}
  hintPlace(L){/* 0.1.55: the hint never sits on the art: gap above, gap below, top bar, else skip */
-  const h=this.el.querySelector('.p-rot');if(!h)return;const card=['.p-end','.p-start'].map(q=>this.el.querySelector(q)).find(c=>c&&!c.hidden);if(card){/* end/start card: keep the pill off the eyebrow and title */if(!L.port){if(!h.hidden){h.hidden=true;this._hintOn=false}return}const tx=[...card.querySelectorAll('h1,.eyebrow')].map(t=>t.getBoundingClientRect()).filter(r=>r.height);const top0=tx.length?Math.min(...tx.map(r=>r.top)):null;const er=this.el.getBoundingClientRect();const tb=Math.max(4,(L.sa.t||0)+6);const topbar=Math.max(tb,56);if(top0!=null&&top0-er.top-topbar>=52){h.style.top=Math.round(topbar+(top0-er.top-topbar-44)/2)+'px';h.style.visibility='';if(this._hintOn&&h.hidden&&!h.classList.contains('out'))h.hidden=false}else{h.hidden=true}return}if(!L.port){if(!h.hidden){h.hidden=true;this._hintOn=false}return}
+  const h=this.el.querySelector('.p-rot');if(!h)return;const card=['.p-end','.p-start'].map(q=>this.el.querySelector(q)).find(c=>c&&!c.hidden);if(card){/* end/start card: keep the pill off the eyebrow and title */if(!L.port){if(!h.hidden){h.hidden=true;this._hintOn=false}return}const tx=[...card.querySelectorAll('h1,.eyebrow')].map(t=>t.getBoundingClientRect()).filter(r=>r.height);const top0=tx.length?Math.min(...tx.map(r=>r.top)):null;const er=this.el.getBoundingClientRect();const tb=Math.max(4,(L.sa.t||0)+6);const topbar=Math.max(tb,56);if(top0!=null&&top0-er.top-topbar>=52){h.style.top=Math.round(topbar+(top0-er.top-topbar-44)/2)+'px';this.hintClear(h);h.style.visibility='';if(this._hintOn&&h.hidden&&!h.classList.contains('out'))h.hidden=false}else{h.hidden=true}return}if(!L.port){if(!h.hidden){h.hidden=true;this._hintOn=false}return}
   const st=L.stage,gapTop=st.y,imgTop=this._imgTop,tb=Math.max(4,(L.sa.t||0)+6);let y=null;
   if(L.title&&L.port&&tb+50<=L.title.y)y=tb;
   else if(imgTop!=null&&imgTop-gapTop>=52)y=gapTop+(imgTop-gapTop-44)/2;
@@ -317,7 +317,8 @@ export class ScenePlayer{
   else if(imgTop!=null&&tb+50<=imgTop&&tb+50<=gapTop+8)y=tb;
   if(y==null){h.hidden=true;this._hintOn=false;return}/* 0.1.58: also while fading */
   if(this._hintOn&&h.hidden&&!h.classList.contains('out'))h.hidden=false;
-  h.style.top=Math.round(y)+'px';h.style.visibility=''}
+  h.style.top=Math.round(y)+'px';this.hintClear(h);h.style.visibility=''}
+  hintClear(h){const er=this.el.getBoundingClientRect();for(const c of this.el.querySelectorAll('.p-top,.p-top button,:scope>button.x')){const a=h.getBoundingClientRect(),b=c.getBoundingClientRect();if(!b.width||!b.height)continue;if(a.left<b.right+6&&a.right>b.left-6&&a.top<b.bottom+6&&a.bottom>b.top-6){h.style.top=Math.ceil(b.bottom-er.top+8)+'px'}}}
  shortPanel(L){/* 0.1.55: title + caption in a scroll area inside the panel; stepper and play bar at the panel bottom */
   const el=this.el,pn=L.panel,Pn=el.querySelector('.p-side'),Dd=el.querySelector('.p-days'),Bt=el.querySelector('.p-bot'),T=this.ttl,C=el.querySelector('.p-cap');
   let tx=el.querySelector('.p-text');if(!tx){tx=document.createElement('div');tx.className='p-text';Pn.after(tx)}

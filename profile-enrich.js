@@ -1,5 +1,5 @@
 
-import {loadTreeLinks} from './treelinks.js?v=0.1.126-ae85ff2c';
+import {loadTreeLinks} from './treelinks.js?v=0.1.127-641b3d4b';
 
 const V=new URL(import.meta.url).search;
 const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -21,6 +21,60 @@ export function profileEraGroup(p,catalog){
  const c=(catalog||[]).find(x=>x.id===p.id);
  if(c&&c.eraGroup)return c.eraGroup;
  return String(p.era||'').split(' (')[0];
+}
+
+
+export function dedupeProfileBlocks(view){
+ const sec=view&&view.querySelector('section.profile');
+ if(!sec)return;
+ const norm=t=>(t||'').replace(/\s+/g,' ').trim();
+ const hero=sec.querySelector('.phero,.mhero');
+ const summary=hero&&[...hero.querySelectorAll('p')].find(p=>!p.classList.contains('meaning')&&!p.classList.contains('eyebrow')&&!p.classList.contains('dim'));
+ const why=sec.querySelector('[data-penr="why"] .penr-body p, [data-penr="why"] p');
+ if(summary&&why){
+   const a=norm(summary.textContent), b=norm(why.textContent);
+   if(a&&b&&(a===b||a.startsWith(b)||b.startsWith(a))){
+     if(b.length>=a.length) summary.hidden=true; else why.closest('[data-penr="why"]').hidden=true;
+   }
+ }
+ const meaning=hero&&hero.querySelector('p.meaning');
+ const nameSec=sec.querySelector('[data-penr="name"]');
+ if(meaning&&nameSec&&norm(meaning.textContent)) meaning.hidden=true;
+
+ const hrefs=root=>[...root.querySelectorAll('a[href^="#/read/"]')].map(a=>a.getAttribute('href'));
+ const insc=sec.querySelector('#inscr');
+ const inSet=new Set(insc?hrefs(insc):[]);
+ const ment=sec.querySelector('[data-penr="mentions"]');
+ if(ment&&inSet.size){
+   const chips=ment.querySelector('.penr-chips');
+   if(chips){
+     const mh=hrefs(chips);
+     if(mh.length&&mh.every(h=>inSet.has(h))) chips.hidden=true;
+   }
+ }
+ const lin=sec.querySelector('[data-penr="lineage"] .penr-chips');
+ if(lin){
+   const mentH=new Set(ment?hrefs(ment):[]);
+   [...lin.querySelectorAll('a[href^="#/read/"]')].forEach(a=>{
+     const h=a.getAttribute('href');
+     if(mentH.has(h)||inSet.has(h)) a.remove();
+   });
+   if(!lin.querySelector('a')) lin.remove();
+ }
+ const later=sec.querySelector('#pscx');
+ const laterHrefs=new Set(later?[...later.querySelectorAll('a[href^="#/scene/"]')].map(a=>a.getAttribute('href').split('/beat-')[0]):[]);
+ if(laterHrefs.size){
+   sec.querySelectorAll('.penr-group').forEach(g=>{
+     const h=g.querySelector('h3');
+     if(!h||norm(h.textContent)!=='Scenes')return;
+     [...g.querySelectorAll('a[href^="#/scene/"]')].forEach(a=>{
+       if(laterHrefs.has(a.getAttribute('href').split('/beat-')[0])) a.remove();
+     });
+     if(!g.querySelector('a')) g.remove();
+   });
+   const rel=sec.querySelector('[data-penr="related"]');
+   if(rel&&!rel.querySelector('.penr-group')) rel.hidden=true;
+ }
 }
 
 export async function mountProfileEnrich(ctx){
@@ -179,8 +233,10 @@ export async function mountProfileEnrich(ctx){
    // Lite profiles keep the era line inside the hero; place the new content after that hero.
    const hero=anchor.closest('.phero,.mhero');
    (hero||anchor).insertAdjacentElement('afterend',box);
+   dedupeProfileBlocks(view);
  }else{
    const hero=sec.querySelector('.phero,.mhero');
    if(hero)hero.insertAdjacentElement('afterend',box);else sec.prepend(box);
+ dedupeProfileBlocks(view);
  }
 }

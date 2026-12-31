@@ -159,7 +159,7 @@ async function decorateResults(r, q) {
   }
   if (html) { const tmp = document.createElement('div'); tmp.innerHTML = html; const nodes = [...tmp.children]; if (anchor) { let a = anchor; nodes.forEach(n => { a.after(n); a = n }) } else out.append(...nodes) }
   // order: feelings, verses, people-felt, scenes, journey
-  const ord = ['feelings', 'verses', 'people-felt', 'scenes', 'journey'];
+  const ord = ['verses', 'feelings', 'people-felt', 'scenes', 'journey'];
   const all = [...out.querySelectorAll(':scope > .fig')];
   const sorted = [...all.filter(g => ord.includes(g.dataset.g)).sort((a, b) => ord.indexOf(a.dataset.g) - ord.indexOf(b.dataset.g)), ...all.filter(g => !ord.includes(g.dataset.g))];
   sorted.forEach(g => out.appendChild(g));
@@ -199,7 +199,10 @@ async function decorate() {
   const out = r.querySelector('.fires'); if (!out) return;
   if (!q) {
    DOOR = DOOR && !LASTQ;
-   if (DOOR) { if (!out.querySelector('.sp2-doorview')) out.innerHTML = await doorHTML(); }
+   const current = (r.querySelector('#sq')?.value || '').trim();
+   if (!DOOR && current.length === 1 && r.querySelector('#sq')?.dataset.shortSearch === '1') {
+    if (!out.querySelector('[data-short-search]')) out.innerHTML = '<div class="sp2-empty" data-short-search="1"><p class="dim" role="status">Type at least two letters to search for Bible verses.</p></div>';
+   } else if (DOOR) { if (!out.querySelector('.sp2-doorview')) out.innerHTML = await doorHTML(); }
    else if (!out.querySelector('.sp2-empty') || out.dataset.sp2dirty) { out.innerHTML = await emptyHTML(); delete out.dataset.sp2dirty }
    r.querySelector('.sp2-rdoors')?.remove();
    const info = r.querySelector('.sinfo'); if (info && info.textContent) info.textContent = '';

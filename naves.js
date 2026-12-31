@@ -279,7 +279,7 @@ function rowsHtml(list, D, cls) {
     if (L !== cur) { cur = L; h += '<h2 class="nvletter" id="nvL-' + L + '">' + L + '</h2>'; }
     const c = cls[t] || { cat: '' };
     const n = verseCount(D[t] || []);
-    h += '<a class="nvrow" href="' + topicHref(t) + '"><span class="nvico nv-' + (c.cat || 'none') + '">' + ICON[c.cat || ''] + '</span><span class="nvname">' + esc(displayTitle(t)) + '</span><span class="nvcount">' + n + (n === 1 ? ' verse' : ' verses') + '</span></a>';
+    h += '<a class="nvrow" href="' + topicHref(t) + '"><span class="nvico nv-' + (c.cat || 'none') + '">' + ICON[c.cat || ''] + '</span><span class="nvname">' + esc(displayTitle(t)) + '</span><span class="nvcount">' + (n ? n + (n === 1 ? ' verse' : ' verses') : 'See also') + '</span></a>';
   }
   return h;
 }
@@ -382,6 +382,23 @@ export async function navesTopic(id) {
   if (c.link && c.link.kind === 'person') link = '<a class="nvlink nvprof" href="#/person/' + esc(c.link.id) + '">People profile</a>';
   if (c.link && c.link.kind === 'place') link = '<a class="nvlink nvprof" href="#/map/' + esc(c.link.id) + '">Map pin</a>';
   const openState = S.open[term] || {};
+  {
+    let prev = '';
+    const dropAdj = refs => {
+      const out = [];
+      for (const r of refs) {
+        const k = r.b + '.' + r.c + '.' + (r.v || 1);
+        if (k === prev) continue;
+        out.push(r); prev = k;
+      }
+      return out;
+    };
+    for (const sec of secs) {
+      if (sec.head && sec.head.refs) sec.head.refs = dropAdj(sec.head.refs);
+      for (const it of sec.items) if (it && it.refs) it.refs = dropAdj(it.refs);
+    }
+  }
+  
   const body = secs.map((s, i) => {
     const items = s.items.map(itemHtml).join('');
     if (secs.length === 1 && !s.items.length) return '<div class="nvsec nvflat">' + itemHtml(s.head) + '</div>';

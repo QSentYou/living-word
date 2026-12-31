@@ -2570,3 +2570,21 @@ html body main#view section.page.profile a.pfl.pfl:hover{
  text-decoration-style:solid!important;
  text-decoration-color:var(--pfl-gold,#d9b56a)!important;
 }
+
+/* Narrow maps: keep the legend and info clear of map labels. */
+@media (max-width:600px){
+ .plwrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px;align-items:start}
+ .plwrap>.plmap{grid-column:1;grid-row:1}
+ .plwrap>.plctl{grid-column:2;grid-row:1}
+ .plwrap>.pllegend{position:static;inset:auto;grid-column:1;grid-row:2;justify-self:start;width:auto;max-width:100%;max-height:none;overflow:visible}
+ .plwrap>.pllegend[open]{width:100%}
+ .plwrap>.plinfo{position:static;inset:auto;grid-column:2;grid-row:2;justify-self:end}
+ .plwrap>.plinfo[open]{grid-column:1/-1;grid-row:3;justify-self:stretch;max-width:none}
+ .plroutes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;overflow:visible;-webkit-mask-image:none;mask-image:none}
+ .plroutes>span{grid-column:1/-1;line-height:1.2}
+ .plroutes .chip{display:flex;align-items:center;justify-content:center;width:100%;min-width:0;max-width:100%;min-height:36px;margin:0;padding:4px 6px;font-size:12px;line-height:1.2;text-align:center;white-space:normal;overflow-wrap:normal}
+}
+
+/* BER-B1: opaque feelings sheet */
+#lwfeel:not([hidden]){background:#0a0806!important;opacity:1!important;backdrop-filter:none!important}
+#lwfeel .feelhd{background:#0a0806!important}
