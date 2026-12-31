@@ -330,5 +330,40 @@ export function createFindIt(C){
   const b=e.target.closest('.filx');if(b){const nx=b.nextElementSibling;if(nx&&nx.classList.contains('fixinl')){nx.remove();b.setAttribute('aria-expanded','false');return}
    b.setAttribute('aria-expanded','true');const w=document.createElement('div');w.className='fixinl';w.innerHTML='<p class="dim tiny">Loading…</p>';b.after(w);w.innerHTML=await lxItem(b.dataset.lx,b.dataset.term);linkAll(w)}
  });
- return {show};
+ async function collect(q){
+  const root=document.createElement('div');root.innerHTML=shell(q);
+  await run(q,root,()=>true);
+  const out=[];
+  for(const g of root.querySelectorAll('.fires > .fig')){
+   const key=g.dataset.g;let n=0;
+   if(key==='verses'){
+    for(const el of g.querySelectorAll('.fiv[data-k]:not(.fialtw)')){
+     if(n>=4)break;
+     const ref=el.dataset.k,link=el.querySelector('.fib');
+     if(!link)continue;
+     out.push({kind:'verse',ref,label:safeRef(ref),text:el.querySelector('.fit')?.textContent||'',href:link.getAttribute('href')});n++;
+    }
+   }else if(key==='people'||key==='places'){
+    for(const el of g.querySelectorAll('a.usrow')){
+     if(n>=4)break;
+     const href=el.getAttribute('href'),id=href.split('/').slice(2).join('/');
+     out.push({kind:key==='people'?'person':'place',id,label:el.querySelector('b')?.textContent||'',text:el.querySelector('small')?.textContent||'',href});n++;
+    }
+   }else if(key==='topics'){
+    for(const el of g.querySelectorAll(':scope > a.usrow,:scope > details.usdetail,:scope > .ustopics > a')){
+     if(n>=4)break;
+     if(el.tagName==='DETAILS'){
+      const title=el.querySelector('summary')?.firstChild?.textContent.trim()||'';
+      out.push({kind:'topic',id:'concept:'+norm(title),label:title,text:el.querySelector('p')?.textContent||'',href:'#/search/'+encodeURIComponent(title)});
+     }else{
+      const href=el.getAttribute('href');
+      out.push({kind:'topic',id:href,label:el.querySelector('b')?.textContent||el.textContent.trim(),text:el.querySelector('small')?.textContent||'',href});
+     }
+     n++;
+    }
+   }
+  }
+  return out;
+ }
+ return {show,collect};
 }

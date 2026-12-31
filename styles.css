@@ -2383,3 +2383,26 @@ html body #view .reader > .rbar.rbar-clean > .rttog{grid-column:3;box-sizing:bor
 .fi-universal .fiv .dkadd{grid-column:2;grid-row:1;margin:0}
 .fi-universal .fiv .fit{grid-column:1 / -1;grid-row:2;margin:0}
 .fi-universal .usfh>b{flex:1 1 auto}
+
+/* Study Desk: note editor, search-and-add, rename */
+.dkpage .dkadd.dknoteadd{display:flex;flex-direction:column;align-items:stretch;gap:6px;width:100%;max-width:100%;height:auto;min-height:0;margin:10px 0 14px;padding:0;border:0;border-radius:0;background:none;box-sizing:border-box}
+.dkpage .dknoteadd #dknote{display:block;box-sizing:border-box;width:100%;max-width:100%;min-height:64px;max-height:240px;margin:0;resize:none;overflow-y:auto}
+.dkpage .dknoteadd > .row{display:flex;justify-content:flex-end;width:100%;margin:0;padding:0}
+.dkpage .dknoteadd [data-dk=add-note], .dkpage .dkform button{box-sizing:border-box;flex:0 0 auto;width:auto;min-width:52px;min-height:40px;height:40px;margin:0;padding:4px 12px;font-size:12px;line-height:1;letter-spacing:.02em;white-space:nowrap}
+.dkpage .dkform:not([hidden]){display:flex;flex-wrap:nowrap;gap:6px;padding:6px;align-items:center}
+.dkpage .dkform input{box-sizing:border-box;flex:1 1 0;width:0;min-width:0;height:40px;min-height:40px}
+.dkpage .dkbar{gap:6px;flex-wrap:nowrap}
+.dkpage .dkbar .dksel{flex:1 1 0;width:0;min-width:0;min-height:40px}
+.dkpage .dkbar button{box-sizing:border-box;flex:0 0 auto;min-height:40px;padding:4px 9px;font-size:12px;letter-spacing:.02em}
+.dksearch{margin:8px 0}
+.dksearch > input{box-sizing:border-box;width:100%;min-height:40px;height:42px;padding:8px 10px;border-radius:10px;border:1px solid #d9b56a66;background:var(--bg,#0c0e14);color:var(--ink);font:400 14px var(--sans)}
+.dksearch-results{margin-top:6px;max-height:360px;overflow-y:auto;border:1px solid #d9b56a38;border-radius:10px;padding:0 8px}
+.dksearch-results[hidden]{display:none}
+.dksearch-row{display:flex;align-items:center;gap:8px;padding:7px 0;border-bottom:1px solid #d9b56a25}
+.dksearch-row:last-child{border-bottom:0}
+.dksearch-row > div{flex:1;min-width:0;overflow-wrap:anywhere}
+.dksearch-row b{display:inline;margin-left:6px;font-size:14px;color:var(--title-c)}
+.dksearch-row small{display:block;margin-top:2px;font-size:12px;line-height:1.35;color:var(--ink);opacity:.8}
+.dkplus{box-sizing:border-box;flex:0 0 40px;width:40px;height:40px;padding:0;border:1px solid #d9b56a77;border-radius:50%;background:transparent;color:var(--gold,#d9b56a);font-size:22px;line-height:1;cursor:pointer}
+.dkplus:disabled{opacity:.65;cursor:default}
+.dkpage .dkform[hidden]{display:none}

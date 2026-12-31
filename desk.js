@@ -1,4 +1,4 @@
-import { findChainsForVerse, loadRichBookIntros, getOutlineForChapter, findParallelsForVerse, openCompareSheet, rangeHref, rangeLabel, rangeContains, findQuotationsForVerse, loadKjvPreview, openQuotationCompare } from './wave2.js?v=0.1.94-a2b2c813';
+import { findChainsForVerse, loadRichBookIntros, getOutlineForChapter, findParallelsForVerse, openCompareSheet, rangeHref, rangeLabel, rangeContains, findQuotationsForVerse, loadKjvPreview, openQuotationCompare } from './wave2.js?v=0.1.95-67d47096';
 /* Wave 1 Theology UI: Reader Binder (Passage Study tabs), Word Lab, Strong\'s verse search, Study Desk (lw_study_desk). */
 let C = null;
 const DESK_KEY = 'lw_study_desk';
@@ -156,6 +156,7 @@ export function deskCount() {
 }
 
 function itemSig(it) {
+  if (['person', 'place', 'topic'].includes(it.kind)) return it.kind + ':' + (it.sourceId || it.id);
   if (it.kind === 'verse') return 'v:' + it.ref;
   if (it.kind === 'word') return 'w:' + String(it.code || '').toUpperCase();
   if (it.kind === 'xref') return 'x:' + it.ref + ':' + (it.fromRef || '');
@@ -208,6 +209,10 @@ function formatDeskExport(study, fmt) {
         lines.push('');
       } else if (it.kind === 'xref') {
         lines.push('- **Cross-ref:** ' + it.label + (it.fromLabel ? ' (from ' + it.fromLabel + ')' : '') + (it.text ? ' — ' + it.text : ''));
+      } else if (['person', 'place', 'topic'].includes(it.kind)) {
+        lines.push('### ' + it.kind[0].toUpperCase() + it.kind.slice(1) + ': ' + it.label);
+        if (it.text) lines.push(it.text);
+        lines.push('');
       } else if (it.kind === 'note') {
         lines.push('### Study Note');
         lines.push(it.text || '');
@@ -230,6 +235,8 @@ function formatDeskExport(study, fmt) {
       } else if (it.kind === 'xref') {
         lines.push('[Cross-ref] ' + it.label + (it.fromLabel ? ' (from ' + it.fromLabel + ')' : '') + (it.text ? ' — ' + it.text : ''));
         lines.push('');
+      } else if (['person', 'place', 'topic'].includes(it.kind)) {
+        lines.push('[' + it.kind[0].toUpperCase() + it.kind.slice(1) + '] ' + it.label + (it.text ? ' — ' + it.text : ''));
       } else if (it.kind === 'note') {
         lines.push('[Note] ' + (it.text || ''));
         lines.push('');
@@ -274,11 +281,13 @@ function downloadFile(text, name, mime) {
   C.toast('Exported ' + name);
 }
 
+let deskDraft = null, deskSearchRestore = null;
+
 export function deskRoute() {
   const d = deskState();
   const s = d.studies.find(x => x.id === d.activeId) || d.studies[0];
   const lastRead = C.Store.get('lw.last') || 'Gen/1';
-  const kindLabel = { verse: 'Verse', word: 'Word', xref: 'Cross-ref', note: 'Note' };
+  const kindLabel = { verse: 'Verse', word: 'Word', xref: 'Cross-ref', note: 'Note', person: 'Person', place: 'Place', topic: 'Topic' };
 
   const itemsHtml = s.items.length
     ? s.items.map((it, idx) => {
@@ -291,6 +300,9 @@ export function deskRoute() {
         } else if (it.kind === 'xref') {
           const [b, c, v] = String(it.ref || '').split('.');
           body = '<a class="dklink" data-tgo="1" href="#/read/' + esc(b) + '/' + esc(c) + '/' + esc(v) + '"><b>' + esc(it.label || it.ref) + (it.fromLabel ? ' <small class="dim">from ' + esc(it.fromLabel) + '</small>' : '') + '</b><span>' + esc(it.text || '') + '</span></a>';
+        } else if (['person', 'place', 'topic'].includes(it.kind)) {
+          const href = String(it.href || '').startsWith('#/') ? it.href : '#/search';
+          body = '<a class="dklink" href="' + esc(href) + '"><b>' + esc(it.label || '') + '</b><span>' + esc(it.text || '') + '</span></a>';
         } else {
           body = '<div class="dklink"><b>Study note</b><span class="dknote-t">' + esc(it.text || '') + '</span></div>';
         }
@@ -324,8 +336,11 @@ export function deskRoute() {
     + '<button type="button" class="btn gold sm" data-dk="form-save">Save</button>'
     + '<button type="button" class="btn sm" data-dk="form-cancel">Cancel</button>'
     + '</div>'
-    + '<div class="dkadd">'
-    + '<textarea id="dknote" rows="2" placeholder="Add a personal study note to “' + esc(s.name) + '”…"></textarea>'
+    + '<div class="dksearch"><label class="sr-only" for="dksearch">Search and add to this study</label>'
+    + '<input id="dksearch" type="search" autocomplete="off" enterkeyhint="search" placeholder="Search and add to this study">'
+    + '<div id="dksearch-results" class="dksearch-results" aria-live="polite" hidden></div></div>'
+    + '<div class="dkadd dknoteadd">'
+    + '<textarea id="dknote" rows="2" aria-label="Personal study note" placeholder="Add a personal study note to “' + esc(s.name) + '”…"></textarea>'
     + '<div class="row l"><button type="button" class="btn gold sm" data-dk="add-note">Add note</button></div>'
     + '</div>'
     + '<h2 class="h2">Collected items (' + s.items.length + ')</h2>'
@@ -342,6 +357,68 @@ export function deskRoute() {
   scrollTo(0, 0);
 
   const sec = C.view.querySelector('.dkpage');
+  const noteBox = sec.querySelector('#dknote');
+  const growNote = () => { noteBox.style.height = 'auto'; noteBox.style.height = Math.min(240, Math.max(64, noteBox.scrollHeight + 2)) + 'px'; };
+  noteBox.addEventListener('input', growNote);
+  if (deskDraft && deskDraft.id === s.id) { noteBox.value = deskDraft.text; deskDraft = null; }
+  growNote();
+
+  const searchInp = sec.querySelector('#dksearch');
+  const searchOut = sec.querySelector('#dksearch-results');
+  let searchTimer = 0, searchSeq = 0, searchResults = [];
+  async function runDeskSearch() {
+    clearTimeout(searchTimer);
+    const q = searchInp.value.trim(), n = ++searchSeq;
+    if (!q) { searchOut.hidden = true; searchOut.innerHTML = ''; searchResults = []; return; }
+    searchOut.hidden = false;
+    searchOut.innerHTML = '<p class="dim tiny">Searching…</p>';
+    try {
+      const found = await C.universalSearch(q);
+      if (n !== searchSeq || !sec.isConnected) return;
+      searchResults = found;
+      searchOut.innerHTML = found.length ? found.map((it, i) => {
+        const added = hasDeskItem(it.kind, itemSig(it));
+        return '<div class="dksearch-row"><div><span class="dkbadge dk-' + esc(it.kind) + '">' + esc(kindLabel[it.kind]) + '</span><b>' + esc(it.label) + '</b>'
+          + (it.text ? '<small>' + esc(it.text.length > 150 ? it.text.slice(0,149) + '…' : it.text) + '</small>' : '')
+          + '</div><button type="button" class="dkplus" data-dkplus="' + i + '" aria-label="' + (added ? 'Already added: ' : 'Add to study: ') + esc(it.label) + '"' + (added ? ' disabled' : '') + '>' + (added ? '✓' : '+') + '</button></div>';
+      }).join('') : '<p class="dim tiny">No verses, people, places, or topics found.</p>';
+    } catch (e) {
+      console.error(e);
+      if (n === searchSeq && sec.isConnected) searchOut.innerHTML = '<p class="dim tiny">Search could not finish. Try again.</p>';
+    }
+  }
+  if (deskSearchRestore && deskSearchRestore.id === s.id) {
+    const restore = deskSearchRestore; deskSearchRestore = null;
+    searchInp.value = restore.q;
+    runDeskSearch();
+    scrollTo(0, restore.y);
+  }
+  searchInp.addEventListener('input', () => {
+    clearTimeout(searchTimer); ++searchSeq;
+    searchResults = [];
+    searchOut.hidden = false;
+    searchOut.innerHTML = '<p class="dim tiny">Searching…</p>';
+    if (!searchInp.value.trim()) { searchOut.hidden = true; searchOut.innerHTML = ''; searchResults = []; return; }
+    searchTimer = setTimeout(runDeskSearch, 220);
+  });
+  searchInp.addEventListener('keydown', e => {
+    if (e.key === 'Enter') { e.preventDefault(); runDeskSearch(); }
+    else if (e.key === 'Escape' && searchInp.value) { e.preventDefault(); e.stopPropagation(); searchInp.value = ''; runDeskSearch(); }
+  });
+  searchOut.addEventListener('click', e => {
+    const b = e.target.closest('[data-dkplus]'); if (!b) return;
+    const it = searchResults[+b.dataset.dkplus]; if (!it) return;
+    if (!hasDeskItem(it.kind, itemSig(it))) {
+      const copy = { ...it };
+      if (['person', 'place', 'topic'].includes(copy.kind)) { copy.sourceId = copy.id; delete copy.id; }
+      addToDesk(copy);
+    }
+    C.toast('Added to ' + activeStudy().name);
+    deskDraft = { id: activeStudy().id, text: noteBox.value };
+    deskSearchRestore = { id: activeStudy().id, q: searchInp.value, y: scrollY };
+    deskRoute();
+  });
+
   const sel = sec.querySelector('#dksel');
   const form = sec.querySelector('#dkform');
   const nameInp = sec.querySelector('#dkname');
