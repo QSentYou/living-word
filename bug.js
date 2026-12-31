@@ -639,6 +639,7 @@ export function initBug({I,toast,pushPanel,dropPanel,build,scene}){
             '<button type="button" class="btn" data-bug="add">Add to queue</button>'+
             '<button type="button" class="btn gold" data-bug="submit" disabled>Create &amp; submit report (0)</button>'+
           '</div>'+
+          '<p class="bugmeta" style="margin:6px 0 0;white-space:normal">Reports are reviewed daily at 10 AM Pacific.</p>'+
           '<div id="bugstatus" role="status" aria-live="polite"></div>'+
           '<div id="bugsaved"></div>'+
         '</div>'+

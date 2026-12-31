@@ -1,6 +1,6 @@
 /* Home epic redesign (feat/home-epic). Dresses the existing Home (.hh2) after app.js renders it.
    Reuses the shared living-scene FX engine (livingfx.js drawLoopFx) + the feelings Dawn-break reveal (LW_FEEL.REVEALS.dawn). Existing art only. */
-import { drawLoopFx } from './livingfx.js?v=0.1.128-cd22c65f';
+import { drawLoopFx } from './livingfx.js?v=0.1.129-14ed29a6';
 const ls = { get(k){ try { return localStorage.getItem(k) } catch (e) { return null } }, set(k, v){ try { localStorage.setItem(k, v) } catch (e) {} } };
 const reduced = () => { try { return matchMedia('(prefers-reduced-motion: reduce)').matches } catch (e) { return false } };
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -57,7 +57,8 @@ function toast(msg){ const t = document.getElementById('toast'); if (!t) return;
 
 /* ---------- living FX (feelings engine) ---------- */
 const X = { hero: null, cv: null, amb: null, raf: 0, t0: 0, fx: 'dust', vis: true, dawn: false, d0: 0, last: 0 };
-const DPR = () => Math.min(window.devicePixelRatio || 1, 1.5);
+const lowHome = () => (navigator.deviceMemory > 0 && navigator.deviceMemory <= 4) || (navigator.hardwareConcurrency > 0 && navigator.hardwareConcurrency <= 4) || !!(navigator.connection && navigator.connection.saveData);
+const DPR = () => Math.min(window.devicePixelRatio || 1, lowHome() ? 1 : 1.5);
 function fit(cv){ const r = cv.getBoundingClientRect(), d = DPR(), w = Math.max(1, Math.round(r.width * d)), h = Math.max(1, Math.round(r.height * d)); if (cv.width !== w || cv.height !== h) { cv.width = w; cv.height = h } }
 function feel(){ const F = window.LW_FEEL; return F && F.REVEALS && F.REVEALS.dawn ? { drawLoopFx, REVEALS: F.REVEALS, LOOP_S: 6, INTRO_S: F.REVEALS.dawn.dur || 2.5 } : null }
 const HERO_FX = { 'golden-hour': 'embers', 'starlit-watch': 'stars', 'living-waters': 'ripples' };
@@ -77,24 +78,23 @@ window.addEventListener('lw:hero-fx-change',()=>applyHeroFx());
 function frame(now){
  X.raf = 0;
  const F = feel(); if (!F || !X.cv || !X.cv.isConnected) return;
- if (now - X.last < 32) { X.raf = requestAnimationFrame(frame); return } /* ~30fps cap for ambient FX: cheap, still smooth */
+ if (now - X.last < (lowHome() ? 66 : 32)) { X.raf = requestAnimationFrame(frame); return } /* ~30fps cap for ambient FX: cheap, still smooth */
  X.last = now;
  const t = (now - X.t0) / 1000, loop = F.LOOP_S || 6;
  fit(X.cv); const c = X.cv.getContext('2d'), W = X.cv.width, H = X.cv.height;
  c.setTransform(1, 0, 0, 1, 0, 0); c.clearRect(0, 0, W, H);
- F.drawLoopFx(c, { W, H, ...heroDraw() }, t % loop);
+ F.drawLoopFx(c, { W, H, ...heroDraw(), ...(lowHome() ? { fxScale: W / 1080, fxDensity: .5 } : {}) }, t % loop);
  if (X.dawn) {
   const p = Math.min(1, (now - X.d0) / ((F.INTRO_S || 2.5) * 1000));
   (F.REVEALS.dawn).draw(c, { W, H }, p);
   if (p >= 1) { X.dawn = false; X.hero && X.hero.classList.add('h2lit') }
  }
- if (X.amb && X.amb.isConnected) { fit(X.amb); const a = X.amb.getContext('2d'); a.clearRect(0, 0, X.amb.width, X.amb.height); F.drawLoopFx(a, { W: X.amb.width, H: X.amb.height, mood: 'love' }, (t * 0.6) % loop) }
  X.raf = requestAnimationFrame(frame);
 }
 function still(){ /* reduced motion / paused: one static FX frame, verse fully lit */
  const F = feel(); if (!F || !X.cv) return;
  fit(X.cv); const c = X.cv.getContext('2d'); c.clearRect(0, 0, X.cv.width, X.cv.height);
- F.drawLoopFx(c, { W: X.cv.width, H: X.cv.height, ...heroDraw() }, 1.5);
+ if (!reduced()) F.drawLoopFx(c, { W: X.cv.width, H: X.cv.height, ...heroDraw() }, 1.5);
  if (X.amb) { fit(X.amb); X.amb.getContext('2d').clearRect(0, 0, X.amb.width, X.amb.height) }
  X.dawn = false; X.hero && X.hero.classList.add('h2lit');
 }
@@ -164,7 +164,7 @@ async function dress(hh){
  const art = ART[dayNum() % ART.length];
  const hero = document.createElement('div'); hero.className = 'h2hero';
  hero.innerHTML = '<div class="h2art" aria-hidden="true"><img src="' + art[0] + '" alt="" decoding="async" fetchpriority="high"></div><canvas class="h2fx" aria-hidden="true"></canvas><div class="h2scrim" aria-hidden="true"></div>'
-  + '<div class="h2brand"><p class="eyebrow">The Holy Bible</p><h1 class="display">Living Word</h1><small>' + esc(art[1]) + '</small></div>';
+  + '<div class="h2brand"><p class="eyebrow">The Holy Bible</p><h1 class="display">Living Word</h1></div><small class="h2caption">' + esc(art[1]) + '</small>';
  votd.classList.add('h2votd');
  votd.dataset.h2votd='1';
  votd.addEventListener('click',()=>window.lw?.ach?.emit('votd:opened',{ref:votd.dataset.votd||votd.getAttribute('href')}));
@@ -202,7 +202,6 @@ async function dress(hh){
  tiles.after(pod);
  personOfDay().then(p => { if (!p) return; pod.href = '#/person/' + p.id; pod.innerHTML = '<span class="h2med"><img src="' + esc(p.art) + '" alt="" loading="lazy" decoding="async"></span><span class="h2pb"><small>Person of the Day</small><b>' + esc(p.name) + '</b>' + (p.line ? '<em>' + esc(p.line) + '</em>' : '') + (p.text ? '<q>' + esc(p.text) + '</q><cite>' + esc(p.refLabel) + '</cite>' : '') + '</span>'; pod.hidden = false }).catch(() => {});
 
- const amb = document.createElement('canvas'); amb.className = 'h2amb'; amb.setAttribute('aria-hidden', 'true'); hh.appendChild(amb);
  const bottom = document.createElement('div'); bottom.className = 'h2bottom h2in'; bottom.style.setProperty('--i', 5);
  if (hmode) bottom.appendChild(hmode);
  hh.appendChild(bottom);
@@ -211,7 +210,7 @@ async function dress(hh){
 
  /* Dawn-break: first open each day only */
  const today = dayKey(), first = ls.get('lw.home2Dawn') !== today;
- X.hero = hero; X.cv = hero.querySelector('.h2fx'); X.amb = amb; X.fx = art[2]; X.dawn = first && !reduced(); X.d0 = performance.now() + 150; X.t0 = 0;
+ X.hero = hero; X.cv = hero.querySelector('.h2fx'); X.amb = null; X.fx = art[2]; X.dawn = first && !reduced(); X.d0 = performance.now() + 150; X.t0 = 0;
  if (first) ls.set('lw.home2Dawn', today);
  if (!X.dawn) hero.classList.add('h2lit');
  hero.classList.add('h2-' + art[2]);

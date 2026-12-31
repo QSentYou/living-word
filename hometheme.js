@@ -59,7 +59,7 @@ function stop(){if(!S.bg)return;S.running=false;clearTimeout(S.timer);S.timer=0;
 const onHome=()=>!!document.querySelector('#view > .hh2');
 function sync(){const t=current(),home=onHome(),cf=/^(campfire|stable|heavens|still-waters)$/.test(document.documentElement.dataset.appTheme||'');document.documentElement.dataset.homeTheme=t;
  document.documentElement.classList.toggle('ht-scenes',!cf&&t==='scenes'&&home);
- if(!cf&&t==='scenes'&&home&&!document.hidden)start();else stop();
+ stop();
  paintSwitchers()}
 export function setTheme(id){if(!valid(id))return;ls.set(KEY,id);sync()}
 

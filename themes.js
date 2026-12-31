@@ -135,7 +135,55 @@ const ROSE_CRIMSON = {
   'radiant-crimson': [{ id: 'radiant-crimson', name: 'Radiant Crimson', src: 'art/themes/rose-crimson/radiant-crimson.jpg', tone: 'radial-gradient(ellipse 85% 65% at 50% 40%, #3a0d14 0%, #1c0a0e 46%, #0a0a0c 86%)' },
     { id: 'radiant-crimson-jerusalem', name: 'Jerusalem at Dawn', src: 'art/themes/rose-crimson/radiant-crimson-jerusalem.jpg', tone: 'radial-gradient(ellipse 85% 65% at 50% 40%, #3a0d14 0%, #1c0a0e 46%, #0a0a0c 86%)' }]
 };
-const isScenic = id => isAtmos(id) || (ROSE_CRIMSON_SCENIC && Object.prototype.hasOwnProperty.call(ROSE_CRIMSON, id));
+/* Painted-art themes. Set one bgUrl to replace a theme's gradient placeholder. */
+const NEW_THEME_BG = {
+ 'pillar-of-fire':{bgUrl:'art/themes/new/pillar-of-fire-landscape-1920x1080.jpg',portraitUrl:'art/themes/new/pillar-of-fire-portrait-1080x2400.webp',widePortraitUrl:'art/themes/new/pillar-of-fire-portrait-1440x2560.webp',tone:'radial-gradient(ellipse 18% 75% at 82% 85%,#f6b85ce6 0%,#c66c2788 35%,transparent 100%),radial-gradient(ellipse 55% 45% at 70% 100%,#8c431dcc,transparent 75%),linear-gradient(180deg,#090d19 0%,#171522 48%,#352016 100%)'},
+ 'galilee-dawn':{bgUrl:'art/themes/new/galilee-dawn-landscape-1920x1080.jpg',portraitUrl:'art/themes/new/galilee-dawn-portrait-1080x2400.webp',widePortraitUrl:'art/themes/new/galilee-dawn-portrait-1440x2560.webp',tone:'radial-gradient(ellipse 45% 25% at 75% 58%,#e9bd8ca6,transparent 72%),linear-gradient(180deg,#17283d 0%,#46566a 38%,#8a7770 60%,#243e49 62%,#102832 100%)'},
+ 'upper-room':{bgUrl:'art/themes/new/upper-room-landscape-1920x1080.jpg',portraitUrl:'art/themes/new/upper-room-portrait-1080x2400.webp',widePortraitUrl:'art/themes/new/upper-room-portrait-1440x2560.webp',tone:'radial-gradient(ellipse 45% 30% at 15% 65%,#d59b4c99,transparent 75%),radial-gradient(ellipse 30% 24% at 85% 55%,#b97b3b77,transparent 75%),linear-gradient(180deg,#17110e,#302117 55%,#17100c 100%)'},
+ 'treasures-of-the-snow':{bgUrl:'art/themes/new/treasures-of-the-snow-landscape-1920x1080.jpg',portraitUrl:'art/themes/new/treasures-of-the-snow-portrait-1080x2400.webp',widePortraitUrl:'art/themes/new/treasures-of-the-snow-portrait-1440x2560.webp',tone:'radial-gradient(ellipse 90% 35% at 15% 95%,#8199ac,transparent 75%),radial-gradient(ellipse 80% 30% at 90% 100%,#5d778e,transparent 75%),linear-gradient(180deg,#101c30,#243b53 55%,#40586d 100%)'},
+ 'bow-in-the-cloud':{bgUrl:'art/themes/new/bow-in-the-cloud-landscape-1920x1080.jpg',portraitUrl:'art/themes/new/bow-in-the-cloud-portrait-1080x2400.webp',widePortraitUrl:'art/themes/new/bow-in-the-cloud-portrait-1440x2560.webp',tone:'radial-gradient(ellipse 55% 25% at 10% 75%,#788b91aa,transparent 75%),radial-gradient(ellipse 60% 28% at 90% 65%,#687b91aa,transparent 75%),linear-gradient(180deg,#182735,#304650 60%,#182c2a 100%)'},
+ 'gethsemane-moonlight':{bgUrl:'art/themes/new/gethsemane-moonlight-landscape-1920x1080.jpg',portraitUrl:'art/themes/new/gethsemane-moonlight-portrait-1080x2400.webp',widePortraitUrl:'art/themes/new/gethsemane-moonlight-portrait-1440x2560.webp',tone:'radial-gradient(circle at 78% 20%,#e0e5d8 0, #cbd4cc 3%,#82939b55 8%,transparent 23%),radial-gradient(ellipse 90% 40% at 0% 100%,#142d28,transparent 80%),linear-gradient(180deg,#08121e,#122637 55%,#0c1c19 100%)'}
+};
+const TOD_PHASES=['dawn','day','dusk','night'];
+const TOD = {
+ dawn:{bgUrl:'art/themes/new/evening-and-morning-dawn-landscape-1920x1080.jpg',portraitUrl:'art/themes/new/evening-and-morning-dawn-portrait-1080x2400.webp',widePortraitUrl:'art/themes/new/evening-and-morning-dawn-portrait-1440x2560.webp',tone:'radial-gradient(ellipse 60% 35% at 80% 75%,#e6ae86aa,transparent 75%),linear-gradient(180deg,#1c2945,#61536b 48%,#967368 80%,#30303b 100%)',light:'linear-gradient(180deg,#ece5f0,#f8e7dc 55%,#f5f0df)'},
+ day:{bgUrl:'art/themes/new/evening-and-morning-day-landscape-1920x1080.jpg',portraitUrl:'art/themes/new/evening-and-morning-day-portrait-1080x2400.webp',widePortraitUrl:'art/themes/new/evening-and-morning-day-portrait-1440x2560.webp',tone:'radial-gradient(ellipse 55% 35% at 80% 15%,#c9a96188,transparent 75%),linear-gradient(180deg,#263e50,#40545a 55%,#354233 100%)',light:'linear-gradient(180deg,#dcecf1,#f7f1dc 60%,#edf0df)'},
+ dusk:{bgUrl:'art/themes/new/evening-and-morning-dusk-landscape-1920x1080.jpg',portraitUrl:'art/themes/new/evening-and-morning-dusk-portrait-1080x2400.webp',widePortraitUrl:'art/themes/new/evening-and-morning-dusk-portrait-1440x2560.webp',tone:'radial-gradient(ellipse 75% 35% at 20% 80%,#d58b3daa,transparent 75%),linear-gradient(180deg,#211d36,#4c3041 50%,#70462c 85%,#241b20 100%)',light:'linear-gradient(180deg,#e8dfeb,#f6dfc5 60%,#f3e5d4)'},
+ night:{bgUrl:'art/themes/new/evening-and-morning-night-landscape-1920x1080.jpg',portraitUrl:'art/themes/new/evening-and-morning-night-portrait-1080x2400.webp',widePortraitUrl:'art/themes/new/evening-and-morning-night-portrait-1440x2560.webp',tone:'radial-gradient(circle at 80% 18%,#b6c0dc55,transparent 18%),linear-gradient(180deg,#070c1d,#101a35 55%,#0a1220 100%)',light:'linear-gradient(180deg,#dee3f2,#e9eaf4 55%,#f0eef5)'}
+};
+NEW_THEME_BG['evening-and-morning']={bgUrl:TOD.day.bgUrl,portraitUrl:TOD.day.portraitUrl,widePortraitUrl:TOD.day.widePortraitUrl,tone:TOD.day.tone};
+const TOD_OVERRIDE=(()=>{try{const v=new URLSearchParams(location.search).get('tod');return TOD_PHASES.includes(v)?v:null;}catch(e){return null;}})();
+function phaseAt(d=new Date()){
+ if(TOD_OVERRIDE)return TOD_OVERRIDE;
+ const h=d.getHours()+d.getMinutes()/60;
+ return h>=5&&h<8?'dawn':h>=8&&h<17?'day':h>=17&&h<20?'dusk':'night';
+}
+let TOD_NOW=phaseAt();
+const NEW_THEMES=[
+ ['pillar-of-fire','Pillar of Fire','Fire','Warm rising sparks','Exodus 13:21','#100f17','#fbf4e9',['#071228','#50301c','#e99d3e','#ffe2aa'],['#e8dfd5','#ffe0a3','#f5d6b0'],['#281e16','#80501b','#664015']],
+ ['galilee-dawn','Galilee Dawn','Galilee','Mist over still water','John 21:4','#0d1b23','#f1f7f5',['#161922','#365663','#bf8c40','#f5e5d1'],['#dce8eb','#e9d3bb','#f1e2d3'],['#152a30','#385d62','#294c50']],
+ ['upper-room','Upper Room','Upper Room','Quiet golden lamplight','Acts 2:3','#17110e','#faf3e7',['#875d2a','#48301d','#b77e45','#f8e5bd'],['#f0e3d2','#f0ce93','#f5dfb7'],['#2c2118','#79511f','#604018']],
+ ['treasures-of-the-snow','Treasures of the Snow','Snow','Slow, gentle snowfall','Job 38:22','#101c2b','#f3f7fb',['#0d3063','#3b536b','#d0d6de','#f2f7fb'],['#e1eaf3','#c5dcec','#e0edf5'],['#182838','#36566e','#29465c']],
+ ['bow-in-the-cloud','Bow in the Cloud','Rainbow','Soft rain and promise','Genesis 9:13','#13232a','#f3f7f3',['#13232a','#496477','#a6bca9','#e2d5ab'],['#e0e9e5','#d9d7ad','#eee9cf'],['#1c2d2b','#455e50','#354e43']],
+ ['gethsemane-moonlight','Gethsemane Moonlight','Gethsemane','Moonlit olive branches','Luke 22:39','#0a151b','#f1f5f0',['#0a1a2d','#223d3b','#e6e0d1','#e1e8dc'],['#e0e8e1','#c1d6c6','#dce8dd'],['#182b25','#3c5b4c','#2e4a3d']],
+ ['evening-and-morning','Evening and Morning','Day & Night','Changes with local time','Genesis 1:5','#142330','#f6f2e9',['#142330','#66576e','#d6aa80','#f5eddb'],['#e5e5eb','#eed4b7','#f5e5d1'],['#252735','#4c506d','#3d415c']]
+];
+for(const [id,name,short,tagline,verse,metaDark,metaLight,swatches] of NEW_THEMES)
+ APP_THEMES.push({id,name,short,tagline,verse,metaDark,metaLight,swatches});
+const OLD_THEME_VERSES={classic:'Psalm 119:105','grace-rose':'Ephesians 2:8','radiant-crimson':'Isaiah 1:18',campfire:'Psalm 133:1',stable:'Luke 2:7',heavens:'Psalm 19:1','still-waters':'Psalm 23:2'};
+const OLD_THEME_SHORT={classic:'Gold and deep ink','grace-rose':'Plum and rose petals','radiant-crimson':'Obsidian and radiance',campfire:'Warmth of a hearth',stable:'Lanterns and harvest',heavens:'Silver and starlight','still-waters':'Forest mist and ripples'};
+for(const t of APP_THEMES){if(OLD_THEME_VERSES[t.id]){t.verse=OLD_THEME_VERSES[t.id];t.tagline=OLD_THEME_SHORT[t.id];}}
+function themeCardsHTML(){
+ return APP_THEMES.map(t=>{
+  const on=t.id===currentTheme();
+  return '<button type="button" class="thcard'+(on?' on':'')+'" data-apptheme="'+t.id+'" aria-pressed="'+on+'">'
+   +'<span class="thsws">'+t.swatches.map(c=>'<span class="thsw" style="background:'+c+'"></span>').join('')+'</span>'
+   +'<span class="thmeta"><b>'+t.name+'</b><small class="thdesc">'+t.tagline+'</small><small class="thverse">'+t.verse+'</small></span></button>';
+ }).join('');
+}
+
+
+const isScenic = id => Object.prototype.hasOwnProperty.call(NEW_THEME_BG,id) || isAtmos(id) || (ROSE_CRIMSON_SCENIC && Object.prototype.hasOwnProperty.call(ROSE_CRIMSON, id));
 const bgPicOn = () => ls.get(KEY_BG_PIC) !== '0';
 const bgScrollOn = () => ls.get(KEY_BG_SCROLL) !== '0';
 const atmosOf = id => ATMOS[id] || ATMOS.campfire;
@@ -218,25 +266,31 @@ function loadCampfireImage(src) {
   return p;
 }
 
+function widePortrait(){return innerWidth>=600||(innerWidth/innerHeight>=.55&&innerWidth>480);}
+function selectedSrc(sc){
+ if(!sc)return '';
+ if(sc.portrait&&pxPortrait())return sc.widePortrait&&widePortrait()&&!lowEnd()?sc.widePortrait:sc.portrait;
+ return sc.src;
+}
 async function applyCampfireScene() {
-  const th = currentTheme();
-  if (!isScenic(th)) return;
+  const th=currentTheme();
   ensureCampfireDOM();
-  const sc = activeScene(th);
-  CF.bg.dataset.theme = th;
-  CF.bg.dataset.canvas = atmosOf(th).canvas;
-  CF.bg.dataset.scene = sc.id;
-  CF.imgLayer.style.backgroundImage = sc.tone; /* keep CSS background-size:cover (shorthand would reset it to auto) */
-  const ok = await loadCampfireImage(sc.src);
-  if (currentTheme() !== th || activeScene(th).id !== sc.id) return;
-  if (ok) {
-    CF.imgLayer.style.backgroundImage = 'url("' + sc.src + '")';
-    CF.imgLayer.classList.add('has-art');
-  } else {
-    CF.imgLayer.style.backgroundImage = sc.tone;
-    CF.imgLayer.classList.remove('has-art');
+  if(!document.getElementById('theme-background-css')){
+    const l=document.createElement('link');l.id='theme-background-css';l.rel='stylesheet';
+    l.href='theme-background.css'+new URL(import.meta.url).search;document.head.appendChild(l);
   }
+  const sc=activeScene(th),L=CF.imgLayer;
+  CF.bg.dataset.theme=th;CF.bg.dataset.canvas=THEME_FX[th]||'';
+  CF.bg.dataset.scene=sc?sc.id:th;
+  const tone=sc?sc.tone:'radial-gradient(ellipse 100% 60% at 50% 0%,rgba(181,143,72,.32),transparent 70%),radial-gradient(ellipse 80% 55% at 100% 85%,rgba(120,100,70,.20),transparent 72%)';
+  const src=sc&&bgPicOn()?selectedSrc(sc):'';
+  if(src&&L.dataset.src===src&&L.classList.contains('has-art'))return;
+  L.style.backgroundImage=bgPicOn()?tone:'none';L.classList.remove('has-art');delete L.dataset.src;
   pxSync();
+  if(!src)return;
+  const ok=await loadCampfireImage(src);
+  if(currentTheme()!==th||selectedSrc(activeScene(th))!==src||!bgPicOn())return;
+  if(ok){L.style.backgroundImage='url("'+src+'")';L.dataset.src=src;L.classList.add('has-art');}
 }
 
 function glow(c, x, y, r, rgb, a) {
@@ -258,398 +312,358 @@ function flank(x, w) {
 const rnd = (a, b) => a + Math.random() * (b - a);
 const sideX = (w, lo, hi) => (Math.random() < 0.5 ? rnd(lo, hi) : 1 - rnd(lo, hi)) * w;
 
-function initParticles(w, h) {
-  const mode = CF.mode || 'embers';
-  const wide = w >= 840;
-  const arr = [];
-  CF.extra = [];
-  CF.shoot = { on: false, next: 5 + Math.random() * 5 };
-  if (mode === 'stars') {
-    /* Three depth layers, kept to the upper sky and the flanking sides */
-    const n = wide ? 170 : 96;
-    for (let i = 0; i < n; i++) {
-      const layer = i % 3;
-      let x = Math.random() * w, y = Math.random() * h * (layer === 0 ? 0.7 : 0.55);
-      if (y > h * 0.3 && Math.random() < 0.7) x = sideX(w, 0, 0.3);
-      arr.push({ x, y, layer, r: [0.45, 0.8, 1.35][layer] + Math.random() * [0.35, 0.45, 0.6][layer], ph: Math.random() * Math.PI * 2, sp: [0.5, 0.9, 1.6][layer] + Math.random() * 0.9, a: [0.45, 0.6, 0.8][layer] + Math.random() * 0.2, warm: Math.random() });
-    }
-  } else if (mode === 'mist') {
-    const n = wide ? 14 : 9;
-    for (let i = 0; i < n; i++) {
-      arr.push({ x: Math.random() * w, y: h * rnd(0.55, 1.02), r: 50 + Math.random() * 80, vx: 3 + Math.random() * 6, ph: Math.random() * Math.PI * 2, a: 0.06 + Math.random() * 0.06, warm: Math.random(), side: i % 2 });
-    }
-    const nf = wide ? 9 : 6;
-    for (let i = 0; i < nf; i++) {
-      CF.extra.push({ x: sideX(w, 0.02, 0.24), y: h * rnd(0.3, 0.85), ph: Math.random() * Math.PI * 2, sp: rnd(0.5, 1.1), r: rnd(1.1, 2.0), dx: rnd(6, 14), dy: rnd(5, 11) });
-    }
-  } else if (mode === 'dust') {
-    const n = wide ? 44 : 28;
-    for (let i = 0; i < n; i++) {
-      arr.push({ x: w * rnd(-0.02, 0.46), y: h * rnd(0.08, 0.95), r: 0.6 + Math.random() * 1.4, vx: rnd(1.5, 4.5), vy: rnd(-3, 2), ph: Math.random() * Math.PI * 2, a: 0.22 + Math.random() * 0.4, warm: Math.random() });
-    }
-  } else {
-    const n = wide ? 40 : 26;
-    for (let i = 0; i < n; i++) {
-      arr.push({ x: w * rnd(0.02, 0.36), y: h * rnd(0.45, 1.02), r: 0.8 + Math.random() * 1.9, vy: 10 + Math.random() * 18, vx: rnd(-3, 5), ph: Math.random() * Math.PI * 2, a: 0.3 + Math.random() * 0.45, warm: Math.random(), curl: rnd(0.7, 1.6) });
-    }
-    const ns = wide ? 6 : 4;
-    for (let i = 0; i < ns; i++) {
-      CF.extra.push({ x: w * rnd(0.06, 0.26), y: h * rnd(0.55, 0.98), r: rnd(26, 52), vy: rnd(9, 16), ph: Math.random() * Math.PI * 2, a: rnd(0.05, 0.09) });
-    }
-  }
-  CF.particles = arr;
-  CF.pMode = mode;
-  CF.pw = w; CF.phh = h;
+function pxActive(){return false;}
+function pxSync(){
+  if(!CF.imgLayer)return;
+  const orientation=pxPortrait()+':'+(widePortrait()&&!lowEnd());
+  if(NEW_THEME_BG[currentTheme()]&&CF.orientation!==undefined&&CF.orientation!==orientation)queueMicrotask(applyCampfireScene);
+  CF.orientation=orientation;
+  CF.imgLayer.style.transform='none';
+  CF.imgLayer.style.backgroundPosition=CF.bg&&CF.bg.dataset.scene==='stable-bethlehem'?'6% 64%':pxPortrait()?'50% 68%':'50% 50%';
+}
+function pxPortrait(){return innerHeight>innerWidth||innerWidth<=720;}
+const PX={on:false};
+function initParallax(){
+  if(PX.on)return;PX.on=true;
+  addEventListener('resize',pxSync,{passive:true});
+  try{matchMedia('(prefers-reduced-motion: reduce)').addEventListener('change',()=>syncAll());}catch(e){}
+  try{const c=navigator.connection;if(c&&c.addEventListener)c.addEventListener('change',()=>syncAll());}catch(e){}
 }
 
-/* Map a point in the 1920x1080 painting (fractions) to viewport coords under cover + current pan */
-const PAINT_FOCUS = {
-  'david-ruth': [0.188, 0.824],
-  'moses-elijah': [0.062, 0.847],
-  'paul-peter': [0.070, 0.806],
-  'stable-bethlehem': [0.133, 0.384]
+/* Fixed theme backgrounds and lightweight ambient effects */
+const THEME_FX = {
+  classic:'motes', 'grace-rose':'petals', 'radiant-crimson':'rays',
+  campfire:'embers', stable:'harvest', heavens:'stars', 'still-waters':'waters',
+  'pillar-of-fire':'sparks','galilee-dawn':'mist','upper-room':'lamp',
+  'treasures-of-the-snow':'snow','bow-in-the-cloud':'drops','gethsemane-moonlight':'branches',
+  'evening-and-morning':'time-of-day'
 };
-function paintPoint(fx, fy, w, h) {
-  let px = 50, py = 58;
-  try {
-    const bp = getComputedStyle(CF.imgLayer).backgroundPosition.split(' ');
-    const a = parseFloat(bp[0]), b = parseFloat(bp[1]);
-    if (isFinite(a) && bp[0].indexOf('%') >= 0) px = a;
-    if (isFinite(b) && bp[1] && bp[1].indexOf('%') >= 0) py = b;
-  } catch (e) {}
-  const ew = w * 1.18, eh = h * 1.18;
-  let sc = Math.max(ew / 1920, eh / 1080);
-  try { /* 0.1.83: portrait zoom uses background-size:auto N% of the layer height */
-    const bs = getComputedStyle(CF.imgLayer).backgroundSize.split(' ');
-    if (bs[0] === 'auto' && bs[1] && bs[1].indexOf('px') > 0) { const zh = parseFloat(bs[1]); if (zh > 0) sc = zh / 1080; }
-  } catch (e) {}
-  const dw = 1920 * sc, dh = 1080 * sc;
-  return { x: -w * 0.09 + (ew - dw) * px / 100 + fx * dw, y: -h * 0.09 + (eh - dh) * py / 100 + fy * dh };
+function lowEnd() {
+  const c=navigator.connection;
+  return (navigator.deviceMemory>0&&navigator.deviceMemory<=4)||
+    (navigator.hardwareConcurrency>0&&navigator.hardwareConcurrency<=4)||!!(c&&c.saveData);
 }
-function focusPoint(w, h, dx, dy) {
-  const f = PAINT_FOCUS[CF.bg && CF.bg.dataset.scene];
-  return f ? paintPoint(f[0], f[1], w, h) : { x: w * dx, y: h * dy };
+const frac=x=>x-Math.floor(x);
+const rgba=(rgb,a)=>'rgba('+rgb+','+Math.max(0,Math.min(1,a)).toFixed(3)+')';
+const SPRITES={};
+function soft(c,x,y,rx,ry,rgb,a) {
+  if(a<=.003)return;
+  let sp=SPRITES[rgb];
+  if(!sp){
+    sp=SPRITES[rgb]=document.createElement('canvas');sp.width=sp.height=64;
+    const k=sp.getContext('2d'),g=k.createRadialGradient(32,32,0,32,32,32);
+    g.addColorStop(0,rgba(rgb,1));g.addColorStop(.35,rgba(rgb,.38));g.addColorStop(1,rgba(rgb,0));
+    k.fillStyle=g;k.fillRect(0,0,64,64);
+  }
+  c.globalAlpha=Math.min(1,a);c.drawImage(sp,x-rx,y-ry,rx*2,ry*2);c.globalAlpha=1;
 }
-
-function drawCampfire(c, w, h, dt, t, L) {
-  const fp = focusPoint(w, h, 0.15, 0.93);
-  const fx = fp.x, fy = fp.y;
-  /* Organic multi-sine firelight flicker, warm amber/orange radial falloff */
-  const fl = 0.80 + 0.10 * Math.sin(t * 7.3) + 0.06 * Math.sin(t * 11.9 + 1.3) + 0.04 * Math.sin(t * 17.1 + 0.6) + 0.03 * Math.sin(t * 3.1 + 2.2);
-  const sway = Math.sin(t * 2.3) * w * 0.008;
-  const R = Math.max(w, h) * 0.42;
-  glow(c, fx + sway, fy, R, L ? '232,140,52' : '255,138,46', (L ? 0.16 : 0.30) * fl);
-  glow(c, fx + sway * 1.6, fy - h * 0.01, R * 0.42, L ? '240,160,70' : '255,186,92', (L ? 0.14 : 0.34) * (fl * 1.05 - 0.05));
-  glow(c, fx, fy + h * 0.02, R * 0.18, '255,214,140', (L ? 0.12 : 0.30) * fl);
-
-  /* Faint drifting woodsmoke wisps rising from the fire zone */
-  for (const s of CF.extra) {
-    s.y -= s.vy * dt;
-    s.x += (4 + Math.sin(t * 0.35 + s.ph) * 7) * dt;
-    if (s.y < fy - h * 0.68) { s.y = h * rnd(0.9, 1.0); s.x = fx + w * rnd(-0.08, 0.10); }
-    const rise = Math.min(1, Math.max(0, (s.y - (fy - h * 0.68)) / (h * 0.6)));
-    const a = s.a * rise * (L ? 0.6 : 1);
-    glow(c, s.x, s.y, s.r * (1.25 - rise * 0.25), L ? '120,104,92' : '196,184,172', a);
-  }
-
-  /* Rising glowing embers with slight curl and twinkle */
-  for (const p of CF.particles) {
-    p.y -= p.vy * dt;
-    p.x += (p.vx + Math.sin(t * p.curl + p.ph) * 9 + Math.sin(t * 0.4 + p.ph) * 3) * dt;
-    if (p.y < fy - h * 0.62 || p.x > fx + w * 0.36 || p.x < fx - w * 0.2) { p.y = fy + h * rnd(-0.02, 0.1); p.x = fx + w * rnd(-0.12, 0.16); }
-    const fade = Math.min(1, Math.max(0, (p.y - (fy - h * 0.62)) / (h * 0.35)));
-    const tw = 0.6 + 0.4 * Math.sin(t * 3.1 + p.ph) * Math.sin(t * 1.7 + p.ph * 0.5);
-    const a = p.a * fade * tw * (L ? 0.55 : 1);
-    if (a < 0.02) continue;
-    c.beginPath();
-    c.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-    c.fillStyle = p.warm > 0.45 ? 'rgba(255,200,118,' + a.toFixed(3) + ')' : 'rgba(246,132,52,' + a.toFixed(3) + ')';
-    c.fill();
-    if (p.r > 1.8) glow(c, p.x, p.y, p.r * 3.2, '255,160,70', a * 0.35);
-  }
+function ray(c,w,h,x,width,rgb,a) {
+  const g=c.createLinearGradient(0,0,0,h);
+  g.addColorStop(0,rgba(rgb,a));g.addColorStop(1,rgba(rgb,0));
+  c.fillStyle=g;c.beginPath();c.moveTo(x,0);c.lineTo(x+width,0);
+  c.lineTo(x+width+w*.30,h);c.lineTo(x+w*.10,h);c.closePath();c.fill();
 }
-
-function drawStable(c, w, h, dt, t, L) {
-  const lp = focusPoint(w, h, 0.17, 0.30);
-  const lx = lp.x, ly = lp.y;
-  const br = 0.82 + 0.12 * Math.sin(t * 0.9) + 0.05 * Math.sin(t * 2.1 + 1.1) + 0.02 * Math.sin(t * 5.3 + 0.3);
-  const R = Math.max(w, h) * 0.40;
-  /* Subtle diagonal lantern light cone falling down toward the manger */
-  c.save();
-  c.translate(lx, ly);
-  c.rotate(0.62);
-  c.scale(0.55, 1.9);
-  glow(c, 0, R * 0.55, R * 0.62, L ? '232,168,82' : '246,190,104', (L ? 0.10 : 0.16) * br);
-  c.restore();
-  /* Soft amber breathing pool over the upper-left lantern */
-  glow(c, lx, ly, R, L ? '232,168,82' : '240,170,80', (L ? 0.14 : 0.26) * br);
-  glow(c, lx, ly, R * 0.3, '255,214,140', (L ? 0.14 : 0.30) * br);
-
-  /* Slow golden dust motes drifting through the lantern beam */
-  for (const p of CF.particles) {
-    p.x += (p.vx + Math.sin(t * 0.35 + p.ph) * 2.5) * dt;
-    p.y += (p.vy + Math.cos(t * 0.27 + p.ph) * 3) * dt;
-    if (p.x > w * 0.5) p.x = -6;
-    if (p.x < -8) p.x = w * 0.48;
-    if (p.y < h * 0.04) p.y = h * 0.96;
-    if (p.y > h * 0.98) p.y = h * 0.06;
-    const dx = (p.x - lx) / (w * 0.34), dy = (p.y - ly) / (h * 0.6);
-    const beam = Math.max(0.25, 1 - Math.sqrt(dx * dx + dy * dy));
-    const tw = 0.55 + 0.45 * Math.sin(t * 0.9 + p.ph);
-    const a = p.a * tw * beam * (L ? 0.55 : 1);
-    if (a < 0.02) continue;
-    c.beginPath();
-    c.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-    c.fillStyle = p.warm > 0.4 ? 'rgba(246,206,130,' + a.toFixed(3) + ')' : 'rgba(232,168,82,' + a.toFixed(3) + ')';
-    c.fill();
-  }
-}
-
-function drawHeavens(c, w, h, dt, t, L) {
-  /* Gentle breathing starlight glow along the upper sky */
-  const br = 0.75 + 0.25 * Math.sin(t * 0.45);
-  const g = c.createLinearGradient(0, 0, 0, h * 0.42);
-  g.addColorStop(0, L ? 'rgba(150,166,214,' + (0.10 * br).toFixed(3) + ')' : 'rgba(150,172,236,' + (0.13 * br).toFixed(3) + ')');
-  g.addColorStop(1, 'rgba(150,172,236,0)');
-  c.fillStyle = g;
-  c.fillRect(0, 0, w, h * 0.42);
-  glow(c, w * 0.12, h * 0.08, Math.max(w, h) * 0.3, L ? '190,170,110' : '232,201,126', (L ? 0.06 : 0.10) * br);
-  glow(c, w * 0.88, h * 0.10, Math.max(w, h) * 0.3, '200,214,255', (L ? 0.06 : 0.10) * (1.5 - br));
-
-  /* Layered twinkling stars */
-  for (const p of CF.particles) {
-    const s1 = 0.5 + 0.5 * Math.sin(t * p.sp + p.ph);
-    const tw = p.layer === 2 ? 0.35 + 0.65 * s1 * s1 : 0.5 + 0.5 * s1;
-    const fw = p.y < h * 0.3 ? 0.55 + 0.45 * flank(p.x, w) : flank(p.x, w);
-    const a = p.a * tw * fw * (L ? 0.4 : 1);
-    if (a < 0.02) continue;
-    const col = p.warm > 0.72 ? '232,201,126' : '216,226,255';
-    c.beginPath();
-    c.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-    c.fillStyle = 'rgba(' + col + ',' + a.toFixed(3) + ')';
-    c.fill();
-    if (p.layer === 2 && !L) glow(c, p.x, p.y, p.r * 3.4, col, a * 0.22);
-  }
-
-  /* Occasional soft shooting star across the upper sky */
-  const S = CF.shoot;
-  if (!S.on && t >= S.next) {
-    const dir = Math.random() < 0.5 ? 1 : -1;
-    S.on = true; S.t0 = t; S.dur = rnd(0.9, 1.3); S.dir = dir;
-    S.x0 = dir > 0 ? w * rnd(0.02, 0.3) : w * rnd(0.7, 0.98);
-    S.y0 = h * rnd(0.04, 0.16);
-    S.len = w * rnd(0.35, 0.55) * dir;
-    S.drop = h * rnd(0.06, 0.12);
-  }
-  if (S.on) {
-    const k = (t - S.t0) / S.dur;
-    if (k >= 1) { S.on = false; S.next = t + rnd(7, 14); }
-    else {
-      const hx = S.x0 + S.len * k, hy = S.y0 + S.drop * k;
-      const tail = 0.28;
-      const tx = hx - S.len * tail, ty = hy - S.drop * tail;
-      const fade = Math.sin(Math.PI * k) * (L ? 0.45 : 0.85);
-      const lg = c.createLinearGradient(tx, ty, hx, hy);
-      lg.addColorStop(0, 'rgba(216,226,255,0)');
-      lg.addColorStop(1, 'rgba(236,242,255,' + (0.8 * fade).toFixed(3) + ')');
-      c.strokeStyle = lg;
-      c.lineWidth = 1.4;
-      c.lineCap = 'round';
-      c.beginPath();
-      c.moveTo(tx, ty);
-      c.lineTo(hx, hy);
-      c.stroke();
-      glow(c, hx, hy, 5, '236,242,255', 0.55 * fade);
-    }
-  }
-}
-
-function drawWaters(c, w, h, dt, t, L) {
-  /* Slow drifting twilight mist along the lower and flanking edges */
-  for (const p of CF.particles) {
-    p.x += p.vx * dt;
-    if (p.x - p.r > w) p.x = -p.r;
-    const y = p.y + Math.sin(t * 0.25 + p.ph) * 6;
-    const edge = 0.35 + 0.65 * flank(p.x, w);
-    const breath = 0.75 + 0.25 * Math.sin(t * 0.3 + p.ph);
-    const a = p.a * breath * edge * (L ? 0.7 : 1);
-    const gr = c.createRadialGradient(p.x, y, 0, p.x, y, p.r);
-    const col = p.warm > 0.72 ? '224,193,120' : p.warm > 0.4 ? '190,214,196' : '158,196,163';
-    gr.addColorStop(0, 'rgba(' + col + ',' + a.toFixed(3) + ')');
-    gr.addColorStop(1, 'rgba(' + col + ',0)');
-    c.fillStyle = gr;
-    c.beginPath();
-    c.arc(p.x, y, p.r, 0, Math.PI * 2);
-    c.fill();
-  }
-
-  /* Shimmering moonlit ripples along the lower left/right brook edges */
-  const span = Math.min(w * 0.34, 300);
-  for (let side = 0; side < 2; side++) {
-    for (let i = 0; i < 5; i++) {
-      const y = h * (0.74 + i * 0.05);
-      const sh = 0.5 + 0.5 * Math.sin(t * (0.8 + i * 0.17) + i * 1.3 + side * 2.1);
-      const a = (0.05 + 0.13 * sh) * (L ? 0.6 : 1);
-      const x0 = side ? w - span : 0, x1 = side ? w : span;
-      const lg = c.createLinearGradient(x0, 0, x1, 0);
-      const col = i % 2 ? '224,206,150' : '206,222,236';
-      if (side) { lg.addColorStop(0, 'rgba(' + col + ',0)'); lg.addColorStop(1, 'rgba(' + col + ',' + a.toFixed(3) + ')'); }
-      else { lg.addColorStop(0, 'rgba(' + col + ',' + a.toFixed(3) + ')'); lg.addColorStop(1, 'rgba(' + col + ',0)'); }
-      c.strokeStyle = lg;
-      c.lineWidth = 1.2;
-      c.beginPath();
-      const steps = 14;
-      for (let k = 0; k <= steps; k++) {
-        const x = x0 + (x1 - x0) * (k / steps);
-        const yy = y + Math.sin(x * 0.045 + t * 1.1 + i) * 1.8 + Math.sin(x * 0.013 - t * 0.6) * 1.2;
-        if (k) c.lineTo(x, yy); else c.moveTo(x, yy);
-      }
-      c.stroke();
-    }
-  }
-
-  /* A few soft glowing fireflies near the trees on the left/right edges */
-  for (const f of CF.extra) {
-    const x = f.x + Math.sin(t * 0.23 * f.sp + f.ph) * f.dx;
-    const y = f.y + Math.cos(t * 0.19 * f.sp + f.ph * 1.7) * f.dy;
-    const bl = Math.max(0, Math.sin(t * f.sp + f.ph));
-    const a = (0.12 + 0.7 * bl * bl) * (L ? 0.5 : 1);
-    glow(c, x, y, f.r * 4.5, '226,232,140', a * 0.35);
-    c.beginPath();
-    c.arc(x, y, f.r * 0.7, 0, Math.PI * 2);
-    c.fillStyle = 'rgba(240,240,170,' + a.toFixed(3) + ')';
-    c.fill();
-  }
-}
-
 function resizeEmbers() {
-  if (!CF.canvas) return;
-  const dpr = Math.min(window.devicePixelRatio || 1, 2);
-  const w = window.innerWidth || 360;
-  const h = window.innerHeight || 640;
-  CF.w = w;
-  CF.h = h;
-  CF.canvas.width = Math.round(w * dpr);
-  CF.canvas.height = Math.round(h * dpr);
-  if (CF.ctx) CF.ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-  if (!CF.particles.length || CF.pMode !== (CF.mode || 'embers') || CF.pw !== w || CF.phh !== h) initParticles(w, h);
+  if(!CF.canvas)return;
+  const dpr=Math.min(window.devicePixelRatio||1,lowEnd()?1:1.5);
+  const w=window.innerWidth||360,h=window.innerHeight||640;
+  CF.w=w;CF.h=h;
+  if(CF.canvas.width!==Math.round(w*dpr))CF.canvas.width=Math.round(w*dpr);
+  if(CF.canvas.height!==Math.round(h*dpr))CF.canvas.height=Math.round(h*dpr);
+  if(CF.ctx)CF.ctx.setTransform(dpr,0,0,dpr,0,0);
 }
-
-function drawEmbersFrame(dt, nowSec) {
-  const c = CF.ctx;
-  if (!c) return;
-  const w = CF.w, h = CF.h;
-  c.clearRect(0, 0, w, h);
-  const mode = CF.mode || 'embers';
-  const L = currentMode() === 'light';
-  if (mode === 'stars') drawHeavens(c, w, h, dt, nowSec, L);
-  else if (mode === 'dust') drawStable(c, w, h, dt, nowSec, L);
-  else if (mode === 'mist') drawWaters(c, w, h, dt, nowSec, L);
-  else drawCampfire(c, w, h, dt, nowSec, L);
-  CF.frames = (CF.frames || 0) + 1;
+function makeThemeParticles(th) {
+  const low=lowEnd(),n=low?6:(innerWidth>=840?30:20);
+  CF.particles=Array.from({length:n},(_,i)=>({
+    x:i%4===3?rnd(.32,.68):(i%2?rnd(.68,.99):rnd(.01,.32)),
+    y:Math.random(),r:rnd(.8,1.8),ph:rnd(0,6.283),sp:rnd(.6,1.4),a:rnd(.35,.75)
+  }));
+  CF.key=th+':'+low;
 }
-
-/* THEME-SCROLL-PARALLAX: scroll-linked, damped pan/parallax of the atmospheric painting */
-const PX = { raf: 0, x: 0, y: 0, bx: -1, by: -1, on: false };
-function pxProgress() {
-  const max = Math.max(0, document.documentElement.scrollHeight - innerHeight);
-  return max > 4 ? Math.min(1, Math.max(0, scrollY / max)) : 0;
-}
-function pxActive() {
-  return CF.imgLayer && isScenic(currentTheme()) && bgPicOn() && bgScrollOn() && !reducedMotion() && !document.hidden && !document.body.classList.contains('playing');
-}
-function pxApply(x, y, bx, by) {
-  const L = CF.imgLayer;
-  L.style.transform = 'translate3d(' + x.toFixed(2) + 'px,' + y.toFixed(2) + 'px,0)';
-  if (Math.abs(bx - PX.bx) > 0.05) { L.style.backgroundPositionX = bx.toFixed(2) + '%'; PX.bx = bx; }
-  if (Math.abs(by - PX.by) > 0.05) { L.style.backgroundPositionY = by.toFixed(2) + '%'; PX.by = by; }
-}
-function pxTick() {
-  PX.raf = 0;
-  if (!pxActive()) return;
-  const p = pxProgress(), w = innerWidth, h = innerHeight;
-  const tx = (0.5 - p) * w * 0.08, ty = (0.5 - p) * h * 0.10;
-  /* 0.1.83: portrait/narrow stays centered horizontally (gentle 42%..58% pan, never the 0% left edge)
-     and frames the lower-middle band vertically (64%..76%) instead of the upper sky */
-  const portrait = h > w || w <= 720;
-  /* 0.1.84: Bethlehem Stable in portrait frames the warm lantern-lit manger on the left, not the dark center archway */
-  const stableLeft = portrait && CF.bg && CF.bg.dataset.scene === 'stable-bethlehem';
-  const tbx = stableLeft ? 2 + p * 8 : portrait ? 42 + p * 16 : 46 + p * 8;
-  const tby = portrait ? 64 + p * 12 : 55 + p * 16;
-  PX.x += (tx - PX.x) * 0.12; PX.y += (ty - PX.y) * 0.12;
-  PX.cx = (PX.cx === undefined ? tbx : PX.cx); PX.cy = (PX.cy === undefined ? tby : PX.cy);
-  PX.cx += (tbx - PX.cx) * 0.12; PX.cy += (tby - PX.cy) * 0.12;
-  pxApply(PX.x, PX.y, PX.cx, PX.cy);
-  if (Math.abs(tx - PX.x) > 0.05 || Math.abs(ty - PX.y) > 0.05 || Math.abs(tbx - PX.cx) > 0.02 || Math.abs(tby - PX.cy) > 0.02) PX.raf = requestAnimationFrame(pxTick);
-}
-function pxKick() { if (!PX.raf && pxActive()) PX.raf = requestAnimationFrame(pxTick); }
-function pxPortrait() { return innerHeight > innerWidth || innerWidth <= 720; }
-function pxResetStatic() {
-  if (PX.raf) { cancelAnimationFrame(PX.raf); PX.raf = 0; }
-  const L = CF.imgLayer;
-  L.style.transform = 'none';
-  L.style.backgroundPosition = pxPortrait() ? ((CF.bg && CF.bg.dataset.scene === 'stable-bethlehem') ? '6% 64%' : '50% 68%') : '50% 50%';
-  PX.bx = PX.by = -1; PX.cx = PX.cy = undefined; PX.x = PX.y = 0;
-}
-function pxSync() {
-  if (!CF.imgLayer) return;
-  if (!bgScrollOn() || !bgPicOn()) { pxResetStatic(); return; }
-  if (CF.imgLayer.style.transform === 'none') { CF.imgLayer.style.transform = ''; CF.imgLayer.style.backgroundPosition = ''; }
-  if (reducedMotion()) {
-    if (PX.raf) { cancelAnimationFrame(PX.raf); PX.raf = 0; }
-    CF.imgLayer.style.transform = ''; CF.imgLayer.style.backgroundPositionX = ''; CF.imgLayer.style.backgroundPositionY = '';
-    PX.bx = PX.by = -1; PX.cx = PX.cy = undefined; PX.x = PX.y = 0;
-    return;
+function drawElement(c,w,h,t,L,m) {
+  const low=lowEnd();
+  if(m==='rays'){
+    for(let i=0;i<(low?1:3);i++)
+      ray(c,w,h,w*(-.05+i*.42)+Math.sin(t*.3+i*2)*w*.04,w*.10,L?'117,92,57':'255,222,185',.12+.05*Math.sin(t*.6+i));
+  }else if(m==='embers'){
+    soft(c,w*.08,h,w*.55,h*.3,L?'160,90,30':'255,145,55',.17*(.85+.15*Math.sin(t*1.7)));
+  }else if(m==='harvest'){
+    soft(c,0,h*.35,w*.5,h*.35,L?'150,110,45':'255,200,120',.10+.025*Math.sin(t*.7));
+  }else if(m==='waters'){
+    for(let i=0;i<(low?2:4);i++)
+      soft(c,w*frac(i/4+t*.008),h*(.58+i*.11),w*.38,h*.055,L?'255,255,255':'180,210,195',L?.30:.16);
+    for(let i=0;i<(low?2:5);i++){
+      const p=frac(t*.1+i/5);
+      c.strokeStyle=rgba(L?'45,100,88':'180,218,200',.32*Math.sin(Math.PI*p));c.lineWidth=1;
+      c.beginPath();c.ellipse(w*(i%2?.86:.14),h*(.62+(i%4)*.1),8+p*65,2+p*12,0,0,6.283);c.stroke();
+    }
   }
-  pxKick();
+  for(const p of CF.particles){
+    let x=p.x*w+Math.sin(t*.45+p.ph)*9,y=h*frac(p.y-t*.008*p.sp);
+    const pulse=.5+.5*Math.sin(t*1.2*p.sp+p.ph);
+    let col=L?'120,88,32':'239,211,151',a=p.a*(.55+.45*pulse);
+    if(m==='embers'){
+      y=h*(1.03-frac(p.y+t*.035*p.sp)*1.06);
+      col=L?'150,72,20':'255,174,82';
+      soft(c,x,y,p.r*4,p.r*4,col,a*.35);
+    }else if(m==='stars'){
+      y=h*p.y*.85;col=L?'65,75,125':'232,232,255';a=p.a*(.2+.8*pulse);
+    }else if(m==='petals'||m==='harvest'){
+      y=h*(frac(p.y+t*(m==='petals'?.022:.009)*p.sp)*1.08-.04);
+      c.save();c.translate(x,y);c.rotate(p.ph+t*(m==='petals'?.35:.05)*p.sp);
+      c.fillStyle=rgba(m==='petals'?(L?'159,76,105':'235,174,181'):(L?'132,91,30':'239,194,115'),p.a*.7);
+      c.beginPath();
+      if(m==='petals')c.ellipse(0,0,2+p.r*1.7,1.2+p.r*(.5+.5*pulse),0,0,6.283);
+      else c.ellipse(0,0,p.r*2,.65,0,0,6.283);
+      c.fill();c.restore();continue;
+    }else if(m==='waters'){
+      col=L?'50,110,80':'213,226,145';a*=pulse;
+      soft(c,x,y,p.r*4,p.r*4,col,a*.4);
+    }else if(m==='rays')col=L?'125,95,65':'255,224,193';
+    c.fillStyle=rgba(col,a*.8);c.beginPath();c.arc(x,y,p.r,0,6.283);c.fill();
+  }
 }
-function initParallax() {
-  if (PX.on) return; PX.on = true;
-  addEventListener('scroll', pxKick, { passive: true });
-  addEventListener('hashchange', () => setTimeout(pxKick, 60));
-  addEventListener('resize', pxKick, { passive: true });
-  document.addEventListener('visibilitychange', pxSync);
-  try { matchMedia('(prefers-reduced-motion: reduce)').addEventListener('change', pxSync); } catch (e) {}
-  new MutationObserver(pxSync).observe(document.body, { attributes: true, attributeFilter: ['class'] });
-  new MutationObserver(pxSync).observe(document.documentElement, { attributes: true, attributeFilter: ['data-app-theme'] });
-}
-
-function startEmbers() {
-  const th = currentTheme();
-  if (!isAtmos(th)) return;
-  if (!bgPicOn() || fxChoice() !== 'auto') { stopEmbers(); return; }
+function clearThemeCanvas(){if(CF.ctx)CF.ctx.clearRect(0,0,CF.w,CF.h);}
+function startEmbers(){
+  const th=currentTheme(),root=document.documentElement,low=lowEnd();
+  root.dataset.themeFx=reducedMotion()?'reduced':low?'low':'full';
   ensureCampfireDOM();
-  const m = atmosOf(th).canvas;
-  if (CF.mode !== m) { CF.mode = m; CF.particles = []; }
-  resizeEmbers();
-  CF.bg.classList.add('live');
-  if (reducedMotion()) {
-    CF.bg.classList.add('pan-paused');
-    CF.running = false;
-    if (CF.raf) { cancelAnimationFrame(CF.raf); CF.raf = 0; }
-    drawEmbersFrame(0, 1.7);
-    return;
-  }
-  if (document.hidden || document.body.classList.contains('playing')) { CF.bg.classList.add('pan-paused'); return; }
-  CF.bg.classList.remove('pan-paused');
-  if (CF.running) return;
-  CF.running = true;
-  CF.lastTs = performance.now();
-  const tick = ts => {
-    if (!CF.running) return;
-    const dt = Math.min(0.06, Math.max(0.001, (ts - CF.lastTs) / 1000));
-    CF.lastTs = ts;
-    drawEmbersFrame(dt, ts / 1000);
-    CF.raf = requestAnimationFrame(tick);
+  if(reducedMotion()||!bgPicOn()||fxChoice()!=='auto'){stopEmbers();clearThemeCanvas();return;}
+  if(document.hidden||document.body.classList.contains('playing')){stopEmbers();return;}
+  const changed=CF.key!==th+':'+low;
+  if(changed){makeThemeParticles(th);clearThemeCanvas();}
+  CF.mode=th;
+  if(changed||CF.w!==innerWidth||CF.h!==innerHeight||CF.low!==low){resizeEmbers();CF.low=low;}
+  CF.bg.classList.add('live');CF.bg.classList.remove('pan-paused');
+  if(CF.running)return;
+  CF.running=true;CF.lastTs=performance.now();
+  const tick=ts=>{
+    if(!CF.running)return;
+    CF.raf=requestAnimationFrame(tick);
+    if(ts-CF.lastTs<(lowEnd()?66:32))return;
+    const dt=Math.min(.1,Math.max(0,(ts-CF.lastTs)/1000));
+    CF.lastTs=ts;CF.time=(CF.time||0)+dt;
+    const c=CF.ctx;if(!c)return;
+    c.clearRect(0,0,CF.w,CF.h);
+    drawThemeAmbient(c,CF.w,CF.h,CF.time,currentMode()==='light',currentTheme());
+    CF.frames=(CF.frames||0)+1;
   };
-  CF.raf = requestAnimationFrame(tick);
+  CF.raf=requestAnimationFrame(tick);
 }
 
-function stopEmbers() {
-  CF.running = false;
-  if (CF.raf) { cancelAnimationFrame(CF.raf); CF.raf = 0; }
-  if (CF.bg) CF.bg.classList.add('pan-paused');
-  if (CF.bg && !isAtmos(currentTheme())) CF.bg.classList.remove('live');
+const SIG={theme:'',next:0,start:0,active:false,count:0,lastScroll:-10000};
+const sigDelay=()=>45000+Math.random()*45000;
+const scrollBusy=()=>performance.now()-SIG.lastScroll<1200;
+function signatureAllowed(){return !reducedMotion()&&!lowEnd()&&bgPicOn()&&fxChoice()==='auto'&&!document.hidden&&!document.body.classList.contains('playing');}
+for(const ev of ['scroll','wheel','touchmove'])addEventListener(ev,()=>{
+ SIG.lastScroll=performance.now();
+ if(SIG.active){SIG.active=false;SIG.next=performance.now()+sigDelay();}
+},{passive:true,capture:true});
+
+function drawNewAmbient(c,w,h,t,L,th){
+ const low=lowEnd();
+ let m={
+  'pillar-of-fire':'embers','galilee-dawn':'mist','upper-room':'lamp',
+  'treasures-of-the-snow':'snow','bow-in-the-cloud':'drops','gethsemane-moonlight':'branches'
+ }[th];
+ if(th==='evening-and-morning'){
+  if(TOD_NOW==='dawn')m='dawn';
+  else if(TOD_NOW==='day')m='motes';
+  else if(TOD_NOW==='dusk')m='dusk';
+  else m='stars';
+ }
+ if(m==='embers'){drawElement(c,w,h,t*1.35,L,'embers');return;}
+ if(m==='stars'){
+  if(th!=='evening-and-morning'||!CF.imgLayer.classList.contains('has-art')){drawElement(c,w,h,t,L,'stars');return;}
+  // Keep the Evening and Morning stars within the clean painted sky.
+  for(const p of CF.particles){
+   const z=eveningSkyPoint(w,h,.08+p.x*.84,.02+p.y*(pxPortrait()?.60:.52));
+   if(!eveningSkyClear(w,h,z.x+Math.sin(t*.45+p.ph)*3,z.y))continue;
+   const pulse=.5+.5*Math.sin(t*1.2*p.sp+p.ph);
+   c.fillStyle=rgba(L?'65,75,125':'232,232,255',p.a*(.2+.8*pulse)*.8);
+   c.beginPath();c.arc(z.x+Math.sin(t*.45+p.ph)*3,z.y,p.r,0,6.283);c.fill();
+  }
+  return;
+ }
+ if(m==='motes'){drawElement(c,w,h,t*.65,L,'motes');return;}
+ if(m==='dawn'){drawElement(c,w,h,t*.55,L,'rays');return;}
+ if(m==='mist'){
+  for(let i=0;i<(low?2:5);i++){
+   const x=w*(frac(i/5+t*.012*(1+i*.1))*1.5-.25);
+   soft(c,x,h*(.55+i*.085),w*.38,h*(.035+i*.006),L?'255,255,255':'221,218,204',L?.34:.20);
+  }
+ }else if(m==='lamp'){
+  const f=.82+.10*Math.sin(t*5.1)+.05*Math.sin(t*8.3+1)+.03*Math.sin(t*2.2);
+  soft(c,w*.08,h*.68,w*.48,h*.28,L?'151,95,30':'255,182,86',(L?.14:.24)*f);
+  if(!low)soft(c,w*.94,h*.60,w*.36,h*.22,L?'151,95,30':'255,182,86',(L?.09:.14)*(1.8-f));
+ }else if(m==='snow'||m==='drops'){
+  for(const p of CF.particles){
+   const ph=frac(p.y+t*(m==='snow'?.018:.065)*p.sp);
+   const x=p.x*w+(m==='snow'?Math.sin(t*.5+p.ph)*14:0),y=h*(ph*1.08-.04);
+   if(m==='snow'){
+    c.fillStyle=rgba(L?'87,116,143':'231,241,250',p.a*.85);
+    c.beginPath();c.arc(x,y,p.r*1.35,0,6.283);c.fill();
+   }else{
+    c.strokeStyle=rgba(L?'65,105,119':'188,216,222',p.a*.5);c.lineWidth=1;
+    c.beginPath();c.moveTo(x,y);c.lineTo(x-1,y+5+p.r*2);c.stroke();
+    if(ph>.94&&!low){
+     const q=(ph-.94)/.06;
+     c.strokeStyle=rgba(L?'65,105,119':'188,216,222',.2*(1-q));
+     c.beginPath();c.ellipse(x,h*.96,3+q*10,1+q*3,0,0,6.283);c.stroke();
+    }
+   }
+  }
+ }else if(m==='branches'){
+  const n=low?2:4;
+  for(let i=0;i<n;i++){
+   c.save();
+   const side=i%2;
+   c.translate(side?w:0,h*(.04+Math.floor(i/2)*.65));
+   c.scale(side?-1:1,1);
+   c.rotate(.20+Math.sin(t*.48+i*1.4)*.055);
+   const len=Math.min(w*.42,240)*(i<2?1:.72);
+   const col=L?'44,73,58':'151,175,148';
+   c.strokeStyle=rgba(col,L?.25:.28);c.lineWidth=2;
+   c.beginPath();c.moveTo(0,0);c.quadraticCurveTo(len*.55,len*.13,len,len*.52);c.stroke();
+   for(let j=1;j<=(low?4:7);j++){
+    const q=j/8,x=len*q,y=len*(.13*q+.39*q*q);
+    for(const side2 of [-1,1]){
+     c.fillStyle=rgba(col,L?.19:.20);
+     c.beginPath();c.ellipse(x+4,y+side2*7,11,3.6,side2*.7+.3,0,6.283);c.fill();
+    }
+   }
+   c.restore();
+  }
+ }else if(m==='dusk'){
+  soft(c,w*.15,h*.85,w*.85,h*.38,L?'190,119,43':'245,160,73',.16+.04*Math.sin(t*.45));
+  soft(c,w*.9,h*.70,w*.5,h*.28,L?'190,119,43':'231,143,75',.10+.025*Math.sin(t*.35+1));
+ }
+}
+function flame(c,x,y,width,height,col,a){
+ c.fillStyle=rgba(col,a);c.beginPath();c.moveTo(x,y-height);
+ c.bezierCurveTo(x+width*.2,y-height*.55,x+width,y-height*.32,x+width*.55,y);
+ c.bezierCurveTo(x+width*.25,y+height*.2,x-width*.7,y+height*.12,x-width*.6,y-height*.18);
+ c.bezierCurveTo(x-width*.5,y-height*.45,x-width*.05,y-height*.6,x,y-height);c.fill();
+}
+function drawSignature(c,w,h,th,p,L){
+ const a=Math.sin(Math.PI*Math.max(0,Math.min(1,p)));
+ c.save();
+ if(th==='pillar-of-fire'){
+  const pt=paintedPoint(w,h,[.848,.86],[.775,.79]);
+  const x=pt?pt.x:w*.84,bottom=pt?pt.y:h*.94,height=pt?h*(pxPortrait()?.32:.40):h*.75;
+  const breath=1+.20*Math.sin(p*Math.PI*4);
+  soft(c,x,bottom-height*.5,w*.25*breath,height*.7,L?'165,97,30':'255,166,65',.40*a);
+  flame(c,x,bottom,w*(pt?.07:.13)*breath,height*breath,L?'161,91,25':'255,184,88',.30*a);
+  flame(c,x,bottom,w*(pt?.035:.06)*breath,height*.76*breath,L?'184,117,35':'255,230,166',.30*a);
+ }else if(th==='galilee-dawn'){
+  const x=w*(-.5+1.5*p);
+  ray(c,w,h,x,w*.16,L?'133,106,65':'255,232,181',.42*a);
+  ray(c,w,h,x+w*.19,w*.07,L?'133,106,65':'255,232,181',.25*a);
+  c.strokeStyle=rgba(L?'48,99,111':'207,231,230',.5*a);c.lineWidth=1.5;
+  c.beginPath();c.ellipse(w*.72,h*.76,12+p*w*.36,4+p*w*.10,0,0,6.283);c.stroke();
+ }else if(th==='upper-room'){
+  const x=w*(-.1+1.2*p),y=54+Math.sin(p*Math.PI*2)*6;
+  soft(c,x,y-16,48,48,'255,187,91',.38*a);
+  flame(c,x,y,17,48,L?'160,91,24':'255,184,86',.78*a);
+  flame(c,x,y,8,27,L?'190,126,35':'255,233,170',.85*a);
+ }else if(th==='treasures-of-the-snow'){
+  const x=w-38,y=h*.79,R=Math.min(25,w*.07);
+  soft(c,x,y,52,52,L?'70,120,165':'180,224,255',.32*a);
+  c.strokeStyle=rgba(L?'43,91,130':'225,244,255',.85*a);c.lineWidth=1.5;
+  c.beginPath();
+  for(let i=0;i<6;i++){
+   const ang=i*Math.PI/3;
+   c.moveTo(x,y);c.lineTo(x+Math.cos(ang)*R,y+Math.sin(ang)*R);
+   for(const d of [-1,1]){
+    const bx=x+Math.cos(ang)*R*.58,by=y+Math.sin(ang)*R*.58;
+    c.moveTo(bx,by);c.lineTo(bx+Math.cos(ang+d*.65)*R*.32,by+Math.sin(ang+d*.65)*R*.32);
+   }
+  }
+  c.stroke();
+ }else if(th==='bow-in-the-cloud'&&CF.imgLayer.classList.contains('has-art')){
+  // Shimmer along the rainbow already painted in the released artwork.
+  const wide=CF.imgLayer.dataset.src&&CF.imgLayer.dataset.src.includes('1440x2560');
+  const pts=pxPortrait()?(wide?[[.31,.782],[.52,.752],[.74,.782]]:[[.26,.782],[.52,.752],[.79,.782]]):[[.56,.90],[.68,.775],[.81,.73]];
+  for(let i=0;i<7;i++){
+   const q=i/6,lead=Math.max(0,1-Math.abs(q-p)*2.2);
+   let x,y;
+   if(q<=.5){const u=q*2;x=pts[0][0]+(pts[1][0]-pts[0][0])*u;y=pts[0][1]+(pts[1][1]-pts[0][1])*Math.sin(u*Math.PI/2);}
+   else{const u=(q-.5)*2;x=pts[1][0]+(pts[2][0]-pts[1][0])*u;y=pts[1][1]+(pts[2][1]-pts[1][1])*(1-Math.cos(u*Math.PI/2));}
+   const pt=paintedPoint(w,h,[x,y],[x,y],true);
+   soft(c,pt.x,pt.y,Math.max(18,w*.10),Math.max(12,h*.018),L?'117,102,143':'255,246,222',.25*a*(.35+.65*lead));
+  }
+ }else if(th==='bow-in-the-cloud'){
+  const colors=L?['178,104,42','163,137,38','49,122,85','44,105,153','104,76,151']:['243,169,104','239,218,137','151,211,157','133,184,228','181,155,222'];
+  const R=Math.min(w*.65,420),cx=w*.5,cy=h*(.83-.04*p);
+  c.lineWidth=5;
+  colors.forEach((col,i)=>{
+   c.strokeStyle=rgba(col,.35*a);c.beginPath();
+   c.arc(cx,cy,R-i*5,Math.PI,Math.PI+Math.PI*Math.min(1,.15+p*1.8));c.stroke();
+  });
+ }else if(th==='gethsemane-moonlight'){
+  const moon=gethsemaneMoon(w,h);
+  const x=moon.x+w*(-.45+.9*p),y=moon.y;
+  if(!CF.imgLayer.classList.contains('has-art'))soft(c,moon.x,moon.y,55,55,L?'255,255,255':'222,229,211',.5*a);
+  for(let i=0;i<4;i++)soft(c,x+(i-1.5)*32,y+(i%2?8:-5),65,31,L?'105,120,126':'32,43,55',.62*a);
+ }else if(th==='evening-and-morning'&&TOD_NOW==='night'){
+  const painted=CF.imgLayer.classList.contains('has-art');
+  const start=painted?eveningSkyPoint(w,h,.66-.30*p,.08+.22*p):{x:w*(.12+.72*p),y:h*(.10+.22*p)};
+  const x=start.x,y=start.y;
+  const col=L?'57,70,122':'239,240,255';
+  const tx=painted?x+70:x-90,ty=painted?y-24:y-32;
+  const g=c.createLinearGradient(tx,ty,x,y);
+  g.addColorStop(0,rgba(col,0));g.addColorStop(1,rgba(col,.85*a));
+  c.strokeStyle=g;c.lineWidth=2;c.beginPath();c.moveTo(tx,ty);c.lineTo(x,y);c.stroke();
+  soft(c,x,y,7,7,col,.8*a);
+ }
+ c.restore();
+}
+function eveningSkyPoint(w,h,x,y){
+ const p=pxPortrait(),wide=p&&(CF.imgLayer.dataset.src||'').includes('1440x2560');
+ const iw=p?(wide?1440:1080):1920,ih=p?(wide?2560:2400):1080;
+ const scale=Math.max(w/iw,h/ih),dw=iw*scale,dh=ih*scale;
+ return {x:(w-dw)*.5+x*dw,y:(h-dh)*(p?.68:.5)+y*dh};
+}
+function eveningSkyClear(w,h,x,y){
+ const origin=eveningSkyPoint(w,h,0,0),end=eveningSkyPoint(w,h,1,1);
+ const ix=(x-origin.x)/(end.x-origin.x),iy=(y-origin.y)/(end.y-origin.y);
+ if(pxPortrait())return iy<.62&&!((iy>.39&&ix<.31)||(iy>.39&&ix>.76));
+ return iy<.55&&!((iy>.23&&ix<.32)||(iy>.19&&ix>.82));
+}
+function paintedPoint(w,h,portrait,landscape,exact){
+ if(!CF.imgLayer.classList.contains('has-art'))return null;
+ const p=pxPortrait(),wide=p&&CF.imgLayer.dataset.src&&CF.imgLayer.dataset.src.includes('1440x2560');
+ const widePoints={'gethsemane-moonlight':[.719,.094],'pillar-of-fire':[.80,.862]};
+ const f=!exact&&wide&&widePoints[currentTheme()]?widePoints[currentTheme()]:p?portrait:landscape;
+ const iw=p?(wide?1440:1080):1920,ih=p?(wide?2560:2400):1080;
+ const scale=Math.max(w/iw,h/ih),dw=iw*scale,dh=ih*scale;
+ return {x:(w-dw)*.5+f[0]*dw,y:(h-dh)*(p?.68:.5)+f[1]*dh};
+}
+function gethsemaneMoon(w,h){return paintedPoint(w,h,[.638,.092],[.719,.136])||{x:w*.78,y:h*.20};}
+
+function drawThemeAmbient(c,w,h,t,L,th){
+ if(!NEW_THEME_BG[th]){drawElement(c,w,h,t,L,THEME_FX[th]);return;}
+ drawNewAmbient(c,w,h,t,L,th);
+ const now=performance.now(),key=th+(th==='evening-and-morning'?':'+TOD_NOW:'');
+ const has=th!=='evening-and-morning'||TOD_NOW==='night';
+ if(SIG.theme!==key){SIG.theme=key;SIG.active=false;SIG.next=now+sigDelay();}
+ if(!signatureAllowed()||!has){SIG.active=false;return;}
+ if(!SIG.active&&now>=SIG.next&&!scrollBusy()){
+  SIG.active=true;SIG.start=now;SIG.count++;
+ }
+ if(SIG.active){
+  const dur=th==='evening-and-morning'?1.8:th==='bow-in-the-cloud'?7:4.5;
+  const p=(now-SIG.start)/(1000*dur);
+  if(p>=1||scrollBusy()){SIG.active=false;SIG.next=now+sigDelay();}
+  else drawSignature(c,w,h,th,p,L);
+ }
+}
+
+function stopEmbers(){
+  if(SIG.active){SIG.active=false;SIG.next=performance.now()+sigDelay();}
+  CF.running=false;
+  if(CF.raf){cancelAnimationFrame(CF.raf);CF.raf=0;}
+  if(CF.bg){CF.bg.classList.add('pan-paused');CF.bg.classList.remove('live');}
 }
 
 /* ---- Campfire Lo-Fi Audio Player (continuous across chapters, pauses for Living Scenes) ---- */
@@ -785,8 +799,8 @@ export function onSceneStart() {
 
 export function onSceneEnd() {
   syncAmbientFx();
+  if (!document.hidden) startEmbers();
   if (isAtmos(currentTheme()) && !document.hidden) {
-    startEmbers();
     if (AUD.pausedByScene && ls.get(KEY_CF_MUSIC) === 'on') {
       AUD.pausedByScene = false;
       playCampfireMusic(false);
@@ -868,14 +882,14 @@ function fxInit(mode, w, h) {
   } else if (mode === 'petals') {
     for (let i = 0; i < N(16, 26); i++) arr.push({ x: Math.random() * w, y: Math.random() * h, r: rnd(3.5, 6.5), vy: rnd(16, 30), ph: rnd(0, 6.28), sw: rnd(14, 30), rot: rnd(0, 6.28), vr: rnd(-0.8, 0.8), a: rnd(0.35, 0.62), tone: Math.random() });
   }
-  AFX.parts = arr; AFX.extra = ex; AFX.mode = mode; AFX.pw = w; AFX.ph = h;
+  AFX.parts = lowEnd()?arr.slice(0,6):arr; AFX.extra = ex; AFX.mode = mode; AFX.pw = w; AFX.ph = h;
 }
 function fxResize() {
-  const dpr = Math.min(devicePixelRatio || 1, 2), w = innerWidth || 360, h = innerHeight || 640;
+  const dpr = Math.min(devicePixelRatio || 1, lowEnd()?1:1.5), w = innerWidth || 360, h = innerHeight || 640;
   AFX.w = w; AFX.h = h;
   AFX.cv.width = Math.round(w * dpr); AFX.cv.height = Math.round(h * dpr);
   AFX.ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-  if (AFX.pw !== w || AFX.ph !== h || !AFX.parts.length) fxInit(AFX.mode, w, h);
+  if (AFX.pw !== w || AFX.ph !== h || !AFX.parts.length || AFX.low!==lowEnd()) {AFX.low=lowEnd();fxInit(AFX.mode,w,h);}
 }
 function fxDraw(dt) {
   const c = AFX.ctx, w = AFX.w, h = AFX.h, m = AFX.mode, L = currentMode() === 'light';
@@ -978,13 +992,14 @@ function syncAmbientFx() {
   if (AFX.mode !== fx) { AFX.mode = fx; AFX.parts = []; }
   fxResize();
   AFX.cv.classList.add('on');
-  if (reducedMotion()) { fxStop(false); fxDraw(0); return; } /* static frame, no animation */
+  if (reducedMotion()) { fxStop(true); return; }
   if (document.hidden || document.body.classList.contains('playing')) { fxStop(false); return; }
   if (AFX.running) return;
   AFX.running = true; AFX.last = performance.now();
   const tick = ts => {
     if (!AFX.running) return;
-    const dt = Math.min(0.06, Math.max(0.001, (ts - AFX.last) / 1000));
+    if(ts-AFX.last<(lowEnd()?66:32)){AFX.raf=requestAnimationFrame(tick);return;}
+    const dt = Math.min(0.1, Math.max(0.001, (ts - AFX.last) / 1000));
     AFX.last = ts;
     fxDraw(dt);
     AFX.raf = requestAnimationFrame(tick);
@@ -1006,6 +1021,13 @@ function fxSelectHTML() {
 
 /* ---- CHAPTER-CHANGE-RANDOM-SCENE-CROSSFADE ---- */
 function scenesOf(th) {
+ if(NEW_THEME_BG[th]){
+  const tod=th==='evening-and-morning';
+  const d=tod?TOD[TOD_NOW]:NEW_THEME_BG[th];
+  const tone=tod&&currentMode()==='light'?d.light:d.tone;
+  const id=tod?'evening-and-morning-'+TOD_NOW:th;
+  return [{id,name:th,src:d.bgUrl||'',portrait:d.portraitUrl||'',widePortrait:d.widePortraitUrl||'',tone}];
+ }
   if (ATMOS[th]) return ATMOS[th].scenes || [];
   const r = ROSE_CRIMSON[th];
   if (!r) return [];
@@ -1017,16 +1039,7 @@ function activeScene(th) {
   const id = SCENE_NOW[th];
   return list.find(s => s.id === id) || (ATMOS[th] ? currentCfScene(th) : list[0]) || list[0];
 }
-const PXSAVE = { t: '', bx: '', by: '', ok: false };
-function rememberPx() {
-  if (!CF.imgLayer || PXSAVE.freeze || scrollY <= 2) return;
-  PXSAVE.t = CF.imgLayer.style.transform; PXSAVE.bx = CF.imgLayer.style.backgroundPositionX; PXSAVE.by = CF.imgLayer.style.backgroundPositionY; PXSAVE.ok = true;
-}
-function freezePx() {
-  if (!CF.imgLayer || PXSAVE.freeze) return;
-  if (scrollY > 2) rememberPx();
-  if (PXSAVE.ok) { PXSAVE.freeze = true; setTimeout(() => { PXSAVE.freeze = false; }, 1500); }
-}
+function freezePx(){}
 function ensurePrevLayer() {
   if (CF.prev || !CF.imgLayer) return;
   const prev = document.createElement('div');
@@ -1038,7 +1051,7 @@ function ensurePrevLayer() {
 let XF_GEN = 0;
 async function crossfadeChapterScene() {
   const th = currentTheme();
-  if (!isScenic(th) || !bgPicOn()) return;
+  if (!isScenic(th) || !bgPicOn() || NEW_THEME_BG[th]) return;
   ensureCampfireDOM(); ensurePrevLayer();
   const list = scenesOf(th);
   const cur = activeScene(th);
@@ -1049,19 +1062,16 @@ async function crossfadeChapterScene() {
   /* outgoing layer: freeze the prior painting at its prior parallax position */
   prev.style.transition = 'none';
   prev.style.backgroundImage = L.style.backgroundImage;
-  prev.style.transform = (PXSAVE.ok && PXSAVE.t) ? PXSAVE.t : (L.style.transform || '');
-  prev.style.backgroundPositionX = (PXSAVE.ok && PXSAVE.bx) ? PXSAVE.bx : L.style.backgroundPositionX;
-  prev.style.backgroundPositionY = (PXSAVE.ok && PXSAVE.by) ? PXSAVE.by : L.style.backgroundPositionY;
+  prev.style.transform = 'none';
+  prev.style.backgroundPositionX = L.style.backgroundPositionX;
+  prev.style.backgroundPositionY = L.style.backgroundPositionY;
   prev.style.opacity = '1';
   L.style.transition = 'none';
   L.style.opacity = '0';
   SCENE_NOW[th] = nx.id;
   CF.lastPick = { theme: th, from: cur && cur.id, to: nx.id };
   /* incoming layer starts parallax cleanly from the top of the new chapter */
-  if (PX.raf) { cancelAnimationFrame(PX.raf); PX.raf = 0; }
-  PX.x = PX.y = 0; PX.cx = PX.cy = undefined; PX.bx = PX.by = -1;
-  L.style.transform = ''; L.style.backgroundPosition = '';
-  PXSAVE.ok = false; PXSAVE.freeze = false;
+  L.style.transform = 'none'; L.style.backgroundPosition = '';
   await loadCampfireImage(nx.src);
   if (gen !== XF_GEN) return;
   await applyCampfireScene();
@@ -1081,7 +1091,6 @@ let LAST_READ = null;
 const readKey = h => { const m = /^#\/read\/([^\/?#]+)\/(\d+)/.exec(h || ''); return m ? m[1] + '/' + (+m[2]) : null; };
 function initChapterCrossfade() {
   LAST_READ = readKey(location.hash);
-  addEventListener('scroll', rememberPx, { passive: true });
   document.addEventListener('click', freezePx, true);
   document.addEventListener('pointerdown', freezePx, true);
   addEventListener('popstate', freezePx, true);
@@ -1092,6 +1101,51 @@ function initChapterCrossfade() {
   });
 }
 
+
+let TOD_FADE_GEN=0;
+async function updateTimeOfDay(){
+ const next=phaseAt();
+ if(next===TOD_NOW)return;
+ if(currentTheme()!=='evening-and-morning'||!CF.bg){TOD_NOW=next;return;}
+ ensureCampfireDOM();
+ const gen=++TOD_FADE_GEN;
+ let fade=CF.todFade;
+ if(!fade){
+  fade=CF.todFade=document.createElement('div');
+  fade.className='cf-tod-fade';fade.setAttribute('aria-hidden','true');
+  CF.imgLayer.after(fade);
+ }
+ const oldImage=CF.imgLayer.style.backgroundImage;
+ const oldPosition=CF.imgLayer.style.backgroundPosition;
+ const nextData=TOD[next];
+ const nextUrl=selectedSrc({src:nextData.bgUrl,portrait:nextData.portraitUrl,widePortrait:nextData.widePortraitUrl});
+ if(nextUrl&&bgPicOn())await loadCampfireImage(nextUrl);
+ if(gen!==TOD_FADE_GEN)return;
+ if(currentTheme()!=='evening-and-morning'){TOD_NOW=phaseAt();applyCampfireScene();return;}
+ fade.style.transition='none';
+ fade.style.backgroundImage=oldImage;
+ fade.style.backgroundPosition=oldPosition||'50% 50%';
+ fade.style.opacity=reducedMotion()?'0':'1';
+ void fade.offsetWidth;
+ TOD_NOW=next;
+ document.documentElement.dataset.tod=next;
+ SIG.active=false;
+ scheduleThemeScrims();
+ scheduleThemeSurfaces();
+ await applyCampfireScene();
+ if(gen!==TOD_FADE_GEN)return;
+ if(reducedMotion()){fade.style.opacity='0';return;}
+ fade.style.transition='opacity 1.5s ease-in-out';
+ fade.style.opacity='0';
+}
+setInterval(()=>updateTimeOfDay(),60000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)updateTimeOfDay();});
+try{
+ matchMedia('(prefers-reduced-motion: reduce)').addEventListener('change',()=>{
+  if(reducedMotion()&&CF.todFade){CF.todFade.style.transition='none';CF.todFade.style.opacity='0';}
+ });
+}catch(e){}
+
 /* ---- Core Theme Sync ---- */
 function updateMetaThemeColor(themeId, mode) {
   const def = APP_THEMES.find(t => t.id === themeId) || APP_THEMES[0];
@@ -1101,25 +1155,297 @@ function updateMetaThemeColor(themeId, mode) {
 
 let LAST_THEME = null;
 
+/* Translucent page-level surfaces; overlays and nested cards are left unchanged. */
+const SURFACE_OVERLAY='#sheet,#modal,#lwfeel,#thpop,#tsheet,#ach-modal,#bugpanel,#lw-suggestions,#toast,#bnav,#lt-bar,dialog,[role="dialog"],[role="alertdialog"],[aria-modal="true"],.thpop-card,.thsheet,.pssheet,.tagcard,.tour,.gtour,.rtsheet,.spsheet,.dk2-modal-bg,.dk2-modal,.lt-dialog,.ach-modal,.overlay,.modal,.popover';
+const SURFACE_KNOWN='.h2cont,.h2pod,.h2sod,a.h2votd,.hubs>a,.hubs>button,.pcard:not(.minor),.pcard.minor,.setrow,.ghint,.thgrid>.thcard,.ficc,a.pli,a:has(> .plct),.plans :has(> .plct),.tl2card,.tl2side,.tl2mini,.ftstage,.ftrib,details.mlgen,details.mldiff,.dk2-scard,.scard2,.plc,.pass,.phero,.pcstill,.penr-section,.pcsurf,.pcrels a.rel,.pcgrp,.pcquote,.jy-card,.jy-theme,.jy-tcard,.jy-step,.sp2-tcard';
+const SURFACE_ART='.h2tile';
+let SURFACE_OBS=null,SURFACE_TIMER=0;
+
+function markThemeSurfaces(){
+ SURFACE_TIMER=0;
+ const view=document.getElementById('view');
+ if(!view)return;
+ const root=document.documentElement;
+ const styles=new Map();
+ function styleOf(e){let c=styles.get(e);if(!c){c=getComputedStyle(e);styles.set(e,c);}return c;}
+ const blockedSet=new Set();
+ const cv=document.createElement('canvas');cv.width=cv.height=1;
+ const cx=cv.getContext('2d',{willReadFrequently:true}),cache=new Map();
+ function parse(color){
+  if(cache.has(color))return cache.get(color);
+  let out;
+  const m=/^rgba?\(([^)]+)\)$/.exec(color);
+  if(color==='transparent')out=[0,0,0,0];
+  else if(m&&!m[1].includes('/')){
+   const a=m[1].split(/[\s,]+/).filter(Boolean).map(Number);
+   out=[a[0],a[1],a[2],a.length>3?a[3]:1];
+  }else{
+   cx.clearRect(0,0,1,1);cx.fillStyle='transparent';cx.fillStyle=color;cx.fillRect(0,0,1,1);
+   const d=cx.getImageData(0,0,1,1).data;out=[d[0],d[1],d[2],d[3]/255];
+  }
+  cache.set(color,out);return out;
+ }
+ const targets=new Map();
+ view.querySelectorAll('.h2tile').forEach(tile=>{
+  if(tile.closest(SURFACE_OVERLAY)||tile.querySelector(':scope > .theme-tile-art'))return;
+  const wrap=document.createElement('span');
+  wrap.className='theme-tile-art';wrap.setAttribute('aria-hidden','true');
+  tile.prepend(wrap);
+  for(const layer of [...tile.children])if(layer!==wrap&&layer.matches('img,.h2col,.h2tg'))wrap.appendChild(layer);
+ });
+ root.setAttribute('data-surface-original','');
+ try{
+  const themeBg=parse(getComputedStyle(root).backgroundColor);
+  const walk=document.createTreeWalker(view,NodeFilter.SHOW_ELEMENT,{
+   acceptNode(e){
+    if(e.matches(SURFACE_OVERLAY)||e.matches('svg,script,style,canvas,img,video,option,.plmap,.h2art,.theme-tile-art'))return NodeFilter.FILTER_REJECT;
+    if(e.matches('div,section,aside,header,nav,main')){
+     const c=styleOf(e);
+     if(c.position==='fixed'||c.position==='sticky')return NodeFilter.FILTER_REJECT;
+    }
+    return NodeFilter.FILTER_ACCEPT;
+   }
+  });
+  let e;
+  while((e=walk.nextNode())){
+   const art=e.matches(SURFACE_ART),known=e.matches(SURFACE_KNOWN);
+   if(!art&&!known){
+    if(!e.matches('div,a,article,section,details,aside,li,blockquote,ol,ul'))continue;
+    if(e.matches('.h2hero,.h2scrim,.h2fx,.h2in:not(.h2cont),.h2tg,.h2tt'))continue;
+   }
+   if(!e.textContent.trim())continue;
+   const c=styleOf(e);
+   if(c.position==='fixed'||c.position==='sticky'){blockedSet.add(e);continue;}
+   if(c.display==='none')continue;
+   const nestedPicker=e.matches('.setrow .thgrid>.thcard');
+   let blocked=false;
+   for(let x=e.parentElement;x&&x!==view;x=x.parentElement){
+    if(targets.has(x)&&!(nestedPicker&&x.matches('.setrow'))){blocked=true;break;}
+    if(blockedSet.has(x)){blocked=true;break;}
+    if(!known&&!art&&(parse(styleOf(x).backgroundColor)[3]>=.85)){blocked=true;break;}
+   }
+   if(blocked)continue;
+   if(!known&&!art){
+    if(e.parentElement===view&&e.matches('section,.hh,.hh2,.reader,.page,.dk2-page,.jy,.plans'))continue;
+    if(e.matches('.reader,.page,.dk2-page'))continue;
+    if(parseFloat(c.borderTopLeftRadius)<6||e.offsetWidth<100||e.offsetHeight<40)continue;
+   }
+   let color=null;
+   if(art){targets.set(e,{kind:'art',color:'rgb(13,10,7)'});continue;}
+   const bg=parse(c.backgroundColor);
+   if(c.backgroundImage.includes('url('))continue;
+   if(c.backgroundImage.includes('gradient')){
+    const stops=(c.backgroundImage.match(/rgba?\([^)]*\)|color\(srgb[^)]*\)/g)||[]).map(parse).filter(v=>v[3]>=.15);
+    if(stops.length){
+     const avg=[0,1,2,3].map(i=>stops.reduce((n,v)=>n+v[i],0)/stops.length);
+     if(avg[3]>=.5||!bg[3])color=avg;
+    }
+   }
+   if(!color&&bg[3]>0)color=bg;
+   if(!color||(!known&&color[3]<.65))continue;
+   if(c.backgroundClip==='text'||c.webkitBackgroundClip==='text')continue;
+   if(color[3]<.5){
+    if(e.matches('.pass'))continue;
+    const themeInk=parse(getComputedStyle(e).color);
+    color=[...themeBg.slice(0,3).map((v,i)=>v*.9+themeInk[i]*.1),1];
+   }
+   const a=color[3];
+   const solid=[0,1,2].map(i=>Math.round(color[i]*a+themeBg[i]*(1-a)));
+   targets.set(e,{kind:nestedPicker?'nested':'card',color:'rgb('+solid.join(',')+')'});
+  }
+ }finally{root.removeAttribute('data-surface-original');}
+ const clear=e=>{e.removeAttribute('data-theme-surface');e.style.removeProperty('--surface-color');};
+ view.querySelectorAll('[data-theme-surface]').forEach(e=>{if(!targets.has(e))clear(e);});
+ document.querySelectorAll('[data-theme-surface]').forEach(e=>{if(!view.contains(e))clear(e);});
+ for(const [e,{kind,color}] of targets){
+  if(e.style.getPropertyValue('--surface-color')!==color)e.style.setProperty('--surface-color',color);
+  if(e.getAttribute('data-theme-surface')!==kind)e.setAttribute('data-theme-surface',kind);
+ }
+ markSurfaceTextScrims(parse);
+}
+function markSurfaceTextScrims(parse){
+ const view=document.getElementById('view'),root=document.documentElement;
+ const targets=new Set();
+ const blend=(a,b)=>[0,1,2].map(i=>a[i]*a[3]+b[i]*(1-a[3])).concat(1);
+ const lum=c=>c.slice(0,3).map(x=>{x/=255;return x<=.04045?x/12.92:Math.pow((x+.055)/1.055,2.4);}).reduce((n,v,i)=>n+v*[.2126,.7152,.0722][i],0);
+ const ratio=(a,b)=>{const x=lum(a),y=lum(b);return (Math.max(x,y)+.05)/(Math.min(x,y)+.05);};
+ const bg=parse(getComputedStyle(root).backgroundColor);
+ const veil=parseFloat(getComputedStyle(root).getPropertyValue('--theme-veil'))||.62;
+ const previous=new Set(view.querySelectorAll('[data-surface-text-scrim]'));
+ // Read text styles without the local scrim backgrounds.
+ root.setAttribute('data-surface-text-original','');
+ try{
+ const seen=new Set();
+ const walk=document.createTreeWalker(view,NodeFilter.SHOW_TEXT);
+ let n;
+ while((n=walk.nextNode())){
+  if(!n.textContent.trim())continue;
+  const e=n.parentElement;
+  if(!e||seen.has(e))continue;seen.add(e);
+  const surf=e.closest('[data-theme-surface]');
+  if(!surf||surf===e||surf.getAttribute('data-theme-surface')==='art')continue;
+  if(e.closest('svg,script,style,[hidden],button:disabled,option'))continue;
+  const c=getComputedStyle(e);
+  if(c.display==='none'||c.visibility==='hidden')continue;
+  let chain=[],op=1,skip=false;
+  for(let x=e;x&&x!==view;x=x.parentElement){
+   const cs=getComputedStyle(x);
+   // Entrance animations fade the whole card; evaluate its final contrast.
+   if(!(+cs.opacity<1&&x.getAnimations&&x.getAnimations().some(a=>a instanceof CSSAnimation||a instanceof CSSTransition)))op*=+cs.opacity;
+   if(!previous.has(x))chain.push(cs);
+   else{
+    // The local scrim itself had no original background.
+   }
+   if(!previous.has(x)&&parse(cs.backgroundColor)[3]>=.999)break;
+   if(cs.backgroundImage!=='none'){skip=true;break;}
+  }
+  if(skip||op<.1)continue;
+  const hero=!!surf.closest('.h2hero');
+  const extremes=[[0,0,0,1],[255,255,255,1]].map(px=>hero?px:blend([...bg.slice(0,3),veil],px));
+  let ok=true;
+  const size=parseFloat(c.fontSize),need=size>=24||(size>=18.66&&+c.fontWeight>=700)?3:4.5;
+  for(const start of extremes){
+   let back=start;
+   for(let i=chain.length-1;i>=0;i--)back=blend(parse(chain[i].backgroundColor),back);
+   const fg=[...parse(c.webkitTextFillColor||c.color)];
+   fg[3]*=op;
+   if(ratio(blend(fg,back),back)<need){ok=false;break;}
+  }
+  if(!ok){
+   let nested=false;
+   for(let x=e.parentElement;x&&x!==surf;x=x.parentElement)if(targets.has(x)){nested=true;break;}
+   if(!nested)targets.add(e);
+  }
+ }
+ }finally{root.removeAttribute('data-surface-text-original');}
+ previous.forEach(e=>{if(!targets.has(e)){e.removeAttribute('data-surface-text-scrim');e.style.removeProperty('--surface-local-scrim');}});
+ targets.forEach(e=>{
+  const surf=e.closest('[data-theme-surface]');
+  const surface=parse((surf&&surf.style.getPropertyValue('--surface-color'))||'transparent');
+  const fg=parse(getComputedStyle(e).webkitTextFillColor||getComputedStyle(e).color);
+  const lightText=lum(fg)>.35;
+  let color;
+  if(surface[3]>0&&ratio(fg.slice(0,3).concat(1),surface.slice(0,3).concat(1))>=4.5)color=surface;
+  else color=lightText?[13,11,9,1]:[255,253,247,1];
+  // Darken/light text needs a strong separation; pure fallback also preserves red Jesus words.
+  if(ratio(fg.slice(0,3).concat(1),color.slice(0,3).concat(1))<7){
+   const fallback=lightText?[8,7,6,1]:[255,255,255,1];
+   if(ratio(fg.slice(0,3).concat(1),fallback)>ratio(fg.slice(0,3).concat(1),color.slice(0,3).concat(1)))color=fallback;
+  }
+  const value='rgb('+color.slice(0,3).map(Math.round).join(',')+')';
+  if(e.style.getPropertyValue('--surface-local-scrim')!==value)e.style.setProperty('--surface-local-scrim',value);
+  if(!e.hasAttribute('data-surface-text-scrim'))e.setAttribute('data-surface-text-scrim','');
+ });
+}
+
+function scheduleThemeSurfaces(){
+ if(!SURFACE_TIMER)SURFACE_TIMER=setTimeout(()=>{
+  markThemeSurfaces();
+  if(themeScrimsOn())scheduleThemeScrims();
+ },60);
+}
+function initThemeSurfaces(){
+ const view=document.getElementById('view');
+ if(!view||SURFACE_OBS)return;
+ SURFACE_OBS=new MutationObserver(records=>{
+  if(records.some(r=>r.type==='childList'||(r.type==='attributes'&&r.target instanceof Element&&!r.target.matches('#cfbg'))))scheduleThemeSurfaces();
+ });
+ SURFACE_OBS.observe(view,{childList:true,subtree:true,attributes:true,attributeFilter:['open']});
+ const link=document.getElementById('theme-background-css');
+ if(link)link.addEventListener('load',scheduleThemeSurfaces,{once:true});
+ view.addEventListener('animationend',e=>{if(e.target instanceof Element&&(e.target.matches('.h2in,[data-theme-surface]')||e.target.querySelector('[data-theme-surface]')))scheduleThemeSurfaces();});
+}
+
+/* Soft scrims only behind bare text on the two brightest painted themes. */
+let SCRIM_OBS=null,SCRIM_TIMER=0;
+function themeScrimsOn(){
+ const t=currentTheme();
+ return (t==='galilee-dawn'||t==='upper-room'||(t==='evening-and-morning'&&TOD_NOW!=='night'))&&bgPicOn();
+}
+function markThemeScrims(){
+ SCRIM_TIMER=0;
+ const previous=[...document.querySelectorAll('[data-theme-scrim]')];
+ if(!themeScrimsOn()){previous.forEach(e=>e.removeAttribute('data-theme-scrim'));return;}
+ const targets=new Set(),cache=new Map();
+ const cv=document.createElement('canvas');cv.width=cv.height=1;
+ const cx=cv.getContext('2d',{willReadFrequently:true}),alphas=new Map();
+ function alpha(color){
+  if(color==='transparent'||!color)return 0;
+  if(alphas.has(color))return alphas.get(color);
+  cx.clearRect(0,0,1,1);cx.fillStyle=color;cx.fillRect(0,0,1,1);
+  const a=cx.getImageData(0,0,1,1).data[3]/255;alphas.set(color,a);return a;
+ }
+ function covered(e){
+  if(!e||e===document.body||e===document.documentElement)return false;
+  if(cache.has(e))return cache.get(e);
+  const c=getComputedStyle(e);
+  let yes=false;
+  if(e.id!=='view'&&!e.hasAttribute('data-theme-scrim')){
+    yes=e.hasAttribute('data-theme-surface')||alpha(c.backgroundColor)>=.85||(c.backgroundImage!=='none'&&c.backgroundClip!=='text'&&c.webkitBackgroundClip!=='text'&&!c.backgroundImage.includes('transparent'));
+  }else if(e.hasAttribute('data-theme-scrim'))yes=false;
+  yes=yes||covered(e.parentElement);cache.set(e,yes);return yes;
+ }
+ for(const host of [document.getElementById('view'),...document.querySelectorAll('body>.foot,body>main,body>header')].filter(Boolean)){
+  const walk=document.createTreeWalker(host,NodeFilter.SHOW_TEXT);
+  let n;
+  while((n=walk.nextNode())){
+   if(!n.textContent.trim())continue;
+   let e=n.parentElement;
+   if(!e||e.closest('script,style,noscript,svg,option,textarea,.plmap,.ftrib,[hidden],.h2hide'))continue;
+   if(e.closest('.h2hero')&&!(currentTheme()==='evening-and-morning'&&TOD_NOW!=='night'&&e.closest('.h2brand')))continue;
+   if(covered(e))continue;
+   const block=e.closest('h1,h2,h3,h4,h5,h6,p,label,button,a,summary,li,legend,figcaption,select,td,th');
+   if(block&&host.contains(block)&&block!==host&&!covered(block))e=block;
+   targets.add(e);
+  }
+ }
+ for(const e of [...targets]){
+  for(let x=e.parentElement;x;x=x.parentElement)if(targets.has(x)){targets.delete(e);break;}
+ }
+ previous.forEach(e=>{if(!targets.has(e))e.removeAttribute('data-theme-scrim');});
+ targets.forEach(e=>{if(!e.hasAttribute('data-theme-scrim'))e.setAttribute('data-theme-scrim','');});
+}
+function scheduleThemeScrims(){
+ if(!themeScrimsOn()&&!SCRIM_OBS)return;
+ if(themeScrimsOn()&&!SCRIM_OBS){
+  SCRIM_OBS=new MutationObserver(records=>{
+   if(records.some(r=>r.type==='childList'||r.type==='characterData'||(r.target&&r.target.nodeType===1&&r.target.id==='view'))){
+    if(!SCRIM_TIMER)SCRIM_TIMER=setTimeout(markThemeScrims,100);
+   }
+  });
+  const v=document.getElementById('view');
+  if(v)SCRIM_OBS.observe(v,{childList:true,subtree:true,characterData:true});
+ }
+ if(!themeScrimsOn()&&SCRIM_OBS){SCRIM_OBS.disconnect();SCRIM_OBS=null;}
+ clearTimeout(SCRIM_TIMER);
+ SCRIM_TIMER=setTimeout(markThemeScrims,0);
+}
+
 function syncAll() { initParallax(); pxSync();
   const t = currentTheme();
   const mode = currentMode();
   const root = document.documentElement;
   root.dataset.appTheme = t;
   root.dataset.colorMode = mode;
+  if(lowEnd())root.dataset.surfaceLow='on';else delete root.dataset.surfaceLow;
   updateMetaThemeColor(t, mode);
 
+  if(t==='evening-and-morning')root.dataset.tod=TOD_NOW;
+  else delete root.dataset.tod;
   const atmos = isAtmos(t);
   const scenic = isScenic(t);
   root.dataset.scenic = scenic ? 'on' : 'off';
   root.dataset.bgPic = bgPicOn() ? 'on' : 'off';
   root.dataset.bgScroll = bgScrollOn() ? 'on' : 'off';
   const switched = LAST_THEME !== null && LAST_THEME !== t;
-  if (scenic && !atmos) applyCampfireScene();
+  if(switched&&CF.todFade){CF.todFade.style.transition='none';CF.todFade.style.opacity='0';}
+  if(switched&&CF.prev){CF.prev.style.backgroundImage='none';CF.prev.style.opacity='0';}
+  applyCampfireScene();
+  initThemeSurfaces();
+  scheduleThemeSurfaces();
+  if(switched||themeScrimsOn()||SCRIM_OBS)scheduleThemeScrims();
+  startEmbers();
   if (atmos) {
-    applyCampfireScene();
-    if (bgPicOn() && !document.hidden && !document.body.classList.contains('playing')) startEmbers();
-    else stopEmbers();
     /* Switching between atmospheric themes while music plays: swap to the new track, no overlap */
     if (switched && isAtmos(LAST_THEME) && (AUD.playing || AUD.pausedByScene)) {
       if (AUD.el && !AUD.el.paused) { try { AUD.el.pause(); } catch (e) {} }
@@ -1134,7 +1460,6 @@ function syncAll() { initParallax(); pxSync();
     }
   } else {
     pauseCampfireMusic(false);
-    stopEmbers();
   }
   LAST_THEME = t;
 
@@ -1162,11 +1487,10 @@ export function setColorMode(mode) {
 /* ---- UI Builders ---- */
 function scenicTogglesHTML() {
   if (!isScenic(currentTheme())) return '';
-  const pic = bgPicOn(), scr = bgScrollOn();
+  const pic = bgPicOn();
   const row = (k, label, on, dis) => '<button type="button" class="thbgtog' + (on && !dis ? ' on' : '') + '" data-bgtog="' + k + '" role="switch" aria-checked="' + (on && !dis) + '"' + (dis ? ' disabled aria-disabled="true"' : '') + '><span>' + label + '</span><i class="thbgsw" aria-hidden="true"></i></button>';
   return '<div class="thbgtogs" role="group" aria-label="Background options">'
     + row('pic', 'Background picture', pic, false)
-    + row('scroll', 'Scenery scroll', scr, !pic)
     + '</div>';
 }
 function setBgToggle(k) {
@@ -1195,14 +1519,7 @@ function atmosControlsHTML(where) {
 export function themeSettingsSection() {
   const cur = currentTheme();
   const mode = currentMode();
-  const cards = APP_THEMES.map(t => {
-    const on = t.id === cur;
-    const sw = t.swatches.map(c => '<span class="thsw" style="background:' + c + '"></span>').join('');
-    return '<button type="button" class="thcard' + (on ? ' on' : '') + '" data-apptheme="' + t.id + '" aria-pressed="' + on + '">'
-      + '<span class="thsws">' + sw + '</span>'
-      + '<span class="thmeta"><b>' + t.name + '</b><small>' + t.tagline + '</small></span>'
-      + '</button>';
-  }).join('');
+  const cards = themeCardsHTML();
 
   return '<div class="setrow thsetrow">'
     + '<div class="thsethead"><div><b>App Theme</b><p class="dim">Choose your reading atmosphere across the whole app.</p></div>'
@@ -1282,14 +1599,7 @@ function renderPopoverBody(el) {
   const sc = currentCfScene(cur);
   const tr = currentCfTrack(cur);
   const a = atmosOf(cur);
-  const cards = APP_THEMES.map(t => {
-    const on = t.id === cur;
-    const sw = t.swatches.map(c => '<span class="thsw" style="background:' + c + '"></span>').join('');
-    return '<button type="button" class="thcard' + (on ? ' on' : '') + '" data-apptheme="' + t.id + '" aria-pressed="' + on + '">'
-      + '<span class="thsws">' + sw + '</span>'
-      + '<span class="thmeta"><b>' + t.name + '</b><small>' + t.tagline + '</small></span>'
-      + '</button>';
-  }).join('');
+  const cards = themeCardsHTML();
 
   const cfExtra = atmosControlsHTML('pop');
 
@@ -1380,7 +1690,7 @@ export function initThemes(ctx) {
 
   document.addEventListener('visibilitychange', () => {
     if (document.hidden) { stopEmbers(); fxStop(false); }
-    else { syncAmbientFx(); if (isAtmos(currentTheme()) && !document.body.classList.contains('playing')) startEmbers(); }
+    else { syncAmbientFx(); if (!document.body.classList.contains('playing')) startEmbers(); }
   });
 
   /* Watch body.playing class as a belt-and-suspenders guard for Living Scenes */
@@ -1399,7 +1709,9 @@ export function initThemes(ctx) {
   window.LW_themes = {
     sceneNow: () => { const t = currentTheme(); const s = activeScene(t); return s ? s.id : null; }, lastPick: () => CF.lastPick || null, scenesOf,
     fx: fxChoice,
-    fxState: () => ({ choice: fxChoice(), custom: AFX.mode || null, running: AFX.running, frames: AFX.frames, visible: !!(AFX.cv && AFX.cv.classList.contains('on')), native: CF.running }),
+    fxState: () => ({ choice: fxChoice(), custom: AFX.mode || null, running: AFX.running, frames: AFX.frames, visible: !!(AFX.cv && AFX.cv.classList.contains('on')), native: CF.running, mode: document.documentElement.dataset.themeFx, particles: CF.particles.length, themeFx: CF.bg ? CF.bg.dataset.canvas : null, nativeFrames: CF.frames || 0 }),
+    timeOfDay:()=>({phase:TOD_NOW,override:TOD_OVERRIDE}),
+    signatureState:()=>({theme:SIG.theme,active:SIG.active,count:SIG.count,remaining:Math.max(0,SIG.next-performance.now())}),
     current: currentTheme,
     mode: currentMode,
     set: setAppTheme,
