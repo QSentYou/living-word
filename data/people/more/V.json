@@ -19,6 +19,10 @@
    {
     "id": "esther",
     "rel": "Replaced by"
+   },
+   {
+    "id": "ahasuerus",
+    "rel": "Husband"
    }
   ],
   "timeline": [
@@ -135,10 +139,14 @@
    "tribe": null,
    "father": null,
    "mother": null,
-   "spouses": [],
+   "spouses": [
+    "Ahasuerus (Esth 1:9)"
+   ],
    "children": [],
    "siblings": [],
-   "refs": []
+   "refs": [
+    "Esth.1.9"
+   ]
   },
   "nameMeaning": null,
   "relatedLinks": {

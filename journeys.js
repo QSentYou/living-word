@@ -162,6 +162,25 @@ const xbtn=(fb,label)=>'<button type="button" class="xclose jy-x" data-jy-back="
 /* ---------- hub ---------- */
 function bar(pct){return '<span class="jy-bar" aria-hidden="true"><i style="width:'+pct+'%"></i></span>'}
 
+// One deduplicated list of reading plans on #/plans.
+async function unifiedPlans(){
+ const D=await load(),seen=new Set(),out=[];
+ for(const P of D.plans){
+  const title=String(P.title||'').trim().toLowerCase().replace(/^advent:\s*/,'');
+  const key=title==='the coming of the king'?'advent':title;
+  if(seen.has(P.id)||seen.has(key))continue;
+  seen.add(P.id);seen.add(key);out.push(P);
+ }
+ return out;
+}
+window.LW_JOURNEYS_PLANS=async()=>{
+ const list=await unifiedPlans(),PG=planProg();
+ return list.map(P=>{
+  const d=Array.isArray(PG[P.id])?PG[P.id]:[];
+  return {id:P.id,title:P.title,tag:P.tag||P.days.length+' days',blurb:P.blurb||'',timothy:!!P.timothy,done:d.length,days:Array(P.days.length).fill(null)};
+ });
+};
+
 async function hub(){
  const D=await load();const v=document.getElementById('view');
  const cards=D.journeys.map(J=>{
@@ -176,17 +195,13 @@ async function hub(){
   const bs=t.stops.map(s=>s.ref.split('.')[0]);const ot=bs.filter(b=>OT.has(b)).length;
   return '<a class="jy-theme" href="#/journeys/theme/'+esc(t.id)+'"><b>'+esc(t.title)+'</b><small>'+ot+' OT · '+(bs.length-ot)+' NT '+(t.timothy?'verses':'stops')+'</small></a>';
  }).join('');
- const PG=planProg();
- const plans=D.plans.map(P=>{
-  const d=Array.isArray(PG[P.id])?PG[P.id]:[],total=P.days.length,pct=Math.round(d.length*100/total);
-  return '<a class="jy-plan" href="#/journeys/plan/'+esc(P.id)+'"><span class="jy-pinfo"><b>'+esc(P.title)+'</b><small>'+total+' days'+(d.length?' · '+d.length+' done':'')+'</small>'+bar(pct)+'</span><span class="jy-pgo" aria-hidden="true">›</span></a>';
- }).join('');
+ const plans=D.plans.length;
  v.innerHTML='<section class="page jy jy-hub">'+xbtn('#/explore','Close')
   +'<p class="eyebrow">Explore</p><h1 class="display sm">Journeys</h1><p class="jy-lede">Guided paths through Scripture</p>'
   +'<h2 class="jy-h2" id="jy-journeys">Journeys</h2><div class="jy-cards">'+(cards||'<p class="jy-empty">No journeys yet.</p>')+'</div>'
   +(D.journeys.length===1?'<p class="jy-note">More journeys are on the way.</p>':'')
   +(themes?'<h2 class="jy-h2" id="jy-themes">Themes</h2><p class="jy-sub">Follow a theme from the Old Testament to the New.</p><div class="jy-themes">'+themes+'</div>':'')
-  +(plans?'<h2 class="jy-h2" id="jy-plans">Plans</h2><div class="jy-plans">'+plans+'</div>':'')
+  +(plans?'<div class="jy-acts"><a class="jy-btn" id="jy-plans" href="#/plans">Reading plans ›</a></div>':'')
   +'</section>';
  document.title='Journeys · Living Word';
 }
@@ -239,7 +254,9 @@ async function step(id,n){
  if(!SCENES)SCENES=await opt('data/scenes/index.json')||[];
  const D=await load();const J=D.journeys.find(x=>x.id===id);const v=document.getElementById('view');
  if(!J){location.replace('#/journeys');return}
- const total=J.steps.length;n=Math.max(1,Math.min(total,n));const s=J.steps[n-1];
+ const total=J.steps.length;
+ if(!Number.isInteger(n)||n<1||n>total||!J.steps[n-1]){location.replace('#/journeys/j/'+encodeURIComponent(id));return}
+ const s=J.steps[n-1];
  const p=jprog(id);p.step=n-1;jsave(id,p);
  const done=new Set(p.done||[]);
  let verses;
@@ -365,7 +382,7 @@ async function plan(id){
   return '<div class="jy-day'+(d.has(n)?' done':'')+'"><button type="button" class="jy-check" data-jy-day="'+n+'" aria-pressed="'+d.has(n)+'" aria-label="Day '+n+(d.has(n)?' done':'')+'">'+(d.has(n)?'✓':n)+'</button><span class="jy-st"><b>Day '+n+(day.t?' · '+esc(day.t):'')+disp+'</b><small>'+refs+'</small>'
    +(day.disputed&&day.note?'<small class="jy-dispnote">'+esc(day.note)+'</small>':'')+'</span></div>';
  }).join('');
- v.innerHTML='<section class="page jy jy-planview">'+xbtn('#/journeys','Close')
+ v.innerHTML='<section class="page jy jy-planview">'+xbtn('#/plans','Close')
   +'<p class="eyebrow">Reading plan</p><h1 class="display sm">'+esc(P.title)+'</h1>'+(P.blurb?'<p class="jy-lede">'+esc(P.blurb)+'</p>':'')
   +'<div class="jy-prog">'+bar(Math.round(d.size*100/total))+'<span>'+d.size+' of '+total+' days</span></div>'
   +(d.size>=total?'<div class="jy-sealbox"><span class="jy-seal big">✓</span><b>Plan complete</b></div>':'')
@@ -396,7 +413,7 @@ async function route(){
  if(p[0]!=='journeys'&&p[0]!=='fear-not')return;
  try{
   if(p[0]==='fear-not'){await load();const J=DATA.journeys.find(x=>x.id==='fear-not');if(!J){await hub();return}if(p[1])await journey('fear-not',decodeURIComponent(p[1]));else await journey('fear-not');return}
-  if(p[1]==='j'&&p[2]){const id=decodeURIComponent(p[2]);if(p[3]){await step(id,+p[3]);if(p[4]){const el=document.getElementById('fn-'+decodeURIComponent(p[4]));if(el)el.scrollIntoView({block:'start'})}}else await journey(id);return}
+  if(p[1]==='j'&&p[2]){const id=decodeURIComponent(p[2]);if(p[3]){await step(id,/^\d+$/.test(p[3])?+p[3]:NaN);if(p[4]){const el=document.getElementById('fn-'+decodeURIComponent(p[4]));if(el)el.scrollIntoView({block:'start'})}}else await journey(id);return}
   if(p[1]==='theme'&&p[2]){await theme(decodeURIComponent(p[2]));return}
   if(p[1]==='plan'&&p[2]){await plan(decodeURIComponent(p[2]));return}
   await hub();

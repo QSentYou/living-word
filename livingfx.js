@@ -10,7 +10,7 @@ export function drawLoopFx(c, S, tl){
   c.save();
   if (fx === 'ripples') {
     c.globalCompositeOperation = 'screen';
-    for (let i = 0; i < 5; i++) {
+    for (let i = 0; i < (sceneFxLowEnd ? 3 : 5); i++) {
       const ph = (u + i / 5) % 1, y = H * (0.70 + i * 0.05), rx = W * (0.08 + 0.42 * ph), ry = rx * 0.16;
       c.strokeStyle = 'rgba(220,230,235,' + (0.16 * (1 - ph) * Math.sin(Math.PI * ph) * 2).toFixed(3) + ')'; c.lineWidth = 2 * k;
       c.beginPath(); c.ellipse(W * (0.3 + i * 0.1), y, rx, ry, 0, 0, TAU); c.stroke();
@@ -19,20 +19,20 @@ export function drawLoopFx(c, S, tl){
     c.fillStyle = sh; c.fillRect(0, H * 0.62, W, H * 0.38);
   } else if (fx === 'birds') {
     c.strokeStyle = 'rgba(20,14,10,0.55)'; c.lineWidth = 3 * k; c.lineCap = 'round';
-    for (let i = 0; i < 4; i++) {
+    for (let i = 0; i < (sceneFxLowEnd ? 2 : 4); i++) {
       const ph = (u + i * 0.25) % 1, x = -W * 0.1 + ph * W * 1.2, y = H * (0.12 + i * 0.045) + Math.sin(TAU * (u * 2 + i)) * H * 0.008;
       const s = (16 + i * 3) * k, flap = Math.sin(TAU * (u * 12 + i)) * s * 0.45;
       c.beginPath(); c.moveTo(x - s, y - flap); c.quadraticCurveTo(x - s * 0.5, y - s * 0.35, x, y); c.quadraticCurveTo(x + s * 0.5, y - s * 0.35, x + s, y - flap); c.stroke();
     }
   } else if (fx === 'rays') {
     c.globalCompositeOperation = 'screen';
-    for (let i = 0; i < 4; i++) {
+    for (let i = 0; i < (sceneFxLowEnd ? 2 : 4); i++) {
       const a = 0.10 + 0.07 * Math.sin(TAU * (u + i / 4)), x = W * (0.15 + i * 0.24) + Math.sin(TAU * u + i) * W * 0.04;
       const g = c.createLinearGradient(x, 0, x + W * 0.2, H); g.addColorStop(0, 'rgba(255,226,160,' + a.toFixed(3) + ')'); g.addColorStop(1, 'rgba(255,226,160,0)');
       c.fillStyle = g; c.beginPath(); c.moveTo(x, 0); c.lineTo(x + W * 0.10, 0); c.lineTo(x + W * 0.34, H); c.lineTo(x + W * 0.12, H); c.closePath(); c.fill();
     }
   } else if (fx === 'embers' || fx === 'dust' || fx === 'stars' || fx === 'petals' || fx === 'rain') {
-    const N = fx === 'rain' ? 70 : fx === 'stars' ? 60 : 34;
+    const N = Math.max(6,Math.round((fx === 'rain' ? 70 : fx === 'stars' ? 60 : 34)*sceneFxDensity));
     for (let i = 0; i < N; i++) {
       const x0 = R(), y0 = R(), sp = 1 + Math.floor(R() * 2), ph = R(), sz = R();
       if (fx === 'rain') {
@@ -72,7 +72,7 @@ export function drawLivingFx(c,S,t,effect){
  }else if(effect==='spray'||effect==='wind'){
   c.strokeStyle=effect==='spray'?'rgba(220,238,240,.34)':'rgba(240,226,194,.22)';
   c.fillStyle='rgba(225,240,240,.40)';c.lineWidth=1;
-  const n=effect==='spray'?32:18;
+  const n=Math.round((effect==='spray'?32:18)*sceneFxDensity);
   for(let i=0;i<n;i++){
    const left=i%2===0,f=((i*37)%101)/101,g=((i*61)%103)/103;
    const ph=(f+t*(effect==='wind'?.12:.20))%1;
@@ -102,4 +102,17 @@ export const sceneFxMotion=matchMedia('(prefers-reduced-motion: reduce)');
 export function sceneFxEnabled(){
  if(sceneFxMotion.matches)return false;
  try{return localStorage.getItem('lw.sceneFx')!=='off'}catch(e){return true}
+}
+/* QF-107: low-end devices (few cores, or little memory on a high-DPR screen) draw fewer particles; the overlay is also rendered at 1x there. */
+export const sceneFxLowEnd=(()=>{try{const hc=navigator.hardwareConcurrency||8,dm=navigator.deviceMemory||8,dpr=devicePixelRatio||1;return hc<=4||(dm<=2&&dpr>=2)}catch(e){return false}})();
+export const sceneFxDensity=sceneFxLowEnd?.45:1;
+export function sceneFxScale(dpr){return sceneFxLowEnd?1:Math.min(1.5,dpr||1)}
+/* Offscreen canvases pause: hidden tab or player canvas not intersecting the viewport. */
+const fxVis=new WeakMap();
+export function sceneFxVisible(cv){
+ if(typeof document!=='undefined'&&document.hidden)return false;
+ if(!cv||typeof IntersectionObserver==='undefined')return true;
+ let v=fxVis.get(cv);
+ if(v===undefined){v=true;fxVis.set(cv,true);try{new IntersectionObserver(es=>{for(const e of es)fxVis.set(cv,e.isIntersecting)},{threshold:0}).observe(cv)}catch(e){}}
+ return v;
 }

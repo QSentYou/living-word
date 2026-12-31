@@ -13,7 +13,12 @@ const load=async()=>{if(D)return D;const [d,ad,pp,rt]=await Promise.all([fetch('
  for(const p of d.places){p.people=[...new Set([...(p.people||[]),...(bp[p.id]||[])])];const b=api[p.id];if(b&&b!=='certain')p.badge=IDB[b]}
  for(const a of ad.places||[]){if(d.places.some(p=>p.id===a.id))continue;const c=a.coordinates;const r={id:a.id,name:a.name,lat:c?c.lat:null,lon:c?c.lon:null,tier:3,desc:a.note||'',events:[],people:bp[a.id]||[],scenes:[],extra:1};
   if(c){const x=proj(d.maps.ane,c.lat,c.lon),h=proj(d.maps.holy,c.lat,c.lon);if(x)r.ane=x;if(h)r.holy=h}
-  r.badge=!c?'Location unknown':(a.coordinateStatus&&a.coordinateStatus!=='identified-site'?BADGE[a.coordinateStatus]||'Approximate site':null);d.places.push(r)}
+  r.badge=!c?'Location unknown':(a.coordinateStatus&&a.coordinateStatus!=='identified-site'?BADGE[a.coordinateStatus]||'Approximate site':null);
+  // Regions without a single recorded point: mark an approximate area and say so.
+  const areas={uz:[30.85,35.65,'Approximate area: Edom, one of the proposed locations'],macedonia:[41.05,22.6,'Region: the pin marks the area']};
+  if(!c&&areas[a.id]){const [la,lo,badge]=areas[a.id];r.lat=la;r.lon=lo;r.badge=badge;const x=proj(d.maps.ane,la,lo),h=proj(d.maps.holy,la,lo);if(x)r.ane=x;if(h)r.holy=h}
+  if(c&&!r.ane&&!r.holy){const m=d.maps.ane;const x=Math.max(4,Math.min(96,(c.lon-m.lon0)/(m.lon1-m.lon0)*100)),y=Math.max(5,Math.min(95,(m.lat1-c.lat)/(m.lat1-m.lat0)*100));r.ane=[+x.toFixed(2),+y.toFixed(2)];r.offMap=1;r.badge='Beyond the edge of this map: the pin marks the direction';r.desc=(a.note?a.note+' ':'')+a.name+' lies beyond the area shown on this map.'}
+  d.places.push(r)}
  return D=d};
 const nm=id=>(C.people().find(p=>p.id===id)||{}).name||id;
 const byId=id=>D.places.find(p=>p.id===id);
@@ -26,7 +31,7 @@ function sheetHtml(p){
   +((cur.map==='ane'&&p.holy)?'<div class="row"><button class="btn" data-pl-map="holy" data-pl-focus="'+p.id+'">Show on the Holy Land map</button></div>':'');
 }
 function openPlace(id){const p=byId(id);if(!p)return;window.lw?.ach?.emit('place:opened',{id});const sh=document.getElementById('sheet'),sb=sh&&!sh.hidden&&sh.querySelector('.sbody');if(sb){sb.innerHTML=sheetHtml(p);sb.scrollTop=0}else C.openSheet(sheetHtml(p))}
-function pinsHtml(){const m=cur.map;return D.places.filter(p=>p[m]).map(p=>'<button class="pin t'+p.tier+((p.scenes||[]).length?' psc':' ppl')+'" data-pl="'+p.id+'" style="left:'+p[m][0]+'%;top:'+p[m][1]+'%" aria-label="'+E(p.name)+'"><i></i><span>'+E(p.name)+'</span></button>').join('')}
+function pinsHtml(){const m=cur.map;return D.places.filter(p=>p[m]&&(!p.offMap||p.id===cur.hi)).map(p=>'<button class="pin t'+p.tier+((p.scenes||[]).length?' psc':' ppl')+'" data-pl="'+p.id+'" style="left:'+p[m][0]+'%;top:'+p[m][1]+'%" aria-label="'+E(p.name)+'"><i></i><span>'+(p.offMap?'← ':'')+E(p.name)+(p.offMap?' (beyond map)':'')+'</span></button>').join('')}
 /* map transform layer: pan/zoom by translate3d+scale on .plin; scroll offsets stay the logical position */
 const VS=new WeakMap();function vs(b){let v=VS.get(b);if(!v){v={l:0,t:0};VS.set(b,v)}return v}
 function sL(b){return b.scrollLeft}function sT(b){return b.scrollTop}/* review a3cd184 smoothness: native scroll pan and layout-sized zoom, as pre-f9bcd01; no transform writes while panning */

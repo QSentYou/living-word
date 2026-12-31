@@ -1,0 +1,519 @@
+{
+  "pack": "living-word-teaching",
+  "version": "1.2.0",
+  "schemaVersion": 1,
+  "title": "Living Word Teaching Pack v1",
+  "author": "Timothy (Pastor & Teaching Product)",
+  "license": "Original content by the Living Word team. Scripture is cited by reference only; display the app's own KJV or BSB text.",
+  "scriptureTranslations": [
+    "KJV",
+    "BSB"
+  ],
+  "refFormat": "Dotted Book.chapter.verse; ranges Book.chapter.start-end (same chapter) or Book.chapter.verse-chapter.verse; book ids from site/data/books.json.",
+  "doctrine": "Mainstream, conservative, historic Protestant/evangelical, tradition-neutral: no default tradition; distinctives are tradition-keyed variants chosen by a setup preference.",
+  "structures": [
+    {
+      "id": "expository",
+      "title": "Expository",
+      "description": "Works through a passage in its order, letting the text set the points.",
+      "bestFor": [
+        "Books and chapters",
+        "Beatitudes",
+        "Armor of God",
+        "Fruit of the Spirit"
+      ],
+      "sections": [
+        {
+          "id": "title",
+          "label": "Title",
+          "kind": "text",
+          "prompt": "A title drawn from the passage",
+          "hint": ""
+        },
+        {
+          "id": "mainText",
+          "label": "Main text",
+          "kind": "refs",
+          "prompt": "The main passage to teach",
+          "hint": ""
+        },
+        {
+          "id": "bigIdea",
+          "label": "Big idea",
+          "kind": "text",
+          "prompt": "One sentence: what the passage says and what it calls for",
+          "hint": ""
+        },
+        {
+          "id": "context",
+          "label": "Context",
+          "kind": "notes",
+          "prompt": "Where this passage sits in the book and the Bible's story",
+          "hint": ""
+        },
+        {
+          "id": "intro",
+          "label": "Introduction",
+          "kind": "notes",
+          "prompt": "A hook that raises the question the passage answers",
+          "hint": ""
+        },
+        {
+          "id": "points",
+          "label": "Points from the text",
+          "kind": "points",
+          "prompt": "Follow the passage's natural divisions; add sub-points and verses",
+          "hint": ""
+        },
+        {
+          "id": "application",
+          "label": "Application",
+          "kind": "list",
+          "prompt": "How hearers should respond",
+          "hint": ""
+        },
+        {
+          "id": "conclusion",
+          "label": "Conclusion",
+          "kind": "notes",
+          "prompt": "Restate the big idea and call for response",
+          "hint": ""
+        },
+        {
+          "id": "questions",
+          "label": "Small-group questions",
+          "kind": "list",
+          "prompt": "Observation, interpretation, application",
+          "hint": ""
+        }
+      ],
+      "tier": "pastor"
+    },
+    {
+      "id": "topical",
+      "title": "Topical",
+      "description": "Gathers what Scripture teaches on one subject across passages.",
+      "bestFor": [
+        "Prayer",
+        "Anxiety",
+        "Giving",
+        "Forgiveness"
+      ],
+      "sections": [
+        {
+          "id": "title",
+          "label": "Title",
+          "kind": "text",
+          "prompt": "Name the topic clearly",
+          "hint": ""
+        },
+        {
+          "id": "bigIdea",
+          "label": "Big idea",
+          "kind": "text",
+          "prompt": "The one truth about this topic",
+          "hint": ""
+        },
+        {
+          "id": "keyVerse",
+          "label": "Key verse",
+          "kind": "refs",
+          "prompt": "The verse that anchors the message",
+          "hint": ""
+        },
+        {
+          "id": "intro",
+          "label": "Introduction",
+          "kind": "notes",
+          "prompt": "Why this topic matters to these hearers now",
+          "hint": ""
+        },
+        {
+          "id": "points",
+          "label": "Points",
+          "kind": "points",
+          "prompt": "Each point states one truth and is supported by verses",
+          "hint": ""
+        },
+        {
+          "id": "illustration",
+          "label": "Illustrations",
+          "kind": "list",
+          "prompt": "Word pictures that make each point memorable",
+          "hint": ""
+        },
+        {
+          "id": "application",
+          "label": "Application",
+          "kind": "list",
+          "prompt": "Concrete steps for the week",
+          "hint": ""
+        },
+        {
+          "id": "gospelCall",
+          "label": "Gospel invitation",
+          "kind": "notes",
+          "prompt": "Optional invitation to trust Christ",
+          "hint": ""
+        },
+        {
+          "id": "questions",
+          "label": "Small-group questions",
+          "kind": "list",
+          "prompt": "Discussion for groups",
+          "hint": ""
+        }
+      ],
+      "tier": "pastor"
+    },
+    {
+      "id": "narrative",
+      "title": "Narrative",
+      "description": "Follows a Bible story scene by scene, drawing out the truth as the story unfolds.",
+      "bestFor": [
+        "Parables",
+        "Prodigal Son",
+        "Christmas",
+        "Easter",
+        "Old Testament stories"
+      ],
+      "sections": [
+        {
+          "id": "title",
+          "label": "Title",
+          "kind": "text",
+          "prompt": "A title that invites people into the story",
+          "hint": ""
+        },
+        {
+          "id": "mainText",
+          "label": "Story text",
+          "kind": "refs",
+          "prompt": "The whole story",
+          "hint": ""
+        },
+        {
+          "id": "bigIdea",
+          "label": "Big idea",
+          "kind": "text",
+          "prompt": "The truth the story reveals",
+          "hint": ""
+        },
+        {
+          "id": "setting",
+          "label": "Setting",
+          "kind": "notes",
+          "prompt": "Who, where, when; link people, places, scenes",
+          "hint": ""
+        },
+        {
+          "id": "scenes",
+          "label": "Scenes",
+          "kind": "points",
+          "prompt": "Retell each movement of the story, then draw the point",
+          "hint": ""
+        },
+        {
+          "id": "turningPoint",
+          "label": "Turning point",
+          "kind": "notes",
+          "prompt": "The moment everything changes",
+          "hint": ""
+        },
+        {
+          "id": "application",
+          "label": "Application",
+          "kind": "list",
+          "prompt": "Where hearers find themselves in the story",
+          "hint": ""
+        },
+        {
+          "id": "questions",
+          "label": "Small-group questions",
+          "kind": "list",
+          "prompt": "Questions that revisit the story",
+          "hint": ""
+        }
+      ],
+      "tier": "pastor"
+    },
+    {
+      "id": "holiday",
+      "title": "Holiday & Church Year",
+      "description": "For Advent, Christmas, Easter, Pentecost, Thanksgiving and special days; short, warm, gospel-centered.",
+      "bestFor": [
+        "Christmas",
+        "Easter",
+        "Pentecost",
+        "Thanksgiving",
+        "Mother's Day",
+        "Father's Day"
+      ],
+      "sections": [
+        {
+          "id": "title",
+          "label": "Title",
+          "kind": "text",
+          "prompt": "Seasonal but centered on Christ",
+          "hint": ""
+        },
+        {
+          "id": "occasion",
+          "label": "Occasion",
+          "kind": "text",
+          "prompt": "The day or season",
+          "hint": ""
+        },
+        {
+          "id": "mainText",
+          "label": "Main text",
+          "kind": "refs",
+          "prompt": "The passage for the day",
+          "hint": ""
+        },
+        {
+          "id": "bigIdea",
+          "label": "Big idea",
+          "kind": "text",
+          "prompt": "One clear truth",
+          "hint": ""
+        },
+        {
+          "id": "welcome",
+          "label": "Welcome & connection",
+          "kind": "notes",
+          "prompt": "Acknowledge guests and the meaning of the day",
+          "hint": ""
+        },
+        {
+          "id": "points",
+          "label": "Points",
+          "kind": "points",
+          "prompt": "Two to four points",
+          "hint": ""
+        },
+        {
+          "id": "sensitivity",
+          "label": "Pastoral sensitivity",
+          "kind": "notes",
+          "prompt": "Note who may find the day painful and how to care for them",
+          "hint": ""
+        },
+        {
+          "id": "gospelCall",
+          "label": "Gospel invitation",
+          "kind": "notes",
+          "prompt": "Many guests will be present; invite them clearly",
+          "hint": ""
+        },
+        {
+          "id": "questions",
+          "label": "Family discussion",
+          "kind": "list",
+          "prompt": "Questions families can talk about at home",
+          "hint": ""
+        }
+      ],
+      "tier": "pastor"
+    },
+    {
+      "id": "pastoral-occasion",
+      "title": "Pastoral Occasion",
+      "description": "Funerals, weddings, baptisms and communion: brief, Scripture-rich, centered on Christ.",
+      "bestFor": [
+        "Funeral",
+        "Wedding",
+        "Baptism",
+        "Communion"
+      ],
+      "sections": [
+        {
+          "id": "title",
+          "label": "Title",
+          "kind": "text",
+          "prompt": "",
+          "hint": ""
+        },
+        {
+          "id": "occasion",
+          "label": "Occasion",
+          "kind": "text",
+          "prompt": "",
+          "hint": ""
+        },
+        {
+          "id": "mainText",
+          "label": "Main text",
+          "kind": "refs",
+          "prompt": "",
+          "hint": ""
+        },
+        {
+          "id": "bigIdea",
+          "label": "Big idea",
+          "kind": "text",
+          "prompt": "",
+          "hint": ""
+        },
+        {
+          "id": "points",
+          "label": "Points",
+          "kind": "points",
+          "prompt": "Two to three short points",
+          "hint": ""
+        },
+        {
+          "id": "personal",
+          "label": "Personal words",
+          "kind": "notes",
+          "prompt": "Only what the family or couple provides",
+          "hint": ""
+        },
+        {
+          "id": "gospelCall",
+          "label": "Gospel invitation",
+          "kind": "notes",
+          "prompt": "",
+          "hint": ""
+        },
+        {
+          "id": "closing",
+          "label": "Closing prayer or blessing",
+          "kind": "notes",
+          "prompt": "",
+          "hint": ""
+        }
+      ],
+      "tier": "pastor"
+    },
+    {
+      "id": "small-group",
+      "title": "Small-Group Study",
+      "description": "Leader guide for a group discussion: icebreaker, reading, questions, prayer.",
+      "bestFor": [
+        "Weekly groups",
+        "Sunday sermon follow-up",
+        "Youth"
+      ],
+      "sections": [
+        {
+          "id": "title",
+          "label": "Title",
+          "kind": "text",
+          "prompt": "",
+          "hint": ""
+        },
+        {
+          "id": "mainText",
+          "label": "Passage",
+          "kind": "refs",
+          "prompt": "",
+          "hint": ""
+        },
+        {
+          "id": "icebreaker",
+          "label": "Icebreaker",
+          "kind": "text",
+          "prompt": "An easy opening question",
+          "hint": ""
+        },
+        {
+          "id": "read",
+          "label": "Read together",
+          "kind": "notes",
+          "prompt": "Read the passage aloud",
+          "hint": ""
+        },
+        {
+          "id": "observe",
+          "label": "Observation questions",
+          "kind": "list",
+          "prompt": "What does the text say?",
+          "hint": ""
+        },
+        {
+          "id": "interpret",
+          "label": "Interpretation questions",
+          "kind": "list",
+          "prompt": "What does it mean?",
+          "hint": ""
+        },
+        {
+          "id": "apply",
+          "label": "Application questions",
+          "kind": "list",
+          "prompt": "How should we respond?",
+          "hint": ""
+        },
+        {
+          "id": "pray",
+          "label": "Prayer",
+          "kind": "list",
+          "prompt": "Prayer prompts",
+          "hint": ""
+        }
+      ],
+      "tier": "pastor"
+    }
+  ],
+  "quickStarts": [
+    {
+      "id": "prep-sunday",
+      "title": "Prep Sunday sermon",
+      "description": "Start this Sunday's message from a template, series or blank outline.",
+      "startsFrom": [
+        "template",
+        "series",
+        "blank"
+      ],
+      "opens": "message-editor",
+      "tier": "pastor"
+    },
+    {
+      "id": "lead-small-group",
+      "title": "Lead small group",
+      "description": "Build a group guide from this week's sermon or any passage, with discussion questions.",
+      "startsFrom": [
+        "last-message",
+        "passage",
+        "template"
+      ],
+      "opens": "small-group-editor",
+      "tier": "pastor"
+    },
+    {
+      "id": "teach-youth",
+      "title": "Teach youth",
+      "description": "A shorter message with one big idea, a scene or profile illustration, and discussion questions.",
+      "startsFrom": [
+        "template",
+        "passage",
+        "blank"
+      ],
+      "opens": "message-editor",
+      "tier": "pastor"
+    },
+    {
+      "id": "plan-series",
+      "title": "Plan a series",
+      "description": "Pick a series, set the start Sunday, and place each message on the calendar.",
+      "startsFrom": [
+        "series",
+        "blank"
+      ],
+      "opens": "series-planner",
+      "tier": "pastor"
+    },
+    {
+      "id": "preach-now",
+      "title": "Teach",
+      "description": "Open the next scheduled message in slides mode.",
+      "startsFrom": [
+        "next-scheduled",
+        "saved"
+      ],
+      "opens": "preach-mode",
+      "tier": "pastor"
+    }
+  ]
+}
