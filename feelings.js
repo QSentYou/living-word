@@ -1,6 +1,6 @@
-import {drawLoopFx,MOOD_FX,LOOP_S as FX_LOOP_S} from './livingfx.js?v=0.1.122-93dd7339';
+import {drawLoopFx,MOOD_FX,LOOP_S as FX_LOOP_S} from './livingfx.js?v=0.1.123-e6ba91eb';
 /* QF-91 Living Word: "What I'm feeling" verse finder + share image (still + Dawn Break / Living Scene animation). Offline. */
-import { addToDesk, hasDeskItem } from './desk.js?v=0.1.122-93dd7339';
+import { addToDesk, hasDeskItem } from './desk.js?v=0.1.123-e6ba91eb';
 
 const LS = { get(k){try{return localStorage.getItem(k)}catch(e){return null}}, set(k,v){try{localStorage.setItem(k,v)}catch(e){}} };
 const J = (k, d) => { try { const v = JSON.parse(LS.get(k)); return v == null ? d : v; } catch (e) { return d; } };
@@ -567,8 +567,18 @@ function decorateDesk(root){
     const host = a.closest('.thref-hd,.xr,.fiv') || a.parentElement;
     if (host && host.querySelector('.xrdk,[data-dkadd],[data-ps-desk],[data-desk-ref]')) return;
     const btn = deskBtn(a.getAttribute('data-desk-range') || (m[1] + '.' + m[2] + '.' + m[3]), a.textContent.trim());
-    if (a.classList.contains('fib') || a.classList.contains('xlink') || a.classList.contains('pref') || a.classList.contains('mpref')) a.insertAdjacentElement('afterend', btn);
-    else a.insertAdjacentElement('afterend', btn);
+    const reading = a.closest('.jy-dayref');
+    if (reading) reading.appendChild(btn);
+    else if (a.closest('.jy-player, .jy-planview, .page.pset') && a.parentElement && a.parentElement.matches('.jy-p,.dvb,.dvpr,.meaning,.reading-note')) {
+      // Keep commentary text in normal flow; put its controls on a separate action row.
+      let actions = a.parentElement.querySelector(':scope > .reading-ref-action');
+      if (!actions) {
+        actions = document.createElement('span');
+        actions.className = 'reading-ref-action';
+        a.parentElement.appendChild(actions);
+      }
+      actions.appendChild(btn);
+    } else a.insertAdjacentElement('afterend', btn);
   });
   scope.querySelectorAll('button.cref[data-b]').forEach(bt => {
     if (bt.dataset.dkd) return; bt.dataset.dkd = '1';
@@ -648,7 +658,7 @@ function checkShared(){ const x = sharedFromHash(); if (!x) { lastShared = ''; r
 
 /* ---------- GET-THE-APP prompt (flags in store.js, both OFF by default) ---------- */
 let STORE = { android: { enabled: false, url: '' }, ios: { enabled: false, url: '' } };
-async function loadStore(){ try { const m = await import('./store.js?v=0.1.122-93dd7339'); if (m.STORE) STORE = Object.assign(STORE, m.STORE); } catch (e) {} if (window.LW_STORE_TEST) STORE = window.LW_STORE_TEST; }
+async function loadStore(){ try { const m = await import('./store.js?v=0.1.123-e6ba91eb'); if (m.STORE) STORE = Object.assign(STORE, m.STORE); } catch (e) {} if (window.LW_STORE_TEST) STORE = window.LW_STORE_TEST; }
 function platform(){ const ua = navigator.userAgent || ''; if (/android/i.test(ua)) return 'android'; if (/iphone|ipad|ipod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) return 'ios'; return ''; }
 function inApp(){ try { if (matchMedia('(display-mode: standalone)').matches || navigator.standalone === true) return true; } catch (e) {} return !!(window.LW_APP || window.LWNative || window.AndroidBridge || /LivingWordApp/i.test(navigator.userAgent || '')); }
 const GA_WEEK = 7 * 864e5;

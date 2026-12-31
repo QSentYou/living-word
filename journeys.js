@@ -4,6 +4,7 @@
  * Data: site/data/journeys/index.json; only entries marked reviewed (or converted app content) load.
  */
 const SCTH={'gen-1-creation':'creation','gen-2-eden':'eden','gen-4-cain-abel':'cain','gen-6-noah':'noah','gen-11-babel':'babel','gen-12-call-of-abram':'call-of-abram','gen-18-19-sodom':'sodom','gen-28-jacobs-ladder':'jacobs-ladder','gen-32-jacob-wrestles':'jacob-wrestles','exod-14-red-sea':'redsea','1sam-17-david-goliath':'goliath','gen-22-abraham-isaac':'isaac','gen-37-45-joseph':'joseph','exod-3-burning-bush':'burning-bush','exod-7-12-plagues-passover':'plagues-passover','exod-19-32-sinai-golden-calf':'sinai-golden-calf','matt-26-27-crucifixion':'crucifixion','john-20-resurrection':'resurrection','acts-19-ephesus':'ephesus','luke-2-nativity':'nativity','dan-6-daniel':'daniel','jonah-1-jonah':'jonah','josh-6-jericho':'jericho','josh-7-8-ai':'ai','judg-13-16-samson':'samson','ruth-1-4-ruth':'ruth','1sam-1-3-samuel-call':'samuel-call','1sam-16-david-anointed':'david-anointed','1kgs-3-8-solomon':'solomon','1kgs-18-elijah-carmel':'elijah-carmel','esth-2-8-esther':'esther','dan-3-fiery-furnace':'fiery-furnace','matt-3-4-baptism-temptation':'baptism-temptation','matt-14-feeding-walking-water':'feeding-walking-water','john-11-lazarus':'lazarus','acts-2-pentecost':'pentecost','acts-9-damascus-road':'damascus-road','rev-21-new-jerusalem':'new-jerusalem','acts-16-philippi-prison':'philippi-prison','acts-27-paul-shipwreck':'paul-shipwreck','judg-4-5-deborah':'deborah','judg-6-7-gideon':'gideon'};
+import {dedupeCommentary} from './reading-dedupe.js';
 const KEY='lw.journeys';
 const OT=new Set('Gen Exod Lev Num Deut Josh Judg Ruth 1Sam 2Sam 1Kgs 2Kgs 1Chr 2Chr Ezra Neh Esth Job Ps Prov Eccl Song Isa Jer Lam Ezek Dan Hos Joel Amos Obad Jonah Mic Nah Hab Zeph Hag Zech Mal'.split(' '));
 const X='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 5.5l13 13M18.5 5.5l-13 13"/></svg>';
@@ -238,10 +239,10 @@ async function existingHTML(ec){
  const D=await opt(String(ec.data).replace(/^site\//,''));if(!D)return '';
  const list=(D[ec.section]||[]).filter(e=>(ec.entryIds||[]).includes(e.id));
  if(!list.length)return '';
- const card=e=>'<article class="jy-exist" id="fn-'+esc(e.id)+'"><h3>'+esc(e.title)+'</h3>'
+ const card=e=>{const context=dedupeCommentary(e.context,(e.verses||[]).map(v=>v.kjv));return '<article class="jy-exist" id="fn-'+esc(e.id)+'"><h3>'+esc(e.title)+'</h3>'
   +'<p class="jy-refs">'+(e.refs||[]).map(r=>'<a class="jy-ref" href="'+refHash(r)+'" data-desk-range="'+esc(r)+'">'+esc(refText(r))+'</a>').join('')+'</p>'
   +(e.verses||[]).map(v=>'<p class="jy-v"><a class="jy-vn" href="'+refHash(v.ref)+'">'+esc(refText(v.ref))+'</a> <span>'+esc(v.kjv)+'</span></p>').join('')
-  +(e.context?'<p class="jy-p">'+prose(e.context)+'</p>':'')+'</article>';
+  +(context?'<p class="jy-p">'+prose(context)+'</p>':'')+'</article>'};
  return '<section class="jy-existing"><h2 class="jy-h2">The story of Timothy</h2>'+list.map(card).join('')+'</section>';
 }
 
@@ -262,6 +263,10 @@ async function step(id,n){
  let verses;
  if(Array.isArray(s.verses))verses=s.verses.map(x=>'<p class="jy-v"><a class="jy-vn" href="'+refHash(x.ref)+'">'+esc(refText(x.ref))+'</a> <span>'+esc(x.kjv)+'</span></p>').join('');
  else{const vs=[];for(const r of s.refs)vs.push(...await rVerses(r));verses=vs.map(x=>'<p class="jy-v"><a class="jy-vn" href="#/read/'+x.b+'/'+x.c+'/'+x.v+'">'+esc(refLabel(x.b,x.c,x.v))+'</a> <span>'+esc(x.text)+'</span></p>').join('')}
+ const template=document.createElement('template');template.innerHTML=verses;
+ const passageTexts=[...template.content.querySelectorAll('.jy-v > span')].map(e=>e.textContent);
+ const commentary={};
+ for(const k of ['framing','intro','fearMoment','godsAnswer','note','context'])commentary[k]=dedupeCommentary(typeof s[k]==='string'?s[k]:'',passageTexts);
  const existing=s.existingContent?await existingHTML(s.existingContent):'';
  const stops=[];
  for(const st of s.stops||[]){
@@ -277,11 +282,12 @@ async function step(id,n){
   +'<h1 class="jy-title">'+esc(s.title)+'</h1>'
   +'<p class="jy-refs">'+s.refs.map(r=>{const k=typeof r==='string'?r:r.b+'.'+r.c+(r.v1?'.'+r.v1+(r.v2>r.v1?'-'+r.v2:''):'');return '<button type="button" class="dk-toggle" data-desk-ref="'+esc(k)+'">+ Study Desk</button>';}).map((b,i)=>{const r=s.refs[i];return(typeof r==='string'?'<a class="jy-ref" href="'+refHash(r)+'" data-desk-range="'+esc(r)+'">'+esc(refText(r))+'</a>':'<a class="jy-ref" href="'+rHash(r)+'" data-desk-range="'+esc(r.b+'.'+r.c+(r.v1?'.'+r.v1+(r.v2>r.v1?'-'+r.v2:''):''))+'">'+esc(rLabel(r))+'</a>')+b;}).join('')+'</p>'
   +'<div class="jy-vs">'+verses+'</div>'
-  +(s.framing?'<p class="jy-p">'+prose(s.framing)+'</p>':'')
-  +(s.fearMoment?'<p class="jy-p"><b>Their fear</b> '+prose(s.fearMoment)+'</p>':'')
-  +(s.godsAnswer?'<p class="jy-p"><b>God\u2019s answer</b> '+prose(s.godsAnswer)+'</p>':'')
-  +(s.note?'<p class="jy-p">'+prose(s.note)+'</p>':'')
-  +(s.context?'<p class="jy-p">'+prose(s.context)+'</p>':'')
+  +(commentary.framing?'<p class="jy-p">'+prose(commentary.framing)+'</p>':'')
+  +(commentary.intro?'<p class="jy-p">'+prose(commentary.intro)+'</p>':'')
+  +(commentary.fearMoment?'<p class="jy-p"><b>Their fear</b> '+prose(commentary.fearMoment)+'</p>':'')
+  +(commentary.godsAnswer?'<p class="jy-p"><b>God\u2019s answer</b> '+prose(commentary.godsAnswer)+'</p>':'')
+  +(commentary.note?'<p class="jy-p">'+prose(commentary.note)+'</p>':'')
+  +(commentary.context?'<p class="jy-p">'+prose(commentary.context)+'</p>':'')
   +'</article>'
   +(stops.length?'<div class="jy-stops">'+stops.join('')+'</div>':'')
   +existing
@@ -364,7 +370,7 @@ function spanDeskRef(x){
  if(x.v1==null)return x.b+'.'+x.c;
  return x.b+'.'+x.c+'.'+x.v1+(x.v2>x.v1?'-'+x.v2:'');
 }
-function spanLinks(list){return spans(list).map(x=>'<a class="jy-ref" data-desk-range="'+esc(spanDeskRef(x))+'" href="#/read/'+x.b+'/'+x.c+(x.v1?'/'+x.v1:'')+'">'+esc(spanLabel(x))+'</a>').join('')}
+function spanLinks(list){return spans(list).map(x=>'<span class="jy-dayref"><a class="jy-ref" data-desk-range="'+esc(spanDeskRef(x))+'" href="#/read/'+x.b+'/'+x.c+(x.v1?'/'+x.v1:'')+'">'+esc(spanLabel(x))+'</a></span>').join('')}
 
 async function plan(id){
  const D=await load();const P=D.plans.find(x=>x.id===id);const v=document.getElementById('view');
@@ -372,6 +378,13 @@ async function plan(id){
  const d=new Set(planDays(id)),total=P.days.length;
  const all=[];for(const day of P.days){for(const r of day.r||[]){const n=normRef(r);if(n)all.push(n)}}
  await chapterLens(all);
+ const dayNotes=new Map();
+ await Promise.all(P.days.map(async(day,i)=>{
+  if(!day.note||!day.disputed)return;
+  const refs=(day.r&&day.r.length?day.r:[...(day.ot||[]),...(day.nt||[])]).map(normRef).filter(Boolean);
+  const vs=[];for(const r of refs)vs.push(...(await rVerses(r)).map(v=>v.text));
+  dayNotes.set(i,dedupeCommentary(day.note,vs));
+ }));
  const rows=P.days.map((day,i)=>{const n=day.day||i+1;
   const norm=a=>(a||[]).map(normRef).filter(Boolean);
   let refs;
@@ -380,7 +393,7 @@ async function plan(id){
   }else refs=spanLinks(norm(day.r));
   const disp=day.disputed?'<span class="jy-disp" title="'+esc(day.note||'')+'">approx./disputed</span>':'';
   return '<div class="jy-day'+(d.has(n)?' done':'')+'"><button type="button" class="jy-check" data-jy-day="'+n+'" aria-pressed="'+d.has(n)+'" aria-label="Day '+n+(d.has(n)?' done':'')+'">'+(d.has(n)?'✓':n)+'</button><span class="jy-st"><b>Day '+n+(day.t?' · '+esc(day.t):'')+disp+'</b><small>'+refs+'</small>'
-   +(day.disputed&&day.note?'<small class="jy-dispnote">'+esc(day.note)+'</small>':'')+'</span></div>';
+   +(day.disputed&&dayNotes.get(i)?'<small class="jy-dispnote">'+esc(dayNotes.get(i))+'</small>':'')+'</span></div>';
  }).join('');
  v.innerHTML='<section class="page jy jy-planview">'+xbtn('#/plans','Close')
   +'<p class="eyebrow">Reading plan</p><h1 class="display sm">'+esc(P.title)+'</h1>'+(P.blurb?'<p class="jy-lede">'+esc(P.blurb)+'</p>':'')

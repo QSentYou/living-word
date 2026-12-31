@@ -1,5 +1,5 @@
 /* Timeline redesign (focus view). Uses only data/timeline-events.json, data/chrono.json and existing art. */
-import {loadRoles,roleOfPerson,roleBadge,roleText} from './familytree.js?v=0.1.122-93dd7339';
+import {loadRoles,roleOfPerson,roleBadge,roleText} from './familytree.js?v=0.1.123-e6ba91eb';
 let C=null,D=null,EV=[],ERAS=[],THB={},PLACES={},TREE={};
 const E=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const RM=matchMedia('(prefers-reduced-motion: reduce)');

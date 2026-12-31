@@ -13,3 +13,21 @@ html body [data-desk-profile]{display:inline-flex;margin:8px 0}
 .lt-toggle-toast{z-index:11000}
 .lt-toggle-toast>span{display:flex;align-items:center;gap:10px}
 html[data-color-mode="light"] body .dk-toggle[data-desk-ref]:not(.dk-on){color:#80601d;border-color:#9c7934}
+
+/* Reading views: Study Desk controls sit in a separate header row or action column. */
+.jy-v{display:grid;grid-template-columns:minmax(0,1fr) 36px;column-gap:8px;row-gap:2px;align-items:center;margin:10px 0 0}
+.jy-v>.jy-vn{grid-column:1;grid-row:1;vertical-align:baseline;margin:0;font-size:12.5px}
+.jy-v>[data-desk-ref]{grid-column:2;grid-row:1;justify-self:end;margin:0}
+.jy-v>span:not([class]){grid-column:1/-1;grid-row:2;display:block;min-width:0;overflow-wrap:break-word}
+.jy-passage,.jy-exist{overflow-wrap:break-word}
+.page.pset>.pass{display:grid;grid-template-columns:minmax(0,1fr) 36px;column-gap:8px;align-items:center}
+.page.pset>.pass>*{grid-column:1/-1;min-width:0}
+.page.pset>.pass>.pref{grid-column:1;grid-row:1;align-items:center;min-width:0;flex-wrap:wrap}
+.page.pset>.pass>[data-desk-ref]{grid-column:2;grid-row:1;justify-self:end;margin:0}
+.jy-day .jy-st{flex:1}
+.jy-day .jy-st small:not(.jy-dispnote){display:grid;grid-template-columns:minmax(0,1fr);width:100%;gap:4px}
+.jy-part{display:grid;grid-template-columns:minmax(0,1fr);gap:4px}
+.jy-dayref{display:grid;grid-template-columns:minmax(0,1fr) 36px;align-items:center;column-gap:8px;min-width:0}
+.jy-dayref>.jy-ref{min-width:0;overflow-wrap:anywhere}
+.jy-dayref>[data-desk-ref]{justify-self:end;margin:0}
+.reading-ref-action{display:flex;justify-content:flex-end;align-items:center;gap:6px;margin-top:4px;flex-wrap:wrap}
