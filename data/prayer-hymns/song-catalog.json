@@ -1,0 +1,82 @@
+{
+  "schema": "lw-prayer-hymns/song-catalog/1",
+  "verifiedBy": "sample",
+  "sample": true,
+  "songs": [
+    {
+      "id": "amazing-grace",
+      "title": "Amazing Grace",
+      "kind": "hymn",
+      "writers": [{"name": "John Newton", "role": "words"}],
+      "year": 1779,
+      "publicDomain": true,
+      "publicDomainBasis": "Sample placeholder pending Ezra verification.",
+      "scriptureBasis": [{"r": ["1Chr", 17, 16, 16], "ref": "1Chr.17.16", "connects": "A prayer of wonder at God's grace toward a servant.", "needsApollos": true}],
+      "feelings": ["thankful", "guilty"],
+      "themes": ["grace"],
+      "ytMusicQuery": "Amazing Grace John Newton",
+      "sources": ["https://hymnary.org/text/amazing_grace_how_sweet_the_sound"],
+      "verified": false
+    },
+    {
+      "id": "the-lords-my-shepherd",
+      "title": "The Lord's My Shepherd",
+      "kind": "hymn",
+      "writers": [{"name": "Scottish Psalter", "role": "words"}],
+      "year": 1650,
+      "publicDomain": true,
+      "publicDomainBasis": "Sample placeholder pending Ezra verification.",
+      "scriptureBasis": [{"r": ["Ps", 23, 1, 6], "ref": "Ps.23.1", "connects": "A sung setting of the shepherd psalm.", "needsApollos": true}],
+      "feelings": ["need-peace", "afraid"],
+      "themes": ["comfort"],
+      "ytMusicQuery": "The Lord's My Shepherd",
+      "sources": ["https://hymnary.org/text/the_lords_my_shepherd_ill_not_want"],
+      "verified": false
+    },
+    {
+      "id": "it-is-well",
+      "title": "It Is Well with My Soul",
+      "kind": "hymn",
+      "writers": [{"name": "Horatio Spafford", "role": "words"}, {"name": "Philip Bliss", "role": "music"}],
+      "year": 1873,
+      "publicDomain": true,
+      "publicDomainBasis": "Sample placeholder pending Ezra verification.",
+      "scriptureBasis": [{"r": ["Ps", 46, 1, 1], "ref": "Ps.46.1", "connects": "God is a refuge when trouble comes.", "needsApollos": true}],
+      "feelings": ["grieving-loved-one", "need-peace"],
+      "themes": ["comfort"],
+      "ytMusicQuery": "It Is Well with My Soul Horatio Spafford",
+      "sources": ["https://hymnary.org/text/when_peace_like_a_river_attendeth_my_way"],
+      "verified": false
+    },
+    {
+      "id": "how-great-is-our-god",
+      "title": "How Great Is Our God",
+      "kind": "worship",
+      "writers": [{"name": "Chris Tomlin", "role": "words-and-music"}],
+      "year": 2004,
+      "publicDomain": false,
+      "publicDomainBasis": "Sample placeholder; modern song, not public domain.",
+      "scriptureBasis": [{"r": ["Ps", 145, 3, 3], "ref": "Ps.145.3", "connects": "The Lord is great and greatly to be praised.", "needsApollos": true}],
+      "feelings": ["joyful", "thankful"],
+      "themes": ["praise"],
+      "ytMusicQuery": "How Great Is Our God Chris Tomlin",
+      "sources": ["https://hymnary.org/text/the_splendor_of_the_king"],
+      "verified": false
+    },
+    {
+      "id": "goodness-of-god",
+      "title": "Goodness of God",
+      "kind": "worship",
+      "writers": [{"name": "Bethel Music", "role": "words-and-music"}],
+      "year": 2019,
+      "publicDomain": false,
+      "publicDomainBasis": "Sample placeholder; modern song, not public domain.",
+      "scriptureBasis": [{"r": ["Ps", 23, 6, 6], "ref": "Ps.23.6", "connects": "Goodness and mercy follow the one who trusts the Lord.", "needsApollos": true}],
+      "feelings": ["thankful"],
+      "themes": ["praise"],
+      "ytMusicQuery": "Goodness of God",
+      "sources": ["https://hymnary.org/"],
+      "verified": false
+    }
+  ]
+}

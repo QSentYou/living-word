@@ -2588,3 +2588,49 @@ html body main#view section.page.profile a.pfl.pfl:hover{
 /* BER-B1: opaque feelings sheet */
 #lwfeel:not([hidden]){background:#0a0806!important;opacity:1!important;backdrop-filter:none!important}
 #lwfeel .feelhd{background:#0a0806!important}
+
+/* Bug report queue */
+#bugbtn .bugbadge{position:absolute;top:1px;right:0;min-width:19px;height:19px;box-sizing:border-box;padding:0 4px;border-radius:10px;background:#d9b56a;color:#16120a;border:1px solid #16120a;font:700 11px/17px var(--sans,system-ui);text-align:center;pointer-events:none}
+#bugbtn .bugbadge[hidden]{display:none}
+#bugpanel .bugcard{padding:10px 12px calc(12px + env(safe-area-inset-bottom));box-sizing:border-box}
+#bugpanel .bughead{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:4px}
+#bugpanel .bughead h3{margin:0;font-size:1.2rem}
+html body #bugpanel button.x{position:static;flex:none;width:44px;height:44px;min-width:44px;min-height:44px;padding:0;background:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;color:#d9b56a;display:grid;place-items:center}
+html body #bugpanel button.x svg{width:20px;height:20px;stroke:#d9b56a;stroke-width:1.5;fill:none}
+html body #bugpanel button.x:active{filter:drop-shadow(0 0 4px #d9b56a99)}
+#bugpanel .bugshot{margin:0 0 8px;padding:5px;gap:3px}
+#bugpanel #bugcanvas{display:block;width:auto;height:180px;max-width:100%;object-fit:contain;aspect-ratio:attr(width)/attr(height);touch-action:none;border-radius:6px;cursor:crosshair;background:#0a0c12}
+#bugpanel .bugdraw{width:100%;display:flex;align-items:center;gap:4px}
+#bugpanel .bugdraw span{flex:1;min-width:0}
+#bugpanel .bugdraw button{min-width:44px;min-height:40px;padding:4px 8px;background:none;border:0;color:#d9b56a;font:inherit;font-size:13px;cursor:pointer}
+#bugpanel .bugcats{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 8px}
+#bugpanel .bugcats .chip{min-height:40px;min-width:40px;padding:4px 9px;box-sizing:border-box;font-size:13px}
+#bugpanel .bugnote{padding:8px 10px;min-height:40px;font-size:16px;line-height:1.3}
+#bugpanel .bugprimary{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:6px;margin-top:8px}
+#bugpanel .bugprimary .btn{min-height:44px;padding:6px 5px;font-size:13px;line-height:1.2;white-space:normal}
+#bugpanel button:disabled{opacity:.45;cursor:default}
+#bugpanel #bugstatus{font-size:12px;color:#d9b56a;min-height:0;margin-top:4px}
+#bugpanel #bugstatus:empty{display:none}
+#bugpanel .buglist{margin-top:10px;padding-top:5px}
+#bugpanel .buglisthead{display:flex;align-items:center;justify-content:space-between;color:#d9b56a;font-size:14px}
+#bugpanel .bugmenu{position:relative}
+#bugpanel .bugmenu summary{display:grid;place-items:center;width:40px;min-height:40px;list-style:none;font-size:22px}
+#bugpanel .bugmenu summary::-webkit-details-marker{display:none}
+#bugpanel .bugmenu button{position:absolute;right:0;top:40px;z-index:3;min-width:120px;min-height:40px;background:#211b12;color:#f3e6c4;font-size:12px}
+#bugpanel .bugrow{display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:7px;align-items:center;padding:7px 0}
+#bugpanel .bugthumb{width:40px;height:64px;object-fit:contain;border-radius:4px;background:#0a0907;border:1px solid #d9b56a28}
+#bugpanel .bugentry{min-width:0}
+#bugpanel .bugmeta{font-size:11px;color:#c5b99f;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;margin-bottom:3px}
+#bugpanel .bugrownote{display:block;padding:5px 7px;min-height:40px;height:40px;resize:none}
+#bugpanel .bugdel{min-width:44px;min-height:40px;padding:4px 7px;font-size:12px}
+#bugpanel .bugnonote{display:block;color:#d9b56a;font-size:12px;font-style:italic;margin-top:2px}
+#bugpanel .bugnonote[hidden]{display:none}
+#bugpanel .bugempty{margin:5px 0}
+#bugpanel .bughistory{margin-top:7px;border-top:1px solid #d9b56a24;padding-top:5px}
+#bugpanel .bugsent{font-size:13px;color:#a9d69a;padding:4px 0}
+#bugpanel .bugsr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+
+html body #bugpanel .bugprimary .btn{text-transform:none;letter-spacing:0;font-size:13px}
+#bugpanel .bugcats{display:grid;grid-template-columns:minmax(0,1.35fr) repeat(3,minmax(0,.75fr))}
+#bugpanel .bugcats .chip{padding:4px 3px;font-size:12px;text-align:center}
+#bugpanel #bugcanvas{height:220px}

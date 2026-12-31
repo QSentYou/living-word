@@ -2,6 +2,7 @@
 (function(){
   try{var at=localStorage.getItem('lw.appTheme');document.documentElement.dataset.appTheme=(at==='grace-rose'||at==='radiant-crimson'||at==='campfire'||at==='stable'||at==='heavens'||at==='still-waters')?at:'classic';var cm=localStorage.getItem('lw.colorMode');document.documentElement.dataset.colorMode=(cm==='light')?'light':'dark';if(localStorage.getItem('lw.bgPic')==='0')document.documentElement.dataset.bgPic='off';if(localStorage.getItem('lw.bgScroll')==='0')document.documentElement.dataset.bgScroll='off';document.documentElement.dataset.readVeil=localStorage.getItem('lw.readVeil')==='0'?'off':'on';document.documentElement.dataset.reader=/^#\/read\//.test(location.hash||'')?'on':'off'}catch(e){}
   if(window.top!==window.self){document.documentElement.style.display='none';try{window.top.location=window.self.location.href}catch(e){}return}
+  if(window.LWShortLink)window.LWShortLink.normalizeLocation();
   function fail(){var v=document.getElementById('view');if(!v)return;v.textContent='';
     var s=document.createElement('section');s.className='block lwfail';
     var h=document.createElement('h1');h.className='display sm';h.textContent='Living Word could not start';

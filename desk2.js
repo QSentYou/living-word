@@ -2,8 +2,8 @@
  * Shelf, Study Editor, Bulk Ref Parser, Sections, Long-Press Drag Reorder,
  * Tap-to-Highlight Words, Cover Scene Picker, Export Sheet, and Slides Mode.
  */
-import { EXPORT_TEMPLATES, exportStudyPdf, exportStudyImages, ExportError } from './desk-export.js?v=0.1.127-641b3d4b';
-import { localDate, formatDate, notesFor, defaultNotes, loadPassage, joinPassage, identifyPassage, scriptureRef, validFill, fillTokens, fillHtml, prepareOutput, emitStudy, matchesPassage } from './desk-common.js?v=0.1.127-641b3d4b';
+import { EXPORT_TEMPLATES, exportStudyPdf, exportStudyImages, ExportError } from './desk-export.js?v=0.1.128-cd22c65f';
+import { localDate, formatDate, notesFor, defaultNotes, loadPassage, joinPassage, identifyPassage, scriptureRef, validFill, fillTokens, fillHtml, prepareOutput, emitStudy, matchesPassage } from './desk-common.js?v=0.1.128-cd22c65f';
 
 const SCTH = {
   'gen-1-creation':'creation','gen-2-eden':'eden','gen-4-cain-abel':'cain','gen-6-noah':'noah',

@@ -1,5 +1,5 @@
 
-import {loadTreeLinks} from './treelinks.js?v=0.1.127-641b3d4b';
+import {loadTreeLinks} from './treelinks.js?v=0.1.128-cd22c65f';
 
 const V=new URL(import.meta.url).search;
 const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -41,26 +41,6 @@ export function dedupeProfileBlocks(view){
  const nameSec=sec.querySelector('[data-penr="name"]');
  if(meaning&&nameSec&&norm(meaning.textContent)) meaning.hidden=true;
 
- const hrefs=root=>[...root.querySelectorAll('a[href^="#/read/"]')].map(a=>a.getAttribute('href'));
- const insc=sec.querySelector('#inscr');
- const inSet=new Set(insc?hrefs(insc):[]);
- const ment=sec.querySelector('[data-penr="mentions"]');
- if(ment&&inSet.size){
-   const chips=ment.querySelector('.penr-chips');
-   if(chips){
-     const mh=hrefs(chips);
-     if(mh.length&&mh.every(h=>inSet.has(h))) chips.hidden=true;
-   }
- }
- const lin=sec.querySelector('[data-penr="lineage"] .penr-chips');
- if(lin){
-   const mentH=new Set(ment?hrefs(ment):[]);
-   [...lin.querySelectorAll('a[href^="#/read/"]')].forEach(a=>{
-     const h=a.getAttribute('href');
-     if(mentH.has(h)||inSet.has(h)) a.remove();
-   });
-   if(!lin.querySelector('a')) lin.remove();
- }
  const later=sec.querySelector('#pscx');
  const laterHrefs=new Set(later?[...later.querySelectorAll('a[href^="#/scene/"]')].map(a=>a.getAttribute('href').split('/beat-')[0]):[]);
  if(laterHrefs.size){
@@ -79,7 +59,7 @@ export function dedupeProfileBlocks(view){
 
 export async function mountProfileEnrich(ctx){
  const {view,p}=ctx;
- if(!p||!(p.whyItMatters||p.context||p.nameMeaning||arr(p.mentions).length||p.lineage||p.relatedLinks||arr(p.scriptureSilent).length))return;
+ if(!p||!(p.meaning||p.whyItMatters||p.context||p.nameMeaning||arr(p.mentions).length||p.lineage||p.relatedLinks||arr(p.scriptureSilent).length))return;
  const sec=view.querySelector('section.profile');
  if(!sec||sec.querySelector('.penr'))return;
  const rl=p.relatedLinks||{};
@@ -106,18 +86,33 @@ export async function mountProfileEnrich(ctx){
    return '<section class="penr-section" data-penr="'+key+'"><h2>'+label+'</h2><div class="penr-body">'+body+'</div></section>';
  };
  let html='';
+ // Each verse chip is generated once; later lists omit references already shown.
+ const shownRefs=new Set([...sec.querySelectorAll('#inscr a[href^="#/read/"],.vlist a[href^="#/read/"]')].map(a=>a.getAttribute('href')));
+ const uniqueRefs=list=>{
+   const out=[];
+   for(const r of list){
+     const [b,c,v]=String(r||'').split('.');
+     const h='#/read/'+encodeURIComponent(b)+'/'+encodeURIComponent(c)+'/'+encodeURIComponent(v);
+     const chip=ref(r);
+     if(chip&&!shownRefs.has(h)){shownRefs.add(h);out.push(r)}
+   }
+   return out;
+ };
  const why=txt(p.whyItMatters);
  if(why)html+=section('why','Why it matters','<p>'+E(why)+'</p>',why.length>360);
 
- const nm=p.nameMeaning;
- if(nm&&txt(nm.text)){
+ const nm=p.nameMeaning||{};
+ const nameText=txt(nm.text)||txt(p.meaning);
+ if(nameText){
    let source='';
    if(txt(nm.source)){
      const src=txt(nm.source);
      if(/^[1-3A-Za-z]+\.\d+\.\d+$/.test(src))source=ref(src);
      else source='<span>'+E(src)+'</span>';
    }
-   html+=section('name','Name meaning','<p>'+E(nm.text)+'</p>'+(source?'<div class="penr-source">'+source+'</div>':''),txt(nm.text).length>260);
+   const strong=txt(nm.strongsId);
+   if(strong&&!txt(nm.source).includes(strong)&&!nameText.includes(strong))source+='<span>'+E("Strong's "+strong)+'</span>';
+   html+=section('name','Name meaning','<p>'+E(nameText)+'</p>'+(source?'<div class="penr-source">'+source+'</div>':''),nameText.length>260);
  }
 
  const context=txt(p.context);
@@ -149,7 +144,8 @@ export async function mountProfileEnrich(ctx){
      const values=Array.isArray(val)?arr(val).filter(x=>txt(x)):txt(val)?[val]:[];
      if(values.length)rows.push('<div><dt>'+label+'</dt><dd'+(k==='tribe'?'':' data-pfl-explicit')+'>'+values.map(v=>k==='tribe'?E(v):relative(v)).join(', ')+'</dd></div>');
    }
-   const refs=arr(lin.refs).map(ref).filter(Boolean);
+   const mentionRefs=new Set(arr(p.mentions).filter(m=>m&&ref(m.ref)).map(m=>ref(m.ref)));
+   const refs=uniqueRefs(arr(lin.refs).filter(r=>!mentionRefs.has(ref(r)))).map(ref).filter(Boolean);
    const node=tree.get(p.id);
    const body='<dl class="penr-lineage">'+rows.join('')+'</dl>'
      +(txt(lin.note)?'<p class="penr-meta">'+E(lin.note)+'</p>':'')
@@ -159,10 +155,11 @@ export async function mountProfileEnrich(ctx){
  }
 
  const mentions=arr(p.mentions).filter(m=>m&&ref(m.ref));
+  const mentionRefsList=uniqueRefs(mentions.map(m=>m.ref));
  if(mentions.length){
-   const first=mentions.slice(0,12);
-   const body=chips(first.map(m=>ref(m.ref)))
-     +(mentions.length>first.length?'<button type="button" class="penr-more" data-penr-mentions>Show all '+mentions.length+' references</button>':'')
+   const first=mentionRefsList.slice(0,12);
+   const body=(first.length?chips(first.map(ref)):'')
+     +(mentionRefsList.length>first.length?'<button type="button" class="penr-more" data-penr-mentions>Show all '+mentionRefsList.length+' references</button>':'')
      +'<details class="penr-verses"><summary>Read the verses (KJV)</summary><div class="penr-verse-list"></div></details>';
    html+=section('mentions','Mentions',body,mentions.length>6,String(mentions.length));
  }
@@ -206,7 +203,7 @@ export async function mountProfileEnrich(ctx){
  if(mentionBox){
    const more=mentionBox.querySelector('[data-penr-mentions]');
    if(more)more.addEventListener('click',()=>{
-     mentionBox.querySelector('.penr-chips').innerHTML=mentions.map(m=>ref(m.ref)).join('');
+     mentionBox.querySelector('.penr-chips').innerHTML=mentionRefsList.map(ref).join('');
      more.remove();
    });
    const details=mentionBox.querySelector('.penr-verses');

@@ -7,7 +7,7 @@ const DAY=864e5,TRIAL_DAYS=7;
 const NAMES={free:'Free',base:'Base',theology:'Theology'};
 /* route -> lowest tier. Hubs are never locked; items inside them are. */
 const ROUTE={'':'free',read:'free',search:'free',guide:'free',settings:'free',study:'free',
- 'hub-read':'free',explore:'free','hub-study':'free',library:'free',theology:'free',
+ 'hub-read':'free',explore:'free','hub-study':'free','prayer-hymns':'free',library:'free',theology:'free',
  scene:'base',scenes:'base',coverage:'base',people:'base',person:'base',characters:'base',angels:'base',angel:'base',map:'base',places:'base',
  timeline:'base',tree:'base',battles:'base','dug-up':'base',prophecy:'base','follow-thread':'base',plans:'base',plan:'base',
  desk:'base','study-desk':'base',glossary:'base',

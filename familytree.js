@@ -104,7 +104,6 @@ async function peek(id){const n=BY[id];if(!n)return;const f=FULL[n.p]||{};const 
  const el=document.createElement('div');el.className='ftpeek';el.setAttribute('role','dialog');el.setAttribute('aria-label',n.name);
  el.innerHTML='<button type="button" class="ftx" data-ftx aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>'
  +'<div class="ftpkh">'+(src?'<img src="'+E(src)+'" alt="">':'<i>'+E(mono(n.name))+'</i>')+'<div><b>'+E(n.name)+'</b>'+(c.title||f.title?'<small>'+E(c.title||f.title)+'</small>':'')+'</div></div>'
- +(meaning?'<p class="ftmean"><span>Meaning</span> '+E(meaning)+'</p>':'')
  +(kv?'<p class="ftkv"><a href="'+refHref(kv)+'">'+E(refTxt(kv))+'</a>'+(verse?' <q>'+E(verse)+'</q>':'')+'</p>':'')
  +'<div class="ftpkb">'+(id!==S.focus?'<button type="button" class="ftbtn" data-ftgo="'+E(id)+'">Show here</button>':'')+(n.p?'<a class="ftbtn gold" href="#/person/'+E(n.p)+'">Open profile</a>':'')+'</div>';
  closePeek(true);document.body.appendChild(el);peekOpen=true;history.pushState({lw:'app',panel:1,ftpeek:1},'');

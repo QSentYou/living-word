@@ -1,5 +1,5 @@
 /* Timeline redesign (focus view). Uses only data/timeline-events.json, data/chrono.json, existing cited data and existing art. */
-import {loadRoles,roleOfPerson,roleBadge,roleText} from './familytree.js?v=0.1.127-641b3d4b';
+import {loadRoles,roleOfPerson,roleBadge,roleText} from './familytree.js?v=0.1.128-cd22c65f';
 let C=null,D=null,EV=[],ERAS=[],THB={},PLACES={},TREE={},CAT={},PE={},BATTLES=[],NOTES=[],OUTLINES={},BOOKS={},KJV={};
 const E=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;','\'':'&#39;'}[c]));
 const RM=matchMedia('(prefers-reduced-motion: reduce)');
@@ -173,7 +173,7 @@ function eraRange(r){const a=yr(r.from),b=yr(r.to);if((r.from>0)===(r.to>0))retu
 function scrubPos(e){const k=ERAS.findIndex(r=>r.id===e.era);if(k<0)return (e._i+.5)/EV.length;const es=EV.filter(x=>x.era===e.era);return (k+(es.indexOf(e)+.5)/es.length)/ERAS.length}
 function scrubWindow(e){const n=matchMedia('(min-width:700px)').matches?5:3;const k=Math.max(0,ERAS.findIndex(r=>r.id===e.era));const start=Math.max(0,Math.min(ERAS.length-n,k-Math.floor((n-1)/2)));return{start,n}}
 let scrubWin=null;
-function scrubInfo(e){return '<b>'+E(e.name)+'</b><span>'+E(datePlain(e))+'</span>'}
+function scrubInfo(e){if(!S.lanes&&e._i===S.i)return '<b>'+E(eraShort(e.era)||'Timeline')+'</b><span>Event '+(e._i+1)+' of '+EV.length+'</span>';return '<b>'+E(e.name)+'</b><span>'+E(datePlain(e))+'</span>'}
 function scrubInner(e){
  const w=scrubWin,es=ERAS.slice(w.start,w.start+w.n);
  const k=ERAS.findIndex(r=>r.id===e.era),items=EV.filter(x=>x.era===e.era);
@@ -188,18 +188,28 @@ function datePlain(e){return e.y==null?'Date not given':(e.label||yr(e.y))+(/\ba
 
 /* lanes: who was alive when (chrono.json people), plus events */
 const LANE_GROUPS={kings:['uk','judah','israel'],prophets:['proph']};
-function lanesHTML(){const W=100;let rows='';const groups=[['kings','Kings (Judah and Israel)'],['prophets','Prophets'],['events','Events']];
+function lanesHTML(){let rows='';
+ const cur=EV[S.i],er=ERAS.find(r=>r.id===cur.era);
+ const events=EV.filter(e=>e.era===cur.era);
+ const lo=er?Math.min(er.from,er.to):-Infinity,hi=er?Math.max(er.from,er.to):Infinity;
  const other=D.lanes.map(l=>l[0]).filter(l=>!LANE_GROUPS.kings.includes(l)&&!LANE_GROUPS.prophets.includes(l));
- groups.push(['others','Others']);LANE_GROUPS.others=other;
- groups.forEach(([g,label])=>{if(!S.laneSet[g]&&g!=='others')return;if(g==='others'&&!S.laneSet.others)return;
-  rows+='<div class="tl2lg"><span class="tl2lgn">'+label+'</span>';
-  if(g==='events'){rows+='<div class="tl2lr">'+EV.map(e=>{const p=evPos(e);return p==null?'':'<button type="button" class="tl2ev'+(e._i===S.i?' on':'')+'" data-tlgo="'+e._i+'" style="left:'+(p*100)+'%" aria-label="'+E(e.name)+'" title="'+E(e.name)+'"></button>'}).join('')+'</div>'}
-  else{const ps=D.people.filter(p=>LANE_GROUPS[g].includes(p.lane));const ends=[];const placed=ps.slice().sort((a,b)=>b.b-a.b).map(p=>{const end=p.d==null?p.b:p.d;let r=ends.findIndex(v=>v>=p.b+15);if(r<0){r=ends.length;ends.push(1e9)}ends[r]=end;return {...p,row:r}});
-   const n=Math.max(1,ends.length);rows+='<div class="tl2lr" style="height:'+(n*56+4)+'px">'+placed.map(p=>{const a=X(p.b)*100;const b=p.d==null?a:X(p.d)*100;const r=roleOfPerson(p.p);const href=(p.p&&TREE[p.p])?'#/tree/'+encodeURIComponent(TREE[p.p]):null;
-    const inner='<span>'+E(p.name)+'</span>'+(r?roleBadge(r,'tl2lb'):'');const st='left:'+a+'%;width:'+Math.max(0.6,b-a)+'%;top:'+(p.row*56+16)+'px';
-    return href?'<a class="tl2bar'+(p.d==null?' open':'')+'" href="'+href+'" style="'+st+'" aria-label="'+E(p.name)+(r?', '+roleText(r):'')+'">'+inner+'</a>':'<span class="tl2bar" style="'+st+'">'+inner+'</span>'}).join('')+'</div>'}
-  rows+='</div>'});
- return '<div class="tl2lanes"><div class="tl2ltools" role="group" aria-label="Lanes">'+[['kings','Kings'],['prophets','Prophets'],['events','Events'],['others','Others']].map(([g,l])=>'<button type="button" class="ftbtn tl2lt" data-tllane="'+g+'" aria-pressed="'+!!S.laneSet[g]+'">'+l+'</button>').join('')+'</div><div class="tl2lscroll"><div class="tl2lin">'+rows+'<i class="tl2cur" style="left:'+((evPos(EV[S.i])??0)*100)+'%"></i></div></div><p class="fthint">Bars show lifespans and reigns from the timeline data, approx. Tap a person to open them in the Family Tree.</p></div>'}
+ LANE_GROUPS.others=other;
+ const eventCard=e=>'<button type="button" class="tl2lane-card tl2lane-event'+(e._i===S.i?' on':'')+'" data-tlgo="'+e._i+'"'+(e._i===S.i?' aria-current="true"':'')+'><b>'+E(e.name)+'</b><small>'+E(datePlain(e))+'</small></button>';
+ const groups=[['events','Events'],['kings','Kings (Judah and Israel)'],['prophets','Prophets'],['others','Others']];
+ groups.forEach(([g,label])=>{if(!S.laneSet[g])return;
+  let cards='';
+  if(g==='events')cards=events.map(eventCard).join('');
+  else{
+   const ps=D.people.filter(p=>LANE_GROUPS[g].includes(p.lane)&&p.b>=lo&&(p.d==null?p.b:p.d)<=hi);
+   cards=ps.map(p=>{const href=(p.p&&TREE[p.p])?'#/tree/'+encodeURIComponent(TREE[p.p]):(p.p&&(CAT[p.p]||PE[p.p]))?'#/person/'+encodeURIComponent(p.p):null;
+    const dates=p.d==null?yr(p.b):yr(p.b)+' – '+yr(p.d);
+    const inner='<b>'+E(p.name)+'</b><small>'+E(dates)+'</small>';
+    return href?'<a class="tl2lane-card" href="'+href+'">'+inner+'</a>':'<div class="tl2lane-card">'+inner+'</div>';
+   }).join('');
+  }
+  if(cards)rows+='<section class="tl2lane" data-lane="'+g+'"><h2 class="tl2lane-title">'+label+'</h2><div class="tl2lane-grid">'+cards+'</div></section>';
+ });
+ return '<div class="tl2lanes"><div class="tl2ltools" role="group" aria-label="Lane filters">'+[['events','Events'],['kings','Kings'],['prophets','Prophets'],['others','Others']].map(([g,l])=>'<button type="button" class="ftbtn tl2lt" data-tllane="'+g+'" aria-pressed="'+!!S.laneSet[g]+'">'+l+'</button>').join('')+'</div><div class="tl2lanecanvas"><p class="tl2lane-era">'+E(eraName(cur.era))+(er?' · '+E(eraRange(er))+' approx.':'')+'</p>'+(rows||'<p class="tl2lane-empty">No items in the selected lanes for this era.</p>')+'</div><p class="tl2lane-hint">Events, lifespans and reigns for this era, approx. Tap an event to open it, or a person to open their page.</p></div>'}
 
 
 /* peek */
@@ -213,11 +223,11 @@ function peek(i){const e=EV[i];if(!e)return;
 function closePeek(){const el=document.querySelector('.tl2peek');if(el)el.remove();peekOpen=false}
 addEventListener('popstate',()=>{if(peekOpen)closePeek()});
 
-function scrollLanes(){const s=document.querySelector('.tl2page .tl2lscroll'),c=document.querySelector('.tl2page .tl2cur');if(s&&c)s.scrollLeft=c.offsetLeft-s.clientWidth/2;document.querySelectorAll('.tl2page .tl2bar').forEach(b=>{const t=b.querySelector('span');b.classList.toggle('narrow',!!t&&t.scrollWidth>b.clientWidth-6)})}
+function scrollLanes(){const s=document.querySelector('.tl2page .tl2lanecanvas');if(s)s.scrollLeft=0}
 function page(){return C&&C.view.querySelector('.tl2page')}
 function centerEra(){const rail=page()&&page().querySelector('.tl2rail');const on=rail&&rail.querySelector('.tl2mk.on');if(on){const a=rail.getBoundingClientRect(),b=on.getBoundingClientRect();rail.scrollLeft+=b.left-a.left-rail.clientWidth/2+b.width/2}}
 function renderAll(dir){const pg=page();if(!pg)return;
- pg.querySelector('.ftcrumbs').innerHTML=crumbsHTML();const cr=pg.querySelector('.ftcrumbs');const on=cr.querySelector('.on');if(on)cr.scrollLeft=on.offsetLeft-cr.clientWidth/2+on.offsetWidth/2;
+ pg.querySelector('.ftcrumbs').innerHTML=crumbsHTML();const cr=pg.querySelector('.ftcrumbs');cr.scrollLeft=0;
  const keepFocus=!!document.activeElement&&document.activeElement.classList.contains('tl2scrub');
  pg.querySelector('.tl2rail').outerHTML=scrubHTML();centerEra();
  const fw=pg.querySelector('.tl2fw');fw.innerHTML=focusHTML();
@@ -306,7 +316,7 @@ document.addEventListener('click',e=>{
  if(swiped){swiped=false;e.preventDefault();e.stopPropagation();return} if(lpFired&&e.target.closest('.tl2card')){lpFired=false;e.preventDefault();return}
  const g=e.target.closest('[data-tlgo]');if(g){if(g.disabled)return;go(+g.dataset.tlgo);return}
  const m=e.target.closest('[data-tlera]');if(m){const i=EV.findIndex(ev=>ev.era===m.dataset.tlera);if(i>=0)go(i);return}
- const t=e.target.closest('[data-tltoggle]');if(t){S.lanes=!S.lanes;t.setAttribute('aria-pressed',String(S.lanes));t.textContent=S.lanes?'Focus':'Lanes';const fw=pg.querySelector('.tl2fw');fw.hidden=S.lanes;const lw=pg.querySelector('.tl2lanes');if(S.lanes&&!lw)pg.querySelector('.tl2mini').insertAdjacentHTML('beforebegin',lanesHTML());if(!S.lanes&&lw)lw.remove();scrollLanes();return}
+ const t=e.target.closest('[data-tltoggle]');if(t){S.lanes=!S.lanes;t.setAttribute('aria-pressed',String(S.lanes));t.textContent=S.lanes?'Focus':'Lanes';const fw=pg.querySelector('.tl2fw');fw.hidden=S.lanes;const lw=pg.querySelector('.tl2lanes');if(S.lanes&&!lw)pg.querySelector('.tl2mini').insertAdjacentHTML('beforebegin',lanesHTML());if(!S.lanes&&lw)lw.remove();updateScrub(S.i);scrollLanes();return}
  const l=e.target.closest('[data-tllane]');if(l){const k=l.dataset.tllane;S.laneSet[k]=!S.laneSet[k];pg.querySelector('.tl2lanes').outerHTML=lanesHTML();scrollLanes();return}
 });
 document.addEventListener('keydown',e=>{if(!page())return;if(e.key==='Escape'){if(peekOpen){history.back();return}}if(e.target.closest&&e.target.closest('input,textarea,select'))return;

@@ -1,6 +1,6 @@
 /* Home epic redesign (feat/home-epic). Dresses the existing Home (.hh2) after app.js renders it.
    Reuses the shared living-scene FX engine (livingfx.js drawLoopFx) + the feelings Dawn-break reveal (LW_FEEL.REVEALS.dawn). Existing art only. */
-import { drawLoopFx } from './livingfx.js?v=0.1.127-641b3d4b';
+import { drawLoopFx } from './livingfx.js?v=0.1.128-cd22c65f';
 const ls = { get(k){ try { return localStorage.getItem(k) } catch (e) { return null } }, set(k, v){ try { localStorage.setItem(k, v) } catch (e) {} } };
 const reduced = () => { try { return matchMedia('(prefers-reduced-motion: reduce)').matches } catch (e) { return false } };
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -43,7 +43,8 @@ const TILES = [
  ['#/scenes', 'Scenes', 'Watch the Scriptures', 'art/redsea/r4-pillar.jpg'],
  ['#/map', 'Map', 'Places of the Bible', 'art/map/ane.webp'],
  ['#/people', 'People', 'People of the Bible', 'collage'],
- ['#/hub-study', 'Study', 'Timeline, tree, threads, topics', 'art/ephesus/ep3-books.jpg']
+ ['#/hub-study', 'Study', 'Timeline, tree, threads, topics', 'art/ephesus/ep3-books.jpg'],
+ ['#/prayer-hymns', 'Prayer & Hymns', 'Pray through Scripture, hymns and songs', 'art/prayer-hymns/prayer-hymns-tile.jpg']
 ];
 const COLLAGE = ['art/stages/abraham-main.webp', 'art/stages/moses-main.webp', 'art/stages/david-main.webp', 'art/stages/ruth-bethlehem.webp', 'art/stages/esther-queen.webp', 'art/stages/paul-main.webp'];
 const SHARE_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="2.6"/><circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="19" r="2.6"/><path d="M8.3 10.7l7.4-4.4M8.3 13.3l7.4 4.4"/></svg>';
@@ -143,8 +144,13 @@ async function shareVotd(a){
  const q = a.querySelector('.votdt'), ref = (a.querySelector('small') || {}).textContent || '';
  const txt = q ? q.textContent.trim() : '';
  const label = ref.replace(/^Verse of the Day\s*·\s*/, '');
- const text = (txt && txt !== '…' ? '“' + txt + '” ' : '') + label + ' (KJV)';
- try { if (navigator.share) { await navigator.share({ title: label, text }); return } } catch (e) { if (e && e.name === 'AbortError') return }
+ let text = (txt && txt !== '…' ? '“' + txt + '” ' : '') + label + ' (KJV)';
+ let url = '';
+ try {
+   url = window.LWShortLink.shortUrl({ refs: [a.dataset.votd], bg: document.documentElement.dataset.appTheme || 'classic' });
+   text = window.LWShortLink.shareText([{ text: txt && txt !== '…' ? txt : '', label }], url);
+ } catch (e) { url = ''; }
+ try { if (navigator.share) { await navigator.share(url ? { title: label, text, url } : { title: label, text }); return } } catch (e) { if (e && e.name === 'AbortError') return }
  try { await navigator.clipboard.writeText(text); toast('Verse copied'); return } catch (e) {}
  try { const t = document.createElement('textarea'); t.value = text; t.setAttribute('readonly', ''); t.style.cssText = 'position:fixed;opacity:0'; document.body.appendChild(t); t.select(); const ok = document.execCommand('copy'); t.remove(); toast(ok ? 'Verse copied' : 'Sharing is not available here') } catch (e) { toast('Sharing is not available here') }
 }
@@ -165,7 +171,10 @@ async function dress(hh){
  const vw = document.createElement('div'); vw.className = 'hcont h2vw'; hero.appendChild(vw); vw.appendChild(votd); /* .hcont wrapper: teach.js opens verse links as a preview, this lets the tap go straight to the Reader */
  const share = document.createElement('button'); share.type = 'button'; share.className = 'h2share'; share.setAttribute('aria-label', 'Share verse of the day'); share.title = 'Share'; share.innerHTML = SHARE_SVG;
  share.addEventListener('click', e => { e.preventDefault(); e.stopPropagation(); const r = votd.dataset.votd; if (r && window.LW_FEEL && window.LW_FEEL.openVerseShare) window.LW_FEEL.openVerseShare(r); else shareVotd(votd) });
- hero.appendChild(share);
+ const actions = document.createElement('div'); actions.className = 'h2vactions'; hero.appendChild(actions);
+ const pray = document.createElement('a'); pray.className = 'h2pray'; pray.href = '#/prayer-hymns/prayer/votd'; pray.setAttribute('aria-label', 'Pray today\'s verse'); pray.title = 'Pray';
+ pray.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M8 21h8M9 11c0-2 1.2-4 3-4s3 2 3 4v6H9z"/></svg><span>Pray</span>';
+ actions.append(pray, share);
  hh.insertBefore(hero, hh.firstChild.nextSibling && hh.querySelector('.hht') ? hh.querySelector('.eyebrow') || hh.querySelector('.hht') : hh.firstChild);
  /* hide the old title block (moved into hero) */
  hh.querySelectorAll(':scope > .eyebrow, :scope > .hht').forEach(e => e.classList.add('h2hide'));

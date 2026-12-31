@@ -1,5 +1,5 @@
-import { recordExpansion, evaluateExpansion, backfillExpansion, readerBegin, readerRendered, clearExpansionCache, parseRef, testament } from './ach-expansion.js?v=0.1.127-641b3d4b';
-import * as ENT from './ent.js?v=0.1.127-641b3d4b';
+import { recordExpansion, evaluateExpansion, backfillExpansion, readerBegin, readerRendered, clearExpansionCache, parseRef, testament } from './ach-expansion.js?v=0.1.128-cd22c65f';
+import * as ENT from './ent.js?v=0.1.128-cd22c65f';
 /* Living Word — Achievements & Cosmetic FX Unlocks (offline, localStorage only) */
 /* RC test mode: set emberAlwaysOn to false to restore the achievement unlock gate. */
 window.lw = window.lw || {};
@@ -938,12 +938,13 @@ export function rewardsSettingsSection() {
       const on = unlocked && isRewardEnabled(r.id);
       const reqAch = DATA.achievements.find(a => a.id === r.unlockedBy);
       html += '<div class="ach-rw-row"><div><b>' + esc(r.title) + '</b><p>' + esc(r.description) + '</p></div>';
+      html += '<div class="ach-rw-actions"><button type="button" class="btn ach-rw-preview" data-ach-preview="' + esc(r.id) + '" aria-expanded="false" aria-label="Preview ' + esc(r.title) + '">Preview</button>';
       if (unlocked) {
         html += '<button type="button" class="btn' + (on ? ' gold' : '') + '" data-ach-rw="' + esc(r.id) + '" role="switch" aria-checked="' + (on ? 'true' : 'false') + '">' + (on ? 'On' : 'Off') + '</button>';
       } else {
         html += '<span class="ach-rw-lock">' + esc(reqAch ? reqAch.title : 'Locked') + '</span>';
       }
-      html += '</div>';
+      html += '</div></div>';
     }
   }
   html += '<div class="row l" style="margin-top:10px"><a class="btn sm" href="#/achievements">View Achievements</a></div></div>';
@@ -960,6 +961,27 @@ export function handleRewardsClick(btn) {
   }
   return true;
 }
+document.addEventListener('click', e => {
+  const btn = e.target.closest && e.target.closest('[data-ach-preview]');
+  if (!btn || !DATA) return;
+  const rw = DATA.rewards.find(r => r.id === btn.dataset.achPreview);
+  const row = btn.closest('.ach-rw-row');
+  if (!rw || !row) return;
+  const old = row.querySelector('.ach-fx-prev');
+  document.querySelectorAll('.ach-rw-row').forEach(r => {
+    const p = r.querySelector('.ach-fx-prev'); if (p) p.remove();
+    const b = r.querySelector('[data-ach-preview]'); if (b) b.setAttribute('aria-expanded', 'false');
+  });
+  if (old) return;
+  const prev = document.createElement('div');
+  prev.className = 'ach-fx-prev on' + (REDUCE_MOTION() ? '' : ' play');
+  prev.dataset.fx = rw.id;
+  prev.setAttribute('role', 'img');
+  prev.setAttribute('aria-label', rw.title + ' preview');
+  prev.innerHTML = '<span></span><i></i>';
+  row.appendChild(prev);
+  btn.setAttribute('aria-expanded', 'true');
+});
 
 /* ---------- Achievements Grid UI (#/achievements) ---------- */
 
@@ -972,7 +994,7 @@ function rewardUseHtml(rw) {
   return '<div class="ach-rw-use">'
     + '<button type="button" class="btn' + (on ? ' gold' : '') + '" data-ach-use="' + esc(rw.id) + '" role="switch" aria-checked="' + (on ? 'true' : 'false') + '"'
     + (locked ? ' disabled aria-disabled="true"' : '') + '>Use this reward: ' + (on ? 'On' : 'Off') + (locked ? ' · always on' : '') + '</button>'
-    + '<div class="ach-fx-prev' + (on ? ' on' : '') + '" data-fx="' + esc(rw.id) + '" aria-hidden="true"><span></span><i></i></div>'
+    + '<div class="ach-fx-prev' + (on ? ' on' : '') + '" data-fx="' + esc(rw.id) + '" aria-hidden="true"' + (on ? '' : ' hidden') + '><span></span><i></i></div>'
     + '</div>';
 }
 function syncRewardUse(btn) {
@@ -988,6 +1010,7 @@ function syncRewardUse(btn) {
   const prev = btn.parentElement && btn.parentElement.querySelector('.ach-fx-prev');
   if (prev) {
     prev.classList.toggle('on', on);
+    prev.hidden = !on;
     prev.classList.remove('play');
     if (on && !REDUCE_MOTION()) { void prev.offsetWidth; prev.classList.add('play'); }
   }

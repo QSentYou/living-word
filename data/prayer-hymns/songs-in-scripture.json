@@ -1,0 +1,617 @@
+{
+ "schema": "lw-prayer-hymns/songs-in-scripture/1",
+ "owner": "timothy",
+ "translation": "KJV",
+ "section": "Hymns of Scripture",
+ "note": "Verse text is loaded from data/kjv at runtime. Occasions are taken from the text.",
+ "songs": [
+  {
+   "id": "song-of-moses-exod",
+   "title": "The song of Moses and the children of Israel",
+   "singers": [
+    "Moses",
+    "the children of Israel"
+   ],
+   "r": [
+    "Exod",
+    15,
+    1,
+    18
+   ],
+   "ref": "Exod.15.1",
+   "occasion": "Moses and the children of Israel sang this song unto the Lord after He overthrew the Egyptians in the sea (Exod.14.30-15.1).",
+   "personIds": [
+    "moses"
+   ],
+   "group": "Songs of Moses and Israel",
+   "openIn": "reader",
+   "needsApollos": true
+  },
+  {
+   "id": "miriam",
+   "title": "Miriam’s song",
+   "singers": [
+    "Miriam",
+    "the women"
+   ],
+   "r": [
+    "Exod",
+    15,
+    21,
+    21
+   ],
+   "ref": "Exod.15.21",
+   "occasion": "Miriam the prophetess took a timbrel, and the women went out after her with timbrels and with dances (Exod.15.20-21).",
+   "personIds": [
+    "miriam"
+   ],
+   "group": "Songs of Moses and Israel",
+   "openIn": "reader",
+   "needsApollos": true
+  },
+  {
+   "id": "song-of-moses-deut",
+   "title": "The song Moses taught Israel",
+   "singers": [
+    "Moses"
+   ],
+   "r": [
+    "Deut",
+    32,
+    1,
+    43
+   ],
+   "ref": "Deut.32.1",
+   "occasion": "Moses wrote this song and taught it the children of Israel, and spoke its words in the ears of all the congregation (Deut.31.22, 30).",
+   "personIds": [
+    "moses"
+   ],
+   "group": "Songs of Moses and Israel",
+   "openIn": "reader",
+   "needsApollos": true
+  },
+  {
+   "id": "deborah-barak",
+   "title": "The song of Deborah and Barak",
+   "singers": [
+    "Deborah",
+    "Barak"
+   ],
+   "r": [
+    "Judg",
+    5,
+    1,
+    31
+   ],
+   "ref": "Judg.5.1",
+   "occasion": "Deborah and Barak the son of Abinoam sang on that day (Judg.5.1), after the Lord had discomfited Sisera and his host (Judg.4.15).",
+   "personIds": [
+    "deborah",
+    "barak"
+   ],
+   "group": "Songs of Moses and Israel",
+   "openIn": "reader",
+   "needsApollos": true
+  },
+  {
+   "id": "hannah",
+   "title": "Hannah’s prayer",
+   "singers": [
+    "Hannah"
+   ],
+   "r": [
+    "1Sam",
+    2,
+    1,
+    10
+   ],
+   "ref": "1Sam.2.1",
+   "occasion": "Hannah prayed, and said, “My heart rejoiceth in the Lord” (1 Sam.2.1).",
+   "personIds": [
+    "hannah"
+   ],
+   "group": "Songs of Hannah and David",
+   "openIn": "reader",
+   "needsApollos": true
+  },
+  {
+   "id": "david-2sam22",
+   "title": "David’s song of deliverance",
+   "singers": [
+    "David"
+   ],
+   "r": [
+    "2Sam",
+    22,
+    1,
+    51
+   ],
+   "ref": "2Sam.22.1",
+   "occasion": "David spoke unto the Lord the words of this song in the day that the Lord had delivered him out of the hand of all his enemies, and out of the hand of Saul (2 Sam.22.1).",
+   "personIds": [
+    "david"
+   ],
+   "group": "Songs of Hannah and David",
+   "openIn": "reader",
+   "needsApollos": true
+  },
+  {
+   "id": "isaiah-vineyard",
+   "title": "The song of the vineyard",
+   "singers": [
+    "Isaiah"
+   ],
+   "r": [
+    "Isa",
+    5,
+    1,
+    7
+   ],
+   "ref": "Isa.5.1",
+   "occasion": "Isaiah sang to his wellbeloved a song of his beloved touching his vineyard (Isa.5.1).",
+   "personIds": [
+    "isaiah"
+   ],
+   "group": "Songs of the prophets",
+   "openIn": "reader",
+   "needsApollos": true
+  },
+  {
+   "id": "magnificat",
+   "title": "Mary’s song (Magnificat)",
+   "singers": [
+    "Mary"
+   ],
+   "r": [
+    "Luke",
+    1,
+    46,
+    55
+   ],
+   "ref": "Luke.1.46",
+   "occasion": "Mary said, “My soul doth magnify the Lord” (Luke.1.46).",
+   "personIds": [
+    "mary"
+   ],
+   "group": "Songs of Luke",
+   "openIn": "reader",
+   "needsApollos": true
+  },
+  {
+   "id": "benedictus",
+   "title": "Zacharias’ prophecy (Benedictus)",
+   "singers": [
+    "Zacharias"
+   ],
+   "r": [
+    "Luke",
+    1,
+    68,
+    79
+   ],
+   "ref": "Luke.1.68",
+   "occasion": "Zacharias was filled with the Holy Ghost, and prophesied (Luke.1.67).",
+   "personIds": [
+    "zechariah-priest"
+   ],
+   "group": "Songs of Luke",
+   "openIn": "reader",
+   "needsApollos": true
+  },
+  {
+   "id": "gloria",
+   "title": "The heavenly host",
+   "singers": [
+    "A multitude of the heavenly host"
+   ],
+   "r": [
+    "Luke",
+    2,
+    14,
+    14
+   ],
+   "ref": "Luke.2.14",
+   "occasion": "A multitude of the heavenly host praised God, and said (Luke.2.13).",
+   "personIds": [],
+   "group": "Songs of Luke",
+   "openIn": "reader",
+   "needsApollos": true
+  },
+  {
+   "id": "nunc-dimittis",
+   "title": "Simeon’s words (Nunc dimittis)",
+   "singers": [
+    "Simeon"
+   ],
+   "r": [
+    "Luke",
+    2,
+    29,
+    32
+   ],
+   "ref": "Luke.2.29",
+   "occasion": "Simeon took the child up in his arms, and blessed God, and said (Luke.2.28).",
+   "personIds": [
+    "simeon-temple"
+   ],
+   "group": "Songs of Luke",
+   "openIn": "reader",
+   "needsApollos": true
+  },
+  {
+   "id": "rev-5",
+   "title": "The new song to the Lamb",
+   "singers": [
+    "The four beasts and four and twenty elders"
+   ],
+   "r": [
+    "Rev",
+    5,
+    9,
+    10
+   ],
+   "ref": "Rev.5.9",
+   "occasion": "They sung a new song, saying, “Thou art worthy to take the book” (Rev.5.9).",
+   "personIds": [],
+   "group": "Songs of Revelation",
+   "openIn": "reader",
+   "needsApollos": true
+  },
+  {
+   "id": "rev-15",
+   "title": "The song of Moses and of the Lamb",
+   "singers": [
+    "Them that had gotten the victory over the beast"
+   ],
+   "r": [
+    "Rev",
+    15,
+    3,
+    4
+   ],
+   "ref": "Rev.15.3",
+   "occasion": "They sing the song of Moses the servant of God, and the song of the Lamb (Rev.15.3).",
+   "personIds": [],
+   "group": "Songs of Revelation",
+   "openIn": "reader",
+   "needsApollos": true
+  },
+  {
+   "id": "songs-of-degrees",
+   "title": "Songs of degrees (Psalms 120-134)",
+   "singers": [
+    "See each superscription"
+   ],
+   "r": null,
+   "ref": "Ps.120-134",
+   "occasion": "Each of these fifteen psalms is headed “A Song of degrees”; Psalms 122, 124, 131 and 133 add “of David”, and Psalm 127 is “for Solomon”.",
+   "personIds": [],
+   "group": "Psalms",
+   "openIn": "reader",
+   "needsApollos": true,
+   "ranges": [
+    [
+     "Ps",
+     120,
+     1,
+     7
+    ],
+    [
+     "Ps",
+     121,
+     1,
+     8
+    ],
+    [
+     "Ps",
+     122,
+     1,
+     9
+    ],
+    [
+     "Ps",
+     123,
+     1,
+     4
+    ],
+    [
+     "Ps",
+     124,
+     1,
+     8
+    ],
+    [
+     "Ps",
+     125,
+     1,
+     5
+    ],
+    [
+     "Ps",
+     126,
+     1,
+     6
+    ],
+    [
+     "Ps",
+     127,
+     1,
+     5
+    ],
+    [
+     "Ps",
+     128,
+     1,
+     6
+    ],
+    [
+     "Ps",
+     129,
+     1,
+     8
+    ],
+    [
+     "Ps",
+     130,
+     1,
+     8
+    ],
+    [
+     "Ps",
+     131,
+     1,
+     3
+    ],
+    [
+     "Ps",
+     132,
+     1,
+     18
+    ],
+    [
+     "Ps",
+     133,
+     1,
+     3
+    ],
+    [
+     "Ps",
+     134,
+     1,
+     3
+    ]
+   ],
+   "superscriptions": [
+    {
+     "psalm": 120,
+     "superscription": "A Song of degrees."
+    },
+    {
+     "psalm": 121,
+     "superscription": "A Song of degrees."
+    },
+    {
+     "psalm": 122,
+     "superscription": "A Song of degrees of David."
+    },
+    {
+     "psalm": 123,
+     "superscription": "A Song of degrees."
+    },
+    {
+     "psalm": 124,
+     "superscription": "A Song of degrees of David."
+    },
+    {
+     "psalm": 125,
+     "superscription": "A Song of degrees."
+    },
+    {
+     "psalm": 126,
+     "superscription": "A Song of degrees."
+    },
+    {
+     "psalm": 127,
+     "superscription": "A Song of degrees for Solomon."
+    },
+    {
+     "psalm": 128,
+     "superscription": "A Song of degrees."
+    },
+    {
+     "psalm": 129,
+     "superscription": "A Song of degrees."
+    },
+    {
+     "psalm": 130,
+     "superscription": "A Song of degrees."
+    },
+    {
+     "psalm": 131,
+     "superscription": "A Song of degrees of David."
+    },
+    {
+     "psalm": 132,
+     "superscription": "A Song of degrees."
+    },
+    {
+     "psalm": 133,
+     "superscription": "A Song of degrees of David."
+    },
+    {
+     "psalm": 134,
+     "superscription": "A Song of degrees."
+    }
+   ],
+   "attributionNote": "Attributions come only from the superscriptions. Not all Psalms are David’s.",
+   "refLabel": "Psalms 120-134"
+  },
+  {
+   "id": "psalms-called-songs",
+   "title": "Psalms whose superscription calls them a song",
+   "singers": [
+    "See each superscription"
+   ],
+   "r": null,
+   "ref": null,
+   "occasion": "These psalms carry a superscription that calls them a song, such as “A Song and Psalm”.",
+   "personIds": [],
+   "group": "Psalms",
+   "openIn": "reader",
+   "needsApollos": true,
+   "entries": [
+    {
+     "psalm": 30,
+     "superscription": "A Psalm and Song at the dedication of the house of David.",
+     "r": [
+      "Ps",
+      30,
+      1,
+      12
+     ]
+    },
+    {
+     "psalm": 45,
+     "superscription": "To the chief Musician upon Shoshannim, for the sons of Korah, Maschil, A Song of loves.",
+     "r": [
+      "Ps",
+      45,
+      1,
+      17
+     ]
+    },
+    {
+     "psalm": 46,
+     "superscription": "To the chief Musician for the sons of Korah, A Song upon Alamoth.",
+     "r": [
+      "Ps",
+      46,
+      1,
+      11
+     ]
+    },
+    {
+     "psalm": 48,
+     "superscription": "A Song and Psalm for the sons of Korah.",
+     "r": [
+      "Ps",
+      48,
+      1,
+      14
+     ]
+    },
+    {
+     "psalm": 65,
+     "superscription": "To the chief Musician, A Psalm and Song of David.",
+     "r": [
+      "Ps",
+      65,
+      1,
+      13
+     ]
+    },
+    {
+     "psalm": 66,
+     "superscription": "To the chief Musician, A Song or Psalm.",
+     "r": [
+      "Ps",
+      66,
+      1,
+      20
+     ]
+    },
+    {
+     "psalm": 67,
+     "superscription": "To the chief Musician on Neginoth, A Psalm or Song.",
+     "r": [
+      "Ps",
+      67,
+      1,
+      7
+     ]
+    },
+    {
+     "psalm": 68,
+     "superscription": "To the chief Musician, A Psalm or Song of David.",
+     "r": [
+      "Ps",
+      68,
+      1,
+      35
+     ]
+    },
+    {
+     "psalm": 75,
+     "superscription": "To the chief Musician, Al–taschith, A Psalm or Song of Asaph.",
+     "r": [
+      "Ps",
+      75,
+      1,
+      10
+     ]
+    },
+    {
+     "psalm": 76,
+     "superscription": "To the chief Musician on Neginoth, A Psalm or Song of Asaph.",
+     "r": [
+      "Ps",
+      76,
+      1,
+      12
+     ]
+    },
+    {
+     "psalm": 83,
+     "superscription": "A Song or Psalm of Asaph.",
+     "r": [
+      "Ps",
+      83,
+      1,
+      18
+     ]
+    },
+    {
+     "psalm": 87,
+     "superscription": "A Psalm or Song for the sons of Korah.",
+     "r": [
+      "Ps",
+      87,
+      1,
+      7
+     ]
+    },
+    {
+     "psalm": 88,
+     "superscription": "A Song or Psalm for the sons of Korah, to the chief Musician upon Mahalath Leannoth, Maschil of Heman the Ezrahite.",
+     "r": [
+      "Ps",
+      88,
+      1,
+      18
+     ]
+    },
+    {
+     "psalm": 92,
+     "superscription": "A Psalm or Song for the sabbath day.",
+     "r": [
+      "Ps",
+      92,
+      1,
+      15
+     ]
+    },
+    {
+     "psalm": 108,
+     "superscription": "A Song or Psalm of David.",
+     "r": [
+      "Ps",
+      108,
+      1,
+      13
+     ]
+    }
+   ],
+   "attributionNote": "Attributions come only from the superscriptions. Not all Psalms are David’s."
+  }
+ ]
+}

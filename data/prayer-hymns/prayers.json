@@ -1,0 +1,1294 @@
+{
+ "schema": "lw-prayer-hymns/prayers/1",
+ "owner": "timothy",
+ "translation": "KJV",
+ "note": "Verse text is loaded from data/kjv at runtime; this file stores refs only. Prompts are original.",
+ "guided": [
+  {
+   "id": "ps-23",
+   "title": "The Lord Is My Shepherd",
+   "r": [
+    [
+     "Ps",
+     23,
+     1,
+     6
+    ]
+   ],
+   "ref": "Ps.23.1",
+   "sections": [
+    {
+     "r": [
+      "Ps",
+      23,
+      1,
+      1
+     ],
+     "ref": "Ps.23.1",
+     "prompt": "Thank the Lord that He is your shepherd, and tell Him where you feel a need today."
+    },
+    {
+     "r": [
+      "Ps",
+      23,
+      2,
+      3
+     ],
+     "ref": "Ps.23.2",
+     "prompt": "Thank Him for the rest and guidance He gives, and ask Him to lead you in the paths of righteousness for His name’s sake."
+    },
+    {
+     "r": [
+      "Ps",
+      23,
+      4,
+      4
+     ],
+     "ref": "Ps.23.4",
+     "prompt": "Name any dark valley you are walking through, and thank Him that He is with you and that His rod and staff comfort you."
+    },
+    {
+     "r": [
+      "Ps",
+      23,
+      5,
+      5
+     ],
+     "ref": "Ps.23.5",
+     "prompt": "Thank Him for the table He prepares and for the goodness that makes your cup run over."
+    },
+    {
+     "r": [
+      "Ps",
+      23,
+      6,
+      6
+     ],
+     "ref": "Ps.23.6",
+     "prompt": "Rest in His promise that goodness and mercy will follow you all your days, and thank Him for the hope of dwelling in His house for ever."
+    }
+   ],
+   "feelings": [
+    "afraid",
+    "need-peace",
+    "afraid-of-death",
+    "grieving-loved-one"
+   ],
+   "needsApollos": true
+  },
+  {
+   "id": "matt-6-lords-prayer",
+   "title": "The Lord’s Prayer",
+   "r": [
+    [
+     "Matt",
+     6,
+     9,
+     13
+    ]
+   ],
+   "ref": "Matt.6.9",
+   "sections": [
+    {
+     "r": [
+      "Matt",
+      6,
+      9,
+      9
+     ],
+     "ref": "Matt.6.9",
+     "prompt": "Address God as your Father in heaven, and pray that His name be hallowed."
+    },
+    {
+     "r": [
+      "Matt",
+      6,
+      10,
+      10
+     ],
+     "ref": "Matt.6.10",
+     "prompt": "Pray that His kingdom come and His will be done on earth as it is in heaven, including in your own life."
+    },
+    {
+     "r": [
+      "Matt",
+      6,
+      11,
+      11
+     ],
+     "ref": "Matt.6.11",
+     "prompt": "Ask Him for what you need this day, and thank Him for what He has already provided."
+    },
+    {
+     "r": [
+      "Matt",
+      6,
+      12,
+      12
+     ],
+     "ref": "Matt.6.12",
+     "prompt": "Confess your debts to God, and bring before Him anyone you need to forgive."
+    },
+    {
+     "r": [
+      "Matt",
+      6,
+      13,
+      13
+     ],
+     "ref": "Matt.6.13",
+     "prompt": "Ask Him to lead you away from temptation and to deliver you from evil, and close by praising His kingdom, power and glory."
+    }
+   ],
+   "feelings": [
+    "tempted",
+    "need-to-forgive",
+    "guilty"
+   ],
+   "needsApollos": true
+  },
+  {
+   "id": "ps-51",
+   "title": "Create in Me a Clean Heart",
+   "r": [
+    [
+     "Ps",
+     51,
+     1,
+     19
+    ]
+   ],
+   "ref": "Ps.51.1",
+   "sections": [
+    {
+     "r": [
+      "Ps",
+      51,
+      1,
+      2
+     ],
+     "ref": "Ps.51.1",
+     "prompt": "Ask God for mercy according to His lovingkindness, and ask Him to blot out, wash and cleanse you."
+    },
+    {
+     "r": [
+      "Ps",
+      51,
+      3,
+      6
+     ],
+     "ref": "Ps.51.3",
+     "prompt": "Acknowledge your sin honestly before Him, as David did."
+    },
+    {
+     "r": [
+      "Ps",
+      51,
+      7,
+      9
+     ],
+     "ref": "Ps.51.7",
+     "prompt": "Ask Him to purge and wash you, to make you hear joy and gladness, and to blot out your iniquities."
+    },
+    {
+     "r": [
+      "Ps",
+      51,
+      10,
+      12
+     ],
+     "ref": "Ps.51.10",
+     "prompt": "Ask Him to create in you a clean heart, to renew a right spirit, and to restore the joy of His salvation."
+    },
+    {
+     "r": [
+      "Ps",
+      51,
+      13,
+      15
+     ],
+     "ref": "Ps.51.13",
+     "prompt": "Ask Him to open your lips so that your mouth may show forth His praise."
+    },
+    {
+     "r": [
+      "Ps",
+      51,
+      16,
+      19
+     ],
+     "ref": "Ps.51.16",
+     "prompt": "Offer Him a broken and contrite heart, and pray for His good toward His people."
+    }
+   ],
+   "feelings": [
+    "guilty",
+    "ashamed",
+    "need-to-forgive"
+   ],
+   "needsApollos": true
+  },
+  {
+   "id": "ps-121",
+   "title": "My Help Cometh from the Lord",
+   "r": [
+    [
+     "Ps",
+     121,
+     1,
+     8
+    ]
+   ],
+   "ref": "Ps.121.1",
+   "sections": [
+    {
+     "r": [
+      "Ps",
+      121,
+      1,
+      2
+     ],
+     "ref": "Ps.121.1",
+     "prompt": "Lift up your eyes, and tell the Lord that your help comes from Him, the maker of heaven and earth."
+    },
+    {
+     "r": [
+      "Ps",
+      121,
+      3,
+      4
+     ],
+     "ref": "Ps.121.3",
+     "prompt": "Thank Him that He who keeps you neither slumbers nor sleeps."
+    },
+    {
+     "r": [
+      "Ps",
+      121,
+      5,
+      6
+     ],
+     "ref": "Ps.121.5",
+     "prompt": "Thank Him that He is your keeper and your shade."
+    },
+    {
+     "r": [
+      "Ps",
+      121,
+      7,
+      8
+     ],
+     "ref": "Ps.121.7",
+     "prompt": "Ask Him to preserve your going out and your coming in, from this time forth and for evermore."
+    }
+   ],
+   "feelings": [
+    "anxious",
+    "afraid",
+    "worried-about-money"
+   ],
+   "needsApollos": true
+  },
+  {
+   "id": "ps-91",
+   "title": "Under the Shadow of the Almighty",
+   "r": [
+    [
+     "Ps",
+     91,
+     1,
+     16
+    ]
+   ],
+   "ref": "Ps.91.1",
+   "sections": [
+    {
+     "r": [
+      "Ps",
+      91,
+      1,
+      2
+     ],
+     "ref": "Ps.91.1",
+     "prompt": "Say of the Lord, as this psalm does, that He is your refuge and fortress, your God in whom you trust."
+    },
+    {
+     "r": [
+      "Ps",
+      91,
+      3,
+      8
+     ],
+     "ref": "Ps.91.3",
+     "prompt": "Bring Him the fears that come by night or by day, and thank Him for His covering and His truth as shield and buckler."
+    },
+    {
+     "r": [
+      "Ps",
+      91,
+      9,
+      13
+     ],
+     "ref": "Ps.91.9",
+     "prompt": "Tell the Lord that you make Him your refuge, and ask Him to keep you in His care."
+    },
+    {
+     "r": [
+      "Ps",
+      91,
+      14,
+      16
+     ],
+     "ref": "Ps.91.14",
+     "prompt": "Thank Him that He answers those who call on Him and is with them in trouble."
+    }
+   ],
+   "feelings": [
+    "afraid",
+    "anxious",
+    "panicking",
+    "need-peace"
+   ],
+   "needsApollos": true
+  },
+  {
+   "id": "ps-139",
+   "title": "Search Me, O God",
+   "r": [
+    [
+     "Ps",
+     139,
+     1,
+     24
+    ]
+   ],
+   "ref": "Ps.139.1",
+   "sections": [
+    {
+     "r": [
+      "Ps",
+      139,
+      1,
+      6
+     ],
+     "ref": "Ps.139.1",
+     "prompt": "Thank Him that He has searched you and known you, and that such knowledge is too wonderful for you."
+    },
+    {
+     "r": [
+      "Ps",
+      139,
+      7,
+      12
+     ],
+     "ref": "Ps.139.7",
+     "prompt": "Thank Him that there is nowhere you can go from His presence, and that even the darkness is light to Him."
+    },
+    {
+     "r": [
+      "Ps",
+      139,
+      13,
+      16
+     ],
+     "ref": "Ps.139.13",
+     "prompt": "Praise Him that you are fearfully and wonderfully made."
+    },
+    {
+     "r": [
+      "Ps",
+      139,
+      17,
+      18
+     ],
+     "ref": "Ps.139.17",
+     "prompt": "Thank Him that His thoughts toward you are precious, and that when you awake you are still with Him."
+    },
+    {
+     "r": [
+      "Ps",
+      139,
+      19,
+      22
+     ],
+     "ref": "Ps.139.19",
+     "prompt": "Bring before Him your grief over evil, and ask Him to keep your heart right toward others."
+    },
+    {
+     "r": [
+      "Ps",
+      139,
+      23,
+      24
+     ],
+     "ref": "Ps.139.23",
+     "prompt": "Ask Him to search you and know your heart, and to lead you in the way everlasting."
+    }
+   ],
+   "feelings": [
+    "lonely",
+    "forgotten",
+    "doubting-god"
+   ],
+   "needsApollos": true
+  },
+  {
+   "id": "phil-4",
+   "title": "Rejoice, and Let Your Requests Be Made Known",
+   "r": [
+    [
+     "Phil",
+     4,
+     4,
+     8
+    ]
+   ],
+   "ref": "Phil.4.4",
+   "sections": [
+    {
+     "r": [
+      "Phil",
+      4,
+      4,
+      5
+     ],
+     "ref": "Phil.4.4",
+     "prompt": "Rejoice in the Lord, and remember that the Lord is at hand."
+    },
+    {
+     "r": [
+      "Phil",
+      4,
+      6,
+      6
+     ],
+     "ref": "Phil.4.6",
+     "prompt": "Bring every care to God in prayer and supplication with thanksgiving."
+    },
+    {
+     "r": [
+      "Phil",
+      4,
+      7,
+      7
+     ],
+     "ref": "Phil.4.7",
+     "prompt": "Ask for the peace of God, which passeth all understanding, to keep your heart and mind through Christ Jesus."
+    },
+    {
+     "r": [
+      "Phil",
+      4,
+      8,
+      8
+     ],
+     "ref": "Phil.4.8",
+     "prompt": "Choose to think on things that are true, honest, just, pure, lovely and of good report."
+    }
+   ],
+   "feelings": [
+    "anxious",
+    "worried-about-money",
+    "need-peace",
+    "joyful"
+   ],
+   "needsApollos": true
+  },
+  {
+   "id": "ps-103",
+   "title": "Bless the Lord, O My Soul",
+   "r": [
+    [
+     "Ps",
+     103,
+     1,
+     22
+    ]
+   ],
+   "ref": "Ps.103.1",
+   "sections": [
+    {
+     "r": [
+      "Ps",
+      103,
+      1,
+      5
+     ],
+     "ref": "Ps.103.1",
+     "prompt": "Bless the Lord with all that is within you, and name the benefits you do not want to forget."
+    },
+    {
+     "r": [
+      "Ps",
+      103,
+      6,
+      10
+     ],
+     "ref": "Ps.103.6",
+     "prompt": "Thank Him that He is merciful and gracious, slow to anger and plenteous in mercy."
+    },
+    {
+     "r": [
+      "Ps",
+      103,
+      11,
+      14
+     ],
+     "ref": "Ps.103.11",
+     "prompt": "Thank Him that as far as the east is from the west, so far has He removed our transgressions, and that He knows our frame."
+    },
+    {
+     "r": [
+      "Ps",
+      103,
+      15,
+      18
+     ],
+     "ref": "Ps.103.15",
+     "prompt": "Remember that our days are as grass, and thank Him that His mercy is from everlasting to everlasting."
+    },
+    {
+     "r": [
+      "Ps",
+      103,
+      19,
+      22
+     ],
+     "ref": "Ps.103.19",
+     "prompt": "Bless the Lord with all His works, and bless the Lord, O my soul."
+    }
+   ],
+   "feelings": [
+    "thankful",
+    "guilty",
+    "joyful"
+   ],
+   "needsApollos": true
+  },
+  {
+   "id": "isa-40",
+   "title": "They That Wait upon the Lord",
+   "r": [
+    [
+     "Isa",
+     40,
+     28,
+     31
+    ]
+   ],
+   "ref": "Isa.40.28",
+   "sections": [
+    {
+     "r": [
+      "Isa",
+      40,
+      28,
+      28
+     ],
+     "ref": "Isa.40.28",
+     "prompt": "Thank the everlasting God, the Creator, that He faints not, neither is weary."
+    },
+    {
+     "r": [
+      "Isa",
+      40,
+      29,
+      30
+     ],
+     "ref": "Isa.40.29",
+     "prompt": "Tell Him where you are faint or have no might, and ask Him for the power He gives."
+    },
+    {
+     "r": [
+      "Isa",
+      40,
+      31,
+      31
+     ],
+     "ref": "Isa.40.31",
+     "prompt": "Ask Him to help you wait on Him, and trust Him to renew your strength."
+    }
+   ],
+   "feelings": [
+    "weary",
+    "weak",
+    "cant-sleep",
+    "wanting-to-give-up"
+   ],
+   "needsApollos": true
+  },
+  {
+   "id": "rom-8",
+   "title": "More Than Conquerors",
+   "r": [
+    [
+     "Rom",
+     8,
+     31,
+     39
+    ]
+   ],
+   "ref": "Rom.8.31",
+   "sections": [
+    {
+     "r": [
+      "Rom",
+      8,
+      31,
+      32
+     ],
+     "ref": "Rom.8.31",
+     "prompt": "Thank God that He is for us, and that He spared not His own Son but delivered Him up for us all."
+    },
+    {
+     "r": [
+      "Rom",
+      8,
+      33,
+      34
+     ],
+     "ref": "Rom.8.33",
+     "prompt": "Thank Him that it is God that justifies, and that Christ, who is risen, makes intercession for us."
+    },
+    {
+     "r": [
+      "Rom",
+      8,
+      35,
+      37
+     ],
+     "ref": "Rom.8.35",
+     "prompt": "Name any trouble, distress or hardship you face, and thank Him that in all these things we are more than conquerors through Him that loved us."
+    },
+    {
+     "r": [
+      "Rom",
+      8,
+      38,
+      39
+     ],
+     "ref": "Rom.8.38",
+     "prompt": "Rest in this: nothing shall be able to separate us from the love of God, which is in Christ Jesus our Lord."
+    }
+   ],
+   "feelings": [
+    "afraid",
+    "afraid-of-death",
+    "discouraged",
+    "hopeless"
+   ],
+   "needsApollos": true
+  },
+  {
+   "id": "ps-46",
+   "title": "Be Still, and Know That I Am God",
+   "r": [
+    [
+     "Ps",
+     46,
+     1,
+     11
+    ]
+   ],
+   "ref": "Ps.46.1",
+   "sections": [
+    {
+     "r": [
+      "Ps",
+      46,
+      1,
+      3
+     ],
+     "ref": "Ps.46.1",
+     "prompt": "Tell God He is your refuge and strength, a very present help in trouble, and name what feels shaken around you."
+    },
+    {
+     "r": [
+      "Ps",
+      46,
+      4,
+      7
+     ],
+     "ref": "Ps.46.4",
+     "prompt": "Thank Him that He is in the midst of His people, and that the Lord of hosts is with us."
+    },
+    {
+     "r": [
+      "Ps",
+      46,
+      8,
+      9
+     ],
+     "ref": "Ps.46.8",
+     "prompt": "Come and behold the works of the Lord, and thank Him that He makes wars to cease."
+    },
+    {
+     "r": [
+      "Ps",
+      46,
+      10,
+      11
+     ],
+     "ref": "Ps.46.10",
+     "prompt": "Be still, and know that He is God."
+    }
+   ],
+   "feelings": [
+    "need-peace",
+    "overwhelmed",
+    "anxious",
+    "restless"
+   ],
+   "needsApollos": true
+  },
+  {
+   "id": "num-6",
+   "title": "The Lord Bless Thee and Keep Thee",
+   "r": [
+    [
+     "Num",
+     6,
+     24,
+     26
+    ]
+   ],
+   "ref": "Num.6.24",
+   "sections": [
+    {
+     "r": [
+      "Num",
+      6,
+      24,
+      24
+     ],
+     "ref": "Num.6.24",
+     "prompt": "Ask the Lord to bless and keep you, and pray this blessing over your family."
+    },
+    {
+     "r": [
+      "Num",
+      6,
+      25,
+      25
+     ],
+     "ref": "Num.6.25",
+     "prompt": "Ask the Lord to make His face shine upon you and be gracious unto you."
+    },
+    {
+     "r": [
+      "Num",
+      6,
+      26,
+      26
+     ],
+     "ref": "Num.6.26",
+     "prompt": "Ask the Lord to lift up His countenance upon you and give you peace, and pray this for someone who needs peace."
+    }
+   ],
+   "feelings": [
+    "need-peace",
+    "loving-difficult-person"
+   ],
+   "needsApollos": true
+  }
+ ],
+ "library": [
+  {
+   "id": "hannah-song",
+   "title": "Hannah’s prayer",
+   "who": "Hannah",
+   "r": [
+    "1Sam",
+    2,
+    1,
+    10
+   ],
+   "ref": "1Sam.2.1",
+   "occasion": "Hannah prayed this after the Lord gave her the son she had asked for (1 Sam.1.20, 27).",
+   "personIds": [
+    "hannah"
+   ],
+   "placeIds": [
+    "shiloh"
+   ],
+   "testament": "OT",
+   "openIn": "reader",
+   "needsApollos": true
+  },
+  {
+   "id": "hannah-petition",
+   "title": "Hannah’s prayer for a son",
+   "who": "Hannah",
+   "r": [
+    "1Sam",
+    1,
+    10,
+    11
+   ],
+   "ref": "1Sam.1.10",
+   "occasion": "In bitterness of soul Hannah prayed and vowed a vow unto the Lord (1 Sam.1.10-11).",
+   "personIds": [
+    "hannah"
+   ],
+   "placeIds": [
+    "shiloh"
+   ],
+   "testament": "OT",
+   "openIn": "reader",
+   "needsApollos": true
+  },
+  {
+   "id": "david-house",
+   "title": "David’s prayer after God’s promise",
+   "who": "David",
+   "r": [
+    "2Sam",
+    7,
+    18,
+    29
+   ],
+   "ref": "2Sam.7.18",
+   "occasion": "King David sat before the Lord and prayed after the Lord promised to establish his house (2 Sam.7.16-18).",
+   "personIds": [
+    "david"
+   ],
+   "placeIds": [],
+   "testament": "OT",
+   "openIn": "reader",
+   "needsApollos": true
+  },
+  {
+   "id": "david-ps-51",
+   "title": "David’s prayer for mercy",
+   "who": "David",
+   "r": [
+    "Ps",
+    51,
+    1,
+    19
+   ],
+   "ref": "Ps.51.1",
+   "occasion": "The superscription calls this “A Psalm of David, when Nathan the prophet came unto him, after he had gone in to Bath–sheba” (Ps.51.1).",
+   "personIds": [
+    "david",
+    "nathan",
+    "bathsheba"
+   ],
+   "placeIds": [],
+   "testament": "OT",
+   "openIn": "reader",
+   "needsApollos": true
+  },
+  {
+   "id": "solomon-dedication",
+   "title": "Solomon’s prayer at the dedication of the temple",
+   "who": "Solomon",
+   "r": [
+    "1Kgs",
+    8,
+    22,
+    53
+   ],
+   "ref": "1Kgs.8.22",
+   "occasion": "Solomon stood before the altar of the Lord, spread forth his hands toward heaven, and prayed (1 Kgs.8.22-23).",
+   "personIds": [
+    "solomon"
+   ],
+   "placeIds": [
+    "jerusalem"
+   ],
+   "testament": "OT",
+   "openIn": "reader",
+   "needsApollos": true
+  },
+  {
+   "id": "jehoshaphat",
+   "title": "Jehoshaphat’s prayer for help",
+   "who": "Jehoshaphat",
+   "r": [
+    "2Chr",
+    20,
+    5,
+    12
+   ],
+   "ref": "2Chr.20.5",
+   "occasion": "When a great multitude came against him, Jehoshaphat stood in the congregation of Judah and Jerusalem and prayed (2 Chr.20.2-5).",
+   "personIds": [
+    "jehoshaphat"
+   ],
+   "placeIds": [
+    "jerusalem"
+   ],
+   "testament": "OT",
+   "openIn": "reader",
+   "needsApollos": true
+  },
+  {
+   "id": "hezekiah",
+   "title": "Hezekiah’s prayer",
+   "who": "Hezekiah",
+   "r": [
+    "2Kgs",
+    19,
+    15,
+    19
+   ],
+   "ref": "2Kgs.19.15",
+   "occasion": "After reading the letter from Sennacherib’s messengers, Hezekiah spread it before the Lord and prayed (2 Kgs.19.14-15).",
+   "personIds": [
+    "hezekiah",
+    "sennacherib"
+   ],
+   "placeIds": [
+    "jerusalem"
+   ],
+   "testament": "OT",
+   "openIn": "reader",
+   "needsApollos": true
+  },
+  {
+   "id": "daniel-9",
+   "title": "Daniel’s prayer and confession",
+   "who": "Daniel",
+   "r": [
+    "Dan",
+    9,
+    4,
+    19
+   ],
+   "ref": "Dan.9.4",
+   "occasion": "Daniel set his face unto the Lord God to seek by prayer and supplications, with fasting, and sackcloth, and ashes (Dan.9.3).",
+   "personIds": [
+    "daniel"
+   ],
+   "placeIds": [],
+   "testament": "OT",
+   "openIn": "reader",
+   "needsApollos": true
+  },
+  {
+   "id": "nehemiah-1",
+   "title": "Nehemiah’s prayer",
+   "who": "Nehemiah",
+   "r": [
+    "Neh",
+    1,
+    5,
+    11
+   ],
+   "ref": "Neh.1.5",
+   "occasion": "When Nehemiah heard that Jerusalem’s wall was broken down, he mourned, fasted and prayed before the God of heaven (Neh.1.3-4).",
+   "personIds": [
+    "nehemiah"
+   ],
+   "placeIds": [
+    "susa"
+   ],
+   "testament": "OT",
+   "openIn": "reader",
+   "needsApollos": true
+  },
+  {
+   "id": "ezra-9",
+   "title": "Ezra’s prayer of confession",
+   "who": "Ezra",
+   "r": [
+    "Ezra",
+    9,
+    6,
+    15
+   ],
+   "ref": "Ezra.9.6",
+   "occasion": "At the evening sacrifice Ezra fell upon his knees, spread out his hands unto the Lord, and prayed (Ezra.9.5).",
+   "personIds": [
+    "ezra"
+   ],
+   "placeIds": [],
+   "testament": "OT",
+   "openIn": "reader",
+   "needsApollos": true
+  },
+  {
+   "id": "jonah-2",
+   "title": "Jonah’s prayer from the fish’s belly",
+   "who": "Jonah",
+   "r": [
+    "Jonah",
+    2,
+    1,
+    9
+   ],
+   "ref": "Jonah.2.1",
+   "occasion": "Jonah prayed unto the Lord his God out of the fish’s belly (Jonah.2.1).",
+   "personIds": [
+    "jonah"
+   ],
+   "placeIds": [],
+   "testament": "OT",
+   "openIn": "reader",
+   "needsApollos": true
+  },
+  {
+   "id": "habakkuk-3",
+   "title": "A prayer of Habakkuk",
+   "who": "Habakkuk",
+   "r": [
+    "Hab",
+    3,
+    1,
+    19
+   ],
+   "ref": "Hab.3.1",
+   "occasion": "The heading calls this a prayer of Habakkuk the prophet upon Shigionoth (Hab.3.1).",
+   "personIds": [
+    "habakkuk"
+   ],
+   "placeIds": [],
+   "testament": "OT",
+   "openIn": "reader",
+   "needsApollos": true
+  },
+  {
+   "id": "jesus-lords-prayer",
+   "title": "Jesus teaches His disciples to pray",
+   "who": "Jesus",
+   "r": [
+    "Matt",
+    6,
+    9,
+    13
+   ],
+   "ref": "Matt.6.9",
+   "occasion": "Jesus told His disciples, “After this manner therefore pray ye” (Matt.6.9).",
+   "personIds": [
+    "jesus"
+   ],
+   "placeIds": [],
+   "testament": "NT",
+   "openIn": "reader",
+   "needsApollos": true
+  },
+  {
+   "id": "jesus-john-17",
+   "title": "Jesus prays to the Father",
+   "who": "Jesus",
+   "r": [
+    "John",
+    17,
+    1,
+    26
+   ],
+   "ref": "John.17.1",
+   "occasion": "Jesus lifted up His eyes to heaven and prayed to the Father (John.17.1).",
+   "personIds": [
+    "jesus"
+   ],
+   "placeIds": [],
+   "testament": "NT",
+   "openIn": "reader",
+   "needsApollos": true
+  },
+  {
+   "id": "jesus-gethsemane",
+   "title": "Jesus prays in Gethsemane",
+   "who": "Jesus",
+   "r": [
+    "Matt",
+    26,
+    39,
+    39
+   ],
+   "ref": "Matt.26.39",
+   "occasion": "In Gethsemane Jesus fell on His face and prayed (Matt.26.36, 39).",
+   "personIds": [
+    "jesus"
+   ],
+   "placeIds": [],
+   "testament": "NT",
+   "openIn": "reader",
+   "needsApollos": true
+  },
+  {
+   "id": "paul-eph-1",
+   "title": "Paul’s prayer for the Ephesians",
+   "who": "Paul",
+   "r": [
+    "Eph",
+    1,
+    15,
+    23
+   ],
+   "ref": "Eph.1.15",
+   "occasion": "Paul wrote that he ceased not to give thanks for them, making mention of them in his prayers (Eph.1.16).",
+   "personIds": [
+    "paul"
+   ],
+   "placeIds": [],
+   "testament": "NT",
+   "openIn": "reader",
+   "needsApollos": true
+  },
+  {
+   "id": "paul-eph-3",
+   "title": "Paul bows his knees unto the Father",
+   "who": "Paul",
+   "r": [
+    "Eph",
+    3,
+    14,
+    21
+   ],
+   "ref": "Eph.3.14",
+   "occasion": "Paul wrote, “For this cause I bow my knees unto the Father of our Lord Jesus Christ” (Eph.3.14).",
+   "personIds": [
+    "paul"
+   ],
+   "placeIds": [],
+   "testament": "NT",
+   "openIn": "reader",
+   "needsApollos": true
+  },
+  {
+   "id": "paul-phil-1",
+   "title": "Paul’s prayer for the Philippians",
+   "who": "Paul",
+   "r": [
+    "Phil",
+    1,
+    9,
+    11
+   ],
+   "ref": "Phil.1.9",
+   "occasion": "Paul wrote, “And this I pray, that your love may abound yet more and more” (Phil.1.9).",
+   "personIds": [
+    "paul"
+   ],
+   "placeIds": [],
+   "testament": "NT",
+   "openIn": "reader",
+   "needsApollos": true
+  },
+  {
+   "id": "paul-col-1",
+   "title": "Paul’s prayer for the Colossians",
+   "who": "Paul",
+   "r": [
+    "Col",
+    1,
+    9,
+    12
+   ],
+   "ref": "Col.1.9",
+   "occasion": "Paul wrote that he did not cease to pray for them (Col.1.9).",
+   "personIds": [
+    "paul"
+   ],
+   "placeIds": [],
+   "testament": "NT",
+   "openIn": "reader",
+   "needsApollos": true
+  },
+  {
+   "id": "early-church",
+   "title": "The early church prays with one accord",
+   "who": "The company of believers",
+   "r": [
+    "Acts",
+    4,
+    24,
+    30
+   ],
+   "ref": "Acts.4.24",
+   "occasion": "After Peter and John were let go, the believers lifted up their voice to God with one accord (Acts.4.23-24).",
+   "personIds": [
+    "peter",
+    "john"
+   ],
+   "placeIds": [],
+   "testament": "NT",
+   "openIn": "reader",
+   "needsApollos": true
+  }
+ ],
+ "votd": {
+  "source": "app.js VOTD array (26 refs), index = day of year mod 26, local date",
+  "genericPrompts": [
+   "Read it slowly once more.",
+   "Thank God for what this verse says about Him.",
+   "Ask God to help you live it today.",
+   "Pray it for someone you love."
+  ],
+  "votdPrompts": {},
+  "refs": [
+   "John.3.16",
+   "Prov.3.5",
+   "Isa.40.31",
+   "Rom.8.28",
+   "Phil.4.13",
+   "Josh.1.9",
+   "Jer.29.11",
+   "Matt.11.28",
+   "Rom.12.2",
+   "Gal.2.20",
+   "Eph.2.8",
+   "Heb.11.1",
+   "1John.4.19",
+   "Isa.41.10",
+   "Matt.6.33",
+   "2Tim.1.7",
+   "Lam.3.22",
+   "Ps.37.4",
+   "John.14.6",
+   "Rom.5.8",
+   "1Cor.13.13",
+   "Mic.6.8",
+   "John.1.1",
+   "Rev.21.4",
+   "Deut.31.6",
+   "Gen.1.1"
+  ],
+  "needsApollos": true
+ },
+ "achievementsProposed": [
+  {
+   "id": "prayer-guided-first",
+   "title": "Praying the Scriptures",
+   "desc": "Complete one guided prayer.",
+   "event": "prayer:guided-completed",
+   "tier": "free",
+   "needsApollos": true
+  },
+  {
+   "id": "prayer-guided-all",
+   "title": "Every Guided Prayer",
+   "desc": "Complete each guided prayer at least once.",
+   "event": "prayer:guided-completed",
+   "tier": "free",
+   "needsApollos": true
+  },
+  {
+   "id": "prayer-answered-first",
+   "title": "He Answered",
+   "desc": "Record a first answered prayer.",
+   "event": "prayer:answered-recorded",
+   "tier": "free",
+   "needsApollos": true
+  },
+  {
+   "id": "prayer-votd-first",
+   "title": "Today’s Verse in Prayer",
+   "desc": "Complete “Pray today’s verse” once.",
+   "event": "prayer:votd-completed",
+   "tier": "free",
+   "needsApollos": true
+  },
+  {
+   "id": "hymns-scripture-first",
+   "title": "Songs of Scripture",
+   "desc": "Open 5 different Hymns of Scripture in the Reader.",
+   "event": "hymns:scripture-opened",
+   "tier": "free",
+   "needsApollos": true
+  }
+ ]
+}

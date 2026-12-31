@@ -1,0 +1,260 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "lw-prayer-hymns/song-catalog/1",
+ "title": "Prayer & Hymns song catalog (Hymns and Worship)",
+ "description": "Built and verified by Ezra. Target 500+ verified entries. No copyrighted lyrics. No video ids.",
+ "type": "object",
+ "required": [
+  "schema",
+  "songs"
+ ],
+ "properties": {
+  "schema": {
+   "const": "lw-prayer-hymns/song-catalog/1"
+  },
+  "verifiedBy": {
+   "type": "string"
+  },
+  "songs": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/song"
+   }
+  }
+ },
+ "$defs": {
+  "ref": {
+   "description": "KJV reference as [bookId, chapter, startVerse, endVerse]; book ids as in data/books.json (Ps, Exod, 1Sam...).",
+   "type": "array",
+   "minItems": 4,
+   "maxItems": 4,
+   "prefixItems": [
+    {
+     "type": "string"
+    },
+    {
+     "type": "integer",
+     "minimum": 1
+    },
+    {
+     "type": "integer",
+     "minimum": 1
+    },
+    {
+     "type": "integer",
+     "minimum": 1
+    }
+   ]
+  },
+  "song": {
+   "type": "object",
+   "required": [
+    "id",
+    "title",
+    "kind",
+    "writers",
+    "publicDomain",
+    "publicDomainBasis",
+    "scriptureBasis",
+    "feelings",
+    "themes",
+    "ytMusicQuery",
+    "sources",
+    "verified"
+   ],
+   "properties": {
+    "id": {
+     "type": "string",
+     "pattern": "^[a-z0-9-]+$"
+    },
+    "title": {
+     "type": "string",
+     "minLength": 1
+    },
+    "altTitles": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "description": "Other common titles or first lines used as titles, for search only."
+    },
+    "kind": {
+     "enum": [
+      "hymn",
+      "worship"
+     ],
+     "description": "hymn -> Hymns section; worship -> Worship section."
+    },
+    "writers": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "type": "object",
+      "required": [
+       "name",
+       "role"
+      ],
+      "properties": {
+       "name": {
+        "type": "string"
+       },
+       "role": {
+        "enum": [
+         "words",
+         "music",
+         "words-and-music",
+         "translator",
+         "arrangement"
+        ]
+       }
+      }
+     }
+    },
+    "year": {
+     "type": [
+      "integer",
+      "null"
+     ],
+     "description": "Year written or first published, as the source states; null if unverified."
+    },
+    "publicDomain": {
+     "type": "boolean"
+    },
+    "publicDomainBasis": {
+     "type": "string",
+     "description": "Why PD or not (e.g. publication year and jurisdiction), with source."
+    },
+    "artist": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Optional performer to add to the YouTube Music search."
+    },
+    "scriptureBasis": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "type": "object",
+      "required": [
+       "r",
+       "connects",
+       "needsApollos"
+      ],
+      "properties": {
+       "r": {
+        "$ref": "#/$defs/ref"
+       },
+       "ref": {
+        "type": "string",
+        "description": "Book.ch.v form, e.g. Ps.23.1"
+       },
+       "connects": {
+        "type": "string",
+        "maxLength": 160,
+        "description": "One line on how the song connects to the passage; original wording, no lyric quotation unless PD."
+       },
+       "needsApollos": {
+        "const": true
+       }
+      }
+     }
+    },
+    "feelings": {
+     "type": "array",
+     "items": {
+      "enum": [
+       "need-peace",
+       "restless",
+       "conflict-with-others",
+       "need-strength",
+       "weak",
+       "sick",
+       "hopeless",
+       "discouraged",
+       "waiting-on-god",
+       "grieving-loved-one",
+       "heartbroken",
+       "sad",
+       "afraid",
+       "afraid-of-death",
+       "need-courage",
+       "anxious",
+       "worried-about-money",
+       "panicking",
+       "overwhelmed",
+       "angry",
+       "bitter",
+       "wanting-revenge",
+       "lonely",
+       "rejected",
+       "forgotten",
+       "thankful",
+       "joyful",
+       "guilty",
+       "ashamed",
+       "need-to-forgive",
+       "unloved",
+       "loving-difficult-person",
+       "wanting-to-love",
+       "doubting-god",
+       "need-faith",
+       "confused",
+       "weary",
+       "cant-sleep",
+       "wanting-to-give-up",
+       "tempted",
+       "lust",
+       "addiction",
+       "envious"
+      ]
+     }
+    },
+    "themes": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "ytMusicQuery": {
+     "type": "string",
+     "description": "Plain text, not encoded and not a URL: title + writer (or artist). The app builds https://music.youtube.com/search?q= + encodeURIComponent(ytMusicQuery)."
+    },
+    "lyricsPD": {
+     "type": "string",
+     "description": "Full lyrics ONLY if publicDomain is true and Ezra verified the text against a PD source. Omit otherwise."
+    },
+    "sources": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "type": "string",
+      "format": "uri"
+     },
+     "description": "Links used to verify writer, year and PD status."
+    },
+    "verified": {
+     "type": "boolean"
+    }
+   },
+   "allOf": [
+    {
+     "if": {
+      "properties": {
+       "publicDomain": {
+        "const": false
+       }
+      }
+     },
+     "then": {
+      "not": {
+       "required": [
+        "lyricsPD"
+       ]
+      }
+     }
+    }
+   ]
+  }
+ }
+}

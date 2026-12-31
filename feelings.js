@@ -1,6 +1,6 @@
-import {drawLoopFx,MOOD_FX,LOOP_S as FX_LOOP_S} from './livingfx.js?v=0.1.127-641b3d4b';
+import {drawLoopFx,MOOD_FX,LOOP_S as FX_LOOP_S} from './livingfx.js?v=0.1.128-cd22c65f';
 /* QF-91 Living Word: "What I'm feeling" verse finder + share image (still + Dawn Break / Living Scene animation). Offline. */
-import { addToDesk, hasDeskItem } from './desk.js?v=0.1.127-641b3d4b';
+import { addToDesk, hasDeskItem } from './desk.js?v=0.1.128-cd22c65f';
 
 const LS = { get(k){try{return localStorage.getItem(k)}catch(e){return null}}, set(k,v){try{localStorage.setItem(k,v)}catch(e){}} };
 const J = (k, d) => { try { const v = JSON.parse(LS.get(k)); return v == null ? d : v; } catch (e) { return d; } };
@@ -114,25 +114,161 @@ function layoutCardRaw(c, S){
   }
   return { fs, lines, maxW };
 }
+const cleanPersonal = v => String(v == null ? '' : v).replace(/\s+/g, ' ').trim();
+const savedSignature = () => cleanPersonal(LS.get('lw.shareSignature'));
+function personalGlyphs(t){ return typeof Intl !== 'undefined' && Intl.Segmenter ? Array.from(new Intl.Segmenter(undefined, { granularity: 'grapheme' }).segment(t), x => x.segment) : Array.from(t); }
+function personalRuns(t, caps){
+  if (!caps) return [{ t, k: 1 }];
+  const runs = [];
+  for (const ch of personalGlyphs(t)) {
+    let k = 1, out = ch;
+    const up = ch.toUpperCase();
+    if (ch !== up) { k = 0.78; out = up; }
+    else if (ch === ch.toLowerCase() && runs.length) k = runs[runs.length - 1].k;
+    const last = runs[runs.length - 1];
+    if (last && last.k === k) last.t += out; else runs.push({ t: out, k });
+  }
+  return runs;
+}
+function personalFont(size, caps){ return (caps ? '' : 'italic ') + size.toFixed(2) + 'px ' + SERIF; }
+function personalWidth(c, t, size, caps){
+  let w = 0;
+  for (const r of personalRuns(t, caps)) { c.font = personalFont(size * r.k, caps); w += c.measureText(r.t).width; }
+  return w;
+}
+function personalWrap(c, t, size, caps, maxW){
+  const fits = x => personalWidth(c, x, size, caps) <= maxW;
+  if (fits(t)) return [t];
+  const words = [];
+  for (const w of t.split(' ')) {
+    if (fits(w)) { words.push(w); continue; }
+    let part = '';
+    for (const ch of personalGlyphs(w)) { if (part && !fits(part + ch)) { words.push(part); part = ch; } else part += ch; }
+    if (part) words.push(part);
+  }
+  const out = []; let line = '';
+  for (const w of words) {
+    const next = line ? line + ' ' + w : w;
+    if (line && !fits(next)) { out.push(line); line = w; } else line = next;
+  }
+  if (line) out.push(line);
+  if (out.length === 2) {
+    const orig = t.split(' '); let best = null, score = Infinity;
+    if (orig.join(' ') === words.join(' ')) for (let i = 1; i < orig.length; i++) {
+      const a = orig.slice(0, i).join(' '), b = orig.slice(i).join(' ');
+      const m = Math.max(personalWidth(c, a, size, caps), personalWidth(c, b, size, caps));
+      if (m <= maxW && m < score) { best = [a, b]; score = m; }
+    }
+    if (best) return best;
+  }
+  return out;
+}
+function fitPersonal(c, text, S, caps, scale){
+  if (!text) return null;
+  const u = S.W / 1080, maxW = S.W * 0.80;
+  const base = (caps ? 31 : 36) * u * scale, min = (caps ? 25 : 28) * u * scale;
+  for (const f of [1, 0.94, 0.88]) {
+    const size = base * f;
+    if (personalWidth(c, text, size, caps) <= maxW) return { lines: [text], size, caps };
+  }
+  for (const f of [1, 0.92, 0.84, 0.76, 0.68, 0.6]) {
+    const size = Math.max(min, base * f);
+    const lines = personalWrap(c, text, size, caps, maxW);
+    if (lines.length <= 2 && lines.every(l => personalWidth(c, l, size, caps) <= maxW)) return { lines, size, caps };
+    if (size === min) break;
+  }
+  const lines = personalWrap(c, text, min, caps, maxW);
+  const first = lines[0];
+  let rest = personalGlyphs(lines.slice(1).join(' '));
+  while (rest.length && personalWidth(c, rest.join('').trimEnd() + '\u2026', min, caps) > maxW) rest.pop();
+  const cut = rest.join(''); const fullRest = lines.slice(1).join(' '); if (cut.length < fullRest.length && fullRest[cut.length] !== ' ' && cut.includes(' ')) rest = personalGlyphs(cut.slice(0, cut.lastIndexOf(' ')));
+  return { lines: [first, rest.join('').trimEnd().replace(/[\s,;:.]+$/, '') + '\u2026'], size: min, caps };
+}
+function cardPlacement(c, S){
+  const { W, H } = S, L = layoutCard(c, S), fs = L.fs;
+  const total = L.lines.reduce((a, l) => a + l.length * fs * 1.38 + fs * 1.5, 0);
+  const base = (H - total) / 2 + fs * 0.9;
+  const ded = cleanPersonal(S.to), sig = cleanPersonal(S.from);
+  if (!ded && !sig) return { y: base, ded: null, sig: null };
+  const key = [W, H, ded, sig, fs, total, S.verses.length].join('\u0001');
+  if (S._personal && S._personalKey === key) return S._personal;
+  const u = W / 1080, margin = W * 0.035 + 28 * u;
+  const refOffset = total + S.verses.length * fs * 0.15 - fs * 1.5 + fs * 0.2;
+  let P;
+  for (const scale of [1, 0.85, 0.72, 0.6, 0.48]) {
+    const D = fitPersonal(c, ded, S, false, scale), G = fitPersonal(c, sig, S, true, scale);
+    const dGap = 42 * u * scale, sGap = 34 * u * scale;
+    const dTextH = D ? D.size + (D.lines.length - 1) * D.size * 1.22 : 0;
+    const topH = D ? dTextH + 18 * u * scale + dGap : 0;
+    const botH = G ? sGap + G.size + (G.lines.length - 1) * G.size * 1.22 : 0;
+    let y = base;
+    const verseTop = off => off - fs * 0.85;
+    const low = margin + topH + fs * 0.85;
+    const high = H - margin - botH - refOffset - (G ? fs * 0.12 : 0);
+    if (low <= high) y = clamp(base, low, high);
+    P = { y, ded: D, sig: G };
+    if (D) {
+      const top = verseTop(y) - topH;
+      D.ys = D.lines.map((_, i) => top + D.size + i * D.size * 1.22);
+      D.rule = top + dTextH + 18 * u * scale;
+    }
+    if (G) {
+      const top = y + refOffset + (G ? fs * 0.12 : 0) + sGap;
+      G.ys = G.lines.map((_, i) => top + G.size + i * G.size * 1.22);
+    }
+    if (low <= high) break;
+  }
+  S._personal = P; S._personalKey = key;
+  return P;
+}
+function drawPersonal(c, P, S, alpha){
+  c.save(); c.textBaseline = 'alphabetic'; c.globalAlpha = alpha;
+  const u = S.W / 1080;
+  if (P.ded) {
+    const D = P.ded, top = D.ys[0] - D.size;
+    const rx = Math.max(S.W * 0.30, ...D.lines.map(l => personalWidth(c, l, D.size, false) * 0.72));
+    c.save(); c.translate(S.W / 2, (top + D.rule) / 2); c.scale(rx, (D.rule - top) / 2 + 65 * u);
+    const g = c.createRadialGradient(0, 0, 0, 0, 0, 1);
+    g.addColorStop(0, 'rgba(6,4,3,0.58)'); g.addColorStop(0.55, 'rgba(6,4,3,0.34)'); g.addColorStop(1, 'rgba(6,4,3,0)');
+    c.fillStyle = g; c.fillRect(-1, -1, 2, 2); c.restore();
+  }
+  c.shadowColor = 'rgba(0,0,0,.95)'; c.shadowBlur = 14 * u;
+  if (P.ded) {
+    const D = P.ded;
+    c.textAlign = 'center'; c.fillStyle = '#f6ecd4'; c.font = personalFont(D.size, false);
+    D.lines.forEach((l, i) => c.fillText(l, S.W / 2, D.ys[i]));
+    c.shadowBlur = 0; c.strokeStyle = 'rgba(217,181,106,0.65)'; c.lineWidth = Math.max(1, S.W / 1080);
+    c.beginPath(); c.moveTo(S.W / 2 - S.W * 0.09, D.rule); c.lineTo(S.W / 2 + S.W * 0.09, D.rule); c.stroke();
+  }
+  if (P.sig) {
+    const G = P.sig, caps = true;
+    c.shadowBlur = 10 * S.W / 1080; c.textAlign = 'left'; c.fillStyle = '#f3dca6';
+    G.lines.forEach((l, i) => {
+      let x = S.W * 0.90 - personalWidth(c, l, G.size, caps);
+      for (const r of personalRuns(l, caps)) {
+        c.font = personalFont(G.size * r.k, caps);
+        c.fillText(r.t, x, G.ys[i]);
+        x += c.measureText(r.t).width;
+      }
+    });
+  }
+  c.restore();
+}
 function drawCard(c, S, o){
   o = o || {};
   const { W, H } = S, L = layoutCard(c, S), fs = L.fs;
   const lh = fs * 1.38, refH = fs * 1.5;
   const total = L.lines.reduce((a, l) => a + l.length * lh + refH, 0);
-  const top = S.to || S.note ? H * 0.06 : 0;
-  let y = (H - total) / 2 + fs * 0.9 + top * 0.5;
+  const P = cardPlacement(c, S);
+  let y = P.y;
   /* soft veil behind text for legibility on any background */
-  const vy0 = y - fs * 1.6, vy1 = y + total + fs * 0.4;
+  const vy0 = P.ded ? Math.min(y - fs * 1.6, P.ded.ys[0] - P.ded.size * 1.8) : y - fs * 1.6;
+  const vy1 = P.sig ? Math.max(y + total + fs * 0.4, P.sig.ys[P.sig.ys.length - 1] + P.sig.size) : y + total + fs * 0.4;
   const vk = [vy0, vy1, H].join(); let vg; if (S._vg && S._vgK === vk) vg = S._vg; else { vg = c.createLinearGradient(0, vy0 - H * 0.08, 0, vy1 + H * 0.08); S._vg = vg; S._vgK = vk; }
   vg.addColorStop(0, 'rgba(6,4,3,0)'); vg.addColorStop(0.18, 'rgba(6,4,3,0.50)'); vg.addColorStop(0.82, 'rgba(6,4,3,0.50)'); vg.addColorStop(1, 'rgba(6,4,3,0)');
   c.fillStyle = vg; c.fillRect(0, vy0 - H * 0.08, W, vy1 - vy0 + H * 0.16);
   c.textAlign = 'center'; c.textBaseline = 'alphabetic';
-  if (S.to || S.note) {
-    let yy = H * 0.085;
-    if (S.to) { c.font = '500 ' + Math.round(fs * 0.62) + 'px ' + SANS; c.fillStyle = '#f3dca6'; c.shadowColor = 'rgba(0,0,0,.8)'; c.shadowBlur = 12; c.fillText('To: ' + S.to, W / 2, yy); yy += fs * 0.9; }
-    if (S.note) { c.font = 'italic ' + Math.round(fs * 0.66) + 'px ' + SERIF; c.fillStyle = '#f6ecd4'; c.shadowColor = 'rgba(0,0,0,.8)'; c.shadowBlur = 12; c.fillText(S.note, W / 2, yy, W * 0.84); }
-    c.shadowBlur = 0;
-  }
+  if (P.ded || P.sig) drawPersonal(c, P, S, o.textAlpha == null ? 1 : o.textAlpha);
   const keys = S.keys || new Set();
   const revealP = o.inkP == null ? 1 : o.inkP;
   S.verses.forEach((v, vi) => {
@@ -165,7 +301,6 @@ function drawCard(c, S, o){
     c.fillText(v.label.toUpperCase() + '  \u00B7  KJV', W / 2, y + fs * 0.2); c.restore();
     y += refH;
   });
-  if (S.from) { c.save(); c.textAlign = 'center'; c.font = 'italic ' + Math.round(fs * 0.6) + 'px ' + SERIF; c.fillStyle = '#f3dca6'; c.shadowColor = 'rgba(0,0,0,.8)'; c.shadowBlur = 10; c.fillText('\u2014 ' + S.from, W / 2, Math.min(H * 0.94, y + fs * 0.6)); c.restore(); }
   /* thin gold frame */
   c.save(); c.strokeStyle = 'rgba(217,181,106,0.55)'; c.lineWidth = Math.max(2, W / 360); const m = W * 0.035; c.strokeRect(m, m, W - 2 * m, H - 2 * m); c.restore();
 }
@@ -198,8 +333,7 @@ function drawKeyGlowOnly(c, S, edge, amt){
   if (!amt) return;
   const { W, H } = S, L = layoutCard(c, S), fs = L.fs, lh = fs * 1.38, refH = fs * 1.5;
   const total = L.lines.reduce((a, l) => a + l.length * lh + refH, 0);
-  const top = S.to || S.note ? H * 0.06 : 0;
-  let y = (H - total) / 2 + fs * 0.9 + top * 0.5;
+  let y = cardPlacement(c, S).y;
   const keys = S.keys || new Set();
   c.font = fs + 'px ' + SERIF;
   S.verses.forEach((v, vi) => {
@@ -294,20 +428,21 @@ async function exportPng(S){
 }
 function download(blob, name){ const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1500); }
 async function copyText(t){ try { await navigator.clipboard.writeText(t); return true; } catch (e) { try { const ta = document.createElement('textarea'); ta.value = t; document.body.appendChild(ta); ta.select(); const ok = document.execCommand('copy'); ta.remove(); return ok; } catch (x) { return false; } } }
-async function shareOrDownload(blob, name, toast, link){
+async function shareOrDownload(blob, name, toast, link, text){
+  text = text || link;
   const file = new File([blob], name, { type: blob.type });
   if (navigator.share) {
     if (navigator.canShare && navigator.canShare({ files: [file] })) {
-      try { await navigator.share({ text: link, url: link, files: [file] }); return 'shared'; }
+      try { await navigator.share({ text, url: link, files: [file] }); return 'shared'; }
       catch (e) { if (e && e.name === 'AbortError') return 'cancel'; }
-      try { await navigator.share({ text: link, url: link }); download(blob, name); return 'shared-link'; }
+      try { await navigator.share({ text, url: link }); download(blob, name); return 'shared-link'; }
       catch (e) { if (e && e.name === 'AbortError') return 'cancel'; }
     } else {
-      try { await navigator.share({ text: link, url: link }); download(blob, name); return 'shared-link'; }
+      try { await navigator.share({ text, url: link }); download(blob, name); return 'shared-link'; }
       catch (e) { if (e && e.name === 'AbortError') return 'cancel'; }
     }
   }
-  download(blob, name); const ok = await copyText(link); toast(ok ? 'Saved ' + name + '. Link copied.' : 'Saved ' + name);
+  download(blob, name); const ok = await copyText(text); toast(ok ? 'Saved ' + name + '. Link copied.' : 'Saved ' + name);
   return 'downloaded';
 }
 /* ---------- UI ---------- */
@@ -391,20 +526,20 @@ async function openShare(){
   F.bgIdx = pickBg(f.id, selKey, F.bgs, false) || 0; F.selKey = selKey;
   const img = F.bgs.length ? await loadImg(F.bgs[F.bgIdx].file) : null;
   F.anim = LS.get('lw.shareAnim') !== '0';
-  F.S = { W: 1080, H: F.size === 'story' ? 1920 : 1350, verses: vs, img, mood: f.mood, keys: keyStems(f), to: '', note: '', from: '', reveal: revealId(), feeling: f };
+  F.S = { W: 1080, H: F.size === 'story' ? 1920 : 1350, verses: vs, img, mood: f.mood, keys: keyStems(f), to: '', from: savedSignature(), reveal: revealId(), feeling: f };
   renderShareUI();
 }
 function renderShareUI(){
-  const e = el(), S = F.S, rec = J('lw.shareTo', []);
+  const e = el(), S = F.S;
+  try { if (localStorage.getItem('lw.shareTo') !== null) localStorage.removeItem('lw.shareTo'); } catch (e) {}
   e.innerHTML = '<div class="feelwrap feelshare"><div class="feelhd"><button type="button" class="feelback" data-feelback aria-label="Back">\u2039</button><h2>Share image</h2><button type="button" class="feelx" data-feelclose aria-label="Close">' + X_SVG + '</button></div>'
     + '<div class="feelbody"><div class="feelprev"><canvas class="feelcv" width="' + S.W + '" height="' + S.H + '" aria-label="Preview"></canvas><button type="button" class="feelreplay" data-feelreplay aria-label="Replay preview" title="Replay">\u21bb</button></div>'
     + '<div class="feelopts"><div class="feelseg" role="group" aria-label="Size"><button type="button" class="fichip' + (F.size === 'post' ? ' on' : '') + '" data-feelsize="post">Post 4:5</button><button type="button" class="fichip' + (F.size === 'story' ? ' on' : '') + '" data-feelsize="story">Story 9:16</button></div>'
     + '<button type="button" class="fichip feeltog' + (F.anim ? ' on' : '') + '" data-feelanim aria-pressed="' + F.anim + '">Animated</button>'
     + '<button type="button" class="fichip feeltog' + (muted() ? '' : ' on') + '" data-feelmute aria-pressed="' + (!muted()) + '">' + (muted() ? 'Sound off' : 'Sound on') + '</button></div>'
     + '<p class="feellbl">Background</p><div class="feelbgrow"><div class="feelbgs">' + F.bgs.map((b, i) => '<button type="button" class="feelbg' + (i === F.bgIdx ? ' on' : '') + '" data-feelbg="' + i + '" aria-label="Background ' + (i + 1) + '"><img src="' + esc(b.file) + '" alt="" loading="lazy"></button>').join('') + '</div><button type="button" class="fichip" data-feelshuffle>Shuffle</button></div>'
-    + '<div class="feelpersonal"><label class="feellbl" for="feelto">To (optional)</label><input id="feelto" maxlength="28" list="feelrec" placeholder="A name" value="' + esc(S.to) + '"><datalist id="feelrec">' + rec.map(n => '<option value="' + esc(n) + '">').join('') + '</option></datalist>'
-    + '<label class="feellbl" for="feelnote">Short note (optional)</label><input id="feelnote" maxlength="48" placeholder="Thinking of you" value="' + esc(S.note) + '">'
-    + '<label class="feellbl" for="feelfrom">From (optional)</label><input id="feelfrom" maxlength="28" placeholder="Your name" value="' + esc(S.from) + '"></div>'
+    + '<div class="feelpersonal"><label class="feellbl" for="feelto">Dedication</label><input id="feelto" type="text" autocomplete="off" placeholder="Add a dedication (optional)" value="' + esc(S.to) + '">'
+    + '<label class="feellbl" for="feelfrom">Signature</label><input id="feelfrom" type="text" autocomplete="off" placeholder="Add a closing line (optional)" value="' + esc(S.from) + '"></div>'
     + '<div class="feelexp"><button type="button" class="btn gold" data-feelshare="auto">Share</button><button type="button" class="btn" data-feelexport="png">Save picture</button><button type="button" class="btn feelexanim" data-feelexport="video">Save video</button><button type="button" class="btn feelexanim" data-feelexport="gif">Save GIF</button></div>'
     + '<p class="dim tiny feelstat" aria-live="polite"></p></div></div>';
   syncAnimUI(); startPreview(true); e.scrollTop = 0;
@@ -423,12 +558,15 @@ function startPreview(playTone){
 function setBg(i){ F.bgIdx = i; const mem = J('lw.shareBg', {}); const fid = F.S.feeling.id; const m = mem[fid] || { last: -1, sel: {} }; m.sel[F.selKey] = i; m.last = i; mem[fid] = m; LS.set('lw.shareBg', JSON.stringify(mem));
   loadImg(F.bgs[i].file).then(im => { F.S.img = im; startPreview(false); });
   el().querySelectorAll('.feelbg').forEach((b, k) => b.classList.toggle('on', k === i)); }
-function rememberTo(){ const n = (F.S.to || '').trim(); if (!n) return; let r = J('lw.shareTo', []).filter(x => x.toLowerCase() !== n.toLowerCase()); r.unshift(n); LS.set('lw.shareTo', JSON.stringify(r.slice(0, 8))); }
+function rememberSignature(){ LS.set('lw.shareSignature', cleanPersonal(F.S.from)); }
 
 async function doExport(kind, share){
   const S = F.S, stat = el().querySelector('.feelstat');
   const say = m => { if (stat) stat.textContent = m; };
-  rememberTo();
+  rememberSignature();
+  const sharedBg = F.bgs[F.bgIdx];
+  const cardLink = share ? shareLink(S.verses.map(v => v.ref), S.feeling.verse ? '' : S.feeling.id, sharedBg ? String(sharedBg.file).split('/').pop().replace(/\.jpg$/i, '') : (document.documentElement.dataset.appTheme || 'classic')) : '';
+  const cardText = share ? window.LWShortLink.shareText(S.verses, cardLink) : '';
   try {
     say('Preparing\u2026');
     let out;
@@ -438,7 +576,7 @@ async function doExport(kind, share){
     const name = 'verses-' + S.feeling.id + '-' + (S.H > 1500 ? 'story' : 'post') + '.' + out.ext;
     window.LW_FEEL_LAST = { name, type: out.blob.type, size: out.blob.size };
     let result;
-    if (share) result = await shareOrDownload(out.blob, name, toastFn, shareLink(S.verses.map(v => v.ref), S.feeling.verse ? '' : S.feeling.id));
+    if (share) result = await shareOrDownload(out.blob, name, toastFn, cardLink, cardText);
     else { download(out.blob, name); result = 'downloaded'; }
     if (result === 'shared' || result === 'shared-link' || result === 'downloaded') {
       window.lw?.ach?.emit('verse:shared', { refs: (S.verses || []).map(v => v.ref), completed: true, action: result === 'downloaded' ? 'save' : 'share' });
@@ -487,7 +625,7 @@ async function applyMood(mood, keepBg){
   F.bgIdx = keepBg ? 0 : (pickBg(f.id, selKey, F.bgs, false) || 0);
   const img = F.bgs.length ? await loadImg(F.bgs[F.bgIdx].file) : null;
   const old = F.S || {};
-  F.S = { W: 1080, H: F.size === 'story' ? 1920 : 1350, verses: F.vv, img, mood, keys: new Set(), to: old.to || '', note: old.note || '', from: old.from || '', reveal: revealId(), feeling: f };
+  F.S = { W: 1080, H: F.size === 'story' ? 1920 : 1350, verses: F.vv, img, mood, keys: new Set(), to: old.to || '', from: F.S ? (old.from || '') : savedSignature(), reveal: revealId(), feeling: f };
 }
 async function openVerseShare(refs){
   refs = (Array.isArray(refs) ? refs : String(refs || '').split(',')).map(x => String(x).trim()).filter(Boolean);
@@ -520,7 +658,7 @@ function renderVerseShareUI(){
 }
 async function refreshVerseShare(mood, keepBg){
   F.sel = F.vv.map(v => v.ref);
-  const keep = { to: F.S && F.S.to, note: F.S && F.S.note, from: F.S && F.S.from };
+  const keep = { to: F.S && F.S.to, from: F.S && F.S.from };
   await applyMood(mood, keepBg); Object.assign(F.S, keep);
   renderVerseShareUI();
 }
@@ -713,10 +851,13 @@ async function deskAdd(ref, btn){
 }
 
 
-/* ---------- share links: https://qsentyou.github.io/living-word/v/?r=<ids>[&f=<feelingId>] ---------- */
+/* ---------- share links: https://qsentyou.github.io/v/<code>; legacy /living-word/v/?r=<ids>[&f=<feelingId>] remain readable ---------- */
 const SHARE_BASE = 'https://qsentyou.github.io/living-word/v/';
 const linkId = ref => { const [b, c, v, v2] = ref.split('.'); return b + '.' + c + '.' + v + (v2 ? '-' + v2 : ''); };
-function shareLink(refs, fid){ return SHARE_BASE + '?r=' + refs.map(linkId).join(',') + (fid ? '&f=' + encodeURIComponent(fid) : ''); }
+function shareLink(refs, fid, bg){
+  try { return window.LWShortLink.shortUrl({ refs: refs.map(linkId), feeling: fid || '', bg: bg || '' }); }
+  catch (e) { return SHARE_BASE + '?r=' + refs.map(linkId).join(',') + (fid ? '&f=' + encodeURIComponent(fid) : '') + (bg ? '&bg=' + encodeURIComponent(bg) : ''); }
+}
 const ALIAS = { GEN:'Gen', EXO:'Exod', LEV:'Lev', NUM:'Num', DEU:'Deut', JOS:'Josh', JDG:'Judg', RUT:'Ruth', '1SA':'1Sam', '2SA':'2Sam', '1KI':'1Kgs', '2KI':'2Kgs', '1CH':'1Chr', '2CH':'2Chr', EZR:'Ezra', NEH:'Neh', EST:'Esth', JOB:'Job', PSA:'Ps', PRO:'Prov', ECC:'Eccl', SNG:'Song', ISA:'Isa', JER:'Jer', LAM:'Lam', EZK:'Ezek', DAN:'Dan', HOS:'Hos', JOL:'Joel', AMO:'Amos', OBA:'Obad', JON:'Jonah', MIC:'Mic', NAM:'Nah', HAB:'Hab', ZEP:'Zeph', HAG:'Hag', ZEC:'Zech', MAL:'Mal', MAT:'Matt', MRK:'Mark', LUK:'Luke', JHN:'John', ACT:'Acts', ROM:'Rom', '1CO':'1Cor', '2CO':'2Cor', GAL:'Gal', EPH:'Eph', PHP:'Phil', COL:'Col', '1TH':'1Thess', '2TH':'2Thess', '1TI':'1Tim', '2TI':'2Tim', TIT:'Titus', PHM:'Phlm', HEB:'Heb', JAS:'Jas', '1PE':'1Pet', '2PE':'2Pet', '1JN':'1John', '2JN':'2John', '3JN':'3John', JUD:'Jude', REV:'Rev' };
 async function parseIds(r){
   await books(); const ok = [], bad = [];
@@ -733,7 +874,7 @@ async function parseIds(r){
   return { ok, bad };
 }
 const V = { open: false, retY: 0, refs: [] };
-async function openShared(r, fid){
+async function openShared(r, fid, bg){
   const e = el();
   if (!V.open && !F.open) V.retY = scrollY;
   if (!V.open) history.pushState(Object.assign({}, history.state || {}, { lw: 'app', panel: 1, shared: 1 }), '');
@@ -748,27 +889,46 @@ async function openShared(r, fid){
       : '<p class="sharedmiss">This shared link does not point to a verse we can show.</p>')
     + (bad.length && ok.length ? '<p class="dim tiny">Some parts of this link could not be read.</p>' : '')
     + '<div class="feelexp">' + (first ? '<a class="btn gold" data-sharedread href="#/read/' + first.ref.split('.').slice(0, 3).join('/') + '">Open in Reader</a><button type="button" class="btn" data-shareddesk data-desk-tr="KJV" data-desk-ref="' + esc(ok.map(v => v.ref.split('.').slice(0, 3).join('.')).join(';')) + '">+ Study Desk</button>' : '<a class="btn gold" data-sharedread href="#/">Go to Living Word</a>') + '</div></section></div></div>';
+  const api = window.LWShortLink;
+  if (bg && api && api.BACKGROUNDS.includes(bg)) {
+    const card = e.querySelector('.sharedcard');
+    card.dataset.sharedBg = bg;
+    const themes = { classic: ['#0a0c12', '#24283a'], 'grace-rose': ['#160d14', '#21131e'], 'radiant-crimson': ['#0a0a0c', '#3d101b'], campfire: ['#120d09', '#59260b'], stable: ['#140e0a', '#2a1c10'], heavens: ['#090d18', '#141c33'], 'still-waters': ['#0b1411', '#14241d'] };
+    if (themes[bg]) card.style.background = 'linear-gradient(135deg,' + themes[bg][0] + ',' + themes[bg][1] + ')';
+    else {
+      const mood = bg.replace(/-\d+$/, '');
+      card.style.background = 'linear-gradient(rgba(10,12,18,.72),rgba(10,12,18,.72)),url("art/share-bg/' + mood + '/' + bg + '.jpg") center/cover no-repeat #0a0c12';
+    }
+    card.style.color = '#fff8e8';
+    card.style.padding = '16px';
+    card.style.borderRadius = '12px';
+    card.querySelectorAll('.feelvt b').forEach(x => x.style.color = '#f0d399');
+    card.querySelectorAll('.feelvt small').forEach(x => x.style.color = '#e5dfd2');
+    card.querySelectorAll('.eyebrow').forEach(x => x.style.color = '#f0d399');
+    card.querySelectorAll('.dim').forEach(x => x.style.color = '#e5dfd2');
+  }
   V.refs = ok.map(v => v.ref);
   getAppVisit();
 }
 function closeShared(){ const e = el(); V.open = false; if (F.open) { F.step = 'find'; renderFind(); return; } e.hidden = true; e.innerHTML = ''; document.body.classList.remove('feelon'); scrollTo(0, V.retY); }
 function sharedFromHash(){
+  if (window.LWShortLink) window.LWShortLink.normalizeLocation();
   const h = location.hash || '';
   const m = /^#\/v\/([^?]*)(?:\?(.*))?$/.exec(h);
   if (m) {
     const q = new URLSearchParams(m[2] || ''); let r = m[1] || ''; try { r = decodeURIComponent(r); } catch (x) {}
     let f = q.get('f') || '';
     const rf = /^(.*?)&f=([^&]*)$/.exec(r); if (rf) { r = rf[1]; f = f || rf[2]; }
-    return { r, f };
+    return { r, f, bg: q.get('bg') || '' };
   }
   return null;
 }
 let lastShared = '';
-function checkShared(){ const x = sharedFromHash(); if (!x) { lastShared = ''; return; } const k = x.r + '|' + x.f; if (k === lastShared && V.open) return; lastShared = k; openShared(x.r, x.f); }
+function checkShared(){ const x = sharedFromHash(); if (!x) { lastShared = ''; return; } const k = x.r + '|' + x.f + '|' + (x.bg || ''); if (k === lastShared && V.open) return; lastShared = k; openShared(x.r, x.f, x.bg); }
 
 /* ---------- GET-THE-APP prompt (flags in store.js, both OFF by default) ---------- */
 let STORE = { android: { enabled: false, url: '' }, ios: { enabled: false, url: '' } };
-async function loadStore(){ try { const m = await import('./store.js?v=0.1.127-641b3d4b'); if (m.STORE) STORE = Object.assign(STORE, m.STORE); } catch (e) {} if (window.LW_STORE_TEST) STORE = window.LW_STORE_TEST; }
+async function loadStore(){ try { const m = await import('./store.js?v=0.1.128-cd22c65f'); if (m.STORE) STORE = Object.assign(STORE, m.STORE); } catch (e) {} if (window.LW_STORE_TEST) STORE = window.LW_STORE_TEST; }
 function platform(){ const ua = navigator.userAgent || ''; if (/android/i.test(ua)) return 'android'; if (/iphone|ipad|ipod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) return 'ios'; return ''; }
 function inApp(){ try { if (matchMedia('(display-mode: standalone)').matches || navigator.standalone === true) return true; } catch (e) {} return !!(window.LW_APP || window.LWNative || window.AndroidBridge || /LivingWordApp/i.test(navigator.userAgent || '')); }
 const GA_WEEK = 7 * 864e5;
@@ -890,7 +1050,7 @@ document.addEventListener('click', async ev => {
 document.addEventListener('submit', ev => { if (ev.target.closest('.vsaddf')) { ev.preventDefault(); addVerseFromInput(); return; } const f = ev.target.closest('.feelform'); if (!f) return; ev.preventDefault(); const q = f.querySelector('#feelq').value.trim(); if (q) runFind(q); }, true);
 document.addEventListener('input', ev => {
   const t = ev.target; if (!F.S || !F.open) return;
-  if (t.id === 'feelto') F.S.to = t.value.trim(); else if (t.id === 'feelnote') F.S.note = t.value.trim(); else if (t.id === 'feelfrom') F.S.from = t.value.trim(); else return;
+  if (t.id === 'feelto') F.S.to = t.value.trim(); else if (t.id === 'feelfrom') { F.S.from = t.value.trim(); rememberSignature(); } else return;
   if (!F.anim) startPreview(false);
 });
 document.addEventListener('keydown', ev => { if (F.open && ev.key === 'Escape') { ev.preventDefault(); backOne(); } });

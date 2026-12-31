@@ -37,7 +37,25 @@ export async function startTour(force){
   const row=el('div','grow');const show=el('a','btn','Show me');show.href=s.go;row.appendChild(show);
   const nx=el('button','btn ghost',i<G.tour.length-1?'Next':'Done');nx.type='button';nx.addEventListener('click',()=>{if(i<G.tour.length-1){i++;draw()}else end()});row.appendChild(nx);
   const sk=el('button','tskip','Skip tour');sk.type='button';sk.addEventListener('click',end);row.appendChild(sk);panel.appendChild(row)};
- const cleanup=()=>{document.removeEventListener('pointerdown',outside,true);document.removeEventListener('click',outsideClick,true);document.removeEventListener('keydown',key,true);removeEventListener('hashchange',end);if(tourCleanup===cleanup)tourCleanup=null;};
+ const place=()=>{if(tourEl!==panel)return;
+  const home=(location.hash||'#/')==='#/'||location.hash==='#';
+  const tiles=home&&C.view?C.view.querySelector('.h2tiles'):null;
+  if(tiles){
+   panel.classList.add('tour-inline');
+   const homeBox=tiles.closest('.h2e');
+   if(shortLandscape.matches&&homeBox){
+    const header=homeBox.querySelector(':scope > .h2hero');
+    if(header){if(panel.nextElementSibling!==header)header.insertAdjacentElement('beforebegin',panel)}
+    else if(homeBox.firstElementChild!==panel)homeBox.prepend(panel);
+   }else if(panel.nextElementSibling!==tiles)tiles.insertAdjacentElement('beforebegin',panel);
+  }else{
+   panel.classList.remove('tour-inline');
+   if(!panel.isConnected)document.body.appendChild(panel);
+  }
+ };
+ const observer=new MutationObserver(place);
+ shortLandscape.addEventListener('change',place);
+ const cleanup=()=>{observer.disconnect();shortLandscape.removeEventListener('change',place);document.removeEventListener('pointerdown',outside,true);document.removeEventListener('click',outsideClick,true);document.removeEventListener('keydown',key,true);removeEventListener('hashchange',end);if(tourCleanup===cleanup)tourCleanup=null;};
  function end(){if(tourEl!==panel)return;C.st.set('tour.done',true);C.st.set('tour.step',0);cleanup();panel.remove();tourEl=null;}
  function outside(e){if(tourEl===panel&&!panel.contains(e.target))end();}
  function outsideClick(e){
@@ -51,7 +69,8 @@ export async function startTour(force){
  document.addEventListener('keydown',key,true);
  addEventListener('hashchange',end);
  tourCleanup=cleanup;
- draw();
+ draw();place();
+ if(C.view)observer.observe(C.view,{childList:true,subtree:true});
 }
 export function tourOpen(){return !!tourEl}
 /* one-time hints in the Reader, shown in the page flow */
