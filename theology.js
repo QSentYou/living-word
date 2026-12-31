@@ -1,5 +1,5 @@
 /* Theology packs: glossary, walkthroughs (12), study paths (9), book intros (66/66 rich), word studies (67). All text set with textContent. */
-import { loadRichBookIntros, getOutlineForChapter, rangeHref, rangeLabel } from './wave2.js?v=0.1.91-bb157694';
+import { loadRichBookIntros, getOutlineForChapter, rangeHref, rangeLabel } from './wave2.js?v=0.1.92-13c2c26d';
 let C=null;const D={};
 export function initTheology(ctx){C=ctx}
 const j=async n=>D[n]||(D[n]=await (await fetch('data/theology/'+n+'.json')).json());
