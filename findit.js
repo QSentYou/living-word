@@ -17,7 +17,7 @@ export function createFindIt(C){
  const entry=async(sec,term)=>{const l=/[a-z]/i.test(term[0])?term[0].toUpperCase():'0';try{return (await memo(sec+l,()=>j('data/'+sec+'/'+l+'.json')))[term]||null}catch(e){return null}};
  const refTok=s=>esc(s).replace(/\[\[([^.\]]+)\.(\d+)\.(\d+)\|([^\]]*)\]\]/g,(m,b,c,v)=>'<a class="xlink" href="#/read/'+b+'/'+c+(+v?'/'+v:'')+'">'+m.split('|')[1].slice(0,-2)+'</a>');
 
- function shell(q){return '<section class="page fi"><p class="eyebrow">Search</p><h1 class="ptitle">Find It in the Bible</h1><form class="sform fif" role="search"><input id="sq" type="search" value="'+esc(q)+'" placeholder="Search a verse, feeling, dream, topic, person, or place..." autocomplete="off" enterkeyhint="search" aria-label="Find It in the Bible"><button class="btn gold" type="submit">Find</button></form><div class="fichips" aria-label="Starter searches">'+CHIPS.map(c=>'<button type="button" class="fichip" data-fiq="'+esc(c)+'">'+esc(c)+'</button>').join('')+'</div><p class="dim sinfo">'+(q?'Searching…':'Type a verse, a feeling, a dream, a topic, a person, or a place. Everything works offline.')+'</p><div class="sres fires"></div></section>'}
+ function shell(q){return '<section class="page fi fi-universal"><h1 class="ptitle">Search</h1><form class="sform fif" role="search"><input id="sq" type="search" value="'+esc(q)+'" placeholder="Search verses, people, feelings, and more" autocomplete="off" enterkeyhint="search" aria-label="Search everything"><button class="btn gold" type="submit">Search</button></form><p class="dim sinfo" aria-live="polite">'+(q?'Searching…':'')+'</p><div class="sres fires"></div></section>'}
 
  function analyze(q,ix){
   const core=stripStops(q,ix.stopPhrases||[]);
@@ -95,45 +95,238 @@ export function createFindIt(C){
    ...scs.map(s=>connCard('#/scene/'+s.id,'scene',s.title,'Living Scene',''))].join('');
   return cards?'<section class="fig" data-g="connected"><h2 class="h2 fih">People, Places &amp; Living Scenes</h2><div class="ficonn">'+cards+'</div></section>':'';
  }
+
+ const safe=(k,u,d)=>memo(k,()=>j(u)).catch(()=>d);
+ const local=k=>{try{return JSON.parse(localStorage.getItem(k)||'null')}catch(e){return null}};
+ const recent=()=>{const a=local('lw.recentSearches');return Array.isArray(a)?a.filter(x=>typeof x==='string'):[]};
+ function remember(q){q=String(q||'').trim();if(!q)return;try{const a=[q,...recent().filter(x=>x.toLowerCase()!==q.toLowerCase())].slice(0,8);localStorage.setItem('lw.recentSearches',JSON.stringify(a))}catch(e){}}
+ const section=(key,title,body,count)=>body?'<section class="fig" data-g="'+key+'"><h2 class="h2 fih">'+title+(count?' <small class="dim">'+count+'</small>':'')+'</h2>'+body+'</section>':'';
+ const flat=v=>Array.isArray(v)?v.map(flat).join(' '):v&&typeof v==='object'?Object.values(v).map(flat).join(' '):v==null?'':String(v);
+ const row=(href,title,sub)=>'<a class="usrow" href="'+href+'"><b>'+esc(title)+'</b>'+(sub?'<small>'+esc(sub)+'</small>':'')+'</a>';
+ const readHref=r=>{const a=String(r||'').replace(/\//g,'.').split('.');return a.length>=2?'#/read/'+a[0]+'/'+parseInt(a[1],10)+(a[2]?'/'+parseInt(a[2],10):''):'#/timeline'};
+ const clip=(s,n=150)=>{s=String(s||'').replace(/<[^>]*>/g,'');return s.length>n?s.slice(0,n-1).trimEnd()+'…':s};
+ const pick=(arr,score,n=6)=>arr.map(x=>[score(x),x]).filter(x=>x[0]>0).sort((a,b)=>b[0]-a[0]).slice(0,n).map(x=>x[1]);
+ let seq=0;
+
  async function run(q,root,alive){
-  const ix=await loadIX();const tr=C.trans()==='bsb'?'bsb':'kjv';const scenes=(C.scenes()||[]).filter(s=>s.status!=='draft');
+  const tr=C.trans()==='bsb'?'bsb':'kjv';
   const info=root.querySelector('.sinfo'),out=root.querySelector('.fires');
-  const ref=parseRef(q);
-  if(ref){const bk=await loadBook(tr,ref.b);if(!alive())return;const ch=bk.ch[ref.c-1]||[];let list=[];
-   if(ref.v){const end=ref.v2&&ref.c2===ref.c?Math.min(ref.v2,ch.length):ref.v;for(let v=ref.v;v<=Math.max(ref.v,end);v++)if(ch[v-1])list.push([ref.b,ref.c,v])}
-   else ch.forEach((t,i)=>{if(t)list.push([ref.b,ref.c,i+1])});
-   const html=(await Promise.all(list.slice(0,60).map(([b,c,v])=>renderVerse(b+'.'+c+'.'+v,tr)))).join('');
-   if(!alive())return;info.textContent=list.length?refLabel(ref.b,ref.c,ref.v)+(ref.v2?'–'+ref.v2:''):'That verse is not in '+refLabel(ref.b,ref.c)+'.';
-   out.innerHTML=html?'<section class="fig" data-g="verses"><h2 class="h2 fih">Matching Verses</h2>'+html+'</section>':'';linkAll(out);return}
-  const A=analyze(q,ix);const qn=norm(q);
-  if(!A.terms.length){info.textContent='Type a word or phrase to find it in the Bible.';out.innerHTML='';return}
-  const cs=ix.concepts.map(c=>[scoreConcept(c,A,qn),c]).filter(x=>x[0]>=20).sort((a,b)=>b[0]-a[0]).slice(0,6);
-  if(C.placesSync&&!C.placesSync().length&&C.placesLoad)await C.placesLoad();
-  const conn=connected(A,qn,scenes);
-  const [nvi,eai]=await Promise.all([loadLX('nave'),loadLX('easton')]);
-  const lx=[...nvi.map(t=>[lxScore(t,A),'nave',t]),...eai.map(t=>[lxScore(t,A),'easton',t])].filter(x=>x[0]>=8).sort((a,b)=>b[0]-a[0]||a[2].length-b[2].length).slice(0,8);
-  const nm=s=>{const t=norm(s),ts=stemText(s);let sc=0;if(A.core&&t===A.core)sc+=50;for(const w of A.stems)if(ts.includes(w))sc+=20;return sc};
-  const rel=[...scenes.map(s=>[nm(s.title),'scene',s]),...(C.people()||[]).map(p=>[Math.max(nm(p.name),...(p.names||[]).map(nm)),'person',p]),...(await C.places()).map(p=>[nm(p.name),'place',p])].filter(x=>x[0]>0).sort((a,b)=>b[0]-a[0]).slice(0,12);
-  const books=await Promise.all(META.books.map(b=>loadBook(tr,b.id).catch(()=>null)));if(!alive())return;
-  const prim=A.stems,syns=A.syn;const vr=[];
-  books.forEach((bk,bi)=>{if(!bk)return;bk.ch.forEach((ch,ci)=>ch.forEach((t,vi)=>{if(!t)return;const ws=stemText(t);let sc=0,ph=0,sh=0;for(const w of prim)if(ws.includes(w))ph++;for(const w of syns)if(ws.includes(w))sh++;if(!ph&&!sh)return;sc+=ph*10+sh*3;if(ph===prim.length)sc+=10;for(const w of syns)if(ws.includes(w))sc+=2;if(A.core.includes(' ')&&hasPhrase(norm(t),A.core))sc+=20;vr.push([sc,META.books[bi].id,ci+1,vi+1,t])}))});
-  vr.sort((a,b)=>b[0]-a[0]);const vtop=vr.slice(0,40);
-  const parts=[];
-  if(conn)parts.push(conn);
-  if(cs.length)parts.push('<section class="fig" data-g="curated"><h2 class="h2 fih">Topics, Feelings, Dreams &amp; Questions</h2>'+(await Promise.all(cs.map(x=>conceptCard(x[1],tr,scenes)))).join('')+'</section>');
-  if(lx.length)parts.push('<section class="fig" data-g="lx"><h2 class="h2 fih">Nave\'s Topical Bible &amp; Easton\'s Bible Dictionary</h2>'+(await Promise.all(lx.map(x=>lxItem(x[1],x[2])))).join('')+'</section>');
-  if(rel.length&&!conn)parts.push('<section class="fig" data-g="related"><h2 class="h2 fih">Related Scenes, People &amp; Places</h2><div class="fips">'+rel.map(([s,k,x])=>k==='scene'?pill('#/scene/'+x.id,x.title,'fisc'):k==='person'?pill('#/person/'+x.id,x.name,'fipe'):pill('#/map/'+x.id,x.name,'fipl')).join('')+'</div></section>');
-  if(vtop.length)parts.push('<section class="fig" data-g="verses"><h2 class="h2 fih">Matching '+tr.toUpperCase()+' Verses'+(vr.length>40?' <small class="dim">'+vr.length.toLocaleString()+' found · showing 40</small>':'')+'</h2>'+(await Promise.all(vtop.map(x=>renderVerse(x[1]+'.'+x[2]+'.'+x[3],tr)))).join('')+'</section>');
+  const sa=!!(C.standalone&&C.standalone());
+  const [ix,places,timeline,ws,glossary,sermons,classics,nvi,eai,books,ranked,fd]=await Promise.all([
+   loadIX().catch(()=>({concepts:[],synonyms:{}})),
+   sa?[]:Promise.resolve(C.places()).catch(()=>[]),
+   sa?null:safe('timeline-events','data/timeline-events.json',null),
+   sa?null:safe('us-words','data/theology/word-study.json',null),
+   sa?null:safe('us-glossary','data/theology/glossary.json',null),
+   !sa&&C.watchOn&&C.watchOn()?safe('us-watch','data/watch/index.json',null):null,
+   !sa&&C.watchOn&&C.watchOn()?safe('us-classics','data/watch/classics.json',null):null,
+   sa?[]:loadLX('nave').catch(()=>[]),
+   sa?[]:loadLX('easton').catch(()=>[]),
+   Promise.all(META.books.map(b=>loadBook(tr,b.id).catch(()=>null))),
+   window.LW_FEEL?window.LW_FEEL.rank(q).catch(()=>[]):[],
+   safe('us-feel','data/feelings.json',null)
+  ]);
   if(!alive())return;
-  out.innerHTML=parts.join('')||'<p class="dim">Nothing found for “'+esc(q)+'”. Try another word, a feeling, or a verse such as John 3:16.</p>';
-  info.textContent=parts.length?(cs.length+lx.length+rel.length+vtop.length)+' results for “'+q+'”'+(A.core&&A.core!==qn?' · looking for “'+A.core+'”':''):'No results for “'+q+'”.';
+  const ref=parseRef(q),A=analyze(q,ix),qn=norm(q);
+  const qst=words(q).map(stem);
+  const personal=/\b(i feel|i am feeling|im feeling|i am|im|i feel like|i need|help me|i cant|i cannot|my|me)\b/.test(qn);
+  const feelingsList=ref?[]:(ranked||[]);
+  const directFeeling=feelingsList.some(({f})=>[f.label,...(f.synonyms||[])].some(x=>norm(x)===qn));
+  const feelingFirst=feelingsList.length>0&&(personal||directFeeling);
+  let terms=A.stems;
+  if(feelingFirst&&feelingsList[0]){
+   const f=feelingsList[0].f;
+   const own=[f.label,...(f.synonyms||[])].flatMap(x=>norm(x).split(' ')).filter(x=>x.length>=3&&!FILLER.has(x)).map(stem);
+   // Keep the user's meaningful terms, removing generic feeling language.
+   terms=terms.filter(t=>!['feel','feeling','felt','help','cant','cannot','nerv','keep','stop'].includes(t));
+   if(!terms.length)terms=[...new Set(own)].slice(0,2);
+  }
+  if(ref)terms=words(refLabel(ref.b,ref.c,ref.v)).map(stem);
+  const match=(...fields)=>{
+   const all=fields.filter(x=>x!=null&&x!=='').map(flat);
+   if(!all.length||!terms.length)return 0;
+   const title=norm(all[0]),text=norm(all.join(' ')),ts=stemText(text);
+   if(ref)return (' '+text+' ').includes(' '+norm(refLabel(ref.b,ref.c,ref.v))+' ')?100:0;
+   let hit=0;
+   for(const w of terms)if(ts.some(x=>x===w||(w.length>=3&&x.startsWith(w))))hit++;
+   if(hit!==terms.length)return 0;
+   return 20+(title===qn?100:title.startsWith(qn)?30:0)+(norm(all.join(' ')).includes(qn)?10:0);
+  };
+  const nameOf=id=>(C.people()||[]).find(p=>p.id===id)?.name||id;
+  const placeMap=new Map();
+  for(const p of [...(Array.isArray(places)?places:[]),...((C.placesSync&&C.placesSync())||[])])if(p&&p.id)placeMap.set(p.id,p);
+
+  const people=sa?[]:pick(C.people()||[],p=>match(p.name,p.names,p.aliases),'');
+  const ppl=sa?[]:pick(C.people()||[],p=>match(p.name,p.names,p.aliases));
+  // Descriptions are secondary matches for people and places.
+  const ppl2=sa?[]:pick(C.people()||[],p=>match(p.name,p.names,p.aliases)||match(p.name,p.title,p.role)/2);
+  const pls=sa?[]:pick([...placeMap.values()],p=>match(p.name,p.aliases,p.names)||match(p.name,p.region)/2);
+  const scenes=sa?[]:pick((C.scenes()||[]).filter(s=>s.status!=='coming'&&s.status!=='draft'),s=>match(s.title)||match(s.title,s.summary,s.description,s.refs,(s.people||[]))/2);
+  const tl=pick((timeline&&timeline.events)||[],e=>match(e.name,e.label,(e.people||[]).map(nameOf)));
+  const sermonItems=[...((sermons&&sermons.videos)||[]).filter(v=>v&&/^[A-Za-z0-9_-]{11}$/.test(v.id||'')&&v.title&&!v.sample).map(v=>({...v,href:'#/watch/'+encodeURIComponent(v.id),by:v.speaker})),
+   ...((classics&&classics.sermons)||[]).filter(v=>v&&v.id&&v.title).map(v=>({...v,href:'#/watch/c/'+encodeURIComponent(v.id),by:v.preacher}))];
+  const sers=pick(sermonItems,v=>match(v.title,v.by,v.topics));
+
+  const notes=[];
+  const desk=local('lw_study_desk');
+  if(desk&&Array.isArray(desk.studies))for(const study of desk.studies){
+   for(const it of study.items||[]){
+    const text=[it.text,it.note,it.gloss].filter(x=>typeof x==='string'&&x).join(' ');
+    const title=it.label||(it.kind==='note'?'Study note':it.kind==='word'?(it.translit||it.code||'Word'):it.ref? C.refLabel(...refParts(it.ref)):study.name);
+    notes.push({title:title||study.name||'Study Desk',text,sub:study.name,href:'#/desk'});
+   }
+   if(!(study.items||[]).length&&study.name)notes.push({title:study.name,text:'',sub:'Study Desk',href:'#/desk'});
+  }
+  const vn=local('lw.notes')||{};
+  for(const [key,val] of Object.entries(vn))for(const n of Array.isArray(val)?val:[val]){
+   const t=typeof n==='string'?n:flat(n);
+   if(t)notes.push({title:safeRef(key),text:t,sub:'Verse note',href:readHref(key)});
+  }
+  const wn=local('lw.watchNotes')||{};
+  for(const [id,t] of Object.entries(wn))if(typeof t==='string'&&t){
+   const v=sermonItems.find(x=>x.id===id);
+   notes.push({title:v?'Sermon note: '+v.title:'Sermon note',text:t,sub:'Sermon note',href:v?v.href:'#/desk'});
+  }
+  const ns=pick(notes,n=>match(n.title,n.text,n.sub));
+
+  // Verses and references from both translations.
+  let direct=[];
+  if(ref){
+   const bk=books[META.books.findIndex(b=>b.id===ref.b)];
+   const ch=(bk&&bk.ch[ref.c-1])||[];
+   if(ref.v){const end=ref.v2&&ref.c2===ref.c?Math.min(ref.v2,ch.length):ref.v;for(let v=ref.v;v<=Math.max(ref.v,end);v++)if(ch[v-1])direct.push(ref.b+'.'+ref.c+'.'+v)}
+   else ch.forEach((t,i)=>{if(t)direct.push(ref.b+'.'+ref.c+'.'+(i+1))});
+  }
+  let vr=[];
+  if(!ref&&terms.length){
+   const other=tr==='bsb'?'kjv':'bsb';
+   const others=await Promise.all(META.books.map(b=>loadBook(other,b.id).catch(()=>null)));
+   if(!alive())return;
+   const syn=A.syn;
+   META.books.forEach((b,bi)=>{
+    const a=books[bi],z=others[bi];if(!a&&!z)return;
+    const len=Math.max(a?a.ch.length:0,z?z.ch.length:0);
+    for(let ci=0;ci<len;ci++){
+     const ac=(a&&a.ch[ci])||[],zc=(z&&z.ch[ci])||[];
+     for(let vi=0;vi<Math.max(ac.length,zc.length);vi++){
+      const t=ac[vi]||zc[vi];if(!t)continue;
+      const toks=cachedTokens(ac[vi]||'',zc[vi]||'',other+b.id+ci+'_'+vi+tr);
+      let ph=0,sh=0;
+      for(const w of terms)if(toks.has(w))ph++;
+      for(const w of syn)if(toks.has(w))sh++;
+      if(!ph&&!sh)continue;
+      let sc=ph*10+Math.min(sh,4)*3;
+      if(ph===terms.length)sc+=30;
+      if(ph===terms.length&&terms.length>1)sc+=10;
+      vr.push([sc,b.id+'.'+(ci+1)+'.'+(vi+1)]);
+     }
+    }
+   });
+   vr.sort((a,b)=>b[0]-a[0]);
+  }
+
+  const topicCandidates=[];
+  const cs=ref?[]:(ix.concepts||[]).map(c=>[scoreConcept(c,A,qn),c]).filter(x=>x[0]>=20&&(!feelingFirst||x[1].category!=='feeling')).sort((a,b)=>b[0]-a[0]).slice(0,6);
+  for(const [s,c] of cs)topicCandidates.push({s:s+10,title:c.title,html:'<details class="usdetail"><summary>'+esc(c.title)+' <small>'+esc(CATL[c.category]||c.category||'Topic')+'</small></summary><p>'+esc(c.summary||'')+'</p><div class="fips">'+(c.refs||[]).slice(0,4).map(r=>pill(readHref(r),safeRef(r),'')).join('')+'</div></details>'});
+  for(const t of (glossary&&glossary.terms)||[]){const s=match(t.term);if(s)topicCandidates.push({s:s+10,title:t.term,html:row('#/glossary/t/'+encodeURIComponent(t.id),t.term,clip(t.simple&&t.simple.text,110))})}
+  const lx=[...nvi.map(t=>[lxScore(t,A),'nave',t]),...eai.map(t=>[lxScore(t,A),'easton',t])].filter(x=>x[0]>=8&&!ref).sort((a,b)=>b[0]-a[0]||a[2].length-b[2].length).slice(0,6);
+  const seenTopics=new Set();
+  const topics=topicCandidates.sort((a,b)=>b.s-a.s).filter(t=>{const k=norm(t.title);if(seenTopics.has(k))return false;seenTopics.add(k);return true}).slice(0,6);
+  const topicHTML=topics.map(t=>t.html).join('')+(lx.length?'<div class="fips ustopics">'+lx.map(x=>pill('#/library/'+x[1]+'/'+encodeURIComponent(x[2]),x[2],'')).join('')+'</div>':'');
+
+  const wordHits=sa?[]:pick((ws&&ws.words)||[],w=>match(w.translit,w.english,w.aliases,w.strongs,w.lemma,w.id),5);
+  let wordsHTML=wordHits.map(w=>row('#/words/'+encodeURIComponent(w.id),(w.translit||w.id)+(w.lemma?' · '+w.lemma:''),w.english+' · '+w.strongs)).join('');
+  if(!ref&&qn&&!/\s/.test(qn)&&vr.length){
+   wordsHTML+=row('#','','');
+   wordsHTML=wordsHTML.slice(0,-row('#','','').length);
+   wordsHTML+='<a class="usrow" href="#/search/'+encodeURIComponent(q)+'" data-usverses><b>'+esc(q.trim())+'</b><small>'+vr.length.toLocaleString()+(vr.length===1?' matching verse':' matching verses')+' in KJV and BSB</small></a>';
+  }
+
+  let feelHTML='';
+  if(feelingsList.length){
+   const top=feelingsList[0];
+   const cards=[];
+   for(let i=0;i<Math.min(feelingsList.length,3);i++){
+    const f=feelingsList[i].f;
+    let vv='';
+    if(i===0){
+     vv=(await Promise.all((f.refs||[]).slice(0,2).map(async r=>{const a=r.split('.');const t=await verseText('kjv',r);return t?row(readHref(r),C.refLabel(a[0],+a[1],+a[2]),clip(t,170)):''}))).join('');
+    }
+    cards.push('<article class="usfeel"><div class="usfh"><b>'+esc(f.label)+'</b><span class="usfa"><button type="button" class="fip" data-usfeel="'+esc(f.id)+'">View verses</button>'+(i===0?'<button type="button" class="fip usgold" data-usfeel="'+esc(f.id)+'" data-usshare="1">Make share image</button>':'')+'</span></div>'+vv+'</article>');
+   }
+   feelHTML=cards.join('');
+  }
+
+  const verses=ref?direct:vr.map(x=>x[1]);
+  const vlim=ref?20:8;
+  const verseHTML=(await Promise.all(verses.slice(0,vlim).map(r=>renderVerse(r,tr)))).join('');
+  if(!alive())return;
+  let more='';
+  if(verses.length>vlim){
+   const extra=await Promise.all(verses.slice(vlim,40).map(r=>renderVerse(r,tr)));
+   more='<details class="usmore"><summary>Show '+(Math.min(40,verses.length)-vlim)+' more</summary>'+extra.join('')+'</details>';
+  }
+  if(!alive())return;
+
+  const G={};
+  G.feelings=section('feelings','Feelings',feelHTML);
+  G.verses=section('verses',ref?'Verses':'Matching Verses',verseHTML+more,verses.length?verses.length.toLocaleString():'');
+  G.people=section('people','People',ppl2.map(p=>row('#/person/'+p.id,p.name,p.title||p.role||'')).join(''));
+  G.places=section('places','Places',pls.map(p=>row('#/map/'+p.id,p.name,clip(p.region||p.desc||'',110))).join(''));
+  G.scenes=section('scenes','Scenes',scenes.map(s=>row('#/scene/'+s.id,s.title,'Living Scene')).join(''));
+  G.topics=section('topics','Topics',topicHTML);
+  G.words=section('words','Words',wordsHTML);
+  G.timeline=section('timeline','Timeline',tl.map(e=>row(e.refs&&e.refs.length?readHref(e.refs[0]):'#/timeline',e.name,[e.label,'Timeline'].filter(Boolean).join(' · '))).join('')+(tl.length?'<a class="usrow" href="#/timeline"><b>Open Timeline</b></a>':''));
+  G.sermons=section('sermons','Sermons',sers.map(v=>row(v.href,v.title,v.by||'')).join(''));
+  G.notes=section('notes','Study Desk &amp; Notes',ns.map(n=>row(n.href,n.title,clip([n.text,n.sub].filter(Boolean).join(' · '),160))).join(''));
+
+  let order=['verses','people','places','scenes','words','topics','timeline','sermons','notes','feelings'];
+  if(!ref){
+   if(ppl.some(p=>norm(p.name)===qn||(p.aliases||[]).some(a=>norm(a)===qn)))order=['people','scenes','places','timeline','verses','words','topics','sermons','notes','feelings'];
+   else if(pls.some(p=>norm(p.name)===qn))order=['places','scenes','timeline','people','verses','words','topics','sermons','notes','feelings'];
+   else order=['verses','topics','people','places','scenes','words','notes','timeline','sermons','feelings'];
+  }
+  if(feelingFirst)order=['feelings',...order.filter(k=>k!=='feelings')];
+  const html=order.map(k=>G[k]).join('');
+  out.innerHTML=html||'<p class="dim">Nothing found for “'+esc(q)+'”. Try another word, a feeling, or a verse such as John 3:16.</p>';
+  const visible=order.filter(k=>G[k]);
+  info.textContent=ref?(direct.length?refLabel(ref.b,ref.c,ref.v)+(ref.v2?'–'+ref.v2:''):'That verse is not in '+refLabel(ref.b,ref.c)+'.'):visible.length?visible.length+(visible.length===1?' group':' groups')+' of results for “'+q+'”':'';
   linkAll(out);
  }
+ function refParts(r){const a=String(r||'').split('.');return [a[0],+a[1],+a[2]||0]}
+ function safeRef(r){try{return C.refLabel(...refParts(r))}catch(e){return String(r)}}
+ const tokenCache=new Map();
+ function cachedTokens(a,b,k){let t=tokenCache.get(k);if(!t){t=new Set([...stemText(a),...stemText(b)]);tokenCache.set(k,t)}return t}
 
- async function show(q,root){const h=location.hash;root.innerHTML=shell(q);if(!q)return;try{await run(q,root,()=>location.hash===h&&root.isConnected)}catch(e){console.error(e);const i=root.querySelector('.sinfo');if(i)i.textContent='Search could not finish. Try again.'}}
+ async function empty(root,id){
+  const out=root.querySelector('.fires'),info=root.querySelector('.sinfo');
+  const d=await (window.LW_FEEL?window.LW_FEEL.list().catch(()=>[]):Promise.resolve([]));
+  if(id!==seq||!out.isConnected)return;
+  const rec=recent();
+  info.textContent='';
+  out.innerHTML=section('feeling-chips','How are you feeling?','<div class="fichips">'+(d.length?d:[{id:'anxious',label:'Anxious'}]).map(f=>'<button type="button" class="fichip" data-fiq="'+esc(f.label)+'">'+esc(f.label)+'</button>').join('')+'</div>')
+   +section('recent','Recent searches',rec.length?'<div class="fichips">'+rec.map(r=>'<button type="button" class="fichip" data-fiq="'+esc(r)+'">'+esc(r)+'</button>').join('')+'</div><button type="button" class="usclear" data-usclear>Clear recent searches</button>':'<p class="dim tiny">Your recent searches will appear here.</p>');
+ }
+ async function show(q,root){
+  const h=location.hash,id=++seq;root.innerHTML=shell(q);
+  if(!q){await empty(root,id);return}
+  remember(q);
+  try{await run(q,root,()=>id===seq&&location.hash===h&&root.isConnected)}
+  catch(e){console.error(e);const i=root.querySelector('.sinfo');if(i)i.textContent='Search could not finish. Try again.'}
+ }
 
+ document.addEventListener('input',e=>{
+  if(e.target.id!=='sq')return;
+  const root=document.getElementById('view');
+  if(!root||!root.querySelector('.fi-universal'))return;
+  if(!e.target.value.trim()){const id=++seq;empty(root,id)}
+ });
  document.addEventListener('click',async e=>{
-  const ch=e.target.closest('.fichip');if(ch){const q=ch.dataset.fiq;const inp=document.getElementById('sq');if(inp)inp.value=q;const h='#/search/'+encodeURIComponent(q);if(location.hash===h){C.rerun()}else location.hash=h;return}
+  const ch=e.target.closest('.fichip[data-fiq]');
+  if(ch&&ch.closest('.fi-universal')){const q=ch.dataset.fiq;remember(q);const h='#/search/'+encodeURIComponent(q);if(location.hash===h)C.rerun();else location.hash=h;return}
+  if(e.target.closest('[data-usclear]')){try{localStorage.removeItem('lw.recentSearches')}catch(x){}const root=document.getElementById('view');await empty(root,++seq);return}
+  const v=e.target.closest('[data-usverses]');if(v){e.preventDefault();document.querySelector('.fi-universal [data-g="verses"]')?.scrollIntoView({behavior:'smooth',block:'start'});return}
+  const f=e.target.closest('[data-usfeel]');if(f){e.preventDefault();if(window.LW_FEEL)await window.LW_FEEL.openFeeling(f.dataset.usfeel,f.dataset.usshare==='1');return}
   const b=e.target.closest('.filx');if(b){const nx=b.nextElementSibling;if(nx&&nx.classList.contains('fixinl')){nx.remove();b.setAttribute('aria-expanded','false');return}
    b.setAttribute('aria-expanded','true');const w=document.createElement('div');w.className='fixinl';w.innerHTML='<p class="dim tiny">Loading…</p>';b.after(w);w.innerHTML=await lxItem(b.dataset.lx,b.dataset.term);linkAll(w)}
  });

@@ -1,5 +1,5 @@
 /* QF-91 Living Word: "What I'm feeling" verse finder + share image (still + Dawn Break / Living Scene animation). Offline. */
-import { addToDesk, hasDeskItem } from './desk.js?v=0.1.93-20dff25c';
+import { addToDesk, hasDeskItem } from './desk.js?v=0.1.94-a2b2c813';
 
 const LS = { get(k){try{return localStorage.getItem(k)}catch(e){return null}}, set(k,v){try{localStorage.setItem(k,v)}catch(e){}} };
 const J = (k, d) => { try { const v = JSON.parse(LS.get(k)); return v == null ? d : v; } catch (e) { return d; } };
@@ -380,14 +380,7 @@ const F = { open: false, step: 'find', q: '', ranked: [], active: null, sel: [],
 function el(){ let e = document.getElementById('lwfeel'); if (e) return e; e = document.createElement('div'); e.id = 'lwfeel'; e.hidden = true; e.setAttribute('role', 'dialog'); e.setAttribute('aria-modal', 'true'); e.setAttribute('aria-label', "What I'm feeling"); document.body.appendChild(e); return e; }
 
 function entryBtn(cls){ return '<button type="button" class="feelent ' + cls + '" data-feelopen aria-label="What I\'m feeling"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><span>What I\'m feeling</span></button>'; }
-function placeEntries(){
-  const home = document.querySelector('#view .hh2');
-  if (home && !home.querySelector('.feelent')) { const v = home.querySelector('.votd'); const w = document.createElement('div'); w.innerHTML = entryBtn('feel-home'); (v || home.querySelector('.hcont') || home).insertAdjacentElement(v ? 'beforebegin' : 'afterend', w.firstChild); }
-  const fi = document.querySelector('#view .fi .fif');
-  if (fi && !fi.parentNode.querySelector('.feelent')) { const w = document.createElement('div'); w.innerHTML = entryBtn('feel-search'); fi.insertAdjacentElement('afterend', w.firstChild); }
-  const rl = document.querySelector('#view .reader .rlbar');
-  if (rl && !rl.querySelector('.feelent')) { const w = document.createElement('div'); w.innerHTML = entryBtn('rltog feel-reader'); const dk = rl.querySelector('.rltog.dk'); if (dk) dk.insertAdjacentElement('afterend', w.firstChild); else rl.appendChild(w.firstChild); }
-}
+function placeEntries(){}
 
 async function openFinder(){
   if (F.open) return;
@@ -511,7 +504,7 @@ function decorateDesk(root){
   if (document.body.classList.contains('standalone')) return;
   const scope = root && root.querySelectorAll ? root : document;
   scope.querySelectorAll('a[href^="#/read/"]').forEach(a => {
-    if (a.dataset.dkd || a.closest('#lwfeel') || a.closest('.reader .v') || a.classList.contains('home') || a.classList.contains('votd') || a.closest('#bnav')) return;
+    if (a.dataset.dkd || a.closest('#lwfeel') || a.classList.contains('usrow') || a.closest('.reader .v') || a.classList.contains('home') || a.classList.contains('votd') || a.closest('#bnav')) return;
     const m = REF_HREF.exec(a.getAttribute('href') || ''); if (!m) return;
     a.dataset.dkd = '1';
     const host = a.closest('.thref-hd,.xr,.fiv') || a.parentElement;
@@ -598,7 +591,7 @@ function checkShared(){ const x = sharedFromHash(); if (!x) { lastShared = ''; r
 
 /* ---------- GET-THE-APP prompt (flags in store.js, both OFF by default) ---------- */
 let STORE = { android: { enabled: false, url: '' }, ios: { enabled: false, url: '' } };
-async function loadStore(){ try { const m = await import('./store.js?v=0.1.93-20dff25c'); if (m.STORE) STORE = Object.assign(STORE, m.STORE); } catch (e) {} if (window.LW_STORE_TEST) STORE = window.LW_STORE_TEST; }
+async function loadStore(){ try { const m = await import('./store.js?v=0.1.94-a2b2c813'); if (m.STORE) STORE = Object.assign(STORE, m.STORE); } catch (e) {} if (window.LW_STORE_TEST) STORE = window.LW_STORE_TEST; }
 function platform(){ const ua = navigator.userAgent || ''; if (/android/i.test(ua)) return 'android'; if (/iphone|ipad|ipod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) return 'ios'; return ''; }
 function inApp(){ try { if (matchMedia('(display-mode: standalone)').matches || navigator.standalone === true) return true; } catch (e) {} return !!(window.LW_APP || window.LWNative || window.AndroidBridge || /LivingWordApp/i.test(navigator.userAgent || '')); }
 const GA_WEEK = 7 * 864e5;
@@ -668,6 +661,21 @@ addEventListener('popstate', ev => {
   closeAll(true);
 }, true);
 
+async function openFeelingFromSearch(id, share){
+  if (F.open) return;
+  const D = await feelings(); const f = D.feelings.find(x => x.id === id); if (!f) return;
+  await books();
+  F.open = true; F.step = 'find'; F.retY = scrollY; F.retFocus = document.activeElement;
+  history.pushState(Object.assign({}, history.state || {}, { lw: 'app', panel: 1, feel: 1 }), '');
+  const e = el(); e.hidden = false; document.body.classList.add('feelon');
+  F.q = ''; F.active = id; F.ranked = []; F.sel = [];
+  e.innerHTML = '<div class="feelwrap"><div class="feelhd"><button type="button" class="feelback" data-feelback aria-label="Back">\u2039</button><h2>' + esc(f.label) + '</h2><button type="button" class="feelx" data-feelclose aria-label="Close">' + X_SVG + '</button></div>'
+    + '<div class="feelbody"><p class="dim feelinfo"></p><div class="feelres"></div></div>'
+    + '<div class="feelbar" hidden><span class="feelcnt"></span><button type="button" class="btn gold feelmake" data-feelmake>Make share image</button></div></div>';
+  await paintResults();
+  if (share) { const vs = await versesFor(f); if (vs.length) { F.sel = [vs[0].ref]; await openShare(); } }
+}
+
 export function initFeelings(opts){
   if (opts && opts.toast) toastFn = opts.toast;
   books().catch(() => {});
@@ -676,5 +684,5 @@ export function initFeelings(opts){
   const mo = new MutationObserver(() => { placeEntries(); decorateDesk(document); });
   mo.observe(document.body, { childList: true, subtree: true });
   placeEntries(); decorateDesk(document);
-  window.LW_FEEL = { shareLink, openShared, rank: async q => rank(q, await feelings()), renderFrame, state: F, REVEALS, registerReveal, exportPng, exportGif, exportVideo };
+  window.LW_FEEL = { list: async () => (await feelings()).feelings, openFeeling: openFeelingFromSearch, shareLink, openShared, rank: async q => rank(q, await feelings()), renderFrame, state: F, REVEALS, registerReveal, exportPng, exportGif, exportVideo };
 }

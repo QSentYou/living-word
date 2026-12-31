@@ -66,12 +66,24 @@ async function exportNotes(fmt){await load();const o=notes();const ids=Object.ke
  const L=['Living Word: sermon notes',''];ids.forEach(id=>{const v=byId(id)||{};L.push((v.title||id)+(v.speaker?' ('+v.speaker+')':''));L.push(o[id]);L.push('')});dl(L.join('\n'),'text/plain','living-word-sermon-notes.txt')}
 export async function watchRoute(p){if(!watchOn()){C.view.innerHTML='<section class="page">'+C.top()+'<p class="dim" style="padding-top:40px">Watch is not available yet.</p></section>';return}
  if(p[1]==='c'&&p[2])await classic(decodeURIComponent(p[2]));else if(p[1])await player(decodeURIComponent(p[1]));else await hub()}
+/* Home sermon thumbnail: max resolution, then standard thumbnail, otherwise the existing dark box. */
+function homeThumb(box,id){
+ if(!box||!VID.test(id||''))return;
+ const img=new Image();img.alt='';img.decoding='async';img.className='wthumbimg';
+ let fallback=false;
+ const set=kind=>{img.src='https://i.ytimg.com/vi/'+encodeURIComponent(id)+'/'+kind+'.jpg'};
+ const fail=()=>{if(!fallback){fallback=true;set('hqdefault')}else{img.onload=img.onerror=null;img.remove()}};
+ img.onload=()=>{if(img.naturalWidth<=120){fail();return}box.prepend(img)};
+ img.onerror=fail;
+ set('maxresdefault');
+}
 /* Home card */
 export async function homeCard(){if(!watchOn())return;await load();if(!D.length)return;const home=location.hash||'#/';if(home!=='#/'&&home!=='#')return;const v=dayPick();const host=C.view.querySelector('a.votd');if(!host||C.view.querySelector('.wsod'))return;
- host.insertAdjacentHTML('afterend','<a class="wsod whomesod" href="#/watch/'+E(v.id)+'"><span class="wthumb" aria-hidden="true">'+PLAY+'</span><span><small class="eyebrow">Sermon of the day'+(v.sample?' \u00b7 Sample':'')+'</small><b>'+E(v.title)+'</b><small>'+meta(v)+'</small></span></a>')}
+ host.insertAdjacentHTML('afterend','<a class="wsod whomesod" href="#/watch/'+E(v.id)+'"><span class="wthumb" aria-hidden="true">'+PLAY+'</span><span><small class="eyebrow">Sermon of the day'+(v.sample?' \u00b7 Sample':'')+'</small><b>'+E(v.title)+'</b><small>'+meta(v)+'</small></span></a>');
+ homeThumb(C.view.querySelector('.whomesod .wthumb'),v.id)}
 /* Reader button, only when a sermon matches this chapter */
-export async function readerButton(b,c){if(!watchOn())return;await load();const m=D.filter(v=>matches(v,b,c));if(!m.length)return;const bar=C.view.querySelector('.rlbar');if(!bar||!bar.isConnected||C.view.querySelector('.wread'))return;
- bar.insertAdjacentHTML('beforeend','<a class="rltog wread" href="#/watch/chapter/'+E(b)+'/'+(+c)+'">'+PLAY+'Watch on this passage'+(m.length>1?' ('+m.length+')':'')+'</a>')}
+export async function readerButton(b,c){if(!watchOn())return;await load();const m=D.filter(v=>matches(v,b,c));if(!m.length)return;if(!location.hash.startsWith('#/read/'))return;
+ dispatchEvent(new CustomEvent('lw-reader-watch',{detail:{b,c:+c,html:'<a class="rtlink wread" href="#/watch/chapter/'+E(b)+'/'+(+c)+'">'+PLAY+'Watch on this passage'+(m.length>1?' ('+m.length+')':'')+'</a>'}}))}
 async function chapterList(b,c){await load();const m=D.filter(v=>matches(v,b,c));if(!m.length){location.replace('#/read/'+b+'/'+c);return}
  if(m.length===1){location.replace('#/watch/'+m[0].id);return}
  C.view.innerHTML='<section class="page watchp"><a class="xclose" href="#/read/'+E(b)+'/'+(+c)+'" aria-label="Close">'+C.I.x+'</a>'+C.top()+'<p class="eyebrow">Watch on this passage</p><h1 class="ptitle">'+E(C.refLabel(b,+c))+'</h1><div class="wgrid">'+m.map(v=>card(v,1)).join('')+'</div></section>'}
