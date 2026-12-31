@@ -1,6 +1,6 @@
 /* Living Word — Reader and teaching tools for Study Desk. All data stays on this device. */
-import { deskUI } from './desk2.js?v=0.1.112-8fe57ddd';
-import { localDate, formatDate, loadPassage, joinPassage, scriptureRef, fillTokens, validFill, emitStudy, prepareOutput, notesFor } from './desk-common.js?v=0.1.112-8fe57ddd';
+import { deskUI } from './desk2.js?v=0.1.113-fd23f829';
+import { localDate, formatDate, loadPassage, joinPassage, scriptureRef, fillTokens, validFill, emitStudy, prepareOutput, notesFor } from './desk-common.js?v=0.1.113-fd23f829';
 
 let C = null, getState = null, saveState = null;
 let reader = null;
@@ -249,6 +249,7 @@ function drawReaderUI() {
       + '<select class="dk2-input" data-lt-section aria-label="Section">' + sectionOptions(s, drawerSection) + '</select></div>'
       + '<div class="lt-actions">'
       + '<button type="button" class="dk2-btn gold" data-lt="add">Add to study</button>'
+      + '<button type="button" class="dk2-btn" data-lt-share="' + esc(JSON.stringify([selection.b + '.' + selection.c + '.' + selection.a + (selection.z > selection.a ? '-' + selection.z : '')])) + '">Share</button>'
       + '<button type="button" class="dk2-btn lt-drag" data-lt-drag aria-label="Drag passage into a section">⠿ Drag to section</button>'
       + '<button type="button" class="dk2-btn" data-lt="xref">Cross-references</button>'
       + '<button type="button" class="dk2-btn" data-lt="margin">Margin thought</button>'

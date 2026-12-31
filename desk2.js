@@ -2,8 +2,8 @@
  * Shelf, Study Editor, Bulk Ref Parser, Sections, Long-Press Drag Reorder,
  * Tap-to-Highlight Words, Cover Scene Picker, Export Sheet, and Slides Mode.
  */
-import { EXPORT_TEMPLATES, exportStudyPdf, exportStudyImages, ExportError } from './desk-export.js?v=0.1.112-8fe57ddd';
-import { localDate, formatDate, notesFor, defaultNotes, loadPassage, joinPassage, identifyPassage, scriptureRef, validFill, fillTokens, fillHtml, prepareOutput, emitStudy, matchesPassage } from './desk-common.js?v=0.1.112-8fe57ddd';
+import { EXPORT_TEMPLATES, exportStudyPdf, exportStudyImages, ExportError } from './desk-export.js?v=0.1.113-fd23f829';
+import { localDate, formatDate, notesFor, defaultNotes, loadPassage, joinPassage, identifyPassage, scriptureRef, validFill, fillTokens, fillHtml, prepareOutput, emitStudy, matchesPassage } from './desk-common.js?v=0.1.113-fd23f829';
 
 const SCTH = {
   'gen-1-creation':'creation','gen-2-eden':'eden','gen-4-cain-abel':'cain','gen-6-noah':'noah',
@@ -631,6 +631,7 @@ function renderShelf(C, api) {
     const art = sceneArtUrl(st.coverSceneId);
     const bgStyle = art ? ' style="background-image:url(' + esc(art) + ')"' : '';
     const count = (st.items || []).filter(i => i.kind !== 'section').length;
+    const shareRefs = (st.items || []).filter(i => (i.kind === 'verse' || i.kind === 'xref') && i.ref).slice(0, 3).map(i => String(i.ref));
     const dateStr = formatDate(st.date || Number(st.updated) || Date.now(), true);
     return '<article class="dk2-scard" data-sid="' + esc(st.id) + '">'
       + '<a class="dk2-scard-cover" href="#/desk/study/' + encodeURIComponent(st.id) + '"' + bgStyle + '>'
@@ -642,6 +643,7 @@ function renderShelf(C, api) {
       + '<div class="dk2-scard-foot">'
       + '<span class="dk2-scard-meta">' + count + (count === 1 ? ' item' : ' items') + ' · ' + esc(dateStr) + '</span>'
       + '<div class="dk2-scard-acts">'
+      + '<button type="button" class="dk2-btn desk-share" data-lt-share="' + esc(JSON.stringify(shareRefs)) + '" aria-label="Share ' + esc(st.name) + ' scriptures" title="Share">' + '<svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="18" cy="5" r="2.6"/><circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="19" r="2.6"/><path d="M8.3 10.7l7.4-4.4M8.3 13.3l7.4 4.4"/></svg>' + '</button>'
       + '<a class="dk2-btn" href="#/desk/slides/' + encodeURIComponent(st.id) + '" aria-label="Open Slides">Slides</a>'
       + '<button type="button" class="dk2-btn" data-dup="' + esc(st.id) + '">Duplicate</button>'
       + (d.studies.length > 1 ? '<button type="button" class="dk2-btn danger" data-del="' + esc(st.id) + '" aria-label="Delete study">Delete</button>' : '')
@@ -934,6 +936,7 @@ function renderCardHtml(it, idx, total, esc) {
     + '<span class="dk2-grip" data-grip aria-label="Drag to reorder">⋮⋮</span>'
     + '<span class="dk2-badge' + badgeCls + '">' + esc(badgeText) + '</span>'
     + refHtml
+    + ((it.kind === 'verse' || it.kind === 'xref') && it.ref ? '<button type="button" class="desk-share desk-card-share" data-lt-share="' + esc(JSON.stringify([String(it.ref)])) + '" aria-label="Share ' + esc(scriptureRef(it)) + '" title="Share">' + '<svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="18" cy="5" r="2.6"/><circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="19" r="2.6"/><path d="M8.3 10.7l7.4-4.4M8.3 13.3l7.4 4.4"/></svg>' + '</button>' : '')
     + '<button type="button" class="dk2-more" data-more="' + esc(it.id) + '" aria-label="Card actions">⋯</button>'
     + '</div>'
     + bodyHtml

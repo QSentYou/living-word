@@ -1,6 +1,6 @@
 /* Home epic redesign (feat/home-epic). Dresses the existing Home (.hh2) after app.js renders it.
    Reuses the shared living-scene FX engine (livingfx.js drawLoopFx) + the feelings Dawn-break reveal (LW_FEEL.REVEALS.dawn). Existing art only. */
-import { drawLoopFx } from './livingfx.js?v=0.1.112-8fe57ddd';
+import { drawLoopFx } from './livingfx.js?v=0.1.113-fd23f829';
 const ls = { get(k){ try { return localStorage.getItem(k) } catch (e) { return null } }, set(k, v){ try { localStorage.setItem(k, v) } catch (e) {} } };
 const reduced = () => { try { return matchMedia('(prefers-reduced-motion: reduce)').matches } catch (e) { return false } };
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -164,7 +164,7 @@ async function dress(hh){
  votd.addEventListener('click',()=>window.lw?.ach?.emit('votd:opened',{ref:votd.dataset.votd||votd.getAttribute('href')}));
  const vw = document.createElement('div'); vw.className = 'hcont h2vw'; hero.appendChild(vw); vw.appendChild(votd); /* .hcont wrapper: teach.js opens verse links as a preview, this lets the tap go straight to the Reader */
  const share = document.createElement('button'); share.type = 'button'; share.className = 'h2share'; share.setAttribute('aria-label', 'Share verse of the day'); share.title = 'Share'; share.innerHTML = SHARE_SVG;
- share.addEventListener('click', e => { e.preventDefault(); e.stopPropagation(); shareVotd(votd) });
+ share.addEventListener('click', e => { e.preventDefault(); e.stopPropagation(); const r = votd.dataset.votd; if (r && window.LW_FEEL && window.LW_FEEL.openVerseShare) window.LW_FEEL.openVerseShare(r); else shareVotd(votd) });
  hero.appendChild(share);
  hh.insertBefore(hero, hh.firstChild.nextSibling && hh.querySelector('.hht') ? hh.querySelector('.eyebrow') || hh.querySelector('.hht') : hh.firstChild);
  /* hide the old title block (moved into hero) */

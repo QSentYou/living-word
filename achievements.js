@@ -385,7 +385,10 @@ function enqueueUnlockToast(ach) {
   if (!toastBusy) nextUnlockToast();
 }
 
+const shareComposerOpen = () => document.body.classList.contains('feelon');
+let deferActiveUnlockToast = null;
 function nextUnlockToast() {
+  if (shareComposerOpen()) { toastBusy = false; return; }
   if (!toastQueue.length) { toastBusy = false; return; }
   toastBusy = true;
   const ach = toastQueue.shift();
@@ -448,9 +451,20 @@ function nextUnlockToast() {
   }
 
   let closed = false;
+  const defer = () => {
+    if (closed) return;
+    closed = true;
+    if (dustRaf) cancelAnimationFrame(dustRaf);
+    el.remove();
+    toastQueue.unshift(ach);
+    toastBusy = false;
+    deferActiveUnlockToast = null;
+  };
+  deferActiveUnlockToast = defer;
   const finish = () => {
     if (closed) return;
     closed = true;
+    if (deferActiveUnlockToast === defer) deferActiveUnlockToast = null;
     if (dustRaf) cancelAnimationFrame(dustRaf);
     el.classList.remove('in'); el.classList.add('out');
     setTimeout(() => { if (el.isConnected) el.remove(); nextUnlockToast(); }, 320);
@@ -458,6 +472,14 @@ function nextUnlockToast() {
   el.addEventListener('click', () => { finish(); if (location.hash !== '#/achievements') location.hash = '#/achievements'; });
   setTimeout(finish, 3800);
 }
+
+new MutationObserver(() => {
+  if (shareComposerOpen()) {
+    if (deferActiveUnlockToast) deferActiveUnlockToast();
+  } else if (!toastBusy && toastQueue.length) {
+    nextUnlockToast();
+  }
+}).observe(document.body, { attributes: true, attributeFilter: ['class'] });
 
 /* ---------- Cosmetic FX: Share Reveals (registered in feelings.js lw.shareReveal) ---------- */
 function registerShareReveals() {

@@ -1,6 +1,6 @@
-import { renderDesk2, migrateDeskState } from './desk2.js?v=0.1.112-8fe57ddd';
-import { emitStudy, identifyPassage } from './desk-common.js?v=0.1.112-8fe57ddd';
-import { findChainsForVerse, loadRichBookIntros, getOutlineForChapter, findParallelsForVerse, openCompareSheet, rangeHref, rangeLabel, rangeContains, findQuotationsForVerse, loadKjvPreview, openQuotationCompare } from './wave2.js?v=0.1.112-8fe57ddd';
+import { renderDesk2, migrateDeskState } from './desk2.js?v=0.1.113-fd23f829';
+import { emitStudy, identifyPassage } from './desk-common.js?v=0.1.113-fd23f829';
+import { findChainsForVerse, loadRichBookIntros, getOutlineForChapter, findParallelsForVerse, openCompareSheet, rangeHref, rangeLabel, rangeContains, findQuotationsForVerse, loadKjvPreview, openQuotationCompare } from './wave2.js?v=0.1.113-fd23f829';
 /* Wave 1 Theology UI: Reader Binder (Passage Study tabs), Word Lab, Strong\'s verse search, Study Desk (lw_study_desk). */
 let C = null;
 const DESK_KEY = 'lw_study_desk';
@@ -14,7 +14,7 @@ const NAVE_BY_REF = new Map();
 
 export function initDesk(ctx) {
   C = ctx;
-  import('./desk-teach.js?v=0.1.112-8fe57ddd').then(m => m.initTeachDesk(C, { getState: deskState, saveState: saveDesk }))
+  import('./desk-teach.js?v=0.1.113-fd23f829').then(m => m.initTeachDesk(C, { getState: deskState, saveState: saveDesk }))
     .catch(e => console.error('Study Desk tools could not load', e));
 }
 
@@ -850,6 +850,13 @@ function renderMhccForVerse(rows, b, c, v, refTok) {
   return html;
 }
 
+const PS_ICO = {
+  share: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="2.6"/><circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="19" r="2.6"/><path d="M8.3 10.7l7.4-4.4M8.3 13.3l7.4 4.4"/></svg>',
+  mark: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v16l-5-3.5L7 20z"/></svg>',
+  copy: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>',
+  desk: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/><path d="M18 16v5M15.5 18.5h5"/></svg>',
+  note: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v12l-4 4H5z"/><path d="M8 9h8M8 13h5"/></svg>'
+};
 export async function openPassageStudy(b, c, v, initialTab) {
   const key = b + '.' + c + '.' + v;
   const tr = C.trans() === 'side' ? 'kjv' : C.trans();
@@ -864,18 +871,19 @@ export async function openPassageStudy(b, c, v, initialTab) {
 
   const studyHtml = '<p class="vq">' + (C.linkNames ? C.linkNames(t, key) : esc(t)) + '</p>'
     + (sc ? '<div class="row"><a class="btn gold" href="#/scene/' + esc(sc.id) + '" data-vsb="' + esc(sc.id + '|' + b + '|' + c + '|' + v) + '">' + C.I.play + ' Watch ' + esc(sc.title) + '</a></div>' : '')
-    + '<h3 class="sh3">Highlight</h3><div class="swatches">'
+    + '<div class="psHL"><span class="sh3">Highlight</span><div class="swatches psdots">'
     + ['gold', 'rose', 'sky', 'sage'].map(n => '<button class="sw sw-' + n + (hl === n ? ' on' : '') + '" data-a="hl" data-c="' + n + '" aria-label="Highlight ' + n + '"></button>').join('')
-    + '<button class="btn sm" data-a="hl" data-c="">Clear</button></div>'
-    + '<div class="row l">'
-    + '<button class="btn" data-a="mark">' + (mk ? 'Remove bookmark' : 'Bookmark') + '</button>'
-    + '<button class="btn" data-a="copy">Copy verse</button>'
-    + '<button class="btn' + (inDesk ? ' on' : '') + '" data-ps-desk="verse">' + (inDesk ? 'In Study Desk' : '+ Study Desk') + '</button>'
+    + '<button class="psclear" data-a="hl" data-c="">Clear</button></div></div>'
+    + '<div class="psacts" role="group" aria-label="Verse actions">'
+    + '<button type="button" class="psact psshare" data-vshare="' + esc(key) + '" aria-label="Share this verse">' + PS_ICO.share + '<span>Share</span></button>'
+    + '<button type="button" class="psact" data-a="mark" aria-pressed="' + !!mk + '">' + PS_ICO.mark + '<span>' + (mk ? 'Bookmarked' : 'Bookmark') + '</span></button>'
+    + '<button type="button" class="psact" data-a="copy">' + PS_ICO.copy + '<span>Copy</span></button>'
+    + '<button type="button" class="psact' + (inDesk ? ' on' : '') + '" data-ps-desk="verse">' + PS_ICO.desk + '<span>' + (inDesk ? 'In Study Desk' : 'Study Desk') + '</span></button>'
+    + '<button type="button" class="psact" data-ps-note>' + PS_ICO.note + '<span>Note</span></button>'
     + '</div>'
     + '<h3 class="sh3">Notes' + (NL.length ? ' (' + NL.length + ')' : '') + '</h3>'
     + (NL.length ? '<div class="nlist">' + NL.map((x, i) => '<div class="nitem"><p>' + esc(x) + '</p><button class="btn sm" data-a="delnote" data-i="' + i + '" aria-label="Delete note ' + (i + 1) + '">Delete</button></div>').join('') + '</div>' : '')
-    + '<textarea id="note" rows="3" placeholder="Add a personal note on this verse…"></textarea>'
-    + '<div class="row l"><button class="btn gold" data-a="savenote">Save note</button></div>';
+    + '<div class="psnote"><textarea id="note" rows="2" placeholder="Add a personal note on this verse…" aria-label="New note"></textarea><button type="button" class="psok" data-a="savenote" aria-label="Save note" title="Save note">&#10003;</button></div>';
 
   const html = '<p class="eyebrow">' + esc(C.refLabel(b, c, v)) + ' · ' + tr.toUpperCase() + '</p>'
     + '<div class="pstabs" role="tablist" aria-label="Passage Study">'
@@ -888,6 +896,8 @@ export async function openPassageStudy(b, c, v, initialTab) {
     + '<div class="pstab-panel" data-panel="context"' + (activeTab !== 'context' ? ' hidden' : '') + '><p class="dim">Loading context &amp; cross-references…</p></div>';
 
   C.openSheet(html);
+  C.sheet.querySelector('.scard').classList.add('pssheet');
+  { const tl = C.sheet.querySelector('.pstabs'); if (tl) tl.style.setProperty('--ti', String(['study', 'words', 'commentary', 'context'].indexOf(activeTab))); }
   if(C.linkPlaces)C.sheet.querySelectorAll('.vq').forEach(q=>C.linkPlaces(q));/* QF-73: place links in Passage Study verse */
   C.sheet.dataset.key = key;
   C.sheet.dataset.text = t;
@@ -1191,6 +1201,7 @@ export async function openPassageStudy(b, c, v, initialTab) {
       btn.classList.toggle('on', on);
       btn.setAttribute('aria-selected', String(on));
     });
+    { const tl = C.sheet.querySelector('.pstabs'); if (tl) tl.style.setProperty('--ti', String(['study', 'words', 'commentary', 'context'].indexOf(tabId))); }
     C.sheet.querySelectorAll('[data-panel]').forEach(p => {
       p.hidden = p.dataset.panel !== tabId;
     });
@@ -1226,10 +1237,12 @@ export async function openPassageStudy(b, c, v, initialTab) {
         return;
       }
 
+      const nb = e.target.closest('[data-ps-note]');
+      if (nb) { const ta = C.sheet.querySelector('#note'); if (ta) { ta.scrollIntoView({ block: 'center', behavior: 'smooth' }); ta.focus({ preventScroll: true }); } return; }
       const dv = e.target.closest('[data-ps-desk="verse"]');
       if (dv) {
         const res = addToDesk({ kind: 'verse', ref: key, label: C.refLabel(b, c, v), text: t });
-        dv.textContent = 'In Study Desk';
+        dv.classList.add('on'); const sp = dv.querySelector('span'); if (sp) sp.textContent = 'In Study Desk'; else dv.textContent = 'In Study Desk';
         dv.classList.add('on');
         C.toast(res.added ? 'Saved to ' + res.studyName : 'Already in ' + res.studyName);
         return;

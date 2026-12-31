@@ -2469,3 +2469,57 @@ html body .thstep a{border-radius:8px!important;background:transparent!important
 /* Suspend the tour without losing its step while a scene is open. */
 body:has(.player:not([hidden])) aside.tour,body.playing aside.tour{display:none!important;visibility:hidden!important;pointer-events:none!important}
 html body .player .p-days{bottom:calc(68px + env(safe-area-inset-bottom))}
+
+/* QF-103 premium verse sheet (Passage Study) + share composer additions */
+#sheet .scard.pssheet > .x{background:transparent!important;border:0!important;box-shadow:none!important;width:44px!important;height:44px!important}
+#sheet .scard.pssheet > .x svg{stroke:#d9b56a!important;stroke-width:1.5!important}
+#sheet .scard.pssheet > .x:active{filter:drop-shadow(0 0 5px #d9b56a)}
+.pssheet .pstabs{position:relative;gap:0;margin:6px 44px 12px 0;padding:0;border-bottom:1px solid #d9b56a2e}
+.pssheet .pstab{flex:1 1 0;min-height:40px;padding:8px 6px 10px;border:0;border-radius:0;background:none;color:var(--dim,#b8ad95);font:500 13px/1.2 var(--sans);letter-spacing:.04em;transition:color .2s}
+.pssheet .pstab.on{background:none;border:0;color:#f5dea2}
+.pssheet .pstabs:after{content:"";position:absolute;left:0;bottom:-1px;height:2px;width:25%;border-radius:2px;background:linear-gradient(90deg,#f3dca6,#d9b56a);box-shadow:0 0 8px #d9b56a99;transition:transform .28s cubic-bezier(.2,.8,.2,1);transform:translateX(calc(var(--ti,0)*100%))}
+.pssheet .psHL{display:flex;align-items:center;gap:10px;margin:8px 0 4px}
+.pssheet .psHL .sh3{margin:0;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim,#b8ad95)}
+.pssheet .psdots{gap:2px}
+.pssheet .psdots .sw{position:relative;width:40px;height:40px;border:0;border-radius:50%;background:transparent!important;padding:0;cursor:pointer}
+.pssheet .psdots .sw:before{content:"";position:absolute;left:50%;top:50%;width:18px;height:18px;margin:-9px 0 0 -9px;border-radius:50%;background:var(--swc);box-shadow:0 0 10px var(--swc),inset 0 1px 2px #ffffff80}
+.pssheet .psdots .sw.on{border:0}
+.pssheet .psdots .sw.on:after{content:"";position:absolute;left:50%;top:50%;width:28px;height:28px;margin:-14px 0 0 -14px;border-radius:50%;border:1.5px solid var(--swc);box-shadow:0 0 8px var(--swc)}
+.pssheet .sw-gold{--swc:#e6c16a}.pssheet .sw-rose{--swc:#e58aa0}.pssheet .sw-sky{--swc:#79b8ee}.pssheet .sw-sage{--swc:#86c295}
+.pssheet .psclear{min-height:40px;padding:0 10px;border:0;background:none;color:var(--dim,#b8ad95);font:500 12px/1 var(--sans);cursor:pointer}
+.psacts{display:flex;align-items:stretch;gap:6px;margin:10px 0 4px}
+html body .pssheet .psact{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:52px;padding:6px 2px;border-radius:12px!important;border:1px solid #d9b56a59!important;background:linear-gradient(180deg,#ffffff12,#ffffff05)!important;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:#ecdcb4;font:500 10.5px/1.1 var(--sans);letter-spacing:.03em;cursor:pointer;box-shadow:inset 0 1px 0 #ffffff14!important;transition:box-shadow .15s,transform .1s}
+.pssheet .psact svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.pssheet .psact.psshare svg circle{fill:currentColor;stroke:none}
+.pssheet .psact span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+html body .pssheet .psact.psshare{flex:1.35 1 0;border-color:#f3dca6!important;background:linear-gradient(180deg,#f6e2b0,#d3a455)!important;color:#1d1406;box-shadow:0 0 18px #d9b56a66,inset 0 1px 0 #fff8!important;font-weight:600}
+.pssheet .psact.on,.pssheet .psact[aria-pressed="true"]{border-color:#d9b56acc!important;color:#f5dea2}
+.pssheet .psact:active{transform:scale(.97);box-shadow:0 0 14px #d9b56a88!important}
+.pssheet .psact.psshare:active{box-shadow:0 0 26px #f3dca6cc!important}
+.pssheet .psnote{position:relative;margin-top:6px}
+.pssheet .psnote textarea{width:100%;box-sizing:border-box;padding-right:52px}
+.pssheet .psok{position:absolute;right:4px;bottom:6px;width:44px;height:44px;display:grid;place-items:center;border:0;border-radius:50%;background:transparent;color:#d9b56a;font-size:22px;line-height:1;cursor:pointer}
+.pssheet .psok:active{filter:drop-shadow(0 0 6px #d9b56a)}
+html[data-color-mode="light"] .pssheet .psact{color:#6b4d14}
+html[data-color-mode="light"] .pssheet .psact.psshare{color:#1d1406}
+.vshare{display:inline-grid;place-items:center;min-width:40px;min-height:40px;padding:0;border:0;border-radius:8px;background:transparent;color:#d9b56a;cursor:pointer;vertical-align:middle}
+.vshare svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round}
+.vshare svg circle{fill:currentColor;stroke:none}
+.vsverses{margin:8px 0 2px}.vslist{list-style:none;margin:4px 0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.vslist li{display:inline-flex;align-items:center;gap:4px;min-height:32px;padding:0 4px 0 10px;border:1px solid #d9b56a55;border-radius:999px;color:#f3dca6;font:500 13px/1 var(--sans)}
+.vslist li:not(:has(.vsrm)){padding-right:10px}
+.vsrm{min-width:32px;min-height:32px;border:0;background:none;color:#d9b56a;font-size:18px;cursor:pointer}
+.vschip{min-height:40px;padding:0 12px;border-radius:999px;border:1px solid #d9b56a55;background:#ffffff08;color:#ecdcb4;font:500 13px/1 var(--sans);cursor:pointer}
+.vschip.on{background:#d9b56a33;border-color:#d9b56a;color:#f8e7bd;box-shadow:0 0 10px #d9b56a44}
+.vsadd{border-style:dashed}
+.vsaddf{display:flex;gap:6px;margin-top:4px}.vsaddf input{flex:1;min-width:0;min-height:40px;padding:0 10px;border-radius:8px;border:1px solid #d9b56a55;background:#0006;color:inherit;font:inherit}
+.vsmoods{display:flex;gap:6px;overflow-x:auto;padding:4px 0 8px;scrollbar-width:none}.vsmoods .vschip{flex:none}
+/* QF-103 highlight colours: gold, rose, sky, sage clearly distinct (stored keys unchanged) */
+.sw-rose{background:#e58aa0}.sw-sky{background:#79b8ee}.sw-sage{background:#86c295}
+.v.hl-rose{background:#e58aa040}.v.hl-sky{background:#79b8ee40}.v.hl-sage{background:#86c29540}
+html body .pssheet .psact{font-size:10px;letter-spacing:0;padding:6px 0}
+.pssheet .psact span{overflow:visible;text-overflow:clip}
+
+body.feelon #ach-toast-root{z-index:119;visibility:hidden}
+.desk-share{display:inline-flex;align-items:center;justify-content:center;min-width:40px;min-height:40px}
+.desk-card-share{border:0;background:transparent;color:inherit;cursor:pointer;margin-left:auto;border-radius:8px}
