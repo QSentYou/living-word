@@ -144,7 +144,7 @@
       "id": "ambience-flame",
       "category": "ambience",
       "title": "Pentecost Flame Page-Turn",
-      "description": "A brief warm amber veil when turning from one chapter to the next.",
+      "description": "Brief, gentle embers along the edges of the page when turning from one chapter to the next.",
       "unlockedBy": "book-gospels",
       "mode": "flame-turn"
     },

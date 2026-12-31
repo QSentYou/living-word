@@ -627,13 +627,162 @@ function syncReaderAmbience() {
   ambRaf = requestAnimationFrame(loop);
 }
 
+let flameStop = null;
+const flameMQ = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
+
 function maybeFlameTurn() {
-  if (!isRewardEnabled('ambience-flame') || REDUCE_MOTION()) return;
-  const el = document.createElement('div');
-  el.className = 'ach-flame-turn go';
-  el.setAttribute('aria-hidden', 'true');
-  document.body.appendChild(el);
-  setTimeout(() => el.remove(), 700);
+  if (flameStop) flameStop();
+  if (!isRewardEnabled('ambience-flame') || REDUCE_MOTION() || document.hidden) return;
+  const view = document.getElementById('view');
+  if (!view) return;
+
+  const before = view.querySelector('.reader');
+  const hash = location.hash;
+  let root = null, observer = null, timer = 0, ended = false;
+  let top = null, bottom = null;
+
+  const stop = () => {
+    if (ended) return;
+    ended = true;
+    clearTimeout(timer);
+    if (observer) observer.disconnect();
+    removeEventListener('hashchange', onNav);
+    removeEventListener('resize', stop);
+    removeEventListener('scroll', protect);
+    document.removeEventListener('visibilitychange', onHide);
+    if (flameMQ && flameMQ.removeEventListener) flameMQ.removeEventListener('change', onMotion);
+    if (root) root.remove();
+    root = null;
+    if (flameStop === stop) flameStop = null;
+  };
+  const onNav = () => { if (location.hash !== hash) stop(); };
+  const onHide = () => { if (document.hidden) stop(); };
+  const onMotion = () => { if (REDUCE_MOTION()) stop(); };
+
+  function protect() {
+    if (!root) return;
+    const v = view.querySelector('.reader .verses') || view.querySelector('.reader .v');
+    if (!v) return;
+    const t = v.getBoundingClientRect();
+    for (const edge of [top, bottom]) {
+      if (!edge) continue;
+      const y = +edge.dataset.y, h = +edge.dataset.h;
+      edge.style.visibility = t.top < y + h && t.bottom > y ? 'hidden' : '';
+    }
+  }
+
+  function start() {
+    if (ended || root) return;
+    if (observer) { observer.disconnect(); observer = null; }
+    clearTimeout(timer);
+    if (!isRewardEnabled('ambience-flame') || REDUCE_MOTION() || document.hidden) { stop(); return; }
+
+    const W = document.documentElement.clientWidth || innerWidth;
+    const H = innerHeight;
+    const reader = view.querySelector('.reader');
+    const verses = reader && (reader.querySelector('.verses') || reader.querySelector('.v'));
+    if (!reader || !verses) { stop(); return; }
+    const rr = reader.getBoundingClientRect(), tr = verses.getBoundingClientRect();
+    const x0 = Math.max(0, Math.ceil(rr.left));
+    const x1 = Math.min(W, Math.floor(rr.right));
+    const nav = document.getElementById('bnav');
+    let y1 = H;
+    if (nav && !nav.hidden && getComputedStyle(nav).display !== 'none') {
+      const nr = nav.getBoundingClientRect();
+      if (nr.height && nr.top > H / 2) y1 = Math.min(H, Math.floor(nr.top));
+    }
+
+    /* Side bands stay in the margins, one pixel clear of the text column. */
+    const band = W >= 600 ? 20 : 16;
+    const wideL = Math.max(0, x0 - Math.max(0, band - Math.floor(tr.left - x0)));
+    const wideR = Math.min(W, x1 + Math.max(0, band - Math.floor(x1 - tr.right)));
+    const leftEnd = Math.min(Math.floor(tr.left) - 1, wideL + band);
+    const rightStart = Math.max(Math.ceil(tr.right) + 1, wideR - band);
+    const lw = Math.max(0, leftEnd - wideL);
+    const rw = Math.max(0, wideR - rightStart);
+    const tb = 12;
+
+    const low = (navigator.hardwareConcurrency && navigator.hardwareConcurrency <= 4) ||
+      (navigator.deviceMemory && navigator.deviceMemory <= 4) ||
+      (navigator.connection && navigator.connection.saveData);
+    const div = low ? 2 : 1;
+
+    root = document.createElement('div');
+    root.className = 'ach-flame-turn go';
+    root.setAttribute('aria-hidden', 'true');
+    root.dataset.low = low ? '1' : '0';
+
+    let seed = 17;
+    const random = () => { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
+    const addEdge = (side, x, y, w, h, count) => {
+      if (w <= 0 || h <= 0) return null;
+      const e = document.createElement('div');
+      e.className = 'ach-flame-edge ach-flame-' + side;
+      e.style.left = x + 'px'; e.style.top = y + 'px';
+      e.style.width = w + 'px'; e.style.height = h + 'px';
+      e.dataset.y = String(y); e.dataset.h = String(h);
+      const vertical = side === 'l' || side === 'r';
+      for (let i = 0; i < count; i++) {
+        const p = document.createElement('i');
+        p.className = 'ach-ember';
+        const size = 6 + Math.round(random() * 4);
+        const along = (i + 0.25 + random() * 0.5) / count;
+        const across = 0.22 + random() * 0.3;
+        let px, py;
+        if (vertical) {
+          px = (side === 'l' ? across : 1 - across) * w;
+          py = along * h;
+        } else {
+          px = along * w;
+          py = (side === 't' ? across : 1 - across) * h;
+        }
+        p.style.left = (px - size / 2).toFixed(1) + 'px';
+        p.style.top = (py - size / 2).toFixed(1) + 'px';
+        p.style.width = p.style.height = size + 'px';
+        p.style.animationDelay = '-' + Math.round(random() * 120) + 'ms';
+        e.appendChild(p);
+      }
+      root.appendChild(e);
+      return e;
+    };
+
+    addEdge('l', wideL, 0, lw, y1, 10 / div);
+    addEdge('r', rightStart, 0, rw, y1, 10 / div);
+    top = addEdge('t', leftEnd, 0, rightStart - leftEnd, tb, 4 / div);
+    bottom = addEdge('b', leftEnd, y1 - tb, rightStart - leftEnd, tb, 4 / div);
+    protect();
+    addEventListener('scroll', protect, { passive: true });
+    root.addEventListener('animationend', e => { if (e.target === root) stop(); });
+    document.body.appendChild(root);
+    timer = setTimeout(stop, 540);
+  }
+
+  flameStop = stop;
+  addEventListener('hashchange', onNav);
+  addEventListener('resize', stop);
+  document.addEventListener('visibilitychange', onHide);
+  if (flameMQ && flameMQ.addEventListener) flameMQ.addEventListener('change', onMotion);
+
+  start();
+  if (ended) return;
+  /* If the incoming chapter has different margins, stop rather than risk covering it. */
+  observer = new MutationObserver(() => {
+    const now = view.querySelector('.reader');
+    if (!now) { stop(); return; }
+    if (now !== before) {
+      const v = now.querySelector('.verses');
+      if (v && root) {
+        const t = v.getBoundingClientRect();
+        for (const e of root.children) {
+          const x = parseFloat(e.style.left), w = parseFloat(e.style.width);
+          if ((e.classList.contains('ach-flame-l') && x + w > t.left) ||
+              (e.classList.contains('ach-flame-r') && x < t.right)) { stop(); return; }
+        }
+      }
+      protect();
+    }
+  });
+  observer.observe(view, { childList: true });
 }
 
 function triggerChapterEndFx(chKey) {
@@ -721,6 +870,7 @@ export function toggleReward(rewardId) {
     window.dispatchEvent(new CustomEvent('lw:hero-fx-change', { detail: { id: next ? rw.heroFxId : null } }));
   }
   if (rw.category === 'ambience') {
+    if (rw.id === 'ambience-flame' && !next && flameStop) flameStop();
     syncReaderAmbience();
   }
   return next;
