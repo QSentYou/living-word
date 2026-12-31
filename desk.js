@@ -1,6 +1,6 @@
-import { renderDesk2, migrateDeskState } from './desk2.js?v=0.1.115-e1cc7b06';
-import { emitStudy, identifyPassage } from './desk-common.js?v=0.1.115-e1cc7b06';
-import { findChainsForVerse, loadRichBookIntros, getOutlineForChapter, findParallelsForVerse, openCompareSheet, rangeHref, rangeLabel, rangeContains, findQuotationsForVerse, loadKjvPreview, openQuotationCompare } from './wave2.js?v=0.1.115-e1cc7b06';
+import { renderDesk2, migrateDeskState } from './desk2.js?v=0.1.116-f09d995b';
+import { emitStudy, identifyPassage } from './desk-common.js?v=0.1.116-f09d995b';
+import { findChainsForVerse, loadRichBookIntros, getOutlineForChapter, findParallelsForVerse, openCompareSheet, rangeHref, rangeLabel, rangeContains, findQuotationsForVerse, loadKjvPreview, openQuotationCompare } from './wave2.js?v=0.1.116-f09d995b';
 /* Wave 1 Theology UI: Reader Binder (Passage Study tabs), Word Lab, Strong\'s verse search, Study Desk (lw_study_desk). */
 let C = null;
 const DESK_KEY = 'lw_study_desk';
@@ -14,7 +14,7 @@ const NAVE_BY_REF = new Map();
 
 export function initDesk(ctx) {
   C = ctx;
-  import('./desk-teach.js?v=0.1.115-e1cc7b06').then(m => m.initTeachDesk(C, { getState: deskState, saveState: saveDesk }))
+  import('./desk-teach.js?v=0.1.116-f09d995b').then(m => m.initTeachDesk(C, { getState: deskState, saveState: saveDesk }))
     .catch(e => console.error('Study Desk tools could not load', e));
 }
 

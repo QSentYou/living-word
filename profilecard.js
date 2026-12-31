@@ -2,7 +2,6 @@ let RBP=null;
 function rbFor(q){ if(!RBP) RBP=fetch('data/role-backdrops.json').then(r=>r.json()).catch(()=>({role_to_backdrop:{},fallback:'household'})); return RBP.then(M=>{ if(q && (q.id==='timothy'||q.id==='titus'))return 'church'; if(!q) return M.fallback||'household'; const s=(M.role_to_backdrop||{})[q.role]||(M.role_to_backdrop||{})[q.title]||(M.role_to_backdrop||{})[q.label]||M.fallback||'household'; return /^[a-z]+$/.test(s)?s:'household'; }); }
 /* Profile card layout (approved mock, local). Rearranges the rendered profile; data stays in the card files. */
 const SCTH={'gen-1-creation':'creation','gen-2-eden':'eden','gen-4-cain-abel':'cain','gen-6-noah':'noah','gen-11-babel':'babel','gen-12-call-of-abram':'call-of-abram','gen-18-19-sodom':'sodom','gen-28-jacobs-ladder':'jacobs-ladder','gen-32-jacob-wrestles':'jacob-wrestles','exod-14-red-sea':'redsea','1sam-17-david-goliath':'goliath','gen-22-abraham-isaac':'isaac','gen-37-45-joseph':'joseph','exod-3-burning-bush':'burning-bush','exod-7-12-plagues-passover':'plagues-passover','exod-19-32-sinai-golden-calf':'sinai-golden-calf','matt-26-27-crucifixion':'crucifixion','john-20-resurrection':'resurrection','acts-19-ephesus':'ephesus','luke-2-nativity':'nativity','dan-6-daniel':'daniel','jonah-1-jonah':'jonah','josh-6-jericho':'jericho','josh-7-8-ai':'ai','judg-13-16-samson':'samson','ruth-1-4-ruth':'ruth','1sam-1-3-samuel-call':'samuel-call','1sam-16-david-anointed':'david-anointed','1kgs-3-8-solomon':'solomon','1kgs-18-elijah-carmel':'elijah-carmel','esth-2-8-esther':'esther','dan-3-fiery-furnace':'fiery-furnace','matt-3-4-baptism-temptation':'baptism-temptation','matt-14-feeding-walking-water':'feeding-walking-water','john-11-lazarus':'lazarus','acts-2-pentecost':'pentecost','acts-9-damascus-road':'damascus-road','rev-21-new-jerusalem':'new-jerusalem','acts-16-philippi-prison':'philippi-prison','acts-27-paul-shipwreck':'paul-shipwreck','judg-4-5-deborah':'deborah','judg-6-7-gideon':'gideon'};
-const GROUPS=[['Who they were',['Age','Build','Height']],['Face and hair',['Face','Hair','Beard','Skin']],['Dress and things',['Clothing','Props','Palette']],['Distinguishing marks',['Marks']]];
 const sceneCache=new Map();
 const h2=(t,cls)=>'<h2 class="h2'+(cls?' '+cls:'')+'">'+t+'</h2>';
 
@@ -18,22 +17,26 @@ function namePlate(stageEl){
   em.innerHTML='<span class="np-em" aria-hidden="true">'+(em.querySelector('svg')?em.querySelector('svg').outerHTML:'')+'</span><b class="np-name">'+esc(name)+'</b>'+(label?'<span class="np-stage">'+esc(label)+'</span>':'')+'<i class="np-rule" aria-hidden="true"></i>'+(cite?'<span class="np-cite">'+esc(cite)+'</span>':'');
 }
 function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+let cited=s=>/\d+:\d+/.test(String(s||''));
 function stageSpec(stageEl){
   const dl=[...stageEl.querySelectorAll('dl')].find(d=>!d.closest('.pcspec')); if(!dl||dl.dataset.pc) return;/* N2: never regroup our own .pcspec output */
-  const rows={}; const kids=[...dl.children];
-  for(let i=0;i<kids.length;i++){ if(kids[i].tagName==='DT'){ const dd=kids[i+1]; rows[kids[i].textContent.trim()]=dd?dd.innerHTML:''; } }
-  let html='';
-  const used=new Set(['Prompt tag']);
-  for(const [title,keys] of GROUPS){
-    const part=keys.filter(k=>rows[k]); if(!part.length) continue;
-    part.forEach(k=>used.add(k));
-    html+='<div class="pcgrp"><p class="pcgrp-h">'+title+'</p><dl>'+part.map(k=>'<div class="pcrow"><dt>'+k+'</dt><dd>'+rows[k]+'</dd></div>').join('')+'</dl></div>';
+  const main=[],art=[];
+  const artistic=new Set(['Build','Face','Hair','Beard','Skin','Clothing']);
+  const kids=[...dl.children];
+  for(let i=0;i<kids.length;i++){
+    if(kids[i].tagName!=='DT')continue;
+    const k=kids[i].textContent.trim(),dd=kids[i+1];
+    if(!dd||!dd.textContent.trim()||['Height','Palette','Prompt tag'].includes(k))continue;
+    const row='<div class="pcrow"><dt>'+esc(k)+'</dt><dd>'+dd.innerHTML+'</dd></div>';
+    if((artistic.has(k)||k==='Marks')&&!cited(dd.textContent))art.push(row);
+    else main.push(row);
   }
-  const rest=Object.keys(rows).filter(k=>!used.has(k));
-  if(rest.length) html+='<div class="pcgrp"><dl>'+rest.map(k=>'<div class="pcrow"><dt>'+k+'</dt><dd>'+rows[k]+'</dd></div>').join('')+'</dl></div>';
+  let html=main.length?'<div class="pcgrp"><dl>'+main.join('')+'</dl></div>':'';
+  const hair=stageEl.querySelector(':scope > .hairref');
+  if(art.length||hair)html+='<details class="pcgrp pcartist"><summary>Artist\'s portrayal</summary><p class="dim tiny">Artistic reconstruction; Scripture does not describe their appearance.</p><dl>'+art.join('')+'</dl></details>';
   dl.outerHTML='<div class="pcspec" data-pc="1">'+html+'</div>';
-  const spec=stageEl.querySelector('.pcspec');
-  spec.dataset.pc='1';
+  const spec=stageEl.querySelector('.pcspec');spec.dataset.pc='1';
+  if(hair)spec.querySelector('.pcartist').appendChild(hair);
 }
 
 async function sceneArt(id, load){
@@ -148,6 +151,7 @@ export async function dressProfile(ctx){
 
   // life-stage spec
   const st=sec.querySelector('.stage');
+  if(ctx.hasRef)cited=ctx.hasRef;
   if(st){ stageSpec(st); namePlate(st); new MutationObserver(()=>stageSpec(st)).observe(st,{childList:true}); new MutationObserver(()=>namePlate(st)).observe(st,{childList:true}); }
 
   // text blocks on dark-gold surfaces

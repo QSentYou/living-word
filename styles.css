@@ -2523,3 +2523,50 @@ html body .pssheet .psact{font-size:10px;letter-spacing:0;padding:6px 0}
 body.feelon #ach-toast-root{z-index:119;visibility:hidden}
 .desk-share{display:inline-flex;align-items:center;justify-content:center;min-width:40px;min-height:40px}
 .desk-card-share{border:0;background:transparent;color:inherit;cursor:pointer;margin-left:auto;border-radius:8px}
+
+/* Profile links and artist portrayal */
+html body section.profile a.pfl,
+html body section.profile a.pfl:visited,
+html body section.profile a.pfl:hover{
+ color:#d9b56a;text-decoration:underline solid #d9b56a;text-decoration-thickness:1px;text-underline-offset:3px;
+ display:inline;padding-top:10px;padding-bottom:10px;position:relative;cursor:pointer;border-radius:2px;
+}
+html body section.profile a.pfl:focus-visible{outline:2px solid #d9b56a;outline-offset:2px}
+html body section.profile a.pfl:active{background:#d9b56a24}
+section.profile .penr-body,section.profile .pcspec dd,section.profile .phero p{line-height:1.7}
+section.profile .penr a.penr-chip{min-height:40px}
+section.profile .penr summary{min-height:40px}
+.pcprof .pcartist{grid-column:1/-1}
+.pcprof .pcartist>summary{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:40px;cursor:pointer;list-style:none;color:#d9b56a;font-size:14px;font-weight:600}
+.pcprof .pcartist>summary::-webkit-details-marker{display:none}
+.pcprof .pcartist>summary::after{content:"+";font-size:18px;font-weight:400}
+.pcprof .pcartist[open]>summary::after{content:"−"}
+.pcprof .pcartist>summary:focus-visible{outline:2px solid #d9b56a;outline-offset:2px}
+.pcprof .pcartist>p{margin:4px 0 8px}
+.pcprof .pcartist figure{margin:10px 0 0}
+.pcprof .pcartist img{max-width:100%;height:auto}
+
+section.profile .timeline li > .pfl-timeline{flex:1;min-width:0;align-self:stretch;min-height:40px}
+html body section.profile a.pfl{padding-top:12px;padding-bottom:12px}
+html body section.profile a.pfl::after{content:"";position:absolute;left:50%;top:50%;width:max(100%,40px);height:40px;transform:translate(-50%,-50%)}
+html body section.profile .vlist a{min-height:40px;display:inline-flex;align-items:center}
+html body section.profile .pplc a.pfl{min-height:40px}
+
+html body section.profile a.pfl,
+html body section.profile a.pfl:visited,
+html body section.profile a.pfl:hover{
+ color:var(--pfl-gold,#d9b56a)!important;
+ text-decoration:underline solid var(--pfl-gold,#d9b56a)!important;
+ text-decoration-thickness:1px!important;
+ text-underline-offset:3px!important;
+}
+html[data-color-mode="light"] section.profile{--pfl-gold:#805b18}
+html body section.profile a.pfl-verse{white-space:nowrap}
+html body main#view section.page.profile a.pfl.pfl,
+html body main#view section.page.profile a.pfl.pfl:visited,
+html body main#view section.page.profile a.pfl.pfl:hover{
+ color:var(--pfl-gold,#d9b56a)!important;
+ text-decoration-line:underline!important;
+ text-decoration-style:solid!important;
+ text-decoration-color:var(--pfl-gold,#d9b56a)!important;
+}

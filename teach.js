@@ -1,6 +1,6 @@
-import {settingsRow as homeThemeRow} from './hometheme.js?v=0.1.115-e1cc7b06';
-import {themeSettingsSection} from './themes.js?v=0.1.115-e1cc7b06';
-import {ensureAchievementsData,rewardsSettingsSection,handleRewardsClick} from './achievements.js?v=0.1.115-e1cc7b06';
+import {settingsRow as homeThemeRow} from './hometheme.js?v=0.1.116-f09d995b';
+import {themeSettingsSection} from './themes.js?v=0.1.116-f09d995b';
+import {ensureAchievementsData,rewardsSettingsSection,handleRewardsClick} from './achievements.js?v=0.1.116-f09d995b';
 let C=null;
 const E=s=>C.esc(s);
 const XC=back=>'<a class="xclose" href="'+back+'" aria-label="Close">'+C.I.x+'</a>';

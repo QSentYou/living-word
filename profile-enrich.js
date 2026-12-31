@@ -1,5 +1,5 @@
 
-import {loadTreeLinks} from './treelinks.js?v=0.1.115-e1cc7b06';
+import {loadTreeLinks} from './treelinks.js?v=0.1.116-f09d995b';
 
 const V=new URL(import.meta.url).search;
 const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -93,7 +93,7 @@ export async function mountProfileEnrich(ctx){
    for(const [k,label] of [['tribe','Tribe'],['father','Father'],['mother','Mother'],['spouses','Spouse'],['children','Children'],['siblings','Siblings']]){
      const val=lin[k];
      const values=Array.isArray(val)?arr(val).filter(x=>txt(x)):txt(val)?[val]:[];
-     if(values.length)rows.push('<div><dt>'+label+'</dt><dd>'+values.map(v=>k==='tribe'?E(v):relative(v)).join(', ')+'</dd></div>');
+     if(values.length)rows.push('<div><dt>'+label+'</dt><dd'+(k==='tribe'?'':' data-pfl-explicit')+'>'+values.map(v=>k==='tribe'?E(v):relative(v)).join(', ')+'</dd></div>');
    }
    const refs=arr(lin.refs).map(ref).filter(Boolean);
    const node=tree.get(p.id);
