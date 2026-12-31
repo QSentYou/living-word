@@ -246,56 +246,45 @@ addEventListener('click', e => {
 }, true);
 /* BER-R2-005: close the verse preview on any route change */
 addEventListener('hashchange', () => { const vp = document.getElementById('vprev'); if (vp && !vp.hidden) { const x = vp.querySelector('[data-vpx]'); if (x) x.click(); else vp.hidden = true; } });
-/* BER-R2-004: hide the bug button on downward scroll; restore on upward scroll or after 1.5 s idle */
+/* Bug report button lives in a reserved slot of the bottom navigation. */
 (function () {
-  let q = 0, idle = 0, winLast = scrollY;
-  const last = new WeakMap();
-  function padding() {
-    for (const el of document.querySelectorAll('#view,#view *')) {
-      if (el.id !== 'view') {
-        if (el.scrollHeight <= el.clientHeight + 2 || el.clientHeight < 160) continue;
-        if (!/(auto|scroll)/.test(getComputedStyle(el).overflowY)) continue;
+  let q = 0;
+  function layout() {
+    const nav = document.getElementById('bnav');
+    const b = document.getElementById('bugbtn');
+    if (b && nav) {
+      const has = document.body.classList.contains('hasbnav') && !nav.hidden && getComputedStyle(nav).display !== 'none';
+      b.classList.toggle('bug-docked', has);
+      if (has) {
+        const nr = nav.getBoundingClientRect();
+        const h = nr.height || 55;
+        b.style.bottom = Math.max(0, Math.round(innerHeight - nr.bottom + (h - 40) / 2)) + 'px';
+        b.style.left = Math.round(nr.left + 2) + 'px';
+      } else {
+        b.style.bottom = ''; b.style.left = '';
       }
-      if (el.style.getPropertyValue('--bug-pad')) continue;
-      const cs = getComputedStyle(el);
-      const cur = parseFloat(cs.paddingBottom) || 0;
-      if (el.id === 'view' && cur >= 60) continue;
-      let need = 56;
-      if (el.id !== 'view') {
-        const r = el.getBoundingClientRect();
-        const b = document.getElementById('bugbtn');
-        if (!b) continue;
-        const br = b.getBoundingClientRect();
-        if (br.top >= r.bottom || br.bottom <= r.top) continue;
-        need = Math.ceil(Math.min(r.bottom, br.bottom) - br.top + 8);
-      }
-      el.style.setProperty('--bug-pad', Math.max(cur, need) + 'px');
-      el.style.paddingBottom = 'var(--bug-pad)';
+    }
+    for (const g of document.querySelectorAll('.bgrid')) {
+      const last = g.lastElementChild; if (!last) continue;
+      last.style.gridColumn = '';
+      const cols = getComputedStyle(g).gridTemplateColumns.split(' ').filter(Boolean).length;
+      if (cols > 1 && g.children.length % cols === 1) last.style.gridColumn = '1 / -1';
     }
   }
-  addEventListener('scroll', e => {
-    const t = e.target;
-    const win = t === document || t === window || t === document.documentElement || t === document.body;
-    if (!win && !(t instanceof Element)) return;
-    const y = win ? scrollY : t.scrollTop;
-    const prev = win ? winLast : (last.has(t) ? last.get(t) : 0);
-    const d = y - prev;
-    if (Math.abs(d) >= 3) {
-      if (win) winLast = y; else last.set(t, y);
-      const b = document.getElementById('bugbtn');
-      if (b) b.classList.toggle('bug-hidden', d > 0);
-    }
-    clearTimeout(idle);
-    idle = setTimeout(() => { const b = document.getElementById('bugbtn'); if (b) b.classList.remove('bug-hidden'); }, 1500);
-  }, { passive: true, capture: true });
-  const sched = () => { clearTimeout(q); q = setTimeout(padding, 250); };
-  addEventListener('hashchange', () => {
-    clearTimeout(idle);
-    const b = document.getElementById('bugbtn'); if (b) b.classList.remove('bug-hidden');
-    setTimeout(() => { winLast = scrollY; padding(); }, 400);
+  const sched = () => { clearTimeout(q); q = setTimeout(layout, 80); };
+  const mo = new MutationObserver(ms => {
+    if (ms.some(m => {
+      if (m.type !== 'childList') return m.target === document.body || m.target.id === 'bnav';
+      if (m.target.matches && m.target.matches('.bgrid')) return true;
+      return [...m.addedNodes].some(n => n.nodeType === 1 && (n.id === 'bugbtn' || n.id === 'bnav' || n.matches('.bgrid') || n.querySelector('#bugbtn,#bnav,.bgrid')));
+    })) sched();
   });
+  mo.observe(document.body, { childList: true, subtree: true });
+  mo.observe(document.body, { attributes: true, attributeFilter: ['class'] });
+  const nav = document.getElementById('bnav');
+  if (nav) mo.observe(nav, { attributes: true, attributeFilter: ['hidden', 'class'] });
+  else addEventListener('hashchange', () => { const n = document.getElementById('bnav'); if (n) mo.observe(n, { attributes: true, attributeFilter: ['hidden', 'class'] }); });
   addEventListener('resize', sched);
-  new MutationObserver(sched).observe(document.getElementById('view') || document.body, { childList: true, subtree: true });
-  padding();
-  setTimeout(padding, 800);
+  addEventListener('hashchange', () => setTimeout(layout, 300));
+  layout();
 })();

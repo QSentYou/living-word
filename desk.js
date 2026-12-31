@@ -1,7 +1,7 @@
-import { renderDesk2, migrateDeskState } from './desk2.js?v=0.1.130-4a6f4d57';
-import { initDeskToggle, deskChangeSource } from './desk-toggle.js?v=0.1.130-4a6f4d57';
-import { emitStudy, identifyPassage } from './desk-common.js?v=0.1.130-4a6f4d57';
-import { findChainsForVerse, loadRichBookIntros, getOutlineForChapter, findParallelsForVerse, openCompareSheet, rangeHref, rangeLabel, rangeContains, findQuotationsForVerse, loadKjvPreview, openQuotationCompare } from './wave2.js?v=0.1.130-4a6f4d57';
+import { renderDesk2, migrateDeskState } from './desk2.js?v=0.1.130-2c337d61';
+import { initDeskToggle, deskChangeSource } from './desk-toggle.js?v=0.1.130-2c337d61';
+import { emitStudy, identifyPassage } from './desk-common.js?v=0.1.130-2c337d61';
+import { findChainsForVerse, loadRichBookIntros, getOutlineForChapter, findParallelsForVerse, openCompareSheet, rangeHref, rangeLabel, rangeContains, findQuotationsForVerse, loadKjvPreview, openQuotationCompare } from './wave2.js?v=0.1.130-2c337d61';
 /* Wave 1 Theology UI: Reader Binder (Passage Study tabs), Word Lab, Strong\'s verse search, Study Desk (lw_study_desk). */
 let C = null;
 const DESK_KEY = 'lw_study_desk';
@@ -17,7 +17,7 @@ export function initDesk(ctx) {
   C = ctx;
   const beginToggle = () => initDeskToggle(C, { getState: deskState, saveState: saveDesk });
   if (document.body) beginToggle(); else document.addEventListener('DOMContentLoaded', beginToggle, { once: true });
-  import('./desk-teach.js?v=0.1.130-4a6f4d57').then(m => m.initTeachDesk(C, { getState: deskState, saveState: saveDesk }))
+  import('./desk-teach.js?v=0.1.130-2c337d61').then(m => m.initTeachDesk(C, { getState: deskState, saveState: saveDesk }))
     .catch(e => console.error('Study Desk tools could not load', e));
 }
 

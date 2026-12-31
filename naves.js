@@ -409,8 +409,8 @@ export async function navesTopic(id) {
       + (headSee ? itemHtml(s.head) : verseRows(s.head.refs) ? '<div class="nvitem nvheadacts">' + verseRows(s.head.refs) + '</div>' : '') + items + '</details>';
   }).join('');
   v.innerHTML = '<section class="page pset nvpage nvtopic">' + XBTN('#/library/nave') + '<p class="eyebrow">Nave\'s Topical Bible' + (catLabel ? ' · ' + esc(catLabel) : '') + '</p><h1 class="display sm">' + esc(displayTitle(term)) + '</h1>'
-    + '<div class="nvtoolbar">' + (all.length ? '<button type="button" class="nvall" data-desk-ref="' + esc(all.join(';')) + '">Add all to Study Desk</button>' : '') + link + '<span class="dim nvcount">' + all.length + (all.length === 1 ? ' reference' : ' references') + '</span></div>'
-    + '<div class="nvsecs">' + body + '</div>'
+    + '<div class="nvtoolbar">' + (all.length ? '<button type="button" class="nvall" data-desk-ref="' + esc(all.join(';')) + '">Add all to Study Desk</button>' : '') + link + '<span class="dim nvcount">' + (all.length ? all.length + (all.length === 1 ? ' reference' : ' references') : 'See also') + '</span></div>'
+    + ((all.length || secs.some(s => [s.head].concat(s.items).some(it => it && (it.sees || !/^(see( also)?)?$/i.test((it.text || '').trim()))))) ? '<div class="nvsecs">' + body + '</div>' : '')
     + (related.length ? '<h2 class="h2 nvrelh">Related topics</h2><div class="nvrelated">' + related.map(t => '<a class="nvlink nvrel" href="' + topicHref(t) + '">' + esc(displayTitle(t)) + '</a>').join('') + '</div>' : '')
     + '<p class="dim tiny nvfoot">Nave\'s Topical Bible (Orville J. Nave, 1896), public domain, via CCEL.</p></section>';
   v.querySelectorAll('details.nvsec').forEach(d => d.addEventListener('toggle', () => { (S.open[term] ||= {})[d.dataset.i] = d.open; }));

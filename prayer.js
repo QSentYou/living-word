@@ -283,7 +283,18 @@ async function renderSongs(kind, q) {
   view().innerHTML = shell(kind, body, '#/');
   const input = document.getElementById('phq');
   input.addEventListener('input', () => renderSuggest(input.value, songKind));
-  input.form.addEventListener('submit', e => { e.preventDefault(); renderSuggest(input.value, songKind); });
+  input.form.addEventListener('submit', e => {
+    e.preventDefault();
+    renderSuggest(input.value, songKind);
+    if (!input.value.trim()) {
+      const box = document.getElementById('ph-suggest');
+      if (box) {
+        box.innerHTML = '<p class="phnone">Enter a title, writer, feeling or verse to search.</p>';
+        box.hidden = false;
+      }
+      input.focus();
+    }
+  });
 }
 
 const DESK_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 5.5v15"/><path d="M12 7v6M9 10h6"/></svg>';

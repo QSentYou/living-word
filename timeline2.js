@@ -1,5 +1,5 @@
 /* Timeline redesign (focus view). Uses only data/timeline-events.json, data/chrono.json, existing cited data and existing art. */
-import {loadRoles,roleOfPerson,roleBadge,roleText} from './familytree.js?v=0.1.130-4a6f4d57';
+import {loadRoles,roleOfPerson,roleBadge,roleText} from './familytree.js?v=0.1.130-2c337d61';
 let C=null,D=null,EV=[],ERAS=[],THB={},PLACES={},TREE={},CAT={},PE={},BATTLES=[],NOTES=[],OUTLINES={},BOOKS={},KJV={};
 const E=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;','\'':'&#39;'}[c]));
 const RM=matchMedia('(prefers-reduced-motion: reduce)');
@@ -314,7 +314,7 @@ document.addEventListener('click',e=>{
  const pg=e.target.closest('.tl2page');
  if(!pg){const g=e.target.closest('.tl2peek [data-tlgo]');if(g){closePeek();history.back();setTimeout(()=>go(+g.dataset.tlgo),0)}return}
  if(swiped){swiped=false;e.preventDefault();e.stopPropagation();return} if(lpFired&&e.target.closest('.tl2card')){lpFired=false;e.preventDefault();return}
- const g=e.target.closest('[data-tlgo]');if(g){if(g.disabled)return;go(+g.dataset.tlgo);return}
+ const g=e.target.closest('[data-tlgo]');if(g){if(g.disabled)return;if(g.matches('.ftcrumbs .ftcr')&&g===g.parentElement.querySelector('.ftcr')&&+g.dataset.tlgo===S.i){location.hash='#/explore';return}go(+g.dataset.tlgo);return}
  const m=e.target.closest('[data-tlera]');if(m){const i=EV.findIndex(ev=>ev.era===m.dataset.tlera);if(i>=0)go(i);return}
  const t=e.target.closest('[data-tltoggle]');if(t){S.lanes=!S.lanes;t.setAttribute('aria-pressed',String(S.lanes));t.textContent=S.lanes?'Focus':'Lanes';const fw=pg.querySelector('.tl2fw');fw.hidden=S.lanes;const lw=pg.querySelector('.tl2lanes');if(S.lanes&&!lw)pg.querySelector('.tl2mini').insertAdjacentHTML('beforebegin',lanesHTML());if(!S.lanes&&lw)lw.remove();updateScrub(S.i);scrollLanes();return}
  const l=e.target.closest('[data-tllane]');if(l){const k=l.dataset.tllane;S.laneSet[k]=!S.laneSet[k];pg.querySelector('.tl2lanes').outerHTML=lanesHTML();scrollLanes();return}

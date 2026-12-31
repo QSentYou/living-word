@@ -1,6 +1,6 @@
-import {drawLoopFx,MOOD_FX,LOOP_S as FX_LOOP_S} from './livingfx.js?v=0.1.130-4a6f4d57';
+import {drawLoopFx,MOOD_FX,LOOP_S as FX_LOOP_S} from './livingfx.js?v=0.1.130-2c337d61';
 /* QF-91 Living Word: "What I'm feeling" verse finder + share image (still + Dawn Break / Living Scene animation). Offline. */
-import { addToDesk, hasDeskItem } from './desk.js?v=0.1.130-4a6f4d57';
+import { addToDesk, hasDeskItem } from './desk.js?v=0.1.130-2c337d61';
 
 const LS = { get(k){try{return localStorage.getItem(k)}catch(e){return null}}, set(k,v){try{localStorage.setItem(k,v)}catch(e){}} };
 const J = (k, d) => { try { const v = JSON.parse(LS.get(k)); return v == null ? d : v; } catch (e) { return d; } };
@@ -936,7 +936,7 @@ function checkShared(){ const x = sharedFromHash(); if (!x) { lastShared = ''; r
 
 /* ---------- GET-THE-APP prompt (flags in store.js, both OFF by default) ---------- */
 let STORE = { android: { enabled: false, url: '' }, ios: { enabled: false, url: '' } };
-async function loadStore(){ try { const m = await import('./store.js?v=0.1.130-4a6f4d57'); if (m.STORE) STORE = Object.assign(STORE, m.STORE); } catch (e) {} if (window.LW_STORE_TEST) STORE = window.LW_STORE_TEST; }
+async function loadStore(){ try { const m = await import('./store.js?v=0.1.130-2c337d61'); if (m.STORE) STORE = Object.assign(STORE, m.STORE); } catch (e) {} if (window.LW_STORE_TEST) STORE = window.LW_STORE_TEST; }
 function platform(){ const ua = navigator.userAgent || ''; if (/android/i.test(ua)) return 'android'; if (/iphone|ipad|ipod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) return 'ios'; return ''; }
 function inApp(){ try { if (matchMedia('(display-mode: standalone)').matches || navigator.standalone === true) return true; } catch (e) {} return !!(window.LW_APP || window.LWNative || window.AndroidBridge || /LivingWordApp/i.test(navigator.userAgent || '')); }
 const GA_WEEK = 7 * 864e5;
@@ -1056,7 +1056,7 @@ document.addEventListener('click', async ev => {
   const ex = t.closest('[data-feelexport]'); if (ex) { doExport(ex.dataset.feelexport, false); return; }
   const sh = t.closest('[data-feelshare]'); if (sh) { doExport(F.anim ? 'video' : 'png', true); return; }
 }, true);
-document.addEventListener('submit', ev => { if (ev.target.closest('.vsaddf')) { ev.preventDefault(); addVerseFromInput(); return; } const f = ev.target.closest('.feelform'); if (!f) return; ev.preventDefault(); const q = f.querySelector('#feelq').value.trim(); if (q) runFind(q); }, true);
+document.addEventListener('submit', ev => { if (ev.target.closest('.vsaddf')) { ev.preventDefault(); addVerseFromInput(); return; } const f = ev.target.closest('.feelform'); if (!f || f.classList.contains('phsearch')) return; const fi = f.querySelector('#feelq'); if (!fi) return; ev.preventDefault(); const q = fi.value.trim(); if (q) runFind(q); }, true);
 document.addEventListener('input', ev => {
   const t = ev.target; if (!F.S || !F.open) return;
   if (t.id === 'feelto') F.S.to = t.value.trim(); else if (t.id === 'feelfrom') { F.S.from = t.value.trim(); rememberSignature(); } else return;

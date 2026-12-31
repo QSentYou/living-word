@@ -107,14 +107,14 @@ html[data-color-mode="light"] .dk2-hero .dk2-in-title,html[data-color-mode="ligh
 html[data-color-mode="light"] .dk2-hero input::placeholder,html[data-color-mode="light"] .dk2-meta-box input::placeholder{color:#d9cdb4;opacity:1}
 html[data-color-mode="light"] .dk2-meta-box{background:#12151f;color:#f3ead8}
 html[data-color-mode="light"] .dk2-meta-box label{color:#e7c980}
-/* BER-R2-004: small translucent bug button; full content width restored */
-#view{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
-#bugbtn{width:32px;height:32px;min-width:32px;min-height:32px;border-radius:50%;background:#17130d66;backdrop-filter:blur(2px);opacity:.62;transition:opacity .15s,transform .15s}
-#bugbtn img{width:16px;height:16px}
-#bugbtn.bug-hidden{opacity:0!important;visibility:hidden;pointer-events:none!important}
-#bugbtn.bug-hidden{transform:translateY(8px)}
-body.bugon #bugbtn{opacity:0;pointer-events:none}
-@media(prefers-reduced-motion:reduce){#bugbtn{transition:none}}
+/* Bug report button: reserved left slot inside the bottom navigation */
+body.hasbnav #bnav{padding-left:calc(44px + env(safe-area-inset-left));box-sizing:border-box}
+#bugbtn{width:40px;height:40px;min-width:40px;min-height:40px;border-radius:50%;background:transparent}
+#bugbtn img{width:17px;height:17px}
+body #bugbtn.bug-docked img{opacity:.72}
+body.hasbnav:not(.playing) #bugbtn.bug-docked{top:auto;right:auto;bottom:calc(8px + env(safe-area-inset-bottom));left:2px;z-index:49}
+body:not(.hasbnav) #bugbtn{display:none}
+body.playing #bugbtn{display:none}
 /* Fred share-a-verse: subtle Include link toggle */
 .feelshare .feellinktog{display:inline-flex;align-items:center;min-height:40px;margin:6px 0 0;padding:0 4px;border:0;background:transparent;color:#b9a77f;font:inherit;font-size:13px;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 html[data-color-mode="light"] .feelshare .feellinktog{color:#6b4e12}
@@ -154,3 +154,14 @@ html:root:root:root[data-color-mode="light"] body #view .gp-link{color:#684809!i
 html:root:root:root[data-color-mode="light"] body #view button.rk-listen[aria-pressed="true"]{background:#f1e2bd;color:#3d2b08!important;-webkit-text-fill-color:#3d2b08!important}
 html:root:root:root[data-color-mode="light"] body #view .rk-chip,html:root:root:root[data-color-mode="light"] body #view button.rk-listen{border-color:#9c7934;background:#fffdf7b3}
 html[data-color-mode="light"] #ach-ambience.on[data-amb="stars"]{filter:brightness(.42) saturate(2.2) contrast(1.35) drop-shadow(0 0 1px #2d235f) drop-shadow(0 0 1.5px #2d235f)}
+
+/* 0.1.130 regression fixes */
+.tl2page .ftcrumbs .ftcr.on,.ftcrumbs span.ftcr.on{cursor:default}
+html body .player .p-days{gap:4px;overflow-x:auto;justify-content:safe center;flex-wrap:nowrap;min-height:44px;align-items:center}
+html body .player .p-days button[data-p="day"]{flex:1 0 40px!important;width:40px!important;min-width:40px!important;max-width:none!important;height:40px!important;min-height:40px!important;position:relative}
+html body .player .p-days button[data-p="day"]::after{content:"";position:absolute;left:50%;top:50%;width:100%;height:100%;min-width:40px;min-height:40px;transform:translate(-50%,-50%)}
+.plin .pin::before{content:none}
+.plin .pin::after{content:"";position:absolute;left:50%;top:50%;width:40px;height:40px;transform:translate(-50%,-50%);border-radius:50%;pointer-events:auto}
+body.playing #bugbtn{display:grid}
+
+body:not(.playing) #bugbtn:not(.bug-docked),body.shon:not(.playing) #bugbtn{display:none}
