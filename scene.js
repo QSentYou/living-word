@@ -1,4 +1,5 @@
-import {I} from './icons.js?v=0.1.103-206aa103';import {drawFigure} from './rig.js?v=0.1.103-206aa103';import {linkCaptionPlaces} from './placelinks.js?v=0.1.103-206aa103';
+import {drawLivingFx,sceneFxEnabled} from './livingfx.js?v=0.1.104-dc3b9c2f';
+import {I} from './icons.js?v=0.1.104-dc3b9c2f';import {drawFigure} from './rig.js?v=0.1.104-dc3b9c2f';import {linkCaptionPlaces} from './placelinks.js?v=0.1.104-dc3b9c2f';
 /* kids mode (SIC, Fred 7:12 PM): kids is the default; adult only when chosen in Settings. In kids mode the replace beats show no adult painting until a kids painting passes art QA, and their beat sound is muted. */
 const KIDS_HIDE={'gen-4-cain-abel':['b4','b5'],'1sam-17-david-goliath':['b8','b9'],'matt-26-27-crucifixion':['b3','b4'],'exod-14-red-sea':['b7','b8'],'exod-19-32-sinai-golden-calf':['b11'],'gen-37-45-joseph':['b6'],'exod-7-12-plagues-passover':['b6'],'dan-6-daniel':['b10'],'josh-6-jericho':['b8','b10'],'josh-7-8-ai':['b2','b7','b8','b10','b11','b12'],'judg-13-16-samson':['b3','b5','b6','b10','b12'],'judg-6-7-gideon':['b11','b12'],'judg-4-5-deborah':['b7','b9','b10','b12'],'1kgs-3-8-solomon':['b5'],'1kgs-18-elijah-carmel':['b6','b11'],'esth-2-8-esther':['b10'],'dan-3-fiery-furnace':['b7','b8']};
 export function kidsOn(){try{return localStorage.getItem('lw.audience')!=='adult'}catch(e){return true}}
@@ -166,7 +167,42 @@ export class ScenePlayer{
  blurOf(im){this._bm=this._bm||new Map();if(this._bm.has(im.src))return this._bm.get(im.src);let r=null;try{const w=96,h=Math.max(1,Math.round(96*im.naturalHeight/im.naturalWidth)),c=document.createElement('canvas');c.width=w;c.height=h;const x=c.getContext('2d');x.filter='blur(5px) brightness(.62)';x.drawImage(im,-6,-6,w+12,h+12);r=c}catch(e){}this._bm.set(im.src,r);return r}
  subjOf(s){return s.subject}
  artOf(s){return kidsHide(this.def,s)?(kidsArt(this.def,s)||''):s.art}/* 0.1.55: one master image per beat in both orientations; portrait -v variants ignored */
- shot(s,lt,a){const c=this.ctx,cam=this.cam(s,lt/s.dur);c.setTransform(this.cv.width/this.W,0,0,this.cv.height/this.H,0,0);c.globalCompositeOperation='source-over';c.filter='none';{const im=this.img[this.artOf(s)];if(im&&im.naturalWidth){c.save();c.globalAlpha=a;const bg=this.blurOf(im);const bs=Math.max(this.W/im.naturalWidth,this.H/im.naturalHeight)*1.12,bw=im.naturalWidth*bs,bh=im.naturalHeight*bs;if(bg)c.drawImage(bg,(this.W-bw)/2,(this.H-bh)/2,bw,bh);else{c.filter='blur(22px) brightness(.55)';c.drawImage(im,(this.W-bw)/2,(this.H-bh)/2,bw,bh)}c.restore();c.save();c.globalAlpha=a*.28;c.fillStyle='#000';c.fillRect(0,0,this.W,this.H);c.restore()}}const E={W:this.W,H:this.H,lt,cam,a,pl:this,s,img:this.img[this.artOf(s)],P:(u,v)=>({x:cam.x+u*cam.dw,y:cam.y+v*cam.dh})};for(const L of s.layers){if(!kidsLayer(this.def,s,L))continue;c.save();c.setTransform(this.cv.width/this.W,0,0,this.cv.height/this.H,0,0);const st=cam.L.stage;c.beginPath();c.rect(st.x,st.y,st.w,st.h);c.clip();c.globalAlpha=a;KITS[L.kit]?.(c,L,E);c.restore()}}
+ shot(s,lt,a){const c=this.ctx,cam=this.cam(s,lt/s.dur);c.setTransform(this.cv.width/this.W,0,0,this.cv.height/this.H,0,0);c.globalCompositeOperation='source-over';c.filter='none';{const im=this.img[this.artOf(s)];if(im&&im.naturalWidth){c.save();c.globalAlpha=a;const bg=this.blurOf(im);const bs=Math.max(this.W/im.naturalWidth,this.H/im.naturalHeight)*1.12,bw=im.naturalWidth*bs,bh=im.naturalHeight*bs;if(bg)c.drawImage(bg,(this.W-bw)/2,(this.H-bh)/2,bw,bh);else{c.filter='blur(22px) brightness(.55)';c.drawImage(im,(this.W-bw)/2,(this.H-bh)/2,bw,bh)}c.restore();c.save();c.globalAlpha=a*.28;c.fillStyle='#000';c.fillRect(0,0,this.W,this.H);c.restore()}}const E={W:this.W,H:this.H,lt,cam,a,pl:this,s,img:this.img[this.artOf(s)],P:(u,v)=>({x:cam.x+u*cam.dw,y:cam.y+v*cam.dh})};for(const L of s.layers){if(!kidsLayer(this.def,s,L))continue;c.save();c.setTransform(this.cv.width/this.W,0,0,this.cv.height/this.H,0,0);const st=cam.L.stage;c.beginPath();c.rect(st.x,st.y,st.w,st.h);c.clip();c.globalAlpha=a;KITS[L.kit]?.(c,L,E);c.restore()}if(s.fx&&E.img&&sceneFxEnabled())this.livingFx(s,lt,a,cam);}
+ livingFx(s,lt,a,cam){
+  const tags=Array.isArray(s.fx)?s.fx:[s.fx];
+  const im=this.img[this.artOf(s)],st=cam.L.stage;
+  if(!im)return;
+  const x0=Math.max(st.x,cam.x),y0=Math.max(st.y,cam.y);
+  const x1=Math.min(st.x+st.w,cam.x+cam.dw),y1=Math.min(st.y+st.h,cam.y+cam.dh);
+  const w=Math.max(1,x1-x0),h=Math.max(1,y1-y0);
+  const scale=Math.min(1.5,devicePixelRatio||1),pw=Math.ceil(w*scale),ph=Math.ceil(h*scale);
+  const ov=this._livingFx||(this._livingFx=document.createElement('canvas'));
+  if(ov.width!==pw||ov.height!==ph){ov.width=pw;ov.height=ph}
+  const c=ov.getContext('2d');
+  c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;c.globalCompositeOperation='source-over';c.clearRect(0,0,pw,ph);
+  c.setTransform(pw/w,0,0,ph/h,0,0);
+  for(const tag of tags){
+   if(kidsHide(this.def,s)&&['embers','flame','lightning','rain'].includes(tag))continue;
+   drawLivingFx(c,{W:w,H:h,a:1},Math.max(0,lt),tag);
+  }
+  c.globalCompositeOperation='destination-out';c.globalAlpha=1;
+  const erase=(cx,cy,rx,ry)=>{
+   c.save();c.translate(cx,cy);c.scale(Math.max(1,rx),Math.max(1,ry));
+   const g=c.createRadialGradient(0,0,0,0,0,1);
+   g.addColorStop(0,'rgba(0,0,0,1)');g.addColorStop(.65,'rgba(0,0,0,1)');g.addColorStop(1,'rgba(0,0,0,0)');
+   c.fillStyle=g;c.fillRect(-1,-1,2,2);c.restore();
+  };
+  erase(w/2,h/2,w*.42,h*.62);
+  const b=this.subjOf(s);
+  if(b){
+   const sx=cam.x+b[0]/100*cam.dw-x0,sy=cam.y+b[1]/100*cam.dh-y0;
+   const sw=b[2]/100*cam.dw,sh=b[3]/100*cam.dh;
+   erase(sx+sw/2,sy+sh*.35,Math.max(w*.3,sw*.55),Math.max(h*.35,sh*.55));
+  }
+  c.globalCompositeOperation='source-over';
+  const main=this.ctx;main.save();main.globalAlpha=a*.72;main.globalCompositeOperation='source-over';
+  main.drawImage(ov,x0,y0,w,h);main.restore();
+ }
  render(t){const c=this.ctx,W=this.W,H=this.H;c.setTransform(this.cv.width/W,0,0,this.cv.height/H,0,0);c.globalCompositeOperation='source-over';c.globalAlpha=1;c.fillStyle='#000';c.fillRect(0,0,W,H);let i=this.shots.findIndex(s=>t<s.start+s.dur);if(i<0)i=this.shots.length-1;const s=this.shots[i],lt=t-s.start;
   if(i!==this.cut&&this.cut!=null&&lt>XF)this.cut=null;if(i>0&&lt<XF&&this.cut!==i){this.shot(this.shots[i-1],t-this.shots[i-1].start,1);this.shot(s,lt,ease(lt/XF))}else this.shot(s,lt,1);
   if(s.transition==='light'&&lt<2.6){const k=lt<.45?lt/.45:1-(lt-.45)/2.15;c.globalCompositeOperation='lighter';c.fillStyle='rgba(255,238,200,'+(.9*k)+')';c.fillRect(0,0,W,H)}

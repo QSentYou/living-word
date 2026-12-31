@@ -78,7 +78,11 @@
         83.4,
         89.6
       ],
-      "fitWidth": true
+      "fitWidth": true,
+      "fx": [
+        "rays",
+        "dust"
+      ]
     },
     {
       "id": "b2",
@@ -145,7 +149,11 @@
         78.1,
         88.6
       ],
-      "fitWidth": true
+      "fitWidth": true,
+      "fx": [
+        "rays",
+        "dust"
+      ]
     },
     {
       "id": "b3",
@@ -224,6 +232,9 @@
         11.7,
         94.6,
         88.2
+      ],
+      "fx": [
+        "ripples"
       ]
     },
     {
@@ -279,7 +290,10 @@
         99.9,
         92.2
       ],
-      "fitWidth": true
+      "fitWidth": true,
+      "fx": [
+        "haze"
+      ]
     },
     {
       "id": "b5",
@@ -335,7 +349,10 @@
         96.5,
         69.8
       ],
-      "fitWidth": true
+      "fitWidth": true,
+      "fx": [
+        "haze"
+      ]
     },
     {
       "id": "b6",
@@ -391,7 +408,10 @@
         99.9,
         73.8
       ],
-      "fitWidth": true
+      "fitWidth": true,
+      "fx": [
+        "haze"
+      ]
     },
     {
       "id": "b7",
@@ -455,7 +475,10 @@
         99.9,
         60.0
       ],
-      "fitWidth": true
+      "fitWidth": true,
+      "fx": [
+        "haze"
+      ]
     },
     {
       "id": "b8",
@@ -510,7 +533,10 @@
         66.6,
         70.0
       ],
-      "fitWidth": true
+      "fitWidth": true,
+      "fx": [
+        "haze"
+      ]
     },
     {
       "id": "b9",
@@ -575,7 +601,10 @@
         99.9,
         99.9
       ],
-      "fitWidth": true
+      "fitWidth": true,
+      "fx": [
+        "haze"
+      ]
     },
     {
       "id": "b10",
@@ -640,7 +669,10 @@
         83.3,
         99.9
       ],
-      "fitWidth": true
+      "fitWidth": true,
+      "fx": [
+        "haze"
+      ]
     },
     {
       "id": "b11",
@@ -722,6 +754,9 @@
         16.9,
         63.5,
         73.1
+      ],
+      "fx": [
+        "haze"
       ]
     },
     {
@@ -795,7 +830,10 @@
         99.9,
         85.2
       ],
-      "fitWidth": true
+      "fitWidth": true,
+      "fx": [
+        "stars"
+      ]
     }
   ]
 }

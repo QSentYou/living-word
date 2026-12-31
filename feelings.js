@@ -1,5 +1,6 @@
+import {drawLoopFx} from './livingfx.js?v=0.1.104-dc3b9c2f';
 /* QF-91 Living Word: "What I'm feeling" verse finder + share image (still + Dawn Break / Living Scene animation). Offline. */
-import { addToDesk, hasDeskItem } from './desk.js?v=0.1.103-206aa103';
+import { addToDesk, hasDeskItem } from './desk.js?v=0.1.104-dc3b9c2f';
 
 const LS = { get(k){try{return localStorage.getItem(k)}catch(e){return null}}, set(k,v){try{localStorage.setItem(k,v)}catch(e){}} };
 const J = (k, d) => { try { const v = JSON.parse(LS.get(k)); return v == null ? d : v; } catch (e) { return d; } };
@@ -88,68 +89,6 @@ registerReveal('dawn', { dur: INTRO_S, draw(c, S, p){
   S.sweepEdge = edge; S.sweepAmt = band;
 }});
 
-const MOOD_FX = { 'peace': 'ripples', 'hope': 'birds', 'doubt-faith': 'rays', 'strength': 'embers', 'fear-courage': 'embers', 'grief-comfort': 'rain', 'loneliness': 'rain', 'joy-gratitude': 'dust', 'love': 'dust', 'guilt-forgiveness': 'petals', 'anxiety-worry': 'ripples', 'anxiety': 'ripples', 'weariness-rest': 'stars', 'anger': 'mist', 'temptation': 'mist' };
-function rnd(seed){ let s = seed >>> 0; return () => { s = (s * 1664525 + 1013904223) >>> 0; return s / 4294967296; }; }
-function drawLoopFx(c, S, tl){
-  const { W, H } = S, fx = MOOD_FX[S.mood] || 'dust', u = tl / LOOP_S, TAU = Math.PI * 2;
-  const R = rnd(hash(S.mood) .split('').reduce((a, ch) => a + ch.charCodeAt(0), 7));
-  const k = W / 1080;
-  c.save();
-  if (fx === 'ripples') {
-    c.globalCompositeOperation = 'screen';
-    for (let i = 0; i < 5; i++) {
-      const ph = (u + i / 5) % 1, y = H * (0.70 + i * 0.05), rx = W * (0.08 + 0.42 * ph), ry = rx * 0.16;
-      c.strokeStyle = 'rgba(220,230,235,' + (0.16 * (1 - ph) * Math.sin(Math.PI * ph) * 2).toFixed(3) + ')'; c.lineWidth = 2 * k;
-      c.beginPath(); c.ellipse(W * (0.3 + i * 0.1), y, rx, ry, 0, 0, TAU); c.stroke();
-    }
-    const sh = c.createLinearGradient(0, H * 0.62, 0, H); sh.addColorStop(0, 'rgba(180,200,220,0)'); sh.addColorStop(1, 'rgba(180,200,220,' + (0.05 + 0.03 * Math.sin(TAU * u)).toFixed(3) + ')');
-    c.fillStyle = sh; c.fillRect(0, H * 0.62, W, H * 0.38);
-  } else if (fx === 'birds') {
-    c.strokeStyle = 'rgba(20,14,10,0.55)'; c.lineWidth = 3 * k; c.lineCap = 'round';
-    for (let i = 0; i < 4; i++) {
-      const ph = (u + i * 0.25) % 1, x = -W * 0.1 + ph * W * 1.2, y = H * (0.12 + i * 0.045) + Math.sin(TAU * (u * 2 + i)) * H * 0.008;
-      const s = (16 + i * 3) * k, flap = Math.sin(TAU * (u * 12 + i)) * s * 0.45;
-      c.beginPath(); c.moveTo(x - s, y - flap); c.quadraticCurveTo(x - s * 0.5, y - s * 0.35, x, y); c.quadraticCurveTo(x + s * 0.5, y - s * 0.35, x + s, y - flap); c.stroke();
-    }
-  } else if (fx === 'rays') {
-    c.globalCompositeOperation = 'screen';
-    for (let i = 0; i < 4; i++) {
-      const a = 0.10 + 0.07 * Math.sin(TAU * (u + i / 4)), x = W * (0.15 + i * 0.24) + Math.sin(TAU * u + i) * W * 0.04;
-      const g = c.createLinearGradient(x, 0, x + W * 0.2, H); g.addColorStop(0, 'rgba(255,226,160,' + a.toFixed(3) + ')'); g.addColorStop(1, 'rgba(255,226,160,0)');
-      c.fillStyle = g; c.beginPath(); c.moveTo(x, 0); c.lineTo(x + W * 0.10, 0); c.lineTo(x + W * 0.34, H); c.lineTo(x + W * 0.12, H); c.closePath(); c.fill();
-    }
-  } else if (fx === 'embers' || fx === 'dust' || fx === 'stars' || fx === 'petals' || fx === 'rain') {
-    const N = fx === 'rain' ? 70 : fx === 'stars' ? 60 : 34;
-    for (let i = 0; i < N; i++) {
-      const x0 = R(), y0 = R(), sp = 1 + Math.floor(R() * 2), ph = R(), sz = R();
-      if (fx === 'rain') {
-        const y = ((y0 + u * sp * 2) % 1) * (H + 40) - 20, x = x0 * W - y * 0.08;
-        c.strokeStyle = 'rgba(200,216,236,0.20)'; c.lineWidth = 1.4 * k; c.beginPath(); c.moveTo(x, y); c.lineTo(x + 4 * k, y - 18 * k); c.stroke();
-      } else if (fx === 'stars') {
-        const tw = 0.5 + 0.5 * Math.sin(TAU * (u * sp + ph)); c.fillStyle = 'rgba(240,236,220,' + (0.15 + 0.45 * tw).toFixed(3) + ')';
-        c.beginPath(); c.arc(x0 * W, y0 * H * 0.7, (0.8 + sz * 1.4) * k, 0, TAU); c.fill();
-      } else if (fx === 'petals') {
-        const y = ((y0 + u * sp) % 1) * (H + 30) - 15, x = x0 * W + Math.sin(TAU * (u * sp + ph)) * 30 * k;
-        c.save(); c.translate(x, y); c.rotate(TAU * (u * sp + ph)); c.fillStyle = 'rgba(232,150,166,0.55)'; c.beginPath(); c.ellipse(0, 0, (5 + sz * 4) * k, (3 + sz * 2) * k, 0, 0, TAU); c.fill(); c.restore();
-      } else {
-        const up = fx === 'embers' || fx === 'dust';
-        const y = ((y0 - u * sp * (fx === 'embers' ? 1 : 0.5)) % 1 + 1) % 1 * (H + 20) - 10, x = x0 * W + Math.sin(TAU * (u * sp + ph)) * 18 * k;
-        const tw = 0.6 + 0.4 * Math.sin(TAU * (u * 2 + ph)), r = (1 + sz * (fx === 'embers' ? 1.6 : 2)) * k;
-        const col = fx === 'embers' ? '255,170,80' : '255,220,150';
-        const g = c.createRadialGradient(x, y, 0, x, y, r * 4); g.addColorStop(0, 'rgba(' + col + ',' + (0.55 * tw).toFixed(3) + ')'); g.addColorStop(1, 'rgba(' + col + ',0)');
-        c.fillStyle = g; c.beginPath(); c.arc(x, y, r * 4, 0, TAU); c.fill();
-      }
-    }
-  } else { /* mist */
-    c.globalCompositeOperation = 'screen';
-    for (let i = 0; i < 3; i++) {
-      const x = ((i / 3 + u) % 1) * (W * 1.4) - W * 0.2, y = H * (0.55 + i * 0.14);
-      const g = c.createRadialGradient(x, y, 0, x, y, W * 0.45); g.addColorStop(0, 'rgba(210,200,190,0.10)'); g.addColorStop(1, 'rgba(210,200,190,0)');
-      c.fillStyle = g; c.fillRect(0, 0, W, H);
-    }
-  }
-  c.restore();
-}
 
 /* ---------- card drawing ---------- */
 const SERIF = '"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif';
@@ -591,7 +530,7 @@ function checkShared(){ const x = sharedFromHash(); if (!x) { lastShared = ''; r
 
 /* ---------- GET-THE-APP prompt (flags in store.js, both OFF by default) ---------- */
 let STORE = { android: { enabled: false, url: '' }, ios: { enabled: false, url: '' } };
-async function loadStore(){ try { const m = await import('./store.js?v=0.1.103-206aa103'); if (m.STORE) STORE = Object.assign(STORE, m.STORE); } catch (e) {} if (window.LW_STORE_TEST) STORE = window.LW_STORE_TEST; }
+async function loadStore(){ try { const m = await import('./store.js?v=0.1.104-dc3b9c2f'); if (m.STORE) STORE = Object.assign(STORE, m.STORE); } catch (e) {} if (window.LW_STORE_TEST) STORE = window.LW_STORE_TEST; }
 function platform(){ const ua = navigator.userAgent || ''; if (/android/i.test(ua)) return 'android'; if (/iphone|ipad|ipod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) return 'ios'; return ''; }
 function inApp(){ try { if (matchMedia('(display-mode: standalone)').matches || navigator.standalone === true) return true; } catch (e) {} return !!(window.LW_APP || window.LWNative || window.AndroidBridge || /LivingWordApp/i.test(navigator.userAgent || '')); }
 const GA_WEEK = 7 * 864e5;

@@ -1,5 +1,5 @@
-import {settingsRow as homeThemeRow} from './hometheme.js?v=0.1.103-206aa103';
-import {themeSettingsSection} from './themes.js?v=0.1.103-206aa103';
+import {settingsRow as homeThemeRow} from './hometheme.js?v=0.1.104-dc3b9c2f';
+import {themeSettingsSection} from './themes.js?v=0.1.104-dc3b9c2f';
 let C=null;
 const E=s=>C.esc(s);
 const XC=back=>'<a class="xclose" href="'+back+'" aria-label="Close">'+C.I.x+'</a>';
@@ -46,11 +46,11 @@ async function settings(){const sa=!!(C.standaloneOn&&C.standaloneOn()),sr=!!(C.
  C.view.innerHTML='<section class="page pset">'+XC(closeHref)+C.top()+'<p class="eyebrow">Settings</p><h1 class="display sm">Settings</h1>'
  +themeSettingsSection()+(sa?(saRow+srRow):(srRow+saRow
  +'<div class="setrow"><div><b>Guide</b><p class="dim">Short help for each part of Living Word, and the welcome tour.</p></div><a class="btn" href="#/guide">Open the Guide</a></div>'
- +'<div class="setrow"><div><b>Show landscape hint</b><p class="dim">In portrait, scenes suggest turning the phone sideways, the first 3 times only.</p></div><button class="btn" data-tt="landhint" role="switch" aria-checked="'+((()=>{try{return localStorage.getItem('lw.landHint')!=='off'}catch(e){return true}})()?'true':'false')+'">'+((()=>{try{return localStorage.getItem('lw.landHint')!=='off'}catch(e){return true}})()?'On':'Off')+'</button></div>'
+ + '<div class="setrow"><div><b>Scene effects</b><p class="dim">Subtle light, weather, and movement at the edges of scenes. Turned off automatically when Reduce Motion is on.</p></div><button class="btn" data-tt="scenefx" role="switch" aria-checked="'+((()=>{try{return localStorage.getItem('lw.sceneFx')!=='off'}catch(e){return true}})()?'true':'false')+'">'+((()=>{try{return localStorage.getItem('lw.sceneFx')!=='off'}catch(e){return true}})()?'On':'Off')+'</button></div>'+ '<div class="setrow"><div><b>Show landscape hint</b><p class="dim">In portrait, scenes suggest turning the phone sideways, the first 3 times only.</p></div><button class="btn" data-tt="landhint" role="switch" aria-checked="'+((()=>{try{return localStorage.getItem('lw.landHint')!=='off'}catch(e){return true}})()?'true':'false')+'">'+((()=>{try{return localStorage.getItem('lw.landHint')!=='off'}catch(e){return true}})()?'On':'Off')+'</button></div>'
  +'<div class="setrow"><div><b>Kids mode</b><p class="dim">On: scenes leave out the paintings of violent moments, and the sounds of those moments are muted. Scripture stays the full KJV. Off: the full adult experience.</p></div><button class="btn" data-tt="kids" role="switch" aria-checked="'+((()=>{try{return localStorage.getItem('lw.audience')!=='adult'}catch(e){return true}})()?'true':'false')+'">'+((()=>{try{return localStorage.getItem('lw.audience')!=='adult'}catch(e){return true}})()?'On':'Off')+'</button></div>'
  +homeThemeRow()))+'<p class="dim tiny">About: Hebrew letters in Strong\'s Hebrew entries are from the Open Scriptures Hebrew Bible Project (HebrewLexicon, HebrewStrong.xml), CC BY 4.0. Verse previews: tap any verse reference to see its text.</p><details class="credl" id="credl"><summary>Credits &amp; Licenses</summary><div class="credbody"></div></details></section>'}
 
-function act(b){const a=b.dataset.tt;
+function act(b){const a=b.dataset.tt;if(a==='scenefx'){try{if(localStorage.getItem('lw.sceneFx')==='off')localStorage.removeItem('lw.sceneFx');else localStorage.setItem('lw.sceneFx','off')}catch(e){}return settings()}
  if(a==='startreader'){const nx=!(C.startInReaderOn&&C.startInReaderOn());if(C.setStartInReader)C.setStartInReader(nx);C.toast(nx?'Opens to Bible Reader on launch':'Opens to Home on launch');return settings()}
  if(a==='standalone'){const nx=!(C.standaloneOn&&C.standaloneOn());if(C.setStandalone)C.setStandalone(nx);if(nx){C.toast('Standalone Bible Mode on');if(C.onModeChange)C.onModeChange(true);return}C.toast('Full Mode restored');if(C.onModeChange)C.onModeChange(false);return settings()}
  if(a==='kids'){try{if(localStorage.getItem('lw.audience')!=='adult')localStorage.setItem('lw.audience','adult');else localStorage.setItem('lw.audience','kids')}catch(e){}return settings()}

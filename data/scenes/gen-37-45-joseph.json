@@ -196,7 +196,10 @@
     80.8,
     68.0
    ],
-   "fitWidth": true
+   "fitWidth": true,
+   "fx": [
+    "birds"
+   ]
   },
   {
    "id": "b4",
@@ -381,6 +384,9 @@
     6.4,
     76.3,
     88.6
+   ],
+   "fx": [
+    "haze"
    ]
   },
   {
@@ -443,7 +449,10 @@
     99.9,
     92.7
    ],
-   "fitWidth": true
+   "fitWidth": true,
+   "fx": [
+    "rays"
+   ]
   },
   {
    "id": "b8",
@@ -566,7 +575,10 @@
     99.9,
     86.0
    ],
-   "fitWidth": true
+   "fitWidth": true,
+   "fx": [
+    "rays"
+   ]
   },
   {
    "id": "b10",

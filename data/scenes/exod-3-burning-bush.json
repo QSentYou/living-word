@@ -234,7 +234,10 @@
         58.7,
         64.1
       ],
-      "fitWidth": true
+      "fitWidth": true,
+      "fx": [
+        "rays"
+      ]
     },
     {
       "id": "b5",
@@ -295,7 +298,10 @@
         65.3,
         87.3
       ],
-      "fitWidth": true
+      "fitWidth": true,
+      "fx": [
+        "rays"
+      ]
     },
     {
       "id": "b6",
@@ -416,7 +422,10 @@
         60.5,
         64.7
       ],
-      "fitWidth": true
+      "fitWidth": true,
+      "fx": [
+        "rays"
+      ]
     },
     {
       "id": "b8",
@@ -595,7 +604,11 @@
         58.9,
         89.7
       ],
-      "fitWidth": true
+      "fitWidth": true,
+      "fx": [
+        "rays",
+        "dust"
+      ]
     }
   ]
 }

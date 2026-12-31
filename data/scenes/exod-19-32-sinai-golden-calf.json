@@ -83,7 +83,11 @@
         92.0,
         71.9
       ],
-      "fitWidth": true
+      "fitWidth": true,
+      "fx": [
+        "rays",
+        "dust"
+      ]
     },
     {
       "id": "b2",
@@ -147,7 +151,10 @@
         91.2,
         72.4
       ],
-      "fitWidth": true
+      "fitWidth": true,
+      "fx": [
+        "haze"
+      ]
     },
     {
       "id": "b3",
@@ -222,7 +229,11 @@
         10.4,
         5.9
       ],
-      "fitWidth": true
+      "fitWidth": true,
+      "fx": [
+        "rays",
+        "dust"
+      ]
     },
     {
       "id": "b4",
@@ -287,7 +298,10 @@
         97.7,
         62.0
       ],
-      "fitWidth": true
+      "fitWidth": true,
+      "fx": [
+        "haze"
+      ]
     },
     {
       "id": "b5",
@@ -360,7 +374,11 @@
         36.5,
         52.0
       ],
-      "fitWidth": true
+      "fitWidth": true,
+      "fx": [
+        "rays",
+        "dust"
+      ]
     },
     {
       "id": "b6",
@@ -424,7 +442,10 @@
         93.7,
         85.5
       ],
-      "fitWidth": true
+      "fitWidth": true,
+      "fx": [
+        "haze"
+      ]
     },
     {
       "id": "b7",
@@ -488,7 +509,10 @@
         92.7,
         53.5
       ],
-      "fitWidth": true
+      "fitWidth": true,
+      "fx": [
+        "haze"
+      ]
     },
     {
       "id": "b8",
@@ -553,7 +577,10 @@
         35.0,
         74.5
       ],
-      "fitWidth": true
+      "fitWidth": true,
+      "fx": [
+        "haze"
+      ]
     },
     {
       "id": "b9",
@@ -619,7 +646,10 @@
         58.0,
         68.0
       ],
-      "fitWidth": true
+      "fitWidth": true,
+      "fx": [
+        "haze"
+      ]
     },
     {
       "id": "b10",
@@ -673,7 +703,10 @@
         91.6,
         92.3
       ],
-      "fitWidth": true
+      "fitWidth": true,
+      "fx": [
+        "haze"
+      ]
     },
     {
       "id": "b11",
@@ -747,6 +780,9 @@
         15.1,
         96.9,
         80.9
+      ],
+      "fx": [
+        "haze"
       ]
     }
   ]
