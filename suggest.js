@@ -1,5 +1,5 @@
-import {SermonCard} from './sermoncard.js?v=0.1.111-20e98e0a';
-import {loadTreeLinks,treeLink} from './treelinks.js?v=0.1.111-20e98e0a';
+import {SermonCard} from './sermoncard.js?v=0.1.112-8fe57ddd';
+import {loadTreeLinks,treeLink} from './treelinks.js?v=0.1.112-8fe57ddd';
 /* Live offline suggestions for universal Search and the Study Desk. */
 const V=new URL(import.meta.url).search;
 const esc=s=>String(s??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));

@@ -366,6 +366,22 @@ async function plan(id){
   +(d.size>=total?'<div class="jy-sealbox"><span class="jy-seal big">✓</span><b>Plan complete</b></div>':'')
   +'<div class="jy-days">'+rows+'</div>'
   +(P.timothy?'':'<div class="jy-acts"><a class="jy-btn" href="#/plans/plan/'+esc(id)+'">Open in Plans</a></div>')+'</section>';
+ const container=v.querySelector('.jy-planview .jy-days');
+ const mountDesk=()=>{
+  if(!container||!container.isConnected||!window.lw?.desk?.planButton)return;
+  [...container.children].forEach((el,i)=>{
+   const day=P.days[i];if(!day||el.querySelector('[data-lt-plan]'))return;
+   const refs=(day.r&&day.r.length?day.r:[...(day.ot||[]),...(day.nt||[])]).map(normRef).filter(Boolean);
+   if(!refs.length)return;
+   const n=day.day||i+1;
+   const b=window.lw.desk.planButton({planId:P.id,day:n,title:P.title+' · Day '+n,refs:refs.map(r=>r.v1==null?[r.b,r.c]:[r.b,r.c,r.v1,r.v2]),planTitle:P.title},{planTitle:P.title});
+   b.classList.add('plan-desk-btn');
+   b.setAttribute('aria-label','Teach this: Day '+n);
+   el.querySelector('.jy-st').appendChild(b);
+  });
+ };
+ mountDesk();
+ document.addEventListener('lw-desk-ready',mountDesk,{once:true});
  document.title=P.title+' · Plans';
 }
 

@@ -75,3 +75,7 @@
 .jy-people{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
 .jy-exist{margin:6px 0;padding:9px 11px;border-radius:10px;border:1px solid #d9b56a2c;background:#ffffff05}
 .jy-exist h3{margin:0 0 4px;font-weight:500;font-size:16px;color:#fff3d6}
+
+.jy-day .plan-desk-btn{display:inline-flex;align-items:center;justify-content:center;min-height:40px;margin:10px 0 2px;padding:7px 14px;border:1px solid rgba(201,163,90,.65);border-radius:8px;background:transparent;color:inherit;font:inherit;font-size:14px;cursor:pointer}
+.pset .dnav .plan-desk-btn{min-height:44px;margin-top:8px;padding:10px 18px;border:1px solid rgba(201,163,90,.65);border-radius:8px;background:transparent;color:inherit;font:inherit;cursor:pointer}
+.plan-desk-btn:disabled{opacity:.6;cursor:wait}

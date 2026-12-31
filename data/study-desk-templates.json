@@ -1,0 +1,542 @@
+{
+  "version": "1.0.0",
+  "license": "Original content by the Living Word team. Structural labels and how-to hints only.",
+  "titleTokens": {
+    "format": "{date}",
+    "description": "Replace {date} with the study's date in a readable local format. Save the result to the study's name field; the user can rename it."
+  },
+  "mapping": {
+    "structure": "flat-items",
+    "target": "study.items",
+    "sectionRule": "Create one item per section, in array order, as { id, kind: 'section', title, hint, suggestedBlocks, numberedPoints, sceneId: '', added, note: '', hl: [] }. Following items belong to the most recent section until the next section item.",
+    "blockCreation": "Do not create empty blocks by default. Offer the suggested blocks when the section is empty.",
+    "hintRule": "Show the hint only in the editor while the section has no items. Never print or export hints.",
+    "emptyBlockRule": "Omit unused empty blocks from PDF, image, and Slides exports.",
+    "blockKinds": {
+      "scripture": {
+        "kind": "verse",
+        "label": "Scripture",
+        "supported": true
+      },
+      "teachingNote": {
+        "kind": "teaching-note",
+        "label": "Teaching note",
+        "supported": true,
+        "noteModel": {
+          "kind": "teaching-note",
+          "title": "Teaching note",
+          "text": "",
+          "note": "",
+          "hl": []
+        }
+      },
+      "fillIn": {
+        "kind": "fill-in",
+        "label": "Fill-in",
+        "supported": true
+      }
+    },
+    "pointsRule": "In a section with numberedPoints set to true, each Teaching note starts a numbered point. Scripture and Fill-in blocks that follow it, before the next Teaching note or section, belong to that point. The first line of the Teaching note is the point heading, and any remaining lines are the speaker's notes."
+  },
+  "defaultTemplate": "sermon",
+  "templates": [
+    {
+      "id": "sermon",
+      "name": "Sermon",
+      "description": "A message that moves from an opening and Scripture reading to points, application, and a close.",
+      "defaultTitleFormat": "Sermon — {date}",
+      "titleTargetField": "name",
+      "sections": [
+        {
+          "id": "opening",
+          "kind": "section",
+          "title": "Opening",
+          "hint": "Write how you will begin and introduce the message.",
+          "suggestedBlocks": [
+            "teaching-note"
+          ]
+        },
+        {
+          "id": "text",
+          "kind": "section",
+          "title": "Text",
+          "hint": "Add the main passage and read it aloud.",
+          "suggestedBlocks": [
+            "verse"
+          ]
+        },
+        {
+          "id": "points",
+          "kind": "section",
+          "title": "Points",
+          "hint": "Add each point as a Teaching note, with its heading on the first line, then add the Scripture and fill-ins that go with it.",
+          "suggestedBlocks": [
+            "teaching-note",
+            "verse",
+            "fill-in"
+          ],
+          "numberedPoints": true
+        },
+        {
+          "id": "application",
+          "kind": "section",
+          "title": "Application",
+          "hint": "List practical steps for the week.",
+          "suggestedBlocks": [
+            "teaching-note",
+            "verse",
+            "fill-in"
+          ]
+        },
+        {
+          "id": "closing",
+          "kind": "section",
+          "title": "Closing",
+          "hint": "Write a brief recap and how you will end.",
+          "suggestedBlocks": [
+            "teaching-note",
+            "verse",
+            "fill-in"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bible-study",
+      "name": "Bible study",
+      "description": "A guided study that reads a passage, looks at its details, and discusses how to use it.",
+      "defaultTitleFormat": "Bible study — {date}",
+      "titleTargetField": "name",
+      "sections": [
+        {
+          "id": "reading",
+          "kind": "section",
+          "title": "Reading",
+          "hint": "Add the passage and read it through.",
+          "suggestedBlocks": [
+            "verse"
+          ]
+        },
+        {
+          "id": "observations",
+          "kind": "section",
+          "title": "Observations",
+          "hint": "Note what the text says: who, where, when, and which words or ideas repeat.",
+          "suggestedBlocks": [
+            "verse",
+            "teaching-note",
+            "fill-in"
+          ]
+        },
+        {
+          "id": "understanding-the-passage",
+          "kind": "section",
+          "title": "Understanding the Passage",
+          "hint": "Explain the passage using the verses around it and related passages.",
+          "suggestedBlocks": [
+            "verse",
+            "teaching-note",
+            "fill-in"
+          ],
+          "numberedPoints": true
+        },
+        {
+          "id": "discussion",
+          "kind": "section",
+          "title": "Discussion",
+          "hint": "Write questions that send readers back to the text.",
+          "suggestedBlocks": [
+            "teaching-note",
+            "fill-in"
+          ]
+        },
+        {
+          "id": "application",
+          "kind": "section",
+          "title": "Application",
+          "hint": "Write practical steps to take after this study.",
+          "suggestedBlocks": [
+            "teaching-note",
+            "fill-in"
+          ]
+        },
+        {
+          "id": "summary",
+          "kind": "section",
+          "title": "Summary",
+          "hint": "Write a short recap of the study.",
+          "suggestedBlocks": [
+            "teaching-note",
+            "verse"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "devotional",
+      "name": "Devotional",
+      "description": "A short reading with a reflection and one step for the day.",
+      "defaultTitleFormat": "Devotional — {date}",
+      "titleTargetField": "name",
+      "sections": [
+        {
+          "id": "reading",
+          "kind": "section",
+          "title": "Reading",
+          "hint": "Add a short passage.",
+          "suggestedBlocks": [
+            "verse"
+          ]
+        },
+        {
+          "id": "reflection",
+          "kind": "section",
+          "title": "Reflection",
+          "hint": "Write a brief reflection on what you read.",
+          "suggestedBlocks": [
+            "teaching-note",
+            "fill-in"
+          ]
+        },
+        {
+          "id": "for-today",
+          "kind": "section",
+          "title": "For Today",
+          "hint": "Write one step for the day.",
+          "suggestedBlocks": [
+            "teaching-note"
+          ]
+        },
+        {
+          "id": "personal-response",
+          "kind": "section",
+          "title": "Personal Response",
+          "hint": "Leave room for a personal response or a prayer of your own.",
+          "suggestedBlocks": [
+            "teaching-note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "topical-sermon",
+      "name": "Topical sermon",
+      "description": "A message that gathers passages from across Scripture on one subject.",
+      "defaultTitleFormat": "Topical sermon — {date}",
+      "titleTargetField": "name",
+      "sections": [
+        {
+          "id": "opening",
+          "kind": "section",
+          "title": "Opening",
+          "hint": "Introduce the subject and the question this message will address.",
+          "suggestedBlocks": [
+            "teaching-note",
+            "verse"
+          ]
+        },
+        {
+          "id": "key-passage",
+          "kind": "section",
+          "title": "Key Passage",
+          "hint": "Add the passage that anchors the subject.",
+          "suggestedBlocks": [
+            "verse"
+          ]
+        },
+        {
+          "id": "points",
+          "kind": "section",
+          "title": "Points",
+          "hint": "Add each point as a Teaching note, followed by supporting passages.",
+          "suggestedBlocks": [
+            "teaching-note",
+            "verse",
+            "fill-in"
+          ],
+          "numberedPoints": true
+        },
+        {
+          "id": "application",
+          "kind": "section",
+          "title": "Application",
+          "hint": "List concrete steps for the week.",
+          "suggestedBlocks": [
+            "teaching-note",
+            "fill-in"
+          ]
+        },
+        {
+          "id": "closing",
+          "kind": "section",
+          "title": "Closing",
+          "hint": "Recap the points and write how you will end.",
+          "suggestedBlocks": [
+            "teaching-note",
+            "verse"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "expository",
+      "name": "Expository (verse-by-verse)",
+      "description": "Works through a single passage in order, one verse or group of verses at a time.",
+      "defaultTitleFormat": "Expository (verse-by-verse) — {date}",
+      "titleTargetField": "name",
+      "sections": [
+        {
+          "id": "opening",
+          "kind": "section",
+          "title": "Opening",
+          "hint": "Note where this passage sits within the chapter or book.",
+          "suggestedBlocks": [
+            "teaching-note",
+            "verse"
+          ]
+        },
+        {
+          "id": "text",
+          "kind": "section",
+          "title": "Text",
+          "hint": "Add the full passage for this message and read it aloud.",
+          "suggestedBlocks": [
+            "verse"
+          ]
+        },
+        {
+          "id": "verse-by-verse",
+          "kind": "section",
+          "title": "Verse by Verse",
+          "hint": "Follow the passage's order. Add each verse or group of verses with its own notes.",
+          "suggestedBlocks": [
+            "verse",
+            "teaching-note",
+            "fill-in"
+          ],
+          "numberedPoints": true,
+          "pointGrouping": "Each Scripture block starts a numbered point; following Teaching notes and Fill-in blocks belong to it."
+        },
+        {
+          "id": "application",
+          "kind": "section",
+          "title": "Application",
+          "hint": "List practical steps drawn from this passage.",
+          "suggestedBlocks": [
+            "teaching-note",
+            "fill-in"
+          ]
+        },
+        {
+          "id": "closing",
+          "kind": "section",
+          "title": "Closing",
+          "hint": "Recap the passage and write how you will end.",
+          "suggestedBlocks": [
+            "teaching-note",
+            "verse"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "small-group",
+      "name": "Small group",
+      "description": "A group session with a shared reading, discussion, and a step for the week.",
+      "defaultTitleFormat": "Small group — {date}",
+      "titleTargetField": "name",
+      "sections": [
+        {
+          "id": "welcome",
+          "kind": "section",
+          "title": "Welcome",
+          "hint": "Write an easy opening question so everyone can join in.",
+          "suggestedBlocks": [
+            "teaching-note"
+          ]
+        },
+        {
+          "id": "read-together",
+          "kind": "section",
+          "title": "Read Together",
+          "hint": "Add the passage for the group to read aloud.",
+          "suggestedBlocks": [
+            "verse",
+            "fill-in"
+          ]
+        },
+        {
+          "id": "discussion",
+          "kind": "section",
+          "title": "Discussion",
+          "hint": "Write questions about what the text says and how the group understands it.",
+          "suggestedBlocks": [
+            "teaching-note",
+            "verse",
+            "fill-in"
+          ],
+          "numberedPoints": true
+        },
+        {
+          "id": "this-week",
+          "kind": "section",
+          "title": "This Week",
+          "hint": "Invite each person to write one step for the week.",
+          "suggestedBlocks": [
+            "teaching-note",
+            "fill-in"
+          ]
+        },
+        {
+          "id": "closing",
+          "kind": "section",
+          "title": "Closing",
+          "hint": "Leave time for sharing requests or ending remarks.",
+          "suggestedBlocks": [
+            "teaching-note"
+          ]
+        }
+      ]
+    }
+  ],
+  "fillInNotesLayout": {
+    "exportTemplateId": "fill-in-notes",
+    "name": "Fill-in Notes",
+    "translation": {
+      "allowed": [
+        "KJV"
+      ],
+      "rule": "Each fill-in block stores its answer and the surrounding sentence text under KJV. Use only KJV text for both. Never mix translations and never substitute another translation.",
+      "onMissing": "If KJV text or a KJV answer is missing, do not create a blank from another source. Show the user that this fill-in needs KJV text before exporting.",
+      "proposedBlock": {
+        "kind": "fill-in",
+        "ref": "",
+        "label": "",
+        "description": "Proposed block using the existing teaching pack's segment format: each plain-text segment and each blank object stores KJV wording under the KJV key.",
+        "segments": [
+          {
+            "KJV": ""
+          },
+          {
+            "blank": {
+              "KJV": ""
+            }
+          }
+        ]
+      }
+    },
+    "page": {
+      "paperSize": "US Letter",
+      "alternatePaperSize": "A4",
+      "orientation": "portrait",
+      "marginsIn": {
+        "top": 0.6,
+        "bottom": 0.6,
+        "left": 0.6,
+        "right": 0.6
+      },
+      "columns": 1,
+      "background": "white or near-white",
+      "header": "Print the study name on the first page, with optional date and speaker. Print only the study name, smaller, on later pages."
+    },
+    "typography": {
+      "fontSizePt": {
+        "studyTitle": 20,
+        "sectionHeading": 16,
+        "pointHeading": 14,
+        "body": 12,
+        "scripture": 12,
+        "reference": 11,
+        "footer": 9
+      },
+      "minimumBodyPt": 11,
+      "minimumAnyTextPt": 9,
+      "lineHeight": 1.4,
+      "fillInLineHeight": 1.9,
+      "contrast": "Use dark text on a light background, with at least 4.5:1 contrast. Keep all text and lines readable in grayscale.",
+      "overflow": "Add another page rather than shrinking text below these sizes."
+    },
+    "pagination": {
+      "pagesPerSection": 1,
+      "startEachSectionOnNewPage": true,
+      "preference": "Fit each section onto one page where possible.",
+      "compactOption": {
+        "label": "Save paper",
+        "default": false,
+        "description": "Allow short sections to share a page, keeping each heading with its content."
+      },
+      "overflow": "If a section needs more than one page, continue onto the next and repeat its heading with (continued).",
+      "keepTogether": [
+        "A section heading and the first block after it",
+        "A numbered point heading and its first line",
+        "A Scripture passage and its reference"
+      ],
+      "skipEmptySections": true
+    },
+    "fillIns": {
+      "placement": "inline",
+      "style": "underline",
+      "measure": "Estimate the width from the KJV answer's letter count at the printed font size, allowing a little extra room for handwriting.",
+      "widthFormula": "Underline width = max(0.75 in, letter count × 0.11 in + 0.2 in).",
+      "minWidthIn": 0.75,
+      "inchesPerCharacter": 0.11,
+      "extraSpaceIn": 0.2,
+      "maxWidth": "Never wider than the printable content width.",
+      "wrapping": "If a long answer does not fit on one line, continue the underline on the next line. Never split a short blank between lines.",
+      "numbering": "Number blanks continuously through the handout in reading order, starting at 1, with a small number before each underline.",
+      "hideAnswers": "Print only the underline and its number on audience pages. Do not reveal answers through initials, hints, highlight colors, or letter counts.",
+      "lineColor": "#444444",
+      "lineWeightPt": 0.75
+    },
+    "points": {
+      "numbered": true,
+      "format": "{n}. {title}",
+      "numbering": "Use Arabic numerals starting at 1 and continue through the whole study.",
+      "hangingIndent": true,
+      "emptyHeadingFallback": "Point {n}"
+    },
+    "scripture": {
+      "printText": true,
+      "includeReference": true,
+      "format": "Print the reference and translation above the Scripture text, as {label} (KJV), followed by the KJV text on the same page.",
+      "missingReference": "Do not export a Scripture block without its reference; ask the user to supply the passage or remove the block.",
+      "otherTranslations": "Do not print BSB wording under a KJV label. If a Scripture block holds another translation, ask the user to replace it with KJV text or exclude it from this export."
+    },
+    "teachingNotes": {
+      "defaultPrint": "Point headings only",
+      "option": "Let the user choose whether to print the body of Teaching notes. By default, keep the speaker's note bodies out of audience handouts so answers are not revealed."
+    },
+    "personalNotes": {
+      "label": "My notes",
+      "placement": "At the bottom of each section's last page.",
+      "lines": 3,
+      "lineSpacingIn": 0.35,
+      "finalPageOption": {
+        "label": "Add a notes page",
+        "default": false,
+        "lines": 20
+      }
+    },
+    "answerKey": {
+      "label": "Answer Key (KJV)",
+      "optionLabel": "Include answer key",
+      "default": false,
+      "separatePage": true,
+      "placement": "After all audience pages, starting on a new page.",
+      "content": "List each blank number, its KJV answer, and the Scripture reference when the blank comes from Scripture. Group by section.",
+      "separateFileOption": true,
+      "imageExport": "Export answer key images separately and label them so they are not shared by mistake.",
+      "omitIfNoFillIns": true
+    },
+    "branding": {
+      "appBranding": false,
+      "rule": "Print no app name, logo, watermark, web address, or promotion on any page, including image exports and answer key pages.",
+      "footerFields": [
+        "page numbers",
+        "footerChurch",
+        "footerLogo"
+      ],
+      "footerRule": "Only page numbers and the optional church or group footer and logo supplied by the user may appear."
+    }
+  }
+}

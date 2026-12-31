@@ -1,4 +1,6 @@
-import { findChainsForVerse, loadRichBookIntros, getOutlineForChapter, findParallelsForVerse, openCompareSheet, rangeHref, rangeLabel, rangeContains, findQuotationsForVerse, loadKjvPreview, openQuotationCompare } from './wave2.js?v=0.1.111-20e98e0a';
+import { renderDesk2, migrateDeskState } from './desk2.js?v=0.1.112-8fe57ddd';
+import { emitStudy, identifyPassage } from './desk-common.js?v=0.1.112-8fe57ddd';
+import { findChainsForVerse, loadRichBookIntros, getOutlineForChapter, findParallelsForVerse, openCompareSheet, rangeHref, rangeLabel, rangeContains, findQuotationsForVerse, loadKjvPreview, openQuotationCompare } from './wave2.js?v=0.1.112-8fe57ddd';
 /* Wave 1 Theology UI: Reader Binder (Passage Study tabs), Word Lab, Strong\'s verse search, Study Desk (lw_study_desk). */
 let C = null;
 const DESK_KEY = 'lw_study_desk';
@@ -10,7 +12,11 @@ let BI_MAP = null;
 let NAVE_LOADED = null;
 const NAVE_BY_REF = new Map();
 
-export function initDesk(ctx) { C = ctx; }
+export function initDesk(ctx) {
+  C = ctx;
+  import('./desk-teach.js?v=0.1.112-8fe57ddd').then(m => m.initTeachDesk(C, { getState: deskState, saveState: saveDesk }))
+    .catch(e => console.error('Study Desk tools could not load', e));
+}
 
 const esc = s => C.esc(s);
 
@@ -131,13 +137,11 @@ function defaultDesk() {
 export function deskState() {
   try {
     const raw = C.Store.get(DESK_KEY);
-    if (!raw) return defaultDesk();
+    if (!raw) return migrateDeskState(defaultDesk());
     const d = JSON.parse(raw);
-    if (!d || !Array.isArray(d.studies) || !d.studies.length) return defaultDesk();
-    if (!d.studies.some(s => s.id === d.activeId)) d.activeId = d.studies[0].id;
-    return d;
+    return migrateDeskState(d);
   } catch (e) {
-    return defaultDesk();
+    return migrateDeskState(defaultDesk());
   }
 }
 
@@ -179,7 +183,18 @@ export function addToDesk(item) {
   s.items.push(entry);
   s.updated = Date.now();
   saveDesk(d);
-  window.lw?.ach?.emit('study:created', { id: s.id });
+  if ((entry.kind === 'verse' || entry.kind === 'xref') && (!entry.translation || !String(entry.text || '').trim())) {
+    identifyPassage(C, entry).then(change => {
+      if (!change) return;
+      const cur = deskState();
+      const target = cur.studies.find(x => x.id === s.id)?.items.find(x => x.id === entry.id);
+      if (target && target.ref === entry.ref && target.text === entry.text) {
+        Object.assign(target, change);
+        saveDesk(cur);
+      }
+    }).catch(() => {});
+  }
+  emitStudy('study:created', { id: s.id });
   return { added: true, studyName: s.name };
 }
 
@@ -279,12 +294,14 @@ function downloadFile(text, name, mime) {
   a.click();
   a.remove();
   setTimeout(() => URL.revokeObjectURL(u), 4000);
+  emitStudy('study:exported', { format: 'text' });
   C.toast('Exported ' + name);
 }
 
 let deskDraft = null, deskSearchRestore = null;
 
 export function deskRoute() {
+  return renderDesk2(C, { getState: deskState, saveState: saveDesk });
   const d = deskState();
   const s = d.studies.find(x => x.id === d.activeId) || d.studies[0];
   const lastRead = C.Store.get('lw.last') || 'Gen/1';

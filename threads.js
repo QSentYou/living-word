@@ -1,6 +1,7 @@
 /* Prophecy, Theme, Typology & Covenant Chains (Wave 2: 103 chains) + Follow the thread. All text set safely. */
-import { loadTypologyProphecy, parseRange, rangeLabel, rangeHref } from './wave2.js?v=0.1.111-20e98e0a';
-import { addToDesk, hasDeskItem } from './desk.js?v=0.1.111-20e98e0a';
+import { loadTypologyProphecy, parseRange, rangeLabel, rangeHref } from './wave2.js?v=0.1.112-8fe57ddd';
+import { addToDesk, hasDeskItem } from './desk.js?v=0.1.112-8fe57ddd';
+import { loadPassage, joinPassage } from './desk-common.js?v=0.1.112-8fe57ddd';
 
 let C=null,PT=null,FT=null,TP=null,FL={prophecy:true,follow:true};
 export function initThreads(ctx){C=ctx}
@@ -22,7 +23,19 @@ async function verses(r){const p=parseR(r),out=[];try{const bk=await C.loadBook(
 async function refBlock(r,cls,note,kjvQuote){const d=el('div','thref'+(cls?' '+cls:''));const topRow=el('div','thref-hd');const a=el('a','thrl',labelR(r));a.href=hrefR(r);topRow.appendChild(a);
  const pr=parseR(r);const refKey=pr.b+'.'+pr.c+'.'+pr.v;const saved=hasDeskItem('verse','v:'+refKey);
  const dk=el('button','btn sm xrdk'+(saved?' on':''),saved?'Saved':'+ Desk');dk.type='button';dk.setAttribute('aria-label','Add '+labelR(r)+' to Study Desk');
- dk.addEventListener('click',()=>{const res=addToDesk({kind:'verse',ref:refKey,label:labelR(r),text:kjvQuote||''});dk.textContent='Saved';dk.classList.add('on');if(C.toast)C.toast(res.added?'Saved to '+res.studyName:'Already in '+res.studyName)});
+ dk.addEventListener('click',async()=>{
+  if(dk.disabled)return;dk.disabled=true;
+  try{
+   const tr=trOf();
+   const ref=pr.c!==pr.c2?refKey+'-'+pr.c2+'.'+pr.v2:pr.v2>pr.v?refKey+'-'+pr.v2:refKey;
+   const loaded=await loadPassage(C,ref,tr);
+   if(!loaded.length)throw new Error('Could not load passage');
+   if(hasDeskItem('verse','v:'+refKey)){dk.textContent='Saved';dk.classList.add('on');if(C.toast)C.toast('Already in Study Desk');return}
+   const res=addToDesk({kind:'verse',ref,label:labelR(r),text:joinPassage(loaded),translation:tr.toUpperCase()});
+   dk.textContent='Saved';dk.classList.add('on');if(C.toast)C.toast(res.added?'Saved to '+res.studyName:'Already in '+res.studyName);
+  }catch(e){if(C.toast)C.toast('Could not load this passage. Nothing was added.');}
+  finally{dk.disabled=false}
+ });
  topRow.appendChild(dk);d.appendChild(topRow);
  if(note)d.appendChild(el('p','dim tiny thref-note',note));
  const p=el('p','thrt');const vs=await verses(r);
