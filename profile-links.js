@@ -247,7 +247,52 @@ export function createProfileLinks(ctx){
  const unwrap=a=>{if(a.parentNode)a.replaceWith(...a.childNodes)};
  const SKIP='a,button,input,textarea,select,svg,script,style,h1,.mpname,.rbar,.xclose,.tools,.np-name,.np-stage,[data-a],[contenteditable],dt,.pcgrp-h,.penr-count';
 
- function entityHits(s,p,initialBook=null){
+ function personRefs(t){
+   const out=new Set();
+   if(!t)return out;
+   for(const f of ['verses','nameVerses','mentions']){
+     for(const x of Array.isArray(t[f])?t[f]:[]){
+       const r=typeof x==='string'?x:x&&x.ref;
+       if(typeof r==='string')out.add(r);
+     }
+   }
+   return out;
+ }
+ function curatedPeople(p){
+   const out=new Set();
+   const put=x=>{const id=typeof x==='string'?x:x&&x.id;if(id)out.add(id);};
+   for(const f of ['family','related'])for(const x of Array.isArray(p[f])?p[f]:[])put(x);
+   if(p.relatedLinks&&Array.isArray(p.relatedLinks.people))for(const x of p.relatedLinks.people)put(x);
+   return out;
+ }
+ // Automatic person links need evidence: the target must occur in the cited verse,
+ // or, for uncited prose, the current profile must list that person explicitly.
+ function safePerson(s,a,p,e,rh,contextRef=null){
+   const people=ctx.people()||[];
+   const target=people.find(x=>x.id===e.id);
+   if(!target)return false;
+   if(contextRef)return personRefs(target).has(contextRef);
+   for(const q of s.matchAll(/“[^“”]*”/g)){
+     const qs=q.index,qe=q.index+q[0].length;
+     if(a>qs&&a<qe-1){
+       const tr=personRefs(target);
+       const tail=s.slice(qe);
+       let cited=null;
+       if(tail.trimStart().startsWith('(')){
+         const open=s.indexOf('(',qe),close=s.indexOf(')',open);
+         cited=rh.filter(h=>h.a>open&&(close<0||h.b<=close));
+       }else{
+         // Context quotations put the citation first: (first named at Esth 2:5: “…”).
+         const prev=rh.filter(h=>h.b<=qs&&s.slice(h.b,qs).trim()===':');
+         if(prev.length)cited=prev;
+       }
+       if(cited)return cited.some(h=>h.href&&h.ve&&tr.has(h.book+'.'+h.ch+'.'+h.ve));
+     }
+   }
+   if(contextRef==='')return false;
+   return curatedPeople(p).has(e.id);
+ }
+ function entityHits(s,p,initialBook=null,contextRef=null){
    const ix=buildIndex();
    const rh=refs(s,initialBook);
    const hits=[...rh];
@@ -261,6 +306,7 @@ export function createProfileLinks(ctx){
        if(!e||!e.href)continue;
        if(e.type==='person'&&e.id===ix.canonical(p.id))continue;
        if(e.type==='person'&&statedNames(p).has(word))continue;
+       if(e.type==='person'&&!safePerson(s,a,p,e,rh,contextRef))continue;
        if(e.type==='place'&&ctx.standalone())continue;
        hits.push({a,b,type:e.type,href:e.href});
      }
@@ -280,6 +326,25 @@ export function createProfileLinks(ctx){
    return f;
  }
 
+ function lineageVerseHits(s,p,hits){
+   const ixNow=buildIndex(),rh=refs(s);
+   if(!rh.length)return hits;
+   if(!rh.every(h=>h.href&&h.ve))return hits.filter(h=>h.type!=='person');
+   const out=hits.filter(h=>h.type!=='person');
+   if(!ixNow.re)return out;
+   ixNow.re.lastIndex=0;let m;
+   while((m=ixNow.re.exec(s))){
+     const a=m.index,b=a+m[0].length;
+     if(out.some(h=>a<h.b&&b>h.a))continue;
+     const word=fold(m[0]),e=ixNow.entries.get(word);
+     if(!e||e.type!=='person'||!e.href)continue;
+     if(e.id===ixNow.canonical(p.id)||statedNames(p).has(word))continue;
+     const target=(ctx.people()||[]).find(x=>x.id===e.id);
+     const tr=personRefs(target);
+     if(rh.some(h=>tr.has(h.book+'.'+h.ch+'.'+h.ve)))out.push({a,b,type:'person',href:e.href});
+   }
+   return out.sort((a,b)=>a.a-b.a);
+ }
  function splitExisting(a,p){
    // Scripture references inside a named family link must open their own verse.
    const h=a.getAttribute('href')||'';
@@ -327,7 +392,10 @@ export function createProfileLinks(ctx){
      const h=a.getAttribute('href');
      const label=a.querySelector(':scope > b'),small=a.querySelector(':scope > small');
      if(!label||!small)continue;
-     const hits=entityHits(label.textContent,p).filter(x=>x.href);
+     const tm=/^#\/read\/([^/]+)\/(\d+)\/(\d+)/.exec(h);
+     let timelineRef='';
+     if(tm){try{timelineRef=decodeURIComponent(tm[1])+'.'+tm[2]+'.'+tm[3]}catch(e){}}
+     const hits=entityHits(label.textContent,p,null,timelineRef).filter(x=>x.href);
      if(!hits.some(x=>x.type!=='verse'||x.href!==h))continue;
      const box=document.createElement('div');box.className='pfl-timeline';
      const f=fragment(label.textContent,hits);
@@ -383,6 +451,8 @@ export function createProfileLinks(ctx){
      if(d!==dict){dict=d;dictBook=null}
      let s=node.nodeValue;
      let hits=entityHits(s,p,d?dictBook:null);
+     // A cited lineage entry may link to the person recorded in that cited verse.
+     if(par.closest('.penr-lineage dd'))hits=lineageVerseHits(s,p,hits);
      if(par.closest('summary,h2,h3'))hits=hits.filter(h=>h.type==='verse');
      if(d){const last=hits.filter(h=>h.type==='verse'&&h.book).pop();if(last)dictBook=last.book}
      if(hits.some(h=>h.href))par.replaceChild(fragment(s,hits),node);

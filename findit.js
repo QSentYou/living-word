@@ -1,5 +1,5 @@
-import {SermonCard} from './sermoncard.js?v=0.1.120-48d46522';
-import {loadTreeLinks,treeLink} from './treelinks.js?v=0.1.120-48d46522';
+import {SermonCard} from './sermoncard.js?v=0.1.121-6cec402e';
+import {loadTreeLinks,treeLink} from './treelinks.js?v=0.1.121-6cec402e';
 /* 0.1.78 Find It in the Bible: offline smart search over the curated index, Nave's, Easton's, scenes, people, places and KJV/BSB verses. */
 const CATL={feeling:'Feeling','dream':'Dream & Symbol',situation:'Life Situation',question:'Question'};
 const CHIPS=['Anxious','Dreams & symbols','Idolatry','Forgiveness','Grief','Marriage','Strength'];

@@ -5948,25 +5948,28 @@
  ],
  "context": "The youngest son of Jesse, anointed by Samuel, who killed Goliath and became king of Israel, “a man after God’s own heart”. Author of many psalms. Reigned 40 years (Ruth 4:17). Named across 968 KJV verses (Ruth 4:17–Rev 22:16) in Ruth, 1 Sam, 2 Sam, 1 Kgs, 2 Kgs…. Closely connected in the biblical text with Abigail, Absalom, Bathsheba, Isaiah.",
  "lineage": {
-  "tribe": "Judah (1 Sam 17:12)",
+  "tribe": null,
   "father": "Jesse (Ruth 4:22)",
   "mother": null,
   "spouses": [
-   "Bathsheba",
-   "Abigail"
+   "Bathsheba (2 Sam 12:24)",
+   "Abigail (1 Sam 25:42)"
   ],
   "children": [
-   "Solomon",
-   "Absalom"
+   "Solomon (1 Chr 29:22)",
+   "Absalom (2 Sam 13:1)"
   ],
   "siblings": [],
   "refs": [
    "Ruth.4.22",
-   "1Sam.17.12"
+   "2Sam.13.1",
+   "1Chr.29.22",
+   "1Sam.25.42",
+   "2Sam.12.24"
   ]
  },
  "role": "Shepherd, psalmist and king of Israel (Ruth 4:17)",
- "era": "In the days of Saul (1 Sam 17:12) (app timeline approx. 1040 BC–970 BC)",
+ "era": null,
  "nameMeaning": {
   "text": "The name means loving.",
   "source": "Strong's H1732"
@@ -6006,7 +6009,7 @@
    "ruth-1-4-ruth"
   ]
  },
- "whyItMatters": "Plays a recurring role across 968 verses of Scripture (including 1 Sam 16:13), contributing directly to the biblical record of God's dealings with His people.",
+ "whyItMatters": "The youngest son of Jesse, anointed by Samuel, who killed Goliath and became king of Israel, “a man after God’s own heart”.",
  "scriptureSilent": [
   "Scripture does not name the mother of this person."
  ]

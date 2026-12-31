@@ -212,9 +212,9 @@
   "lineage": {
     "tribe": null,
     "father": "Noah (Gen 5:32)",
-    "mother": "Noah’s wife",
+    "mother": "Noah’s wife (Gen 7:13)",
     "spouses": [
-      "Shem’s wife"
+      "Shem's wife (Gen 7:13)"
     ],
     "children": [
       "Arphaxad (Luke 3:36)"
@@ -225,7 +225,8 @@
     ],
     "refs": [
       "Gen.5.32",
-      "Luke.3.36"
+      "Luke.3.36",
+      "Gen.7.13"
     ]
   },
   "role": "Son of Noah, father of the Semites (Gen 5:32)",
@@ -248,7 +249,7 @@
       "gen-6-noah"
     ]
   },
-  "whyItMatters": "Plays a recurring role across 17 verses of Scripture (including Gen 5:32), contributing directly to the biblical record of God's dealings with His people.",
+  "whyItMatters": "First named of Noah’s three sons (Gen 5:32); whether Shem was the eldest is disputed (Gen 10:21).",
   "scriptureSilent": [
     "Scripture does not explicitly state tribal affiliation.",
     "Scripture does not record the circumstances of death."

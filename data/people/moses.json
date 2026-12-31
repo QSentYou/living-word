@@ -4924,19 +4924,21 @@
  "context": "Born a Hebrew in Egypt, hidden in a basket on the Nile and raised in Pharaoh’s house. God called him at the burning bush to lead Israel out of Egypt, through the Red Sea, to Sinai where he received the Law (Exod 2:10). Named across 784 KJV verses (Exod 2:10–Rev 15:3) in Exod, Lev, Num, Deut, Josh….",
  "lineage": {
   "tribe": "Levi (Exod 4:14)",
-  "father": "Jethro",
-  "mother": null,
+  "father": "Amram (Exod 6:20)",
+  "mother": "Jochebed (Exod 6:20)",
   "spouses": [
-   "Zipporah"
-  ],
+      "Zipporah (Exod 18:2)"
+    ],
   "children": [],
   "siblings": [
    "Aaron",
    "Miriam"
   ],
   "refs": [
-   "Exod.4.14"
-  ]
+      "Exod.4.14",
+      "Exod.6.20",
+      "Exod.18.2"
+    ]
  },
  "role": "Prophet, lawgiver, deliverer of Israel (Exod 2:10)",
  "era": "Exodus (OT; Exod 2:10) (app timeline approx. 1571 BC–1451 BC)",
@@ -4977,8 +4979,6 @@
    "luke-2-nativity"
   ]
  },
- "whyItMatters": "Plays a recurring role across 784 verses of Scripture (including Exod 2:3), contributing directly to the biblical record of God's dealings with His people.",
- "scriptureSilent": [
-  "Scripture does not name the mother of this person."
- ]
+ "whyItMatters": "Born a Hebrew in Egypt, hidden in a basket on the Nile and raised in Pharaoh’s house.",
+ "scriptureSilent": []
 }

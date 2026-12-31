@@ -1,5 +1,5 @@
 
-import {loadTreeLinks} from './treelinks.js?v=0.1.120-48d46522';
+import {loadTreeLinks} from './treelinks.js?v=0.1.121-6cec402e';
 
 const V=new URL(import.meta.url).search;
 const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -98,6 +98,7 @@ export async function mountProfileEnrich(ctx){
    const refs=arr(lin.refs).map(ref).filter(Boolean);
    const node=tree.get(p.id);
    const body='<dl class="penr-lineage">'+rows.join('')+'</dl>'
+     +(txt(lin.note)?'<p class="penr-meta">'+E(lin.note)+'</p>':'')
      +(refs.length?chips(refs):'')
      +(node?'<div class="penr-tree">'+link('#/tree/'+encodeURIComponent(node),'Show in family tree')+'</div>':'');
    html+=section('lineage','Lineage',body,rows.length>3||JSON.stringify(lin).length>500);
