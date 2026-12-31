@@ -17,7 +17,7 @@ export function createFindIt(C){
  const entry=async(sec,term)=>{const l=/[a-z]/i.test(term[0])?term[0].toUpperCase():'0';try{return (await memo(sec+l,()=>j('data/'+sec+'/'+l+'.json')))[term]||null}catch(e){return null}};
  const refTok=s=>esc(s).replace(/\[\[([^.\]]+)\.(\d+)\.(\d+)\|([^\]]*)\]\]/g,(m,b,c,v)=>'<a class="xlink" href="#/read/'+b+'/'+c+(+v?'/'+v:'')+'">'+m.split('|')[1].slice(0,-2)+'</a>');
 
- function shell(q){return '<section class="page fi fi-universal"><h1 class="ptitle">Search</h1><form class="sform fif" role="search"><input id="sq" type="search" value="'+esc(q)+'" placeholder="Search verses, people, feelings, and more" autocomplete="off" enterkeyhint="search" aria-label="Search everything"><button class="btn gold" type="submit">Search</button></form><p class="dim sinfo" aria-live="polite">'+(q?'Searching…':'')+'</p><div class="sres fires"></div></section>'}
+ function shell(q){return '<section class="page fi fi-universal"><h1 class="ptitle">Search</h1><form class="sform fif" role="search"><input id="sq" type="search" value="'+esc(q)+'" placeholder="Search verses, people, feelings, and more" autocomplete="off" enterkeyhint="search" aria-label="Search everything"><button class="btn lwfind" type="submit">Find</button></form><p class="dim sinfo" aria-live="polite">'+(q?'Searching…':'')+'</p><div class="sres fires"></div></section>'}
 
  function analyze(q,ix){
   const core=stripStops(q,ix.stopPhrases||[]);

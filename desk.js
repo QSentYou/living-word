@@ -1,4 +1,4 @@
-import { findChainsForVerse, loadRichBookIntros, getOutlineForChapter, findParallelsForVerse, openCompareSheet, rangeHref, rangeLabel, rangeContains, findQuotationsForVerse, loadKjvPreview, openQuotationCompare } from './wave2.js?v=0.1.100-adc16733';
+import { findChainsForVerse, loadRichBookIntros, getOutlineForChapter, findParallelsForVerse, openCompareSheet, rangeHref, rangeLabel, rangeContains, findQuotationsForVerse, loadKjvPreview, openQuotationCompare } from './wave2.js?v=0.1.101-a1180149';
 /* Wave 1 Theology UI: Reader Binder (Passage Study tabs), Word Lab, Strong\'s verse search, Study Desk (lw_study_desk). */
 let C = null;
 const DESK_KEY = 'lw_study_desk';
@@ -404,6 +404,15 @@ export function deskRoute() {
   searchInp.addEventListener('keydown', e => {
     if (e.key === 'Enter') { e.preventDefault(); runDeskSearch(); }
     else if (e.key === 'Escape' && searchInp.value) { e.preventDefault(); e.stopPropagation(); searchInp.value = ''; runDeskSearch(); }
+  });
+  searchInp.addEventListener('lwsuggest-add', async e => {
+    const it = e.detail;
+    const queue = hasDeskItem(it.kind, itemSig(it));
+    if (!queue) addToDesk(it);
+    C.toast('Added to ' + activeStudy().name);
+    deskDraft = { id: activeStudy().id, text: noteBox.value };
+    deskSearchRestore = { id: activeStudy().id, q: searchInp.value, y: scrollY };
+    deskRoute();
   });
   searchOut.addEventListener('click', e => {
     const b = e.target.closest('[data-dkplus]'); if (!b) return;

@@ -1,11 +1,11 @@
 /* Living timeline and family tree. Dates are traditional (Ussher-style) and approximate. */
-import {panZoom,tweenZ} from './panzoom.js?v=0.1.100-adc16733';
+import {panZoom,tweenZ} from './panzoom.js?v=0.1.101-a1180149';
 let C=null,D=null;
 const E=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 export const initChrono=ctx=>{C=ctx};
 let EVX=null,ML=null,MED=new Set(),MEDF={},THB={};
 const medSrc=p=>p&&MED.has(p)?'art/tree/'+(MEDF[p]||p)+'-128.png':null;
-const evThumb=ev=>THB[ev.name]?'art/events/'+THB[ev.name]+'-640x360.jpg':(ev.scene&&C.thumb?C.thumb(ev.scene):null);const load=async()=>{if(!D){const [d,x,ml,md,th]=await Promise.all([fetch('data/chrono.json').then(r=>r.json()),fetch('data/timeline-events.json').then(r=>r.json()).catch(()=>null),fetch('data/family-tree/messiah-line.json').then(r=>r.json()).catch(()=>null),fetch('data/ui/medallions.json').then(r=>r.json()).catch(()=>[]),fetch('data/ui/thumbs.json').then(r=>r.json()).catch(()=>[])]);D=d;MED=new Set();(md||[]).forEach(m=>{for(const k of [m.id,m.treeNode,m.people])if(k){MED.add(k);MEDF[k]=m.id}});THB={};(th||[]).forEach(t=>{if(t.timelineEvent)THB[t.timelineEvent]=t.id});ML=ml;if(ml){const un=new Set();['matthew','luke'].forEach(k=>ml[k].entries.forEach(e=>{if(e.treeNodeId&&!e.personId)un.add(e.treeNodeId)}));D.tree.nodes.forEach(n=>{if(un.has(n.id))n.p=null})}EVX=x&&x.events?x.events.slice().sort((a,b)=>a.seq-b.seq):null}return D};
+const evThumb=ev=>THB[ev.name]?'art/events/'+THB[ev.name]+'-640x360.jpg'+(THB[ev.name]==='flood'?'?v=452514d3':''):(ev.scene&&C.thumb?C.thumb(ev.scene):null);const load=async()=>{if(!D){const [d,x,ml,md,th]=await Promise.all([fetch('data/chrono.json').then(r=>r.json()),fetch('data/timeline-events.json').then(r=>r.json()).catch(()=>null),fetch('data/family-tree/messiah-line.json').then(r=>r.json()).catch(()=>null),fetch('data/ui/medallions.json').then(r=>r.json()).catch(()=>[]),fetch('data/ui/thumbs.json').then(r=>r.json()).catch(()=>[])]);D=d;MED=new Set();(md||[]).forEach(m=>{for(const k of [m.id,m.treeNode,m.people])if(k){MED.add(k);MEDF[k]=m.id}});THB={};(th||[]).forEach(t=>{if(t.timelineEvent)THB[t.timelineEvent]=t.id});ML=ml;if(ml){const un=new Set();['matthew','luke'].forEach(k=>ml[k].entries.forEach(e=>{if(e.treeNodeId&&!e.personId)un.add(e.treeNodeId)}));D.tree.nodes.forEach(n=>{if(un.has(n.id))n.p=null})}EVX=x&&x.events?x.events.slice().sort((a,b)=>a.seq-b.seq):null}return D};
 const evx=ev=>EVX&&EVX.find(x=>x.name===ev.name&&x.y===ev.y)||null;
 const yr=y=>y>0?y+' BC':(1-y)+' AD';
 const X0=4030,X1=-110; // BC positive

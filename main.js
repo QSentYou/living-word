@@ -1,1 +1,3 @@
-import('./app.js?v=0.1.100-adc16733').catch(e=>{console.error(e);if(window.LW_FAIL)window.LW_FAIL()});
+import('./app.js?v=0.1.101-a1180149').catch(e=>{console.error(e);if(window.LW_FAIL)window.LW_FAIL()});
+
+import('./suggest.js'+new URL(import.meta.url).search).catch(e=>console.error(e));
