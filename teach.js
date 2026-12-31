@@ -1,5 +1,5 @@
-import {settingsRow as homeThemeRow} from './hometheme.js?v=0.1.106-a6b08ad6';
-import {themeSettingsSection} from './themes.js?v=0.1.106-a6b08ad6';
+import {settingsRow as homeThemeRow} from './hometheme.js?v=0.1.107-559dcc20';
+import {themeSettingsSection} from './themes.js?v=0.1.107-559dcc20';
 let C=null;
 const E=s=>C.esc(s);
 const XC=back=>'<a class="xclose" href="'+back+'" aria-label="Close">'+C.I.x+'</a>';
