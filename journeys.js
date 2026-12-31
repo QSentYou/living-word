@@ -224,7 +224,7 @@ async function existingHTML(ec){
  const list=(D[ec.section]||[]).filter(e=>(ec.entryIds||[]).includes(e.id));
  if(!list.length)return '';
  const card=e=>'<article class="jy-exist" id="fn-'+esc(e.id)+'"><h3>'+esc(e.title)+'</h3>'
-  +'<p class="jy-refs">'+(e.refs||[]).map(r=>'<a class="jy-ref" href="'+refHash(r)+'">'+esc(refText(r))+'</a>').join('')+'</p>'
+  +'<p class="jy-refs">'+(e.refs||[]).map(r=>'<a class="jy-ref" href="'+refHash(r)+'" data-desk-range="'+esc(r)+'">'+esc(refText(r))+'</a>').join('')+'</p>'
   +(e.verses||[]).map(v=>'<p class="jy-v"><a class="jy-vn" href="'+refHash(v.ref)+'">'+esc(refText(v.ref))+'</a> <span>'+esc(v.kjv)+'</span></p>').join('')
   +(e.context?'<p class="jy-p">'+prose(e.context)+'</p>':'')+'</article>';
  return '<section class="jy-existing"><h2 class="jy-h2">The story of Timothy</h2>'+list.map(card).join('')+'</section>';
@@ -258,7 +258,7 @@ async function step(id,n){
   +bar(Math.round(done.size*100/total))
   +'<article class="jy-passage"><p class="jy-group">'+esc(s.group||'Passage')+(s.testament?' · '+(s.testament==='OT'?'Old Testament':'New Testament'):'')+'</p>'
   +'<h1 class="jy-title">'+esc(s.title)+'</h1>'
-  +'<p class="jy-refs">'+s.refs.map(r=>typeof r==='string'?'<a class="jy-ref" href="'+refHash(r)+'">'+esc(refText(r))+'</a>':'<a class="jy-ref" href="'+rHash(r)+'">'+esc(rLabel(r))+'</a>').join('')+'</p>'
+  +'<p class="jy-refs">'+s.refs.map(r=>{const k=typeof r==='string'?r:r.b+'.'+r.c+(r.v1?'.'+r.v1+(r.v2>r.v1?'-'+r.v2:''):'');return '<button type="button" class="dk-toggle" data-desk-ref="'+esc(k)+'">+ Study Desk</button>';}).map((b,i)=>{const r=s.refs[i];return(typeof r==='string'?'<a class="jy-ref" href="'+refHash(r)+'" data-desk-range="'+esc(r)+'">'+esc(refText(r))+'</a>':'<a class="jy-ref" href="'+rHash(r)+'" data-desk-range="'+esc(r.b+'.'+r.c+(r.v1?'.'+r.v1+(r.v2>r.v1?'-'+r.v2:''):''))+'">'+esc(rLabel(r))+'</a>')+b;}).join('')+'</p>'
   +'<div class="jy-vs">'+verses+'</div>'
   +(s.framing?'<p class="jy-p">'+prose(s.framing)+'</p>':'')
   +(s.fearMoment?'<p class="jy-p"><b>Their fear</b> '+prose(s.fearMoment)+'</p>':'')
@@ -342,7 +342,12 @@ function spanLabel(x){
  const right=x.v2==null||(CHLEN[x.b]&&x.v2>=CHLEN[x.b][x.c2-1])?String(x.c2):x.c2+':'+x.v2;
  return left+'\u2013'+right;
 }
-function spanLinks(list){return spans(list).map(x=>'<a class="jy-ref" href="#/read/'+x.b+'/'+x.c+(x.v1?'/'+x.v1:'')+'">'+esc(spanLabel(x))+'</a>').join('')}
+function spanDeskRef(x){
+ if(x.c2!==x.c){const end=x.v2||(CHLEN[x.b]&&CHLEN[x.b][x.c2-1])||1;return x.b+'.'+x.c+'.'+(x.v1||1)+'-'+x.c2+'.'+end;}
+ if(x.v1==null)return x.b+'.'+x.c;
+ return x.b+'.'+x.c+'.'+x.v1+(x.v2>x.v1?'-'+x.v2:'');
+}
+function spanLinks(list){return spans(list).map(x=>'<a class="jy-ref" data-desk-range="'+esc(spanDeskRef(x))+'" href="#/read/'+x.b+'/'+x.c+(x.v1?'/'+x.v1:'')+'">'+esc(spanLabel(x))+'</a>').join('')}
 
 async function plan(id){
  const D=await load();const P=D.plans.find(x=>x.id===id);const v=document.getElementById('view');

@@ -170,7 +170,7 @@ export function prepareOutput(study, output = 'handout', opts = {}) {
     }
 
     let numbered = false;
-    if (section && section.numberedPoints) {
+    if (section && section.numberedPoints && !it.margin) {
       if (section.pointGrouping ? (it.kind === 'verse' || (it.kind === 'fill-in' && it.generatedFill)) : isPointText(it)) {
         point++;
         numbered = true;

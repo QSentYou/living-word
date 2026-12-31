@@ -1,6 +1,6 @@
 /* Living Word — Reader and teaching tools for Study Desk. All data stays on this device. */
-import { deskUI } from './desk2.js?v=0.1.116-f09d995b';
-import { localDate, formatDate, loadPassage, joinPassage, scriptureRef, fillTokens, validFill, emitStudy, prepareOutput, notesFor } from './desk-common.js?v=0.1.116-f09d995b';
+import { deskUI } from './desk2.js?v=0.1.117-858bd6ce';
+import { localDate, formatDate, loadPassage, joinPassage, scriptureRef, fillTokens, validFill, emitStudy, prepareOutput, notesFor } from './desk-common.js?v=0.1.117-858bd6ce';
 
 let C = null, getState = null, saveState = null;
 let reader = null;
@@ -9,6 +9,7 @@ let mode = ''; // select | words
 let selection = null; // { b, c, a, z, tr, excerpt }
 let drag = null;
 let suppressClickUntil = 0;
+let suppressLongClickUntil = 0;
 let drawerStudy = '';
 let drawerSection = '';
 let xrefData = new Map();
@@ -109,6 +110,7 @@ async function addSelection(studyId, sectionId, asCross = '') {
     let duplicate = false, sectionName = 'End of study';
     changeStudy(studyId, (s, d) => {
       d.activeId = studyId;
+      if (!asCross) s.lastSection = sectionId || '';
       let end = endOf(s.items, sectionId), start = 0;
       if (sectionId) start = s.items.findIndex(x => x.id === sectionId) + 1;
       const sec = s.items.find(x => x.id === sectionId);
@@ -137,6 +139,24 @@ async function addSelection(studyId, sectionId, asCross = '') {
     decorateReader();
     return !duplicate;
   } catch (e) { toast(e.message || 'Could not add this passage.'); return false; }
+}
+
+function defaultSection(s) {
+  if (!s) return '';
+  const valid = id => s.items.some(x => x.kind === 'section' && x.id === id);
+  if (typeof s.lastSection === 'string' && (s.lastSection === '' || valid(s.lastSection))) return s.lastSection;
+  // Older studies: use the section containing the most recently added item.
+  let current = '', latest = 0, found = '';
+  for (const it of s.items) {
+    if (it.kind === 'section') current = it.id;
+    else if (Number(it.added) > latest) { latest = Number(it.added); found = current; }
+  }
+  return found;
+}
+function rememberSection(sid, sectionId) {
+  drawerSection = sectionId || '';
+  const s = getState().studies.find(x => x.id === sid);
+  if (s && s.lastSection !== drawerSection) changeStudy(sid, st => { st.lastSection = drawerSection; });
 }
 
 /* ---------- Reader ---------- */
@@ -205,6 +225,10 @@ function ensureLayer() {
 }
 
 function drawReaderUI() {
+  drawReaderUIInner();
+  finishReaderDraw();
+}
+function drawReaderUIInner() {
   if (!C) return;
   const bar = ensureLayer();
   const root = $('.reader', C.view);
@@ -241,14 +265,14 @@ function drawReaderUI() {
     bar.innerHTML = '<div class="lt-bar-head"><b>Select verses</b><button type="button" class="lt-x" data-lt="clear" aria-label="Close verse selection">' + X + '</button></div><p class="lt-small">Drag across verses, or tap the first and last verse.</p>';
   } else {
     bar.hidden = false;
-    if (!s.items.some(x => x.id === drawerSection)) drawerSection = '';
+    drawerSection = defaultSection(s);
     bar.innerHTML = '<div class="lt-bar-head"><div><b>' + esc(selectionLabel()) + ' (' + esc(selection.tr) + ')</b>'
       + (selection.excerpt ? '<div class="lt-small lt-excerpt">“' + esc(selection.excerpt) + '”</div>' : '') + '</div>'
       + '<button type="button" class="lt-x" data-lt="clear" aria-label="Clear selection">' + X + '</button></div>'
       + '<div class="lt-bar-target"><select class="dk2-input" data-lt-study aria-label="Study">' + studyOptions(d, s.id) + '</select>'
       + '<select class="dk2-input" data-lt-section aria-label="Section">' + sectionOptions(s, drawerSection) + '</select></div>'
       + '<div class="lt-actions">'
-      + '<button type="button" class="dk2-btn gold" data-lt="add">Add to study</button>'
+      + '<button type="button" class="dk2-btn" data-lt="add" data-desk-reader' + ' data-desk-ref="' + esc(selection.b + '.' + selection.c + '.' + selection.a + (selection.z > selection.a ? '-' + selection.z : '')) + '" data-desk-study="' + esc(s.id) + '" data-desk-tr="' + esc(selection.tr) + '"' + (selection.excerpt ? ' data-desk-excerpt="' + esc(selection.excerpt) + '"' : '') + ' data-desk-section="' + esc(drawerSection || '') + '">+ Add to study</button>'
       + '<button type="button" class="dk2-btn" data-lt-share="' + esc(JSON.stringify([selection.b + '.' + selection.c + '.' + selection.a + (selection.z > selection.a ? '-' + selection.z : '')])) + '">Share</button>'
       + '<button type="button" class="dk2-btn lt-drag" data-lt-drag aria-label="Drag passage into a section">⠿ Drag to section</button>'
       + '<button type="button" class="dk2-btn" data-lt="xref">Cross-references</button>'
@@ -382,21 +406,61 @@ let pendingRestore = null;
 function afterRestore() {
   requestAnimationFrame(() => { updateReturn(); drawReaderUI(); });
 }
+let restoreAnchor = null;
+document.addEventListener('lw-history-restored', () => {
+  if (!restoreAnchor) return;
+  const a = restoreAnchor;
+  if (Date.now() > a.until || location.hash !== a.o.hash) { restoreAnchor = null; return; }
+  a.run();
+});
+for (const type of ['wheel','touchstart','pointerdown','keydown']) {
+  window.addEventListener(type, e => {
+    if (restoreAnchor && Date.now() > restoreAnchor.start + 100) restoreAnchor = null;
+  }, { capture: true, passive: true });
+}
 function applyRestore() {
   const o = pendingRestore;
   if (!o || location.hash !== o.hash) return;
   const run = () => {
     if (location.hash !== o.hash) return;
     window.scrollTo(0, o.y || 0);
+    if (o.ref && isRead()) {
+      const origin = parse(o.ref);
+      const el = $('.reader .v[data-v="' + origin.v + '"]', C.view);
+      if (el) {
+        const top = o.anchorTop ?? 120;
+        const maxTop = Math.max(120, window.innerHeight - navBottomOffset() - Math.min(el.getBoundingClientRect().height, 180) - 12);
+        const visibleTop = top >= 60 && top <= maxTop ? top : Math.min(maxTop, Math.max(120, window.innerHeight / 3));
+        window.scrollBy(0, el.getBoundingClientRect().top - visibleTop);
+      }
+    }
   };
+  if (o.ref) restoreAnchor = { o, run, start: Date.now(), until: Date.now() + 2500 };
   run(); requestAnimationFrame(run);
   setTimeout(run, 120); setTimeout(run, 320);
   setTimeout(() => { run(); if (pendingRestore === o) pendingRestore = null; }, 700);
 }
 
 /* ---------- Drawer ---------- */
-function openDrawer(tab = drawerTab) {
+let drawerCollapsed = false;
+function setDrawerCollapsed(value) {
+  drawerCollapsed = !!value;
+  const dr = $('#lt-drawer');
+  if (dr) {
+    dr.classList.toggle('lt-collapsed', drawerCollapsed);
+    const h = $('.lt-drawer-handle', dr);
+    if (h) {
+      h.setAttribute('aria-expanded', String(!drawerCollapsed));
+      h.textContent = drawerCollapsed ? '▴ Study Drawer · ' + (getState().studies.find(x => x.id === drawerStudy)?.name || '') 
+                                      : '▾ Collapse Study Drawer';
+    }
+  }
+  document.body.classList.toggle('lt-drawer-collapsed', drawerOpen && drawerCollapsed);
+  updateReaderLayout(true);
+}
+function openDrawer(tab = drawerTab, opts = {}) {
   drawerTab = tab;
+  drawerCollapsed = window.innerWidth < 720 && !opts.expand;
   drawerOpen = true;
   const d = getState();
   if (!drawerStudy || !d.studies.some(s => s.id === drawerStudy)) drawerStudy = active(d).id;
@@ -407,8 +471,10 @@ function openDrawer(tab = drawerTab) {
 function closeDrawer() {
   drawerOpen = false;
   $('#lt-drawer')?.remove();
-  document.body.classList.remove('lt-drawer-open');
+  document.body.classList.remove('lt-drawer-open','lt-drawer-collapsed');
+  drawerCollapsed = false;
   if (C) drawReaderUI();
+  updateReaderLayout(false);
 }
 
 function itemSummary(it) {
@@ -446,7 +512,7 @@ function drawDrawer() {
     content = groups.filter((g, i) => i > 0 || g.items.length || groups.length === 1).map(g => {
       const dropId = g.id || (groups.length > 1 ? '__start__' : '');
       return '<section class="lt-group" data-lt-drop="' + esc(dropId) + '"><div class="lt-group-head"><h3>' + esc(g.title) + '</h3>'
-        + '<button type="button" class="dk2-btn lt-mini" data-lt-addto="' + esc(dropId) + '"' + (selection ? '' : ' disabled') + '>Add here</button></div>'
+        + '<button type="button" class="dk2-btn lt-mini" data-lt-addto="' + esc(dropId) + '"' + (selection ? ' data-desk-ref="' + esc(selection.b + '.' + selection.c + '.' + selection.a + (selection.z > selection.a ? '-' + selection.z : '')) + '" data-desk-study="' + esc(s.id) + '" data-desk-tr="' + esc(selection.tr) + '"' + (selection.excerpt ? ' data-desk-excerpt="' + esc(selection.excerpt) + '"' : '') + ' data-desk-begin="' + (dropId === '__start__' ? '1' : '') + '" data-desk-section="' + esc(dropId === '__start__' ? '' : dropId) + '"' : ' disabled') + '>+ Add here</button></div>'
         + (g.items.length ? g.items.map(it => {
           const linked = ['verse','xref','fill-in'].includes(it.kind) && it.ref;
           const body = it.kind === 'fill-in' ? fillTokens(it).map(t => t.blank ? '____' + t.punct : t.text).join(' ') : (it.text || it.gloss || '');
@@ -461,7 +527,7 @@ function drawDrawer() {
     content = '<div id="lt-xref-content"><p class="lt-small">Loading cross-references…</p></div>';
   } else if (drawerTab === 'margin') {
     const r = currentReader();
-    const all = Array.isArray(s.margins) ? s.margins : [];
+    const all = marginsOf(s);
     const here = r ? all.filter(m => { const p = parse(m.ref); return p.b === r.b && p.c === r.c; }) : all;
     const other = all.filter(m => !here.includes(m));
     const card = m => '<article class="lt-margin-card"><a href="' + esc(href(m.ref)) + '" data-lt-margin-link="' + esc(m.ref) + '">' + esc(refTextLabel(m.ref)) + '</a>'
@@ -475,7 +541,12 @@ function drawDrawer() {
       + (other.length ? '<h3 class="lt-h">Elsewhere in this study</h3>' + other.map(card).join('') : '')
       + '<p class="lt-small">Margin thoughts are private. They appear only in the Leader sheet when its notes are included.</p>';
   }
-  dr.innerHTML = '<div class="lt-drawer-head"><h2>Study Drawer</h2><button type="button" class="lt-x" data-lt="close-drawer" aria-label="Close Study Drawer">' + X + '</button></div>'
+  dr.classList.toggle('lt-collapsed', drawerCollapsed);
+  document.body.classList.toggle('lt-drawer-collapsed', drawerCollapsed);
+  dr.innerHTML = '<div class="lt-drawer-handle-row"><button type="button" class="lt-drawer-handle" data-lt="toggle-drawer" aria-expanded="' + !drawerCollapsed + '">'
+    + esc(drawerCollapsed ? '▴ Study Drawer · ' + s.name : '▾ Collapse Study Drawer') + '</button>'
+    + '<button type="button" class="lt-x lt-handle-close" data-lt="close-drawer" aria-label="Close Study Drawer">' + X + '</button></div>'
+    + '<div class="lt-drawer-head"><h2>Study Drawer</h2><button type="button" class="lt-x" data-lt="close-drawer" aria-label="Close Study Drawer">' + X + '</button></div>'
     + '<div class="lt-drawer-pick"><select class="dk2-input" data-lt-study aria-label="Study">' + studyOptions(d, s.id) + '</select>'
     + '<a class="dk2-btn" href="#/desk/study/' + encodeURIComponent(s.id) + '">Open study</a></div>'
     + '<div class="lt-tabs" role="tablist">' + [['outline','Outline'],['xref','Cross-references'],['margin','Thoughts']].map(([k,l]) =>
@@ -483,7 +554,148 @@ function drawDrawer() {
     + '<div class="lt-drawer-body">' + content + '</div>';
   $('.lt-drawer-body', dr).scrollTop = oldScroll;
   if (drawerTab === 'xref') loadXrefs();
+  updateReaderLayout(true);
 }
+
+function navBottomOffset() {
+  const nav = $('#bnav');
+  if (!nav || nav.hidden) return 8;
+  const cs = getComputedStyle(nav), r = nav.getBoundingClientRect();
+  if (cs.display === 'none' || cs.visibility === 'hidden' || !r.height) return 8;
+  return Math.max(8, window.innerHeight - r.top + 6);
+}
+
+let layoutFrame = 0;
+function selectionBounds() {
+  const els = $$('.reader .v.lt-selected', C.view);
+  if (!els.length) return null;
+  const rects = els.map(e => e.getBoundingClientRect());
+  return { top: rects[0].top, bottom: rects[rects.length - 1].bottom };
+}
+function overlap(a, b) {
+  return a && b && b.bottom > a.top + 1 && b.top < a.bottom - 1;
+}
+
+function updateReaderLayout(reveal = false) {
+  if (!C) return;
+  const root = $('.reader', C.view);
+  const bar = $('#lt-bar');
+  const dr = isRead() ? $('#lt-drawer') : null;
+  if (!root || !isRead()) {
+    document.body.classList.remove('lt-bar-visible');
+    return;
+  }
+  const bottom = navBottomOffset();
+  document.body.style.setProperty('--lt-bottom', bottom + 'px');
+  const mobile = window.innerWidth < 720;
+  let lower = window.innerHeight - bottom;
+  if (dr && mobile) lower = Math.min(lower, dr.getBoundingClientRect().top - 6);
+
+  const hasBar = !!(bar && !bar.hidden);
+  document.body.classList.toggle('lt-bar-visible', hasBar);
+  const nav = $('#lt-nav');
+  let upper = nav && nav.children.length ? nav.getBoundingClientRect().bottom + 8 : 8;
+
+  if (hasBar) {
+    bar.style.visibility = '';
+    bar.style.removeProperty('--lt-bar-bottom');
+    const setSide = side => {
+      bar.classList.toggle('lt-bar-top', side === 'top');
+      if (side === 'top') {
+        bar.style.top = upper + 'px';
+        bar.style.bottom = 'auto';
+      } else {
+        bar.style.top = 'auto';
+        bar.style.bottom = (window.innerHeight - lower) + 'px';
+      }
+    };
+    const h = bar.getBoundingClientRect().height;
+    const region = side => side === 'top'
+      ? { top: upper, bottom: upper + h }
+      : { top: lower - h, bottom: lower };
+    let sel = selectionBounds();
+    let side = bar.classList.contains('lt-bar-top') && !reveal ? 'top' : 'bottom';
+    if (sel) {
+      const center = (Math.max(sel.top, upper) + Math.min(sel.bottom, lower)) / 2;
+      if (reveal) {
+        side = (sel.bottom > lower - h || center > (upper + lower) / 2) ? 'top' : 'bottom';
+        // Prefer the opposite side only when it leaves enough room.
+        if (side === 'top' && sel.top < upper + h && sel.bottom <= lower - h) side = 'bottom';
+      } else {
+        const current = bar.classList.contains('lt-bar-top') ? 'top' : 'bottom';
+        side = current;
+        if (overlap(region(current), sel)) {
+          const other = current === 'top' ? 'bottom' : 'top';
+          if (!overlap(region(other), sel)) side = other;
+        }
+      }
+    } else if (!reveal || !bar.classList.contains('lt-bar-top')) {
+      side = 'bottom';
+    }
+    setSide(side);
+  }
+
+  const reserved = window.innerHeight - lower + (hasBar && !bar.classList.contains('lt-bar-top') ? bar.offsetHeight : 0);
+  root.style.paddingBottom = (dr || hasBar) ? Math.max(0, reserved + 20) + 'px' : '';
+
+  if (reveal) {
+    let sel = selectionBounds();
+    let freeTop = upper, freeBottom = lower;
+    if (hasBar) {
+      if (bar.classList.contains('lt-bar-top')) freeTop = bar.getBoundingClientRect().bottom + 8;
+      else freeBottom = bar.getBoundingClientRect().top - 8;
+    }
+    if (!sel && dr && mobile) {
+      const ref = visibleRef();
+      const els = $$('.reader .v[data-v]', root);
+      // Keep the verse that is most visible in the middle of the free area.
+      const chosen = els.find(e => {
+        const r = e.getBoundingClientRect();
+        return r.bottom > freeTop + 20 && r.top < freeBottom;
+      });
+      if (chosen && chosen.getBoundingClientRect().bottom > freeBottom) {
+        const r = chosen.getBoundingClientRect();
+        sel = { top: r.top, bottom: r.bottom };
+      }
+      void ref;
+    }
+    if (sel) {
+      const avail = Math.max(40, freeBottom - freeTop);
+      if (sel.bottom - sel.top > avail) {
+        if (sel.top < freeTop || sel.top > freeBottom - 40) window.scrollBy(0, sel.top - freeTop);
+      } else if (sel.bottom > freeBottom) window.scrollBy(0, sel.bottom - freeBottom);
+      else if (sel.top < freeTop) window.scrollBy(0, sel.top - freeTop);
+    }
+  }
+
+  if (hasBar && selection) {
+    // If the user scrolls a long range under the controls, hide the bar rather than cover the range.
+    const sel = selectionBounds();
+    const r = bar.getBoundingClientRect();
+    if (overlap(r, sel)) bar.style.visibility = 'hidden';
+  }
+}
+function queueLayout() {
+  if (layoutFrame) return;
+  layoutFrame = requestAnimationFrame(() => {
+    layoutFrame = 0;
+    if (drag) {
+      // Keep controls stable while selecting.
+      const bar = $('#lt-bar');
+      if (bar && selection && !bar.hidden && overlap(bar.getBoundingClientRect(), selectionBounds())) bar.style.visibility = 'hidden';
+      return;
+    }
+    updateReaderLayout(false);
+  });
+}
+let lastLayoutKey = '';
+function finishReaderDraw() {
+  const key = isRead() ? JSON.stringify([location.hash, mode, selection, drawerOpen, drawerCollapsed]) : '';
+  const changed = key !== lastLayoutKey;
+  lastLayoutKey = key;
+  updateReaderLayout(changed);
+}
+
 
 function refTextLabel(ref) {
   const p = parse(ref);
@@ -496,6 +708,7 @@ function visibleRef() {
   return r.b + '.' + r.c + '.' + (first ? first.dataset.v : '1');
 }
 
+let kjvConcordancePromise = null;
 let xrefRoot = null;
 async function loadXrefs() {
   const box = $('#lt-xref-content');
@@ -526,7 +739,7 @@ async function loadXrefs() {
     const ok = entries.filter(Boolean);
     box.innerHTML = '<h3 class="lt-h">From ' + esc(selection ? selectionLabel() : refTextLabel(ref)) + '</h3>'
       + (ok.length ? ok.map((it, i) => '<article class="lt-xref"><a href="' + esc(href(it.ref)) + '" data-lt-xref="' + esc(it.ref) + '"><b>' + esc(scriptureRef(it)) + '</b></a>'
-        + '<p class="lt-small">' + esc(it.text) + '</p><button type="button" class="dk2-btn lt-mini" data-lt-addx="' + i + '">Add cross-reference</button></article>').join('')
+        + '<p class="lt-small">' + esc(it.text) + '</p><button type="button" class="dk2-btn lt-mini" data-lt-addx="' + i + '" data-desk-ref="' + esc(it.ref) + '" data-desk-study="' + esc(drawerStudy) + '" data-desk-tr="' + esc(it.translation || tr) + '" data-desk-from="' + esc(ref) + '" data-desk-from-label="' + esc(refTextLabel(ref)) + '">+ Study Desk</button></article>').join('')
         : '<p class="lt-small">No cross-references for this passage.</p>')
       + '<p class="lt-small">Cross references: OpenBible.info (CC-BY)</p>';
     xrefEntries = ok;
@@ -544,6 +757,12 @@ function followXref(ref) {
   else if (trail.length && here) {
     const last = parse(trail[trail.length - 1].ref);
     if (last.b !== here.b || last.c !== here.c) trail = [{ ref: from, label: refTextLabel(from) }];
+  }
+  if (!ssGet('lw.lt.origin') && from) {
+    const origin = parse(from);
+    const el = $$('.reader .v[data-v="' + origin.v + '"]', C.view).find(v => v.classList.contains('lt-selected'))
+      || $('.reader .v[data-v="' + origin.v + '"]', C.view);
+    rememberOrigin({ kind: 'reader', label: refTextLabel(from), ref: from, anchorTop: el ? el.getBoundingClientRect().top : 120 });
   }
   const p = parse(ref);
   trail.push({ ref, label: refTextLabel(ref) + (p.c !== p.c2 ? '–' + p.c2 + ':' + p.v2 : p.v2 > p.v ? '–' + p.v2 : '') });
@@ -628,13 +847,101 @@ async function lookupWord(el, e) {
           + '<h3><span lang="' + (L === 'H' ? 'he' : 'el') + '">' + esc(entry[0] || '') + '</span> <i>' + esc(entry[1] || '') + '</i></h3>'
           + (entry[2] ? '<p class="lt-small">Pronounced ' + esc(entry[2]) + '</p>' : '')
           + '<p>' + esc(entry[3] || '') + '</p>'
-          + '<button type="button" class="dk2-btn gold" data-lt-addword>Add word to study</button></div>';
+          + '<button type="button" class="dk2-btn" data-lt-addword data-desk-ref="word:' + esc(code) + '" data-desk-study="' + esc((getStudy(drawerStudy) || active()).id) + '" data-desk-thread="' + esc(refTextLabel(ref)) + '">+ Study Desk</button></div>';
         dlg._word = { id: uid('i'), kind: 'word', code, lemma: entry[0] || '', translit: entry[1] || '', gloss: String(entry[3] || ''), text: '', refLabel: refTextLabel(ref), added: Date.now(), note: '', hl: [] };
       } else {
         html += '<p class="lt-definition">' + (i >= 0 && words[i] ? 'No original-language entry is recorded for “' + esc(words[i]) + '”.' : 'Tap a word above.') + '</p>';
         dlg._word = null;
       }
       result.innerHTML = html;
+      if (i >= 0 && words[i]) concordanceList(words[i]);
+    }
+
+    let lookupSeq = 0;
+    function concordanceList(word) {
+      const token = ++lookupSeq;
+      const terms = (String(word).toLowerCase().replace(/’/g, "'").match(/[\p{L}\p{N}]+(?:'[\p{L}\p{N}]+)*/gu) || []);
+      if (!terms.length) return;
+      const term = terms.join(' ');
+      const box = document.createElement('section');
+      box.className = 'lt-concordance';
+      box.innerHTML = '<h3 class="lt-h">“' + esc(term) + '” in the KJV</h3><div class="lt-concordance-list" aria-live="polite"><p class="lt-small">Searching the KJV…</p></div>';
+      result.appendChild(box);
+      (async () => {
+        try {
+          if (!kjvConcordancePromise) {
+            kjvConcordancePromise = (async () => {
+              const out = new Array(books.books.length);
+              let next = 0;
+              const worker = async () => {
+                while (next < books.books.length) {
+                  const k = next++;
+                  const b = books.books[k];
+                  const data = await C.loadBook('kjv', b.id);
+                  out[k] = { b: b.id, ch: data.ch || [] };
+                }
+              };
+              await Promise.all(Array.from({ length: 6 }, worker));
+              return out;
+            })().catch(e => { kjvConcordancePromise = null; throw e; });
+          }
+          const all = await kjvConcordancePromise;
+          if (!box.isConnected || seq !== wordSeq || token !== lookupSeq) return;
+          const special = '$()*+.?[' + String.fromCharCode(92) + ']^' + '{|}' ;
+          const escapeRe = x => Array.from(x, ch => special.includes(ch) ? String.fromCharCode(92) + ch : ch).join('');
+          const source = terms.map(escapeRe).join("[^\\p{L}\\p{N}]+");
+          const re = new RegExp("(?<![\\p{L}\\p{N}])" + source + "(?![\\p{L}\\p{N}])", 'giu');
+          const hits = [];
+          let occurrences = 0;
+          for (const b of all) b.ch.forEach((ch, ci) => (ch || []).forEach((raw, vi) => {
+            const text = String(raw || '').replace(/<[^>]*>/g, '').replace(/’/g, "'");
+            const matches = [...text.matchAll(re)];
+            if (matches.length) {
+              occurrences += matches.length;
+              hits.push({ b: b.b, c: ci + 1, v: vi + 1, ref: b.b + '.' + (ci + 1) + '.' + (vi + 1), text });
+            }
+          }));
+          const list = $('.lt-concordance-list', box);
+          list.innerHTML = '<p class="lt-small">' + occurrences + (occurrences === 1 ? ' occurrence' : ' occurrences') + ' in '
+            + hits.length + (hits.length === 1 ? ' verse' : ' verses') + '</p><div class="lt-concordance-items"></div>'
+            + '<button type="button" class="dk2-btn" data-lt-more hidden>Show more</button>';
+          let shown = 0;
+          const items = $('.lt-concordance-items', list), more = $('[data-lt-more]', list);
+          const renderMore = () => {
+            const chunk = hits.slice(shown, shown + 50);
+            items.insertAdjacentHTML('beforeend', chunk.map(h => {
+              let out = '', at = 0;
+              for (const m of h.text.matchAll(re)) {
+                out += esc(h.text.slice(at, m.index)) + '<mark>' + esc(m[0]) + '</mark>';
+                at = m.index + m[0].length;
+              }
+              out += esc(h.text.slice(at));
+              return '<article class="lt-xref"><a href="' + esc(href(h.ref)) + '" data-lt-concord="' + esc(h.ref) + '"><b>'
+                + esc(C.refLabel(h.b, h.c, h.v)) + ' (KJV)</b></a><p class="lt-small">' + out + '</p></article>';
+            }).join(''));
+            shown += chunk.length;
+            more.hidden = shown >= hits.length;
+            more.textContent = 'Show more (' + (hits.length - shown) + ' remaining)';
+          };
+          renderMore();
+          more.onclick = renderMore;
+          box.addEventListener('click', ev => {
+            const a = ev.target.closest('[data-lt-concord]');
+            if (!a) return;
+            stop(ev);
+            dlg.remove();
+            setMode('');
+            if (!ssGet('lw.lt.origin')) {
+              const el = $('.reader .v[data-v="' + parse(ref).v + '"]', C.view);
+              rememberOrigin({ kind: 'reader', label: refTextLabel(ref), ref, anchorTop: el ? el.getBoundingClientRect().top : 120 });
+            }
+            goToTranslation('KJV');
+            jump(a.dataset.ltConcord);
+          });
+        } catch (e) {
+          if (box.isConnected) $('.lt-concordance-list', box).innerHTML = '<p class="lt-small">Could not search the KJV.</p>';
+        }
+      })();
     }
     dlg.addEventListener('click', ev => {
       const w = ev.target.closest('[data-lt-word]');
@@ -659,6 +966,74 @@ async function lookupWord(el, e) {
 }
 
 /* ---------- Margin decorations ---------- */
+function marginsOf(s) {
+  const legacy = Array.isArray(s && s.margins) ? s.margins : [];
+  const linked = (s && s.items || []).filter(x => x.kind === 'teaching-note' && x.margin && x.ref);
+  return legacy.concat(linked);
+}
+function marginLabel(m) {
+  const p = parse(m.ref);
+  return refTextLabel(m.ref) + (m.rangeEnd > p.v ? '–' + m.rangeEnd : '') + (m.translation ? ' (' + m.translation + ')' : '');
+}
+function saveMarginNote(studyId, sectionId, m) {
+  changeStudy(studyId, s => {
+    const label = marginLabel(m);
+    const item = { ...m, kind: 'teaching-note', margin: true, title: 'Margin thought · ' + label, label, hl: [], note: '' };
+    let at = endOf(s.items, sectionId || '');
+    // Place the note after a matching passage in the chosen section when present.
+    if (sectionId) {
+      const start = s.items.findIndex(x => x.id === sectionId);
+      for (let i = start + 1; i < at; i++) {
+        const x = s.items[i];
+        if (x.kind === 'verse' && x.ref && (x.ref === m.ref || x.ref.split('-')[0] === m.ref)) {
+          at = i + 1;
+          while (at < s.items.length && s.items[at].parentId === x.id) at++;
+          break;
+        }
+      }
+    }
+    s.items.splice(at, 0, item);
+  });
+}
+function longPressMargin(v) {
+  const r = currentReader();
+  if (!r) return;
+  const n = +v.dataset.v;
+  const tr = readerTranslation(v);
+  const d = getState();
+  const s = d.studies.find(x => x.id === drawerStudy) || active(d);
+  drawerStudy = s.id;
+  const initial = defaultSection(s);
+  try { window.getSelection()?.removeAllRanges(); } catch (e) {}
+  drag = null; cancelAnimationFrame(autoScroll); autoScroll = 0;
+  const dlg = dialog('Margin thought · ' + C.refLabel(r.b, r.c, n) + ' (' + tr + ')',
+    '<div class="lt-two">'
+    + field('Study', '<select id="lt-lp-study" class="dk2-input">' + studyOptions(d, s.id) + '</select>')
+    + field('Section', '<select id="lt-lp-sec" class="dk2-input">' + sectionOptions(s, initial) + '</select>')
+    + '</div>'
+    + field('Teaching note', '<textarea id="lt-lp-text" class="dk2-input" rows="4" placeholder="Write a thought for yourself…"></textarea>')
+    + '<p class="lt-error" role="alert"></p>'
+    + '<p class="lt-small">Saved as a Teaching note linked to this verse and shown in the Reader margin.</p>'
+    + '<div class="lt-actions"><button type="button" class="dk2-btn gold" id="lt-lp-save">Save teaching note</button></div>');
+  $('#lt-lp-study', dlg).onchange = e => {
+    const st = getStudy(e.target.value);
+    $('#lt-lp-sec', dlg).innerHTML = sectionOptions(st, defaultSection(st));
+  };
+  $('#lt-lp-save', dlg).onclick = () => {
+    const text = $('#lt-lp-text', dlg).value.trim();
+    if (!text) { $('.lt-error', dlg).textContent = 'Write something first.'; return; }
+    const sid = $('#lt-lp-study', dlg).value;
+    saveMarginNote(sid, $('#lt-lp-sec', dlg).value, {
+      id: uid('m'), ref: r.b + '.' + r.c + '.' + n, text, translation: tr, added: Date.now()
+    });
+    dlg.remove();
+    suppressLongClickUntil = 0;
+    suppressClickUntil = 0;
+    decorateReader();
+    if (drawerOpen) drawDrawer();
+    toast('Saved teaching note to ' + getStudy(sid).name);
+  };
+}
 function decorateReader() {
   const root = $('.reader', C.view);
   const r = currentReader();
@@ -666,7 +1041,7 @@ function decorateReader() {
   $$('.lt-margin', root).forEach(e => e.remove());
   const d = getState();
   for (const s of d.studies) {
-    for (const m of Array.isArray(s.margins) ? s.margins : []) {
+    for (const m of marginsOf(s)) {
       const p = parse(m.ref);
       if (p.b !== r.b || p.c !== r.c) continue;
       const matches = $$('.v[data-v="' + p.v + '"]', root);
@@ -716,8 +1091,9 @@ function onPointerMove(e) {
     if (!drag.moved && Math.hypot(e.clientX - drag.x, e.clientY - drag.y) < 6) return;
     if (!drag.moved) {
       drag.moved = true;
-      if (!drawerOpen) openDrawer('outline');
-      else if (drawerTab !== 'outline') openDrawer('outline');
+      if (!drawerOpen) openDrawer('outline', { expand: true });
+      else if (drawerTab !== 'outline') openDrawer('outline', { expand: true });
+      else if (drawerCollapsed) setDrawerCollapsed(false);
       const g = document.createElement('div');
       g.id = 'lt-ghost'; g.textContent = selectionLabel() + ' (' + selection.tr + ')';
       document.body.appendChild(g);
@@ -783,7 +1159,7 @@ async function onPointerUp(e) {
       const drop = el && el.closest('[data-lt-drop]');
       if (drop) await addToDrop(drop.dataset.ltDrop);
     } else {
-      openDrawer('outline');
+      openDrawer('outline', { expand: true });
     }
   }
 }
@@ -841,13 +1217,13 @@ function persist(d) {
   saveState(d);
 }
 
-function storeNew(s, open = true) {
+function storeNew(s, open = true, activate = true) {
   const d = getState();
   d.studies.unshift(s);
-  d.activeId = s.id;
+  if (activate) d.activeId = s.id;
   persist(d);
   emitStudy('study:created', { id: s.id });
-  drawerStudy = s.id;
+  if (activate) drawerStudy = s.id;
   if (open) location.hash = '#/desk/study/' + encodeURIComponent(s.id);
   else rerender();
   return s;
@@ -929,7 +1305,7 @@ function slotDialog(studyId, kind, itemId = '', sectionId = '') {
 /* ---------- Margin thoughts ---------- */
 function marginEdit(studyId, id) {
   const s = getStudy(studyId);
-  const m = s && (s.margins || []).find(x => x.id === id);
+  const m = s && marginsOf(s).find(x => x.id === id);
   if (!m) return;
   const dlg = dialog('Margin thought · ' + refTextLabel(m.ref),
     field('Private thought', '<textarea id="lt-medit-text" class="dk2-input" rows="5">' + esc(m.text) + '</textarea>')
@@ -937,7 +1313,7 @@ function marginEdit(studyId, id) {
   $('#lt-medit-save', dlg).onclick = () => {
     const text = $('#lt-medit-text', dlg).value.trim();
     if (!text) return;
-    changeStudy(studyId, st => { const x = st.margins.find(y => y.id === id); if (x) x.text = text; });
+    changeStudy(studyId, st => { const x = marginsOf(st).find(y => y.id === id); if (x) x.text = text; });
     dlg.remove(); decorateReader();
     if (drawerOpen) drawDrawer(); else rerender();
   };
@@ -945,7 +1321,7 @@ function marginEdit(studyId, id) {
 function deskMargins(studyId) {
   const s = getStudy(studyId);
   if (!s) return;
-  const list = s.margins || [];
+  const list = marginsOf(s);
   const dlg = dialog('Margin thoughts', (list.length ? list.map(m =>
     '<article class="lt-margin-card"><b>' + esc(refTextLabel(m.ref)) + '</b><p>' + esc(m.text) + '</p>'
     + '<div class="lt-actions"><button type="button" class="dk2-btn" data-dm-edit="' + esc(m.id) + '">Edit</button>'
@@ -963,14 +1339,19 @@ function deskMargins(studyId) {
   });
 }
 function removeMargin(studyId, id) {
-  let removed = null, at = -1;
+  let removed = null, at = -1, legacy = false;
   changeStudy(studyId, s => {
     at = (s.margins || []).findIndex(m => m.id === id);
-    if (at >= 0) removed = s.margins.splice(at, 1)[0];
+    if (at >= 0) { legacy = true; removed = s.margins.splice(at, 1)[0]; return; }
+    at = s.items.findIndex(m => m.id === id && m.margin);
+    if (at >= 0) removed = s.items.splice(at, 1)[0];
   });
   decorateReader();
   if (removed) deskUI.undoToast('Removed margin thought', () => {
-    changeStudy(studyId, s => { s.margins = s.margins || []; s.margins.splice(Math.min(at, s.margins.length), 0, removed); });
+    changeStudy(studyId, s => {
+      const list = legacy ? (s.margins = s.margins || []) : s.items;
+      list.splice(Math.min(at, list.length), 0, removed);
+    });
     decorateReader();
     if (drawerOpen) drawDrawer(); else rerender();
   });
@@ -1133,6 +1514,70 @@ function seriesDialog(studyId = '', duplicate = false, presetDay = '') {
   };
 }
 
+let shelfPairs = false;
+function weekStart(date) {
+  const m = String(date || '').match(/^(\d{4})-(\d{2})-(\d{2})$/);
+  if (!m) return '';
+  const d = new Date(+m[1], +m[2] - 1, +m[3]);
+  d.setDate(d.getDate() - d.getDay());
+  return localDate(d);
+}
+function renderPairs(shelf) {
+  let box = $('#lt-pairs', shelf);
+  if (!box) {
+    box = document.createElement('div');
+    box.id = 'lt-pairs';
+    $('#lt-shelf-tools', shelf).insertAdjacentElement('afterend', box);
+  }
+  box.hidden = !shelfPairs;
+  $$('.dk2-series-group', shelf).forEach(g => g.classList.toggle('lt-pairs-hidden', shelfPairs));
+  const toggle = $('[data-lt-pairs]', shelf);
+  if (toggle) {
+    toggle.classList.toggle('on', shelfPairs);
+    toggle.setAttribute('aria-pressed', String(shelfPairs));
+  }
+  if (!shelfPairs) { box.innerHTML = ''; return; }
+
+  const groups = new Map();
+  for (const card of $$('.dk2-scard', shelf)) {
+    if (card.hidden) continue;
+    const s = getStudy(card.dataset.sid);
+    if (!s) continue;
+    const day = meetingOf(s);
+    if (day !== 'sun' && day !== 'wed') continue;
+    const key = (s.series || '').trim() || 'Individual studies';
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key).push(s);
+  }
+  const cardHtml = s => {
+    if (!s) return '<div class="lt-pair-empty">No study</div>';
+    const first = s.items.find(x => ['verse','fill-in'].includes(x.kind) && x.ref);
+    return '<a class="lt-pair-card" href="#/desk/study/' + encodeURIComponent(s.id) + '"><b>' + esc(s.name) + '</b>'
+      + '<span>' + esc(s.date ? formatDate(s.date, true) : 'No date') + '</span>'
+      + (first ? '<span>' + esc(scriptureRef(first)) + '</span>' : '') + '</a>';
+  };
+  let html = '';
+  for (const [name, list] of [...groups].sort((a, b) => a[0].localeCompare(b[0]))) {
+    const rows = new Map();
+    const undated = { sun: [], wed: [] };
+    list.sort((a, b) => (a.date || '9999').localeCompare(b.date || '9999'));
+    for (const s of list) {
+      const day = meetingOf(s), week = weekStart(s.date);
+      if (!week) { undated[day].push(s); continue; }
+      if (!rows.has(week)) rows.set(week, []);
+      let row = rows.get(week).find(r => !r[day]);
+      if (!row) { row = {}; rows.get(week).push(row); }
+      row[day] = s;
+    }
+    const all = [...rows.entries()].sort((a, b) => a[0].localeCompare(b[0])).flatMap(x => x[1]);
+    for (let i = 0; i < Math.max(undated.sun.length, undated.wed.length); i++) all.push({ sun: undated.sun[i], wed: undated.wed[i] });
+    html += '<section class="lt-pair-series"><h2>' + esc(name) + '</h2>'
+      + '<div class="lt-pair-grid"><h3>Sunday</h3><h3>Wednesday</h3>'
+      + all.map(r => cardHtml(r.sun) + cardHtml(r.wed)).join('') + '</div></section>';
+  }
+  box.innerHTML = html || '<p class="lt-small">No Sunday or Wednesday studies here yet.</p>';
+}
+
 function shelfFilter() {
   const filter = $('#lt-shelf-filter');
   if (!filter) return;
@@ -1153,6 +1598,8 @@ function shelfFilter() {
   });
   const empty = $('#lt-shelf-empty');
   if (empty) empty.hidden = $$('.dk2-scard', C.view).some(c => !c.hidden);
+  const shelf = $('.dk2-shelf', C.view);
+  if (shelf) renderPairs(shelf);
 }
 
 /* ---------- Reading plan hook ---------- */
@@ -1243,14 +1690,29 @@ async function buildFromPlan(day, options = {}) {
     }
     const title = String(info.title || info.name || (typeof info.day === 'number' ? 'Reading plan · Day ' + info.day : passages.map(p => p.label).slice(0, 2).join('; ')));
     const key = String(info.planId || info.plan || '') + '|' + String(info.id ?? info.day ?? '') + '|' + tr + '|' + passages.map(p => p.ref).join(',');
+    const givenDate = options.date ?? info.date ?? info.teachingDate;
+    let date = localDate();
+    if (givenDate != null && givenDate !== '') {
+      if (givenDate instanceof Date && !Number.isNaN(givenDate.getTime())) date = localDate(givenDate);
+      else if (typeof givenDate === 'string' && /^\d{4}-\d{2}-\d{2}(?:T.*)?$/.test(givenDate)) {
+        date = givenDate.slice(0, 10);
+        const [y, m, d] = date.split('-').map(Number);
+        const check = new Date(y, m - 1, d);
+        if (check.getFullYear() !== y || check.getMonth() !== m - 1 || check.getDate() !== d) throw new Error('This reading plan date is not valid.');
+      } else throw new Error('This reading plan date is not valid.');
+    }
     const existing = !options.newCopy && getState().studies.find(s => s.planKey === key);
     if (existing) {
+      if (givenDate != null && givenDate !== '' && existing.date !== date) {
+        changeStudy(existing.id, st => { st.date = date; });
+        rerender();
+      }
       if (options.open) location.hash = '#/desk/study/' + encodeURIComponent(existing.id);
       return { ok: true, id: existing.id, existing: true, name: existing.name };
     }
     const section = (title, extra = {}) => ({ id: uid('sec'), kind: 'section', title, sceneId: '', note: '', hl: [], ...extra });
     const study = {
-      id: uid('s'), name: title, subtitle: '', date: localDate(), speaker: '',
+      id: uid('s'), name: title, subtitle: '', date, speaker: '',
       series: String(options.series || info.planTitle || ''), coverSceneId: '', updated: Date.now(), planKey: key,
       items: [
         section('Scripture'), ...passages,
@@ -1258,7 +1720,7 @@ async function buildFromPlan(day, options = {}) {
         section('Application')
       ]
     };
-    storeNew(study, !!options.open);
+    storeNew(study, !!options.open, !!options.open);
     if (!options.open) toast('Created study: ' + study.name);
     return { ok: true, id: study.id, existing: false, name: study.name };
   } catch (e) {
@@ -1567,7 +2029,7 @@ function decorateDesk() {
     tools.innerHTML = [
       ['ready','Ready check'],['clock','Message clock'],['export','Export options'],
       ['series','Series and day'],['duplicate','Duplicate as study'],
-      ['margins','Margin thoughts' + (s.margins?.length ? ' (' + s.margins.length + ')' : '')],
+      ['margins','Margin thoughts' + (marginsOf(s).length ? ' (' + marginsOf(s).length + ')' : '')],
       ['handoff','Move to another device'],['reader','Read in Bible']
     ].map(([k,l]) => '<button type="button" class="dk2-btn" data-lt-desk="' + k + '">' + l + '</button>').join('');
     $('.dk2-hero', editor)?.insertAdjacentElement('afterend', tools);
@@ -1613,7 +2075,8 @@ function decorateDesk() {
           .map(([k,l]) => '<button type="button" class="dk2-pill" data-lt-day="' + k + '">' + l + '</button>').join('') + '</div>'
         + '<div class="lt-actions"><button type="button" class="dk2-btn" data-lt="shelf-sun">+ Sunday study</button>'
         + '<button type="button" class="dk2-btn" data-lt="shelf-wed">+ Wednesday study</button>'
-        + '<button type="button" class="dk2-btn" data-lt="shelf-import">Import study</button></div>'
+        + '<button type="button" class="dk2-btn" data-lt="shelf-import">Import study</button>'
+        + '<button type="button" class="dk2-btn" data-lt-pairs aria-pressed="false">' + (shelfPairs ? 'Show cards' : 'Sunday + Wednesday') + '</button></div>'
         + '<p id="lt-shelf-empty" class="lt-small" hidden>No studies match this filter.</p>';
       $('.dk2-head-row', shelf)?.insertAdjacentElement('afterend', el);
 
@@ -1703,7 +2166,18 @@ function openStudyPassage(ref, it) {
   selection = null;
   mode = '';
   document.body.classList.remove('lt-selecting','lt-wordlooking');
+  if (isRead() && !ssGet('lw.lt.origin') && href(ref) !== location.hash) {
+    const here = selectionAnchor();
+    if (here) rememberOrigin({ kind: 'reader', ...here });
+  }
   jump(ref);
+}
+
+function selectionAnchor() {
+  const ref = visibleRef();
+  if (!ref) return null;
+  const el = $('.reader .v[data-v="' + parse(ref).v + '"]', C.view);
+  return { label: refTextLabel(ref), ref, anchorTop: el ? el.getBoundingClientRect().top : 120 };
 }
 
 function stop(e) { e.preventDefault(); e.stopImmediatePropagation(); }
@@ -1711,6 +2185,11 @@ function stop(e) { e.preventDefault(); e.stopImmediatePropagation(); }
 function onClick(e) {
   if (!C || !(e.target instanceof Element)) return;
   const t = e.target;
+  // The shared binder handles every Study Desk toggle.
+  if (t.closest('[data-desk-ref]') && window.lw?.desk?.toggle && !standalone()) {
+    if (Date.now() < suppressClickUntil && t.closest('[data-lt-drop]')) { stop(e); return; }
+    return;
+  }
   if (Date.now() < suppressClickUntil && t.closest('.reader, #lt-bar, #lt-drawer') && !t.closest('[data-lt="close-drawer"]')) {
     // Suppress only the click generated by the completed pointer gesture.
     if (t.closest('.reader .v') || t.closest('[data-lt-drag]') || t.closest('[data-lt-drop]')) { stop(e); return; }
@@ -1742,7 +2221,7 @@ function onClick(e) {
     addToDrop(addto.dataset.ltAddto); return;
   }
   const tab = t.closest('[data-lt-tab]');
-  if (tab) { stop(e); openDrawer(tab.dataset.ltTab); return; }
+  if (tab) { stop(e); openDrawer(tab.dataset.ltTab, { expand: true }); return; }
   const crumb = t.closest('[data-lt-trail]');
   if (crumb) {
     stop(e);
@@ -1835,6 +2314,15 @@ function onClick(e) {
     }
   }
 
+  const pairs = t.closest('[data-lt-pairs]');
+  if (pairs) {
+    stop(e);
+    shelfPairs = !shelfPairs;
+    if (shelfPairs) shelfDay = 'all';
+    pairs.textContent = shelfPairs ? 'Show cards' : 'Sunday + Wednesday';
+    shelfFilter();
+    return;
+  }
   const day = t.closest('[data-lt-day]');
   if (day) { stop(e); shelfDay = day.dataset.ltDay; shelfFilter(); return; }
   const org = t.closest('[data-lt-organize]');
@@ -1846,12 +2334,13 @@ function onClick(e) {
   const a = act.dataset.lt;
   if (a === 'drawer') { if (drawerOpen) closeDrawer(); else openDrawer(); }
   else if (a === 'close-drawer') closeDrawer();
+  else if (a === 'toggle-drawer') setDrawerCollapsed(!drawerCollapsed);
   else if (a === 'select') { if (mode === 'select') setMode(''); else { setMode('select'); anchorVerse = null; } }
   else if (a === 'words') setMode(mode === 'words' ? '' : 'words');
   else if (a === 'clear') { anchorVerse = null; setMode(''); }
   else if (a === 'add') addSelection(drawerStudy || active().id, drawerSection);
-  else if (a === 'xref') openDrawer('xref');
-  else if (a === 'margin') { openDrawer('margin'); $('#lt-margin-input')?.focus({ preventScroll: true }); }
+  else if (a === 'xref') openDrawer('xref', { expand: true });
+  else if (a === 'margin') { openDrawer('margin', { expand: true }); $('#lt-margin-input')?.focus({ preventScroll: true }); }
   else if (a === 'fill' && selection) {
     const sel = { ...selection };
     const id = drawerStudy || active().id;
@@ -1869,7 +2358,10 @@ function onClick(e) {
     const title = input && input.value.trim();
     if (!title) { input?.focus(); return; }
     const id = uid('sec');
-    changeStudy(drawerStudy, s => s.items.push({ id, kind: 'section', title, sceneId: '', note: '', hl: [], added: Date.now() }));
+    changeStudy(drawerStudy, s => {
+      s.items.push({ id, kind: 'section', title, sceneId: '', note: '', hl: [], added: Date.now() });
+      s.lastSection = id;
+    });
     drawerSection = id;
     drawDrawer(); drawReaderUI();
   }
@@ -1884,8 +2376,10 @@ function onClick(e) {
     const m = { id: uid('m'), ref, text, translation: sel ? sel.tr : readerTranslation(el), added: Date.now() };
     if (sel && sel.z > sel.a) m.rangeEnd = sel.z;
     if (sel && sel.excerpt) m.excerpt = sel.excerpt;
-    changeStudy(drawerStudy, s => { s.margins = [...(s.margins || []), m]; });
-    decorateReader(); drawDrawer(); toast('Saved margin thought');
+    const sid = drawerStudy || active().id;
+    saveMarginNote(sid, defaultSection(getStudy(sid)), m);
+    if (window.innerWidth < 720) setDrawerCollapsed(true);
+    decorateReader(); drawDrawer(); toast('Saved teaching note');
   }
   else if (a === 'shelf-sun') seriesDialog('', false, 'sun');
   else if (a === 'shelf-wed') seriesDialog('', false, 'wed');
@@ -1928,7 +2422,7 @@ function sync() {
       if (nm && /slides/.test(old)) { /* retain clock */ }
       if (!nm && drawerOpen) {
         drawerOpen = false; $('#lt-drawer')?.remove();
-        document.body.classList.remove('lt-drawer-open');
+        document.body.classList.remove('lt-drawer-open','lt-drawer-collapsed');
       }
       if (!isDesk() && !/^#\/read\//.test(hash)) $('#lt-clock')?.remove();
     }
@@ -2001,14 +2495,64 @@ export function initTeachDesk(ctx, api) {
   document.head.appendChild(link);
 
   window.addEventListener('click', onClick, true);
+  let press = null;
+  const cancelPress = () => { if (press) clearTimeout(press.timer); press = null; };
+  const firePress = () => {
+    if (!press) return;
+    const v = press.v;
+    press = null;
+    if (!v.isConnected || !isRead()) return;
+    suppressClickUntil = Date.now() + 1200;
+    suppressLongClickUntil = Date.now() + 1500;
+    longPressMargin(v);
+  };
+  document.addEventListener('pointerdown', e => {
+    cancelPress();
+    if (!C || !isRead() || standalone() || !(e.target instanceof Element)) return;
+    if (e.button !== 0 || e.isPrimary === false) return;
+    const v = e.target.closest('.reader .v[data-v]');
+    if (!v || v.classList.contains('empty')) return;
+    press = { v, x: e.clientX, y: e.clientY, timer: setTimeout(firePress, 550) };
+  }, true);
+  document.addEventListener('pointermove', e => {
+    if (press && Math.hypot(e.clientX - press.x, e.clientY - press.y) > 10) cancelPress();
+  }, true);
+  document.addEventListener('pointerup', () => {
+    if (Date.now() < suppressLongClickUntil) {
+      drag = null;
+      cancelAnimationFrame(autoScroll); autoScroll = 0;
+      suppressClickUntil = Date.now() + 700;
+    }
+    cancelPress();
+  }, true);
+  document.addEventListener('pointercancel', cancelPress, true);
+  window.addEventListener('contextmenu', e => {
+    if (!C || !isRead() || standalone() || !(e.target instanceof Element)) return;
+    const v = e.target.closest('.reader .v[data-v]');
+    if (!v || v.classList.contains('empty')) return;
+    if (press) {
+      stop(e);
+      firePress();
+    } else if (Date.now() < suppressLongClickUntil) {
+      stop(e);
+    }
+  }, true);
+  window.addEventListener('touchend', e => {
+    if (Date.now() < suppressLongClickUntil && e.target instanceof Element && e.target.closest('.reader .v[data-v]')) {
+      if (e.cancelable) e.preventDefault();
+      suppressLongClickUntil = Date.now() + 500;
+    }
+  }, { capture: true, passive: false });
+  window.addEventListener('scroll', queueLayout, { passive: true });
+  window.addEventListener('resize', () => updateReaderLayout(true));
   document.addEventListener('change', e => {
     if (!(e.target instanceof Element)) return;
     if (e.target.matches('[data-lt-study]')) {
-      drawerStudy = e.target.value; drawerSection = '';
+      drawerStudy = e.target.value; drawerSection = defaultSection(getStudy(drawerStudy));
       const d = getState(); d.activeId = drawerStudy; saveState(d);
       drawReaderUI(); if (drawerOpen) drawDrawer();
     } else if (e.target.matches('[data-lt-section]')) {
-      drawerSection = e.target.value;
+      rememberSection(drawerStudy || active().id, e.target.value);
       $$('[data-lt-section]').forEach(x => { x.value = drawerSection; });
     }
   });
@@ -2043,6 +2587,7 @@ export function initTeachDesk(ctx, api) {
     clearTimeout(nativeTimer);
     nativeTimer = setTimeout(() => {
       if (!C || !isRead() || standalone() || mode === 'words' || drag) return;
+      if (Date.now() < suppressLongClickUntil) return;
       const sel = window.getSelection();
       if (!sel || sel.isCollapsed || !sel.rangeCount) return;
       const range = sel.getRangeAt(0);
@@ -2073,6 +2618,7 @@ export function initTeachDesk(ctx, api) {
     const mods = $$('.dk2-modal-bg');
     if (mods.length) { mods[mods.length - 1].remove(); return true; }
     if ($('#lt-clock')) { $('#lt-clock').remove(); return true; }
+    if (drawerOpen && window.innerWidth < 720 && !drawerCollapsed) { setDrawerCollapsed(true); return true; }
     if (drawerOpen) { closeDrawer(); return true; }
     if (mode) { setMode(''); return true; }
     return false;
@@ -2084,7 +2630,8 @@ export function initTeachDesk(ctx, api) {
     }
     if ($('.dk2-modal-bg')) return;
     if (drawerOpen || mode) {
-      if (drawerOpen) closeDrawer(); else setMode('');
+      if (drawerOpen && window.innerWidth < 720 && !drawerCollapsed) setDrawerCollapsed(true);
+      else if (drawerOpen) closeDrawer(); else setMode('');
       e.preventDefault(); e.stopImmediatePropagation();
     }
   }, true);
@@ -2101,6 +2648,43 @@ export function initTeachDesk(ctx, api) {
     };
   }
 
+  let lastActiveDesk = getState().activeId;
+  document.addEventListener('lw-desk-reader-toggled', () => {
+    clearSelection(false); setMode('');
+    if (drawerOpen) drawDrawer();
+    decorateReader();
+  });
+  document.addEventListener('desk:change', e => {
+    const d = getState();
+    const switched = d.activeId !== lastActiveDesk;
+    if (switched) {
+      lastActiveDesk = d.activeId;
+      if (getStudy(d.activeId)) drawerStudy = d.activeId;
+    }
+    const source = e.detail && e.detail.source;
+    if (!switched && source !== 'toggle' && source !== 'storage') return;
+    queueMicrotask(() => {
+      if (isRead()) {
+        decorateReader();
+        if (switched) drawReaderUI();
+        else {
+          // Keep the chosen section controls in sync with saved section changes.
+          const st = getStudy(drawerStudy);
+          if (st && selection && source === 'toggle') {
+            drawerSection = defaultSection(st);
+            $$('[data-lt-section]').forEach(x => { x.value = drawerSection; });
+            $$('#lt-bar [data-desk-reader]').forEach(x => x.setAttribute('data-desk-section', drawerSection));
+          }
+        }
+      }
+      if (drawerOpen && (drawerTab === 'outline' || switched)) {
+        const f = document.activeElement;
+        if (!(f && f.matches('#lt-drawer input,#lt-drawer textarea'))) {
+          if (drawerTab !== 'margin') drawDrawer();
+        }
+      }
+    });
+  });
   window.addEventListener('hashchange', () => schedule());
   const observer = new MutationObserver(records => {
     const relevant = records.some(r => {

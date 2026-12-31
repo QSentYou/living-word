@@ -1,0 +1,15 @@
+html body .dk-toggle[data-desk-ref]{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:4px;min-height:36px;min-width:36px;padding:4px 12px;border:1px solid rgba(217,181,106,.55);border-radius:999px;background:transparent;color:#d9b56a;font:600 13px/1.2 system-ui,sans-serif;vertical-align:middle;cursor:pointer;white-space:normal;text-align:center}
+html body .dk-toggle.dkadd[data-desk-ref],html body .dk-toggle.dk-toggle-compact[data-desk-ref]{width:36px;height:36px;min-height:36px;min-width:36px;padding:0;flex:none;font-size:18px;border-radius:50%}
+html body .dk-toggle[data-desk-ref].dk-on{background:#d9b56a;border-color:#d9b56a;color:#17130a}
+html body .dk-toggle[data-desk-ref]:focus-visible{outline:2px solid #f5dfa9;outline-offset:2px}
+html body .dk-toggle[data-desk-ref]:disabled{opacity:.5;cursor:default}
+html body [data-desk-profile]{display:inline-flex;margin:8px 0}
+.dk-toggle-profile{padding:8px 0 8px 48px}
+.dk-toggle-row{display:flex;align-items:center;gap:6px;min-width:0}
+.dk-toggle-row>a:first-child{flex:1;min-width:0}
+.ficonn .dk-toggle-row{align-items:stretch}
+.ficonn .dk-toggle-row>.dk-toggle{align-self:center}
+.dk2-srow>[data-sadd]{flex:none}
+.lt-toggle-toast{z-index:11000}
+.lt-toggle-toast>span{display:flex;align-items:center;gap:10px}
+html[data-color-mode="light"] body .dk-toggle[data-desk-ref]:not(.dk-on){color:#80601d;border-color:#9c7934}

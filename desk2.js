@@ -2,8 +2,8 @@
  * Shelf, Study Editor, Bulk Ref Parser, Sections, Long-Press Drag Reorder,
  * Tap-to-Highlight Words, Cover Scene Picker, Export Sheet, and Slides Mode.
  */
-import { EXPORT_TEMPLATES, exportStudyPdf, exportStudyImages, ExportError } from './desk-export.js?v=0.1.116-f09d995b';
-import { localDate, formatDate, notesFor, defaultNotes, loadPassage, joinPassage, identifyPassage, scriptureRef, validFill, fillTokens, fillHtml, prepareOutput, emitStudy, matchesPassage } from './desk-common.js?v=0.1.116-f09d995b';
+import { EXPORT_TEMPLATES, exportStudyPdf, exportStudyImages, ExportError } from './desk-export.js?v=0.1.117-858bd6ce';
+import { localDate, formatDate, notesFor, defaultNotes, loadPassage, joinPassage, identifyPassage, scriptureRef, validFill, fillTokens, fillHtml, prepareOutput, emitStudy, matchesPassage } from './desk-common.js?v=0.1.117-858bd6ce';
 
 const SCTH = {
   'gen-1-creation':'creation','gen-2-eden':'eden','gen-4-cain-abel':'cain','gen-6-noah':'noah',
@@ -112,7 +112,29 @@ let openMenuItemId = null;
 let editingNoteItemId = null;
 let lastDeskRouteKey = '';
 let slidesCleanup = null;
-const addTargets = new Map();
+class LastSections extends Map {
+  set(id, value) {
+    super.set(id, value);
+    persistLastSection(id, value);
+    return this;
+  }
+  delete(id) {
+    super.delete(id);
+    persistLastSection(id, '');
+    return true;
+  }
+}
+function persistLastSection(id, value) {
+  try {
+    const d = JSON.parse(localStorage.getItem('lw_study_desk') || 'null');
+    const s = d && Array.isArray(d.studies) && d.studies.find(x => x.id === id);
+    if (s && s.lastSection !== value) {
+      s.lastSection = value;
+      localStorage.setItem('lw_study_desk', JSON.stringify(d));
+    }
+  } catch (e) { /* Keep the in-memory choice if storage is unavailable. */ }
+}
+const addTargets = new LastSections();
 const bulkDrafts = new Map();
 const bulkBusy = new Set();
 
@@ -895,7 +917,7 @@ function renderCardHtml(it, idx, total, esc) {
       + '<div class="dk2-ctop">'
       + '<span class="dk2-grip" data-grip aria-label="Drag to reorder">⋮⋮</span>'
       + '<span class="dk2-badge dk2-b-tnote">Teaching note</span>'
-      + '<span class="dk2-ref" style="color:#c7e2b9;font-size:13px"></span>'
+      + '<span class="dk2-ref" style="color:#c7e2b9;font-size:13px">' + (it.margin ? esc(it.label || it.ref || '') : '') + '</span>'
       + '<button type="button" class="dk2-more" data-more="' + esc(it.id) + '" aria-label="Note actions">⋯</button>'
       + '</div>'
       + '<textarea class="dk2-tnote-ta" data-tnote-text="' + esc(it.id) + '" rows="2" placeholder="Write a teaching note…">' + esc(it.text || '') + '</textarea>'
@@ -948,7 +970,7 @@ function renderCardHtml(it, idx, total, esc) {
 
 function targetKey(s) { return 'study:' + s.id; }
 function targetSection(s) {
-  const v = addTargets.get(s.id);
+  const v = typeof s.lastSection === 'string' ? s.lastSection : addTargets.get(s.id);
   return v && s.items.some(x => x.id === v && x.kind === 'section') ? v : '';
 }
 function insertInto(s, item, sectionId = targetSection(s)) {
@@ -1081,7 +1103,7 @@ function wireEditorEvents(C, api, studyId) {
           + '<span class="dk2-badge">' + esc(lbl) + '</span>'
           + '<b>' + esc(it.label || '') + '</b>'
           + (snippet ? '<small>' + esc(snippet) + '</small>' : '')
-          + '</div><button type="button" class="dk2-btn gold" data-sadd="' + i + '">+ Add</button></div>';
+          + '</div><button type="button" class="dk2-btn" data-sadd="' + i + '" data-desk-ref="' + esc((it.kind === 'verse' || it.kind === 'xref' ? it.ref : it.kind === 'word' ? 'word:' + it.code : it.kind + ':' + (it.sourceId || it.id))) + '" data-desk-study="' + esc(studyId) + '" data-desk-label="' + esc(it.kind === 'verse' || it.kind === 'xref' ? '' : (it.label || '')) + '" data-desk-text="' + esc(it.kind === 'verse' || it.kind === 'xref' ? '' : (it.text || '')) + '" data-desk-href="' + esc(it.href || '') + '">+ Add</button></div>';
       }).join('') : '<p class="dim tiny" style="margin:4px 2px">No matches found.</p>';
     } catch (err) {
       if (n === sSeq && sec.isConnected) searchOut.innerHTML = '<p class="dim tiny">Search could not finish.</p>';
@@ -2500,4 +2522,4 @@ function highlightedOffset(text, hlArr, offset, esc) {
     .map((w, i) => set.has(i + offset) ? '<span class="dk2-w on">' + esc(w) + '</span>' : esc(w)).join(' ');
 }
 
-export const deskUI = { openDialog, undoToast, openExportModal, openFillDialog, renderDesk2, navigateReplace, parseBulkRefTokens };
+export const deskUI = { renderCards, openDialog, undoToast, openExportModal, openFillDialog, renderDesk2, navigateReplace, parseBulkRefTokens };

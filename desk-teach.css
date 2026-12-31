@@ -140,3 +140,39 @@ body.lt-selecting:has(#lt-bar:not([hidden])) #lt-ghost{pointer-events:none}
 @media(min-width:720px) and (max-width:1100px){
  .lt-reader-tools .dk2-btn{padding-left:6px;padding-right:6px;font-size:12px;flex:1 1 0}
 }
+
+/* Cover-screen drawer and non-overlapping selection controls */
+.lt-drawer-handle-row{display:none}
+#lt-bar{bottom:var(--lt-bottom,80px)}
+#lt-bar.lt-bar-top{border-radius:0 0 12px 12px}
+body.lt-drawer-open #lt-bar{/* positioned by script */}
+
+@media(max-width:719px){
+ #lt-drawer{top:auto;bottom:calc(var(--lt-bottom,80px) - 6px);height:min(46dvh,400px);padding:4px 12px 10px;z-index:75;border-radius:12px 12px 0 0}
+ #lt-drawer .lt-drawer-handle-row{display:flex;align-items:center;flex:0 0 44px;gap:8px;min-width:0}
+ #lt-drawer .lt-drawer-handle{flex:1;min-width:0;height:44px;text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#f3dca6;font:600 15px var(--sans,sans-serif);padding:0;background:none;border:0;cursor:pointer}
+ #lt-drawer .lt-handle-close{margin:0}
+ #lt-drawer .lt-drawer-head{display:none}
+ #lt-drawer.lt-collapsed{height:52px;padding-top:3px;padding-bottom:3px;overflow:hidden}
+ #lt-drawer.lt-collapsed>*:not(.lt-drawer-handle-row){display:none!important}
+ body.lt-drawer-open #lt-bar{max-height:30dvh}
+ body.lt-drawer-open:not(.lt-carrying) #lt-bar .lt-bar-target{display:grid}
+ body.lt-drawer-open:not(.lt-carrying) #lt-bar .lt-actions button{display:inline-flex;align-items:center;justify-content:center}
+ body.lt-drawer-open:not(.lt-carrying) #lt-nav{display:block}
+ body.lt-carrying #lt-drawer #none{display:none}
+}
+#lt-bar .dk2-btn{white-space:nowrap}
+body.lt-drag-unused{outline:0}
+
+.lt-concordance{margin-top:14px}
+.lt-concordance .lt-h{overflow-wrap:anywhere}
+.lt-concordance mark{background:#d9b56a40;color:#fff1ce;border-radius:2px}
+.lt-pair-series{margin:14px 0 20px}
+.lt-pair-series>h2{font-size:18px;margin:0 0 8px;color:#f3dca6}
+.lt-pair-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
+.lt-pair-grid>h3{font-size:14px;margin:0;padding:4px 2px;color:#d9b56a;border-bottom:1px solid #d9b56a44}
+.lt-pair-card,.lt-pair-empty{box-sizing:border-box;display:flex;flex-direction:column;gap:4px;min-height:76px;padding:10px;border:1px solid #d9b56a44;border-radius:10px;background:#d9b56a0d;color:#f1e8d7;overflow-wrap:anywhere}
+.lt-pair-card span{font-size:12px;line-height:1.4;color:#cbbda6}
+.lt-pair-empty{justify-content:center;align-items:center;border-style:dashed;background:none;color:#a99e8b;font-size:12px}
+.dk2-series-group.lt-pairs-hidden,#lt-pairs[hidden],.lt-concordance [hidden]{display:none!important}
+@media print{#lt-pairs{display:none!important}}

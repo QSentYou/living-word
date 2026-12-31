@@ -1,5 +1,5 @@
-import {SermonCard} from './sermoncard.js?v=0.1.116-f09d995b';
-import {loadTreeLinks,treeLink} from './treelinks.js?v=0.1.116-f09d995b';
+import {SermonCard} from './sermoncard.js?v=0.1.117-858bd6ce';
+import {loadTreeLinks,treeLink} from './treelinks.js?v=0.1.117-858bd6ce';
 /* 0.1.78 Find It in the Bible: offline smart search over the curated index, Nave's, Easton's, scenes, people, places and KJV/BSB verses. */
 const CATL={feeling:'Feeling','dream':'Dream & Symbol',situation:'Life Situation',question:'Question'};
 const CHIPS=['Anxious','Dreams & symbols','Idolatry','Forgiveness','Grief','Marriage','Strength'];
@@ -57,7 +57,7 @@ export function createFindIt(C){
   return s}
 
  async function verseText(tr,ref){const [b,c,v]=ref.split('.');try{const bk=await loadBook(tr,b);return (bk.ch[+c-1]||[])[+v-1]||''}catch(e){return ''}}
- const vhtml=(b,c,v,t,tr,extra)=>'<div class="xr fiv" data-k="'+b+'.'+c+'.'+v+'"><a class="fib" href="#/read/'+b+'/'+c+'/'+v+'"><b>'+esc(refLabel(b,c,v))+(extra||'')+'</b></a><span class="fit fi-vt">'+names(t,b+'.'+c+'.'+v)+'</span></div>';
+ const vhtml=(b,c,v,t,tr,extra)=>'<div class="xr fiv" data-k="'+b+'.'+c+'.'+v+'"><a class="fib" href="#/read/'+b+'/'+c+'/'+v+'"><b>'+esc(refLabel(b,c,v))+(extra||'')+'</b></a><button type="button" class="dkadd" data-dkadd="'+esc(b+'.'+c+'.'+v)+'" data-desk-ref="'+esc(b+'.'+c+'.'+v)+'">+</button><span class="fit fi-vt">'+names(t,b+'.'+c+'.'+v)+'</span></div>';
 
  async function renderVerse(ref,tr){const [b,c,v]=ref.split('.');const t=await verseText(tr,ref);if(!t)return '';
   let x='';if(tr==='kjv'||tr==='bsb'){const o=tr==='kjv'?'bsb':'kjv';const t2=await verseText(o,ref);if(t2&&t2!==t)x='<span class="fit fialt"><small>'+o.toUpperCase()+'</small> '+names(t2,b+'.'+c+'.'+v)+'</span>'}

@@ -1,7 +1,7 @@
 /* Prophecy, Theme, Typology & Covenant Chains (Wave 2: 103 chains) + Follow the thread. All text set safely. */
-import { loadTypologyProphecy, parseRange, rangeLabel, rangeHref } from './wave2.js?v=0.1.116-f09d995b';
-import { addToDesk, hasDeskItem } from './desk.js?v=0.1.116-f09d995b';
-import { loadPassage, joinPassage } from './desk-common.js?v=0.1.116-f09d995b';
+import { loadTypologyProphecy, parseRange, rangeLabel, rangeHref } from './wave2.js?v=0.1.117-858bd6ce';
+import { addToDesk, hasDeskItem } from './desk.js?v=0.1.117-858bd6ce';
+import { loadPassage, joinPassage } from './desk-common.js?v=0.1.117-858bd6ce';
 
 let C=null,PT=null,FT=null,TP=null,FL={prophecy:true,follow:true};
 export function initThreads(ctx){C=ctx}
@@ -23,6 +23,8 @@ async function verses(r){const p=parseR(r),out=[];try{const bk=await C.loadBook(
 async function refBlock(r,cls,note,kjvQuote){const d=el('div','thref'+(cls?' '+cls:''));const topRow=el('div','thref-hd');const a=el('a','thrl',labelR(r));a.href=hrefR(r);topRow.appendChild(a);
  const pr=parseR(r);const refKey=pr.b+'.'+pr.c+'.'+pr.v;const saved=hasDeskItem('verse','v:'+refKey);
  const dk=el('button','btn sm xrdk'+(saved?' on':''),saved?'Saved':'+ Desk');dk.type='button';dk.setAttribute('aria-label','Add '+labelR(r)+' to Study Desk');
+ dk.setAttribute('data-desk-ref',pr.c!==pr.c2?refKey+'-'+pr.c2+'.'+pr.v2:pr.v2>pr.v?refKey+'-'+pr.v2:refKey);
+ dk.setAttribute('data-desk-tr',trOf().toUpperCase());
  dk.addEventListener('click',async()=>{
   if(dk.disabled)return;dk.disabled=true;
   try{

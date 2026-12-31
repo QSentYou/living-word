@@ -1,6 +1,6 @@
-import {drawLoopFx,MOOD_FX,LOOP_S as FX_LOOP_S} from './livingfx.js?v=0.1.116-f09d995b';
+import {drawLoopFx,MOOD_FX,LOOP_S as FX_LOOP_S} from './livingfx.js?v=0.1.117-858bd6ce';
 /* QF-91 Living Word: "What I'm feeling" verse finder + share image (still + Dawn Break / Living Scene animation). Offline. */
-import { addToDesk, hasDeskItem } from './desk.js?v=0.1.116-f09d995b';
+import { addToDesk, hasDeskItem } from './desk.js?v=0.1.117-858bd6ce';
 
 const LS = { get(k){try{return localStorage.getItem(k)}catch(e){return null}}, set(k,v){try{localStorage.setItem(k,v)}catch(e){}} };
 const J = (k, d) => { try { const v = JSON.parse(LS.get(k)); return v == null ? d : v; } catch (e) { return d; } };
@@ -556,7 +556,7 @@ function decorateShare(root){
 
 /* ---------- Study Desk buttons everywhere a verse appears ---------- */
 const REF_HREF = /^#\/read\/([1-3]?[A-Za-z]+)\/(\d+)\/(\d+)/;
-function deskBtn(ref, label){ const b = document.createElement('button'); b.type = 'button'; b.className = 'dkadd'; b.dataset.dkadd = ref; b.setAttribute('aria-label', 'Add ' + (label || 'verse') + ' to Study Desk'); b.title = 'Add to Study Desk'; b.innerHTML = DESK_SVG; return b; }
+function deskBtn(ref, label){ const b = document.createElement('button'); b.type = 'button'; b.className = 'dkadd'; b.dataset.dkadd = ref; b.dataset.deskRef = ref; b.setAttribute('aria-label', 'Add ' + (label || 'verse') + ' to Study Desk'); b.title = 'Add to Study Desk'; b.innerHTML = DESK_SVG; return b; }
 function decorateDesk(root){
   if (document.body.classList.contains('standalone')) return;
   const scope = root && root.querySelectorAll ? root : document;
@@ -565,8 +565,8 @@ function decorateDesk(root){
     const m = REF_HREF.exec(a.getAttribute('href') || ''); if (!m) return;
     a.dataset.dkd = '1';
     const host = a.closest('.thref-hd,.xr,.fiv') || a.parentElement;
-    if (host && host.querySelector('.xrdk,[data-dkadd],[data-ps-desk]')) return;
-    const btn = deskBtn(m[1] + '.' + m[2] + '.' + m[3], a.textContent.trim());
+    if (host && host.querySelector('.xrdk,[data-dkadd],[data-ps-desk],[data-desk-ref]')) return;
+    const btn = deskBtn(a.getAttribute('data-desk-range') || (m[1] + '.' + m[2] + '.' + m[3]), a.textContent.trim());
     if (a.classList.contains('fib') || a.classList.contains('xlink') || a.classList.contains('pref') || a.classList.contains('mpref')) a.insertAdjacentElement('afterend', btn);
     else a.insertAdjacentElement('afterend', btn);
   });
@@ -627,7 +627,7 @@ async function openShared(r, fid){
     + (ok.length ? ok.map(v => '<div class="feelv sharedv"><div class="feelvt"><b>' + esc(v.label) + ' <small>KJV</small></b><span>' + esc(v.text) + '</span></div><button type="button" class="dkadd" data-dkadd="' + esc(v.ref.split('.').slice(0, 3).join('.')) + '" aria-label="Add ' + esc(v.label) + ' to Study Desk" title="Add to Study Desk">' + DESK_SVG + '</button></div>').join('')
       : '<p class="sharedmiss">This shared link does not point to a verse we can show.</p>')
     + (bad.length && ok.length ? '<p class="dim tiny">Some parts of this link could not be read.</p>' : '')
-    + '<div class="feelexp">' + (first ? '<a class="btn gold" data-sharedread href="#/read/' + first.ref.split('.').slice(0, 3).join('/') + '">Open in Reader</a><button type="button" class="btn" data-shareddesk>Add to Study Desk</button>' : '<a class="btn gold" data-sharedread href="#/">Go to Living Word</a>') + '</div></section></div></div>';
+    + '<div class="feelexp">' + (first ? '<a class="btn gold" data-sharedread href="#/read/' + first.ref.split('.').slice(0, 3).join('/') + '">Open in Reader</a><button type="button" class="btn" data-shareddesk data-desk-tr="KJV" data-desk-ref="' + esc(ok.map(v => v.ref.split('.').slice(0, 3).join('.')).join(';')) + '">+ Study Desk</button>' : '<a class="btn gold" data-sharedread href="#/">Go to Living Word</a>') + '</div></section></div></div>';
   V.refs = ok.map(v => v.ref);
   getAppVisit();
 }
@@ -648,7 +648,7 @@ function checkShared(){ const x = sharedFromHash(); if (!x) { lastShared = ''; r
 
 /* ---------- GET-THE-APP prompt (flags in store.js, both OFF by default) ---------- */
 let STORE = { android: { enabled: false, url: '' }, ios: { enabled: false, url: '' } };
-async function loadStore(){ try { const m = await import('./store.js?v=0.1.116-f09d995b'); if (m.STORE) STORE = Object.assign(STORE, m.STORE); } catch (e) {} if (window.LW_STORE_TEST) STORE = window.LW_STORE_TEST; }
+async function loadStore(){ try { const m = await import('./store.js?v=0.1.117-858bd6ce'); if (m.STORE) STORE = Object.assign(STORE, m.STORE); } catch (e) {} if (window.LW_STORE_TEST) STORE = window.LW_STORE_TEST; }
 function platform(){ const ua = navigator.userAgent || ''; if (/android/i.test(ua)) return 'android'; if (/iphone|ipad|ipod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) return 'ios'; return ''; }
 function inApp(){ try { if (matchMedia('(display-mode: standalone)').matches || navigator.standalone === true) return true; } catch (e) {} return !!(window.LW_APP || window.LWNative || window.AndroidBridge || /LivingWordApp/i.test(navigator.userAgent || '')); }
 const GA_WEEK = 7 * 864e5;

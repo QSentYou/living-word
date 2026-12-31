@@ -1,6 +1,7 @@
-import { renderDesk2, migrateDeskState } from './desk2.js?v=0.1.116-f09d995b';
-import { emitStudy, identifyPassage } from './desk-common.js?v=0.1.116-f09d995b';
-import { findChainsForVerse, loadRichBookIntros, getOutlineForChapter, findParallelsForVerse, openCompareSheet, rangeHref, rangeLabel, rangeContains, findQuotationsForVerse, loadKjvPreview, openQuotationCompare } from './wave2.js?v=0.1.116-f09d995b';
+import { renderDesk2, migrateDeskState } from './desk2.js?v=0.1.117-858bd6ce';
+import { initDeskToggle, deskChangeSource } from './desk-toggle.js?v=0.1.117-858bd6ce';
+import { emitStudy, identifyPassage } from './desk-common.js?v=0.1.117-858bd6ce';
+import { findChainsForVerse, loadRichBookIntros, getOutlineForChapter, findParallelsForVerse, openCompareSheet, rangeHref, rangeLabel, rangeContains, findQuotationsForVerse, loadKjvPreview, openQuotationCompare } from './wave2.js?v=0.1.117-858bd6ce';
 /* Wave 1 Theology UI: Reader Binder (Passage Study tabs), Word Lab, Strong\'s verse search, Study Desk (lw_study_desk). */
 let C = null;
 const DESK_KEY = 'lw_study_desk';
@@ -14,7 +15,9 @@ const NAVE_BY_REF = new Map();
 
 export function initDesk(ctx) {
   C = ctx;
-  import('./desk-teach.js?v=0.1.116-f09d995b').then(m => m.initTeachDesk(C, { getState: deskState, saveState: saveDesk }))
+  const beginToggle = () => initDeskToggle(C, { getState: deskState, saveState: saveDesk });
+  if (document.body) beginToggle(); else document.addEventListener('DOMContentLoaded', beginToggle, { once: true });
+  import('./desk-teach.js?v=0.1.117-858bd6ce').then(m => m.initTeachDesk(C, { getState: deskState, saveState: saveDesk }))
     .catch(e => console.error('Study Desk tools could not load', e));
 }
 
@@ -148,6 +151,10 @@ export function deskState() {
 function saveDesk(d) {
   C.Store.set(DESK_KEY, JSON.stringify(d));
   updateReaderDeskBadge();
+  document.dispatchEvent(new CustomEvent('desk:change', {
+    bubbles: true, composed: true,
+    detail: { activeId: d.activeId, source: deskChangeSource() }
+  }));
 }
 
 export function activeStudy() {
@@ -398,7 +405,7 @@ export function deskRoute() {
         const added = hasDeskItem(it.kind, itemSig(it));
         return '<div class="dksearch-row"><div><span class="dkbadge dk-' + esc(it.kind) + '">' + esc(kindLabel[it.kind]) + '</span><b>' + esc(it.label) + '</b>'
           + (it.text ? '<small>' + esc(it.text.length > 150 ? it.text.slice(0,149) + '…' : it.text) + '</small>' : '')
-          + '</div><button type="button" class="dkplus" data-dkplus="' + i + '" aria-label="' + (added ? 'Already added: ' : 'Add to study: ') + esc(it.label) + '"' + (added ? ' disabled' : '') + '>' + (added ? '✓' : '+') + '</button></div>';
+          + '</div><button type="button" class="dkplus dk-toggle-compact" data-dkplus="' + i + '" data-desk-ref="' + esc((it.kind === 'verse' || it.kind === 'xref' ? it.ref : it.kind === 'word' ? 'word:' + it.code : it.kind + ':' + (it.sourceId || it.id))) + '" data-desk-label="' + esc(it.kind === 'verse' || it.kind === 'xref' ? '' : (it.label || '')) + '" data-desk-text="' + esc(it.kind === 'verse' || it.kind === 'xref' ? '' : (it.text || '')) + '" data-desk-href="' + esc(it.href || '') + '" aria-label="' + esc(it.label) + '">' + (added ? '✓' : '+') + '</button></div>';
       }).join('') : '<p class="dim tiny">No verses, people, places, or topics found.</p>';
     } catch (e) {
       console.error(e);
@@ -608,7 +615,7 @@ export async function openWordLab(code, word, opts) {
   html += '<div class="row l wlacts">';
   html += '<a class="btn gold sm" href="#/search/' + esc(code) + '">Find every verse' + (occ && occ.verses ? ' (' + occ.verses.length.toLocaleString() + ')' : '') + '</a>';
   if (!sa) {
-    html += '<button type="button" class="btn sm' + (inDesk ? ' on' : '') + '" data-wl-desk="' + esc(code) + '">' + (inDesk ? 'In Study Desk' : '+ Study Desk') + '</button>';
+    html += '<button type="button" class="btn sm' + (inDesk ? ' on' : '') + '" data-wl-desk="' + esc(code) + '" data-desk-ref="word:' + esc(String(code).toUpperCase()) + '">' + (inDesk ? 'In Study Desk' : '+ Study Desk') + '</button>';
   }
   html += '</div>';
 
@@ -707,7 +714,7 @@ export async function renderStrongsSearch(code, box, infoEl, isCurrent) {
     + (topR.length ? '<div class="chips wlrend">' + topR.map(([w, cnt]) => '<span class="chip wlpill">' + esc(w) + ' <b>' + cnt + '</b></span>').join('') + '</div>' : '')
     + '<div class="row l">'
     + (deep ? '<a class="btn gold sm" href="#/words/' + esc(deep.id) + '">Deep word study</a>' : '')
-    + (!sa ? '<button type="button" class="btn sm' + (inDesk ? ' on' : '') + '" id="ss-desk">' + (inDesk ? 'In Study Desk' : '+ Study Desk') + '</button>' : '')
+    + (!sa ? '<button type="button" class="btn sm' + (inDesk ? ' on' : '') + '" id="ss-desk" data-desk-ref="word:' + esc(code) + '">' + (inDesk ? 'In Study Desk' : '+ Study Desk') + '</button>' : '')
     + '</div></div>';
 
   box.innerHTML = hdr + '<div class="ssvlist"></div><div class="ssmore"></div>';
@@ -878,7 +885,7 @@ export async function openPassageStudy(b, c, v, initialTab) {
     + '<button type="button" class="psact psshare" data-vshare="' + esc(key) + '" aria-label="Share this verse">' + PS_ICO.share + '<span>Share</span></button>'
     + '<button type="button" class="psact" data-a="mark" aria-pressed="' + !!mk + '">' + PS_ICO.mark + '<span>' + (mk ? 'Bookmarked' : 'Bookmark') + '</span></button>'
     + '<button type="button" class="psact" data-a="copy">' + PS_ICO.copy + '<span>Copy</span></button>'
-    + '<button type="button" class="psact' + (inDesk ? ' on' : '') + '" data-ps-desk="verse">' + PS_ICO.desk + '<span>' + (inDesk ? 'In Study Desk' : 'Study Desk') + '</span></button>'
+    + '<button type="button" class="psact' + (inDesk ? ' on' : '') + '" data-ps-desk="verse" data-desk-ref="' + esc(key) + '" data-desk-tr="' + esc(String(tr).toUpperCase()) + '">' + PS_ICO.desk + '<span>' + (inDesk ? 'In Study Desk' : 'Study Desk') + '</span></button>'
     + '<button type="button" class="psact" data-ps-note>' + PS_ICO.note + '<span>Note</span></button>'
     + '</div>'
     + '<h3 class="sh3">Notes' + (NL.length ? ' (' + NL.length + ')' : '') + '</h3>'
