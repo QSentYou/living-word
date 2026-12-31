@@ -1,6 +1,6 @@
 /* Living Word — Reader and teaching tools for Study Desk. All data stays on this device. */
-import { deskUI } from './desk2.js?v=0.1.123-e6ba91eb';
-import { localDate, formatDate, loadPassage, joinPassage, scriptureRef, fillTokens, validFill, emitStudy, prepareOutput, notesFor } from './desk-common.js?v=0.1.123-e6ba91eb';
+import { deskUI } from './desk2.js?v=0.1.124-061e820a';
+import { localDate, formatDate, loadPassage, joinPassage, scriptureRef, fillTokens, validFill, emitStudy, prepareOutput, notesFor } from './desk-common.js?v=0.1.124-061e820a';
 
 let C = null, getState = null, saveState = null;
 let reader = null;
@@ -132,6 +132,7 @@ async function addSelection(studyId, sectionId, asCross = '') {
     const s = getState().studies.find(x => x.id === studyId);
     toast(duplicate ? it.label + ' is already in ' + s.name : 'Added ' + scriptureRef(it) + ' to ' + (asCross ? 'cross-references' : sectionName));
     if (!duplicate) {
+      emitStudy('study:reader-passage-added', { studyId, ref: it.ref });
       clearSelection(false);
       setMode('');
     }
@@ -391,6 +392,13 @@ function readerLabel() {
 function restoreSpot() {
   const o = ssGet('lw.lt.origin');
   if (!o) return;
+  const trail = ssGet('lw.lt.trail') || [];
+  if (o.kind === 'reader' && Array.isArray(trail) && trail.length >= 3) {
+    const origin = trail[0].ref;
+    if (!o.ref || o.ref === origin || trail.some(x => x.ref === o.ref)) {
+      emitStudy('xref:chain-returned', { origin, refs: trail.slice(1).map(x => x.ref) });
+    }
+  }
   ssSet('lw.lt.origin', null);
   ssSet('lw.lt.trail', null);
   pendingRestore = o;
@@ -1178,6 +1186,7 @@ async function addToDrop(id) {
         if (i < 0) i = st.items.length;
         st.items.splice(i, 0, it);
       });
+      emitStudy('study:reader-passage-added', { studyId: s.id, ref: it.ref });
       clearSelection(false); setMode('');
       toast('Added ' + scriptureRef(it) + ' to ' + s.name);
       drawDrawer();
@@ -1806,10 +1815,22 @@ function readyCheck(studyId) {
     + '<h3 class="lt-h">Before you begin</h3>'
     + manual.map(([k,l]) => '<label class="dk2-check lt-manual"><input type="checkbox" data-ready-manual="' + k + '"' + (done[k] ? ' checked' : '') + '> ' + l + '</label>').join('')
     + '<div class="lt-actions"><button type="button" class="dk2-btn gold" id="lt-ready-slides">Open Slides</button><button type="button" class="dk2-btn" id="lt-ready-export">Export</button></div>');
+  const reportReady = () => {
+    const cur = getStudy(studyId);
+    if (!cur) return;
+    const required = readiness(cur).filter(c => c.required).every(c => c.ok);
+    if (required && manual.every(([k]) => cur.readyChecks && cur.readyChecks[k])) emitStudy('study:ready', { studyId });
+  };
   dlg.addEventListener('change', e => {
     const k = e.target.dataset.readyManual;
-    if (k) changeStudy(studyId, st => { st.readyChecks = { ...(st.readyChecks || {}), [k]: e.target.checked }; });
+    if (k) {
+      try {
+        changeStudy(studyId, st => { st.readyChecks = { ...(st.readyChecks || {}), [k]: e.target.checked }; });
+      } catch (err) { toast(err.message || 'Could not save this change.'); return; }
+      reportReady();
+    }
   });
+  reportReady();
   dlg.addEventListener('click', e => {
     const fix = e.target.closest('[data-ready-fix]');
     if (fix) {
@@ -1958,6 +1979,7 @@ async function handoffDialog(studyId = '', error = '') {
       a.download = (cur.name.replace(/[^a-z0-9]+/gi, '-').replace(/^-|-$/g, '') || 'study') + '.lwstudy.json';
       document.body.appendChild(a); a.click(); a.remove();
       setTimeout(() => URL.revokeObjectURL(url), 8000);
+      emitStudy('study:handoff-created', { studyId, method: 'file' });
     };
     $('#lt-make-link', dlg).onclick = async () => {
       try {
@@ -1965,6 +1987,7 @@ async function handoffDialog(studyId = '', error = '') {
         const link = location.origin + location.pathname + '#/desk/handoff/' + await encodeStudy(cur);
         $('#lt-link', dlg).value = link;
         $('#lt-link-area', dlg).hidden = false;
+        emitStudy('study:handoff-created', { studyId, method: 'link' });
         $('#lt-link-note', dlg).textContent = link.length > 8000
           ? 'This study makes a very long link. The study file is more reliable for this study.'
           : 'Open this link on your other device. The study is stored inside the link itself.';
@@ -2132,6 +2155,7 @@ async function crossAdd(i) {
     st.items.splice(at, 0, it);
     state.activeId = st.id;
   });
+  if (!duplicate && location.hash.startsWith('#/read/')) emitStudy('study:reader-passage-added', { studyId: s.id, ref: it.ref });
   toast(duplicate ? 'Cross-reference is already in ' + s.name : 'Added ' + scriptureRef(it) + (parent ? ' under ' + (parent.label || parent.ref) : ' to ' + s.name));
 }
 

@@ -1,4 +1,10 @@
+import { recordExpansion, evaluateExpansion, backfillExpansion, readerBegin, readerRendered, clearExpansionCache, parseRef, testament } from './ach-expansion.js?v=0.1.124-061e820a';
+import * as ENT from './ent.js?v=0.1.124-061e820a';
 /* Living Word — Achievements & Cosmetic FX Unlocks (offline, localStorage only) */
+/* RC test mode: set emberAlwaysOn to false to restore the achievement unlock gate. */
+window.lw = window.lw || {};
+window.lw.fx = Object.assign(window.lw.fx || {}, { emberAlwaysOn: true });
+
 const STATE_KEY = 'lw.ach.v1';
 const REWARDS_KEY = 'lw.ach.rewards';
 const X_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 5.5l13 13M18.5 5.5l-13 13"/></svg>';
@@ -164,7 +170,9 @@ function evaluateMetric(ach, st, doneBooks) {
   const target = ach.target === 'all' ? dynamicTotal(ach.metric) : ach.target;
   const m = ach.metric;
   let val = 0;
-  if (m === 'streak') {
+  if (m.startsWith('exp:')) {
+    val = DATA ? evaluateExpansion(ach, st, doneBooks, DATA, C) : 0;
+  } else if (m === 'streak') {
     const sk = computeStreak(st.readDays);
     val = Math.max(st.maxStreak || 0, sk.max);
   } else if (m === 'chapters') {
@@ -232,67 +240,69 @@ function checkUnlocks(silent) {
 /* ---------- backfill from existing localStorage on first run ---------- */
 function backfill() {
   const st = loadState();
-  if (st.backfilled) return false;
-  const chSet = new Set(st.chapters);
-  const addCh = (b, c) => { if (b && c) chSet.add(b + '.' + Number(c)); };
-
-  const last = LS.get('lw.last');
-  if (last && last.includes('/')) {
-    const [b, c] = last.split('/');
-    addCh(b, c);
-  }
-  for (const k of ['lw.marks', 'lw.hl', 'lw.notes']) {
+  let changed = false;
+  if (!st.backfilled) {
     try {
-      const o = JSON.parse(LS.get(k) || 'null');
-      if (o && typeof o === 'object') {
-        for (const rk of Object.keys(o)) {
-          const parts = rk.split('.');
-          if (parts.length >= 2) addCh(parts[0], parts[1]);
+      const desk = JSON.parse(LS.get('lw_study_desk') || 'null');
+      if (desk && Array.isArray(desk.studies)) {
+        for (const s of desk.studies) {
+          if (s && s.id && Array.isArray(s.items) && s.items.length > 0 && !st.studiesBuilt.includes(s.id)) {
+            st.studiesBuilt.push(s.id);
+          }
         }
       }
     } catch (e) {}
-  }
-  st.chapters = [...chSet];
-  if (st.chapters.length && !st.readDays.length) {
-    st.readDays.push(todayKey());
-    st.maxStreak = Math.max(st.maxStreak || 0, 1);
-  }
 
-  const lastSc = LS.get('lw.lastScene');
-  if (lastSc && !st.scenes.includes(lastSc)) st.scenes.push(lastSc);
-
-  try {
-    const desk = JSON.parse(LS.get('lw_study_desk') || 'null');
-    if (desk && Array.isArray(desk.studies)) {
-      for (const s of desk.studies) {
-        if (s && s.id && Array.isArray(s.items) && s.items.length > 0 && !st.studiesBuilt.includes(s.id)) {
-          st.studiesBuilt.push(s.id);
+    try {
+      const sb = JSON.parse(LS.get('lw.shareBg') || 'null');
+      if (sb && typeof sb === 'object') {
+        for (const fid of Object.keys(sb)) {
+          if (fid && !st.feelings.includes(fid)) st.feelings.push(fid);
         }
       }
-    }
-  } catch (e) {}
+    } catch (e) {}
 
-  try {
-    const sb = JSON.parse(LS.get('lw.shareBg') || 'null');
-    if (sb && typeof sb === 'object') {
-      for (const fid of Object.keys(sb)) {
-        if (fid && !st.feelings.includes(fid)) st.feelings.push(fid);
-      }
-    }
-  } catch (e) {}
-
-  st.backfilled = true;
-  saveState();
-  checkUnlocks(true);
-  return true;
+    st.backfilled = true;
+    changed = true;
+  }
+  if (DATA && backfillExpansion(st, DATA)) changed = true;
+  if (changed) {
+    saveState();
+    checkUnlocks(true);
+  }
+  return changed;
 }
 
 /* ---------- event emitter ---------- */
+let flameReadKey = null;
+export function readerStart(book, chapter) {
+  readerBegin(book, chapter);
+  const key = book + '.' + chapter;
+  if (flameReadKey && flameReadKey !== key) maybeFlameTurn();
+  flameReadKey = key;
+  lastReadChKey = key;
+}
+export function readerReady(book, chapter) {
+  readerRendered(book, chapter, (b, c) => {
+    chEndTriggered.delete(b + '.' + c);
+    lastReadChKey = b + '.' + c;
+    emit('chapter:read', { book: b, chapter: c });
+    triggerChapterEndFx(b + '.' + c);
+  });
+}
+
 export function emit(event, data) {
   const st = loadState();
   const d = data || {};
   const ev = String(event || '').toLowerCase();
   let changed = false;
+  clearExpansionCache();
+  if (ev === 'verse:shared' || ev === 'verseshared') {
+    if (d.completed !== true) return;
+  }
+  if (ev === 'study:exported' || ev === 'studyexported') {
+    if (d.skipped || d.cancelled || d.completed === false) return;
+  }
 
   if (ev === 'chapter:read' || ev === 'chapterread') {
     const b = d.book || d.b, c = Number(d.chapter || d.c);
@@ -303,7 +313,6 @@ export function emit(event, data) {
       if (!st.readDays.includes(day)) { st.readDays.push(day); changed = true; }
       const sk = computeStreak(st.readDays);
       if (sk.max > (st.maxStreak || 0)) { st.maxStreak = sk.max; changed = true; }
-      if (lastReadChKey && lastReadChKey !== key) maybeFlameTurn();
       lastReadChKey = key;
       chEndTriggered.delete(key);
     }
@@ -339,6 +348,8 @@ export function emit(event, data) {
 
   }
 
+  if (recordExpansion(ev === 'verseshared' ? 'verse:shared' : ev === 'studyexported' ? 'study:exported' : ev, d, st, booksMeta())) changed = true;
+
   if (changed) {
     saveState();
     if (DATA) checkUnlocks(false);
@@ -369,7 +380,29 @@ function fallbackSealSvg(slug) {
 }
 
 function sealSrc(slug) {
+  const pending = DATA && DATA.achievements.find(a => a.seal === slug && a.sealPending);
+  if (pending) {
+    const fallback = pending.fallbackSeal;
+    if (fallback && DATA.seals.includes(fallback) && !DATA.achievements.some(a => a.seal === fallback && a.sealPending)) {
+      return 'art/seals/' + encodeURIComponent(fallback) + '.webp';
+    }
+    return fallbackSealSvg(fallback || slug);
+  }
   return 'art/seals/' + encodeURIComponent(slug) + '.webp';
+}
+
+function tierOf(ach) {
+  return ach && ach.tier ? ach.tier : '';
+}
+function tierLabel(tier) {
+  if (tier === 'pastor') return 'Teaching';
+  const t = DATA && (DATA.tiers || []).find(x => x.id === tier);
+  return t ? t.label : '';
+}
+function hasTierAccess(ach) {
+  if (!ach || !ach.tier) return true;
+  const tier = ach.accessTier || (ach.tier === 'pastor' ? 'base' : ach.tier);
+  return ENT.has(tier);
 }
 
 /* ---------- unlock moment: gentle non-blocking toast + chime + gold dust ---------- */
@@ -408,7 +441,8 @@ function nextUnlockToast() {
     + '<div class="ach-toast-txt">'
     + '<div class="ach-toast-ey">Seal Unlocked</div>'
     + '<div class="ach-toast-tl">' + esc(ach.title) + '</div>'
-    + '<div class="ach-toast-sub">' + esc(rw ? ('Unlocked reward: ' + rw.title) : ach.desc) + '</div>'
+    + (ach.description ? '<div class="ach-toast-sub">' + esc(ach.description) + '</div>' + (rw ? '<div class="ach-toast-sub">' + esc('Unlocked reward: ' + rw.title) + '</div>' : '')
+      : '<div class="ach-toast-sub">' + esc(rw ? ('Unlocked reward: ' + rw.title) : ach.desc) + '</div>')
     + '</div>';
   const img = el.querySelector('img');
   img.addEventListener('error', () => { img.src = fallbackSealSvg(ach.seal); }, { once: true });
@@ -553,12 +587,17 @@ function isRewardUnlocked(rewardId) {
   if (!DATA) return false;
   const rw = DATA.rewards.find(r => r.id === rewardId);
   if (!rw) return false;
-  return !!loadState().unlocked[rw.unlockedBy];
+  const unlocked = loadState().unlocked;
+  return !!unlocked[rw.unlockedBy] || DATA.achievements.some(a => a.reward === rw.id && !!unlocked[a.id]);
 }
 
 function isRewardEnabled(rewardId) {
   if (!isRewardUnlocked(rewardId)) return false;
   return !!loadRewardsCfg().enabled[rewardId];
+}
+
+function emberTurnEnabled() {
+  return !!(window.lw && window.lw.fx && window.lw.fx.emberAlwaysOn) || isRewardEnabled('ambience-flame');
 }
 
 function activeAmbienceMode() {
@@ -632,7 +671,7 @@ const flameMQ = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: 
 
 function maybeFlameTurn() {
   if (flameStop) flameStop();
-  if (!isRewardEnabled('ambience-flame') || REDUCE_MOTION() || document.hidden) return;
+  if (!emberTurnEnabled() || REDUCE_MOTION() || document.hidden) return;
   const view = document.getElementById('view');
   if (!view) return;
 
@@ -675,7 +714,7 @@ function maybeFlameTurn() {
     if (ended || root) return;
     if (observer) { observer.disconnect(); observer = null; }
     clearTimeout(timer);
-    if (!isRewardEnabled('ambience-flame') || REDUCE_MOTION() || document.hidden) { stop(); return; }
+    if (!emberTurnEnabled() || REDUCE_MOTION() || document.hidden) { stop(); return; }
 
     const W = document.documentElement.clientWidth || innerWidth;
     const H = innerHeight;
@@ -951,9 +990,14 @@ function openDetail(achId) {
     + (ach.badge ? '<span class="ach-badge">' + esc(ach.badge) + '</span>' : '')
     + '</div>'
     + '<h3>' + esc(ach.title) + '</h3>'
+    + (tierOf(ach) ? '<p class="ach-tier">' + esc(tierLabel(ach.tier)) + '</p>' : '')
     + '<p class="ach-desc">' + esc(ach.desc) + '</p>'
+    + (unlocked && ach.description ? '<p class="ach-desc">' + esc(ach.description) + '</p>' : '')
     + '<p class="ach-verse">' + esc(ach.verse) + ' · ' + (unlocked ? ('Earned ' + esc(dateStr)) : (val + ' / ' + target + ' (' + pct + '%)')) + '</p>'
     + (rw ? '<div class="ach-rw-box"><b>' + (unlocked ? 'Reward unlocked: ' : 'Unlocks reward: ') + esc(rw.title) + '</b>' + esc(rw.description) + '</div>' : '')
+    + (ach.route ? (hasTierAccess(ach)
+        ? '<div class="ach-actions"><a class="btn" href="' + esc(ach.route) + '">Go to this activity</a></div>'
+        : '<div class="ach-actions"><a class="btn" href="' + esc(ach.route) + '"><span aria-hidden="true">🔒</span> ' + esc(tierLabel(ach.tier)) + '</a></div>') : '')
     + '<div class="ach-actions">'
     + (rw && unlocked ? '<a class="btn gold" href="#/settings" data-ach-close>Manage in Settings</a>' : '')
     + '<button type="button" class="btn" data-ach-close>Done</button>'
@@ -994,6 +1038,7 @@ export async function achievementsRoute() {
       if (activeFilter === 'unlocked') return isU;
       if (activeFilter === 'locked') return !isU;
       if (activeFilter === 'rewards') return !!a.reward;
+      if (activeFilter.startsWith('tier:')) return a.tier === activeFilter.slice(5);
       return true;
     });
     if (!list.length) continue;
@@ -1013,6 +1058,7 @@ export async function achievementsRoute() {
         + (a.reward ? '<span class="ach-rw-dot" title="Unlocks cosmetic reward"></span>' : '')
         + '</span>'
         + '<span class="ach-name">' + esc(a.title) + '</span>'
+        + (a.tier ? '<span class="ach-tier">' + esc(tierLabel(a.tier)) + '</span>' : '')
         + '<span class="ach-prog">' + (isU ? 'Unlocked' : (val + ' / ' + target)) + '</span>'
         + '</button>';
     }
@@ -1050,6 +1096,7 @@ export async function achievementsRoute() {
     + fltBtn('locked', 'In progress')
     + fltBtn('rewards', 'With rewards')
     + '</div>'
+    + (DATA.tiers ? '<div class="ach-filters" aria-label="Filter by edition">' + DATA.tiers.map(t => fltBtn('tier:' + t.id, esc(tierLabel(t.id)))).join('') + '</div>' : '')
     + sectionsHtml
     + '<div class="row l" style="margin-top:16px"><a class="btn" href="#/settings">Manage Rewards in Settings</a></div>'
     + '</section>';
@@ -1096,7 +1143,8 @@ export function initAchievements(ctx) {
   document.addEventListener('click', e => {
     const flt = e.target.closest && e.target.closest('[data-ach-flt]');
     if (flt) {
-      activeFilter = flt.dataset.achFlt;
+      const id = flt.dataset.achFlt;
+      activeFilter = id.startsWith('tier:') && activeFilter === id ? 'all' : id;
       achievementsRoute();
       return;
     }
@@ -1120,9 +1168,67 @@ export function initAchievements(ctx) {
     if (e.key === 'Escape') closeDetail();
   });
 
+  const linkOpened = (href, source) => {
+    const p = parseRef(href);
+    if (p && source === 'search') emit('search:result-opened', { ref: p.b + '.' + p.c + (p.v ? '.' + p.v : ''), book: p.b });
+  };
+  let pendingLink = null;
+  addEventListener('hashchange', () => { pendingLink = null; });
+  window.addEventListener('click', e => {
+    const t = e.target;
+    if (!(t instanceof Element)) return;
+    const a = t.closest('a[href^="#/read/"]');
+    if (!a) return;
+    const href = a.getAttribute('href');
+    if (a.hasAttribute('data-vpgo')) {
+      const pending = pendingLink;
+      pendingLink = null;
+      if (pending && pending.from === location.hash && pending.href === href) emit(pending.event, pending.data);
+      return;
+    }
+    pendingLink = null;
+    const p = parseRef(href);
+    if (!p) return;
+    const ref = p.b + '.' + p.c + (p.v ? '.' + p.v : '');
+    const feeling = a.closest('[data-ach-feel]');
+    let event = null, data = null;
+    if (a.matches('.fib') && a.closest('.fiv') && /^#\/search(?:[/?]|$)/.test(location.hash)) {
+      event = 'search:result-opened'; data = { ref, book: p.b };
+    } else if (feeling) {
+      event = 'feeling:passage-opened'; data = { id: feeling.dataset.achFeel, ref };
+    } else if (a.matches('.jy-tstop[data-ach-theme]')) {
+      event = 'theme:passage-opened'; data = { id: a.dataset.achTheme, ref, testament: testament(p.b, booksMeta()) };
+    } else if (a.hasAttribute('data-ach-quote')) {
+      event = 'quotation:passage-opened'; data = { id: a.dataset.achQuote, side: a.dataset.achSide, ref };
+    }
+    if (!event) return;
+    // Some passage links first show a preview; count the passage when it is opened in the Reader.
+    const preview = /^#\/read\/[^/]+\/\d+\/\d+$/.test(href) && !a.closest('.rbar,.chnav,.tools,.hcont,#vprev') &&
+      !a.classList.contains('home') && !a.hasAttribute('data-vsb') && !a.hasAttribute('data-tgo') &&
+      !a.classList.contains('bsgo') && !document.body.classList.contains('playing');
+    if (preview) pendingLink = { event, data, href, from: location.hash };
+    else emit(event, data);
+  }, true);
+
+  document.addEventListener('click', e => {
+    const t = e.target;
+    if (!(t instanceof Element)) return;
+    const summary = t.closest('details.mlgen[data-ach-gospel] > summary');
+    if (!summary) return;
+    const d = summary.parentElement;
+    setTimeout(() => {
+      if (d.open && /^#\/tree(?:[/?]|$)/.test(location.hash)) {
+        emit('tree:genealogy-opened', { gospel: d.dataset.achGospel });
+      }
+    }, 0);
+  });
+
   window.lw = window.lw || {};
   window.lw.ach = {
     emit,
+    linkOpened,
+    readerStart,
+    readerReady,
     state: () => loadState(),
     list: () => (DATA ? DATA.achievements.slice() : []),
     rewards: () => (DATA ? DATA.rewards.slice() : []),

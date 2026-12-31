@@ -1,5 +1,5 @@
-import {SermonCard} from './sermoncard.js?v=0.1.123-e6ba91eb';
-import {loadTreeLinks,treeLink} from './treelinks.js?v=0.1.123-e6ba91eb';
+import {SermonCard} from './sermoncard.js?v=0.1.124-061e820a';
+import {loadTreeLinks,treeLink} from './treelinks.js?v=0.1.124-061e820a';
 /* Live offline suggestions for universal Search and the Study Desk. */
 const V=new URL(import.meta.url).search;
 const esc=s=>String(s??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
@@ -384,7 +384,7 @@ async function go(e){
  remember(source.value.trim()||e.title,e);
  close();
  if(e.feeling&&window.LW_FEEL){await window.LW_FEEL.openFeeling(e.feeling,false);return}
- if(e.href){if(location.hash===e.href)source.blur();else location.hash=e.href}
+ if(e.href){if(location.hash===e.href)source.blur();else{if(/^#\/search(?:[/?]|$)/.test(location.hash)&&/^#\/read\//.test(e.href)&&['verse','scripture','reference','ref','bible'].includes(String(e.kind||'').toLowerCase()))window.lw?.ach?.linkOpened?.(e.href,'search');location.hash=e.href}}
 }
 async function addDesk(e,b){
  if(!e||!input)return;

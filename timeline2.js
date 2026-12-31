@@ -1,5 +1,5 @@
 /* Timeline redesign (focus view). Uses only data/timeline-events.json, data/chrono.json and existing art. */
-import {loadRoles,roleOfPerson,roleBadge,roleText} from './familytree.js?v=0.1.123-e6ba91eb';
+import {loadRoles,roleOfPerson,roleBadge,roleText} from './familytree.js?v=0.1.124-061e820a';
 let C=null,D=null,EV=[],ERAS=[],THB={},PLACES={},TREE={};
 const E=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const RM=matchMedia('(prefers-reduced-motion: reduce)');
@@ -29,7 +29,9 @@ const placeName=id=>PLACES[id]?PLACES[id].name:id;
 
 const S={i:0,lanes:false,laneSet:{kings:true,prophets:true,events:true,others:true}};
 function hashIdx(){const p=(location.hash||'').split('/');if(!p[2])return null;const id=decodeURIComponent(p[2]);let i=EV.findIndex(e=>e.id===id);if(i<0&&/^\d+$/.test(id))i=+id;return i>=0&&i<EV.length?i:null}
-function go(i){if(i<0||i>=EV.length||i===S.i)return;location.hash='#/timeline/'+encodeURIComponent(EV[i].id)}
+function trackTimeline(e){if(e&&e.era)window.lw?.ach?.emit('timeline:event-opened',{id:e.id,era:e.era})}
+function go(i){if(i<0||i>=EV.length)return;trackTimeline(EV[i]);if(i===S.i)return;timelineTracked=EV[i].id;location.hash='#/timeline/'+encodeURIComponent(EV[i].id)}
+let timelineTracked=null;
 
 function evRoles(e){const out=[];(e.people||[]).forEach(p=>{const r=roleOfPerson(p);if(r&&!out.includes(r))out.push(r)});return out}
 function cardHTML(e,kind){const th=thumb(e);const roles=evRoles(e);
@@ -109,7 +111,9 @@ export async function timelineRoute2(ctx){C=ctx;await load();
  +(S.lanes?lanesHTML():'')
  +miniHTML()
  +'<p class="chlink"><a href="#/tree">Open the Family Tree</a></p></section>';
- renderAll(dir);scrollLanes();scrollTo(0,0)}
+ renderAll(dir);scrollLanes();scrollTo(0,0);
+ if(h!=null&&EV[S.i]){if(timelineTracked!==EV[S.i].id)trackTimeline(EV[S.i]);}
+ timelineTracked=null;}
 
 /* interactions */
 let LP=null;

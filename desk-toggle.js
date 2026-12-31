@@ -218,6 +218,9 @@ async function toggle(ref, options = {}) {
     s.updated = Date.now();
     persist(d);
     if (!/^(person|place|topic|word):/.test(key)) emitStudy('study:created', { id: s.id });
+    if (options.fromReader && ['verse','xref','fill-in'].includes(item.kind) && item.ref) {
+      emitStudy('study:reader-passage-added', { studyId: s.id, ref: item.ref });
+    }
     if (C && C.toast && !options.silent) C.toast('Added ' + (item.label || item.code || 'item') + ' to ' + s.name);
     return { ok: true, added: true, removed: false, studyId: sid, ref: key, item };
   } catch (e) {
@@ -456,6 +459,10 @@ function onClick(e) {
   }
   if (el.getAttribute('data-desk-begin') === '1') options.beginning = true;
   const reader = el.hasAttribute('data-desk-reader') || el.hasAttribute('data-lt-addto');
+  if (location.hash.startsWith('#/read/') && !el.closest('.dk2-editor,#lwfeel') &&
+      (reader || el.closest('.reader,#sheet,.lt-drawer,#lt-drawer,[id^="lt-"]'))) {
+    options.fromReader = true;
+  }
   publicToggle(key, options).then(res => {
     if (res && res.ok) el.dispatchEvent(new CustomEvent('desk:toggled', { bubbles: true, detail: res }));
     if (reader && res && res.ok) document.dispatchEvent(new CustomEvent('lw-desk-reader-toggled', { detail: res }));

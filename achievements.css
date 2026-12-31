@@ -124,3 +124,7 @@
   .ach-flame-turn{display:none !important}
   .ach-toast,.ach-toast-seal,.ach-med{transition:none !important}
 }
+
+.ach-chapter-end{display:block;height:0;margin:0;padding:0;grid-column:1/-1;pointer-events:none}
+.ach-tier{display:block;font-size:12px;color:#d9b56a;letter-spacing:.03em;margin:2px 0}
+.ach-card .ach-tier{font-size:13px;margin:0 0 8px}

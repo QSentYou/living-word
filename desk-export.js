@@ -1,4 +1,4 @@
-import { formatDate, prepareOutput, scriptureRef, fillTokens, validFill, emitStudy } from './desk-common.js?v=0.1.123-e6ba91eb';
+import { formatDate, prepareOutput, scriptureRef, fillTokens, validFill, emitStudy } from './desk-common.js?v=0.1.124-061e820a';
 /* Living Word — Study Desk Client-Side Export Engine (PDF 1.4 + 1080x1350 Images)
  * Zero app branding/watermarks/URLs/ads in exported artifacts.
  */
@@ -1042,6 +1042,19 @@ function triggerDownload(blob, filename) {
   setTimeout(() => URL.revokeObjectURL(url), 8000);
 }
 
+function exportDetails(study, opts, format) {
+  return {
+    format,
+    studyId: study.id || null,
+    template: opts.template || null,
+    hasFillIn: prepareOutput(study, opts.output || 'handout', opts).some(validFill),
+    output: opts.output || 'handout',
+    answerOnly: !!opts.answerOnly,
+    skipped: !!opts.skipTrigger,
+    completed: !opts.skipTrigger
+  };
+}
+
 export async function exportStudyPdf(study, opts = {}) {
   const canvases = await renderStudyPages(study, { ...opts, width: 1224, height: 1584 });
   const jpegPages = canvases.map(c => ({
@@ -1058,7 +1071,7 @@ export async function exportStudyPdf(study, opts = {}) {
     if (file && navigator.canShare && navigator.share && navigator.canShare({ files: [file] })) {
       try {
         await navigator.share({ files: [file], title: study.name || 'Bible Study' });
-        emitStudy('study:exported', { format: 'pdf' });
+        emitStudy('study:exported', exportDetails(study, opts, 'pdf'));
         return { blob, filename, pageCount: canvases.length, shared: true };
       } catch (e) {
         if (e && e.name === 'AbortError') return { blob, filename, pageCount: canvases.length, shared: false, cancelled: true };
@@ -1066,7 +1079,7 @@ export async function exportStudyPdf(study, opts = {}) {
     }
     triggerDownload(blob, filename);
   }
-  emitStudy('study:exported', { format: 'pdf' });
+  emitStudy('study:exported', exportDetails(study, opts, 'pdf'));
   return { blob, filename, pageCount: canvases.length, shared: false };
 }
 
@@ -1105,6 +1118,7 @@ export async function exportStudyImages(study, opts = {}) {
       if (e && e.name === 'AbortError') return { images: results, shared: false, cancelled: true };
     }
   }
-  emitStudy('study:exported', { format: 'image' });
-  return { images: results, shared };
+  const details = exportDetails(study, opts, 'image');
+  if (shared) emitStudy('study:exported', details);
+  return { images: results, shared, details };
 }

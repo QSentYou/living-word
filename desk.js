@@ -1,7 +1,7 @@
-import { renderDesk2, migrateDeskState } from './desk2.js?v=0.1.123-e6ba91eb';
-import { initDeskToggle, deskChangeSource } from './desk-toggle.js?v=0.1.123-e6ba91eb';
-import { emitStudy, identifyPassage } from './desk-common.js?v=0.1.123-e6ba91eb';
-import { findChainsForVerse, loadRichBookIntros, getOutlineForChapter, findParallelsForVerse, openCompareSheet, rangeHref, rangeLabel, rangeContains, findQuotationsForVerse, loadKjvPreview, openQuotationCompare } from './wave2.js?v=0.1.123-e6ba91eb';
+import { renderDesk2, migrateDeskState } from './desk2.js?v=0.1.124-061e820a';
+import { initDeskToggle, deskChangeSource } from './desk-toggle.js?v=0.1.124-061e820a';
+import { emitStudy, identifyPassage } from './desk-common.js?v=0.1.124-061e820a';
+import { findChainsForVerse, loadRichBookIntros, getOutlineForChapter, findParallelsForVerse, openCompareSheet, rangeHref, rangeLabel, rangeContains, findQuotationsForVerse, loadKjvPreview, openQuotationCompare } from './wave2.js?v=0.1.124-061e820a';
 /* Wave 1 Theology UI: Reader Binder (Passage Study tabs), Word Lab, Strong\'s verse search, Study Desk (lw_study_desk). */
 let C = null;
 const DESK_KEY = 'lw_study_desk';
@@ -17,7 +17,7 @@ export function initDesk(ctx) {
   C = ctx;
   const beginToggle = () => initDeskToggle(C, { getState: deskState, saveState: saveDesk });
   if (document.body) beginToggle(); else document.addEventListener('DOMContentLoaded', beginToggle, { once: true });
-  import('./desk-teach.js?v=0.1.123-e6ba91eb').then(m => m.initTeachDesk(C, { getState: deskState, saveState: saveDesk }))
+  import('./desk-teach.js?v=0.1.124-061e820a').then(m => m.initTeachDesk(C, { getState: deskState, saveState: saveDesk }))
     .catch(e => console.error('Study Desk tools could not load', e));
 }
 
@@ -149,7 +149,12 @@ export function deskState() {
 }
 
 function saveDesk(d) {
-  C.Store.set(DESK_KEY, JSON.stringify(d));
+  const before = C.Store.get(DESK_KEY);
+  const after = JSON.stringify(d);
+  C.Store.set(DESK_KEY, after);
+  if (before !== after && C.Store.get(DESK_KEY) === after) {
+    window.lw?.ach?.emit('study:content-saved', { studyId: d.activeId || null });
+  }
   updateReaderDeskBadge();
   document.dispatchEvent(new CustomEvent('desk:change', {
     bubbles: true, composed: true,
@@ -202,7 +207,7 @@ export function addToDesk(item) {
     }).catch(() => {});
   }
   emitStudy('study:created', { id: s.id });
-  return { added: true, studyName: s.name };
+  return { added: true, studyName: s.name, studyId: s.id };
 }
 
 export function updateReaderDeskBadge() {
@@ -292,7 +297,7 @@ function copyText(text, okMsg) {
   }
 }
 
-function downloadFile(text, name, mime) {
+function downloadFile(text, name, mime, study) {
   const u = URL.createObjectURL(new Blob([text], { type: mime + ';charset=utf-8' }));
   const a = document.createElement('a');
   a.href = u;
@@ -301,7 +306,7 @@ function downloadFile(text, name, mime) {
   a.click();
   a.remove();
   setTimeout(() => URL.revokeObjectURL(u), 4000);
-  emitStudy('study:exported', { format: 'text' });
+  emitStudy('study:exported', { format: 'text', studyId: study ? study.id : null, template: null, hasFillIn: false, output: 'handout', answerOnly: false, skipped: false, completed: true });
   C.toast('Exported ' + name);
 }
 
@@ -562,15 +567,13 @@ export function deskRoute() {
     if (act === 'exp-md') {
       const curS = activeStudy();
       const slug = curS.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'study';
-      downloadFile(formatDeskExport(curS, 'md'), 'living-word-' + slug + '.md', 'text/markdown');
-      window.lw?.ach?.emit('study:exported', { format: 'md' });
+      downloadFile(formatDeskExport(curS, 'md'), 'living-word-' + slug + '.md', 'text/markdown', curS);
       return;
     }
     if (act === 'exp-txt') {
       const curS = activeStudy();
       const slug = curS.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'study';
-      downloadFile(formatDeskExport(curS, 'txt'), 'living-word-' + slug + '.txt', 'text/plain');
-      window.lw?.ach?.emit('study:exported', { format: 'txt' });
+      downloadFile(formatDeskExport(curS, 'txt'), 'living-word-' + slug + '.txt', 'text/plain', curS);
       return;
     }
   });
@@ -1249,6 +1252,7 @@ export async function openPassageStudy(b, c, v, initialTab) {
       const dv = e.target.closest('[data-ps-desk="verse"]');
       if (dv) {
         const res = addToDesk({ kind: 'verse', ref: key, label: C.refLabel(b, c, v), text: t });
+        if (res.added && location.hash.startsWith('#/read/')) window.lw?.ach?.emit('study:reader-passage-added', { studyId: res.studyId, ref: key });
         dv.classList.add('on'); const sp = dv.querySelector('span'); if (sp) sp.textContent = 'In Study Desk'; else dv.textContent = 'In Study Desk';
         dv.classList.add('on');
         C.toast(res.added ? 'Saved to ' + res.studyName : 'Already in ' + res.studyName);
@@ -1265,6 +1269,7 @@ export async function openPassageStudy(b, c, v, initialTab) {
           fromLabel: C.refLabel(b, c, v),
           text: dx.dataset.psXtxt || ''
         });
+        if (res.added && location.hash.startsWith('#/read/')) window.lw?.ach?.emit('study:reader-passage-added', { studyId: res.studyId, ref: dx.dataset.psXref });
         dx.textContent = 'Saved';
         dx.classList.add('on');
         C.toast(res.added ? 'Saved cross-ref to ' + res.studyName : 'Already in ' + res.studyName);

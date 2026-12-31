@@ -673,9 +673,9 @@ export async function quotationsRoute(p) {
       return '<article class="parcard qcard">'
         + '<div class="qcard-hd">'
         + '<div class="qcard-refs">'
-        + '<a class="chip conn" href="' + rangeHref(item.nt_ref) + '">' + esc(ntLbl) + '</a>'
+        + '<a class="chip conn" data-ach-quote="' + esc(item.id) + '" data-ach-side="nt" href="' + rangeHref(item.nt_ref) + '">' + esc(ntLbl) + '</a>'
         + '<span class="dim tiny qarr" aria-hidden="true">←</span>'
-        + '<a class="chip conn" href="' + rangeHref(item.ot_ref) + '">' + esc(otLbl) + '</a>'
+        + '<a class="chip conn" data-ach-quote="' + esc(item.id) + '" data-ach-side="ot" href="' + rangeHref(item.ot_ref) + '">' + esc(otLbl) + '</a>'
         + badge
         + '</div>'
         + '<button type="button" class="btn sm gold" data-qcmp="' + esc(item.id) + '">Compare</button>'

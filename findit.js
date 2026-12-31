@@ -1,5 +1,5 @@
-import {SermonCard} from './sermoncard.js?v=0.1.123-e6ba91eb';
-import {loadTreeLinks,treeLink} from './treelinks.js?v=0.1.123-e6ba91eb';
+import {SermonCard} from './sermoncard.js?v=0.1.124-061e820a';
+import {loadTreeLinks,treeLink} from './treelinks.js?v=0.1.124-061e820a';
 /* 0.1.78 Find It in the Bible: offline smart search over the curated index, Nave's, Easton's, scenes, people, places and KJV/BSB verses. */
 const CATL={feeling:'Feeling','dream':'Dream & Symbol',situation:'Life Situation',question:'Question'};
 const CHIPS=['Anxious','Dreams & symbols','Idolatry','Forgiveness','Grief','Marriage','Strength'];
@@ -255,7 +255,7 @@ export function createFindIt(C){
     if(i===0){
      vv=(await Promise.all((f.refs||[]).slice(0,2).map(async r=>{const a=r.split('.');const t=await verseText('kjv',r);return t?row(readHref(r),C.refLabel(a[0],+a[1],+a[2]),clip(t,170)):''}))).join('');
     }
-    cards.push('<article class="usfeel"><div class="usfh"><b>'+esc(f.label)+'</b><span class="usfa"><button type="button" class="fip" data-usfeel="'+esc(f.id)+'">View verses</button>'+(i===0?'<button type="button" class="fip usgold" data-usfeel="'+esc(f.id)+'" data-usshare="1">Make share image</button>':'')+'</span></div>'+vv+'</article>');
+    cards.push('<article class="usfeel" data-ach-feel="'+esc(f.id)+'"><div class="usfh"><b>'+esc(f.label)+'</b><span class="usfa"><button type="button" class="fip" data-usfeel="'+esc(f.id)+'">View verses</button>'+(i===0?'<button type="button" class="fip usgold" data-usfeel="'+esc(f.id)+'" data-usshare="1">Make share image</button>':'')+'</span></div>'+vv+'</article>');
    }
    feelHTML=cards.join('');
   }

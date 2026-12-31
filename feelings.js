@@ -1,6 +1,6 @@
-import {drawLoopFx,MOOD_FX,LOOP_S as FX_LOOP_S} from './livingfx.js?v=0.1.123-e6ba91eb';
+import {drawLoopFx,MOOD_FX,LOOP_S as FX_LOOP_S} from './livingfx.js?v=0.1.124-061e820a';
 /* QF-91 Living Word: "What I'm feeling" verse finder + share image (still + Dawn Break / Living Scene animation). Offline. */
-import { addToDesk, hasDeskItem } from './desk.js?v=0.1.123-e6ba91eb';
+import { addToDesk, hasDeskItem } from './desk.js?v=0.1.124-061e820a';
 
 const LS = { get(k){try{return localStorage.getItem(k)}catch(e){return null}}, set(k,v){try{localStorage.setItem(k,v)}catch(e){}} };
 const J = (k, d) => { try { const v = JSON.parse(LS.get(k)); return v == null ? d : v; } catch (e) { return d; } };
@@ -371,7 +371,7 @@ async function paintResults(){
   const mood = (D.moods || []).find(m => m.id === f.mood);
   out.innerHTML = tabs + '<section class="feelcard" data-feel="' + esc(f.id) + '" data-mood="' + esc(f.mood) + '"><p class="eyebrow">' + esc(mood ? mood.label : f.mood.replace(/-/g, ' ')) + '</p><h3 class="feelname">' + esc(f.label) + '</h3><p class="dim tiny">Tap up to 3 verses to make a share image.</p><div class="feelvs">'
     + vs.map(v => '<div class="feelv' + (F.sel.includes(v.ref) ? ' on' : '') + '"><button type="button" class="feelpick" data-feelpick="' + esc(v.ref) + '" aria-pressed="' + F.sel.includes(v.ref) + '"><span class="feelck" aria-hidden="true"></span><span class="feelvt"><b>' + esc(v.label) + '</b><span>' + esc(v.text) + '</span></span></button><button type="button" class="dkadd" data-dkadd="' + esc(v.ref) + '" aria-label="Add ' + esc(v.label) + ' to Study Desk" title="Add to Study Desk">' + DESK_SVG + '</button></div>').join('')
-    + '</div></section>';
+    + '</div>' + (vs.length ? '<p class="feel-read"><a class="btn sm" data-tgo data-ach-feel-read="' + esc(f.id) + '" href="#/read/' + esc(vs[0].ref.split('.').slice(0, 3).join('/')) + '" style="display:inline-flex;align-items:center;min-height:44px">Read ' + esc(vs[0].label) + ' in context</a></p>' : '') + '</section>';
   updateBar();
 }
 function updateBar(){ const e = el(), bar = e.querySelector('.feelbar'); if (!bar) return; bar.hidden = !F.sel.length; bar.querySelector('.feelcnt').textContent = F.sel.length + ' of 3 chosen'; }
@@ -423,7 +423,7 @@ function rememberTo(){ const n = (F.S.to || '').trim(); if (!n) return; let r = 
 
 async function doExport(kind, share){
   const S = F.S, stat = el().querySelector('.feelstat');
-  if (S) window.lw?.ach?.emit('verse:shared', { refs: (S.verses || []).map(v => v.ref) }); const say = m => { if (stat) stat.textContent = m; };
+  const say = m => { if (stat) stat.textContent = m; };
   rememberTo();
   try {
     say('Preparing\u2026');
@@ -433,7 +433,12 @@ async function doExport(kind, share){
     else out = await exportVideo(S, true, !muted());
     const name = 'verses-' + S.feeling.id + '-' + (S.H > 1500 ? 'story' : 'post') + '.' + out.ext;
     window.LW_FEEL_LAST = { name, type: out.blob.type, size: out.blob.size };
-    if (share) await shareOrDownload(out.blob, name, toastFn, shareLink(S.verses.map(v => v.ref), S.feeling.verse ? '' : S.feeling.id)); else download(out.blob, name);
+    let result;
+    if (share) result = await shareOrDownload(out.blob, name, toastFn, shareLink(S.verses.map(v => v.ref), S.feeling.verse ? '' : S.feeling.id));
+    else { download(out.blob, name); result = 'downloaded'; }
+    if (result === 'shared' || result === 'shared-link' || result === 'downloaded') {
+      window.lw?.ach?.emit('verse:shared', { refs: (S.verses || []).map(v => v.ref), completed: true, action: result === 'downloaded' ? 'save' : 'share' });
+    }
     say('Ready: ' + name + ' (' + Math.round(out.blob.size / 1024) + ' KB)');
   } catch (err) { console.error(err); say('Could not make that file. Try Save picture.'); }
 }
@@ -658,7 +663,7 @@ function checkShared(){ const x = sharedFromHash(); if (!x) { lastShared = ''; r
 
 /* ---------- GET-THE-APP prompt (flags in store.js, both OFF by default) ---------- */
 let STORE = { android: { enabled: false, url: '' }, ios: { enabled: false, url: '' } };
-async function loadStore(){ try { const m = await import('./store.js?v=0.1.123-e6ba91eb'); if (m.STORE) STORE = Object.assign(STORE, m.STORE); } catch (e) {} if (window.LW_STORE_TEST) STORE = window.LW_STORE_TEST; }
+async function loadStore(){ try { const m = await import('./store.js?v=0.1.124-061e820a'); if (m.STORE) STORE = Object.assign(STORE, m.STORE); } catch (e) {} if (window.LW_STORE_TEST) STORE = window.LW_STORE_TEST; }
 function platform(){ const ua = navigator.userAgent || ''; if (/android/i.test(ua)) return 'android'; if (/iphone|ipad|ipod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) return 'ios'; return ''; }
 function inApp(){ try { if (matchMedia('(display-mode: standalone)').matches || navigator.standalone === true) return true; } catch (e) {} return !!(window.LW_APP || window.LWNative || window.AndroidBridge || /LivingWordApp/i.test(navigator.userAgent || '')); }
 const GA_WEEK = 7 * 864e5;
@@ -746,6 +751,21 @@ document.addEventListener('click', async ev => {
     if (t.closest('[data-vsadd]')) { F.adding = true; renderVerseShareUI(); return; }
     const rm = t.closest('[data-vsrm]'); if (rm) { F.vv.splice(+rm.dataset.vsrm, 1); await refreshVerseShare(F.mood, true); return; }
     if (t.closest('.vsaddf button')) return;
+  }
+  const feelRead = t.closest('[data-ach-feel-read]');
+  if (feelRead) {
+    ev.preventDefault();
+    const href = feelRead.getAttribute('href');
+    window.lw?.ach?.emit('feeling:passage-opened', { id: feelRead.dataset.achFeelRead, ref: href });
+    if (history.state && history.state.feel) {
+      addEventListener('popstate', () => setTimeout(() => { if (location.hash !== href) location.hash = href; }, 0), { once: true });
+      closeAll();
+      history.back();
+    } else {
+      closeAll();
+      location.hash = href;
+    }
+    return;
   }
   if (t.closest('[data-feelclose]') || t.closest('[data-feelback]')) { backOne(); return; }
   const sub = t.closest('.feelform button'); if (sub) return;

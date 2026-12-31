@@ -2,8 +2,8 @@
  * Shelf, Study Editor, Bulk Ref Parser, Sections, Long-Press Drag Reorder,
  * Tap-to-Highlight Words, Cover Scene Picker, Export Sheet, and Slides Mode.
  */
-import { EXPORT_TEMPLATES, exportStudyPdf, exportStudyImages, ExportError } from './desk-export.js?v=0.1.123-e6ba91eb';
-import { localDate, formatDate, notesFor, defaultNotes, loadPassage, joinPassage, identifyPassage, scriptureRef, validFill, fillTokens, fillHtml, prepareOutput, emitStudy, matchesPassage } from './desk-common.js?v=0.1.123-e6ba91eb';
+import { EXPORT_TEMPLATES, exportStudyPdf, exportStudyImages, ExportError } from './desk-export.js?v=0.1.124-061e820a';
+import { localDate, formatDate, notesFor, defaultNotes, loadPassage, joinPassage, identifyPassage, scriptureRef, validFill, fillTokens, fillHtml, prepareOutput, emitStudy, matchesPassage } from './desk-common.js?v=0.1.124-061e820a';
 
 const SCTH = {
   'gen-1-creation':'creation','gen-2-eden':'eden','gen-4-cain-abel':'cain','gen-6-noah':'noah',
@@ -1982,8 +1982,15 @@ function openExportModal(C, api, studyId) {
         statusEl.textContent = 'Rendered ' + res.images.length + (res.images.length === 1 ? ' image (1080×1350).' : ' images (1080×1350).');
         galEl.hidden = false;
         galEl.innerHTML = res.images.map((im, idx) =>
-          '<div class="dk2-img-thumb' + (im.answer ? ' dk2-answer-thumb' : '') + '"><img src="' + im.url + '" alt="' + (im.answer ? 'Answer key' : 'Page ' + (idx + 1)) + '"><a href="' + im.url + '" download="' + esc(im.filename) + '">' + (im.answer ? 'Save answer key' : 'Save p' + (idx + 1)) + '</a></div>'
+          '<div class="dk2-img-thumb' + (im.answer ? ' dk2-answer-thumb' : '') + '"><img src="' + im.url + '" alt="' + (im.answer ? 'Answer key' : 'Page ' + (idx + 1)) + '"><a href="' + im.url + '" data-ach-image="' + idx + '" download="' + esc(im.filename) + '">' + (im.answer ? 'Save answer key' : 'Save p' + (idx + 1)) + '</a></div>'
         ).join('');
+        let imageRecorded = false;
+        galEl.querySelectorAll('[data-ach-image]').forEach(link => link.addEventListener('click', () => {
+          if (imageRecorded || !res.details) return;
+          imageRecorded = true;
+          const im = res.images[+link.dataset.achImage];
+          emitStudy('study:exported', { ...res.details, answerOnly: !!(res.details.answerOnly || (im && im.answer)) });
+        }));
       } else if (goText) {
         exportStudyText(curStudy, options);
         statusEl.textContent = 'Text export ready.';
@@ -2084,7 +2091,7 @@ function exportStudyText(study, options) {
   a.download = (String(study.name || 'study').replace(/[^a-z0-9]+/gi, '-').replace(/^-|-$/g, '') || 'study') + (options.output === 'leader' ? '-leader-sheet' : '') + '.txt';
   document.body.appendChild(a); a.click(); a.remove();
   setTimeout(() => URL.revokeObjectURL(url), 8000);
-  emitStudy('study:exported', { format: 'text' });
+  emitStudy('study:exported', { format: 'text', studyId: study.id || null, template: options.template || null, hasFillIn: items.some(it => it.kind === 'fill-in'), output: options.output || 'handout', answerOnly: false, skipped: false, completed: true });
 }
 
 /* ==================== Slides Mode (Full-screen) ==================== */
@@ -2122,6 +2129,8 @@ function renderSlidesMode(C, api, studyId) {
   let slides = [];
   let idx = 0;
   let blank = false;
+  const viewedSlides = new Set();
+  let slidesRecorded = false;
 
   function buildBase() {
     base = [{
@@ -2393,6 +2402,11 @@ function renderSlidesMode(C, api, studyId) {
     prevBtn.disabled = idx === 0;
     nextBtn.disabled = idx === slides.length - 1;
     blankEl.hidden = !blank;
+    viewedSlides.add(idx);
+    if (!slidesRecorded && slides.length >= 2 && idx === slides.length - 1 && slides.every((_, i) => viewedSlides.has(i))) {
+      slidesRecorded = true;
+      emitStudy('study:slides-completed', { studyId: s.id, slideCount: slides.length });
+    }
   }
 
   function step(delta) {

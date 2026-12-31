@@ -126,7 +126,7 @@ function jprog(id){const s=state();return s.j[id]||{done:[],step:0,updated:0}}
 function jsave(id,p){const s=state();p.updated=Date.now();s.j[id]=p;s.last={kind:'journey',id,at:p.updated};save(s)}
 function planDays(id){const a=planProg()[id];return Array.isArray(a)?a:[]}
 function planTouch(id){const s=state();const p=s.p[id]||{};p.updated=Date.now();s.p[id]=p;s.last={kind:'plan',id,at:p.updated};save(s)}
-function planMark(id,n){const PG=planProg();const a=new Set(Array.isArray(PG[id])?PG[id]:[]);a.has(n)?a.delete(n):a.add(n);PG[id]=[...a].sort((x,y)=>x-y);lsSet('lw.plans.prog',JSON.stringify(PG));planTouch(id)}
+function planMark(id,n){const PG=planProg();const a=new Set(Array.isArray(PG[id])?PG[id]:[]);a.has(n)?a.delete(n):a.add(n);PG[id]=[...a].sort((x,y)=>x-y);lsSet('lw.plans.prog',JSON.stringify(PG));planTouch(id);emit('plan:day-changed',{id,day:n,done:a.has(n)})}
 
 function emit(ev,detail){try{if(window.lw&&lw.ach&&typeof lw.ach.emit==='function')lw.ach.emit(ev,detail)}catch(e){}}
 
@@ -322,7 +322,7 @@ async function theme(id){
  await Promise.all([...new Set(t.stops.map(s=>R(s).b))].map(async b=>{kjv[b]=await kjvBook(b)}));
  const row=s=>{const r=R(s);const v1=r.v1||1;const ch=kjv[r.b]&&kjv[r.b].ch[r.c-1]||[];let txt='';
   if(r.v1&&r.v2>r.v1)txt=ch.slice(v1-1,r.v2).join(' ');else txt=ch[v1-1]||'';
-  return '<a class="jy-tstop" href="'+rHash(r)+'"><b>'+esc(rLabel(r))+(s.typological?' <small>Typology</small>':'')+'</b>'+(txt?'<span>'+esc(txt)+'</span>':'')+(s.note?'<em>'+esc(s.note)+'</em>':'')+'</a>'};
+  return '<a class="jy-tstop" data-ach-theme="'+esc(t.id)+'" href="'+rHash(r)+'"><b>'+esc(rLabel(r))+(s.typological?' <small>Typology</small>':'')+'</b>'+(txt?'<span>'+esc(txt)+'</span>':'')+(s.note?'<em>'+esc(s.note)+'</em>':'')+'</a>'};
  const ot=t.stops.filter(s=>OT.has(R(s).b)),nt=t.stops.filter(s=>!OT.has(R(s).b));
  const q=t.title.replace(/^The /i,'');
  v.innerHTML='<section class="page jy jy-themeview">'+xbtn('#/journeys','Close')
