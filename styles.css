@@ -2443,3 +2443,25 @@ html body .reader .rbar :is(.pickb,.rttog,.seg button){border-radius:8px!importa
 html body .player .p-days button{border-radius:6px!important;background:#0b0a0866!important;border:1px solid transparent!important;box-shadow:none!important;position:relative}
 html body .player .p-days button.on{background:#d9b56a33!important;border-color:#d9b56a99!important;color:#f3dca6!important}
 html body .thstep a{border-radius:8px!important;background:transparent!important}
+
+/* Fixed scene stage: text overlays never resize the artwork. */
+.player[data-lay] .p-title{display:flex;flex-direction:column;justify-content:center;overflow:hidden;padding:4px 12px;z-index:3;background:linear-gradient(180deg,#000000b8 0%,#00000070 55%,transparent 100%)}
+.player[data-lay] .p-title:before{display:none}
+.player[data-lay=port] .p-title{justify-content:flex-end;background:none}
+.player[data-lay] .p-title small{display:block;flex:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:.2em;line-height:1.3}
+.player[data-lay] .p-title b{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;overflow:hidden;margin-top:3px;line-height:1.2;overflow-wrap:anywhere;flex:none}
+.player[data-lay] .p-cap{max-width:100%;max-height:none;padding:30px 16px 10px;border-radius:0;background:linear-gradient(180deg,transparent 0%,#00000099 22%,#000000cc 65%,#000000dd 100%)!important;z-index:3}
+.player[data-lay] .p-cap q{line-height:1.3}
+.player[data-lay] .p-cap cite{margin-top:5px}
+.player[data-lay] .p-days,.player[data-lay] .p-bot{z-index:4}
+@media(max-height:480px) and (orientation:landscape){
+ .player[data-lay] .p-cap{padding-top:18px;padding-bottom:4px}
+ .player[data-lay] .p-cap cite{margin-top:2px}
+}
+.player[data-lay=port] .p-cap{padding-bottom:18px;background:linear-gradient(180deg,transparent 0%,#000000b3 20%,#000000cc 78%,transparent 100%)!important}
+.player[data-lay] .p-cap cite{display:flex;align-items:center;justify-content:center}
+.player[data-lay] .p-cap cite .dkadd{margin-top:0;margin-bottom:0}
+
+.player[data-lay=band] .p-title{flex-direction:row;justify-content:center;align-items:center;gap:12px;background:none;padding:2px 8px}
+.player[data-lay=band] .p-title b{margin-top:0;-webkit-line-clamp:1;line-clamp:1}
+.player[data-lay=band] .p-title b{flex:none;white-space:nowrap;-webkit-line-clamp:unset;line-clamp:unset;display:block;text-overflow:ellipsis;max-width:100%}

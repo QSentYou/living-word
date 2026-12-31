@@ -1,4 +1,4 @@
-import {I} from './icons.js?v=0.1.99-a008ce2d';import {drawFigure} from './rig.js?v=0.1.99-a008ce2d';import {linkCaptionPlaces} from './placelinks.js?v=0.1.99-a008ce2d';
+import {I} from './icons.js?v=0.1.100-adc16733';import {drawFigure} from './rig.js?v=0.1.100-adc16733';import {linkCaptionPlaces} from './placelinks.js?v=0.1.100-adc16733';
 /* kids mode (SIC, Fred 7:12 PM): kids is the default; adult only when chosen in Settings. In kids mode the replace beats show no adult painting until a kids painting passes art QA, and their beat sound is muted. */
 const KIDS_HIDE={'gen-4-cain-abel':['b4','b5'],'1sam-17-david-goliath':['b8','b9'],'matt-26-27-crucifixion':['b3','b4'],'exod-14-red-sea':['b7','b8'],'exod-19-32-sinai-golden-calf':['b11'],'gen-37-45-joseph':['b6'],'exod-7-12-plagues-passover':['b6'],'dan-6-daniel':['b10'],'josh-6-jericho':['b8','b10'],'josh-7-8-ai':['b2','b7','b8','b10','b11','b12'],'judg-13-16-samson':['b3','b5','b6','b10','b12'],'judg-6-7-gideon':['b11','b12'],'judg-4-5-deborah':['b7','b9','b10','b12'],'1kgs-3-8-solomon':['b5'],'1kgs-18-elijah-carmel':['b6','b11'],'esth-2-8-esther':['b10'],'dan-3-fiery-furnace':['b7','b8']};
 export function kidsOn(){try{return localStorage.getItem('lw.audience')!=='adult'}catch(e){return true}}
@@ -110,30 +110,48 @@ export class ScenePlayer{
   this.el.querySelector('.p-days').innerHTML=this.shots.map((s,i)=>'<button data-p="day" data-i="'+i+'" aria-label="'+s.label+'">'+(this.def.picker==='beats'?i+1:(i?i:'✦'))+'</button>').join('');if(this.o.day!=null&&this.shots[this.o.day]){this.jump(this.o.day);this.el.querySelector('.p-start .eyebrow').textContent=this.shots[this.o.day].sub;this.el.querySelector('.p-start h1').textContent=this.shots[this.o.day].label}else if(this.playing&&!this.dead){try{this.score.play(this.shots,this.t)}catch(e){}}}
  next(){/* 0.1.57: Next on the last beat opens the end card */const i=this.cut!=null?this.cut:0;if(i<this.shots.length-1){this.jump(i+1);return}this.t=this.total;this.pause();this.el.querySelector('.p-end').hidden=false}
  prev(){const i=this.cut||0;if(i>0)this.jump(i-1)}
- jump(i){{const hh=this.el&&this.el.querySelector('.p-rot');if(hh&&!hh.hidden)hh.style.visibility='hidden'}/* 0.1.58: re-placed by render() for the new beat before it shows */this.cut=i;this.seek(this.shots[i].start+.01)}
+ jump(i){this.cv.style.transform='';this.cv.style.scale='';this.ttl.style.transform='';{const hh=this.el&&this.el.querySelector('.p-rot');if(hh&&!hh.hidden)hh.style.visibility='hidden'}/* 0.1.58: re-placed by render() for the new beat before it shows */this.cut=i;this.seek(this.shots[i].start+.01)}
  resize(){const d=Math.min(2,devicePixelRatio||1);this.W=innerWidth;this.H=innerHeight;this.cv.width=this.W*d;this.cv.height=this.H*d;this.ctx.setTransform(d,0,0,d,0,0)}
- cam(s,p){/* 0.1.54 framing: every beat shows the whole image (contain) inside the stage; the leftover space is a blurred, darkened copy */
+ cam(s,p){/* Fixed stage: use cover without cropping faces. */
   const im=this.img[this.artOf(s)],iw=im&&im.naturalWidth||1920,ih=im&&im.naturalHeight||1080,L=this.lay(),st=L.stage;
-  const S=Math.min(st.w/iw,st.h/ih),DW=iw*S,DH=ih*S,X=st.x+(st.w-DW)/2,Y=st.y+(st.h-DH)/2;
+  const cover=Math.max(st.w/iw,st.h/ih),contain=Math.min(st.w/iw,st.h/ih);
   const b=(this.subjOf(s)||[0,0,100,100]).map(v=>v/100);
-  this._imgTop=Y;this._imgBot=Y+DH;return{x:X,y:Y,dw:DW,dh:DH,sc:S,mode:'contain',feather:true,box:[X+b[0]*DW,Y+b[1]*DH,b[2]*DW,b[3]*DH],L}}
+  /* Rare portrait paintings keep their whole composition inside the same fixed stage. */
+  const mismatch=iw<ih&&st.w>st.h;
+  const S=mismatch?contain:cover,DW=iw*S,DH=ih*S;
+  const axis=(start,size,drawn,at,span)=>{
+   if(drawn<=size)return start+(size-drawn)/2;
+   let v=start+(size-drawn)/2;
+   const lo=at*drawn,hi=(at+span)*drawn;
+   if(lo+v<start)v=start-lo;
+   if(hi+v>start+size)v=start+size-hi;
+   return cl(v,start+size-drawn,start);
+  };
+  const X=axis(st.x,st.w,DW,b[0],b[2]),Y=axis(st.y,st.h,DH,b[1],b[3]);
+  this._imgTop=st.y;this._imgBot=st.y+st.h;
+  return{x:X,y:Y,dw:DW,dh:DH,sc:S,mode:mismatch?'contain':'cover',feather:mismatch,box:[X+b[0]*DW,Y+b[1]*DH,b[2]*DW,b[3]*DH],L}}
 
- /* 0.1.54: layout bands. Portrait: title band on top, caption + stepper + play bar below the art.
-    Landscape: side panel on the right when the screen is wider than the art, else a bottom band above the stepper. */
- capMax(cap){/* 0.1.58: tallest caption of the current beat, so the art does not shift when captions change */const s=this._capS;if(!s||!s.caps||!s.caps.length||this.H<this.W)return 0;const k=s.id+'|'+this.W+'x'+this.H;if(this._cmK===k)return this._cmV;const c=cap.cloneNode(true);c.style.visibility='hidden';c.style.top='0';c.style.bottom='auto';c.setAttribute('aria-hidden','true');cap.parentNode.appendChild(c);const q=c.querySelector('q');let m=0;for(const x of s.caps){if(q)q.textContent=x.text;m=Math.max(m,c.offsetHeight)}c.remove();this._cmK=k;return this._cmV=m?Math.ceil(m*1.08+12):0}
- lay(){const W=this.W,H=this.H,key=W+'x'+H+'|'+(this._side||'r')+'|'+T0(this)+'|'+this.ttl.offsetHeight+'|'+cap0(this)+'|'+(this._capS?this._capS.id:'')+'|'+(this.shots?this.shots.length:0);if(this._lay&&this._lay.k===key)return this._lay;const el=this.el,q=n=>el.querySelector(n);
+ /* The stage depends only on the viewport, never on the beat, title or caption.
+    Matching the artwork's widescreen ratio preserves faces in both orientations. */
+ lay(){const W=this.W,H=this.H,el=this.el,q=n=>el.querySelector(n);
   const sa=this._sa||(this._sa=(()=>{const d=document.createElement('div');d.style.cssText='position:fixed;visibility:hidden;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)';document.body.appendChild(d);const c=getComputedStyle(d),r={t:parseFloat(c.paddingTop)||0,r:parseFloat(c.paddingRight)||0,b:parseFloat(c.paddingBottom)||0,l:parseFloat(c.paddingLeft)||0};d.remove();return r})());
-  const days=q('.p-days'),bot=q('.p-bot'),cap=q('.p-cap'),T=this.ttl,ctlTop=Math.min(...[days,bot].map(e=>{const t=e.getBoundingClientRect().top;return t>0?t:H}));
-  const port=H>=W,L={k:key,port,ctlTop,sa};
-  if(port){const top=sa.t+62,th=Math.max(T.offsetHeight||0,64),ch=Math.max(cap.offsetHeight||0,70,this.capMax(cap));
-   L.title={x:12+sa.l,y:top,w:W-24-sa.l-sa.r,h:th};L.cap={x:0,y:ctlTop-ch-6,w:W,h:ch};
-   L.stage={x:sa.l,y:top+th+6,w:W-sa.l-sa.r,h:Math.max(80,L.cap.y-8-(top+th+6))}}
-  else{L.mode='side';const pw=Math.round(Math.min(400,Math.max(210,W*.28,H<=480&&this.shots?this.shots.length*24+12:0))),left=this._side==='left';
-   L.left=left;const top=sa.t+8;L.short=H<=480;/* 0.1.55 short landscape: controls live in the panel */
-   L.stage={x:left?pw+sa.l:sa.l,y:top,w:W-pw-sa.l-sa.r,h:Math.max(80,(L.short?H-sa.b-6:ctlTop-6)-top)};
-   L.panel={x:left?sa.l:W-pw-sa.r,y:top,w:pw,h:Math.max(80,H-sa.b-top-6)};
-   // controls tucked under the art column, never under the panel
-   L.ctl={x:L.stage.x,w:L.stage.w}}
+  const port=H>=W,L={port,sa};
+  const aw=W-sa.l-sa.r;
+  if(port){
+   const titleTop=sa.t+58,titleH=W>=700?112:78;
+   const available=Math.max(80,H-sa.b-titleTop-titleH-120);
+   const w=Math.min(aw,available*16/9),h=w*9/16;
+   const y=Math.max(titleTop+titleH,Math.min(H*.22,H-sa.b-h-260));
+   L.stage={x:sa.l+(aw-w)/2,y,w,h};
+   L.title={x:sa.l,y:y-titleH,w:aw,h:titleH};
+  }else{
+   L.mode='band';L.short=false;
+   const titleH=H<=480?40:64;
+   const ah=H-sa.t-sa.b-titleH;
+   const w=Math.min(aw,ah*16/9),h=w*9/16;
+   L.stage={x:sa.l+(aw-w)/2,y:sa.t+titleH+(ah-h)/2,w,h};
+   L.title={x:sa.l+8,y:L.stage.y-titleH,w:Math.max(120,aw-116),h:titleH};
+  }
   return this._lay=L}
 
  featherOf(im){if(!im.naturalWidth)return null;this._fm=this._fm||new Map();if(this._fm.has(im.src))return this._fm.get(im.src);
@@ -146,8 +164,8 @@ export class ScenePlayer{
  blurOf(im){this._bm=this._bm||new Map();if(this._bm.has(im.src))return this._bm.get(im.src);let r=null;try{const w=96,h=Math.max(1,Math.round(96*im.naturalHeight/im.naturalWidth)),c=document.createElement('canvas');c.width=w;c.height=h;const x=c.getContext('2d');x.filter='blur(5px) brightness(.62)';x.drawImage(im,-6,-6,w+12,h+12);r=c}catch(e){}this._bm.set(im.src,r);return r}
  subjOf(s){return s.subject}
  artOf(s){return kidsHide(this.def,s)?(kidsArt(this.def,s)||''):s.art}/* 0.1.55: one master image per beat in both orientations; portrait -v variants ignored */
- shot(s,lt,a){const c=this.ctx,cam=this.cam(s,lt/s.dur);{const im=this.img[this.artOf(s)];if(im&&im.naturalWidth){c.save();c.globalAlpha=a;const bg=this.blurOf(im);const bs=Math.max(this.W/im.naturalWidth,this.H/im.naturalHeight)*1.12,bw=im.naturalWidth*bs,bh=im.naturalHeight*bs;if(bg)c.drawImage(bg,(this.W-bw)/2,(this.H-bh)/2,bw,bh);else{c.filter='blur(22px) brightness(.55)';c.drawImage(im,(this.W-bw)/2,(this.H-bh)/2,bw,bh)}c.restore();c.save();c.globalAlpha=a*.28;c.fillStyle='#000';c.fillRect(0,0,this.W,this.H);c.restore()}}const E={W:this.W,H:this.H,lt,cam,a,pl:this,s,img:this.img[this.artOf(s)],P:(u,v)=>({x:cam.x+u*cam.dw,y:cam.y+v*cam.dh})};for(const L of s.layers){if(!kidsLayer(this.def,s,L))continue;c.save();c.globalAlpha=a;KITS[L.kit]?.(c,L,E);c.restore()}}
- render(t){const c=this.ctx,W=this.W,H=this.H;c.globalCompositeOperation='source-over';c.globalAlpha=1;c.fillStyle='#000';c.fillRect(0,0,W,H);let i=this.shots.findIndex(s=>t<s.start+s.dur);if(i<0)i=this.shots.length-1;const s=this.shots[i],lt=t-s.start;
+ shot(s,lt,a){const c=this.ctx,cam=this.cam(s,lt/s.dur);c.setTransform(this.cv.width/this.W,0,0,this.cv.height/this.H,0,0);c.globalCompositeOperation='source-over';c.filter='none';{const im=this.img[this.artOf(s)];if(im&&im.naturalWidth){c.save();c.globalAlpha=a;const bg=this.blurOf(im);const bs=Math.max(this.W/im.naturalWidth,this.H/im.naturalHeight)*1.12,bw=im.naturalWidth*bs,bh=im.naturalHeight*bs;if(bg)c.drawImage(bg,(this.W-bw)/2,(this.H-bh)/2,bw,bh);else{c.filter='blur(22px) brightness(.55)';c.drawImage(im,(this.W-bw)/2,(this.H-bh)/2,bw,bh)}c.restore();c.save();c.globalAlpha=a*.28;c.fillStyle='#000';c.fillRect(0,0,this.W,this.H);c.restore()}}const E={W:this.W,H:this.H,lt,cam,a,pl:this,s,img:this.img[this.artOf(s)],P:(u,v)=>({x:cam.x+u*cam.dw,y:cam.y+v*cam.dh})};for(const L of s.layers){if(!kidsLayer(this.def,s,L))continue;c.save();c.setTransform(this.cv.width/this.W,0,0,this.cv.height/this.H,0,0);const st=cam.L.stage;c.beginPath();c.rect(st.x,st.y,st.w,st.h);c.clip();c.globalAlpha=a;KITS[L.kit]?.(c,L,E);c.restore()}}
+ render(t){const c=this.ctx,W=this.W,H=this.H;c.setTransform(this.cv.width/W,0,0,this.cv.height/H,0,0);c.globalCompositeOperation='source-over';c.globalAlpha=1;c.fillStyle='#000';c.fillRect(0,0,W,H);let i=this.shots.findIndex(s=>t<s.start+s.dur);if(i<0)i=this.shots.length-1;const s=this.shots[i],lt=t-s.start;
   if(i!==this.cut&&this.cut!=null&&lt>XF)this.cut=null;if(i>0&&lt<XF&&this.cut!==i){this.shot(this.shots[i-1],t-this.shots[i-1].start,1);this.shot(s,lt,ease(lt/XF))}else this.shot(s,lt,1);
   if(s.transition==='light'&&lt<2.6){const k=lt<.45?lt/.45:1-(lt-.45)/2.15;c.globalCompositeOperation='lighter';c.fillStyle='rgba(255,238,200,'+(.9*k)+')';c.fillRect(0,0,W,H)}
   c.globalCompositeOperation='source-over';const v=c.createRadialGradient(W/2,H/2,Math.min(W,H)*.3,W/2,H/2,Math.hypot(W,H)*.62);v.addColorStop(0,'rgba(0,0,0,0)');v.addColorStop(1,'rgba(0,0,0,.72)');c.fillStyle=v;c.fillRect(0,0,W,H);
@@ -160,25 +178,58 @@ export class ScenePlayer{
  pause(){this.playing=false;this.score.stop();this.icons()}
  seek(t){this.t=t;if(this.playing)this.score.play(this.shots,t)}
 
- layout(s,lt){/* 0.1.54: titles and captions live in the free bands, never on the art */
-  const L=this.lay(),T=this.ttl,C=this.el.querySelector('.p-cap');
-  this.el.dataset.lay=L.port?'port':L.mode;
-  this.el.dataset.side=L.left?'left':'right';const q2=n=>this.el.querySelector(n),Dd=q2('.p-days'),Bt=q2('.p-bot'),Pn=q2('.p-side');
-  this.el.classList.toggle('pshort',!L.port&&!!L.short);
-  if(!L.port&&L.ctl){for(const e of [Dd,Bt]){e.style.left=L.ctl.x+'px';e.style.right='auto';e.style.width=L.ctl.w+'px'}Pn.hidden=false;Pn.style.cssText='left:'+L.panel.x+'px;top:'+L.panel.y+'px;width:'+L.panel.w+'px;height:'+L.panel.h+'px'}
-  else{for(const e of [Dd,Bt]){e.style.left='';e.style.right='';e.style.width=''}Pn.hidden=true}
-  if(L.port||!L.short)this.unshort();else if(L.mode!=='side')this.unshort();
+ layout(s,lt){
+  const L=this.lay(),T=this.ttl,C=this.el.querySelector('.p-cap'),st=L.stage;
+  this.el.dataset.lay=L.port?'port':'band';
+  const q2=n=>this.el.querySelector(n),Dd=q2('.p-days'),Bt=q2('.p-bot'),Pn=q2('.p-side');
+  this.unshort();this.el.classList.remove('pshort');Pn.hidden=true;
+  for(const e of [Dd,Bt]){e.style.left='';e.style.right='';e.style.width='';e.style.bottom=''}
   const set=(e,o)=>{for(const k in o)e.style[k]=o[k]};
-  if(L.port){set(T,{top:L.title.y+'px',bottom:'auto',left:'0',right:'0',width:''});
-   set(C,{top:L.cap.y+'px',bottom:'auto',left:'50%',right:'',width:''})}
-  else if(L.mode==='side'){const pn=L.panel,th=T.offsetHeight||60,ch=C.offsetHeight||90,tot=th+ch+12,y0=pn.y+Math.max(0,(pn.h-tot)/2);
-   set(T,{top:y0+'px',bottom:'auto',left:pn.x+'px',right:'auto',width:pn.w+'px'});
-   set(C,{top:(y0+th+12)+'px',bottom:'auto',left:(pn.x+pn.w/2)+'px',right:'auto',width:pn.w+'px'});
-   if(L.short)this.shortPanel(L)}
-  else{const bd=L.band,th=T.offsetHeight||50;
-   set(T,{top:bd.y+'px',bottom:'auto',left:'0',right:'0',width:''});
-   set(C,{top:(bd.y+th+4)+'px',bottom:'auto',left:'50%',right:'',width:''})}
-  this.iconPlace(s,lt,L);if(this.hintPlace){this.cam(s,0)/* 0.1.58: the hint is placed against the CURRENT beat's art, not the one fading out */;this.hintPlace(L)}if(window.LW_FRAME_QA){const cm=this.cam(s,lt/s.dur);this.el.dataset.img=[cm.x,cm.y,cm.dw,cm.dh].map(Math.round).join(',');this.el.dataset.subj=cm.box.map(Math.round).join(',');this.el.dataset.beat=s.id}}
+  const W=this.W,H=this.H,short=!L.port&&H<=480;
+  const tw=L.title.w;
+  set(T,{top:L.title.y+'px',bottom:'auto',left:L.title.x+'px',right:'auto',width:Math.max(120,tw)+'px',height:L.title.h+'px',transform:''});
+  const tk=s.id+'|'+T.innerHTML+'|'+W+'x'+H;
+  if(this._titleFit!==tk){
+   this._titleFit=tk;const bt=T.querySelector('b');
+   if(bt){let fs=L.port?cl(W*.065,23,36):short?22:cl(W*.036,26,44);
+    bt.style.webkitLineClamp='unset';bt.style.display='block';bt.style.minWidth=L.port?'':'auto';
+    bt.style.whiteSpace=L.port?'normal':'nowrap';bt.style.flex='none';
+    const apply=()=>bt.style.setProperty('font-size',fs+'px','important');
+    apply();
+    const sm=T.querySelector('small');
+    const need=()=>{
+     const bh=bt.getBoundingClientRect().height,sh=sm?sm.getBoundingClientRect().height:0;
+     return (L.port?bh+sh:Math.max(bh,sh))+8;
+    };
+    const overflow=()=>L.port
+      ? bt.getBoundingClientRect().height>fs*1.2*2+2||need()>L.title.h
+      : bt.getBoundingClientRect().width+(sm?sm.getBoundingClientRect().width:0)+30>T.clientWidth||need()>L.title.h;
+    while(fs>12&&overflow()){fs-=1;apply()}
+    bt.style.webkitLineClamp='';bt.style.display='';}
+  }
+  const er=this.el.getBoundingClientRect();
+  const ctlTop=Math.min(...[Dd,Bt].map(e=>{const t=e.getBoundingClientRect().top-er.top;return t>0?t:H}));
+  const cw=L.port?W:Math.min(980,Math.max(st.w,Math.min(W,640)));
+  const bottom=Math.min(ctlTop-10,H-L.sa.b-4);
+  set(C,{bottom:'auto',left:(L.port?W/2:W/2)+'px',right:'auto',width:cw+'px'});
+  const ck=s.id+'|'+this.q.textContent+'|'+W+'x'+H+'|'+Math.round(bottom);
+  if(this._capFit!==ck){
+   this._capFit=ck;
+   let fs=L.port?cl(W*.055,18,25):short?16:cl(W*.024,18,28);
+   const maxH=L.port?Math.max(80,bottom-(st.y+st.h*.45)):Math.max(70,bottom-(st.y+L.title.h));
+   C.querySelector('q').style.fontSize=fs+'px';
+   while(fs>11&&C.offsetHeight>maxH){fs-=1;C.querySelector('q').style.fontSize=fs+'px'}
+  }
+  const ch=C.offsetHeight||0;
+  let cy;
+  if(L.port)cy=Math.min(st.y+st.h-28,bottom-ch);
+  else cy=Math.min(st.y+st.h,bottom)-ch;
+  cy=Math.max(L.sa.t,cy);
+  C.style.top=cy+'px';L.cap={x:(W-cw)/2,y:cy,w:cw,h:ch};
+  this.iconPlace(s,lt,L);
+  if(this.hintPlace){this.cam(s,0);this.hintPlace(L)}
+  if(window.LW_FRAME_QA){const cm=this.cam(s,lt/s.dur);this.el.dataset.img=[cm.x,cm.y,cm.dw,cm.dh].map(Math.round).join(',');this.el.dataset.stage=[st.x,st.y,st.w,st.h].map(Math.round).join(',');this.el.dataset.subj=cm.box.map(Math.round).join(',');this.el.dataset.beat=s.id}
+ }
 
  iconPlace(s,lt,L){/* 0.1.56: in landscape, the sound button and X move into the panel when they would sit on the subject box */
   const mu0=this.el.querySelector('[data-p=mute]'),mu=mu0&&(mu0.closest('.p-top')||mu0),cl=this.el.querySelector('[data-p=close]');if(!mu||!cl)return;

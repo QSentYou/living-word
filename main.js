@@ -1,1 +1,1 @@
-import('./app.js?v=0.1.99-a008ce2d').catch(e=>{console.error(e);if(window.LW_FAIL)window.LW_FAIL()});
+import('./app.js?v=0.1.100-adc16733').catch(e=>{console.error(e);if(window.LW_FAIL)window.LW_FAIL()});
