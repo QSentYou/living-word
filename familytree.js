@@ -165,3 +165,11 @@ document.addEventListener('click',e=>{const pg=e.target.closest('.ftpage');
 });
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&peekOpen)history.back();const b=e.target.closest&&e.target.closest('.ftpage .ftn');if(b&&(e.key==='ContextMenu'||(e.shiftKey&&e.key==='F10'))){e.preventDefault();peek(b.dataset.ft)}});
 addEventListener('resize',()=>{const st=document.querySelector('.ftpage .ftstage');if(st)drawLines(st,false)});
+
+/* Shared with the Timeline redesign: role markers (crown, scroll, star) from the People catalog only. */
+let ROLECAT=null;
+export async function loadRoles(){if(!ROLECAT){ROLECAT={};try{(await j('data/people/catalog.json')).forEach(c=>ROLECAT[c.id]=c)}catch(e){}}return ROLECAT}
+export function roleOfPerson(pid){const c=(ROLECAT&&ROLECAT[pid])||CAT[pid]||{};const s=((c.role||'')+' '+(c.title||'')+' '+(c.label||'')).toLowerCase();
+ if(/\bking\b/.test(s))return 'king';if(/\bprophet(ess)?\b/.test(s))return 'prophet';if(/woman of faith/.test(s))return 'faith';return null}
+export const roleBadge=(r,cls)=>r?'<b class="ftr r-'+r+(cls?' '+cls:'')+'" title="'+ROLE_TXT[r]+'">'+ROLE_SVG[r]+'</b>':'';
+export const roleText=r=>r?ROLE_TXT[r]:'';
