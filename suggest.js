@@ -1,3 +1,4 @@
+import {loadTreeLinks,treeLink} from './treelinks.js?v=0.1.105-d60bdb13';
 /* Live offline suggestions for universal Search and the Study Desk. */
 const V=new URL(import.meta.url).search;
 const esc=s=>String(s??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
@@ -5,6 +6,7 @@ const norm=s=>String(s??'').toLowerCase().normalize('NFD').replace(/[\u0300-\u03
 const clip=(s,n=110)=>{s=String(s??'').replace(/<[^>]*>/g,'');return s.length>n?s.slice(0,n-1).trimEnd()+'…':s};
 const store={get(k,d){try{const v=JSON.parse(localStorage.getItem(k));return v??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 const cache=new Map();
+let treeMap=new Map(),treeRequested=false;
 function get(path,fallback=null){if(!cache.has(path))cache.set(path,fetch(path).then(r=>{if(!r.ok)throw Error(path);return r.json()}).catch(()=>{cache.delete(path);return fallback}));return cache.get(path)}
 const THUMBS={"gen-1-creation":"creation","gen-2-eden":"eden","gen-4-cain-abel":"cain","gen-6-noah":"noah","gen-11-babel":"babel","gen-12-call-of-abram":"call-of-abram","gen-18-19-sodom":"sodom","gen-28-jacobs-ladder":"jacobs-ladder","gen-32-jacob-wrestles":"jacob-wrestles","exod-14-red-sea":"redsea","1sam-17-david-goliath":"goliath","gen-22-abraham-isaac":"isaac","gen-37-45-joseph":"joseph","exod-3-burning-bush":"burning-bush","exod-7-12-plagues-passover":"plagues-passover","exod-19-32-sinai-golden-calf":"sinai-golden-calf","matt-26-27-crucifixion":"crucifixion","john-20-resurrection":"resurrection","acts-19-ephesus":"ephesus","luke-2-nativity":"nativity","dan-6-daniel":"daniel","jonah-1-jonah":"jonah","josh-6-jericho":"jericho","josh-7-8-ai":"ai","judg-13-16-samson":"samson","ruth-1-4-ruth":"ruth","1sam-1-3-samuel-call":"samuel-call","1sam-16-david-anointed":"david-anointed","1kgs-3-8-solomon":"solomon","1kgs-18-elijah-carmel":"elijah-carmel","esth-2-8-esther":"esther","dan-3-fiery-furnace":"fiery-furnace","matt-3-4-baptism-temptation":"baptism-temptation","matt-14-feeding-walking-water":"feeding-walking-water","john-11-lazarus":"lazarus","acts-2-pentecost":"pentecost","acts-9-damascus-road":"damascus-road","rev-21-new-jerusalem":"new-jerusalem","acts-16-philippi-prison":"philippi-prison","acts-27-paul-shipwreck":"paul-shipwreck","judg-4-5-deborah":"deborah","judg-6-7-gideon":"gideon"};
 const ABBR={gen:'Gen',gn:'Gen',ex:'Exod',exo:'Exod',lev:'Lev',num:'Lev',dt:'Deut',deut:'Deut',ps:'Ps',psa:'Ps',psalm:'Ps',pss:'Ps',prov:'Prov',pr:'Prov',eccl:'Eccl',song:'Song',songs:'Song',isa:'Isa',jer:'Jer',ezek:'Ezek',dan:'Dan',obad:'Obad',mt:'Matt',matt:'Matt',mat:'Matt',mk:'Mark',mar:'Mark',lk:'Luke',lkj:'Luke',jn:'John',jhn:'John',joh:'John',ac:'Acts',act:'Acts',rom:'Rom',co:'1Cor',phil:'Phil',phl:'Phil',phlm:'Phlm',heb:'Heb',jas:'Jas',jm:'Jas',rev:'Rev',re:'Rev',apoc:'Rev'};
@@ -36,11 +38,12 @@ function entity(kind,title,sub,href,extra={}){
  return e;
 }
 async function load(){
- if(data)return data;
+ if(data){treeMap=await loadTreeLinks();return data;}
  if(!loading)loading=(async()=>{
   const [b,p,pl,sc,ix,fd,intro,rich]=await Promise.all([
    get('data/books.json',{books:[]}),get('data/people/catalog.json',[]),get('data/places.json',{places:[]}),get('data/scenes/index.json',[]),
-   get('data/find-it-index.json',{concepts:[]}),get('data/feelings.json',{feelings:[]}),get('data/theology/book-intros.json',{books:[]}),get('data/theology/book-intros-rich.json',{books:[]})]);
+   get('data/find-it-index.json',{concepts:[]}),get('data/feelings.json',{feelings:[]}),get('data/theology/book-intros.json',{books:[]}),get('data/theology/book-intros-rich.json',{books:[]}),loadTreeLinks()]);
+  treeMap=await loadTreeLinks();
   const books=(b.books||[]).map(x=>({...x,originalName:x.name,name:x.name.replace(/^(III|II|I) /,m=>({'I ':'1 ','II ':'2 ','III ':'3 '}[m]))})),by=new Map(books.map(x=>[x.id,x])),intros=new Map((intro.books||[]).map(x=>[x.id,x]));
   const items=[];
   for(const x of books)items.push(entity('book',x.name,section(x.id,intros.get(x.id)?.section)+' · '+x.chapters+' ch','#/read/'+x.id+'/1',{book:x.id,aliases:[x.id,x.bsbName,x.originalName].filter(Boolean)}));
@@ -279,13 +282,20 @@ function icon(e){
  return '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+(ICONS[e.kind]||ICONS.topic)+'"/></svg>';
 }
 function addable(e){return input?.id==='dksearch'&&(['person','place','topic'].includes(e.kind)&&e.id||((e.kind==='verse'||e.kind==='ref')&&e.ref&&e.ref.split('.').length===3&&e.text))}
+function suggestionTree(e){
+ const href=String(e.href||'');
+ if(!href.startsWith('#/person/'))return '';
+ const id=href.slice('#/person/'.length);
+ return treeLink(treeMap,id,e.title);
+}
 function render(list,q){
  items=list;active=-1;shownQuery=q;
+ if(!treeRequested){treeRequested=true;loadTreeLinks().then(m=>{treeMap=m;if(input&&input.isConnected&&!panel.hidden)render(items,shownQuery)})}
  if(!input)return;
  input.removeAttribute('aria-activedescendant');
  if(!list.length){panel.hidden=!q;if(q){panel.innerHTML='<div class="lwsg-empty">No suggestions yet</div>';}input.setAttribute('aria-expanded',String(!panel.hidden));position();return}
  const desk=input.id==='dksearch';
- panel.innerHTML=(!q?'<div class="lwsg-head">Recent searches</div>':'')+list.map((e,i)=>'<div class="lwsg-row" id="lwsg-'+i+'"><button type="button" class="lwsg-main" role="option" aria-selected="false" data-go="'+i+'"><span class="lwsg-icon">'+icon(e)+'</span><span class="lwsg-text"><b>'+esc(e.title)+'</b><small>'+esc(e.kind==='recent'?e.sub:(e.kind==='book'||e.sub.startsWith((LABELS[e.kind]||'')+' · ' )?'':(LABELS[e.kind]||'')+' · ')+e.sub)+'</small></span></button>'+(desk&&addable(e)?'<button type="button" class="lwsg-add" data-add="'+i+'" aria-label="Add '+esc(e.title)+' to study" title="Add to study">+</button>':'')+'<button type="button" class="lwsg-fill" data-fill="'+i+'" aria-label="Fill search with '+esc(e.fill||e.title)+'">↖</button></div>').join('');
+ panel.innerHTML=(!q?'<div class="lwsg-head">Recent searches</div>':'')+list.map((e,i)=>'<div class="lwsg-row'+(suggestionTree(e)?' lw-tree-suggestion':'')+'" id="lwsg-'+i+'"><button type="button" class="lwsg-main" role="option" aria-selected="false" data-go="'+i+'"><span class="lwsg-icon">'+icon(e)+'</span><span class="lwsg-text"><b>'+esc(e.title)+'</b><small>'+esc(e.kind==='recent'?e.sub:(e.kind==='book'||e.sub.startsWith((LABELS[e.kind]||'')+' · ' )?'':(LABELS[e.kind]||'')+' · ')+e.sub)+'</small></span></button>'+(desk&&addable(e)?'<button type="button" class="lwsg-add" data-add="'+i+'" aria-label="Add '+esc(e.title)+' to study" title="Add to study">+</button>':'')+'<button type="button" class="lwsg-fill" data-fill="'+i+'" aria-label="Fill search with '+esc(e.fill||e.title)+'">↖</button>'+suggestionTree(e)+'</div>').join('');
  panel.hidden=false;input.setAttribute('aria-expanded','true');
  if(desk)input.closest('.dksearch')?.classList.add('lwsg-desk-open');
  position();
@@ -387,6 +397,7 @@ document.addEventListener('keydown',e=>{
 },true);
 panel.addEventListener('pointerdown',e=>{if(e.target.closest('button'))e.preventDefault()});
 panel.addEventListener('click',e=>{
+ if(e.target.closest('.lw-tree-link')){close();return}
  const f=e.target.closest('[data-fill]'),a=e.target.closest('[data-add]'),g=e.target.closest('[data-go]');
  if(f){fill(+f.dataset.fill);return}
  if(a){addDesk(items[+a.dataset.add],a).catch(err=>console.error(err));return}

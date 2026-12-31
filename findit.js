@@ -1,3 +1,4 @@
+import {loadTreeLinks,treeLink} from './treelinks.js?v=0.1.105-d60bdb13';
 /* 0.1.78 Find It in the Bible: offline smart search over the curated index, Nave's, Easton's, scenes, people, places and KJV/BSB verses. */
 const CATL={feeling:'Feeling','dream':'Dream & Symbol',situation:'Life Situation',question:'Question'};
 const CHIPS=['Anxious','Dreams & symbols','Idolatry','Forgiveness','Grief','Marriage','Strength'];
@@ -126,6 +127,7 @@ export function createFindIt(C){
    window.LW_FEEL?window.LW_FEEL.rank(q).catch(()=>[]):[],
    safe('us-feel','data/feelings.json',null)
   ]);
+  const treeMap=sa?new Map():await loadTreeLinks();
   if(!alive())return;
   const ref=parseRef(q),A=analyze(q,ix),qn=norm(q);
   const qst=words(q).map(stem);
@@ -271,7 +273,7 @@ export function createFindIt(C){
   const G={};
   G.feelings=section('feelings','Feelings',feelHTML);
   G.verses=section('verses',ref?'Verses':'Matching Verses',verseHTML+more,verses.length?verses.length.toLocaleString():'');
-  G.people=section('people','People',ppl2.map(p=>row('#/person/'+p.id,p.name,p.title||p.role||'')).join(''));
+  G.people=section('people','People',ppl2.map(p=>{const main=row('#/person/'+p.id,p.name,p.title||p.role||''),ft=treeLink(treeMap,p.id,p.name);return ft?'<div class="lw-tree-result">'+main+ft+'</div>':main}).join(''));
   G.places=section('places','Places',pls.map(p=>row('#/map/'+p.id,p.name,clip(p.region||p.desc||'',110))).join(''));
   G.scenes=section('scenes','Scenes',scenes.map(s=>row('#/scene/'+s.id,s.title,'Living Scene')).join(''));
   G.topics=section('topics','Topics',topicHTML);

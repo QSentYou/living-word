@@ -1,11 +1,11 @@
 /* Living timeline and family tree. Dates are traditional (Ussher-style) and approximate. */
-import {panZoom,tweenZ} from './panzoom.js?v=0.1.104-dc3b9c2f';
+import {panZoom,tweenZ} from './panzoom.js?v=0.1.105-d60bdb13';
 let C=null,D=null;
 const E=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 export const initChrono=ctx=>{C=ctx};
-let EVX=null,ML=null,MED=new Set(),MEDF={},THB={};
+let EVX=null,MED=new Set(),MEDF={},THB={};
 const medSrc=p=>p&&MED.has(p)?'art/tree/'+(MEDF[p]||p)+'-128.png':null;
-const evThumb=ev=>THB[ev.name]?'art/events/'+THB[ev.name]+'-640x360.jpg'+(THB[ev.name]==='flood'?'?v=452514d3':''):(ev.scene&&C.thumb?C.thumb(ev.scene):null);const load=async()=>{if(!D){const [d,x,ml,md,th]=await Promise.all([fetch('data/chrono.json').then(r=>r.json()),fetch('data/timeline-events.json').then(r=>r.json()).catch(()=>null),fetch('data/family-tree/messiah-line.json').then(r=>r.json()).catch(()=>null),fetch('data/ui/medallions.json').then(r=>r.json()).catch(()=>[]),fetch('data/ui/thumbs.json').then(r=>r.json()).catch(()=>[])]);D=d;MED=new Set();(md||[]).forEach(m=>{for(const k of [m.id,m.treeNode,m.people])if(k){MED.add(k);MEDF[k]=m.id}});THB={};(th||[]).forEach(t=>{if(t.timelineEvent)THB[t.timelineEvent]=t.id});ML=ml;if(ml){const un=new Set();['matthew','luke'].forEach(k=>ml[k].entries.forEach(e=>{if(e.treeNodeId&&!e.personId)un.add(e.treeNodeId)}));D.tree.nodes.forEach(n=>{if(un.has(n.id))n.p=null})}EVX=x&&x.events?x.events.slice().sort((a,b)=>a.seq-b.seq):null}return D};
+const evThumb=ev=>THB[ev.name]?'art/events/'+THB[ev.name]+'-640x360.jpg'+(THB[ev.name]==='flood'?'?v=452514d3':''):(ev.scene&&C.thumb?C.thumb(ev.scene):null);const load=async()=>{if(!D){const [d,x,md,th]=await Promise.all([fetch('data/chrono.json').then(r=>r.json()),fetch('data/timeline-events.json').then(r=>r.json()).catch(()=>null),fetch('data/ui/medallions.json').then(r=>r.json()).catch(()=>[]),fetch('data/ui/thumbs.json').then(r=>r.json()).catch(()=>[])]);D=d;MED=new Set();(md||[]).forEach(m=>{for(const k of [m.id,m.treeNode,m.people])if(k){MED.add(k);MEDF[k]=m.id}});THB={};(th||[]).forEach(t=>{if(t.timelineEvent)THB[t.timelineEvent]=t.id});EVX=x&&x.events?x.events.slice().sort((a,b)=>a.seq-b.seq):null}return D};
 const evx=ev=>EVX&&EVX.find(x=>x.name===ev.name&&x.y===ev.y)||null;
 const yr=y=>y>0?y+' BC':(1-y)+' AD';
 const X0=4030,X1=-110; // BC positive
@@ -88,131 +88,18 @@ export async function timelineRoute(){await load();const ER=eras();
  const sc=C.view.querySelector('.tlscrub');sc.addEventListener('pointerdown',e=>{const r=sc.getBoundingClientRect();const go=x=>{const inn=vp.querySelector('.tlin');vp.scrollLeft=(x-r.left)/r.width*inn.offsetWidth-vp.clientWidth/2};go(e.clientX);const mv=ev=>go(ev.clientX);sc.setPointerCapture(e.pointerId);sc.addEventListener('pointermove',mv);sc.addEventListener('pointerup',()=>sc.removeEventListener('pointermove',mv),{once:true})});
  vp.scrollLeft=0;scrollTo(0,0)}
 
-let LAY=null;
-function layout(){
- if(LAY)return LAY;
- const N=D.tree.nodes,E_=D.tree.edges,byId=Object.fromEntries(N.map(n=>[n.id,n]));
- const kids={},pars={};E_.forEach(([a,b,k])=>{if(k==='s')return;(kids[a]??=[]).push([b,k]);(pars[b]??=[]).push(a)});
- const NW=118,NH=40,GX=14,GY=62;
- const pos={};let cursor=0;
- // main line rows
- const main=['adam','seth','enos','cainan','mahalaleel','jared','enoch','methuselah','lamech','noah','shem','arphaxad','shelah','eber','peleg','reu','serug','nahor','terah','abraham','isaac','jacob','judah','perez','hezron','ram','amminadab','nahshon','salmon','boaz','obed','jesse','david'];
- const MX=520;
- main.forEach((id,i)=>pos[id]={x:MX,y:i*(NH+26)});
- const row=id=>pos[id].y;
- // spouses
- const sp={eve:'adam',sarah:'abraham',rebekah:'isaac',ruth:'boaz',bathsheba:'david'};
- for(const s in sp)pos[s]={x:MX-NW-30,y:row(sp[s]),sp:1};
- // helper: place a horizontal group of children under a parent, returning width
- function placeRow(ids,cx,y){const w=ids.length*(NW+GX)-GX;ids.forEach((id,i)=>pos[id]={x:cx-w/2+i*(NW+GX),y});return w}
- // Cain branch left of Seth line
- pos['cain']={x:MX-NW-30,y:row('seth')};pos['abel']={x:MX-2*(NW+30),y:row('seth')};
- ['cain-enoch','irad','mehujael','methushael','cain-lamech'].forEach((id,i)=>pos[id]={x:MX-NW-30,y:row('enos')+i*(NH+26)});
- ['jabal','jubal','tubal-cain'].forEach((id,i)=>pos[id]={x:MX-2*(NW+30),y:row('enos')+(4+i)*(NH+26)});
- // Noah's sons: ham, japheth beside shem
- pos['ham']={x:MX+NW+40,y:row('shem')};pos['japheth']={x:MX+2*(NW+40),y:row('shem')};
- pos['cush']={x:MX+NW+40,y:row('arphaxad')};pos['nimrod']={x:MX+NW+40,y:row('shelah')};
- pos['mizraim']={x:MX+2*(NW+40),y:row('arphaxad')};pos['canaan']={x:MX+3*(NW+40),y:row('arphaxad')};
- pos['gomer']={x:MX+2*(NW+40),y:row('shelah')};pos['magog']={x:MX+3*(NW+40),y:row('shelah')};pos['javan']={x:MX+4*(NW+40),y:row('shelah')};
- // Abraham's sons
- pos['ishmael']={x:MX+NW+40,y:row('isaac')};pos['lot']={x:MX+NW+40,y:row('abraham')};
- // Jacob's sons
- pos['esau']={x:MX-NW-30,y:row('judah')-NH-26};
- const sons=['reuben','simeon','levi','dan','naphtali','gad','asher','issachar','zebulun','joseph','benjamin','dinah'];
- const jy=row('judah');
- sons.forEach((id,i)=>{pos[id]={x:MX+(i<5?-(5-i):i-4)*(NW+GX)+(i>=5?0:0),y:jy}});
- // redo: spread evenly, judah stays center
- const order=['reuben','simeon','levi','judah','dan','naphtali','gad','asher','issachar','zebulun','joseph','benjamin'];
- order.forEach((id,i)=>pos[id]={x:MX+(i-3)*(NW+GX),y:jy});
- pos['dinah']={x:MX+(12-3)*(NW+GX),y:jy};
- pos['ephraim']={x:pos.joseph.x-(NW+GX)/2,y:jy+NH+26};pos['manasseh-j']={x:pos.joseph.x+(NW+GX)/2,y:jy+NH+26};
- // shift main line below jacob down? judah row is jy, next main perez is jy+NH+26 which collides with ephraim row -> move perez onward down by one row
- const shift=(NH+26);
- main.slice(main.indexOf('perez')).forEach(id=>pos[id].y+=shift);pos['ruth'].y+=shift;pos['bathsheba'].y+=shift;
- // David's sons lines: two columns
- const dy=row('david');
- const matt=['solomon','rehoboam','abijah','asa','jehoshaphat','jehoram','uzziah','jotham','ahaz','hezekiah','manasseh','amon','josiah','jeconiah','shealtiel','zerubbabel','abiud','eliakim-m','azor','zadok','achim','eliud','eleazar','matthan','jacob-m','joseph-m'];
- const luke=['nathan','mattatha','menna','melea','eliakim-l','jonam','joseph-l','judah-l','simeon-l','levi-l','matthat-l','jorim','eliezer','joshua-l','er','elmadam','cosam','addi','melchi-l','neri','shealtiel-l','zerubbabel-l','rhesa','joanan','joda','josech','semein','mattathias-l','maath','naggai','esli','nahum-l','amos-l','mattathias2','joseph2','jannai','melchi2','levi2','matthat2','heli','joseph-l2'];
- const step=NH+18;
- matt.forEach((id,i)=>pos[id]={x:MX-(NW+60)/2-30,y:dy+(i+1)*step,col:'m'});
- luke.forEach((id,i)=>pos[id]={x:MX+(NW+60)/2+30,y:dy+(i+1)*step,col:'l'});
- const yb=dy+(Math.max(matt.length,luke.length)+1)*step;
- pos['jesus']={x:MX,y:yb};pos['mary']={x:MX+NW+30,y:yb};
- // normalize
- let minX=1e9,minY=1e9,maxX=-1e9,maxY=-1e9;for(const k in pos){minX=Math.min(minX,pos[k].x);minY=Math.min(minY,pos[k].y);maxX=Math.max(maxX,pos[k].x+NW);maxY=Math.max(maxY,pos[k].y+NH)}
- const pad=30;for(const k in pos){pos[k].x-=minX-pad;pos[k].y-=minY-pad}
- LAY={pos,NW,NH,W:maxX-minX+pad*2,H:maxY-minY+pad*2,byId,main};return LAY}
-/* ---------- family tree (0.1.43 premium pass) ---------- */
-const TR={z:1,wheelZoom:false,ml:false};const OX=40;
-const BIG=new Set(['abraham','david','jesus']);
-const mono=n=>{const w=String(n).replace(/[^A-Za-zÀ-ÿ ]/g,'').split(/\s+/).filter(x=>x&&!/^(the|of)$/i.test(x));return ((w[0]||'?')[0]+(w.length>1?w[w.length-1][0]:'')).toUpperCase()};
-function treeMeta(){if(treeMeta.m)return treeMeta.m;const lp={},ln={};D.people.forEach(p=>{if(p.p)lp[p.p]=p.lane;ln[p.name]=ln[p.name]||p.lane});
- const laneOf=n=>n.era||(n.p&&lp[n.p])||((n.g==='matt'||n.g==='main')&&ln[n.name])||null;
- const KL=new Set(['uk','judah','israel']);const L=layout();
- const msg=new Set([...L.main,'jesus',...D.tree.nodes.filter(n=>n.g==='matt'||n.g==='luke').map(n=>n.id)]);
- return treeMeta.m={laneOf,king:n=>KL.has(laneOf(n)||'')&&!(n.p==='samuel'),msg}}
-const ERA=[['patri','Patriarchs'],['judg','Judges'],['uk','United Kingdom'],['judah','Divided Kingdom'],['israel','Divided Kingdom'],['exile','Exile'],['return','Return']];
-function treeRender(){
- const L=layout(),vp=C.view.querySelector('.trvp'),inner=vp.querySelector('.trin');const M=treeMeta();const z=TR.z;
- const W=L.W+OX,w=W*z,h=L.H*z;inner.style.width=w+'px';inner.style.height=h+'px';
- const P=L.pos,{NW,NH}=L;const X=x=>x+OX;
- const ppl=(C.people&&C.people())||[];const pe=id=>ppl.find(p=>p.id===id);
- let s='<svg width="'+w+'" height="'+h+'" viewBox="0 0 '+W+' '+L.H+'"><defs><filter id="trglow" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>';
- // era bands, only where the timeline data places a node in that era
- const band={};D.tree.nodes.forEach(n=>{const p=P[n.id];if(!p)return;const er=n.eraId&&(D.eras||[]).find(x=>x.id===n.eraId);const l=M.laneOf(n);const e=er?[0,er.name]:ERA.find(x=>x[0]===l);if(!e)return;const b=band[e[1]]||(band[e[1]]={a:1e9,b:-1e9});b.a=Math.min(b.a,p.y-6);b.b=Math.max(b.b,p.y+NH+6)});
- Object.entries(band).forEach(([nm,b])=>{s+='<g class="trera"><rect x="6" y="'+b.a+'" width="22" height="'+(b.b-b.a)+'" rx="4"/><text transform="translate(21,'+((b.a+b.b)/2)+') rotate(-90)" text-anchor="middle">'+E(nm)+'</text></g>'});
- D.tree.edges.forEach(([a,b,k])=>{const A=P[a],B=P[b];if(!A||!B)return;const ml=M.msg.has(a)&&M.msg.has(b)&&k!=='s';
-  if(k==='s'){const y=A.y+NH/2;s+='<line class="tre sp" x1="'+X(A.x+(A.x<B.x?NW:0))+'" y1="'+y+'" x2="'+X(B.x+(A.x<B.x?0:NW))+'" y2="'+y+'"/>';return}
-  const x1=X(A.x+NW/2),y1=A.y+NH,x2=X(B.x+NW/2),y2=B.y;const my=(y1+y2)/2;const d='M'+x1+' '+y1+' V'+my+' H'+x2+' V'+y2;
-  const c=k==='m'?'m':k==='l'?'l':'p';s+='<path class="tre '+c+(ml?' ml':'')+'" d="'+d+'"/>'+((c==='m'||c==='l')?'<path class="trflow '+c+'" d="'+d+'"/>':'')});
- s+='</svg>';let htm=s;
- D.tree.nodes.forEach(n=>{const p=P[n.id];if(!p)return;const per=n.p&&pe(n.p);const big=BIG.has(n.id);const king=M.king(n);
-  const cls='tnode g-'+n.g+(p.sp?' sp':'')+(p.col?' col-'+p.col:'')+(n.p?'':' nolink')+(big?' big':'')+(M.msg.has(n.id)?' ml':'');
-  const st='left:'+(X(p.x)*z)+'px;top:'+(p.y*z)+'px;width:'+(NW*z)+'px;height:'+(NH*z)+'px;--tz:'+z;
-  const ms=medSrc(n.p);const med='<i class="med">'+(ms?'<img class="tmed" src="'+ms+'" alt="" loading="lazy">':per&&per.portrait?'<img src="'+per.portrait+'" alt="" loading="lazy">':'<em>'+E(mono(n.name))+'</em>')+(king?'<svg class="crown" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17h18l-1.5-9-4.5 4-3-6-3 6-4.5-4z"/></svg>':'')+'</i>';
-  htm+=n.p?'<a class="'+cls+'" href="#/person/'+n.p+'" data-tn="'+n.id+'" style="'+st+'"'+(king?' aria-label="'+E(n.name)+', king"':'')+'>'+med+'<span>'+E(n.name)+'</span></a>':'<button class="'+cls+'" data-tn="'+n.id+'" style="'+st+'">'+med+'<span>'+E(n.name)+'</span></button>'});
- const dm=P['solomon'],dl=P['nathan'];
- if(dm)htm+='<span class="trhd m" style="left:'+((X(dm.x)-112)*z)+'px;top:'+((dm.y+NH/2)*z)+'px;width:'+(104*z)+'px">Matthew 1</span>';
- if(dl)htm+='<span class="trhd l" style="left:'+((X(dl.x)+NW+8)*z)+'px;top:'+((dl.y+NH/2)*z)+'px;width:'+(104*z)+'px">Luke 3</span>';
- inner.innerHTML=htm;inner.classList.toggle('mlon',TR.ml);trMini()}
-function trMini(){const vp=C.view.querySelector('.trvp'),mm=C.view.querySelector('.trmini');if(!vp||!mm)return;const L=layout(),W=L.W+OX;
- if(!mm.dataset.drawn){const sc=110/W;mm.style.height=Math.round(L.H*sc)+'px';let s='<svg viewBox="0 0 '+W+' '+L.H+'" preserveAspectRatio="none">';D.tree.nodes.forEach(n=>{const p=L.pos[n.id];if(p)s+='<rect x="'+(p.x+OX)+'" y="'+p.y+'" width="'+L.NW+'" height="'+L.NH+'" class="'+(n.g==='matt'?'m':n.g==='luke'?'l':'')+'"/>'});mm.innerHTML=s+'</svg><span class="win"></span>';mm.dataset.drawn='1'}
- const inn=vp.querySelector('.trin');const win=mm.querySelector('.win');win.style.left=(vp.scrollLeft/inn.offsetWidth*100)+'%';win.style.top=(vp.scrollTop/inn.offsetHeight*100)+'%';win.style.width=Math.min(100,vp.clientWidth/inn.offsetWidth*100)+'%';win.style.height=Math.min(100,vp.clientHeight/inn.offsetHeight*100)+'%'}
-const TRO={getZ:()=>TR.z,setZ:(z,cx,cy)=>trZoom(z,cx,cy)};
-function trZoom(z,cx,cy){const vp=C.view.querySelector('.trvp');if(!vp)return;const r=vp.getBoundingClientRect();const fx=cx==null?.5:(cx-r.left)/r.width,fy=cy==null?.5:(cy-r.top)/r.height;
- const n0=vp.querySelector('.trin'),ow=n0.offsetWidth,oh=n0.offsetHeight;const rx=(vp.scrollLeft+fx*vp.clientWidth)/ow,ry=(vp.scrollTop+fy*vp.clientHeight)/oh;
- z=Math.max(.25,Math.min(2.5,z));if(Math.abs(z-TR.z)<.0005)return;TR.z=z;treeRender();const n=vp.querySelector('.trin');vp.scrollLeft=rx*n.offsetWidth-fx*vp.clientWidth;vp.scrollTop=ry*n.offsetHeight-fy*vp.clientHeight;trMini()}
-function trCenter(id){const vp=C.view.querySelector('.trvp'),L=layout(),p=L.pos[id];if(!p)return;vp.scrollLeft=(p.x+OX+L.NW/2)*TR.z-vp.clientWidth/2;vp.scrollTop=Math.max(0,(p.y+L.NH/2)*TR.z-vp.clientHeight/3)}
-export async function treeRoute(){await load();
- C.view.innerHTML='<section class="page chron trpage">'+C.top()+'<p class="eyebrow">Genealogy</p><div class="chhead"><h1 class="display sm">Family Tree</h1>'+INFO('From Adam to Jesus: the main line and key branches. Drag to move, pinch or use + and − to zoom. Tap a name for a short summary; muted names have no profile yet.')+'</div>'
- +'<div class="trtools"><button class="chip" data-ch="trml" aria-pressed="false">Line of the Messiah</button><details class="chkey"><summary>Key</summary><p><i class="lm"></i>Matthew 1 line (through Solomon)</p><p><i class="ll"></i>Luke 3 line (through Nathan)</p><p><i class="ls"></i>Spouse</p><p><i class="lk">'+'<svg viewBox="0 0 24 24"><path d="M3 17h18l-1.5-9-4.5 4-3-6-3 6-4.5-4z"/></svg></i>King</p><p><i class="lx"></i>No profile yet</p></details></div>'
- +'<div class="chwrap"><div class="trvp" tabindex="0" aria-label="Family tree"><div class="trin"></div></div>'+CTL('tr')+'<button class="trmini" data-ch="trmm" aria-label="Mini map: tap to move there"></button></div>'
- +'<p class="chlink"><a href="#/timeline">Open the Living Timeline</a></p>'
- +mlHtml()+'</section>';
- const vp=C.view.querySelector('.trvp');const L=layout();
- const keep=TR.keep;TR.z=keep?keep.z:Math.max(.42,Math.min(1,(vp.clientWidth-4)/((L.W+OX)*0.42)));treeRender();
- panZoom(vp,Object.assign({},TRO,{onpan:trMini}));vp.addEventListener('scroll',()=>{trMini();TR.keep={z:TR.z,l:vp.scrollLeft,t:vp.scrollTop}},{passive:true});
- if(keep){vp.scrollLeft=keep.l;vp.scrollTop=keep.t}else trCenter('adam');scrollTo(0,0)}
+export async function treeRoute(){const FT=await import('./familytree.js?v=0.1.105-d60bdb13');return FT.familyTreeRoute({view:C.view,top:C.top,people:C.people,trans:C.trans})}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-ch]');if(!b||!C||!C.view.contains(b))return;const a=b.dataset.ch;
  if(a==='tl+')tweenZ(TLO,TL.z*1.6);else if(a==='tl-')tweenZ(TLO,TL.z/1.6);
  else if(a==='tlrc'){TL.z=1;tlRender();C.view.querySelector('.tlvp').scrollLeft=0;tlScrub()}
- else if(a==='tlj')tlJump(+b.dataset.y);
- else if(a==='tr+')tweenZ(TRO,TR.z*1.4);else if(a==='tr-')tweenZ(TRO,TR.z/1.4);
- else if(a==='trrc'){TR.z=Math.max(.42,Math.min(1,(C.view.querySelector('.trvp').clientWidth-4)/((layout().W+OX)*0.42)));treeRender();trCenter(TR.ml?'jesus':'adam');trMini()}
- else if(a==='trfit'){const vp=C.view.querySelector('.trvp'),L=layout();TR.z=Math.max(.25,Math.min(1,(vp.clientWidth-4)/(L.W+OX)));treeRender();vp.scrollLeft=0;vp.scrollTop=0;trMini()}
- else if(a==='trml'){TR.ml=!TR.ml;b.setAttribute('aria-pressed',String(TR.ml));C.view.querySelector('.trin').classList.toggle('mlon',TR.ml)}
- else if(a==='trmm'){const r=b.getBoundingClientRect(),vp=C.view.querySelector('.trvp'),inn=vp.querySelector('.trin');vp.scrollTo({left:(e.clientX-r.left)/r.width*inn.offsetWidth-vp.clientWidth/2,top:(e.clientY-r.top)/r.height*inn.offsetHeight-vp.clientHeight/2,behavior:'smooth'})}});
+ else if(a==='tlj')tlJump(+b.dataset.y);});
 
 /* Timeline bars, event markers and cards, and Tree nodes open a card as their own history step, so Back closes the card and stays at the same scroll and zoom. */
 function chCard(html){if(C.openSheet)C.openSheet(html)}
 const profBtn=id=>id?'<div class="row"><a class="btn gold" href="#/person/'+id+'">Open profile</a></div>':'';
-async function nodeCard(n){const ppl=(C.people&&C.people())||[];const per=n.p&&ppl.find(p=>p.id===n.p);let pl='';if(n.p&&C.placesForPerson){try{const m=String((await C.placesForPerson(n.p))||'').match(/<div class="chips pplc">[\s\S]*<\/div>$/);pl=m?m[0]:''}catch(x){}}
- const lane=treeMeta().laneOf(n);const ln=lane&&(D.lanes.find(l=>l[0]===lane)||[])[1];
- chCard('<p class="eyebrow">Family tree'+(ln?' · '+E(ln):'')+'</p><h2 class="display sm">'+E(n.name)+'</h2>'+(per&&per.title?'<p class="dim">'+E(per.title)+'</p>':'')+(per&&per.verses?'<p class="small">Named in '+per.verses.length+' verse'+(per.verses.length===1?'':'s')+'</p>':'')+pl+(n.p?profBtn(n.p):'<p class="dim">No profile yet.</p>'))}
 document.addEventListener('click',e=>{if(!C||!D)return;
  const bar=e.target.closest('a.tlbar');if(bar){e.preventDefault();const id=(bar.getAttribute('href')||'').split('/')[2];const p=D.people.find(x=>x.p===id&&x.name===bar.getAttribute('aria-label'))||D.people.find(x=>x.p===id)||{};
   chCard('<p class="eyebrow">Timeline</p><h2 class="display sm">'+E(p.name||bar.getAttribute('aria-label'))+'</h2><p class="dim">'+(p.b!=null?yr(p.b)+(p.d!=null?' to '+yr(p.d):'')+' (approx.)':'')+'</p>'+(p.note?'<p>'+E(p.note)+'</p>':'')+profBtn(id));return}
- const nd=e.target.closest('.trin [data-tn]');if(nd){e.preventDefault();const n=D.tree.nodes.find(x=>x.id===nd.dataset.tn);if(n)nodeCard(n);return}
  const g=e.target.closest('[data-ev],[data-evs]');if(g){e.preventDefault();const ev=g.dataset.evs!=null?EVX[+g.dataset.evs]:D.events[+g.dataset.ev];if(ev)evCard(ev)}},true);
 
 /* 0.1.43 timeline pack: event card with traditional (Ussher) date, scholarly range, disputed flag, Reader, People, Map place and Scene */
@@ -226,9 +113,3 @@ function evCard(ev){const x=EVX&&(ev.seq!=null?ev:evx(ev))||ev;const ppl=(C.peop
  const pp=(x.people||[]).map(id=>{const p=ppl.find(q=>q.id===id);return p?'<a class="chip" href="#/person/'+E(id)+'">'+E(p.name)+'</a>':''}).join('');
  chCard((th?'<img class="evth" src="'+th+'" alt="">':'')+'<p class="eyebrow">Timeline event</p><h2 class="display sm">'+E(x.name)+'</h2><p class="dim">'+date+'</p>'+ap+dp+(x.note?'<p>'+E(x.note)+'</p>':'')+(refs?'<h3 class="sh3">Read</h3><div class="chips">'+refs+'</div>':'')+(pp?'<h3 class="sh3">People</h3><div class="chips">'+pp+'</div>':'')+'<div class="row">'+(x.place?'<a class="btn" href="#/map/'+E(x.place)+'">On the map</a>':'')+(x.scene?'<a class="btn gold" href="#/scene/'+E(x.scene)+'">Watch the scene</a>':'')+'</div>')}
 
-/* 0.1.43 family tree pack: Matthew 1 and Luke 3 lists in the reading translation's spelling, and the 6 differences stated as fact with traditional explanations only as labelled views */
-function mlHtml(){if(!ML)return '<h2 class="h2">Where Matthew and Luke differ</h2><p class="small">Matthew 1 traces Joseph through Solomon, the royal line. Luke 3 traces him through Nathan, another son of David. Matthew names Jacob as Joseph\'s father; Luke names Heli. Matthew also leaves out some kings (Ahaziah, Joash and Amaziah) between Jehoram and Uzziah. Both lines meet again at Jesus, born of Mary.</p>';const bsb=(C.trans?C.trans():'kjv')==='bsb';const ppl=(C.people&&C.people())||[];
- const nm=e=>{const t=E(bsb?e.nameBsb:e.nameKjv);return e.personId&&ppl.some(p=>p.id===e.personId)?'<a href="#/person/'+E(e.personId)+'">'+t+'</a>':t};
- const AO=(()=>{try{return JSON.parse(localStorage.getItem('lw.acc')||'{}')}catch(e){return {}}})(); const lst=(k,title)=>{const L=ML[k];return '<details class="mlgen acc" data-acc="mlg'+k+'"'+(AO['mlg'+k]?' open':'')+'><summary>'+title+' <small>('+L.entries.length+' names, '+(bsb?'BSB':'KJV')+' spelling)</small></summary><ol class="mll">'+L.entries.map(e=>'<li>'+nm(e)+(e.ref?' <a class="mlref" href="'+refHref(e.ref)+'">'+E(refTxt(e.ref))+'</a>':'')+'</li>').join('')+'</ol>'+(L.womenMentioned&&L.womenMentioned.length?'<p class="small">Women Matthew names: '+L.womenMentioned.map(nm).join(', ')+'</p>':'')+'</details>'};
- const df=ML.differences.map((d,i)=>'<details class="mldiff acc" data-acc="mld'+i+'"'+(AO['mld'+i]?' open':'')+'><summary><span class="sh3">'+E(d.title)+'</span>'+(d.disputed?' <span class="chip disp">Disputed</span>':'')+'</summary><p>'+E(d.statement)+'</p><div class="chips">'+(d.refs||[]).map(r=>'<a class="chip" href="'+refHref(r)+'">'+E(refTxt(r))+'</a>').join('')+'</div>'+((d.views||[]).length?'<details class="mlviews"><summary>Traditional explanations ('+d.views.length+')</summary>'+d.views.map(v=>'<p><b>'+E(v.label)+'</b> '+E(v.text)+'</p>').join('')+'</details>':'')+'</details>').join('');
- return '<h2 class="h2">The Line of the Messiah</h2>'+lst('matthew','Matthew 1:1-17')+lst('luke','Luke 3:23-38')+'<h2 class="h2">Where Matthew and Luke differ</h2>'+df+(ML.viewsNote?'<p class="small dim">'+E(ML.viewsNote)+'</p>':'')}
