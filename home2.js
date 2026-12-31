@@ -1,6 +1,6 @@
 /* Home epic redesign (feat/home-epic). Dresses the existing Home (.hh2) after app.js renders it.
    Reuses the shared living-scene FX engine (livingfx.js drawLoopFx) + the feelings Dawn-break reveal (LW_FEEL.REVEALS.dawn). Existing art only. */
-import { drawLoopFx } from './livingfx.js?v=0.1.108-572b1b9c';
+import { drawLoopFx } from './livingfx.js?v=0.1.109-02c8f7f5';
 const ls = { get(k){ try { return localStorage.getItem(k) } catch (e) { return null } }, set(k, v){ try { localStorage.setItem(k, v) } catch (e) {} } };
 const reduced = () => { try { return matchMedia('(prefers-reduced-motion: reduce)').matches } catch (e) { return false } };
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -172,8 +172,18 @@ async function dress(hh){
 
  const cont = document.createElement('a'); cont.className = 'h2cont h2in'; cont.style.setProperty('--i', 1);
  if (hcont) hcont.replaceWith(cont); else hero.after(cont);
- continueInfo().then(ci => { cont.href = ci.href; cont.innerHTML = '<img src="' + ci.art + '" alt="" loading="lazy" decoding="async"><span class="h2cb"><small>' + esc(ci.label.split(' · ')[0]) + '</small><b>' + esc(ci.label.split(' · ').slice(1).join(' · ')) + '</b><span class="h2bar" aria-hidden="true"><i style="transform:scaleX(' + (ci.pct / 100) + ')"></i></span></span><span class="h2go" aria-hidden="true">›</span>' }).catch(() => {});
+ continueInfo().then(ci => { if(cont.dataset.journey)return; cont.href = ci.href; cont.innerHTML = '<img src="' + ci.art + '" alt="" loading="lazy" decoding="async"><span class="h2cb"><small>' + esc(ci.label.split(' · ')[0]) + '</small><b>' + esc(ci.label.split(' · ').slice(1).join(' · ')) + '</b><span class="h2bar" aria-hidden="true"><i style="transform:scaleX(' + (ci.pct / 100) + ')"></i></span></span><span class="h2go" aria-hidden="true">›</span>' }).catch(() => {});
  if (!cont.href) cont.href = hcont && hcont.querySelector('a') ? hcont.querySelector('a').getAttribute('href') : '#/read/Gen/1';
+
+ const updateJourney=()=>Promise.resolve(window.lw?.journeys?.ready?.() ?? window.lw?.journeys?.current?.()).then(()=>{
+  const c=window.lw?.journeys?.current?.();
+  if(!c||!c.href||!cont.isConnected)return;
+  cont.dataset.journey='1';
+  cont.href=c.href;
+  const pct=Math.max(0,Math.min(100,Number(c.pct)||0));
+  cont.innerHTML='<img src="'+ART[dayNum()%ART.length][0]+'" alt="" loading="lazy" decoding="async"><span class="h2cb"><small>'+(c.complete?'Review':'Continue')+'</small><b>'+esc(c.title)+' · '+esc(c.kind==='plan'?(c.complete?'Complete':'Day '+c.nextDay+' of '+c.total):c.done+' of '+c.total+' steps')+'</b><span class="h2bar" aria-hidden="true"><i style="transform:scaleX('+(pct/100)+')"></i></span></span><span class="h2go" aria-hidden="true">›</span>';
+ }).catch(()=>{});
+ window.addEventListener('lw:journeys-ready',updateJourney,{once:true});updateJourney();
 
  const tiles = document.createElement('nav'); tiles.className = 'h2tiles h2in'; tiles.style.setProperty('--i', 2); tiles.setAttribute('aria-label', 'Sections');
  tiles.innerHTML = TILES.map(([u, t, s, a]) => '<a href="' + u + '" class="h2tile">' + (a === 'collage' ? '<span class="h2col" aria-hidden="true">' + COLLAGE.map(p => '<img src="' + p + '" alt="" loading="lazy" decoding="async">').join('') + '</span>' : '<img src="' + a + '" alt="" loading="lazy" decoding="async">') + '<span class="h2tg" aria-hidden="true"></span><span class="h2tt"><b>' + t + '</b><small>' + s + '</small></span></a>').join('');

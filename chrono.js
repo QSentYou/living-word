@@ -1,5 +1,5 @@
 /* Living timeline and family tree. Dates are traditional (Ussher-style) and approximate. */
-import {panZoom,tweenZ} from './panzoom.js?v=0.1.108-572b1b9c';
+import {panZoom,tweenZ} from './panzoom.js?v=0.1.109-02c8f7f5';
 let C=null,D=null;
 const E=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 export const initChrono=ctx=>{C=ctx};
@@ -88,7 +88,7 @@ export async function timelineRoute(){await load();const ER=eras();
  const sc=C.view.querySelector('.tlscrub');sc.addEventListener('pointerdown',e=>{const r=sc.getBoundingClientRect();const go=x=>{const inn=vp.querySelector('.tlin');vp.scrollLeft=(x-r.left)/r.width*inn.offsetWidth-vp.clientWidth/2};go(e.clientX);const mv=ev=>go(ev.clientX);sc.setPointerCapture(e.pointerId);sc.addEventListener('pointermove',mv);sc.addEventListener('pointerup',()=>sc.removeEventListener('pointermove',mv),{once:true})});
  vp.scrollLeft=0;scrollTo(0,0)}
 
-export async function treeRoute(){const FT=await import('./familytree.js?v=0.1.108-572b1b9c');return FT.familyTreeRoute({view:C.view,top:C.top,people:C.people,trans:C.trans})}
+export async function treeRoute(){const FT=await import('./familytree.js?v=0.1.109-02c8f7f5');return FT.familyTreeRoute({view:C.view,top:C.top,people:C.people,trans:C.trans})}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-ch]');if(!b||!C||!C.view.contains(b))return;const a=b.dataset.ch;
  if(a==='tl+')tweenZ(TLO,TL.z*1.6);else if(a==='tl-')tweenZ(TLO,TL.z/1.6);
  else if(a==='tlrc'){TL.z=1;tlRender();C.view.querySelector('.tlvp').scrollLeft=0;tlScrub()}

@@ -1,4 +1,4 @@
-import {SermonCard} from './sermoncard.js?v=0.1.108-572b1b9c';
+import {SermonCard} from './sermoncard.js?v=0.1.109-02c8f7f5';
 /* 0.1.53 Watch sermon hub (mechanics). Behind flag feature.watch (off on the live site). Data: data/watch/index.json (docs/WATCH-PACK-FORMAT.md).
    Player: official YouTube embed only (https://www.youtube-nocookie.com/embed/<id>), never rehosted or downloaded. No YouTube JS API, no third-party scripts. */
 let C=null,D=null,loading=null;

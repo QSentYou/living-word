@@ -1,0 +1,1559 @@
+{
+ "id": "journeys",
+ "title": "Journeys",
+ "version": "1.0.2",
+ "revision": 3,
+ "translation": "kjv",
+ "primaryReferenceField": "r",
+ "refFormat": "Primary reference field is the array 'r'; the equivalent string 'ref' or 'refs' is Book.chapter.verse (book ids from site/data/books.json); ranges Book.chapter.start-end within one chapter; a whole chapter is Book.chapter. 'r' gives the same ref as the array form used by the app's plans in site/data/study/sets.json, e.g. [\"Gen\",3,14,15] or [\"Gen\",1].",
+ "replaces": {
+  "tile": "Fear Not",
+  "route": "#/fear-not",
+  "note": "The Fear Not tile on Explore is replaced by the Journeys hub; the Fear Not page and its Timothy story stay reachable as a step of the Fear Not journey."
+ },
+ "idSources": {
+  "sceneId": "site/data/scenes/index.json",
+  "personIds": "site/data/people/catalog.json",
+  "placeIds": "site/data/places.json plus site/data/people-places/places-additions.json"
+ },
+ "journeys": [
+  {
+   "id": "fear-not",
+   "title": "Fear Not",
+   "summary": "Words of courage in Scripture, from Abram to Paul and Timothy.",
+   "steps": [
+    {
+     "order": 1,
+     "r": [
+      "Gen",
+      15,
+      1
+     ],
+     "ref": "Gen.15.1",
+     "title": "Fear not, Abram",
+     "framing": "After these things the word of the Lord came to Abram in a vision: \"Fear not, Abram: I am thy shield, and thy exceeding great reward.\"",
+     "sceneId": null,
+     "personIds": [
+      "abraham"
+     ],
+     "placeIds": []
+    },
+    {
+     "order": 2,
+     "r": [
+      "Exod",
+      14,
+      13,
+      14
+     ],
+     "ref": "Exod.14.13-14",
+     "title": "Stand still, and see",
+     "framing": "With Egypt's army behind them, Moses told the people, \"Fear ye not, stand still, and see the salvation of the Lord,\" for the Lord would fight for them.",
+     "sceneId": "exod-14-red-sea",
+     "personIds": [
+      "moses"
+     ],
+     "placeIds": [
+      "red-sea"
+     ]
+    },
+    {
+     "order": 3,
+     "r": [
+      "Josh",
+      1,
+      9
+     ],
+     "ref": "Josh.1.9",
+     "title": "Be strong and of a good courage",
+     "framing": "The Lord charged Joshua to be strong and of a good courage, not afraid or dismayed, \"for the Lord thy God is with thee whithersoever thou goest.\"",
+     "sceneId": null,
+     "personIds": [
+      "joshua"
+     ],
+     "placeIds": []
+    },
+    {
+     "order": 4,
+     "r": [
+      "Ps",
+      23,
+      4
+     ],
+     "ref": "Ps.23.4",
+     "title": "Through the valley",
+     "framing": "David wrote that even walking through the valley of the shadow of death, he would fear no evil, \"for thou art with me.\"",
+     "sceneId": null,
+     "personIds": [
+      "david"
+     ],
+     "placeIds": []
+    },
+    {
+     "order": 5,
+     "r": [
+      "Isa",
+      41,
+      10
+     ],
+     "ref": "Isa.41.10",
+     "title": "Fear thou not; for I am with thee",
+     "framing": "The Lord told Israel not to fear or be dismayed, promising to strengthen, help and uphold them with the right hand of his righteousness.",
+     "sceneId": null,
+     "personIds": [],
+     "placeIds": []
+    },
+    {
+     "order": 6,
+     "r": [
+      "Matt",
+      14,
+      27
+     ],
+     "ref": "Matt.14.27",
+     "title": "Be of good cheer; it is I",
+     "framing": "When the disciples saw Jesus walking on the sea and cried out for fear, he spoke at once: \"Be of good cheer; it is I; be not afraid.\"",
+     "sceneId": "matt-14-feeding-walking-water",
+     "personIds": [
+      "jesus",
+      "peter"
+     ],
+     "placeIds": [
+      "galilee"
+     ]
+    },
+    {
+     "order": 7,
+     "r": [
+      "Acts",
+      18,
+      9,
+      10
+     ],
+     "ref": "Acts.18.9-10",
+     "title": "Be not afraid, but speak",
+     "framing": "In Corinth the Lord spoke to Paul in a night vision: \"Be not afraid, but speak, and hold not thy peace: For I am with thee.\"",
+     "sceneId": null,
+     "personIds": [
+      "paul"
+     ],
+     "placeIds": [
+      "corinth"
+     ]
+    },
+    {
+     "order": 8,
+     "r": [
+      "2Tim",
+      1,
+      5,
+      7
+     ],
+     "ref": "2Tim.1.5-7",
+     "title": "Timothy, and a spirit of power",
+     "framing": "Paul reminded Timothy of the unfeigned faith that dwelt first in his grandmother Lois and his mother Eunice, and wrote that God has not given us the spirit of fear, but of power, and of love, and of a sound mind. The Fear Not page tells Timothy's story in six parts.",
+     "sceneId": null,
+     "personIds": [
+      "timothy",
+      "lois",
+      "eunice",
+      "paul"
+     ],
+     "placeIds": [],
+     "existingContent": {
+      "id": "fear-not",
+      "route": "#/fear-not",
+      "data": "site/data/fear-not/fear-not.json",
+      "section": "timothyStory",
+      "entryIds": [
+       "timothy-eunice-lois",
+       "timothy-lystra",
+       "timothy-youth",
+       "timothy-infirmities",
+       "timothy-liberty",
+       "timothy-coworker"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "promise-of-the-messiah",
+   "title": "Promise of the Messiah",
+   "summary": "From the word spoken in Eden to the cross, follow promises traditionally read as pointing to the coming ruler.",
+   "steps": [
+    {
+     "order": 1,
+     "r": [
+      "Gen",
+      3,
+      15
+     ],
+     "ref": "Gen.3.15",
+     "title": "Enmity between the seeds",
+     "framing": "The Lord told the serpent, \"I will put enmity between thee and the woman, and between thy seed and her seed; it shall bruise thy head, and thou shalt bruise his heel.\" Christians have traditionally read this verse as a promise of Christ.",
+     "sceneId": "gen-2-eden",
+     "personIds": [
+      "adam",
+      "eve"
+     ],
+     "placeIds": [
+      "eden"
+     ],
+     "traditional": true,
+     "note": "The New Testament does not quote Gen.3.15; reading it as a promise of the Messiah is a traditional Christian interpretation."
+    },
+    {
+     "order": 2,
+     "r": [
+      "Gen",
+      12,
+      3
+     ],
+     "ref": "Gen.12.3",
+     "title": "All families of the earth blessed",
+     "framing": "The Lord promised Abram, \"in thee shall all families of the earth be blessed.\"",
+     "sceneId": "gen-12-call-of-abram",
+     "personIds": [
+      "abraham"
+     ],
+     "placeIds": []
+    },
+    {
+     "order": 3,
+     "r": [
+      "2Sam",
+      7,
+      12,
+      16
+     ],
+     "ref": "2Sam.7.12-16",
+     "title": "A throne established for ever",
+     "framing": "The Lord promised David that he would set up his seed after him and establish the throne of his kingdom for ever.",
+     "sceneId": null,
+     "personIds": [
+      "david",
+      "nathan"
+     ],
+     "placeIds": [
+      "jerusalem"
+     ]
+    },
+    {
+     "order": 4,
+     "r": [
+      "Isa",
+      7,
+      14
+     ],
+     "ref": "Isa.7.14",
+     "title": "A son called Immanuel",
+     "framing": "The Lord promised a sign: \"a virgin shall conceive, and bear a son, and shall call his name Immanuel.\"",
+     "sceneId": null,
+     "personIds": [
+      "isaiah"
+     ],
+     "placeIds": []
+    },
+    {
+     "order": 5,
+     "r": [
+      "Isa",
+      9,
+      6,
+      7
+     ],
+     "ref": "Isa.9.6-7",
+     "title": "Unto us a child is born",
+     "framing": "Isaiah spoke of a child born and a son given, who would sit on the throne of David, and \"of the increase of his government and peace there shall be no end.\"",
+     "sceneId": null,
+     "personIds": [
+      "isaiah"
+     ],
+     "placeIds": []
+    },
+    {
+     "order": 6,
+     "r": [
+      "Mic",
+      5,
+      2
+     ],
+     "ref": "Mic.5.2",
+     "title": "Out of Beth-lehem",
+     "framing": "Micah said that out of Beth-lehem Ephratah would come forth one \"that is to be ruler in Israel; whose goings forth have been from of old, from everlasting.\"",
+     "sceneId": null,
+     "personIds": [
+      "micah"
+     ],
+     "placeIds": [
+      "bethlehem"
+     ]
+    },
+    {
+     "order": 7,
+     "r": [
+      "Luke",
+      2,
+      10,
+      11
+     ],
+     "ref": "Luke.2.10-11",
+     "title": "A Saviour, which is Christ the Lord",
+     "framing": "The angel told the shepherds, \"unto you is born this day in the city of David a Saviour, which is Christ the Lord.\"",
+     "sceneId": "luke-2-nativity",
+     "personIds": [
+      "jesus",
+      "mary",
+      "joseph-husband"
+     ],
+     "placeIds": [
+      "bethlehem"
+     ]
+    },
+    {
+     "order": 8,
+     "r": [
+      "John",
+      19,
+      17,
+      18
+     ],
+     "ref": "John.19.17-18",
+     "title": "They crucified him",
+     "framing": "Bearing his cross, Jesus went to the place called Golgotha, where they crucified him, with two others on either side and Jesus in the midst.",
+     "sceneId": null,
+     "personIds": [
+      "jesus"
+     ],
+     "placeIds": [
+      "golgotha"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "faith-under-fire",
+   "title": "Faith Under Fire",
+   "summary": "Men and women who kept trusting God when loss, threats and prison came.",
+   "steps": [
+    {
+     "order": 1,
+     "r": [
+      "Job",
+      1,
+      20,
+      22
+     ],
+     "ref": "Job.1.20-22",
+     "title": "The Lord gave, and the Lord hath taken away",
+     "framing": "After losing his children and goods, Job worshipped and said, \"the Lord gave, and the Lord hath taken away; blessed be the name of the Lord.\" In all this Job sinned not.",
+     "sceneId": null,
+     "personIds": [
+      "job"
+     ],
+     "placeIds": [
+      "uz"
+     ]
+    },
+    {
+     "order": 2,
+     "r": [
+      "Dan",
+      3,
+      17,
+      18
+     ],
+     "ref": "Dan.3.17-18",
+     "title": "But if not",
+     "framing": "Shadrach, Meshach and Abed-nego told the king their God was able to deliver them from the furnace, \"But if not... we will not serve thy gods.\"",
+     "sceneId": "dan-3-fiery-furnace",
+     "personIds": [
+      "shadrach",
+      "meshach",
+      "abednego",
+      "nebuchadnezzar"
+     ],
+     "placeIds": [
+      "babylon"
+     ]
+    },
+    {
+     "order": 3,
+     "r": [
+      "Dan",
+      6,
+      10
+     ],
+     "ref": "Dan.6.10",
+     "title": "As he did aforetime",
+     "framing": "When Daniel knew the writing was signed, he still kneeled and prayed three times a day, as he did aforetime.",
+     "sceneId": "dan-6-daniel",
+     "personIds": [
+      "daniel"
+     ],
+     "placeIds": [
+      "babylon"
+     ]
+    },
+    {
+     "order": 4,
+     "r": [
+      "Hab",
+      3,
+      17,
+      18
+     ],
+     "ref": "Hab.3.17-18",
+     "title": "Yet I will rejoice",
+     "framing": "Habakkuk said that even if the fig tree did not blossom and the fields yielded no food, \"Yet I will rejoice in the Lord, I will joy in the God of my salvation.\"",
+     "sceneId": null,
+     "personIds": [],
+     "placeIds": []
+    },
+    {
+     "order": 5,
+     "r": [
+      "Acts",
+      5,
+      41,
+      42
+     ],
+     "ref": "Acts.5.41-42",
+     "title": "Counted worthy to suffer shame",
+     "framing": "The apostles left the council rejoicing that they were counted worthy to suffer shame for his name, and kept on teaching Jesus Christ every day, in the temple and in every house.",
+     "sceneId": null,
+     "personIds": [
+      "peter"
+     ],
+     "placeIds": [
+      "jerusalem"
+     ]
+    },
+    {
+     "order": 6,
+     "r": [
+      "Acts",
+      7,
+      59,
+      60
+     ],
+     "ref": "Acts.7.59-60",
+     "title": "Lord, lay not this sin to their charge",
+     "framing": "As he was stoned, Stephen called, \"Lord Jesus, receive my spirit,\" and asked that this sin not be laid to their charge.",
+     "sceneId": null,
+     "personIds": [
+      "stephen"
+     ],
+     "placeIds": [
+      "jerusalem"
+     ]
+    },
+    {
+     "order": 7,
+     "r": [
+      "Acts",
+      16,
+      25
+     ],
+     "ref": "Acts.16.25",
+     "title": "Prayers and praises at midnight",
+     "framing": "At midnight, after being beaten and put in the stocks, Paul and Silas prayed and sang praises to God, and the prisoners heard them.",
+     "sceneId": "acts-16-philippi-prison",
+     "personIds": [
+      "paul",
+      "silas"
+     ],
+     "placeIds": [
+      "philippi"
+     ]
+    },
+    {
+     "order": 8,
+     "r": [
+      "Rev",
+      2,
+      10
+     ],
+     "ref": "Rev.2.10",
+     "title": "Faithful unto death",
+     "framing": "The church in Smyrna was told, \"Fear none of those things which thou shalt suffer... be thou faithful unto death, and I will give thee a crown of life.\"",
+     "sceneId": null,
+     "personIds": [],
+     "placeIds": []
+    }
+   ]
+  },
+  {
+   "id": "women-of-faith",
+   "title": "Women of Faith",
+   "summary": "Women whose trust, courage and loyalty are recorded in Scripture.",
+   "steps": [
+    {
+     "order": 1,
+     "r": [
+      "Exod",
+      15,
+      20,
+      21
+     ],
+     "ref": "Exod.15.20-21",
+     "title": "Sing ye to the Lord",
+     "framing": "Miriam the prophetess took a timbrel, and the women followed her with timbrels and dances, as she called them to sing to the Lord, for he had triumphed gloriously.",
+     "sceneId": "exod-14-red-sea",
+     "personIds": [
+      "miriam"
+     ],
+     "placeIds": [
+      "red-sea"
+     ]
+    },
+    {
+     "order": 2,
+     "r": [
+      "Josh",
+      2,
+      9,
+      11
+     ],
+     "ref": "Josh.2.9-11",
+     "title": "The Lord your God, he is God",
+     "framing": "Rahab told the spies she knew the Lord had given them the land, and that \"the Lord your God, he is God in heaven above, and in earth beneath.\"",
+     "sceneId": null,
+     "personIds": [
+      "rahab"
+     ],
+     "placeIds": [
+      "jericho"
+     ]
+    },
+    {
+     "order": 3,
+     "r": [
+      "Judg",
+      4,
+      4,
+      7
+     ],
+     "ref": "Judg.4.4-7",
+     "title": "Deborah judged Israel",
+     "framing": "Deborah, a prophetess, judged Israel, and she called Barak and told him what the Lord God of Israel had commanded.",
+     "sceneId": "judg-4-5-deborah",
+     "personIds": [
+      "deborah",
+      "barak"
+     ],
+     "placeIds": []
+    },
+    {
+     "order": 4,
+     "r": [
+      "Ruth",
+      1,
+      16,
+      17
+     ],
+     "ref": "Ruth.1.16-17",
+     "title": "Thy people shall be my people",
+     "framing": "Ruth told Naomi, \"whither thou goest, I will go... thy people shall be my people, and thy God my God.\"",
+     "sceneId": "ruth-1-4-ruth",
+     "personIds": [
+      "ruth",
+      "naomi"
+     ],
+     "placeIds": []
+    },
+    {
+     "order": 5,
+     "r": [
+      "1Sam",
+      1,
+      27,
+      28
+     ],
+     "ref": "1Sam.1.27-28",
+     "title": "For this child I prayed",
+     "framing": "Hannah said, \"For this child I prayed; and the Lord hath given me my petition,\" and she lent him to the Lord.",
+     "sceneId": "1sam-1-3-samuel-call",
+     "personIds": [
+      "hannah",
+      "samuel"
+     ],
+     "placeIds": [
+      "shiloh"
+     ]
+    },
+    {
+     "order": 6,
+     "r": [
+      "Esth",
+      4,
+      14,
+      16
+     ],
+     "ref": "Esth.4.14-16",
+     "title": "If I perish, I perish",
+     "framing": "Esther called the Jews in Shushan to fast for her, and said she would go in to the king, though it was against the law: \"and if I perish, I perish.\"",
+     "sceneId": "esth-2-8-esther",
+     "personIds": [
+      "esther",
+      "mordecai"
+     ],
+     "placeIds": [
+      "susa"
+     ]
+    },
+    {
+     "order": 7,
+     "r": [
+      "Luke",
+      1,
+      38
+     ],
+     "ref": "Luke.1.38",
+     "title": "Be it unto me according to thy word",
+     "framing": "Mary answered the angel, \"Behold the handmaid of the Lord; be it unto me according to thy word.\"",
+     "sceneId": null,
+     "personIds": [
+      "mary"
+     ],
+     "placeIds": [
+      "nazareth"
+     ]
+    },
+    {
+     "order": 8,
+     "r": [
+      "John",
+      20,
+      16,
+      18
+     ],
+     "ref": "John.20.16-18",
+     "title": "I have seen the Lord",
+     "framing": "Jesus called her by name, \"Mary,\" and Mary Magdalene went and told the disciples that she had seen the Lord.",
+     "sceneId": "john-20-resurrection",
+     "personIds": [
+      "mary-magdalene",
+      "jesus"
+     ],
+     "placeIds": []
+    }
+   ]
+  },
+  {
+   "id": "kings-of-israel",
+   "title": "Kings of Israel",
+   "summary": "From the request for a king to the fall of the kingdoms, the reigns of Saul, David, Solomon and the kings who followed.",
+   "steps": [
+    {
+     "order": 1,
+     "r": [
+      "1Sam",
+      8,
+      6,
+      7
+     ],
+     "ref": "1Sam.8.6-7",
+     "title": "Give us a king",
+     "framing": "When the people asked Samuel for a king, the Lord said, \"they have not rejected thee, but they have rejected me, that I should not reign over them.\"",
+     "sceneId": null,
+     "personIds": [
+      "samuel"
+     ],
+     "placeIds": []
+    },
+    {
+     "order": 2,
+     "r": [
+      "1Sam",
+      10,
+      1
+     ],
+     "ref": "1Sam.10.1",
+     "title": "Saul anointed",
+     "framing": "Samuel poured oil on Saul's head and said the Lord had anointed him to be captain over his inheritance.",
+     "sceneId": null,
+     "personIds": [
+      "samuel",
+      "saul-king"
+     ],
+     "placeIds": []
+    },
+    {
+     "order": 3,
+     "r": [
+      "1Sam",
+      16,
+      12,
+      13
+     ],
+     "ref": "1Sam.16.12-13",
+     "title": "David anointed",
+     "framing": "The Lord said to Samuel, \"Arise, anoint him: for this is he,\" and the Spirit of the Lord came upon David from that day forward.",
+     "sceneId": "1sam-16-david-anointed",
+     "personIds": [
+      "samuel",
+      "david"
+     ],
+     "placeIds": [
+      "bethlehem"
+     ]
+    },
+    {
+     "order": 4,
+     "r": [
+      "2Sam",
+      5,
+      3,
+      4
+     ],
+     "ref": "2Sam.5.3-4",
+     "title": "King over Israel",
+     "framing": "The elders of Israel came to Hebron, and they anointed David king over Israel; he reigned forty years.",
+     "sceneId": null,
+     "personIds": [
+      "david"
+     ],
+     "placeIds": [
+      "hebron"
+     ]
+    },
+    {
+     "order": 5,
+     "r": [
+      "1Kgs",
+      3,
+      9
+     ],
+     "ref": "1Kgs.3.9",
+     "title": "An understanding heart",
+     "framing": "Solomon asked, \"Give therefore thy servant an understanding heart to judge thy people, that I may discern between good and bad.\"",
+     "sceneId": "1kgs-3-8-solomon",
+     "personIds": [
+      "solomon"
+     ],
+     "placeIds": [
+      "gibeon"
+     ]
+    },
+    {
+     "order": 6,
+     "r": [
+      "1Kgs",
+      12,
+      16
+     ],
+     "ref": "1Kgs.12.16",
+     "title": "The kingdom divided",
+     "framing": "When Rehoboam did not listen to them, the people said, \"What portion have we in David?\" and Israel departed to their tents.",
+     "sceneId": null,
+     "personIds": [
+      "rehoboam",
+      "jeroboam"
+     ],
+     "placeIds": [
+      "shechem"
+     ]
+    },
+    {
+     "order": 7,
+     "r": [
+      "2Kgs",
+      17,
+      6,
+      7
+     ],
+     "ref": "2Kgs.17.6-7",
+     "title": "Samaria falls",
+     "framing": "The king of Assyria took Samaria and carried Israel away into Assyria, because the children of Israel had sinned against the Lord their God.",
+     "sceneId": null,
+     "personIds": [
+      "hoshea-king"
+     ],
+     "placeIds": [
+      "samaria"
+     ]
+    },
+    {
+     "order": 8,
+     "r": [
+      "2Kgs",
+      18,
+      5,
+      6
+     ],
+     "ref": "2Kgs.18.5-6",
+     "title": "He trusted in the Lord",
+     "framing": "Hezekiah trusted in the Lord God of Israel, clave to him, and kept the commandments which the Lord commanded Moses.",
+     "sceneId": null,
+     "personIds": [
+      "hezekiah"
+     ],
+     "placeIds": [
+      "jerusalem"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pauls-journeys",
+   "title": "Paul's Journeys",
+   "summary": "From the road to Damascus to a hired house in Rome, follow Paul's travels in Acts.",
+   "steps": [
+    {
+     "order": 1,
+     "r": [
+      "Acts",
+      9,
+      3,
+      6
+     ],
+     "ref": "Acts.9.3-6",
+     "title": "The road to Damascus",
+     "framing": "Near Damascus a light from heaven shone round Saul, and he heard a voice saying, \"Saul, Saul, why persecutest thou me?\"",
+     "sceneId": "acts-9-damascus-road",
+     "personIds": [
+      "paul"
+     ],
+     "placeIds": [
+      "damascus"
+     ]
+    },
+    {
+     "order": 2,
+     "r": [
+      "Acts",
+      13,
+      2,
+      3
+     ],
+     "ref": "Acts.13.2-3",
+     "title": "Sent out from Antioch",
+     "framing": "As they ministered to the Lord and fasted, the Holy Ghost said, \"Separate me Barnabas and Saul for the work whereunto I have called them,\" and they were sent away.",
+     "sceneId": null,
+     "personIds": [
+      "paul",
+      "barnabas"
+     ],
+     "placeIds": [
+      "antioch"
+     ]
+    },
+    {
+     "order": 3,
+     "r": [
+      "Acts",
+      16,
+      9,
+      10
+     ],
+     "ref": "Acts.16.9-10",
+     "title": "Come over into Macedonia",
+     "framing": "In a night vision a man of Macedonia prayed Paul, \"Come over into Macedonia, and help us,\" and they set out.",
+     "sceneId": null,
+     "personIds": [
+      "paul"
+     ],
+     "placeIds": [
+      "troas",
+      "macedonia"
+     ]
+    },
+    {
+     "order": 4,
+     "r": [
+      "Acts",
+      17,
+      22,
+      23
+     ],
+     "ref": "Acts.17.22-23",
+     "title": "To the unknown god",
+     "framing": "In Athens Paul saw an altar inscribed \"TO THE UNKNOWN GOD\" and said, \"Whom therefore ye ignorantly worship, him declare I unto you.\"",
+     "sceneId": null,
+     "personIds": [
+      "paul"
+     ],
+     "placeIds": [
+      "athens"
+     ]
+    },
+    {
+     "order": 5,
+     "r": [
+      "Acts",
+      18,
+      1,
+      3
+     ],
+     "ref": "Acts.18.1-3",
+     "title": "Corinth",
+     "framing": "Paul came to Corinth and found Aquila and Priscilla; because he was of the same craft, he stayed and worked with them.",
+     "sceneId": null,
+     "personIds": [
+      "paul",
+      "aquila",
+      "priscilla"
+     ],
+     "placeIds": [
+      "corinth"
+     ]
+    },
+    {
+     "order": 6,
+     "r": [
+      "Acts",
+      19,
+      10
+     ],
+     "ref": "Acts.19.10",
+     "title": "Two years in Ephesus",
+     "framing": "Paul's teaching in Ephesus continued for two years, so that all who dwelt in Asia heard the word of the Lord Jesus, both Jews and Greeks.",
+     "sceneId": null,
+     "personIds": [
+      "paul"
+     ],
+     "placeIds": [
+      "ephesus"
+     ]
+    },
+    {
+     "order": 7,
+     "r": [
+      "Acts",
+      21,
+      13
+     ],
+     "ref": "Acts.21.13",
+     "title": "Ready to die at Jerusalem",
+     "framing": "Paul told those weeping for him, \"I am ready not to be bound only, but also to die at Jerusalem for the name of the Lord Jesus.\"",
+     "sceneId": null,
+     "personIds": [
+      "paul"
+     ],
+     "placeIds": [
+      "caesarea"
+     ]
+    },
+    {
+     "order": 8,
+     "r": [
+      "Acts",
+      28,
+      30,
+      31
+     ],
+     "ref": "Acts.28.30-31",
+     "title": "Two years in Rome",
+     "framing": "Paul lived two whole years in his own hired house, receiving all who came, proclaiming the kingdom of God with all confidence, no man forbidding him.",
+     "sceneId": null,
+     "personIds": [
+      "paul"
+     ],
+     "placeIds": [
+      "rome"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prodigal-hearts",
+   "title": "Prodigal Hearts",
+   "summary": "The father who ran to meet his returning son, and others who returned to the Lord and found mercy.",
+   "steps": [
+    {
+     "order": 1,
+     "r": [
+      "Luke",
+      15,
+      11,
+      13
+     ],
+     "ref": "Luke.15.11-13",
+     "title": "The far country",
+     "framing": "The younger son asked for his share of the goods, gathered all together, and journeyed to a far country, where he wasted his substance with riotous living.",
+     "sceneId": null,
+     "personIds": [
+      "jesus"
+     ],
+     "placeIds": []
+    },
+    {
+     "order": 2,
+     "r": [
+      "Luke",
+      15,
+      17,
+      19
+     ],
+     "ref": "Luke.15.17-19",
+     "title": "He came to himself",
+     "framing": "In hunger the son remembered his father's hired servants, and resolved to arise and go to his father and say, \"I have sinned against heaven, and before thee.\"",
+     "sceneId": null,
+     "personIds": [
+      "jesus"
+     ],
+     "placeIds": []
+    },
+    {
+     "order": 3,
+     "r": [
+      "Luke",
+      15,
+      20,
+      24
+     ],
+     "ref": "Luke.15.20-24",
+     "title": "The father ran",
+     "framing": "While the son was yet a great way off, his father saw him, had compassion, ran, and fell on his neck and kissed him.",
+     "sceneId": null,
+     "personIds": [
+      "jesus"
+     ],
+     "placeIds": []
+    },
+    {
+     "order": 4,
+     "r": [
+      "Luke",
+      15,
+      25,
+      32
+     ],
+     "ref": "Luke.15.25-32",
+     "title": "The elder brother",
+     "framing": "The elder son was angry and would not go in, so his father came out and intreated him, saying, \"thy brother was dead, and is alive again.\"",
+     "sceneId": null,
+     "personIds": [
+      "jesus"
+     ],
+     "placeIds": []
+    },
+    {
+     "order": 5,
+     "r": [
+      "Ps",
+      51,
+      1,
+      4
+     ],
+     "ref": "Ps.51.1-4",
+     "title": "Have mercy upon me, O God",
+     "framing": "In the psalm tied to Nathan's visit after David went in to Bath-sheba, David prayed, \"Have mercy upon me, O God, according to thy lovingkindness.\"",
+     "sceneId": null,
+     "personIds": [
+      "david",
+      "nathan"
+     ],
+     "placeIds": []
+    },
+    {
+     "order": 6,
+     "r": [
+      "Hos",
+      14,
+      1,
+      4
+     ],
+     "ref": "Hos.14.1-4",
+     "title": "O Israel, return",
+     "framing": "Hosea called Israel to return to the Lord, and the Lord promised, \"I will heal their backsliding, I will love them freely.\"",
+     "sceneId": null,
+     "personIds": [
+      "hosea"
+     ],
+     "placeIds": []
+    },
+    {
+     "order": 7,
+     "r": [
+      "Jonah",
+      3,
+      10
+     ],
+     "ref": "Jonah.3.10",
+     "title": "They turned from their evil way",
+     "framing": "God saw that the people of Nineveh turned from their evil way, and he did not bring the evil he had said he would.",
+     "sceneId": "jonah-1-jonah",
+     "personIds": [
+      "jonah"
+     ],
+     "placeIds": [
+      "nineveh"
+     ]
+    },
+    {
+     "order": 8,
+     "r": [
+      "John",
+      21,
+      15,
+      17
+     ],
+     "ref": "John.21.15-17",
+     "title": "Feed my sheep",
+     "framing": "Jesus asked Simon Peter three times, \"lovest thou me?\" and told him, \"Feed my lambs,\" \"Feed my sheep.\" Before this, Peter had denied Jesus three times (John.18.17, 25, 27).",
+     "sceneId": null,
+     "personIds": [
+      "peter",
+      "jesus"
+     ],
+     "placeIds": []
+    }
+   ]
+  },
+  {
+   "id": "covenant",
+   "title": "Covenant",
+   "summary": "God's covenants with Noah, Abraham, Israel and David, and the new covenant promised and spoken of by Jesus.",
+   "steps": [
+    {
+     "order": 1,
+     "r": [
+      "Gen",
+      9,
+      12,
+      13
+     ],
+     "ref": "Gen.9.12-13",
+     "title": "The bow in the cloud",
+     "framing": "God set his bow in the cloud as the token of the covenant between him and the earth, for perpetual generations.",
+     "sceneId": "gen-6-noah",
+     "personIds": [
+      "noah"
+     ],
+     "placeIds": []
+    },
+    {
+     "order": 2,
+     "r": [
+      "Gen",
+      15,
+      18
+     ],
+     "ref": "Gen.15.18",
+     "title": "A covenant with Abram",
+     "framing": "The Lord made a covenant with Abram, saying, \"Unto thy seed have I given this land, from the river of Egypt unto the great river, the river Euphrates.\"",
+     "sceneId": null,
+     "personIds": [
+      "abraham"
+     ],
+     "placeIds": []
+    },
+    {
+     "order": 3,
+     "r": [
+      "Gen",
+      17,
+      7
+     ],
+     "ref": "Gen.17.7",
+     "title": "An everlasting covenant",
+     "framing": "God said he would establish his covenant with Abraham and his seed after him for an everlasting covenant, \"to be a God unto thee, and to thy seed after thee.\"",
+     "sceneId": null,
+     "personIds": [
+      "abraham"
+     ],
+     "placeIds": []
+    },
+    {
+     "order": 4,
+     "r": [
+      "Exod",
+      24,
+      7,
+      8
+     ],
+     "ref": "Exod.24.7-8",
+     "title": "The blood of the covenant",
+     "framing": "The people answered, \"All that the Lord hath said will we do, and be obedient,\" and Moses sprinkled the blood, saying, \"Behold the blood of the covenant.\"",
+     "sceneId": null,
+     "personIds": [
+      "moses"
+     ],
+     "placeIds": [
+      "sinai"
+     ]
+    },
+    {
+     "order": 5,
+     "r": [
+      "2Sam",
+      7,
+      16
+     ],
+     "ref": "2Sam.7.16",
+     "title": "Thy throne established for ever",
+     "framing": "The Lord promised David, \"thine house and thy kingdom shall be established for ever before thee: thy throne shall be established for ever.\"",
+     "sceneId": null,
+     "personIds": [
+      "david",
+      "nathan"
+     ],
+     "placeIds": [
+      "jerusalem"
+     ]
+    },
+    {
+     "order": 6,
+     "r": [
+      "Jer",
+      31,
+      31,
+      33
+     ],
+     "ref": "Jer.31.31-33",
+     "title": "A new covenant",
+     "framing": "The Lord promised to make a new covenant with Israel and Judah, not like the one their fathers broke: \"I will put my law in their inward parts, and write it in their hearts.\"",
+     "sceneId": null,
+     "personIds": [
+      "jeremiah"
+     ],
+     "placeIds": []
+    },
+    {
+     "order": 7,
+     "r": [
+      "Luke",
+      22,
+      20
+     ],
+     "ref": "Luke.22.20",
+     "title": "The new testament in my blood",
+     "framing": "At supper Jesus took the cup and said, \"This cup is the new testament in my blood, which is shed for you.\"",
+     "sceneId": null,
+     "personIds": [
+      "jesus"
+     ],
+     "placeIds": [
+      "jerusalem"
+     ]
+    },
+    {
+     "order": 8,
+     "r": [
+      "Heb",
+      8,
+      6,
+      8
+     ],
+     "ref": "Heb.8.6-8",
+     "title": "The mediator of a better covenant",
+     "framing": "Hebrews says Christ is \"the mediator of a better covenant, which was established upon better promises,\" and quotes the promise of a new covenant.",
+     "sceneId": null,
+     "personIds": [
+      "jesus"
+     ],
+     "placeIds": []
+    }
+   ]
+  },
+  {
+   "id": "prayer-warriors",
+   "title": "Prayer Warriors",
+   "summary": "People who brought their pleas, confessions and thanks to God, and Jesus teaching his disciples to pray.",
+   "steps": [
+    {
+     "order": 1,
+     "r": [
+      "Gen",
+      18,
+      23,
+      25
+     ],
+     "ref": "Gen.18.23-25",
+     "title": "Abraham pleads for Sodom",
+     "framing": "Abraham drew near and asked, \"Wilt thou also destroy the righteous with the wicked?\" and said, \"Shall not the Judge of all the earth do right?\"",
+     "sceneId": "gen-18-19-sodom",
+     "personIds": [
+      "abraham"
+     ],
+     "placeIds": [
+      "sodom"
+     ]
+    },
+    {
+     "order": 2,
+     "r": [
+      "Exod",
+      32,
+      31,
+      32
+     ],
+     "ref": "Exod.32.31-32",
+     "title": "Moses pleads for Israel",
+     "framing": "Moses returned to the Lord, confessed that the people had made gods of gold, and pleaded, \"Yet now, if thou wilt forgive their sin—.\"",
+     "sceneId": "exod-19-32-sinai-golden-calf",
+     "personIds": [
+      "moses"
+     ],
+     "placeIds": [
+      "sinai"
+     ]
+    },
+    {
+     "order": 3,
+     "r": [
+      "1Sam",
+      1,
+      10,
+      11
+     ],
+     "ref": "1Sam.1.10-11",
+     "title": "Hannah's prayer",
+     "framing": "In bitterness of soul Hannah prayed to the Lord and wept sore, vowing that if he gave her a son, she would give him to the Lord all his life.",
+     "sceneId": "1sam-1-3-samuel-call",
+     "personIds": [
+      "hannah"
+     ],
+     "placeIds": [
+      "shiloh"
+     ]
+    },
+    {
+     "order": 4,
+     "r": [
+      "1Kgs",
+      18,
+      36,
+      37
+     ],
+     "ref": "1Kgs.18.36-37",
+     "title": "Hear me, O Lord",
+     "framing": "At the evening sacrifice Elijah prayed, \"let it be known this day that thou art God in Israel,\" and asked the Lord to hear him.",
+     "sceneId": "1kgs-18-elijah-carmel",
+     "personIds": [
+      "elijah"
+     ],
+     "placeIds": [
+      "carmel"
+     ]
+    },
+    {
+     "order": 5,
+     "r": [
+      "Dan",
+      6,
+      10
+     ],
+     "ref": "Dan.6.10",
+     "title": "Three times a day",
+     "framing": "Daniel kneeled in his chamber, with windows open toward Jerusalem, three times a day, and prayed and gave thanks, as he did aforetime.",
+     "sceneId": "dan-6-daniel",
+     "personIds": [
+      "daniel"
+     ],
+     "placeIds": [
+      "babylon"
+     ]
+    },
+    {
+     "order": 6,
+     "r": [
+      "Neh",
+      1,
+      4,
+      6
+     ],
+     "ref": "Neh.1.4-6",
+     "title": "Nehemiah weeps and prays",
+     "framing": "When Nehemiah heard of Jerusalem's distress, he sat down and wept, mourned, fasted and prayed before the God of heaven.",
+     "sceneId": null,
+     "personIds": [
+      "nehemiah"
+     ],
+     "placeIds": [
+      "susa"
+     ]
+    },
+    {
+     "order": 7,
+     "r": [
+      "Matt",
+      6,
+      9,
+      10
+     ],
+     "ref": "Matt.6.9-10",
+     "title": "After this manner pray ye",
+     "framing": "Jesus taught his disciples to pray, \"Our Father which art in heaven, Hallowed be thy name. Thy kingdom come. Thy will be done.\"",
+     "sceneId": null,
+     "personIds": [
+      "jesus"
+     ],
+     "placeIds": []
+    },
+    {
+     "order": 8,
+     "r": [
+      "Luke",
+      22,
+      41,
+      42
+     ],
+     "ref": "Luke.22.41-42",
+     "title": "Not my will, but thine",
+     "framing": "Jesus kneeled down and prayed, \"Father, if thou be willing, remove this cup from me: nevertheless not my will, but thine, be done.\"",
+     "sceneId": null,
+     "personIds": [
+      "jesus"
+     ],
+     "placeIds": [
+      "mount-of-olives"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resurrection-and-hope",
+   "title": "Resurrection & Hope",
+   "summary": "From Job's words about his redeemer to the empty tomb and the promise of a day with no more death.",
+   "steps": [
+    {
+     "order": 1,
+     "r": [
+      "Job",
+      19,
+      25,
+      26
+     ],
+     "ref": "Job.19.25-26",
+     "title": "My redeemer liveth",
+     "framing": "Job said, \"I know that my redeemer liveth, and that he shall stand at the latter day upon the earth,\" and \"in my flesh shall I see God.\"",
+     "sceneId": null,
+     "personIds": [
+      "job"
+     ],
+     "placeIds": [
+      "uz"
+     ],
+     "disputed": true,
+     "note": "Whether Job.19.25-26 speaks of bodily resurrection is debated."
+    },
+    {
+     "order": 2,
+     "r": [
+      "Isa",
+      26,
+      19
+     ],
+     "ref": "Isa.26.19",
+     "title": "Awake and sing",
+     "framing": "Isaiah said, \"Thy dead men shall live, together with my dead body shall they arise. Awake and sing, ye that dwell in dust.\"",
+     "sceneId": null,
+     "personIds": [
+      "isaiah"
+     ],
+     "placeIds": []
+    },
+    {
+     "order": 3,
+     "r": [
+      "Ezek",
+      37,
+      12,
+      14
+     ],
+     "ref": "Ezek.37.12-14",
+     "title": "I will open your graves",
+     "framing": "The Lord told Ezekiel to say to his people, \"I will open your graves, and cause you to come up out of your graves,\" and would put his spirit in them. The Lord explains that the bones are the whole house of Israel (Ezek.37.11).",
+     "sceneId": null,
+     "personIds": [
+      "ezekiel"
+     ],
+     "placeIds": []
+    },
+    {
+     "order": 4,
+     "r": [
+      "Dan",
+      12,
+      2
+     ],
+     "ref": "Dan.12.2",
+     "title": "Many that sleep shall awake",
+     "framing": "Daniel was told that many who sleep in the dust of the earth shall awake, some to everlasting life, and some to shame and everlasting contempt.",
+     "sceneId": null,
+     "personIds": [
+      "daniel"
+     ],
+     "placeIds": []
+    },
+    {
+     "order": 5,
+     "r": [
+      "John",
+      11,
+      25,
+      26
+     ],
+     "ref": "John.11.25-26",
+     "title": "I am the resurrection, and the life",
+     "framing": "Jesus said to Martha, \"I am the resurrection, and the life: he that believeth in me, though he were dead, yet shall he live.\"",
+     "sceneId": "john-11-lazarus",
+     "personIds": [
+      "jesus",
+      "martha",
+      "lazarus"
+     ],
+     "placeIds": [
+      "bethany"
+     ]
+    },
+    {
+     "order": 6,
+     "r": [
+      "Matt",
+      28,
+      5,
+      6
+     ],
+     "ref": "Matt.28.5-6",
+     "title": "He is risen",
+     "framing": "The angel told the women, \"Fear not ye: for I know that ye seek Jesus, which was crucified. He is not here: for he is risen, as he said.\"",
+     "sceneId": "john-20-resurrection",
+     "personIds": [
+      "jesus"
+     ],
+     "placeIds": []
+    },
+    {
+     "order": 7,
+     "r": [
+      "1Cor",
+      15,
+      20,
+      22
+     ],
+     "ref": "1Cor.15.20-22",
+     "title": "The firstfruits of them that slept",
+     "framing": "Paul wrote, \"now is Christ risen from the dead, and become the firstfruits of them that slept,\" and \"in Christ shall all be made alive.\"",
+     "sceneId": null,
+     "personIds": [
+      "paul"
+     ],
+     "placeIds": [
+      "corinth"
+     ]
+    },
+    {
+     "order": 8,
+     "r": [
+      "Rev",
+      21,
+      4
+     ],
+     "ref": "Rev.21.4",
+     "title": "No more death",
+     "framing": "John saw that God shall wipe away all tears, and \"there shall be no more death, neither sorrow, nor crying, neither shall there be any more pain.\"",
+     "sceneId": "rev-21-new-jerusalem",
+     "personIds": [
+      "john"
+     ],
+     "placeIds": []
+    }
+   ]
+  }
+ ]
+}

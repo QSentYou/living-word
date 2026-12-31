@@ -332,6 +332,11 @@ export function emit(event, data) {
   } else if (ev === 'votd:opened' || ev === 'votdopened') {
     const day = d.date || todayKey();
     if (!st.votdDays.includes(day)) { st.votdDays.push(day); changed = true; }
+  } else if (ev === 'journey-complete' || ev === 'plan-complete') {
+    const key = ev === 'journey-complete' ? 'journeysCompleted' : 'plansCompleted';
+    if (!Array.isArray(st[key])) st[key] = [];
+    if (d.id && !st[key].includes(d.id)) { st[key].push(d.id); changed = true; }
+
   }
 
   if (changed) {

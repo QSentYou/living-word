@@ -1,0 +1,30 @@
+{
+ "schema": "lw-journeys/1",
+ "journeys": [
+  {
+   "id": "fear-not",
+   "file": "data/journeys/fear-not.json",
+   "reviewed": true,
+   "source": "converted-fear-not"
+  }
+ ],
+ "themes": {
+  "source": "data/threads/follow-the-thread.json"
+ },
+ "plans": {
+  "source": "data/study/sets.json"
+ },
+ "timothy": {
+  "reviewed": true,
+  "status": "Apollos PASS rev3 (REVIEW-JOURNEYS.md caff9c73)",
+  "journeys": "data/journeys/timothy/journeys.json",
+  "themes": "data/journeys/timothy/themes.json",
+  "plans": "data/journeys/timothy/plans.json",
+  "approved": {
+   "journeys": [],
+   "themes": [],
+   "plans": []
+  },
+  "note": "Timothy content pack 1.0.0. Loads only when timothy.reviewed is true, or per-id via approved lists. Local preview: localStorage lw.journeys.preview = '1'. When the Timothy fear-not journey loads it replaces the converted Fear Not journey; its last step shows the six Timothy story entries from data/fear-not/fear-not.json."
+ }
+}

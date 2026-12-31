@@ -1,0 +1,1453 @@
+{
+ "id": "themes",
+ "title": "Themes",
+ "version": "1.0.2",
+ "revision": 3,
+ "translation": "kjv",
+ "primaryReferenceField": "r",
+ "refFormat": "Primary reference field is the array 'r'; the equivalent string 'ref' or 'refs' is Book.chapter.verse (book ids from site/data/books.json); ranges Book.chapter.start-end within one chapter; a whole chapter is Book.chapter. 'r' gives the same ref as the array form used by the app's plans in site/data/study/sets.json, e.g. [\"Gen\",3,14,15] or [\"Gen\",1].",
+ "themes": [
+  {
+   "id": "courage",
+   "title": "Courage",
+   "keyVerses": [
+    {
+     "r": [
+      "Deut",
+      31,
+      6
+     ],
+     "ref": "Deut.31.6",
+     "label": "Moses to all Israel: be strong and of a good courage"
+    },
+    {
+     "r": [
+      "Josh",
+      1,
+      9
+     ],
+     "ref": "Josh.1.9",
+     "label": "The Lord thy God is with thee"
+    },
+    {
+     "r": [
+      "1Chr",
+      28,
+      20
+     ],
+     "ref": "1Chr.28.20",
+     "label": "David charges Solomon"
+    },
+    {
+     "r": [
+      "Ps",
+      27,
+      14
+     ],
+     "ref": "Ps.27.14",
+     "label": "Wait on the Lord"
+    },
+    {
+     "r": [
+      "Ps",
+      31,
+      24
+     ],
+     "ref": "Ps.31.24",
+     "label": "He shall strengthen your heart"
+    },
+    {
+     "r": [
+      "Prov",
+      28,
+      1
+     ],
+     "ref": "Prov.28.1",
+     "label": "Bold as a lion"
+    },
+    {
+     "r": [
+      "Isa",
+      41,
+      10
+     ],
+     "ref": "Isa.41.10",
+     "label": "Fear thou not"
+    },
+    {
+     "r": [
+      "1Cor",
+      16,
+      13
+     ],
+     "ref": "1Cor.16.13",
+     "label": "Quit you like men, be strong"
+    },
+    {
+     "r": [
+      "Eph",
+      6,
+      10
+     ],
+     "ref": "Eph.6.10",
+     "label": "Be strong in the Lord"
+    },
+    {
+     "r": [
+      "2Tim",
+      1,
+      7
+     ],
+     "ref": "2Tim.1.7",
+     "label": "A spirit of power"
+    }
+   ],
+   "people": [
+    {
+     "id": "joshua",
+     "name": "Joshua"
+    },
+    {
+     "id": "david",
+     "name": "David"
+    },
+    {
+     "id": "solomon",
+     "name": "Solomon"
+    },
+    {
+     "id": "paul",
+     "name": "Paul"
+    },
+    {
+     "id": "timothy",
+     "name": "Timothy"
+    }
+   ],
+   "connects": "Before Israel entered the land, Moses told the people to be strong and of a good courage, for the Lord would go with them (Deut.31.6), and the Lord gave Joshua the same charge (Josh.1.9). David gave Solomon the same charge for building the house of the Lord (1Chr.28.20), and the Psalms join courage with waiting on the Lord (Ps.27.14). In the New Testament Paul calls believers to be strong in the Lord and writes that God has not given us the spirit of fear, but of power, love and a sound mind (Eph.6.10; 2Tim.1.7)."
+  },
+  {
+   "id": "forgiveness",
+   "title": "Forgiveness",
+   "keyVerses": [
+    {
+     "r": [
+      "Gen",
+      50,
+      21
+     ],
+     "ref": "Gen.50.21",
+     "label": "Joseph comforts his brothers"
+    },
+    {
+     "r": [
+      "Ps",
+      103,
+      12
+     ],
+     "ref": "Ps.103.12",
+     "label": "As far as the east is from the west"
+    },
+    {
+     "r": [
+      "Isa",
+      55,
+      7
+     ],
+     "ref": "Isa.55.7",
+     "label": "He will abundantly pardon"
+    },
+    {
+     "r": [
+      "Matt",
+      6,
+      14,
+      15
+     ],
+     "ref": "Matt.6.14-15",
+     "label": "If ye forgive men"
+    },
+    {
+     "r": [
+      "Matt",
+      18,
+      21,
+      22
+     ],
+     "ref": "Matt.18.21-22",
+     "label": "Seventy times seven"
+    },
+    {
+     "r": [
+      "Mark",
+      11,
+      25
+     ],
+     "ref": "Mark.11.25",
+     "label": "When ye stand praying, forgive"
+    },
+    {
+     "r": [
+      "Luke",
+      23,
+      34
+     ],
+     "ref": "Luke.23.34",
+     "label": "Father, forgive them"
+    },
+    {
+     "r": [
+      "Eph",
+      4,
+      32
+     ],
+     "ref": "Eph.4.32",
+     "label": "Forgiving one another"
+    },
+    {
+     "r": [
+      "Col",
+      3,
+      13
+     ],
+     "ref": "Col.3.13",
+     "label": "Even as Christ forgave you"
+    }
+   ],
+   "people": [
+    {
+     "id": "joseph",
+     "name": "Joseph"
+    },
+    {
+     "id": "david",
+     "name": "David"
+    },
+    {
+     "id": "peter",
+     "name": "Peter"
+    },
+    {
+     "id": "jesus",
+     "name": "Jesus"
+    },
+    {
+     "id": "paul",
+     "name": "Paul"
+    }
+   ],
+   "connects": "Joseph's brothers asked his forgiveness, and he comforted them and spoke kindly to them (Gen.50.17-21). The Psalms and prophets speak of God removing transgressions and abundantly pardoning those who return (Ps.103.12; Isa.55.7). Jesus taught his disciples to forgive others and prayed from the cross, \"Father, forgive them\" (Matt.6.14; Luke.23.34). Paul tells believers to forgive one another, even as Christ forgave them (Eph.4.32; Col.3.13)."
+  },
+  {
+   "id": "covenant",
+   "title": "Covenant",
+   "keyVerses": [
+    {
+     "r": [
+      "Gen",
+      9,
+      9
+     ],
+     "ref": "Gen.9.9",
+     "label": "God's covenant with Noah"
+    },
+    {
+     "r": [
+      "Gen",
+      17,
+      7
+     ],
+     "ref": "Gen.17.7",
+     "label": "An everlasting covenant with Abraham"
+    },
+    {
+     "r": [
+      "Exod",
+      19,
+      5
+     ],
+     "ref": "Exod.19.5",
+     "label": "If ye will keep my covenant"
+    },
+    {
+     "r": [
+      "Deut",
+      7,
+      9
+     ],
+     "ref": "Deut.7.9",
+     "label": "The faithful God, which keepeth covenant"
+    },
+    {
+     "r": [
+      "2Sam",
+      23,
+      5
+     ],
+     "ref": "2Sam.23.5",
+     "label": "An everlasting covenant with David"
+    },
+    {
+     "r": [
+      "Ps",
+      89,
+      34
+     ],
+     "ref": "Ps.89.34",
+     "label": "My covenant will I not break"
+    },
+    {
+     "r": [
+      "Jer",
+      31,
+      33
+     ],
+     "ref": "Jer.31.33",
+     "label": "A new covenant promised"
+    },
+    {
+     "r": [
+      "Luke",
+      22,
+      20
+     ],
+     "ref": "Luke.22.20",
+     "label": "The new testament in my blood"
+    },
+    {
+     "r": [
+      "Heb",
+      8,
+      10
+     ],
+     "ref": "Heb.8.10",
+     "label": "My laws written in their hearts"
+    }
+   ],
+   "people": [
+    {
+     "id": "noah",
+     "name": "Noah"
+    },
+    {
+     "id": "abraham",
+     "name": "Abraham"
+    },
+    {
+     "id": "moses",
+     "name": "Moses"
+    },
+    {
+     "id": "david",
+     "name": "David"
+    },
+    {
+     "id": "jeremiah",
+     "name": "Jeremiah"
+    },
+    {
+     "id": "jesus",
+     "name": "Jesus"
+    }
+   ],
+   "connects": "God established his covenant with Noah and every living creature (Gen.9.9-10), and with Abraham and his seed, promising to be a God unto them (Gen.17.7). At Sinai the Lord tied his covenant with Israel to obeying his voice (Exod.19.5), and Moses called him the faithful God who keeps covenant (Deut.7.9). Jeremiah promised a new covenant in which God would write his law on their hearts (Jer.31.33), and at supper Jesus called the cup \"the new testament in my blood\" (Luke.22.20)."
+  },
+  {
+   "id": "grace",
+   "title": "Grace",
+   "keyVerses": [
+    {
+     "r": [
+      "Gen",
+      6,
+      8
+     ],
+     "ref": "Gen.6.8",
+     "label": "Noah found grace"
+    },
+    {
+     "r": [
+      "Exod",
+      34,
+      6
+     ],
+     "ref": "Exod.34.6",
+     "label": "Merciful and gracious"
+    },
+    {
+     "r": [
+      "Ps",
+      84,
+      11
+     ],
+     "ref": "Ps.84.11",
+     "label": "The Lord will give grace and glory"
+    },
+    {
+     "r": [
+      "Ps",
+      86,
+      15
+     ],
+     "ref": "Ps.86.15",
+     "label": "A God full of compassion, and gracious"
+    },
+    {
+     "r": [
+      "John",
+      1,
+      14
+     ],
+     "ref": "John.1.14",
+     "label": "Full of grace and truth"
+    },
+    {
+     "r": [
+      "John",
+      1,
+      16,
+      17
+     ],
+     "ref": "John.1.16-17",
+     "label": "Grace and truth came by Jesus Christ"
+    },
+    {
+     "r": [
+      "Acts",
+      15,
+      11
+     ],
+     "ref": "Acts.15.11",
+     "label": "Through the grace of the Lord Jesus"
+    },
+    {
+     "r": [
+      "Rom",
+      5,
+      20,
+      21
+     ],
+     "ref": "Rom.5.20-21",
+     "label": "Grace did much more abound"
+    },
+    {
+     "r": [
+      "2Cor",
+      12,
+      9
+     ],
+     "ref": "2Cor.12.9",
+     "label": "My grace is sufficient for thee"
+    },
+    {
+     "r": [
+      "Eph",
+      2,
+      8
+     ],
+     "ref": "Eph.2.8",
+     "label": "By grace are ye saved through faith"
+    }
+   ],
+   "people": [
+    {
+     "id": "noah",
+     "name": "Noah"
+    },
+    {
+     "id": "moses",
+     "name": "Moses"
+    },
+    {
+     "id": "david",
+     "name": "David"
+    },
+    {
+     "id": "jesus",
+     "name": "Jesus"
+    },
+    {
+     "id": "paul",
+     "name": "Paul"
+    }
+   ],
+   "connects": "Noah found grace in the eyes of the Lord (Gen.6.8), and the Lord proclaimed himself \"merciful and gracious, longsuffering, and abundant in goodness and truth\" (Exod.34.6). John's Gospel says the Word dwelt among us \"full of grace and truth,\" and that grace and truth came by Jesus Christ (John.1.14-17). Paul writes that where sin abounded, grace did much more abound, and that salvation is by grace through faith, the gift of God (Rom.5.20; Eph.2.8)."
+  },
+  {
+   "id": "prayer",
+   "title": "Prayer",
+   "keyVerses": [
+    {
+     "r": [
+      "Gen",
+      32,
+      26
+     ],
+     "ref": "Gen.32.26",
+     "label": "I will not let thee go"
+    },
+    {
+     "r": [
+      "1Kgs",
+      18,
+      36,
+      37
+     ],
+     "ref": "1Kgs.18.36-37",
+     "label": "Elijah prays on Carmel"
+    },
+    {
+     "r": [
+      "2Chr",
+      7,
+      14
+     ],
+     "ref": "2Chr.7.14",
+     "label": "Humble themselves, and pray"
+    },
+    {
+     "r": [
+      "Ps",
+      55,
+      17
+     ],
+     "ref": "Ps.55.17",
+     "label": "Evening, and morning, and at noon"
+    },
+    {
+     "r": [
+      "Dan",
+      6,
+      10
+     ],
+     "ref": "Dan.6.10",
+     "label": "Three times a day"
+    },
+    {
+     "r": [
+      "Jonah",
+      2,
+      1
+     ],
+     "ref": "Jonah.2.1",
+     "label": "Out of the fish's belly"
+    },
+    {
+     "r": [
+      "Matt",
+      6,
+      9
+     ],
+     "ref": "Matt.6.9",
+     "label": "After this manner therefore pray ye"
+    },
+    {
+     "r": [
+      "Luke",
+      18,
+      1
+     ],
+     "ref": "Luke.18.1",
+     "label": "Always to pray, and not to faint"
+    },
+    {
+     "r": [
+      "Acts",
+      12,
+      5
+     ],
+     "ref": "Acts.12.5",
+     "label": "Prayer without ceasing"
+    },
+    {
+     "r": [
+      "Phil",
+      4,
+      6
+     ],
+     "ref": "Phil.4.6",
+     "label": "By prayer and supplication with thanksgiving"
+    }
+   ],
+   "people": [
+    {
+     "id": "jacob",
+     "name": "Jacob"
+    },
+    {
+     "id": "elijah",
+     "name": "Elijah"
+    },
+    {
+     "id": "daniel",
+     "name": "Daniel"
+    },
+    {
+     "id": "jonah",
+     "name": "Jonah"
+    },
+    {
+     "id": "jesus",
+     "name": "Jesus"
+    },
+    {
+     "id": "peter",
+     "name": "Peter"
+    },
+    {
+     "id": "paul",
+     "name": "Paul"
+    }
+   ],
+   "connects": "Jacob held on and said, \"I will not let thee go, except thou bless me\" (Gen.32.26), and Elijah prayed on Carmel that the people would know the Lord is God (1Kgs.18.36-37). Daniel prayed three times a day even when the writing against prayer was signed (Dan.6.10). Jesus taught his disciples how to pray and told a parable so that they would always pray and not faint (Matt.6.9; Luke.18.1), and Paul urged prayer with thanksgiving in every thing (Phil.4.6)."
+  },
+  {
+   "id": "faith",
+   "title": "Faith",
+   "keyVerses": [
+    {
+     "r": [
+      "Gen",
+      15,
+      6
+     ],
+     "ref": "Gen.15.6",
+     "label": "He believed in the Lord"
+    },
+    {
+     "r": [
+      "Ps",
+      37,
+      5
+     ],
+     "ref": "Ps.37.5",
+     "label": "Trust also in him"
+    },
+    {
+     "r": [
+      "Prov",
+      3,
+      5
+     ],
+     "ref": "Prov.3.5",
+     "label": "Trust in the Lord with all thine heart"
+    },
+    {
+     "r": [
+      "Isa",
+      26,
+      3
+     ],
+     "ref": "Isa.26.3",
+     "label": "Because he trusteth in thee"
+    },
+    {
+     "r": [
+      "Hab",
+      2,
+      4
+     ],
+     "ref": "Hab.2.4",
+     "label": "The just shall live by his faith"
+    },
+    {
+     "r": [
+      "Matt",
+      9,
+      29
+     ],
+     "ref": "Matt.9.29",
+     "label": "According to your faith"
+    },
+    {
+     "r": [
+      "Mark",
+      11,
+      22
+     ],
+     "ref": "Mark.11.22",
+     "label": "Have faith in God"
+    },
+    {
+     "r": [
+      "Rom",
+      10,
+      17
+     ],
+     "ref": "Rom.10.17",
+     "label": "Faith cometh by hearing"
+    },
+    {
+     "r": [
+      "2Cor",
+      5,
+      7
+     ],
+     "ref": "2Cor.5.7",
+     "label": "We walk by faith, not by sight"
+    },
+    {
+     "r": [
+      "Heb",
+      11,
+      1
+     ],
+     "ref": "Heb.11.1",
+     "label": "The substance of things hoped for"
+    }
+   ],
+   "people": [
+    {
+     "id": "abraham",
+     "name": "Abraham"
+    },
+    {
+     "id": "david",
+     "name": "David"
+    },
+    {
+     "id": "solomon",
+     "name": "Solomon"
+    },
+    {
+     "id": "habakkuk",
+     "name": "Habakkuk"
+    },
+    {
+     "id": "jesus",
+     "name": "Jesus"
+    },
+    {
+     "id": "paul",
+     "name": "Paul"
+    }
+   ],
+   "connects": "Abram believed in the Lord, and he counted it to him for righteousness (Gen.15.6). Proverbs calls for trust in the Lord with all the heart (Prov.3.5), and Habakkuk says the just shall live by his faith (Hab.2.4). Jesus told his disciples, \"Have faith in God\" (Mark.11.22), and Hebrews describes faith as \"the substance of things hoped for, the evidence of things not seen\" (Heb.11.1)."
+  },
+  {
+   "id": "love",
+   "title": "Love",
+   "keyVerses": [
+    {
+     "r": [
+      "Lev",
+      19,
+      18
+     ],
+     "ref": "Lev.19.18",
+     "label": "Love thy neighbour as thyself"
+    },
+    {
+     "r": [
+      "Deut",
+      6,
+      5
+     ],
+     "ref": "Deut.6.5",
+     "label": "Love the Lord thy God"
+    },
+    {
+     "r": [
+      "Jer",
+      31,
+      3
+     ],
+     "ref": "Jer.31.3",
+     "label": "An everlasting love"
+    },
+    {
+     "r": [
+      "Hos",
+      11,
+      4
+     ],
+     "ref": "Hos.11.4",
+     "label": "Bands of love"
+    },
+    {
+     "r": [
+      "Matt",
+      22,
+      37,
+      39
+     ],
+     "ref": "Matt.22.37-39",
+     "label": "The first and great commandment"
+    },
+    {
+     "r": [
+      "John",
+      3,
+      16
+     ],
+     "ref": "John.3.16",
+     "label": "God so loved the world"
+    },
+    {
+     "r": [
+      "John",
+      13,
+      34,
+      35
+     ],
+     "ref": "John.13.34-35",
+     "label": "Love one another"
+    },
+    {
+     "r": [
+      "Rom",
+      8,
+      38,
+      39
+     ],
+     "ref": "Rom.8.38-39",
+     "label": "Nothing can separate us from the love of God"
+    },
+    {
+     "r": [
+      "1Cor",
+      13,
+      4,
+      7
+     ],
+     "ref": "1Cor.13.4-7",
+     "label": "Charity suffereth long"
+    },
+    {
+     "r": [
+      "1John",
+      4,
+      8
+     ],
+     "ref": "1John.4.8",
+     "label": "God is love"
+    }
+   ],
+   "people": [
+    {
+     "id": "moses",
+     "name": "Moses"
+    },
+    {
+     "id": "jeremiah",
+     "name": "Jeremiah"
+    },
+    {
+     "id": "hosea",
+     "name": "Hosea"
+    },
+    {
+     "id": "jesus",
+     "name": "Jesus"
+    },
+    {
+     "id": "paul",
+     "name": "Paul"
+    },
+    {
+     "id": "john",
+     "name": "John"
+    }
+   ],
+   "connects": "The law called Israel to love the Lord with all the heart and to love one's neighbour as oneself (Deut.6.5; Lev.19.18). The prophets speak of the Lord's everlasting love and of his drawing his people with bands of love (Jer.31.3; Hos.11.4). Jesus named love for God and neighbour as the great commandments and gave a new commandment to love one another (Matt.22.37-39; John.13.34). John writes that God is love, and \"we love him, because he first loved us\" (1John.4.8, 19)."
+  },
+  {
+   "id": "justice",
+   "title": "Justice",
+   "keyVerses": [
+    {
+     "r": [
+      "Deut",
+      16,
+      20
+     ],
+     "ref": "Deut.16.20",
+     "label": "That which is altogether just"
+    },
+    {
+     "r": [
+      "Ps",
+      89,
+      14
+     ],
+     "ref": "Ps.89.14",
+     "label": "Justice and judgment are the habitation of thy throne"
+    },
+    {
+     "r": [
+      "Prov",
+      21,
+      15
+     ],
+     "ref": "Prov.21.15",
+     "label": "Joy to the just to do judgment"
+    },
+    {
+     "r": [
+      "Isa",
+      1,
+      17
+     ],
+     "ref": "Isa.1.17",
+     "label": "Seek judgment, relieve the oppressed"
+    },
+    {
+     "r": [
+      "Amos",
+      5,
+      24
+     ],
+     "ref": "Amos.5.24",
+     "label": "Let judgment run down as waters"
+    },
+    {
+     "r": [
+      "Mic",
+      6,
+      8
+     ],
+     "ref": "Mic.6.8",
+     "label": "Do justly, and love mercy"
+    },
+    {
+     "r": [
+      "Zech",
+      7,
+      9
+     ],
+     "ref": "Zech.7.9",
+     "label": "Execute true judgment"
+    },
+    {
+     "r": [
+      "Matt",
+      23,
+      23
+     ],
+     "ref": "Matt.23.23",
+     "label": "Judgment, mercy, and faith"
+    },
+    {
+     "r": [
+      "Col",
+      4,
+      1
+     ],
+     "ref": "Col.4.1",
+     "label": "That which is just and equal"
+    }
+   ],
+   "people": [
+    {
+     "id": "moses",
+     "name": "Moses"
+    },
+    {
+     "id": "isaiah",
+     "name": "Isaiah"
+    },
+    {
+     "id": "amos",
+     "name": "Amos"
+    },
+    {
+     "id": "micah",
+     "name": "Micah"
+    },
+    {
+     "id": "jesus",
+     "name": "Jesus"
+    },
+    {
+     "id": "paul",
+     "name": "Paul"
+    }
+   ],
+   "connects": "The law told Israel to follow what is altogether just (Deut.16.20), and the Psalms say justice and judgment are the habitation of God's throne (Ps.89.14). The prophets called the people to seek judgment, relieve the oppressed, and let judgment run down as waters (Isa.1.17; Amos.5.24), and Micah summed up what the Lord requires: to do justly, love mercy and walk humbly (Mic.6.8). Jesus named judgment, mercy and faith among the weightier matters of the law (Matt.23.23)."
+  },
+  {
+   "id": "mercy",
+   "title": "Mercy",
+   "keyVerses": [
+    {
+     "r": [
+      "Exod",
+      34,
+      6
+     ],
+     "ref": "Exod.34.6",
+     "label": "Merciful and gracious"
+    },
+    {
+     "r": [
+      "Ps",
+      103,
+      8
+     ],
+     "ref": "Ps.103.8",
+     "label": "Plenteous in mercy"
+    },
+    {
+     "r": [
+      "Lam",
+      3,
+      22,
+      23
+     ],
+     "ref": "Lam.3.22-23",
+     "label": "His compassions fail not"
+    },
+    {
+     "r": [
+      "Mic",
+      7,
+      18
+     ],
+     "ref": "Mic.7.18",
+     "label": "He delighteth in mercy"
+    },
+    {
+     "r": [
+      "Matt",
+      5,
+      7
+     ],
+     "ref": "Matt.5.7",
+     "label": "Blessed are the merciful"
+    },
+    {
+     "r": [
+      "Luke",
+      6,
+      36
+     ],
+     "ref": "Luke.6.36",
+     "label": "Be ye therefore merciful"
+    },
+    {
+     "r": [
+      "Eph",
+      2,
+      4,
+      5
+     ],
+     "ref": "Eph.2.4-5",
+     "label": "God, who is rich in mercy"
+    },
+    {
+     "r": [
+      "Titus",
+      3,
+      5
+     ],
+     "ref": "Titus.3.5",
+     "label": "According to his mercy he saved us"
+    },
+    {
+     "r": [
+      "Heb",
+      4,
+      16
+     ],
+     "ref": "Heb.4.16",
+     "label": "Obtain mercy"
+    },
+    {
+     "r": [
+      "Jas",
+      2,
+      13
+     ],
+     "ref": "Jas.2.13",
+     "label": "Mercy rejoiceth against judgment"
+    }
+   ],
+   "people": [
+    {
+     "id": "moses",
+     "name": "Moses"
+    },
+    {
+     "id": "david",
+     "name": "David"
+    },
+    {
+     "id": "micah",
+     "name": "Micah"
+    },
+    {
+     "id": "jesus",
+     "name": "Jesus"
+    },
+    {
+     "id": "paul",
+     "name": "Paul"
+    },
+    {
+     "id": "james-lord",
+     "name": "James"
+    }
+   ],
+   "connects": "The Lord proclaimed himself merciful and gracious, slow to anger and abundant in goodness (Exod.34.6), and Lamentations says his compassions fail not and are new every morning (Lam.3.22-23). Micah asks who is a God like him, who pardons iniquity because he delighteth in mercy (Mic.7.18). Jesus called the merciful blessed and told his hearers to be merciful as their Father is merciful (Matt.5.7; Luke.6.36), and Paul writes that God, rich in mercy, saved us (Eph.2.4-5; Titus.3.5)."
+  },
+  {
+   "id": "hope",
+   "title": "Hope",
+   "keyVerses": [
+    {
+     "r": [
+      "Ps",
+      39,
+      7
+     ],
+     "ref": "Ps.39.7",
+     "label": "My hope is in thee"
+    },
+    {
+     "r": [
+      "Ps",
+      42,
+      11
+     ],
+     "ref": "Ps.42.11",
+     "label": "Hope thou in God"
+    },
+    {
+     "r": [
+      "Ps",
+      71,
+      5
+     ],
+     "ref": "Ps.71.5",
+     "label": "Thou art my hope, O Lord God"
+    },
+    {
+     "r": [
+      "Jer",
+      29,
+      11
+     ],
+     "ref": "Jer.29.11",
+     "label": "An expected end"
+    },
+    {
+     "r": [
+      "Lam",
+      3,
+      24,
+      26
+     ],
+     "ref": "Lam.3.24-26",
+     "label": "Therefore will I hope in him"
+    },
+    {
+     "r": [
+      "Mic",
+      7,
+      7
+     ],
+     "ref": "Mic.7.7",
+     "label": "I will wait for the God of my salvation"
+    },
+    {
+     "r": [
+      "Rom",
+      5,
+      5
+     ],
+     "ref": "Rom.5.5",
+     "label": "Hope maketh not ashamed"
+    },
+    {
+     "r": [
+      "Rom",
+      15,
+      13
+     ],
+     "ref": "Rom.15.13",
+     "label": "The God of hope"
+    },
+    {
+     "r": [
+      "Heb",
+      6,
+      19
+     ],
+     "ref": "Heb.6.19",
+     "label": "An anchor of the soul"
+    },
+    {
+     "r": [
+      "1Pet",
+      1,
+      3
+     ],
+     "ref": "1Pet.1.3",
+     "label": "A lively hope"
+    }
+   ],
+   "people": [
+    {
+     "id": "david",
+     "name": "David"
+    },
+    {
+     "id": "jeremiah",
+     "name": "Jeremiah"
+    },
+    {
+     "id": "micah",
+     "name": "Micah"
+    },
+    {
+     "id": "paul",
+     "name": "Paul"
+    },
+    {
+     "id": "peter",
+     "name": "Peter"
+    }
+   ],
+   "connects": "The Psalms ask the downcast soul to hope in God and call the Lord \"my hope\" (Ps.42.11; Ps.71.5). To exiles, Jeremiah spoke of the Lord's thoughts of peace, \"to give you an expected end\" (Jer.29.11), and Lamentations says it is good to hope and quietly wait for the salvation of the Lord (Lam.3.26). Paul prays that the God of hope would fill believers with joy and peace so they abound in hope (Rom.15.13), and Peter blesses God for a lively hope by the resurrection of Jesus Christ (1Pet.1.3)."
+  },
+  {
+   "id": "obedience",
+   "title": "Obedience",
+   "keyVerses": [
+    {
+     "r": [
+      "Exod",
+      19,
+      5
+     ],
+     "ref": "Exod.19.5",
+     "label": "If ye will obey my voice"
+    },
+    {
+     "r": [
+      "Deut",
+      10,
+      12,
+      13
+     ],
+     "ref": "Deut.10.12-13",
+     "label": "To keep the commandments of the Lord"
+    },
+    {
+     "r": [
+      "1Sam",
+      15,
+      22
+     ],
+     "ref": "1Sam.15.22",
+     "label": "To obey is better than sacrifice"
+    },
+    {
+     "r": [
+      "Eccl",
+      12,
+      13
+     ],
+     "ref": "Eccl.12.13",
+     "label": "Fear God, and keep his commandments"
+    },
+    {
+     "r": [
+      "Jer",
+      7,
+      23
+     ],
+     "ref": "Jer.7.23",
+     "label": "Obey my voice, and I will be your God"
+    },
+    {
+     "r": [
+      "John",
+      14,
+      15
+     ],
+     "ref": "John.14.15",
+     "label": "If ye love me, keep my commandments"
+    },
+    {
+     "r": [
+      "Acts",
+      5,
+      29
+     ],
+     "ref": "Acts.5.29",
+     "label": "We ought to obey God rather than men"
+    },
+    {
+     "r": [
+      "Heb",
+      5,
+      8
+     ],
+     "ref": "Heb.5.8",
+     "label": "Learned he obedience"
+    },
+    {
+     "r": [
+      "Jas",
+      1,
+      22
+     ],
+     "ref": "Jas.1.22",
+     "label": "Doers of the word"
+    },
+    {
+     "r": [
+      "1John",
+      5,
+      3
+     ],
+     "ref": "1John.5.3",
+     "label": "That we keep his commandments"
+    }
+   ],
+   "people": [
+    {
+     "id": "moses",
+     "name": "Moses"
+    },
+    {
+     "id": "samuel",
+     "name": "Samuel"
+    },
+    {
+     "id": "saul-king",
+     "name": "Saul"
+    },
+    {
+     "id": "jeremiah",
+     "name": "Jeremiah"
+    },
+    {
+     "id": "jesus",
+     "name": "Jesus"
+    },
+    {
+     "id": "peter",
+     "name": "Peter"
+    }
+   ],
+   "connects": "At Sinai the Lord said that if Israel would obey his voice and keep his covenant, they would be a peculiar treasure to him (Exod.19.5). Samuel told Saul, \"to obey is better than sacrifice, and to hearken than the fat of rams\" (1Sam.15.22). Jesus said, \"If ye love me, keep my commandments\" (John.14.15), and the apostles answered the council, \"We ought to obey God rather than men\" (Acts.5.29). James calls believers to be doers of the word, and not hearers only (Jas.1.22)."
+  },
+  {
+   "id": "wisdom",
+   "title": "Wisdom",
+   "keyVerses": [
+    {
+     "r": [
+      "Deut",
+      4,
+      6
+     ],
+     "ref": "Deut.4.6",
+     "label": "This is your wisdom"
+    },
+    {
+     "r": [
+      "1Kgs",
+      3,
+      9
+     ],
+     "ref": "1Kgs.3.9",
+     "label": "An understanding heart"
+    },
+    {
+     "r": [
+      "Ps",
+      111,
+      10
+     ],
+     "ref": "Ps.111.10",
+     "label": "The fear of the Lord is the beginning of wisdom"
+    },
+    {
+     "r": [
+      "Prov",
+      1,
+      7
+     ],
+     "ref": "Prov.1.7",
+     "label": "The beginning of knowledge"
+    },
+    {
+     "r": [
+      "Prov",
+      4,
+      7
+     ],
+     "ref": "Prov.4.7",
+     "label": "Wisdom is the principal thing"
+    },
+    {
+     "r": [
+      "Prov",
+      9,
+      10
+     ],
+     "ref": "Prov.9.10",
+     "label": "The fear of the Lord"
+    },
+    {
+     "r": [
+      "Eccl",
+      7,
+      12
+     ],
+     "ref": "Eccl.7.12",
+     "label": "Wisdom giveth life"
+    },
+    {
+     "r": [
+      "Dan",
+      2,
+      20
+     ],
+     "ref": "Dan.2.20",
+     "label": "Wisdom and might are his"
+    },
+    {
+     "r": [
+      "Jas",
+      1,
+      5
+     ],
+     "ref": "Jas.1.5",
+     "label": "Let him ask of God"
+    },
+    {
+     "r": [
+      "Jas",
+      3,
+      17
+     ],
+     "ref": "Jas.3.17",
+     "label": "The wisdom that is from above"
+    }
+   ],
+   "people": [
+    {
+     "id": "moses",
+     "name": "Moses"
+    },
+    {
+     "id": "solomon",
+     "name": "Solomon"
+    },
+    {
+     "id": "daniel",
+     "name": "Daniel"
+    },
+    {
+     "id": "james-lord",
+     "name": "James"
+    }
+   ],
+   "connects": "Moses told Israel that keeping the Lord's statutes would be their wisdom and understanding in the sight of the nations (Deut.4.6), and Solomon asked God for an understanding heart to judge the people (1Kgs.3.9). The Psalms and Proverbs say the fear of the Lord is the beginning of wisdom (Ps.111.10; Prov.9.10). Daniel blessed God, \"for wisdom and might are his\" (Dan.2.20), and James tells anyone who lacks wisdom to ask of God, who gives liberally (Jas.1.5)."
+  }
+ ]
+}
