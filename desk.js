@@ -1,4 +1,4 @@
-import { findChainsForVerse, loadRichBookIntros, getOutlineForChapter, findParallelsForVerse, openCompareSheet, rangeHref, rangeLabel, rangeContains, findQuotationsForVerse, loadKjvPreview, openQuotationCompare } from './wave2.js?v=0.1.96-ecbfa007';
+import { findChainsForVerse, loadRichBookIntros, getOutlineForChapter, findParallelsForVerse, openCompareSheet, rangeHref, rangeLabel, rangeContains, findQuotationsForVerse, loadKjvPreview, openQuotationCompare } from './wave2.js?v=0.1.97-e8a46a21';
 /* Wave 1 Theology UI: Reader Binder (Passage Study tabs), Word Lab, Strong\'s verse search, Study Desk (lw_study_desk). */
 let C = null;
 const DESK_KEY = 'lw_study_desk';

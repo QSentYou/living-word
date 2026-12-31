@@ -2406,3 +2406,11 @@ html body #view .reader > .rbar.rbar-clean > .rttog{grid-column:3;box-sizing:bor
 .dkplus{box-sizing:border-box;flex:0 0 40px;width:40px;height:40px;padding:0;border:1px solid #d9b56a77;border-radius:50%;background:transparent;color:var(--gold,#d9b56a);font-size:22px;line-height:1;cursor:pointer}
 .dkplus:disabled{opacity:.65;cursor:default}
 .dkpage .dkform[hidden]{display:none}
+
+/* Reader links: red lettering is reserved for the Words of Jesus */
+html .reader .v .t{--reader-link:#e3c27e}
+html[data-color-mode="light"] .reader .v .t{--reader-link:#805b18}
+html body .reader .v .t :is(.pn,.plk):not(.rl):not(.rl *){color:var(--reader-link)!important}
+html body .reader .v .t .sw:not(.rl):not(.rl *){color:var(--ink)!important}
+html body .reader .v .t :is(.pn,.plk,.sw){text-decoration-line:underline!important;text-decoration-style:dotted!important;text-decoration-color:var(--reader-link)!important;text-underline-offset:4px}
+html body :is(.vpt,.vq,.mpq,.pcquote,.fi) :is(.pn,.plk,.sw):not(.rl):not(.rl *){color:var(--ink)!important;text-decoration-color:currentColor!important}
