@@ -2465,3 +2465,7 @@ html body .thstep a{border-radius:8px!important;background:transparent!important
 .player[data-lay=band] .p-title{flex-direction:row;justify-content:center;align-items:center;gap:12px;background:none;padding:2px 8px}
 .player[data-lay=band] .p-title b{margin-top:0;-webkit-line-clamp:1;line-clamp:1}
 .player[data-lay=band] .p-title b{flex:none;white-space:nowrap;-webkit-line-clamp:unset;line-clamp:unset;display:block;text-overflow:ellipsis;max-width:100%}
+
+/* Suspend the tour without losing its step while a scene is open. */
+body:has(.player:not([hidden])) aside.tour,body.playing aside.tour{display:none!important;visibility:hidden!important;pointer-events:none!important}
+html body .player .p-days{bottom:calc(68px + env(safe-area-inset-bottom))}
