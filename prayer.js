@@ -39,10 +39,10 @@ async function loadContent() {
   if (!feelings) feelings = await getJSON('data/feelings.json');
   if (!catalog) {
     try {
-      const r = await fetch(BASE + 'song-catalog.json', { cache: 'no-store' });
-      catalog = r.ok ? await r.json() : await getJSON(BASE + 'song-catalog.sample.json');
+      const r = await fetch(BASE + 'songs.json', { cache: 'no-store' });
+      catalog = r.ok ? await r.json() : await getJSON(BASE + 'song-catalog.json');
     } catch (e) {
-      catalog = await getJSON(BASE + 'song-catalog.sample.json');
+      catalog = await getJSON(BASE + 'song-catalog.json');
     }
     if (!catalog || !Array.isArray(catalog.songs)) catalog = { songs: [] };
   }
@@ -176,6 +176,8 @@ function scoreSong(s, q) {
   const alts = (s.altTitles || []).map(norm);
   if (title.startsWith(nq) || alts.some(a => a.startsWith(nq))) return { rank: 0, why: 'Title' };
   if (title.includes(nq) || alts.some(a => a.includes(nq))) return { rank: 1, why: 'Title' };
+  const kws = (s.keywords || []).map(norm);
+  if (kws.some(k => k.includes(nq))) return { rank: 2, why: 'Keyword' };
   const writers = songWriters(s).map(norm);
   if (writers.some(w => w.includes(nq))) return { rank: 2, why: 'Writer: ' + songWriters(s).find(w => norm(w).includes(nq)) };
   for (const fid of s.feelings || []) {
@@ -277,39 +279,49 @@ async function renderSongs(kind, q) {
   const feeling = q.get('feeling') || '';
   const theme = q.get('theme') || '';
   const verse = q.get('verse') ? q.get('verse').split('.') : null;
-  const sample = catalog.sample ? '<p class="dim tiny">Sample catalog until the verified song list is added.</p>' : '';
-  const body = searchBlock(kind, '') + sample + chips(songKind, feeling, theme) + '<div id="ph-songs">' + songRows(songKind, feeling, theme, verse) + '</div>';
+  const body = searchBlock(kind, '') + chips(songKind, feeling, theme) + '<div id="ph-songs">' + songRows(songKind, feeling, theme, verse) + '</div>';
   view().innerHTML = shell(kind, body, '#/');
   const input = document.getElementById('phq');
   input.addEventListener('input', () => renderSuggest(input.value, songKind));
   input.form.addEventListener('submit', e => { e.preventDefault(); renderSuggest(input.value, songKind); });
 }
 
-function songDetail(kind, id) {
+const DESK_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 5.5v15"/><path d="M12 7v6M9 10h6"/></svg>';
+function cap(t) { t = String(t || '').replace(/-/g, ' '); return t.charAt(0).toUpperCase() + t.slice(1); }
+async function songDetail(kind, id) {
   const s = (catalog.songs || []).find(x => x.id === id && x.kind === (kind === 'worship' ? 'worship' : 'hymn'));
   const back = '#/prayer-hymns/' + kind;
   if (!s) {
     location.replace(back);
     return;
   }
+  const here = location.hash;
   const writers = (s.writers || []).map(w => esc(w.name) + ' <small>(' + esc(String(w.role || '').replace(/-/g, ' ')) + ')</small>').join(', ');
-  const basis = (s.scriptureBasis || []).map(sb => {
+  const parts = [];
+  for (const sb of s.scriptureBasis || []) {
     const ref = sb.ref || (sb.r ? sb.r[0] + '.' + sb.r[1] + '.' + sb.r[2] : '');
-    return '<div class="phbasis"><a href="' + readHref(sb.r) + '">' + esc(refLabel(sb.r)) + '</a>' + deskBtn(ref, refLabel(sb.r)) +
-      (sb.connects ? '<p>' + esc(sb.connects) + '</p>' : '') + '</div>';
-  }).join('');
-  const tags = (s.feelings || []).map(f => '<span class="phtag">' + esc(feelingLabel(f)) + '</span>').join('') +
-    (s.themes || []).map(t => '<span class="phtag">' + esc(t) + '</span>').join('');
-  const lyrics = (s.publicDomain && s.lyricsPD) ? '<div class="phlyrics">' + esc(s.lyricsPD).replace(/\n/g, '<br>') + '</div>' : '';
+    let text = '';
+    try { text = sb.r ? await kjvRange(sb.r) : ''; } catch (e) {}
+    parts.push('<div class="phbasis"><div class="phbasis-hd"><a class="phbasis-ref" href="' + readHref(sb.r) + '">' + esc(refLabel(sb.r)) + '</a>'
+      + (ref ? '<button type="button" class="phdesk" data-desk-ref="' + esc(ref) + '" aria-label="Add ' + esc(refLabel(sb.r)) + ' to Study Desk" title="Add to Study Desk">' + DESK_ICON + '<span>Study Desk</span></button>' : '')
+      + '</div>'
+      + (sb.connects ? '<p class="phconnects">' + esc(sb.connects) + '</p>' : '')
+      + (text ? '<q class="phverse phbasis-v">' + esc(text) + '</q>' : '') + '</div>');
+  }
+  if (location.hash !== here) return;
+  const fids = new Set((feelings.feelings || []).map(f => f.id));
+  const chip = (label, attrs) => '<button type="button" class="phchip phtag" ' + attrs + '>' + esc(cap(label)) + '</button>';
+  const tags = (s.feelings || []).map(f => chip(feelingLabel(f), fids.has(f) ? 'data-ph-feelopen="' + esc(f) + '"' : 'data-ph-topic="' + esc(feelingLabel(f)) + '"')).join('') +
+    (s.themes || []).map(t => chip(t, 'data-ph-topic="' + esc(t) + '"')).join('');
+  const lyrics = (s.lyricsPD) ? '<div class="phlyrics">' + esc(s.lyricsPD).replace(/\n/g, '<br>') + '</div>' : '';
   const q = ytQuery(s);
   view().innerHTML = '<section class="page phpage">' + closeBtn(back) +
     '<p class="eyebrow">' + (kind === 'worship' ? 'Worship' : 'Hymns') + '</p>' +
     '<h1 class="display sm">' + esc(s.title) + '</h1>' +
     '<p class="phwriters">' + writers + (s.year ? ' · ' + esc(s.year) : '') + '</p>' +
-    '<h2 class="h2">Scripture basis</h2>' + basis +
-    '<div class="phchips">' + tags + '</div>' + lyrics +
+    '<h2 class="h2">Scripture basis</h2>' + parts.join('') +
+    (tags ? '<div class="phchips" aria-label="Feelings and themes">' + tags + '</div>' : '') + lyrics +
     '<p><button type="button" class="btn gold" data-ytq="' + esc(q) + '">Listen on YouTube Music</button></p>' +
-    '<p><button type="button" class="btn" data-ytq="' + esc(q) + '">Search YouTube Music for \'' + esc(q) + '\'</button></p>' +
     '</section>';
 }
 
@@ -345,7 +357,133 @@ function linkPeople() {
   // Person pages are Base. Leave names as plain text unless Base is available.
 }
 
+/* ---------- Guided prayer: Pray today's verse (ACTS) ---------- */
+let ACTS = null, GP = null, prayReturn = null, prayDepth = 0;
+async function loadActs() { if (!ACTS) ACTS = await getJSON(BASE + 'guided-prayer.json'); return ACTS; }
+function doy(d = new Date()) { return Math.round((Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) - Date.UTC(d.getFullYear(), 0, 0)) / 864e5); }
+function span(it) { const r = it.r || []; return { b: r[0], c: +r[1], a: +r[2], z: +(r[3] || r[2]) }; }
+function overlaps(x, y) { const A = span(x), B = span(y); return A.b === B.b && A.c === B.c && A.a <= B.z && B.a <= A.z; }
+function pickFrom(list, start, shown, skipIds) {
+  const N = list.length;
+  for (let k = 0; k < N; k++) {
+    const i = (start + k) % N, it = list[i];
+    if (skipIds && skipIds.has(it.id)) continue;
+    if (shown.some(s => s.id === it.id || overlaps(s, it))) continue;
+    return { it, i };
+  }
+  return null;
+}
+function buildActsSession(data, votd, d) {
+  const shown = [], steps = [];
+  const av = (data.adore.votd || []).find(x => x.ref === votd);
+  let adore;
+  if (av) adore = { it: av, i: -1, source: 'votd' };
+  else { const fb = data.adore.fallback || []; adore = pickFrom(fb, (d - 1) % fb.length, shown) || { it: fb[0], i: 0 }; adore.source = 'fallback'; }
+  shown.push(adore.it);
+  steps.push({ key: 'adore', title: data.adore.title || 'Adoration', short: 'Adore', ...adore });
+  for (const [key, short] of [['confess', 'Confess'], ['thank', 'Thank'], ['ask', 'Ask']]) {
+    const list = data[key].items || [];
+    const p = pickFrom(list, (d - 1) % list.length, shown) || { it: list[0], i: 0 };
+    shown.push(p.it);
+    steps.push({ key, title: data[key].title || short, short, ...p });
+  }
+  return steps;
+}
+function prayBack() {
+  let ret = prayReturn;
+  if (!ret) { try { ret = JSON.parse(sessionStorage.getItem('lw.prayReturn') || 'null'); } catch (e) {} }
+  prayReturn = null; try { sessionStorage.removeItem('lw.prayReturn'); } catch (e) {}
+  const restore = y => { [0, 60, 160, 320, 600].forEach(t => setTimeout(() => scrollTo(0, y), t)); };
+  if (ret && history.length > 1 && prayDepth > 0) {
+    const onPop = () => { removeEventListener('popstate', onPop); restore(ret.y); };
+    addEventListener('popstate', onPop);
+    history.go(-prayDepth);
+    return;
+  }
+  location.hash = (ret && ret.hash) || '#/';
+  if (ret) restore(ret.y);
+}
+function chime() {
+  try {
+    if (localStorage.getItem('lw.shareMute') === '1' || localStorage.getItem('lw.mute') === '1') return;
+    const AC = window.AudioContext || window.webkitAudioContext; if (!AC) return;
+    const ac = new AC(), t = ac.currentTime;
+    [[1318.5, 0], [1760, 0.12]].forEach(([f, dt]) => {
+      const o = ac.createOscillator(), g = ac.createGain();
+      o.type = 'sine'; o.frequency.value = f;
+      g.gain.setValueAtTime(0.0001, t + dt); g.gain.exponentialRampToValueAtTime(0.12, t + dt + 0.02); g.gain.exponentialRampToValueAtTime(0.0001, t + dt + 0.9);
+      o.connect(g); g.connect(ac.destination); o.start(t + dt); o.stop(t + dt + 0.95);
+    });
+    setTimeout(() => ac.close(), 1400);
+  } catch (e) {}
+}
+async function renderVotdGuided(current) {
+  const data = await loadActs();
+  const today = localDate();
+  if (!GP || GP.date !== today) {
+    GP = { date: today, steps: data ? buildActsSession(data, votdRef(), doy()) : [], i: 0, line: '' };
+  }
+  const steps = GP.steps;
+  if (!steps.length) return;
+  const i = Math.min(GP.i, steps.length - 1), st = steps[i], last = i === steps.length - 1;
+  let text = '';
+  try { text = await kjvRange(st.it.r); } catch (e) {}
+  if (!current()) return;
+  const dots = '<div class="gp-dots" role="img" aria-label="Step ' + (i + 1) + ' of ' + steps.length + ': ' + esc(st.short) + '">' + steps.map((s, k) => '<i class="' + (k === i ? 'on' : k < i ? 'done' : '') + '"></i>').join('') + '</div>';
+  view().innerHTML = '<section class="page phpage gp" data-gp-step="' + st.key + '">' + closeBtn('#/') + dots
+    + '<p class="eyebrow">Pray today\'s verse · ' + esc(st.short) + '</p>'
+    + '<h1 class="display sm gp-title">' + esc(st.title) + '</h1>'
+    + '<p class="gp-ref"><a href="' + readHref(st.it.r) + '">' + esc(refLabel(st.it.r)) + '</a></p>'
+    + '<q class="phverse gp-verse">' + esc(text) + '</q>'
+    + '<p class="phprompt gp-prompt">' + esc(st.it.prompt) + '</p>'
+    + (last
+      ? '<label class="phnote gp-line">Write a line (kept on this device)<textarea data-gp-line rows="2">' + esc(GP.line) + '</textarea></label>'
+        + '<div class="gp-final"><button type="button" class="btn gold" data-gp-amen>Amen</button><button type="button" class="btn" data-gp-add>Add to prayer list</button></div>'
+        + '<p class="gp-links"><button type="button" class="gp-link" data-gp-again>Pray again</button></p>'
+      : '<div class="gp-nav"><button type="button" class="btn gold" data-ph-next>Next</button></div>')
+    + (i > 0 ? '<p class="gp-links"><button type="button" class="gp-link" data-ph-prev>Back</button></p>' : '')
+    + '</section>';
+  view().dataset.phKey = 'votd';
+  view().dataset.phVotd = '1';
+  view().dataset.phId = '';
+}
+function saveLineToList() {
+  const line = (GP && GP.line || '').trim();
+  if (!line) return false;
+  const items = listItems();
+  const st = GP.steps[GP.steps.length - 1];
+  items.push({ id: 'p' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), title: line, verses: GP.steps.map(s => s.it.r), created: localDate(), answered: null });
+  saveList(items);
+  return true;
+}
+async function amenMoment(btn) {
+  if (btn.disabled) return;
+  btn.disabled = true;
+  const ta = view().querySelector('[data-gp-line]'); if (ta && GP) GP.line = ta.value;
+  const saved = saveLineToList();
+  try {
+    const k = 'lw.prayer.prayedDays.v1';
+    const days = loadJSON(k, []); const t = localDate();
+    if (Array.isArray(days) && !days.includes(t)) { days.push(t); saveJSON(k, days); }
+  } catch (e) {}
+  hook('prayer:votd-completed', { date: localDate() });
+  chime();
+  const m = document.createElement('div');
+  m.className = 'gp-amen'; m.setAttribute('role', 'status');
+  m.innerHTML = '<span>Amen</span>' + (saved ? '<small>Added to your prayer list</small>' : '');
+  document.body.appendChild(m);
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  await new Promise(r => setTimeout(r, reduce ? 700 : 1100));
+  m.remove();
+  if (GP) GP.i = 0;
+  prayBack();
+}
+addEventListener('click', e => {
+  const a = e.target.closest && e.target.closest('a[href="#/prayer-hymns/prayer/votd"]');
+  if (a && location.hash !== '#/prayer-hymns/prayer/votd') { prayReturn = { hash: location.hash || '#/', y: scrollY }; prayDepth = 1; try { sessionStorage.setItem('lw.prayReturn', JSON.stringify(prayReturn)); } catch (x) {} }
+}, true);
 async function renderGuided(id, votdMode, current = () => true) {
+  if (votdMode) { await renderVotdGuided(current); return; }
   let sections, title, noteId, back = '#/prayer-hymns/prayer';
   if (votdMode) {
     const ref = votdRef();
@@ -563,6 +701,22 @@ document.addEventListener('click', e => {
   if (yt) { e.preventDefault(); openYt(yt.dataset.ytq); return; }
   const song = e.target.closest && e.target.closest('[data-hsong]');
   if (song) hook('hymns:scripture-opened', { id: song.dataset.hsong });
+  if (view().dataset.phVotd === '1' && (location.hash || '').startsWith('#/prayer-hymns/prayer/votd')) {
+    const gpPrev = e.target.closest('[data-ph-prev]'), gpNext = e.target.closest('[data-ph-next]');
+    const gpAmen = e.target.closest('[data-gp-amen]'), gpAdd = e.target.closest('[data-gp-add]'), gpAgain = e.target.closest('[data-gp-again]');
+    const gpClose = e.target.closest('[data-ph-close]');
+    if (gpClose) { e.preventDefault(); const ta = view().querySelector('[data-gp-line]'); if (ta && GP) GP.line = ta.value; prayBack(); return; }
+    if (gpPrev && GP) { const ta = view().querySelector('[data-gp-line]'); if (ta) GP.line = ta.value; GP.i = Math.max(0, GP.i - 1); renderGuided('', true); return; }
+    if (gpNext && GP) { GP.i = Math.min(GP.steps.length - 1, GP.i + 1); renderGuided('', true); return; }
+    if (gpAmen) { amenMoment(gpAmen); return; }
+    if (gpAdd && GP) {
+      const ta = view().querySelector('[data-gp-line]'); if (ta) GP.line = ta.value;
+      if (saveLineToList()) { GP.line = ''; ta && (ta.value = ''); gpAdd.textContent = 'Added ✓'; setTimeout(() => { gpAdd.textContent = 'Add to prayer list'; }, 1600); }
+      else { location.hash = '#/prayer-hymns/prayer/list?attach=' + encodeURIComponent(GP.steps[0].it.ref || ''); }
+      return;
+    }
+    if (gpAgain && GP) { GP.i = 0; renderGuided('', true); return; }
+  }
   const prev = e.target.closest && e.target.closest('[data-ph-prev]');
   if (prev) {
     const key = view().dataset.phKey;
@@ -581,8 +735,15 @@ document.addEventListener('click', e => {
   if (amen) {
     if (view().dataset.phVotd === '1') hook('prayer:votd-completed', {});
     else hook('prayer:guided-completed', { id: view().dataset.phId });
-    amen.textContent = 'Amen';
     amen.disabled = true;
+    /* BER-R2-001: visible Amen moment, then back to the prayer list */
+    chime();
+    const m = document.createElement('div');
+    m.className = 'gp-amen'; m.setAttribute('role', 'status');
+    m.innerHTML = '<span>Amen</span>';
+    document.body.appendChild(m);
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    setTimeout(() => { m.remove(); guidedStep[view().dataset.phKey] = 0; location.hash = '#/prayer-hymns/prayer'; }, reduce ? 700 : 1100);
     return;
   }
   const again = e.target.closest && e.target.closest('[data-ph-again]');
@@ -591,6 +752,10 @@ document.addEventListener('click', e => {
     renderGuided(view().dataset.phId, view().dataset.phVotd === '1');
     return;
   }
+  const fo = e.target.closest && e.target.closest('[data-ph-feelopen]');
+  if (fo) { const F = window.LW_FEEL; if (F && F.openFeeling) F.openFeeling(fo.dataset.phFeelopen, false); return; }
+  const tp = e.target.closest && e.target.closest('[data-ph-topic]');
+  if (tp) { location.hash = '#/search/' + encodeURIComponent(tp.dataset.phTopic); return; }
   const feel = e.target.closest && e.target.closest('[data-ph-feel]');
   if (feel) {
     const kind = (location.hash || '').includes('/worship') ? 'worship' : 'hymns';

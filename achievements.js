@@ -1,5 +1,5 @@
-import { recordExpansion, evaluateExpansion, backfillExpansion, readerBegin, readerRendered, clearExpansionCache, parseRef, testament } from './ach-expansion.js?v=0.1.129-14ed29a6';
-import * as ENT from './ent.js?v=0.1.129-14ed29a6';
+import { recordExpansion, evaluateExpansion, backfillExpansion, readerBegin, readerRendered, clearExpansionCache, parseRef, testament } from './ach-expansion.js?v=0.1.130-4a6f4d57';
+import * as ENT from './ent.js?v=0.1.130-4a6f4d57';
 /* Living Word — Achievements & Cosmetic FX Unlocks (offline, localStorage only) */
 /* RC test mode: set emberAlwaysOn to false to restore the achievement unlock gate. */
 window.lw = window.lw || {};
@@ -614,6 +614,22 @@ function stopAmbience() {
   if (candleVeil) { candleVeil.remove(); candleVeil = null; }
 }
 
+/* BER-R1-004: light mode needs darker, stronger ambience so ON is visible on the cream page. */
+const LIGHT_AMB = { dust: [110, 72, 10, 4], rays: [150, 96, 16, 3.5], stars: [45, 35, 95, 8], ripples: [18, 84, 112, 3] };
+function lightBoost(ctx, canvas, kind) {
+  if (document.documentElement.dataset.colorMode !== 'light') return;
+  const cfg = LIGHT_AMB[kind]; if (!cfg) return;
+  try {
+    const img = ctx.getImageData(0, 0, canvas.width, canvas.height), d = img.data;
+    for (let i = 0; i < d.length; i += 4) {
+      if (!d[i + 3]) continue;
+      d[i] = cfg[0]; d[i + 1] = cfg[1]; d[i + 2] = cfg[2];
+      d[i + 3] = Math.min(255, Math.round(d[i + 3] * cfg[3]));
+    }
+    ctx.putImageData(img, 0, 0);
+  } catch (e) {}
+}
+
 function syncReaderAmbience() {
   const inReader = (location.hash || '').startsWith('#/read/');
   const mode = inReader ? activeAmbienceMode() : null;
@@ -643,6 +659,7 @@ function syncReaderAmbience() {
   const moodMap = { candle: 'joy-gratitude', dust: 'joy-gratitude', rays: 'doubt-faith', stars: 'weariness-rest' };
   const mood = moodMap[mode] || 'joy-gratitude';
   ambCanvas.classList.add('on');
+  ambCanvas.dataset.amb = mode;
 
   if (ambRaf) cancelAnimationFrame(ambRaf);
   ambT0 = performance.now();
@@ -661,6 +678,7 @@ function syncReaderAmbience() {
     const tl = ((now - ambT0) / 1000) % (eng.LOOP_S || 6);
     eng.drawLoopFx(ctx, { W, H, mood }, tl);
     ctx.restore();
+    lightBoost(ctx, ambCanvas, mode);
     ambRaf = requestAnimationFrame(loop);
   };
   ambRaf = requestAnimationFrame(loop);
@@ -832,6 +850,7 @@ function triggerChapterEndFx(chKey) {
     if (eng && eng.drawLoopFx) {
       const cv = document.createElement('canvas');
       cv.style.cssText = 'position:fixed;inset:0;z-index:55;pointer-events:none;opacity:.65;transition:opacity .6s';
+      cv.dataset.achRipple = '1';
       const dpr = Math.min(1.5, window.devicePixelRatio || 1);
       const W = window.innerWidth, H = window.innerHeight;
       cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
@@ -845,6 +864,7 @@ function triggerChapterEndFx(chKey) {
         ctx.clearRect(0, 0, W, H);
         ctx.globalAlpha = dt > 1.8 ? Math.max(0, (2.4 - dt) / 0.6) : 1;
         eng.drawLoopFx(ctx, { W, H, mood: 'peace' }, dt);
+        lightBoost(ctx, cv, 'ripples');
         requestAnimationFrame(step);
       };
       requestAnimationFrame(step);

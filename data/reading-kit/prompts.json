@@ -1,0 +1,2587 @@
+{
+  "version": 1,
+  "id": "lw-reading-kit-reflections",
+  "translation": "kjv",
+  "journeysVersion": "1.0.2",
+  "needsApollos": true,
+  "counts": {
+    "journeys": 80,
+    "feelings": 43,
+    "votdByRef": 26,
+    "votdGeneral": 30,
+    "total": 179
+  },
+  "sources": {
+    "/workspace/team/timothy/journeys/journeys.json": "747e85ae171c12f576093fac2bb20cad6c9b2fd9981a9479a9507d25fc946117",
+    "/workspace/living-word/site/data/feelings.json": "4323925cf0265106b3ad0b37f8d2cf3591034e6b8c8b755a688b4d39b48a0abe",
+    "/workspace/living-word/site/data/achievements.json": "dd13b078f0ff7ac97a6062897c0fd3b6efd11ea6434b5eddf31a2fbadaeb67ed",
+    "/workspace/team/timothy/achievements/expansion.json": "f7dcc0752673077f4245e8e6e4cdc114e48d3bdf65dc3bf3eaccc380136dbfba",
+    "/workspace/living-word/site/ent.js": "89fa07f2d9cdd7c0b15c97b5a83714ba3ae8c716ca31b1742f7b697797d70cc0"
+  },
+  "lookup": {
+    "journeys": "journeys[journeyId].steps[String(order)]; order is the source field and the 1-based step in #/journeys/j/<journeyId>/<order>. stepIndex is 0-based.",
+    "feelings": "feelings[feelingId]",
+    "votd": "votd.byRef[ref] if present; otherwise votd.general. Rotate general prompts by day, or choose the general prompt whose ref matches."
+  },
+  "journeys": {
+    "fear-not": {
+      "journeyId": "fear-not",
+      "title": "Fear Not",
+      "steps": {
+        "1": {
+          "journeyId": "fear-not",
+          "stepIndex": 0,
+          "order": 1,
+          "ref": "Gen.15.1",
+          "r": [
+            "Gen",
+            15,
+            1
+          ],
+          "label": "Genesis 15:1",
+          "prompt": "The Lord calls Himself Abram's shield and reward; what fear could you bring to Him in prayer today?",
+          "needsApollos": true
+        },
+        "2": {
+          "journeyId": "fear-not",
+          "stepIndex": 1,
+          "order": 2,
+          "ref": "Exod.14.13-14",
+          "r": [
+            "Exod",
+            14,
+            13,
+            14
+          ],
+          "label": "Exodus 14:13-14",
+          "prompt": "Moses tells the people to stand still and see the salvation of the Lord; where in your week could you pause and remember this?",
+          "needsApollos": true
+        },
+        "3": {
+          "journeyId": "fear-not",
+          "stepIndex": 2,
+          "order": 3,
+          "ref": "Josh.1.9",
+          "r": [
+            "Josh",
+            1,
+            9
+          ],
+          "label": "Joshua 1:9",
+          "prompt": "God tells Joshua to be strong and of a good courage because He is with him; where do you need courage to go forward?",
+          "needsApollos": true
+        },
+        "4": {
+          "journeyId": "fear-not",
+          "stepIndex": 3,
+          "order": 4,
+          "ref": "Ps.23.4",
+          "r": [
+            "Ps",
+            23,
+            4
+          ],
+          "label": "Psalm 23:4",
+          "prompt": "What comfort do you hear in the words spoken to God by the one walking through the valley of the shadow of death?",
+          "needsApollos": true
+        },
+        "5": {
+          "journeyId": "fear-not",
+          "stepIndex": 4,
+          "order": 5,
+          "ref": "Isa.41.10",
+          "r": [
+            "Isa",
+            41,
+            10
+          ],
+          "label": "Isaiah 41:10",
+          "prompt": "God promises to strengthen, help and uphold; which of these words would you like to hold close today?",
+          "needsApollos": true
+        },
+        "6": {
+          "journeyId": "fear-not",
+          "stepIndex": 5,
+          "order": 6,
+          "ref": "Matt.14.27",
+          "r": [
+            "Matt",
+            14,
+            27
+          ],
+          "label": "Matthew 14:27",
+          "prompt": "Jesus tells His disciples, \"Be of good cheer; it is I; be not afraid.\" What is it like for you to hear Him speak to their fear?",
+          "needsApollos": true
+        },
+        "7": {
+          "journeyId": "fear-not",
+          "stepIndex": 6,
+          "order": 7,
+          "ref": "Acts.18.9-10",
+          "r": [
+            "Acts",
+            18,
+            9,
+            10
+          ],
+          "label": "Acts 18:9-10",
+          "prompt": "The Lord tells Paul not to be afraid, but to speak; is there something good you have hesitated to say because of fear?",
+          "needsApollos": true
+        },
+        "8": {
+          "journeyId": "fear-not",
+          "stepIndex": 7,
+          "order": 8,
+          "ref": "2Tim.1.5-7",
+          "r": [
+            "2Tim",
+            1,
+            5,
+            7
+          ],
+          "label": "II Timothy 1:5-7",
+          "prompt": "Paul remembers the faith of Lois and Eunice; whose faith has encouraged yours, and whom could you thank for it?",
+          "needsApollos": true
+        }
+      }
+    },
+    "promise-of-the-messiah": {
+      "journeyId": "promise-of-the-messiah",
+      "title": "Promise of the Messiah",
+      "steps": {
+        "1": {
+          "journeyId": "promise-of-the-messiah",
+          "stepIndex": 0,
+          "order": 1,
+          "ref": "Gen.3.15",
+          "r": [
+            "Gen",
+            3,
+            15
+          ],
+          "label": "Genesis 3:15",
+          "prompt": "What do you notice about the enmity described between the serpent and the woman, and between their seeds?",
+          "needsApollos": true
+        },
+        "2": {
+          "journeyId": "promise-of-the-messiah",
+          "stepIndex": 1,
+          "order": 2,
+          "ref": "Gen.12.3",
+          "r": [
+            "Gen",
+            12,
+            3
+          ],
+          "label": "Genesis 12:3",
+          "prompt": "God tells Abram that all families of the earth will be blessed in him; how wide is the reach of this promise?",
+          "needsApollos": true
+        },
+        "3": {
+          "journeyId": "promise-of-the-messiah",
+          "stepIndex": 2,
+          "order": 3,
+          "ref": "2Sam.7.12-16",
+          "r": [
+            "2Sam",
+            7,
+            12,
+            16
+          ],
+          "label": "II Samuel 7:12-16",
+          "prompt": "God promises David a house and a throne established for ever; what stands out to you as you read of this promise?",
+          "needsApollos": true
+        },
+        "4": {
+          "journeyId": "promise-of-the-messiah",
+          "stepIndex": 3,
+          "order": 4,
+          "ref": "Isa.7.14",
+          "r": [
+            "Isa",
+            7,
+            14
+          ],
+          "label": "Isaiah 7:14",
+          "prompt": "The Lord gives a sign of a son named Immanuel; what questions would you like to bring to the rest of this story?",
+          "needsApollos": true
+        },
+        "5": {
+          "journeyId": "promise-of-the-messiah",
+          "stepIndex": 4,
+          "order": 5,
+          "ref": "Isa.9.6-7",
+          "r": [
+            "Isa",
+            9,
+            6,
+            7
+          ],
+          "label": "Isaiah 9:6-7",
+          "prompt": "Which of the names given to the child in this passage would you like to dwell on today, and why?",
+          "needsApollos": true
+        },
+        "6": {
+          "journeyId": "promise-of-the-messiah",
+          "stepIndex": 5,
+          "order": 6,
+          "ref": "Mic.5.2",
+          "r": [
+            "Mic",
+            5,
+            2
+          ],
+          "label": "Micah 5:2",
+          "prompt": "Beth-lehem Ephratah is called little among the thousands of Judah; what do you make of a ruler coming forth from such a place?",
+          "needsApollos": true
+        },
+        "7": {
+          "journeyId": "promise-of-the-messiah",
+          "stepIndex": 6,
+          "order": 7,
+          "ref": "Luke.2.10-11",
+          "r": [
+            "Luke",
+            2,
+            10,
+            11
+          ],
+          "label": "Luke 2:10-11",
+          "prompt": "The angel brings news of great joy for all people; with whom could you share this good news this week?",
+          "needsApollos": true
+        },
+        "8": {
+          "journeyId": "promise-of-the-messiah",
+          "stepIndex": 7,
+          "order": 8,
+          "ref": "John.19.17-18",
+          "r": [
+            "John",
+            19,
+            17,
+            18
+          ],
+          "label": "John 19:17-18",
+          "prompt": "Take a quiet moment with the brief account of Jesus being crucified; what would you like to say to Him in prayer?",
+          "needsApollos": true
+        }
+      }
+    },
+    "faith-under-fire": {
+      "journeyId": "faith-under-fire",
+      "title": "Faith Under Fire",
+      "steps": {
+        "1": {
+          "journeyId": "faith-under-fire",
+          "stepIndex": 0,
+          "order": 1,
+          "ref": "Job.1.20-22",
+          "r": [
+            "Job",
+            1,
+            20,
+            22
+          ],
+          "label": "Job 1:20-22",
+          "prompt": "Job mourns and worships after his loss; how might you make room for both grief and prayer in a hard season?",
+          "needsApollos": true
+        },
+        "2": {
+          "journeyId": "faith-under-fire",
+          "stepIndex": 1,
+          "order": 2,
+          "ref": "Dan.3.17-18",
+          "r": [
+            "Dan",
+            3,
+            17,
+            18
+          ],
+          "label": "Daniel 3:17-18",
+          "prompt": "What does the answer \"But if not\" show you about the choice these men are making?",
+          "needsApollos": true
+        },
+        "3": {
+          "journeyId": "faith-under-fire",
+          "stepIndex": 2,
+          "order": 3,
+          "ref": "Dan.6.10",
+          "r": [
+            "Dan",
+            6,
+            10
+          ],
+          "label": "Daniel 6:10",
+          "prompt": "Even after the writing was signed, Daniel prayed and gave thanks as before; what helps you keep a steady time of prayer?",
+          "needsApollos": true
+        },
+        "4": {
+          "journeyId": "faith-under-fire",
+          "stepIndex": 3,
+          "order": 4,
+          "ref": "Hab.3.17-18",
+          "r": [
+            "Hab",
+            3,
+            17,
+            18
+          ],
+          "label": "Habakkuk 3:17-18",
+          "prompt": "Habakkuk chooses to rejoice in the Lord even if fields and flocks fail; where could you turn to the Lord when things feel lacking?",
+          "needsApollos": true
+        },
+        "5": {
+          "journeyId": "faith-under-fire",
+          "stepIndex": 4,
+          "order": 5,
+          "ref": "Acts.5.41-42",
+          "r": [
+            "Acts",
+            5,
+            41,
+            42
+          ],
+          "label": "Acts 5:41-42",
+          "prompt": "The apostles kept teaching about Jesus daily, in the temple and in every house; where in your everyday life could you speak of Him?",
+          "needsApollos": true
+        },
+        "6": {
+          "journeyId": "faith-under-fire",
+          "stepIndex": 5,
+          "order": 6,
+          "ref": "Acts.7.59-60",
+          "r": [
+            "Acts",
+            7,
+            59,
+            60
+          ],
+          "label": "Acts 7:59-60",
+          "prompt": "Stephen asks, \"Lord, lay not this sin to their charge\"; is there someone who has hurt you for whom you could begin to pray?",
+          "needsApollos": true
+        },
+        "7": {
+          "journeyId": "faith-under-fire",
+          "stepIndex": 6,
+          "order": 7,
+          "ref": "Acts.16.25",
+          "r": [
+            "Acts",
+            16,
+            25
+          ],
+          "label": "Acts 16:25",
+          "prompt": "Paul and Silas prayed and sang praises at midnight; what prayer or song could you offer in a difficult hour?",
+          "needsApollos": true
+        },
+        "8": {
+          "journeyId": "faith-under-fire",
+          "stepIndex": 7,
+          "order": 8,
+          "ref": "Rev.2.10",
+          "r": [
+            "Rev",
+            2,
+            10
+          ],
+          "label": "Revelation 2:10",
+          "prompt": "These words call for faithfulness in the face of suffering; who could encourage you to remain faithful this week?",
+          "needsApollos": true
+        }
+      }
+    },
+    "women-of-faith": {
+      "journeyId": "women-of-faith",
+      "title": "Women of Faith",
+      "steps": {
+        "1": {
+          "journeyId": "women-of-faith",
+          "stepIndex": 0,
+          "order": 1,
+          "ref": "Exod.15.20-21",
+          "r": [
+            "Exod",
+            15,
+            20,
+            21
+          ],
+          "label": "Exodus 15:20-21",
+          "prompt": "Miriam and the women sing to the Lord after the deliverance at the sea; for what deliverance could you give thanks in song?",
+          "needsApollos": true
+        },
+        "2": {
+          "journeyId": "women-of-faith",
+          "stepIndex": 1,
+          "order": 2,
+          "ref": "Josh.2.9-11",
+          "r": [
+            "Josh",
+            2,
+            9,
+            11
+          ],
+          "label": "Joshua 2:9-11",
+          "prompt": "Rahab says she has heard what the Lord did for Israel; what have you heard or read about the Lord that has strengthened your trust?",
+          "needsApollos": true
+        },
+        "3": {
+          "journeyId": "women-of-faith",
+          "stepIndex": 2,
+          "order": 3,
+          "ref": "Judg.4.4-7",
+          "r": [
+            "Judg",
+            4,
+            4,
+            7
+          ],
+          "label": "Judges 4:4-7",
+          "prompt": "The children of Israel came to Deborah for judgment; to whom do you go when you need wise counsel?",
+          "needsApollos": true
+        },
+        "4": {
+          "journeyId": "women-of-faith",
+          "stepIndex": 3,
+          "order": 4,
+          "ref": "Ruth.1.16-17",
+          "r": [
+            "Ruth",
+            1,
+            16,
+            17
+          ],
+          "label": "Ruth 1:16-17",
+          "prompt": "Ruth promises to stay with Naomi; how could you show steady loyalty to someone in your life this week?",
+          "needsApollos": true
+        },
+        "5": {
+          "journeyId": "women-of-faith",
+          "stepIndex": 4,
+          "order": 5,
+          "ref": "1Sam.1.27-28",
+          "r": [
+            "1Sam",
+            1,
+            27,
+            28
+          ],
+          "label": "I Samuel 1:27-28",
+          "prompt": "Hannah remembers that she prayed for this child; what answered prayer would you like to thank the Lord for?",
+          "needsApollos": true
+        },
+        "6": {
+          "journeyId": "women-of-faith",
+          "stepIndex": 5,
+          "order": 6,
+          "ref": "Esth.4.14-16",
+          "r": [
+            "Esth",
+            4,
+            14,
+            16
+          ],
+          "label": "Esther 4:14-16",
+          "prompt": "Esther asks the Jews to fast with her before she goes to the king; who could you ask to stand with you before a difficult decision?",
+          "needsApollos": true
+        },
+        "7": {
+          "journeyId": "women-of-faith",
+          "stepIndex": 6,
+          "order": 7,
+          "ref": "Luke.1.38",
+          "r": [
+            "Luke",
+            1,
+            38
+          ],
+          "label": "Luke 1:38",
+          "prompt": "Mary answers, \"be it unto me according to thy word\"; what part of God's word would you like to receive in the same willing spirit?",
+          "needsApollos": true
+        },
+        "8": {
+          "journeyId": "women-of-faith",
+          "stepIndex": 7,
+          "order": 8,
+          "ref": "John.20.16-18",
+          "r": [
+            "John",
+            20,
+            16,
+            18
+          ],
+          "label": "John 20:16-18",
+          "prompt": "Jesus calls Mary by name, and she tells the disciples she has seen the Lord; what does Mary's response to hearing Jesus mean to you?",
+          "needsApollos": true
+        }
+      }
+    },
+    "kings-of-israel": {
+      "journeyId": "kings-of-israel",
+      "title": "Kings of Israel",
+      "steps": {
+        "1": {
+          "journeyId": "kings-of-israel",
+          "stepIndex": 0,
+          "order": 1,
+          "ref": "1Sam.8.6-7",
+          "r": [
+            "1Sam",
+            8,
+            6,
+            7
+          ],
+          "label": "I Samuel 8:6-7",
+          "prompt": "When the people displease Samuel, he prays unto the Lord; what concerns about others could you bring to God in prayer?",
+          "needsApollos": true
+        },
+        "2": {
+          "journeyId": "kings-of-israel",
+          "stepIndex": 1,
+          "order": 2,
+          "ref": "1Sam.10.1",
+          "r": [
+            "1Sam",
+            10,
+            1
+          ],
+          "label": "I Samuel 10:1",
+          "prompt": "Samuel tells Saul that the Lord has anointed him captain over His inheritance; what responsibility have you received that you could treat as a trust from God?",
+          "needsApollos": true
+        },
+        "3": {
+          "journeyId": "kings-of-israel",
+          "stepIndex": 2,
+          "order": 3,
+          "ref": "1Sam.16.12-13",
+          "r": [
+            "1Sam",
+            16,
+            12,
+            13
+          ],
+          "label": "I Samuel 16:12-13",
+          "prompt": "David is anointed in the midst of his brethren; how could you encourage someone whom you see being called to serve?",
+          "needsApollos": true
+        },
+        "4": {
+          "journeyId": "kings-of-israel",
+          "stepIndex": 3,
+          "order": 4,
+          "ref": "2Sam.5.3-4",
+          "r": [
+            "2Sam",
+            5,
+            3,
+            4
+          ],
+          "label": "II Samuel 5:3-4",
+          "prompt": "The elders of Israel and David made a league before the Lord; how might keeping God before you shape an agreement you make with others?",
+          "needsApollos": true
+        },
+        "5": {
+          "journeyId": "kings-of-israel",
+          "stepIndex": 4,
+          "order": 5,
+          "ref": "1Kgs.3.9",
+          "r": [
+            "1Kgs",
+            3,
+            9
+          ],
+          "label": "I Kings 3:9",
+          "prompt": "Solomon asks for an understanding heart to discern between good and bad; in what decision would you like to ask God for understanding?",
+          "needsApollos": true
+        },
+        "6": {
+          "journeyId": "kings-of-israel",
+          "stepIndex": 5,
+          "order": 6,
+          "ref": "1Kgs.12.16",
+          "r": [
+            "1Kgs",
+            12,
+            16
+          ],
+          "label": "I Kings 12:16",
+          "prompt": "The people turned away after seeing that the king did not listen to them; where could you listen more carefully to someone this week?",
+          "needsApollos": true
+        },
+        "7": {
+          "journeyId": "kings-of-israel",
+          "stepIndex": 6,
+          "order": 7,
+          "ref": "2Kgs.17.6-7",
+          "r": [
+            "2Kgs",
+            17,
+            6,
+            7
+          ],
+          "label": "II Kings 17:6-7",
+          "prompt": "What do you notice about how this passage remembers the Lord who brought the children of Israel out of Egypt?",
+          "needsApollos": true
+        },
+        "8": {
+          "journeyId": "kings-of-israel",
+          "stepIndex": 7,
+          "order": 8,
+          "ref": "2Kgs.18.5-6",
+          "r": [
+            "2Kgs",
+            18,
+            5,
+            6
+          ],
+          "label": "II Kings 18:5-6",
+          "prompt": "Hezekiah trusted in the Lord and kept His commandments; which commandment could you follow more closely this week?",
+          "needsApollos": true
+        }
+      }
+    },
+    "pauls-journeys": {
+      "journeyId": "pauls-journeys",
+      "title": "Paul's Journeys",
+      "steps": {
+        "1": {
+          "journeyId": "pauls-journeys",
+          "stepIndex": 0,
+          "order": 1,
+          "ref": "Acts.9.3-6",
+          "r": [
+            "Acts",
+            9,
+            3,
+            6
+          ],
+          "label": "Acts 9:3-6",
+          "prompt": "Saul asks, \"Lord, what wilt thou have me to do?\" What might change if you asked the Lord that question today?",
+          "needsApollos": true
+        },
+        "2": {
+          "journeyId": "pauls-journeys",
+          "stepIndex": 1,
+          "order": 2,
+          "ref": "Acts.13.2-3",
+          "r": [
+            "Acts",
+            13,
+            2,
+            3
+          ],
+          "label": "Acts 13:2-3",
+          "prompt": "The believers in Antioch fasted and prayed before sending Barnabas and Saul; whom could you pray for as they go out to serve?",
+          "needsApollos": true
+        },
+        "3": {
+          "journeyId": "pauls-journeys",
+          "stepIndex": 2,
+          "order": 3,
+          "ref": "Acts.16.9-10",
+          "r": [
+            "Acts",
+            16,
+            9,
+            10
+          ],
+          "label": "Acts 16:9-10",
+          "prompt": "Paul hears a call to come and help; where have you noticed someone nearby who could use help?",
+          "needsApollos": true
+        },
+        "4": {
+          "journeyId": "pauls-journeys",
+          "stepIndex": 3,
+          "order": 4,
+          "ref": "Acts.17.22-23",
+          "r": [
+            "Acts",
+            17,
+            22,
+            23
+          ],
+          "label": "Acts 17:22-23",
+          "prompt": "Paul begins with what he has seen among the people of Athens; how could paying attention help you talk about God with someone you know?",
+          "needsApollos": true
+        },
+        "5": {
+          "journeyId": "pauls-journeys",
+          "stepIndex": 4,
+          "order": 5,
+          "ref": "Acts.18.1-3",
+          "r": [
+            "Acts",
+            18,
+            1,
+            3
+          ],
+          "label": "Acts 18:1-3",
+          "prompt": "Paul stayed and worked with Aquila and Priscilla; who shares your daily work, and how could you encourage one another?",
+          "needsApollos": true
+        },
+        "6": {
+          "journeyId": "pauls-journeys",
+          "stepIndex": 5,
+          "order": 6,
+          "ref": "Acts.19.10",
+          "r": [
+            "Acts",
+            19,
+            10
+          ],
+          "label": "Acts 19:10",
+          "prompt": "What does this verse, about both Jews and Greeks hearing the word of the Lord Jesus, lead you to pray for your own community?",
+          "needsApollos": true
+        },
+        "7": {
+          "journeyId": "pauls-journeys",
+          "stepIndex": 6,
+          "order": 7,
+          "ref": "Acts.21.13",
+          "r": [
+            "Acts",
+            21,
+            13
+          ],
+          "label": "Acts 21:13",
+          "prompt": "Paul speaks of being ready to suffer for the name of the Lord Jesus; what helps you hold to your faith when it is costly?",
+          "needsApollos": true
+        },
+        "8": {
+          "journeyId": "pauls-journeys",
+          "stepIndex": 7,
+          "order": 8,
+          "ref": "Acts.28.30-31",
+          "r": [
+            "Acts",
+            28,
+            30,
+            31
+          ],
+          "label": "Acts 28:30-31",
+          "prompt": "Paul received all who came to him in Rome; who could you welcome this week?",
+          "needsApollos": true
+        }
+      }
+    },
+    "prodigal-hearts": {
+      "journeyId": "prodigal-hearts",
+      "title": "Prodigal Hearts",
+      "steps": {
+        "1": {
+          "journeyId": "prodigal-hearts",
+          "stepIndex": 0,
+          "order": 1,
+          "ref": "Luke.15.11-13",
+          "r": [
+            "Luke",
+            15,
+            11,
+            13
+          ],
+          "label": "Luke 15:11-13",
+          "prompt": "The younger son takes his portion and goes into a far country; what do you notice about his choices in these verses?",
+          "needsApollos": true
+        },
+        "2": {
+          "journeyId": "prodigal-hearts",
+          "stepIndex": 1,
+          "order": 2,
+          "ref": "Luke.15.17-19",
+          "r": [
+            "Luke",
+            15,
+            17,
+            19
+          ],
+          "label": "Luke 15:17-19",
+          "prompt": "When the younger son came to himself, he decided to arise and go to his father; is there something you would like to confess honestly to God?",
+          "needsApollos": true
+        },
+        "3": {
+          "journeyId": "prodigal-hearts",
+          "stepIndex": 2,
+          "order": 3,
+          "ref": "Luke.15.20-24",
+          "r": [
+            "Luke",
+            15,
+            20,
+            24
+          ],
+          "label": "Luke 15:20-24",
+          "prompt": "The father sees his son a great way off and runs to him with compassion; how does the father's welcome move you?",
+          "needsApollos": true
+        },
+        "4": {
+          "journeyId": "prodigal-hearts",
+          "stepIndex": 3,
+          "order": 4,
+          "ref": "Luke.15.25-32",
+          "r": [
+            "Luke",
+            15,
+            25,
+            32
+          ],
+          "label": "Luke 15:25-32",
+          "prompt": "The elder brother was angry and would not go in, and his father came out to him; where might you need help to rejoice with someone else?",
+          "needsApollos": true
+        },
+        "5": {
+          "journeyId": "prodigal-hearts",
+          "stepIndex": 4,
+          "order": 5,
+          "ref": "Ps.51.1-4",
+          "r": [
+            "Ps",
+            51,
+            1,
+            4
+          ],
+          "label": "Psalm 51:1-4",
+          "prompt": "The psalmist asks for mercy according to God's lovingkindness; how would you ask God for mercy in your own words?",
+          "needsApollos": true
+        },
+        "6": {
+          "journeyId": "prodigal-hearts",
+          "stepIndex": 5,
+          "order": 6,
+          "ref": "Hos.14.1-4",
+          "r": [
+            "Hos",
+            14,
+            1,
+            4
+          ],
+          "label": "Hosea 14:1-4",
+          "prompt": "Hosea tells Israel to take words and turn to the Lord; what words would you use if you turned to the Lord in prayer now?",
+          "needsApollos": true
+        },
+        "7": {
+          "journeyId": "prodigal-hearts",
+          "stepIndex": 6,
+          "order": 7,
+          "ref": "Jonah.3.10",
+          "r": [
+            "Jonah",
+            3,
+            10
+          ],
+          "label": "Jonah 3:10",
+          "prompt": "God saw that the people of Nineveh turned from their evil way; what is one small change of direction you could make this week?",
+          "needsApollos": true
+        },
+        "8": {
+          "journeyId": "prodigal-hearts",
+          "stepIndex": 7,
+          "order": 8,
+          "ref": "John.21.15-17",
+          "r": [
+            "John",
+            21,
+            15,
+            17
+          ],
+          "label": "John 21:15-17",
+          "prompt": "Jesus asks Peter, \"lovest thou me?\" and tells him to feed His sheep; how could you show love for Jesus by caring for someone?",
+          "needsApollos": true
+        }
+      }
+    },
+    "covenant": {
+      "journeyId": "covenant",
+      "title": "Covenant",
+      "steps": {
+        "1": {
+          "journeyId": "covenant",
+          "stepIndex": 0,
+          "order": 1,
+          "ref": "Gen.9.12-13",
+          "r": [
+            "Gen",
+            9,
+            12,
+            13
+          ],
+          "label": "Genesis 9:12-13",
+          "prompt": "God sets His bow in the cloud as a token of His covenant; what helps you remember God's promises?",
+          "needsApollos": true
+        },
+        "2": {
+          "journeyId": "covenant",
+          "stepIndex": 1,
+          "order": 2,
+          "ref": "Gen.15.18",
+          "r": [
+            "Gen",
+            15,
+            18
+          ],
+          "label": "Genesis 15:18",
+          "prompt": "The Lord made this covenant with Abram on a particular day in his life; what moments in your own walk with God would you like to remember?",
+          "needsApollos": true
+        },
+        "3": {
+          "journeyId": "covenant",
+          "stepIndex": 2,
+          "order": 3,
+          "ref": "Gen.17.7",
+          "r": [
+            "Gen",
+            17,
+            7
+          ],
+          "label": "Genesis 17:7",
+          "prompt": "God promises to be a God to Abram and to his seed after him; how could you share your faith with a younger member of your family or community?",
+          "needsApollos": true
+        },
+        "4": {
+          "journeyId": "covenant",
+          "stepIndex": 3,
+          "order": 4,
+          "ref": "Exod.24.7-8",
+          "r": [
+            "Exod",
+            24,
+            7,
+            8
+          ],
+          "label": "Exodus 24:7-8",
+          "prompt": "The people hear the book of the covenant and say they will do all that the Lord has said; what have you read lately that you would like to put into practice?",
+          "needsApollos": true
+        },
+        "5": {
+          "journeyId": "covenant",
+          "stepIndex": 4,
+          "order": 5,
+          "ref": "2Sam.7.16",
+          "r": [
+            "2Sam",
+            7,
+            16
+          ],
+          "label": "II Samuel 7:16",
+          "prompt": "God tells David that his house and throne shall be established for ever; what questions would you like to ask as you follow this promise?",
+          "needsApollos": true
+        },
+        "6": {
+          "journeyId": "covenant",
+          "stepIndex": 5,
+          "order": 6,
+          "ref": "Jer.31.31-33",
+          "r": [
+            "Jer",
+            31,
+            31,
+            33
+          ],
+          "label": "Jeremiah 31:31-33",
+          "prompt": "God speaks of writing His law in the hearts of His people; which of His words would you like to carry in your heart?",
+          "needsApollos": true
+        },
+        "7": {
+          "journeyId": "covenant",
+          "stepIndex": 6,
+          "order": 7,
+          "ref": "Luke.22.20",
+          "r": [
+            "Luke",
+            22,
+            20
+          ],
+          "label": "Luke 22:20",
+          "prompt": "Jesus speaks of the cup as the new testament in His blood; how do you read His words \"which is shed for you\"?",
+          "needsApollos": true
+        },
+        "8": {
+          "journeyId": "covenant",
+          "stepIndex": 7,
+          "order": 8,
+          "ref": "Heb.8.6-8",
+          "r": [
+            "Heb",
+            8,
+            6,
+            8
+          ],
+          "label": "Hebrews 8:6-8",
+          "prompt": "What questions does this passage about a better covenant raise for you as you continue reading?",
+          "needsApollos": true
+        }
+      }
+    },
+    "prayer-warriors": {
+      "journeyId": "prayer-warriors",
+      "title": "Prayer Warriors",
+      "steps": {
+        "1": {
+          "journeyId": "prayer-warriors",
+          "stepIndex": 0,
+          "order": 1,
+          "ref": "Gen.18.23-25",
+          "r": [
+            "Gen",
+            18,
+            23,
+            25
+          ],
+          "label": "Genesis 18:23-25",
+          "prompt": "Abraham drew near and pleaded for the city; for what city or neighborhood could you pray today?",
+          "needsApollos": true
+        },
+        "2": {
+          "journeyId": "prayer-warriors",
+          "stepIndex": 1,
+          "order": 2,
+          "ref": "Exod.32.31-32",
+          "r": [
+            "Exod",
+            32,
+            31,
+            32
+          ],
+          "label": "Exodus 32:31-32",
+          "prompt": "Moses returned to the Lord and pleaded for the people; for whom could you pray as Moses did for Israel?",
+          "needsApollos": true
+        },
+        "3": {
+          "journeyId": "prayer-warriors",
+          "stepIndex": 2,
+          "order": 3,
+          "ref": "1Sam.1.10-11",
+          "r": [
+            "1Sam",
+            1,
+            10,
+            11
+          ],
+          "label": "I Samuel 1:10-11",
+          "prompt": "Hannah prayed to the Lord in bitterness of soul; what sorrow could you tell God about honestly?",
+          "needsApollos": true
+        },
+        "4": {
+          "journeyId": "prayer-warriors",
+          "stepIndex": 3,
+          "order": 4,
+          "ref": "1Kgs.18.36-37",
+          "r": [
+            "1Kgs",
+            18,
+            36,
+            37
+          ],
+          "label": "I Kings 18:36-37",
+          "prompt": "Elijah prays that the people may know that the Lord is God; how does Elijah's prayer shape the way you might pray for others?",
+          "needsApollos": true
+        },
+        "5": {
+          "journeyId": "prayer-warriors",
+          "stepIndex": 4,
+          "order": 5,
+          "ref": "Dan.6.10",
+          "r": [
+            "Dan",
+            6,
+            10
+          ],
+          "label": "Daniel 6:10",
+          "prompt": "Daniel prayed and gave thanks three times a day; when during your day could you pause to thank God?",
+          "needsApollos": true
+        },
+        "6": {
+          "journeyId": "prayer-warriors",
+          "stepIndex": 5,
+          "order": 6,
+          "ref": "Neh.1.4-6",
+          "r": [
+            "Neh",
+            1,
+            4,
+            6
+          ],
+          "label": "Nehemiah 1:4-6",
+          "prompt": "Nehemiah mourns, fasts and prays after hearing troubling news; what news could you turn into a prayer this week?",
+          "needsApollos": true
+        },
+        "7": {
+          "journeyId": "prayer-warriors",
+          "stepIndex": 6,
+          "order": 7,
+          "ref": "Matt.6.9-10",
+          "r": [
+            "Matt",
+            6,
+            9,
+            10
+          ],
+          "label": "Matthew 6:9-10",
+          "prompt": "Jesus teaches His disciples to pray, \"Thy will be done\"; where in your week would you like to pray those words?",
+          "needsApollos": true
+        },
+        "8": {
+          "journeyId": "prayer-warriors",
+          "stepIndex": 7,
+          "order": 8,
+          "ref": "Luke.22.41-42",
+          "r": [
+            "Luke",
+            22,
+            41,
+            42
+          ],
+          "label": "Luke 22:41-42",
+          "prompt": "Jesus tells the Father what He desires and then says, \"nevertheless not my will, but thine, be done\"; how could you bring both your desires and your trust to God?",
+          "needsApollos": true
+        }
+      }
+    },
+    "resurrection-and-hope": {
+      "journeyId": "resurrection-and-hope",
+      "title": "Resurrection & Hope",
+      "steps": {
+        "1": {
+          "journeyId": "resurrection-and-hope",
+          "stepIndex": 0,
+          "order": 1,
+          "ref": "Job.19.25-26",
+          "r": [
+            "Job",
+            19,
+            25,
+            26
+          ],
+          "label": "Job 19:25-26",
+          "prompt": "Job says, \"I know that my redeemer liveth\"; what hope do you hear in his words?",
+          "needsApollos": true
+        },
+        "2": {
+          "journeyId": "resurrection-and-hope",
+          "stepIndex": 1,
+          "order": 2,
+          "ref": "Isa.26.19",
+          "r": [
+            "Isa",
+            26,
+            19
+          ],
+          "label": "Isaiah 26:19",
+          "prompt": "What feelings come to you as you read the call \"Awake and sing, ye that dwell in dust\"?",
+          "needsApollos": true
+        },
+        "3": {
+          "journeyId": "resurrection-and-hope",
+          "stepIndex": 2,
+          "order": 3,
+          "ref": "Ezek.37.12-14",
+          "r": [
+            "Ezek",
+            37,
+            12,
+            14
+          ],
+          "label": "Ezekiel 37:12-14",
+          "prompt": "God promises to open graves and put His spirit in His people; which part of this promise would you like to read again slowly?",
+          "needsApollos": true
+        },
+        "4": {
+          "journeyId": "resurrection-and-hope",
+          "stepIndex": 3,
+          "order": 4,
+          "ref": "Dan.12.2",
+          "r": [
+            "Dan",
+            12,
+            2
+          ],
+          "label": "Daniel 12:2",
+          "prompt": "How does this verse about those who sleep in the dust of the earth awakening invite you to think about the life you are living now?",
+          "needsApollos": true
+        },
+        "5": {
+          "journeyId": "resurrection-and-hope",
+          "stepIndex": 4,
+          "order": 5,
+          "ref": "John.11.25-26",
+          "r": [
+            "John",
+            11,
+            25,
+            26
+          ],
+          "label": "John 11:25-26",
+          "prompt": "Jesus asks Martha, \"Believest thou this?\" What would you answer Him?",
+          "needsApollos": true
+        },
+        "6": {
+          "journeyId": "resurrection-and-hope",
+          "stepIndex": 5,
+          "order": 6,
+          "ref": "Matt.28.5-6",
+          "r": [
+            "Matt",
+            28,
+            5,
+            6
+          ],
+          "label": "Matthew 28:5-6",
+          "prompt": "The angel tells the women \"Fear not ye\" and announces that Jesus is risen; how could you share in the joy of this news today?",
+          "needsApollos": true
+        },
+        "7": {
+          "journeyId": "resurrection-and-hope",
+          "stepIndex": 6,
+          "order": 7,
+          "ref": "1Cor.15.20-22",
+          "r": [
+            "1Cor",
+            15,
+            20,
+            22
+          ],
+          "label": "I Corinthians 15:20-22",
+          "prompt": "Paul calls the risen Christ \"the firstfruits of them that slept\"; what comfort do you find in this picture?",
+          "needsApollos": true
+        },
+        "8": {
+          "journeyId": "resurrection-and-hope",
+          "stepIndex": 7,
+          "order": 8,
+          "ref": "Rev.21.4",
+          "r": [
+            "Rev",
+            21,
+            4
+          ],
+          "label": "Revelation 21:4",
+          "prompt": "Read slowly about the day when God wipes away all tears; what sorrow would you like to bring before Him as you hold on to this hope?",
+          "needsApollos": true
+        }
+      }
+    }
+  },
+  "feelings": {
+    "need-peace": {
+      "feelingId": "need-peace",
+      "mood": "peace",
+      "title": "I need peace",
+      "ref": "John.14.27",
+      "r": [
+        "John",
+        14,
+        27
+      ],
+      "label": "John 14:27",
+      "prompt": "Jesus says, \"Peace I leave with you\"; what troubled thought could you bring to Him as you rest in these words?",
+      "needsApollos": true,
+      "sourceRef": "John.14.27"
+    },
+    "restless": {
+      "feelingId": "restless",
+      "mood": "peace",
+      "title": "Restless",
+      "ref": "Ps.42.5",
+      "r": [
+        "Ps",
+        42,
+        5
+      ],
+      "label": "Psalm 42:5",
+      "prompt": "The psalmist speaks to his own soul and says, \"hope thou in God\"; what would you say gently to yourself when you feel disquieted?",
+      "needsApollos": true,
+      "sourceRef": "Ps.42.5"
+    },
+    "conflict-with-others": {
+      "feelingId": "conflict-with-others",
+      "mood": "peace",
+      "title": "In conflict with others",
+      "ref": "Rom.12.18",
+      "r": [
+        "Rom",
+        12,
+        18
+      ],
+      "label": "Romans 12:18",
+      "prompt": "Paul urges living peaceably with all men as far as it depends on you; what peaceful step within your reach could you take?",
+      "needsApollos": true,
+      "sourceRef": "Rom.12.18"
+    },
+    "need-strength": {
+      "feelingId": "need-strength",
+      "mood": "strength",
+      "title": "I need strength",
+      "ref": "Isa.40.29-31",
+      "r": [
+        "Isa",
+        40,
+        29,
+        31
+      ],
+      "label": "Isaiah 40:29-31",
+      "prompt": "God gives power to the faint; where do you feel weary, and how might you wait upon the Lord there?",
+      "needsApollos": true,
+      "sourceRef": "Isa.40.29.31"
+    },
+    "weak": {
+      "feelingId": "weak",
+      "mood": "strength",
+      "title": "Weak or inadequate",
+      "ref": "2Cor.12.9-10",
+      "r": [
+        "2Cor",
+        12,
+        9,
+        10
+      ],
+      "label": "II Corinthians 12:9-10",
+      "prompt": "Paul is told, \"My grace is sufficient for thee\"; what weakness could you bring honestly before God?",
+      "needsApollos": true,
+      "sourceRef": "2Cor.12.9.10"
+    },
+    "sick": {
+      "feelingId": "sick",
+      "mood": "strength",
+      "title": "Sick or in pain",
+      "ref": "Matt.8.16-17",
+      "r": [
+        "Matt",
+        8,
+        16,
+        17
+      ],
+      "label": "Matthew 8:16-17",
+      "prompt": "This passage says He took our infirmities and bare our sicknesses; how does it feel to bring your illness or pain before Him?",
+      "needsApollos": true,
+      "sourceRef": "Matt.8.16.17"
+    },
+    "hopeless": {
+      "feelingId": "hopeless",
+      "mood": "hope",
+      "title": "Hopeless",
+      "ref": "Lam.3.21-24",
+      "r": [
+        "Lam",
+        3,
+        21,
+        24
+      ],
+      "label": "Lamentations 3:21-24",
+      "prompt": "The writer calls to mind the Lord's mercies and finds hope; what mercy could you call to mind today?",
+      "needsApollos": true,
+      "sourceRef": "Lam.3.21.24"
+    },
+    "discouraged": {
+      "feelingId": "discouraged",
+      "mood": "hope",
+      "title": "Discouraged",
+      "ref": "Ps.42.5",
+      "r": [
+        "Ps",
+        42,
+        5
+      ],
+      "label": "Psalm 42:5",
+      "prompt": "What helps you hold on to hope in God when your soul feels cast down?",
+      "needsApollos": true,
+      "sourceRef": "Ps.42.5"
+    },
+    "waiting-on-god": {
+      "feelingId": "waiting-on-god",
+      "mood": "hope",
+      "title": "Waiting on God",
+      "ref": "Ps.27.14",
+      "r": [
+        "Ps",
+        27,
+        14
+      ],
+      "label": "Psalm 27:14",
+      "prompt": "While you wait on the Lord, what would help you take courage and trust Him to strengthen your heart?",
+      "needsApollos": true,
+      "sourceRef": "Ps.27.14"
+    },
+    "grieving-loved-one": {
+      "feelingId": "grieving-loved-one",
+      "mood": "grief-comfort",
+      "title": "Grieving a loved one",
+      "ref": "Ps.34.18",
+      "r": [
+        "Ps",
+        34,
+        18
+      ],
+      "label": "Psalm 34:18",
+      "prompt": "The Lord is nigh unto them that are of a broken heart; would you like to tell Him about the one you miss?",
+      "needsApollos": true,
+      "sourceRef": "Ps.34.18"
+    },
+    "heartbroken": {
+      "feelingId": "heartbroken",
+      "mood": "grief-comfort",
+      "title": "Heartbroken",
+      "ref": "Ps.34.18",
+      "r": [
+        "Ps",
+        34,
+        18
+      ],
+      "label": "Psalm 34:18",
+      "prompt": "Knowing that the Lord is near to the brokenhearted, what would you like to say to Him about your hurt?",
+      "needsApollos": true,
+      "sourceRef": "Ps.34.18"
+    },
+    "sad": {
+      "feelingId": "sad",
+      "mood": "grief-comfort",
+      "title": "Sad or depressed",
+      "ref": "Ps.42.5-6",
+      "r": [
+        "Ps",
+        42,
+        5,
+        6
+      ],
+      "label": "Psalm 42:5-6",
+      "prompt": "In his sadness the psalmist turns to remember God; what is one thing about God you could remember today?",
+      "needsApollos": true,
+      "sourceRef": "Ps.42.5.6"
+    },
+    "afraid": {
+      "feelingId": "afraid",
+      "mood": "fear-courage",
+      "title": "Afraid",
+      "ref": "Isa.41.10",
+      "r": [
+        "Isa",
+        41,
+        10
+      ],
+      "label": "Isaiah 41:10",
+      "prompt": "God tells Israel, \"I will help thee\"; what frightening thing could you bring to Him in prayer now?",
+      "needsApollos": true,
+      "sourceRef": "Isa.41.10"
+    },
+    "afraid-of-death": {
+      "feelingId": "afraid-of-death",
+      "mood": "fear-courage",
+      "title": "Afraid of death",
+      "ref": "Heb.2.14-15",
+      "r": [
+        "Heb",
+        2,
+        14,
+        15
+      ],
+      "label": "Hebrews 2:14-15",
+      "prompt": "This passage speaks of deliverance for those held by the fear of death; what fear could you share with God or with someone you trust?",
+      "needsApollos": true,
+      "sourceRef": "Heb.2.14.15"
+    },
+    "need-courage": {
+      "feelingId": "need-courage",
+      "mood": "fear-courage",
+      "title": "I need courage",
+      "ref": "Josh.1.9",
+      "r": [
+        "Josh",
+        1,
+        9
+      ],
+      "label": "Joshua 1:9",
+      "prompt": "God's word to Joshua joins courage with the promise of His company; where might you go forward this week remembering that He is with you?",
+      "needsApollos": true,
+      "sourceRef": "Josh.1.9"
+    },
+    "anxious": {
+      "feelingId": "anxious",
+      "mood": "anxiety-worry",
+      "title": "Anxious",
+      "ref": "Phil.4.6-7",
+      "r": [
+        "Phil",
+        4,
+        6,
+        7
+      ],
+      "label": "Philippians 4:6-7",
+      "prompt": "What is one request you could make known to God in prayer, along with something you can thank Him for?",
+      "needsApollos": true,
+      "sourceRef": "Phil.4.6.7"
+    },
+    "worried-about-money": {
+      "feelingId": "worried-about-money",
+      "mood": "anxiety-worry",
+      "title": "Worried about money",
+      "ref": "Matt.6.25-26",
+      "r": [
+        "Matt",
+        6,
+        25,
+        26
+      ],
+      "label": "Matthew 6:25-26",
+      "prompt": "Jesus points to the fowls of the air, which the heavenly Father feeds; how does this speak to the needs that are on your mind?",
+      "needsApollos": true,
+      "sourceRef": "Matt.6.25.26"
+    },
+    "panicking": {
+      "feelingId": "panicking",
+      "mood": "anxiety-worry",
+      "title": "Panicking",
+      "ref": "Ps.46.1-3",
+      "r": [
+        "Ps",
+        46,
+        1,
+        3
+      ],
+      "label": "Psalm 46:1-3",
+      "prompt": "Take this verse slowly: God is our refuge and strength in trouble. Could you turn to Him for help right now?",
+      "needsApollos": true,
+      "sourceRef": "Ps.46.1.3"
+    },
+    "overwhelmed": {
+      "feelingId": "overwhelmed",
+      "mood": "anxiety-worry",
+      "title": "Overwhelmed",
+      "ref": "Ps.61.2",
+      "r": [
+        "Ps",
+        61,
+        2
+      ],
+      "label": "Psalm 61:2",
+      "prompt": "The psalmist cries to God when his heart is overwhelmed; could you pray, as he did, \"lead me to the rock that is higher than I\"?",
+      "needsApollos": true,
+      "sourceRef": "Ps.61.2"
+    },
+    "angry": {
+      "feelingId": "angry",
+      "mood": "anger",
+      "title": "Angry",
+      "ref": "Eph.4.26-27",
+      "r": [
+        "Eph",
+        4,
+        26,
+        27
+      ],
+      "label": "Ephesians 4:26-27",
+      "prompt": "What could help you keep your anger from leading you into sin today?",
+      "needsApollos": true,
+      "sourceRef": "Eph.4.26.27"
+    },
+    "bitter": {
+      "feelingId": "bitter",
+      "mood": "anger",
+      "title": "Bitter",
+      "ref": "Heb.12.15",
+      "r": [
+        "Heb",
+        12,
+        15
+      ],
+      "label": "Hebrews 12:15",
+      "prompt": "Is there any bitterness growing in you that you would like to bring to God before it troubles you or others?",
+      "needsApollos": true,
+      "sourceRef": "Heb.12.15"
+    },
+    "wanting-revenge": {
+      "feelingId": "wanting-revenge",
+      "mood": "anger",
+      "title": "Wanting revenge",
+      "ref": "Rom.12.17-21",
+      "r": [
+        "Rom",
+        12,
+        17,
+        21
+      ],
+      "label": "Romans 12:17-21",
+      "prompt": "Paul writes, \"Recompense to no man evil for evil\"; what other response could you choose toward someone who has wronged you?",
+      "needsApollos": true,
+      "sourceRef": "Rom.12.17.21"
+    },
+    "lonely": {
+      "feelingId": "lonely",
+      "mood": "loneliness",
+      "title": "Lonely",
+      "ref": "Ps.145.18",
+      "r": [
+        "Ps",
+        145,
+        18
+      ],
+      "label": "Psalm 145:18",
+      "prompt": "The Lord is nigh unto all that call upon Him in truth; would you call upon Him now and tell Him how you feel?",
+      "needsApollos": true,
+      "sourceRef": "Ps.145.18"
+    },
+    "rejected": {
+      "feelingId": "rejected",
+      "mood": "loneliness",
+      "title": "Rejected or betrayed",
+      "ref": "Isa.53.3",
+      "r": [
+        "Isa",
+        53,
+        3
+      ],
+      "label": "Isaiah 53:3",
+      "prompt": "Isaiah describes one who is despised and rejected of men and acquainted with grief; what do you notice as you read these words alongside your own hurt?",
+      "needsApollos": true,
+      "sourceRef": "Isa.53.3"
+    },
+    "forgotten": {
+      "feelingId": "forgotten",
+      "mood": "loneliness",
+      "title": "Forgotten or unseen",
+      "ref": "Gen.16.13",
+      "r": [
+        "Gen",
+        16,
+        13
+      ],
+      "label": "Genesis 16:13",
+      "prompt": "Hagar says, \"Thou God seest me\"; what would you like to tell the Lord today?",
+      "needsApollos": true,
+      "sourceRef": "Gen.16.13"
+    },
+    "thankful": {
+      "feelingId": "thankful",
+      "mood": "joy-gratitude",
+      "title": "Thankful",
+      "ref": "1Thess.5.16-18",
+      "r": [
+        "1Thess",
+        5,
+        16,
+        18
+      ],
+      "label": "I Thessalonians 5:16-18",
+      "prompt": "For what can you give thanks to God today, whether it is small or great?",
+      "needsApollos": true,
+      "sourceRef": "1Thess.5.16.18"
+    },
+    "joyful": {
+      "feelingId": "joyful",
+      "mood": "joy-gratitude",
+      "title": "Joyful",
+      "ref": "Ps.16.11",
+      "r": [
+        "Ps",
+        16,
+        11
+      ],
+      "label": "Psalm 16:11",
+      "prompt": "The psalmist speaks of fulness of joy in God's presence; how could you share some of your joy with Him today?",
+      "needsApollos": true,
+      "sourceRef": "Ps.16.11"
+    },
+    "guilty": {
+      "feelingId": "guilty",
+      "mood": "guilt-forgiveness",
+      "title": "Guilty",
+      "ref": "1John.1.9",
+      "r": [
+        "1John",
+        1,
+        9
+      ],
+      "label": "I John 1:9",
+      "prompt": "What would it be like to confess your sins to God and ask Him for forgiveness?",
+      "needsApollos": true,
+      "sourceRef": "1John.1.9"
+    },
+    "ashamed": {
+      "feelingId": "ashamed",
+      "mood": "guilt-forgiveness",
+      "title": "Ashamed",
+      "ref": "Ps.34.5",
+      "r": [
+        "Ps",
+        34,
+        5
+      ],
+      "label": "Psalm 34:5",
+      "prompt": "The psalm says those who looked unto the Lord were lightened; how might you turn and look to Him today?",
+      "needsApollos": true,
+      "sourceRef": "Ps.34.5"
+    },
+    "need-to-forgive": {
+      "feelingId": "need-to-forgive",
+      "mood": "guilt-forgiveness",
+      "title": "I need to forgive someone",
+      "ref": "Eph.4.32",
+      "r": [
+        "Eph",
+        4,
+        32
+      ],
+      "label": "Ephesians 4:32",
+      "prompt": "Paul calls for kindness, tenderheartedness and forgiveness; what is one gentle step toward forgiveness you could pray about?",
+      "needsApollos": true,
+      "sourceRef": "Eph.4.32"
+    },
+    "unloved": {
+      "feelingId": "unloved",
+      "mood": "love",
+      "title": "Unloved",
+      "ref": "Rom.5.8",
+      "r": [
+        "Rom",
+        5,
+        8
+      ],
+      "label": "Romans 5:8",
+      "prompt": "What do you hear in the way Paul describes God's love, shown in Christ dying for us while we were yet sinners?",
+      "needsApollos": true,
+      "sourceRef": "Rom.5.8"
+    },
+    "loving-difficult-person": {
+      "feelingId": "loving-difficult-person",
+      "mood": "love",
+      "title": "Loving a difficult person",
+      "ref": "Matt.5.43-45",
+      "r": [
+        "Matt",
+        5,
+        43,
+        45
+      ],
+      "label": "Matthew 5:43-45",
+      "prompt": "Jesus teaches us to pray for those who mistreat us; is there a difficult person for whom you could say a short prayer?",
+      "needsApollos": true,
+      "sourceRef": "Matt.5.43.45"
+    },
+    "wanting-to-love": {
+      "feelingId": "wanting-to-love",
+      "mood": "love",
+      "title": "Wanting to love others better",
+      "ref": "1Cor.13.4-7",
+      "r": [
+        "1Cor",
+        13,
+        4,
+        7
+      ],
+      "label": "I Corinthians 13:4-7",
+      "prompt": "Charity is patient and kind; which of the qualities listed here would you like to show someone today?",
+      "needsApollos": true,
+      "sourceRef": "1Cor.13.4.7"
+    },
+    "doubting-god": {
+      "feelingId": "doubting-god",
+      "mood": "doubt-faith",
+      "title": "Doubting God",
+      "ref": "Mark.9.24",
+      "r": [
+        "Mark",
+        9,
+        24
+      ],
+      "label": "Mark 9:24",
+      "prompt": "What would it be like to pray honestly, \"Lord, I believe; help thou mine unbelief\", with the doubts you have now?",
+      "needsApollos": true,
+      "sourceRef": "Mark.9.24"
+    },
+    "need-faith": {
+      "feelingId": "need-faith",
+      "mood": "doubt-faith",
+      "title": "My faith feels weak",
+      "ref": "Prov.3.5-6",
+      "r": [
+        "Prov",
+        3,
+        5,
+        6
+      ],
+      "label": "Proverbs 3:5-6",
+      "prompt": "Where in your week could you trust in the Lord a little more, even if your faith feels weak?",
+      "needsApollos": true,
+      "sourceRef": "Prov.3.5.6"
+    },
+    "confused": {
+      "feelingId": "confused",
+      "mood": "doubt-faith",
+      "title": "Confused or needing guidance",
+      "ref": "Prov.3.5-6",
+      "r": [
+        "Prov",
+        3,
+        5,
+        6
+      ],
+      "label": "Proverbs 3:5-6",
+      "prompt": "What decision could you bring before the Lord, asking Him to direct your paths?",
+      "needsApollos": true,
+      "sourceRef": "Prov.3.5.6"
+    },
+    "weary": {
+      "feelingId": "weary",
+      "mood": "weariness-rest",
+      "title": "Weary or burned out",
+      "ref": "Matt.11.28-30",
+      "r": [
+        "Matt",
+        11,
+        28,
+        30
+      ],
+      "label": "Matthew 11:28-30",
+      "prompt": "Jesus invites those who labour and are heavy laden to come to Him for rest; what burden could you bring to Him?",
+      "needsApollos": true,
+      "sourceRef": "Matt.11.28.30"
+    },
+    "cant-sleep": {
+      "feelingId": "cant-sleep",
+      "mood": "weariness-rest",
+      "title": "Can't sleep",
+      "ref": "Ps.4.8",
+      "r": [
+        "Ps",
+        4,
+        8
+      ],
+      "label": "Psalm 4:8",
+      "prompt": "The psalmist lies down in peace, trusting the Lord for safety; could you thank the Lord for His care as you lie down tonight?",
+      "needsApollos": true,
+      "sourceRef": "Ps.4.8"
+    },
+    "wanting-to-give-up": {
+      "feelingId": "wanting-to-give-up",
+      "mood": "weariness-rest",
+      "title": "Wanting to give up",
+      "ref": "Ps.34.18",
+      "r": [
+        "Ps",
+        34,
+        18
+      ],
+      "label": "Psalm 34:18",
+      "prompt": "If your heart feels broken today, who could sit with you or pray with you as you seek the Lord, who is near to the brokenhearted?",
+      "needsApollos": true,
+      "sourceRef": "Ps.34.18"
+    },
+    "tempted": {
+      "feelingId": "tempted",
+      "mood": "temptation",
+      "title": "Tempted",
+      "ref": "1Cor.10.12-13",
+      "r": [
+        "1Cor",
+        10,
+        12,
+        13
+      ],
+      "label": "I Corinthians 10:12-13",
+      "prompt": "Paul writes that God will make a way to escape temptation; what way out could you take the next time temptation comes?",
+      "needsApollos": true,
+      "sourceRef": "1Cor.10.12.13"
+    },
+    "lust": {
+      "feelingId": "lust",
+      "mood": "temptation",
+      "title": "Struggling with lust",
+      "ref": "Matt.5.28",
+      "r": [
+        "Matt",
+        5,
+        28
+      ],
+      "label": "Matthew 5:28",
+      "prompt": "Jesus speaks here about what happens in the heart; what would you like to ask God to help you with in your own thoughts?",
+      "needsApollos": true,
+      "sourceRef": "Matt.5.28"
+    },
+    "addiction": {
+      "feelingId": "addiction",
+      "mood": "temptation",
+      "title": "Trapped in a harmful habit",
+      "ref": "John.8.34-36",
+      "r": [
+        "John",
+        8,
+        34,
+        36
+      ],
+      "label": "John 8:34-36",
+      "prompt": "Jesus speaks of being the servant of sin and of the freedom the Son gives; who could you talk with as you seek help and freedom?",
+      "needsApollos": true,
+      "sourceRef": "John.8.34.36"
+    },
+    "envious": {
+      "feelingId": "envious",
+      "mood": "temptation",
+      "title": "Envious",
+      "ref": "Prov.14.30",
+      "r": [
+        "Prov",
+        14,
+        30
+      ],
+      "label": "Proverbs 14:30",
+      "prompt": "Is there something someone else has that stirs envy in you, and could you bring that feeling to God?",
+      "needsApollos": true,
+      "sourceRef": "Prov.14.30"
+    }
+  },
+  "votd": {
+    "byRef": {
+      "John.3.16": {
+        "ref": "John.3.16",
+        "r": [
+          "John",
+          3,
+          16
+        ],
+        "label": "John 3:16",
+        "prompt": "What does it mean to you today that God loved the world and gave His Son?",
+        "needsApollos": true
+      },
+      "Prov.3.5": {
+        "ref": "Prov.3.5",
+        "r": [
+          "Prov",
+          3,
+          5
+        ],
+        "label": "Proverbs 3:5",
+        "prompt": "Where are you relying only on your own understanding, and how could you bring that matter to the Lord?",
+        "needsApollos": true
+      },
+      "Isa.40.31": {
+        "ref": "Isa.40.31",
+        "r": [
+          "Isa",
+          40,
+          31
+        ],
+        "label": "Isaiah 40:31",
+        "prompt": "What does waiting upon the Lord look like for you in this season?",
+        "needsApollos": true
+      },
+      "Rom.8.28": {
+        "ref": "Rom.8.28",
+        "r": [
+          "Rom",
+          8,
+          28
+        ],
+        "label": "Romans 8:28",
+        "prompt": "How do you hear this verse as you read it beside the rest of Romans 8?",
+        "needsApollos": true
+      },
+      "Phil.4.13": {
+        "ref": "Phil.4.13",
+        "r": [
+          "Phil",
+          4,
+          13
+        ],
+        "label": "Philippians 4:13",
+        "prompt": "For what task today would you like to ask Christ for strength?",
+        "needsApollos": true
+      },
+      "Josh.1.9": {
+        "ref": "Josh.1.9",
+        "r": [
+          "Josh",
+          1,
+          9
+        ],
+        "label": "Joshua 1:9",
+        "prompt": "Where are you going this week, and how might remembering that God is with you give you courage?",
+        "needsApollos": true
+      },
+      "Jer.29.11": {
+        "ref": "Jer.29.11",
+        "r": [
+          "Jer",
+          29,
+          11
+        ],
+        "label": "Jeremiah 29:11",
+        "prompt": "The Lord speaks of thoughts of peace to those carried captive to Babylon; what do these words show you about Him?",
+        "needsApollos": true
+      },
+      "Matt.11.28": {
+        "ref": "Matt.11.28",
+        "r": [
+          "Matt",
+          11,
+          28
+        ],
+        "label": "Matthew 11:28",
+        "prompt": "What makes you feel heavy laden today, and how might you accept Jesus' invitation to come to Him?",
+        "needsApollos": true
+      },
+      "Rom.12.2": {
+        "ref": "Rom.12.2",
+        "r": [
+          "Rom",
+          12,
+          2
+        ],
+        "label": "Romans 12:2",
+        "prompt": "What could help renew your mind today so that you may discern the will of God?",
+        "needsApollos": true
+      },
+      "Gal.2.20": {
+        "ref": "Gal.2.20",
+        "r": [
+          "Gal",
+          2,
+          20
+        ],
+        "label": "Galatians 2:20",
+        "prompt": "Paul speaks of the Son of God, \"who loved me, and gave himself for me\"; how do you respond to these words?",
+        "needsApollos": true
+      },
+      "Eph.2.8": {
+        "ref": "Eph.2.8",
+        "r": [
+          "Eph",
+          2,
+          8
+        ],
+        "label": "Ephesians 2:8",
+        "prompt": "How would you express thanks to God for salvation, which this verse calls the gift of God?",
+        "needsApollos": true
+      },
+      "Heb.11.1": {
+        "ref": "Heb.11.1",
+        "r": [
+          "Heb",
+          11,
+          1
+        ],
+        "label": "Hebrews 11:1",
+        "prompt": "What is something you hope for that you cannot yet see?",
+        "needsApollos": true
+      },
+      "1John.4.19": {
+        "ref": "1John.4.19",
+        "r": [
+          "1John",
+          4,
+          19
+        ],
+        "label": "I John 4:19",
+        "prompt": "How could remembering that God first loved us move you to love Him today?",
+        "needsApollos": true
+      },
+      "Isa.41.10": {
+        "ref": "Isa.41.10",
+        "r": [
+          "Isa",
+          41,
+          10
+        ],
+        "label": "Isaiah 41:10",
+        "prompt": "When you feel dismayed, how might God's promise to uphold Israel encourage you to seek His help?",
+        "needsApollos": true
+      },
+      "Matt.6.33": {
+        "ref": "Matt.6.33",
+        "r": [
+          "Matt",
+          6,
+          33
+        ],
+        "label": "Matthew 6:33",
+        "prompt": "What would it look like to seek first the kingdom of God in the choices before you today?",
+        "needsApollos": true
+      },
+      "2Tim.1.7": {
+        "ref": "2Tim.1.7",
+        "r": [
+          "2Tim",
+          1,
+          7
+        ],
+        "label": "II Timothy 1:7",
+        "prompt": "Where could you choose love and a sound mind today in place of fear?",
+        "needsApollos": true
+      },
+      "Lam.3.22": {
+        "ref": "Lam.3.22",
+        "r": [
+          "Lam",
+          3,
+          22
+        ],
+        "label": "Lamentations 3:22",
+        "prompt": "For which of the Lord's mercies are you thankful today?",
+        "needsApollos": true
+      },
+      "Ps.37.4": {
+        "ref": "Ps.37.4",
+        "r": [
+          "Ps",
+          37,
+          4
+        ],
+        "label": "Psalm 37:4",
+        "prompt": "What helps you delight yourself in the Lord?",
+        "needsApollos": true
+      },
+      "John.14.6": {
+        "ref": "John.14.6",
+        "r": [
+          "John",
+          14,
+          6
+        ],
+        "label": "John 14:6",
+        "prompt": "Jesus calls Himself \"the way, the truth, and the life\"; which of these would you like to sit with today?",
+        "needsApollos": true
+      },
+      "Rom.5.8": {
+        "ref": "Rom.5.8",
+        "r": [
+          "Rom",
+          5,
+          8
+        ],
+        "label": "Romans 5:8",
+        "prompt": "How does Christ's death show you God's love?",
+        "needsApollos": true
+      },
+      "1Cor.13.13": {
+        "ref": "1Cor.13.13",
+        "r": [
+          "1Cor",
+          13,
+          13
+        ],
+        "label": "I Corinthians 13:13",
+        "prompt": "Faith, hope and charity abide; how could you show charity to someone today?",
+        "needsApollos": true
+      },
+      "Mic.6.8": {
+        "ref": "Mic.6.8",
+        "r": [
+          "Mic",
+          6,
+          8
+        ],
+        "label": "Micah 6:8",
+        "prompt": "Where in your week could you do justly, love mercy, or walk humbly with your God?",
+        "needsApollos": true
+      },
+      "John.1.1": {
+        "ref": "John.1.1",
+        "r": [
+          "John",
+          1,
+          1
+        ],
+        "label": "John 1:1",
+        "prompt": "What do you notice about the Word as John describes Him in the beginning?",
+        "needsApollos": true
+      },
+      "Rev.21.4": {
+        "ref": "Rev.21.4",
+        "r": [
+          "Rev",
+          21,
+          4
+        ],
+        "label": "Revelation 21:4",
+        "prompt": "What comfort do you find in the hope that God shall wipe away all tears?",
+        "needsApollos": true
+      },
+      "Deut.31.6": {
+        "ref": "Deut.31.6",
+        "r": [
+          "Deut",
+          31,
+          6
+        ],
+        "label": "Deuteronomy 31:6",
+        "prompt": "How might you encourage someone today with the promise that the Lord will not forsake His people?",
+        "needsApollos": true
+      },
+      "Gen.1.1": {
+        "ref": "Gen.1.1",
+        "r": [
+          "Gen",
+          1,
+          1
+        ],
+        "label": "Genesis 1:1",
+        "prompt": "As you consider the heaven and the earth, what would you like to say to God, who created them?",
+        "needsApollos": true
+      }
+    },
+    "general": [
+      {
+        "id": "votd-general-01",
+        "ref": "Ps.119.105",
+        "r": [
+          "Ps",
+          119,
+          105
+        ],
+        "label": "Psalm 119:105",
+        "prompt": "How could God's word guide the next step you take today?",
+        "needsApollos": true
+      },
+      {
+        "id": "votd-general-02",
+        "ref": "Ps.1.1-3",
+        "r": [
+          "Ps",
+          1,
+          1,
+          3
+        ],
+        "label": "Psalm 1:1-3",
+        "prompt": "What is one verse you could meditate on during the day?",
+        "needsApollos": true
+      },
+      {
+        "id": "votd-general-03",
+        "ref": "Ps.100.4",
+        "r": [
+          "Ps",
+          100,
+          4
+        ],
+        "label": "Psalm 100:4",
+        "prompt": "For what are you thankful as you come before God today?",
+        "needsApollos": true
+      },
+      {
+        "id": "votd-general-04",
+        "ref": "Ps.121.1-2",
+        "r": [
+          "Ps",
+          121,
+          1,
+          2
+        ],
+        "label": "Psalm 121:1-2",
+        "prompt": "When you need help, what reminds you to look to the Lord, who made heaven and earth?",
+        "needsApollos": true
+      },
+      {
+        "id": "votd-general-05",
+        "ref": "Ps.139.23-24",
+        "r": [
+          "Ps",
+          139,
+          23,
+          24
+        ],
+        "label": "Psalm 139:23-24",
+        "prompt": "Could you pray this prayer and ask God to search your heart and lead you?",
+        "needsApollos": true
+      },
+      {
+        "id": "votd-general-06",
+        "ref": "Ps.46.10",
+        "r": [
+          "Ps",
+          46,
+          10
+        ],
+        "label": "Psalm 46:10",
+        "prompt": "Could you take a still moment now to remember that God is God?",
+        "needsApollos": true
+      },
+      {
+        "id": "votd-general-07",
+        "ref": "Matt.5.14-16",
+        "r": [
+          "Matt",
+          5,
+          14,
+          16
+        ],
+        "label": "Matthew 5:14-16",
+        "prompt": "What good work could you do today that would bring glory to your Father in heaven?",
+        "needsApollos": true
+      },
+      {
+        "id": "votd-general-08",
+        "ref": "Matt.7.12",
+        "r": [
+          "Matt",
+          7,
+          12
+        ],
+        "label": "Matthew 7:12",
+        "prompt": "How would you like to be treated today, and how can you treat someone else that way?",
+        "needsApollos": true
+      },
+      {
+        "id": "votd-general-09",
+        "ref": "Luke.10.27",
+        "r": [
+          "Luke",
+          10,
+          27
+        ],
+        "label": "Luke 10:27",
+        "prompt": "Who is a neighbour you could love in a practical way this week?",
+        "needsApollos": true
+      },
+      {
+        "id": "votd-general-10",
+        "ref": "Mark.1.35",
+        "r": [
+          "Mark",
+          1,
+          35
+        ],
+        "label": "Mark 1:35",
+        "prompt": "Jesus went to a solitary place to pray; where could you find a quiet place to pray?",
+        "needsApollos": true
+      },
+      {
+        "id": "votd-general-11",
+        "ref": "John.13.34",
+        "r": [
+          "John",
+          13,
+          34
+        ],
+        "label": "John 13:34",
+        "prompt": "How has Jesus loved you, and how could you love another person in that way?",
+        "needsApollos": true
+      },
+      {
+        "id": "votd-general-12",
+        "ref": "John.15.5",
+        "r": [
+          "John",
+          15,
+          5
+        ],
+        "label": "John 15:5",
+        "prompt": "What would help you abide in Christ today?",
+        "needsApollos": true
+      },
+      {
+        "id": "votd-general-13",
+        "ref": "Rom.12.10",
+        "r": [
+          "Rom",
+          12,
+          10
+        ],
+        "label": "Romans 12:10",
+        "prompt": "To whom could you show honour today by putting them before yourself?",
+        "needsApollos": true
+      },
+      {
+        "id": "votd-general-14",
+        "ref": "Rom.15.13",
+        "r": [
+          "Rom",
+          15,
+          13
+        ],
+        "label": "Romans 15:13",
+        "prompt": "Would you pray for joy, peace and hope for yourself or for a friend today?",
+        "needsApollos": true
+      },
+      {
+        "id": "votd-general-15",
+        "ref": "1Cor.10.31",
+        "r": [
+          "1Cor",
+          10,
+          31
+        ],
+        "label": "I Corinthians 10:31",
+        "prompt": "How could an ordinary task, even eating or drinking, be done to the glory of God?",
+        "needsApollos": true
+      },
+      {
+        "id": "votd-general-16",
+        "ref": "Gal.5.22-23",
+        "r": [
+          "Gal",
+          5,
+          22,
+          23
+        ],
+        "label": "Galatians 5:22-23",
+        "prompt": "Which fruit of the Spirit would you like to ask God to grow in you?",
+        "needsApollos": true
+      },
+      {
+        "id": "votd-general-17",
+        "ref": "Gal.6.2",
+        "r": [
+          "Gal",
+          6,
+          2
+        ],
+        "label": "Galatians 6:2",
+        "prompt": "Whose burden could you help carry this week?",
+        "needsApollos": true
+      },
+      {
+        "id": "votd-general-18",
+        "ref": "Eph.4.2",
+        "r": [
+          "Eph",
+          4,
+          2
+        ],
+        "label": "Ephesians 4:2",
+        "prompt": "With whom could you practise patience and forbearance in love?",
+        "needsApollos": true
+      },
+      {
+        "id": "votd-general-19",
+        "ref": "Phil.4.8",
+        "r": [
+          "Phil",
+          4,
+          8
+        ],
+        "label": "Philippians 4:8",
+        "prompt": "What is something true, lovely or praiseworthy that you could think on today?",
+        "needsApollos": true
+      },
+      {
+        "id": "votd-general-20",
+        "ref": "Col.3.16",
+        "r": [
+          "Col",
+          3,
+          16
+        ],
+        "label": "Colossians 3:16",
+        "prompt": "What psalm or hymn could you sing, or remember, with grace in your heart to the Lord?",
+        "needsApollos": true
+      },
+      {
+        "id": "votd-general-21",
+        "ref": "1Thess.5.11",
+        "r": [
+          "1Thess",
+          5,
+          11
+        ],
+        "label": "I Thessalonians 5:11",
+        "prompt": "Whom could you comfort or build up with a kind word today?",
+        "needsApollos": true
+      },
+      {
+        "id": "votd-general-22",
+        "ref": "Jas.1.19",
+        "r": [
+          "Jas",
+          1,
+          19
+        ],
+        "label": "James 1:19",
+        "prompt": "Where in a conversation today could you be swift to hear and slow to speak?",
+        "needsApollos": true
+      },
+      {
+        "id": "votd-general-23",
+        "ref": "Jas.1.22",
+        "r": [
+          "Jas",
+          1,
+          22
+        ],
+        "label": "James 1:22",
+        "prompt": "What is one thing you have read in Scripture that you can put into practice today?",
+        "needsApollos": true
+      },
+      {
+        "id": "votd-general-24",
+        "ref": "Heb.10.24-25",
+        "r": [
+          "Heb",
+          10,
+          24,
+          25
+        ],
+        "label": "Hebrews 10:24-25",
+        "prompt": "How could you encourage others toward love and good works when you gather with them?",
+        "needsApollos": true
+      },
+      {
+        "id": "votd-general-25",
+        "ref": "1Pet.5.7",
+        "r": [
+          "1Pet",
+          5,
+          7
+        ],
+        "label": "I Peter 5:7",
+        "prompt": "What care could you cast upon God, knowing that He cares for you?",
+        "needsApollos": true
+      },
+      {
+        "id": "votd-general-26",
+        "ref": "1John.3.18",
+        "r": [
+          "1John",
+          3,
+          18
+        ],
+        "label": "I John 3:18",
+        "prompt": "What deed could show your love for someone today?",
+        "needsApollos": true
+      },
+      {
+        "id": "votd-general-27",
+        "ref": "Prov.4.23",
+        "r": [
+          "Prov",
+          4,
+          23
+        ],
+        "label": "Proverbs 4:23",
+        "prompt": "What are you letting into your heart, and how might you keep your heart with diligence?",
+        "needsApollos": true
+      },
+      {
+        "id": "votd-general-28",
+        "ref": "Isa.55.1-3",
+        "r": [
+          "Isa",
+          55,
+          1,
+          3
+        ],
+        "label": "Isaiah 55:1-3",
+        "prompt": "What are you thirsting for, and how could you come and listen to the Lord?",
+        "needsApollos": true
+      },
+      {
+        "id": "votd-general-29",
+        "ref": "Acts.2.42",
+        "r": [
+          "Acts",
+          2,
+          42
+        ],
+        "label": "Acts 2:42",
+        "prompt": "The early believers continued in teaching, fellowship, breaking of bread and prayers; which of these would you like to make more room for?",
+        "needsApollos": true
+      },
+      {
+        "id": "votd-general-30",
+        "ref": "Ps.145.1-3",
+        "r": [
+          "Ps",
+          145,
+          1,
+          3
+        ],
+        "label": "Psalm 145:1-3",
+        "prompt": "How could you praise the Lord in your own words today?",
+        "needsApollos": true
+      }
+    ]
+  }
+}

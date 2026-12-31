@@ -1,0 +1,2 @@
+/* Living Word - Creation page-turn FX canvas. Same layer rules as .ach-flame-turn (z-index 60, no taps). */
+.lw-ptfx{position:fixed;left:0;top:0;z-index:60;pointer-events:none;contain:strict}

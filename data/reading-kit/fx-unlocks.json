@@ -1,0 +1,403 @@
+{
+  "version": 1,
+  "id": "lw-creation-page-turns",
+  "needsApollos": true,
+  "translation": "kjv",
+  "defaultEffect": "turn-default",
+  "defaultEffectEntry": {
+    "id": "turn-default",
+    "category": "page-turn",
+    "title": "Plain Page",
+    "description": "Turn to another chapter with no decorative effect.",
+    "mode": "none",
+    "unlockedBy": null,
+    "unlockRule": "default",
+    "defaultUnlocked": true,
+    "verse": null,
+    "scripture": null,
+    "citations": [],
+    "unlockLine": null,
+    "desc": "Available to everyone.",
+    "unlock": {
+      "events": [],
+      "condition": "Always available."
+    },
+    "route": "#/read/Gen/1",
+    "tier": "free",
+    "tierBasis": "The Reader route #/read is free in ent.js.",
+    "needsTracking": false,
+    "needsUnlockEvaluation": false,
+    "needsApollos": false
+  },
+  "effects": [
+    {
+      "id": "turn-light",
+      "category": "page-turn",
+      "title": "Light",
+      "description": "A soft glow of light along the edges of the page as you turn to another chapter.",
+      "mode": "light-turn",
+      "unlockedBy": null,
+      "unlockRule": "chapter-set",
+      "defaultUnlocked": false,
+      "verse": "Genesis 1:3",
+      "scripture": "Gen.1.3",
+      "citations": [
+        {
+          "ref": "Gen.1.3",
+          "r": [
+            "Gen",
+            1,
+            3
+          ],
+          "label": "Genesis 1:3",
+          "text": "And God said, Let there be light: and there was light."
+        }
+      ],
+      "unlockLine": "You unlocked Light.",
+      "desc": "Read Genesis 1.",
+      "unlock": {
+        "events": [
+          "chapter:read"
+        ],
+        "storage": "lw.ach.v1",
+        "field": "st.chapters",
+        "match": "all",
+        "chapters": [
+          "Gen.1"
+        ],
+        "target": 1,
+        "condition": "Gen.1 is in st.chapters."
+      },
+      "route": "#/read/Gen/1",
+      "tier": "free",
+      "tierBasis": "Reading these chapters uses #/read, which ent.js ROUTE sets to 'free'.",
+      "needsTracking": false,
+      "needsUnlockEvaluation": true,
+      "needsApollos": true
+    },
+    {
+      "id": "turn-waters",
+      "category": "page-turn",
+      "title": "Waters",
+      "description": "Gentle ripples along the edges of the page as you turn to another chapter.",
+      "mode": "waters-turn",
+      "unlockedBy": null,
+      "unlockRule": "chapter-set",
+      "defaultUnlocked": false,
+      "verse": "Genesis 1:6-10",
+      "scripture": "Gen.1.6-10",
+      "citations": [
+        {
+          "ref": "Gen.1.6-10",
+          "r": [
+            "Gen",
+            1,
+            6,
+            10
+          ],
+          "label": "Genesis 1:6-10",
+          "text": "And God said, Let there be a firmament in the midst of the waters, and let it divide the waters from the waters. And God made the firmament, and divided the waters which were under the firmament from the waters which were above the firmament: and it was so. And God called the firmament Heaven. And the evening and the morning were the second day. And God said, Let the waters under the heaven be gathered together unto one place, and let the dry land appear: and it was so. And God called the dry land Earth; and the gathering together of the waters called he Seas: and God saw that it was good."
+        }
+      ],
+      "unlockLine": "You unlocked Waters.",
+      "desc": "Read Psalm 104, a psalm that praises God for creation and the waters.",
+      "unlock": {
+        "events": [
+          "chapter:read"
+        ],
+        "storage": "lw.ach.v1",
+        "field": "st.chapters",
+        "match": "all",
+        "chapters": [
+          "Ps.104"
+        ],
+        "target": 1,
+        "condition": "Ps.104 is in st.chapters."
+      },
+      "route": "#/read/Ps/104",
+      "tier": "free",
+      "tierBasis": "Reading these chapters uses #/read, which ent.js ROUTE sets to 'free'.",
+      "needsTracking": false,
+      "needsUnlockEvaluation": true,
+      "needsApollos": true
+    },
+    {
+      "id": "turn-garden",
+      "category": "page-turn",
+      "title": "Garden",
+      "description": "A few leaves drifting at the edges of the page as you turn to another chapter.",
+      "mode": "garden-turn",
+      "unlockedBy": null,
+      "unlockRule": "chapter-set",
+      "defaultUnlocked": false,
+      "verse": "Genesis 2:8",
+      "scripture": "Gen.2.8",
+      "citations": [
+        {
+          "ref": "Gen.2.8",
+          "r": [
+            "Gen",
+            2,
+            8
+          ],
+          "label": "Genesis 2:8",
+          "text": "And the Lord God planted a garden eastward in Eden; and there he put the man whom he had formed."
+        },
+        {
+          "ref": "Gen.1.11-12",
+          "r": [
+            "Gen",
+            1,
+            11,
+            12
+          ],
+          "label": "Genesis 1:11-12",
+          "text": "And God said, Let the earth bring forth grass, the herb yielding seed, and the fruit tree yielding fruit after his kind, whose seed is in itself, upon the earth: and it was so. And the earth brought forth grass, and herb yielding seed after his kind, and the tree yielding fruit, whose seed was in itself, after his kind: and God saw that it was good."
+        }
+      ],
+      "unlockLine": "You unlocked Garden.",
+      "desc": "Read Genesis 2.",
+      "unlock": {
+        "events": [
+          "chapter:read"
+        ],
+        "storage": "lw.ach.v1",
+        "field": "st.chapters",
+        "match": "all",
+        "chapters": [
+          "Gen.2"
+        ],
+        "target": 1,
+        "condition": "Gen.2 is in st.chapters."
+      },
+      "route": "#/read/Gen/2",
+      "tier": "free",
+      "tierBasis": "Reading these chapters uses #/read, which ent.js ROUTE sets to 'free'.",
+      "needsTracking": false,
+      "needsUnlockEvaluation": true,
+      "needsApollos": true
+    },
+    {
+      "id": "turn-stars",
+      "category": "page-turn",
+      "title": "Stars",
+      "description": "Small stars glimmering at the edges of the page as you turn to another chapter.",
+      "mode": "stars-turn",
+      "unlockedBy": null,
+      "unlockRule": "chapter-set",
+      "defaultUnlocked": false,
+      "verse": "Genesis 1:16",
+      "scripture": "Gen.1.16",
+      "citations": [
+        {
+          "ref": "Gen.1.16",
+          "r": [
+            "Gen",
+            1,
+            16
+          ],
+          "label": "Genesis 1:16",
+          "text": "And God made two great lights; the greater light to rule the day, and the lesser light to rule the night: he made the stars also."
+        }
+      ],
+      "unlockLine": "You unlocked Stars.",
+      "desc": "Read Psalm 8, which speaks of the moon and the stars.",
+      "unlock": {
+        "events": [
+          "chapter:read"
+        ],
+        "storage": "lw.ach.v1",
+        "field": "st.chapters",
+        "match": "all",
+        "chapters": [
+          "Ps.8"
+        ],
+        "target": 1,
+        "condition": "Ps.8 is in st.chapters."
+      },
+      "route": "#/read/Ps/8",
+      "tier": "free",
+      "tierBasis": "Reading these chapters uses #/read, which ent.js ROUTE sets to 'free'.",
+      "needsTracking": false,
+      "needsUnlockEvaluation": true,
+      "needsApollos": true
+    },
+    {
+      "id": "turn-wings",
+      "category": "page-turn",
+      "title": "Wings",
+      "description": "A few light feathers drifting at the edges of the page as you turn to another chapter.",
+      "mode": "wings-turn",
+      "unlockedBy": null,
+      "unlockRule": "chapter-set",
+      "defaultUnlocked": false,
+      "verse": "Genesis 1:20-21",
+      "scripture": "Gen.1.20-21",
+      "citations": [
+        {
+          "ref": "Gen.1.20-21",
+          "r": [
+            "Gen",
+            1,
+            20,
+            21
+          ],
+          "label": "Genesis 1:20-21",
+          "text": "And God said, Let the waters bring forth abundantly the moving creature that hath life, and fowl that may fly above the earth in the open firmament of heaven. And God created great whales, and every living creature that moveth, which the waters brought forth abundantly, after their kind, and every winged fowl after his kind: and God saw that it was good."
+        }
+      ],
+      "unlockLine": "You unlocked Wings.",
+      "desc": "Read Matthew 6, where Jesus speaks of the fowls of the air.",
+      "unlock": {
+        "events": [
+          "chapter:read"
+        ],
+        "storage": "lw.ach.v1",
+        "field": "st.chapters",
+        "match": "all",
+        "chapters": [
+          "Matt.6"
+        ],
+        "target": 1,
+        "condition": "Matt.6 is in st.chapters."
+      },
+      "route": "#/read/Matt/6",
+      "tier": "free",
+      "tierBasis": "Reading these chapters uses #/read, which ent.js ROUTE sets to 'free'.",
+      "needsTracking": false,
+      "needsUnlockEvaluation": true,
+      "needsApollos": true
+    },
+    {
+      "id": "turn-fire",
+      "category": "page-turn",
+      "title": "Fire",
+      "description": "A warm glow like fire along the edges of the page as you turn to another chapter.",
+      "mode": "fire-turn",
+      "unlockedBy": null,
+      "unlockRule": "chapter-set",
+      "defaultUnlocked": false,
+      "verse": "Exodus 3:2",
+      "scripture": "Exod.3.2",
+      "citations": [
+        {
+          "ref": "Exod.3.2",
+          "r": [
+            "Exod",
+            3,
+            2
+          ],
+          "label": "Exodus 3:2",
+          "text": "And the angel of the Lord appeared unto him in a flame of fire out of the midst of a bush: and he looked, and, behold, the bush burned with fire, and the bush was not consumed."
+        }
+      ],
+      "unlockLine": "You unlocked Fire.",
+      "desc": "Read Exodus 3, where Moses sees the burning bush.",
+      "unlock": {
+        "events": [
+          "chapter:read"
+        ],
+        "storage": "lw.ach.v1",
+        "field": "st.chapters",
+        "match": "all",
+        "chapters": [
+          "Exod.3"
+        ],
+        "target": 1,
+        "condition": "Exod.3 is in st.chapters."
+      },
+      "route": "#/read/Exod/3",
+      "tier": "free",
+      "tierBasis": "Reading these chapters uses #/read, which ent.js ROUTE sets to 'free'.",
+      "needsTracking": false,
+      "needsUnlockEvaluation": true,
+      "needsApollos": true,
+      "citationNote": "Genesis 1 does not mention fire. Exodus 3:2 is chosen because it describes an actual flame of fire in the burning bush. Acts 2:3 speaks of cloven tongues 'like as of fire', and the existing ambience-flame reward already represents Pentecost."
+    },
+    {
+      "id": "turn-snow-ice",
+      "category": "page-turn",
+      "title": "Snow & Ice",
+      "description": "Soft snowflakes at the edges of the page as you turn to another chapter.",
+      "mode": "snow-ice-turn",
+      "unlockedBy": null,
+      "unlockRule": "chapter-set",
+      "defaultUnlocked": false,
+      "verse": "Job 38:22",
+      "scripture": "Job.38.22",
+      "citations": [
+        {
+          "ref": "Job.38.22",
+          "r": [
+            "Job",
+            38,
+            22
+          ],
+          "label": "Job 38:22",
+          "text": "Hast thou entered into the treasures of the snow? or hast thou seen the treasures of the hail,"
+        },
+        {
+          "ref": "Job.38.29-30",
+          "r": [
+            "Job",
+            38,
+            29,
+            30
+          ],
+          "label": "Job 38:29-30",
+          "text": "Out of whose womb came the ice? and the hoary frost of heaven, who hath gendered it? The waters are hid as with a stone, and the face of the deep is frozen."
+        }
+      ],
+      "unlockLine": "You unlocked Snow & Ice.",
+      "desc": "Read Job 38, where the Lord speaks of snow and ice.",
+      "unlock": {
+        "events": [
+          "chapter:read"
+        ],
+        "storage": "lw.ach.v1",
+        "field": "st.chapters",
+        "match": "all",
+        "chapters": [
+          "Job.38"
+        ],
+        "target": 1,
+        "condition": "Job.38 is in st.chapters."
+      },
+      "route": "#/read/Job/38",
+      "tier": "free",
+      "tierBasis": "Reading these chapters uses #/read, which ent.js ROUTE sets to 'free'.",
+      "needsTracking": false,
+      "needsUnlockEvaluation": true,
+      "needsApollos": true
+    }
+  ],
+  "tiers": {
+    "free": 8,
+    "base": 0,
+    "theology": 0,
+    "pastor": 0
+  },
+  "rules": {
+    "chapterCompletion": "Count a chapter only through the existing chapter:read {book, chapter} event, emitted by readerReady() in site/achievements.js after the chapter is read to its end. Evaluate on chapter:read.",
+    "backfill": "On first load, silently evaluate all effects against existing lw.ach.v1 st.chapters, so earlier reading counts.",
+    "permanent": true,
+    "selection": "Store one selected page-turn id locally in lw.ach.rewards. Unlocking an effect must not force-select it; offer it and let the reader choose. Turning the selected effect off returns to turn-default.",
+    "accessibility": "Reuse the safeguards in maybeFlameTurn(): no decorative effect when prefers-reduced-motion is on or the page is hidden; keep effects at the page edges, away from the Bible text.",
+    "entitlements": "All effects are Free because every unlock uses the Reader (#/read, free in ent.js). Do not change ent.js. If a selected effect is unavailable, show turn-default.",
+    "coexistence": "Leave existing ambience rewards and the separate ambient setting lw.fx in themes.js unchanged."
+  },
+  "forgeNotes": [
+    "Today the only page-turn effect is ambience-flame (mode flame-turn), started by readerStart() -> maybeFlameTurn() in site/achievements.js. Generalize that hook to play the selected page-turn effect.",
+    "Existing isRewardUnlocked() only checks achievement ids through unlockedBy. These effects unlock directly from st.chapters, so extend the unlock check for unlockRule 'chapter-set' and 'default'. No new tracking event is needed.",
+    "Add category 'page-turn' to the reward list in site/achievements.js (around line 920-935) and to the exclusive categories (around line 890), or keep this file separate and merge it. If category 'page-turn' is not registered, the effects will not appear in the rewards list.",
+    "Only one page-turn effect should play at a time. Keep the existing ambience-flame as it is: if it is enabled and the reader selects a new page-turn effect, disable the other, and vice versa.",
+    "site/achievements.js sets window.lw.fx.emberAlwaysOn = true for RC testing, which bypasses the unlock gate for ambience-flame. It does not need to unlock these new effects. Set it to false before public release if the existing ember effect should again require its achievement."
+  ],
+  "sources": {
+    "/workspace/team/timothy/journeys/journeys.json": "747e85ae171c12f576093fac2bb20cad6c9b2fd9981a9479a9507d25fc946117",
+    "/workspace/living-word/site/data/feelings.json": "4323925cf0265106b3ad0b37f8d2cf3591034e6b8c8b755a688b4d39b48a0abe",
+    "/workspace/living-word/site/data/achievements.json": "dd13b078f0ff7ac97a6062897c0fd3b6efd11ea6434b5eddf31a2fbadaeb67ed",
+    "/workspace/team/timothy/achievements/expansion.json": "f7dcc0752673077f4245e8e6e4cdc114e48d3bdf65dc3bf3eaccc380136dbfba",
+    "/workspace/living-word/site/ent.js": "89fa07f2d9cdd7c0b15c97b5a83714ba3ae8c716ca31b1742f7b697797d70cc0"
+  }
+}

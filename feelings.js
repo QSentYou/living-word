@@ -1,6 +1,6 @@
-import {drawLoopFx,MOOD_FX,LOOP_S as FX_LOOP_S} from './livingfx.js?v=0.1.129-14ed29a6';
+import {drawLoopFx,MOOD_FX,LOOP_S as FX_LOOP_S} from './livingfx.js?v=0.1.130-4a6f4d57';
 /* QF-91 Living Word: "What I'm feeling" verse finder + share image (still + Dawn Break / Living Scene animation). Offline. */
-import { addToDesk, hasDeskItem } from './desk.js?v=0.1.129-14ed29a6';
+import { addToDesk, hasDeskItem } from './desk.js?v=0.1.130-4a6f4d57';
 
 const LS = { get(k){try{return localStorage.getItem(k)}catch(e){return null}}, set(k,v){try{localStorage.setItem(k,v)}catch(e){}} };
 const J = (k, d) => { try { const v = JSON.parse(LS.get(k)); return v == null ? d : v; } catch (e) { return d; } };
@@ -405,17 +405,17 @@ async function exportVideo(S, animated, withAudio){
   const type = mime.split(';')[0];
   return { blob: new Blob(chunks, { type }), ext: type === 'video/mp4' ? 'mp4' : 'webm' };
 }
-async function exportGif(S, animated){
+async function exportGif(S, animated, small){
   const { GIFEncoder, quantize, applyPalette } = await import('./vendor/gifenc.js');
-  const W = 540, H = Math.round(S.H * 540 / S.W);
+  const W = small ? 300 : 540, H = Math.round(S.H * W / S.W);
   const cv = document.createElement('canvas'); cv.width = W; cv.height = H; const c = cv.getContext('2d', { willReadFrequently: true });
   const SS = Object.assign({}, S, { W, H });
   const gif = GIFEncoder();
-  const intro = animated ? INTRO_S : 0, total = animated ? INTRO_S + LOOP_S : 0.1, fps = 10, n = Math.max(1, Math.round(total * fps));
+  const intro = animated ? INTRO_S : 0, total = animated ? INTRO_S + LOOP_S : 0.1, fps = small ? 6 : 10, n = Math.max(1, Math.round(total * fps));
   for (let i = 0; i < n; i++) {
     renderFrame(c, SS, i / fps, animated);
     const d = c.getImageData(0, 0, W, H).data;
-    const pal = quantize(d, 128); const idx = applyPalette(d, pal);
+    const pal = quantize(d, small ? 48 : 128); const idx = applyPalette(d, pal);
     gif.writeFrame(idx, W, H, { palette: pal, delay: Math.round(1000 / fps), repeat: 0 });
     if (i % 5 === 0) await new Promise(r => setTimeout(r, 0));
   }
@@ -428,21 +428,17 @@ async function exportPng(S){
 }
 function download(blob, name){ const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1500); }
 async function copyText(t){ try { await navigator.clipboard.writeText(t); return true; } catch (e) { try { const ta = document.createElement('textarea'); ta.value = t; document.body.appendChild(ta); ta.select(); const ok = document.execCommand('copy'); ta.remove(); return ok; } catch (x) { return false; } } }
+function includeLink(){ return LS.get('lw.shareIncludeLink') === '1'; }
 async function shareOrDownload(blob, name, toast, link, text){
-  text = text || link;
+  /* Fred share-a-verse: media file only. Short link added as text only when "Include link" is on. */
   const file = new File([blob], name, { type: blob.type });
-  if (navigator.share) {
-    if (navigator.canShare && navigator.canShare({ files: [file] })) {
-      try { await navigator.share({ text, url: link, files: [file] }); return 'shared'; }
-      catch (e) { if (e && e.name === 'AbortError') return 'cancel'; }
-      try { await navigator.share({ text, url: link }); download(blob, name); return 'shared-link'; }
-      catch (e) { if (e && e.name === 'AbortError') return 'cancel'; }
-    } else {
-      try { await navigator.share({ text, url: link }); download(blob, name); return 'shared-link'; }
-      catch (e) { if (e && e.name === 'AbortError') return 'cancel'; }
-    }
+  if (navigator.share && navigator.canShare && navigator.canShare({ files: [file] })) {
+    const payload = { files: [file] };
+    if (includeLink() && link) payload.text = link;
+    try { await navigator.share(payload); return 'shared'; }
+    catch (e) { if (e && e.name === 'AbortError') return 'cancel'; }
   }
-  download(blob, name); const ok = await copyText(text); toast(ok ? 'Saved ' + name + '. Link copied.' : 'Saved ' + name);
+  download(blob, name); toast('Saved ' + name);
   return 'downloaded';
 }
 /* ---------- UI ---------- */
@@ -540,6 +536,7 @@ function renderShareUI(){
     + '<p class="feellbl">Background</p><div class="feelbgrow"><div class="feelbgs">' + F.bgs.map((b, i) => '<button type="button" class="feelbg' + (i === F.bgIdx ? ' on' : '') + '" data-feelbg="' + i + '" aria-label="Background ' + (i + 1) + '"><img src="' + esc(b.file) + '" alt="" loading="lazy"></button>').join('') + '</div><button type="button" class="fichip" data-feelshuffle>Shuffle</button></div>'
     + '<div class="feelpersonal"><label class="feellbl" for="feelto">Dedication</label><input id="feelto" type="text" autocomplete="off" placeholder="Add a dedication (optional)" value="' + esc(S.to) + '">'
     + '<label class="feellbl" for="feelfrom">Signature</label><input id="feelfrom" type="text" autocomplete="off" placeholder="Add a closing line (optional)" value="' + esc(S.from) + '"></div>'
+    + '<button type="button" class="feellinktog" data-feellink aria-pressed="' + includeLink() + '">' + (includeLink() ? 'Include link: on' : 'Include link: off') + '</button>'
     + '<div class="feelexp"><button type="button" class="btn gold" data-feelshare="auto">Share</button><button type="button" class="btn" data-feelexport="png">Save picture</button><button type="button" class="btn feelexanim" data-feelexport="video">Save video</button><button type="button" class="btn feelexanim" data-feelexport="gif">Save GIF</button></div>'
     + '<p class="dim tiny feelstat" aria-live="polite"></p></div></div>';
   syncAnimUI(); startPreview(true); e.scrollTop = 0;
@@ -570,7 +567,18 @@ async function doExport(kind, share){
   try {
     say('Preparing\u2026');
     let out;
-    if (kind === 'png' || !F.anim) out = await exportPng(S);
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (share) {
+      if (!F.anim || reduce) out = await exportPng(S);
+      else {
+        try { out = await exportGif(S, true, true); } catch (e) { out = null; }
+        if (!out || out.blob.size > 2 * 1024 * 1024) {
+          try { out = await exportVideo(S, true, false); } catch (e) { out = null; }
+        }
+        if (!out) out = await exportPng(S);
+      }
+    }
+    else if (kind === 'png' || !F.anim) out = await exportPng(S);
     else if (kind === 'gif') out = await exportGif(S, true);
     else out = await exportVideo(S, true, !muted());
     const name = 'verses-' + S.feeling.id + '-' + (S.H > 1500 ? 'story' : 'post') + '.' + out.ext;
@@ -928,7 +936,7 @@ function checkShared(){ const x = sharedFromHash(); if (!x) { lastShared = ''; r
 
 /* ---------- GET-THE-APP prompt (flags in store.js, both OFF by default) ---------- */
 let STORE = { android: { enabled: false, url: '' }, ios: { enabled: false, url: '' } };
-async function loadStore(){ try { const m = await import('./store.js?v=0.1.129-14ed29a6'); if (m.STORE) STORE = Object.assign(STORE, m.STORE); } catch (e) {} if (window.LW_STORE_TEST) STORE = window.LW_STORE_TEST; }
+async function loadStore(){ try { const m = await import('./store.js?v=0.1.130-4a6f4d57'); if (m.STORE) STORE = Object.assign(STORE, m.STORE); } catch (e) {} if (window.LW_STORE_TEST) STORE = window.LW_STORE_TEST; }
 function platform(){ const ua = navigator.userAgent || ''; if (/android/i.test(ua)) return 'android'; if (/iphone|ipad|ipod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) return 'ios'; return ''; }
 function inApp(){ try { if (matchMedia('(display-mode: standalone)').matches || navigator.standalone === true) return true; } catch (e) {} return !!(window.LW_APP || window.LWNative || window.AndroidBridge || /LivingWordApp/i.test(navigator.userAgent || '')); }
 const GA_WEEK = 7 * 864e5;
@@ -1039,6 +1047,7 @@ document.addEventListener('click', async ev => {
   const pk = t.closest('[data-feelpick]'); if (pk) { const r = pk.dataset.feelpick; if (F.sel.includes(r)) F.sel = F.sel.filter(x => x !== r); else { if (F.sel.length >= 3) { toastFn('You can choose up to 3 verses'); return; } F.sel.push(r); } await paintResults(); return; }
   if (t.closest('[data-feelmake]')) { openShare(); return; }
   const sz = t.closest('[data-feelsize]'); if (sz) { F.size = sz.dataset.feelsize; F.S.H = F.size === 'story' ? 1920 : 1350; el().querySelectorAll('[data-feelsize]').forEach(b => b.classList.toggle('on', b === sz)); startPreview(false); return; }
+  const lt = t.closest('[data-feellink]'); if (lt) { const on = !includeLink(); LS.set('lw.shareIncludeLink', on ? '1' : '0'); lt.setAttribute('aria-pressed', String(on)); lt.textContent = on ? 'Include link: on' : 'Include link: off'; return; }
   if (t.closest('[data-feelanim]')) { F.anim = !F.anim; LS.set('lw.shareAnim', F.anim ? '1' : '0'); const b = t.closest('[data-feelanim]'); b.classList.toggle('on', F.anim); b.setAttribute('aria-pressed', F.anim); syncAnimUI(); startPreview(false); return; }
   if (t.closest('[data-feelmute]')) { const m = !muted(); LS.set('lw.shareMute', m ? '1' : '0'); const b = t.closest('[data-feelmute]'); b.classList.toggle('on', !m); b.textContent = m ? 'Sound off' : 'Sound on'; b.setAttribute('aria-pressed', !m); return; }
   if (t.closest('[data-feelreplay]')) { startPreview(true); return; }

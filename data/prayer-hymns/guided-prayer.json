@@ -1,0 +1,2016 @@
+{
+ "schema": "lw-prayer-hymns/acts/1",
+ "owner": "timothy",
+ "translation": "KJV",
+ "needsApollos": true,
+ "note": "Verse text is loaded from data/kjv at runtime. r is [book, chapter, start verse, end verse]. All prompts are original.",
+ "order": [
+  "adore",
+  "confess",
+  "thank",
+  "ask"
+ ],
+ "adore": {
+  "title": "Adoration",
+  "votd": [
+   {
+    "id": "acts-votd-john-3-16",
+    "r": [
+     "John",
+     3,
+     16,
+     16
+    ],
+    "ref": "John.3.16",
+    "prompt": "Adore God for loving the world so much that He gave His only begotten Son.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-votd-prov-3-5",
+    "r": [
+     "Prov",
+     3,
+     5,
+     5
+    ],
+    "ref": "Prov.3.5",
+    "prompt": "Tell the Lord that He is worthy of the trust of your whole heart.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-votd-isa-40-31",
+    "r": [
+     "Isa",
+     40,
+     31,
+     31
+    ],
+    "ref": "Isa.40.31",
+    "prompt": "Praise God for renewing the strength of those who wait upon Him.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-votd-rom-8-28",
+    "r": [
+     "Rom",
+     8,
+     28,
+     28
+    ],
+    "ref": "Rom.8.28",
+    "prompt": "Adore God, who works all things together for good for those who love Him.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-votd-phil-4-13",
+    "r": [
+     "Phil",
+     4,
+     13,
+     13
+    ],
+    "ref": "Phil.4.13",
+    "prompt": "Praise Christ, who gives you strength through whatever you face.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-votd-josh-1-9",
+    "r": [
+     "Josh",
+     1,
+     9,
+     9
+    ],
+    "ref": "Josh.1.9",
+    "prompt": "Honor the Lord your God, who goes with His people wherever they go.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-votd-jer-29-11",
+    "r": [
+     "Jer",
+     29,
+     11,
+     11
+    ],
+    "ref": "Jer.29.11",
+    "prompt": "Adore the Lord, whose thoughts toward His people are thoughts of peace.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-votd-matt-11-28",
+    "r": [
+     "Matt",
+     11,
+     28,
+     28
+    ],
+    "ref": "Matt.11.28",
+    "prompt": "Praise Jesus, who welcomes all who labour and are heavy laden and gives them rest.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-votd-rom-12-2",
+    "r": [
+     "Rom",
+     12,
+     2,
+     2
+    ],
+    "ref": "Rom.12.2",
+    "prompt": "Honor God for His good, acceptable and perfect will.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-votd-gal-2-20",
+    "r": [
+     "Gal",
+     2,
+     20,
+     20
+    ],
+    "ref": "Gal.2.20",
+    "prompt": "Adore the Son of God, who loved you and gave Himself for you.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-votd-eph-2-8",
+    "r": [
+     "Eph",
+     2,
+     8,
+     8
+    ],
+    "ref": "Eph.2.8",
+    "prompt": "Praise God for salvation by grace through faith, which is His gift.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-votd-heb-11-1",
+    "r": [
+     "Heb",
+     11,
+     1,
+     1
+    ],
+    "ref": "Heb.11.1",
+    "prompt": "Tell God that He is worthy of your faith, even when what you hope for cannot yet be seen.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-votd-1john-4-19",
+    "r": [
+     "1John",
+     4,
+     19,
+     19
+    ],
+    "ref": "1John.4.19",
+    "prompt": "Tell God you love Him, and adore Him because He first loved us.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-votd-isa-41-10",
+    "r": [
+     "Isa",
+     41,
+     10,
+     10
+    ],
+    "ref": "Isa.41.10",
+    "prompt": "Adore God, who is with you, strengthens you and upholds you.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-votd-matt-6-33",
+    "r": [
+     "Matt",
+     6,
+     33,
+     33
+    ],
+    "ref": "Matt.6.33",
+    "prompt": "Honor God's kingdom and His righteousness, and put them first in your thoughts.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-votd-2tim-1-7",
+    "r": [
+     "2Tim",
+     1,
+     7,
+     7
+    ],
+    "ref": "2Tim.1.7",
+    "prompt": "Praise God, who gives His people power, love and a sound mind instead of fear.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-votd-lam-3-22",
+    "r": [
+     "Lam",
+     3,
+     22,
+     22
+    ],
+    "ref": "Lam.3.22",
+    "prompt": "Adore the Lord, whose mercies and compassions fail not.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-votd-ps-37-4",
+    "r": [
+     "Ps",
+     37,
+     4,
+     4
+    ],
+    "ref": "Ps.37.4",
+    "prompt": "Tell the Lord what delights you about Him.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-votd-john-14-6",
+    "r": [
+     "John",
+     14,
+     6,
+     6
+    ],
+    "ref": "John.14.6",
+    "prompt": "Adore Jesus as the way, the truth and the life.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-votd-rom-5-8",
+    "r": [
+     "Rom",
+     5,
+     8,
+     8
+    ],
+    "ref": "Rom.5.8",
+    "prompt": "Adore God for showing His love through Christ's death while we were yet sinners.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-votd-1cor-13-13",
+    "r": [
+     "1Cor",
+     13,
+     13,
+     13
+    ],
+    "ref": "1Cor.13.13",
+    "prompt": "Praise God for the faith, hope and charity that abide, and for charity, the greatest of these.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-votd-mic-6-8",
+    "r": [
+     "Mic",
+     6,
+     8,
+     8
+    ],
+    "ref": "Mic.6.8",
+    "prompt": "Honor the Lord, who shows us what is good: doing justly, loving mercy and walking humbly with Him.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-votd-john-1-1",
+    "r": [
+     "John",
+     1,
+     1,
+     1
+    ],
+    "ref": "John.1.1",
+    "prompt": "Adore the Word, who was in the beginning with God and was God.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-votd-rev-21-4",
+    "r": [
+     "Rev",
+     21,
+     4,
+     4
+    ],
+    "ref": "Rev.21.4",
+    "prompt": "Adore God, who will wipe away every tear and bring an end to death, sorrow and pain.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-votd-deut-31-6",
+    "r": [
+     "Deut",
+     31,
+     6,
+     6
+    ],
+    "ref": "Deut.31.6",
+    "prompt": "Praise the Lord your God, who goes with His people and will not fail or forsake them.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-votd-gen-1-1",
+    "r": [
+     "Gen",
+     1,
+     1,
+     1
+    ],
+    "ref": "Gen.1.1",
+    "prompt": "Adore God, who in the beginning created the heaven and the earth.",
+    "needsApollos": true
+   }
+  ],
+  "fallback": [
+   {
+    "id": "acts-adore-isa-6-3",
+    "r": [
+     "Isa",
+     6,
+     3,
+     3
+    ],
+    "ref": "Isa.6.3",
+    "prompt": "Join the seraphim in praising the holy Lord of hosts, whose glory fills the whole earth.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-adore-ps-104-1",
+    "r": [
+     "Ps",
+     104,
+     1,
+     2
+    ],
+    "ref": "Ps.104.1-2",
+    "prompt": "Bless the Lord for His greatness, honour and majesty, for He stretches out the heavens like a curtain.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-adore-ps-19-1",
+    "r": [
+     "Ps",
+     19,
+     1,
+     1
+    ],
+    "ref": "Ps.19.1",
+    "prompt": "Praise God for the heavens, which declare His glory and show His handiwork.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-adore-ps-145-3",
+    "r": [
+     "Ps",
+     145,
+     3,
+     3
+    ],
+    "ref": "Ps.145.3",
+    "prompt": "Tell the Lord that His greatness is beyond what you can search out.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-adore-ps-96-4",
+    "r": [
+     "Ps",
+     96,
+     4,
+     5
+    ],
+    "ref": "Ps.96.4-5",
+    "prompt": "Worship the Lord, who alone made the heavens and is greater than all idols.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-adore-ps-99-9",
+    "r": [
+     "Ps",
+     99,
+     9,
+     9
+    ],
+    "ref": "Ps.99.9",
+    "prompt": "Exalt the Lord our God, because He is holy.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-adore-ps-100-3",
+    "r": [
+     "Ps",
+     100,
+     3,
+     3
+    ],
+    "ref": "Ps.100.3",
+    "prompt": "Praise the Lord, who made us and keeps us as the sheep of His pasture.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-adore-ps-136-1",
+    "r": [
+     "Ps",
+     136,
+     1,
+     3
+    ],
+    "ref": "Ps.136.1-3",
+    "prompt": "Praise God, the Lord of lords, whose mercy endures for ever.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-adore-ps-147-5",
+    "r": [
+     "Ps",
+     147,
+     5,
+     5
+    ],
+    "ref": "Ps.147.5",
+    "prompt": "Adore our Lord for His great power and His infinite understanding.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-adore-ps-8-1",
+    "r": [
+     "Ps",
+     8,
+     1,
+     1
+    ],
+    "ref": "Ps.8.1",
+    "prompt": "Tell the Lord how excellent His name is in all the earth.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-adore-ps-86-8",
+    "r": [
+     "Ps",
+     86,
+     8,
+     10
+    ],
+    "ref": "Ps.86.8-10",
+    "prompt": "Adore God, for there is none like Him and He does wondrous things.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-adore-exod-15-11",
+    "r": [
+     "Exod",
+     15,
+     11,
+     11
+    ],
+    "ref": "Exod.15.11",
+    "prompt": "Praise the Lord, who is glorious in holiness and does wonders.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-adore-neh-9-6",
+    "r": [
+     "Neh",
+     9,
+     6,
+     6
+    ],
+    "ref": "Neh.9.6",
+    "prompt": "Worship the Lord alone, who made heaven, earth and seas and preserves them all.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-adore-1tim-1-17",
+    "r": [
+     "1Tim",
+     1,
+     17,
+     17
+    ],
+    "ref": "1Tim.1.17",
+    "prompt": "Give honour and glory to the eternal, immortal and invisible King, the only wise God.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-adore-jude-1-24",
+    "r": [
+     "Jude",
+     1,
+     24,
+     25
+    ],
+    "ref": "Jude.1.24-25",
+    "prompt": "Give glory and majesty to the only wise God our Saviour, who is able to keep His people from falling.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-adore-rev-4-8",
+    "r": [
+     "Rev",
+     4,
+     8,
+     8
+    ],
+    "ref": "Rev.4.8",
+    "prompt": "Adore the holy Lord God Almighty, who was, and is, and is to come.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-adore-rev-4-11",
+    "r": [
+     "Rev",
+     4,
+     11,
+     11
+    ],
+    "ref": "Rev.4.11",
+    "prompt": "Tell the Lord He is worthy of glory, honour and power, because He created all things.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-adore-rev-15-3",
+    "r": [
+     "Rev",
+     15,
+     3,
+     4
+    ],
+    "ref": "Rev.15.3-4",
+    "prompt": "Praise the Lord God Almighty for His great and marvellous works and His just and true ways.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-adore-jer-10-6",
+    "r": [
+     "Jer",
+     10,
+     6,
+     7
+    ],
+    "ref": "Jer.10.6-7",
+    "prompt": "Honor the King of nations, for there is none like Him in greatness or might.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-adore-dan-2-20",
+    "r": [
+     "Dan",
+     2,
+     20,
+     22
+    ],
+    "ref": "Dan.2.20-22",
+    "prompt": "Bless the name of God, to whom wisdom and might belong and who reveals deep and secret things.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-adore-deut-32-4",
+    "r": [
+     "Deut",
+     32,
+     4,
+     4
+    ],
+    "ref": "Deut.32.4",
+    "prompt": "Adore God as the Rock, whose work is perfect and who is just and right.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-adore-job-36-26",
+    "r": [
+     "Job",
+     36,
+     26,
+     26
+    ],
+    "ref": "Job.36.26",
+    "prompt": "Sit quietly in awe of God, whose greatness and endless years we cannot measure.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-adore-ps-90-2",
+    "r": [
+     "Ps",
+     90,
+     2,
+     2
+    ],
+    "ref": "Ps.90.2",
+    "prompt": "Praise God, who is God from everlasting to everlasting, from before the mountains were formed.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-adore-jas-1-17",
+    "r": [
+     "Jas",
+     1,
+     17,
+     17
+    ],
+    "ref": "Jas.1.17",
+    "prompt": "Adore the Father of lights, who never changes and who gives every good gift.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-adore-isa-55-8",
+    "r": [
+     "Isa",
+     55,
+     8,
+     9
+    ],
+    "ref": "Isa.55.8-9",
+    "prompt": "Humbly adore the Lord, whose ways and thoughts are as much higher than ours as the heavens are above the earth.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-adore-ps-113-3",
+    "r": [
+     "Ps",
+     113,
+     3,
+     4
+    ],
+    "ref": "Ps.113.3-4",
+    "prompt": "Praise the Lord's name, and honor Him as high above all nations.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-adore-ps-33-4",
+    "r": [
+     "Ps",
+     33,
+     4,
+     5
+    ],
+    "ref": "Ps.33.4-5",
+    "prompt": "Praise the Lord, whose word is right and who loves righteousness and judgment.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-adore-rev-5-12",
+    "r": [
+     "Rev",
+     5,
+     12,
+     13
+    ],
+    "ref": "Rev.5.12-13",
+    "prompt": "Join every creature in praising the Lamb that was slain, who is worthy of power, honour and glory.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-adore-col-1-16",
+    "r": [
+     "Col",
+     1,
+     16,
+     17
+    ],
+    "ref": "Col.1.16-17",
+    "prompt": "Adore Christ, by whom and for whom all things were created, and in whom all things hold together.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-adore-2cor-1-3",
+    "r": [
+     "2Cor",
+     1,
+     3,
+     3
+    ],
+    "ref": "2Cor.1.3",
+    "prompt": "Bless the Father of our Lord Jesus Christ, the Father of mercies and the God of all comfort.",
+    "needsApollos": true
+   }
+  ],
+  "needsApollos": true
+ },
+ "confess": {
+  "title": "Confession",
+  "items": [
+   {
+    "id": "acts-confess-ps-32-5",
+    "r": [
+     "Ps",
+     32,
+     5,
+     5
+    ],
+    "ref": "Ps.32.5",
+    "prompt": "Share with the Lord anything you have been hiding, and remember that He forgives.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-confess-ps-51-10",
+    "r": [
+     "Ps",
+     51,
+     10,
+     10
+    ],
+    "ref": "Ps.51.10",
+    "prompt": "Gently name an area where you want to grow, and ask God to create in you a clean heart.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-confess-ps-139-23",
+    "r": [
+     "Ps",
+     139,
+     23,
+     24
+    ],
+    "ref": "Ps.139.23-24",
+    "prompt": "Invite God to search your heart and thoughts and to lead you in the way everlasting.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-confess-1john-1-8",
+    "r": [
+     "1John",
+     1,
+     8,
+     9
+    ],
+    "ref": "1John.1.8-9",
+    "prompt": "Bring your sins honestly to God, trusting Him to forgive and cleanse you.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-confess-prov-28-13",
+    "r": [
+     "Prov",
+     28,
+     13,
+     13
+    ],
+    "ref": "Prov.28.13",
+    "prompt": "Tell God about a wrong you can acknowledge and turn away from, and receive His mercy.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-confess-isa-55-6",
+    "r": [
+     "Isa",
+     55,
+     6,
+     7
+    ],
+    "ref": "Isa.55.6-7",
+    "prompt": "Turn toward the Lord with any way or thought you need to leave behind, trusting His abundant pardon.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-confess-lam-3-40",
+    "r": [
+     "Lam",
+     3,
+     40,
+     41
+    ],
+    "ref": "Lam.3.40-41",
+    "prompt": "Look back gently over your recent ways, and lift your heart to God.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-confess-jas-4-17",
+    "r": [
+     "Jas",
+     4,
+     17,
+     17
+    ],
+    "ref": "Jas.4.17",
+    "prompt": "Think of some good you knew to do but left undone, and bring it to God.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-confess-jas-3-2",
+    "r": [
+     "Jas",
+     3,
+     2,
+     2
+    ],
+    "ref": "Jas.3.2",
+    "prompt": "Remember that we all stumble in words, and bring to God any words you wish you had left unsaid.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-confess-eph-4-31",
+    "r": [
+     "Eph",
+     4,
+     31,
+     32
+    ],
+    "ref": "Eph.4.31-32",
+    "prompt": "Bring to God any bitterness or harsh words, and ask Him to help you be kind and tenderhearted.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-confess-matt-5-23",
+    "r": [
+     "Matt",
+     5,
+     23,
+     24
+    ],
+    "ref": "Matt.5.23-24",
+    "prompt": "Consider whether someone may have something against you, and ask God how you might seek peace with them.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-confess-matt-6-14",
+    "r": [
+     "Matt",
+     6,
+     14,
+     15
+    ],
+    "ref": "Matt.6.14-15",
+    "prompt": "Bring to your heavenly Father anyone you find hard to forgive, and ask for help to let go.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-confess-luke-15-18",
+    "r": [
+     "Luke",
+     15,
+     18,
+     20
+    ],
+    "ref": "Luke.15.18-20",
+    "prompt": "Remember the father's compassion in the parable, and come honestly to God with whatever weighs on you.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-confess-luke-18-13",
+    "r": [
+     "Luke",
+     18,
+     13,
+     14
+    ],
+    "ref": "Luke.18.13-14",
+    "prompt": "Come to God humbly, like the publican, and ask Him for mercy.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-confess-gal-6-1",
+    "r": [
+     "Gal",
+     6,
+     1,
+     2
+    ],
+    "ref": "Gal.6.1-2",
+    "prompt": "Consider how you respond when someone else stumbles, and ask God for gentleness.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-confess-col-3-8",
+    "r": [
+     "Col",
+     3,
+     8,
+     10
+    ],
+    "ref": "Col.3.8-10",
+    "prompt": "Talk with God about any anger or untruthfulness you want to put away, and ask Him to renew you.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-confess-col-3-12",
+    "r": [
+     "Col",
+     3,
+     12,
+     13
+    ],
+    "ref": "Col.3.12-13",
+    "prompt": "Think of a quarrel you are carrying, and ask God to help you be patient and forgiving.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-confess-mic-7-18",
+    "r": [
+     "Mic",
+     7,
+     18,
+     19
+    ],
+    "ref": "Mic.7.18-19",
+    "prompt": "Bring your failings to the God who delights in mercy and has compassion on us.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-confess-ps-38-18",
+    "r": [
+     "Ps",
+     38,
+     18,
+     18
+    ],
+    "ref": "Ps.38.18",
+    "prompt": "Tell God simply where you are sorry for something you have done.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-confess-ps-19-12",
+    "r": [
+     "Ps",
+     19,
+     12,
+     13
+    ],
+    "ref": "Ps.19.12-13",
+    "prompt": "Ask God to cleanse you from faults you may not notice and to keep you from sins you know well.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-confess-1sam-16-7",
+    "r": [
+     "1Sam",
+     16,
+     7,
+     7
+    ],
+    "ref": "1Sam.16.7",
+    "prompt": "Remembering that the Lord looks on the heart, invite Him to show you anything beneath the surface.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-confess-prov-16-18",
+    "r": [
+     "Prov",
+     16,
+     18,
+     18
+    ],
+    "ref": "Prov.16.18",
+    "prompt": "Look gently for any pride in your heart, and ask God for humility.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-confess-matt-7-3",
+    "r": [
+     "Matt",
+     7,
+     3,
+     5
+    ],
+    "ref": "Matt.7.3-5",
+    "prompt": "Before naming someone else's fault, ask God to show you what in yourself needs attention.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-confess-phil-2-3",
+    "r": [
+     "Phil",
+     2,
+     3,
+     4
+    ],
+    "ref": "Phil.2.3-4",
+    "prompt": "Consider whether you have put yourself first lately, and ask God to help you care about others' needs.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-confess-rom-3-23",
+    "r": [
+     "Rom",
+     3,
+     23,
+     23
+    ],
+    "ref": "Rom.3.23",
+    "prompt": "Remember that all have sinned, and come to God honestly without hiding your own shortcomings.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-confess-isa-1-18",
+    "r": [
+     "Isa",
+     1,
+     18,
+     18
+    ],
+    "ref": "Isa.1.18",
+    "prompt": "Accept the Lord's invitation to come and reason with Him, and trust His promise to make sins white as snow.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-confess-2cor-7-10",
+    "r": [
+     "2Cor",
+     7,
+     10,
+     10
+    ],
+    "ref": "2Cor.7.10",
+    "prompt": "Ask God that any sorrow you feel over wrongdoing would lead you back toward Him.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-confess-1john-3-17",
+    "r": [
+     "1John",
+     3,
+     17,
+     18
+    ],
+    "ref": "1John.3.17-18",
+    "prompt": "Consider whether you have overlooked someone in need, and ask God to help you love in deed and in truth.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-confess-heb-12-1",
+    "r": [
+     "Heb",
+     12,
+     1,
+     2
+    ],
+    "ref": "Heb.12.1-2",
+    "prompt": "Name a weight or a recurring sin you would like to lay aside, and look to Jesus.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-confess-jas-4-7",
+    "r": [
+     "Jas",
+     4,
+     7,
+     8
+    ],
+    "ref": "Jas.4.7-8",
+    "prompt": "Draw near to God, trusting that He will draw near to you, and ask Him to purify your heart.",
+    "needsApollos": true
+   }
+  ],
+  "needsApollos": true
+ },
+ "thank": {
+  "title": "Thanksgiving",
+  "items": [
+   {
+    "id": "acts-thank-ps-100-4",
+    "r": [
+     "Ps",
+     100,
+     4,
+     4
+    ],
+    "ref": "Ps.100.4",
+    "prompt": "Come to God with thanksgiving, and bless His name.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-thank-ps-107-1",
+    "r": [
+     "Ps",
+     107,
+     1,
+     1
+    ],
+    "ref": "Ps.107.1",
+    "prompt": "Thank the Lord because He is good and His mercy endures for ever.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-thank-ps-103-2",
+    "r": [
+     "Ps",
+     103,
+     2,
+     4
+    ],
+    "ref": "Ps.103.2-4",
+    "prompt": "Thank the Lord for His benefits, especially His forgiveness, healing and lovingkindness.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-thank-lam-3-22",
+    "r": [
+     "Lam",
+     3,
+     22,
+     23
+    ],
+    "ref": "Lam.3.22-23",
+    "prompt": "Thank God that His compassions are new every morning and that His faithfulness is great.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-thank-ps-65-9",
+    "r": [
+     "Ps",
+     65,
+     9,
+     11
+    ],
+    "ref": "Ps.65.9-11",
+    "prompt": "Thank God for the rain, the harvest and the goodness with which He crowns the year.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-thank-1thess-5-18",
+    "r": [
+     "1Thess",
+     5,
+     18,
+     18
+    ],
+    "ref": "1Thess.5.18",
+    "prompt": "Find something in this day, whatever it holds, for which you can give thanks to God.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-thank-col-3-15",
+    "r": [
+     "Col",
+     3,
+     15,
+     17
+    ],
+    "ref": "Col.3.15-17",
+    "prompt": "Thank God for the peace that rules in your heart and for the songs and fellowship of other believers.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-thank-phil-1-3",
+    "r": [
+     "Phil",
+     1,
+     3,
+     5
+    ],
+    "ref": "Phil.1.3-5",
+    "prompt": "Thank God for the people who share your faith, and name one or two of them.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-thank-2cor-9-15",
+    "r": [
+     "2Cor",
+     9,
+     15,
+     15
+    ],
+    "ref": "2Cor.9.15",
+    "prompt": "Thank God for His unspeakable gift.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-thank-john-11-41",
+    "r": [
+     "John",
+     11,
+     41,
+     41
+    ],
+    "ref": "John.11.41",
+    "prompt": "Thank the Father, as Jesus did, that He hears you.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-thank-ps-116-1",
+    "r": [
+     "Ps",
+     116,
+     1,
+     2
+    ],
+    "ref": "Ps.116.1-2",
+    "prompt": "Tell the Lord you love Him because He has heard your prayers, and recall one time He listened.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-thank-ps-30-2",
+    "r": [
+     "Ps",
+     30,
+     2,
+     4
+    ],
+    "ref": "Ps.30.2-4",
+    "prompt": "Thank the Lord for times He answered your cry and kept you in life.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-thank-ps-40-1",
+    "r": [
+     "Ps",
+     40,
+     1,
+     3
+    ],
+    "ref": "Ps.40.1-3",
+    "prompt": "Thank the Lord for a time when waiting on Him was hard and He set your feet on solid ground.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-thank-ps-118-24",
+    "r": [
+     "Ps",
+     118,
+     24,
+     24
+    ],
+    "ref": "Ps.118.24",
+    "prompt": "Thank the Lord for this day that He has made, and choose to be glad in it.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-thank-neh-9-19",
+    "r": [
+     "Neh",
+     9,
+     19,
+     20
+    ],
+    "ref": "Neh.9.19-20",
+    "prompt": "Thank God for leading and providing for you through wilderness seasons, as He did for Israel.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-thank-ps-139-14",
+    "r": [
+     "Ps",
+     139,
+     14,
+     14
+    ],
+    "ref": "Ps.139.14",
+    "prompt": "Thank God that you are fearfully and wonderfully made.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-thank-ps-121-7",
+    "r": [
+     "Ps",
+     121,
+     7,
+     8
+    ],
+    "ref": "Ps.121.7-8",
+    "prompt": "Thank the Lord for preserving you in your going out and your coming in.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-thank-eph-1-3",
+    "r": [
+     "Eph",
+     1,
+     3,
+     4
+    ],
+    "ref": "Eph.1.3-4",
+    "prompt": "Thank the God and Father of our Lord Jesus Christ for the spiritual blessings He has given in Christ.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-thank-rom-6-23",
+    "r": [
+     "Rom",
+     6,
+     23,
+     23
+    ],
+    "ref": "Rom.6.23",
+    "prompt": "Thank God for His gift of eternal life through Jesus Christ our Lord.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-thank-1pet-1-3",
+    "r": [
+     "1Pet",
+     1,
+     3,
+     4
+    ],
+    "ref": "1Pet.1.3-4",
+    "prompt": "Thank God for the living hope given through the resurrection of Jesus Christ from the dead.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-thank-ps-23-5",
+    "r": [
+     "Ps",
+     23,
+     5,
+     6
+    ],
+    "ref": "Ps.23.5-6",
+    "prompt": "Thank the Lord for a time when your cup felt full, and for the goodness and mercy you hope for in the days ahead.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-thank-deut-8-10",
+    "r": [
+     "Deut",
+     8,
+     10,
+     10
+    ],
+    "ref": "Deut.8.10",
+    "prompt": "Thank the Lord for the food you have eaten and for the place where you live.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-thank-ps-147-8",
+    "r": [
+     "Ps",
+     147,
+     8,
+     9
+    ],
+    "ref": "Ps.147.8-9",
+    "prompt": "Thank God for clouds, rain and grass, and for feeding birds and every living creature.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-thank-ps-150-6",
+    "r": [
+     "Ps",
+     150,
+     6,
+     6
+    ],
+    "ref": "Ps.150.6",
+    "prompt": "Thank the Lord for the breath you have today, and praise Him.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-thank-ps-9-1",
+    "r": [
+     "Ps",
+     9,
+     1,
+     2
+    ],
+    "ref": "Ps.9.1-2",
+    "prompt": "Thank the Lord with your whole heart, and recount one marvellous work of His.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-thank-ps-75-1",
+    "r": [
+     "Ps",
+     75,
+     1,
+     1
+    ],
+    "ref": "Ps.75.1",
+    "prompt": "Give thanks to God, and remember His wondrous works, which show that He is near.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-thank-phil-4-10",
+    "r": [
+     "Phil",
+     4,
+     10,
+     12
+    ],
+    "ref": "Phil.4.10-12",
+    "prompt": "Thank God for someone whose care for you showed up again when you needed it.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-thank-ps-34-1",
+    "r": [
+     "Ps",
+     34,
+     1,
+     3
+    ],
+    "ref": "Ps.34.1-3",
+    "prompt": "Thank and bless the Lord at all times, and think of someone with whom you can praise Him.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-thank-2thess-1-3",
+    "r": [
+     "2Thess",
+     1,
+     3,
+     3
+    ],
+    "ref": "2Thess.1.3",
+    "prompt": "Thank God for people you know whose faith and love for one another are growing.",
+    "needsApollos": true
+   },
+   {
+    "id": "acts-thank-ps-133-1",
+    "r": [
+     "Ps",
+     133,
+     1,
+     1
+    ],
+    "ref": "Ps.133.1",
+    "prompt": "Thank God for the unity you have enjoyed with family, friends or fellow believers.",
+    "needsApollos": true
+   }
+  ],
+  "needsApollos": true
+ },
+ "ask": {
+  "title": "Supplication",
+  "items": [
+   {
+    "id": "acts-ask-phil-4-6",
+    "r": [
+     "Phil",
+     4,
+     6,
+     7
+    ],
+    "ref": "Phil.4.6-7",
+    "prompt": "Bring God your own worries and the worries of someone you love, and ask for His peace for both of you.",
+    "needsApollos": true,
+    "audience": "self-and-others"
+   },
+   {
+    "id": "acts-ask-jas-1-5",
+    "r": [
+     "Jas",
+     1,
+     5,
+     5
+    ],
+    "ref": "Jas.1.5",
+    "prompt": "Ask God for wisdom in a decision you face, and for someone else who needs wisdom today.",
+    "needsApollos": true,
+    "audience": "self-and-others"
+   },
+   {
+    "id": "acts-ask-matt-6-11",
+    "r": [
+     "Matt",
+     6,
+     11,
+     12
+    ],
+    "ref": "Matt.6.11-12",
+    "prompt": "Ask God for what you need today and for daily bread for those who go without.",
+    "needsApollos": true,
+    "audience": "self-and-others"
+   },
+   {
+    "id": "acts-ask-matt-5-44",
+    "r": [
+     "Matt",
+     5,
+     44,
+     44
+    ],
+    "ref": "Matt.5.44",
+    "prompt": "Ask God to bless someone who has treated you badly, and to help you love that person.",
+    "needsApollos": true,
+    "audience": "others"
+   },
+   {
+    "id": "acts-ask-col-4-2",
+    "r": [
+     "Col",
+     4,
+     2,
+     3
+    ],
+    "ref": "Col.4.2-3",
+    "prompt": "Ask God to open a door for you and for others to share the message of Christ.",
+    "needsApollos": true,
+    "audience": "others"
+   },
+   {
+    "id": "acts-ask-eph-6-18",
+    "r": [
+     "Eph",
+     6,
+     18,
+     20
+    ],
+    "ref": "Eph.6.18-20",
+    "prompt": "Pray for all believers, and ask God to give those who share the gospel boldness to speak.",
+    "needsApollos": true,
+    "audience": "others"
+   },
+   {
+    "id": "acts-ask-1tim-2-1",
+    "r": [
+     "1Tim",
+     2,
+     1,
+     2
+    ],
+    "ref": "1Tim.2.1-2",
+    "prompt": "Pray for all people and for those in authority, and ask that we may live quiet and peaceable lives.",
+    "needsApollos": true,
+    "audience": "others"
+   },
+   {
+    "id": "acts-ask-jas-5-14",
+    "r": [
+     "Jas",
+     5,
+     14,
+     15
+    ],
+    "ref": "Jas.5.14-15",
+    "prompt": "Bring to the Lord anyone who is sick, including yourself if you need healing, and ask for His care.",
+    "needsApollos": true,
+    "audience": "self-and-others"
+   },
+   {
+    "id": "acts-ask-ps-25-4",
+    "r": [
+     "Ps",
+     25,
+     4,
+     5
+    ],
+    "ref": "Ps.25.4-5",
+    "prompt": "Ask the Lord to show you His ways and to lead you in His truth.",
+    "needsApollos": true,
+    "audience": "self"
+   },
+   {
+    "id": "acts-ask-ps-51-11",
+    "r": [
+     "Ps",
+     51,
+     11,
+     12
+    ],
+    "ref": "Ps.51.11-12",
+    "prompt": "Ask God to restore to you the joy of His salvation and to uphold you.",
+    "needsApollos": true,
+    "audience": "self"
+   },
+   {
+    "id": "acts-ask-ps-90-12",
+    "r": [
+     "Ps",
+     90,
+     12,
+     12
+    ],
+    "ref": "Ps.90.12",
+    "prompt": "Ask God to teach you to number your days, so that you use your time with wisdom.",
+    "needsApollos": true,
+    "audience": "self"
+   },
+   {
+    "id": "acts-ask-ps-119-18",
+    "r": [
+     "Ps",
+     119,
+     18,
+     18
+    ],
+    "ref": "Ps.119.18",
+    "prompt": "Ask God to open your eyes to the wonders in His word as you read.",
+    "needsApollos": true,
+    "audience": "self"
+   },
+   {
+    "id": "acts-ask-ps-119-105",
+    "r": [
+     "Ps",
+     119,
+     105,
+     105
+    ],
+    "ref": "Ps.119.105",
+    "prompt": "Ask the Lord to make His word a lamp for your next step and for the path of your family.",
+    "needsApollos": true,
+    "audience": "self-and-others"
+   },
+   {
+    "id": "acts-ask-prov-3-5",
+    "r": [
+     "Prov",
+     3,
+     5,
+     6
+    ],
+    "ref": "Prov.3.5-6",
+    "prompt": "Tell the Lord about a choice ahead, and ask Him to direct your paths.",
+    "needsApollos": true,
+    "audience": "self"
+   },
+   {
+    "id": "acts-ask-heb-4-16",
+    "r": [
+     "Heb",
+     4,
+     16,
+     16
+    ],
+    "ref": "Heb.4.16",
+    "prompt": "Come to God's throne of grace and ask for mercy and help in your time of need and for others in need.",
+    "needsApollos": true,
+    "audience": "self-and-others"
+   },
+   {
+    "id": "acts-ask-matt-7-7",
+    "r": [
+     "Matt",
+     7,
+     7,
+     8
+    ],
+    "ref": "Matt.7.7-8",
+    "prompt": "Ask God for what you are seeking, and keep bringing it to Him with trust.",
+    "needsApollos": true,
+    "audience": "self"
+   },
+   {
+    "id": "acts-ask-eph-3-16",
+    "r": [
+     "Eph",
+     3,
+     16,
+     17
+    ],
+    "ref": "Eph.3.16-17",
+    "prompt": "Ask God to strengthen you and your loved ones inwardly by His Spirit and to root you in love.",
+    "needsApollos": true,
+    "audience": "self-and-others"
+   },
+   {
+    "id": "acts-ask-col-1-9",
+    "r": [
+     "Col",
+     1,
+     9,
+     10
+    ],
+    "ref": "Col.1.9-10",
+    "prompt": "Ask God to fill you and those around you with the knowledge of His will, so that you may bear fruit in every good work.",
+    "needsApollos": true,
+    "audience": "self-and-others"
+   },
+   {
+    "id": "acts-ask-phil-1-9",
+    "r": [
+     "Phil",
+     1,
+     9,
+     10
+    ],
+    "ref": "Phil.1.9-10",
+    "prompt": "Ask God to make your love and the love of your church grow in knowledge and discernment.",
+    "needsApollos": true,
+    "audience": "self-and-others"
+   },
+   {
+    "id": "acts-ask-1thess-5-23",
+    "r": [
+     "1Thess",
+     5,
+     23,
+     23
+    ],
+    "ref": "1Thess.5.23",
+    "prompt": "Ask the God of peace to sanctify you wholly and to keep your spirit, soul and body.",
+    "needsApollos": true,
+    "audience": "self"
+   },
+   {
+    "id": "acts-ask-ps-141-3",
+    "r": [
+     "Ps",
+     141,
+     3,
+     3
+    ],
+    "ref": "Ps.141.3",
+    "prompt": "Ask the Lord to watch over your mouth and to guard your words today.",
+    "needsApollos": true,
+    "audience": "self"
+   },
+   {
+    "id": "acts-ask-ps-143-8",
+    "r": [
+     "Ps",
+     143,
+     8,
+     8
+    ],
+    "ref": "Ps.143.8",
+    "prompt": "Tell the Lord you trust Him, and ask Him to show you which way to walk.",
+    "needsApollos": true,
+    "audience": "self"
+   },
+   {
+    "id": "acts-ask-2cor-12-9",
+    "r": [
+     "2Cor",
+     12,
+     9,
+     9
+    ],
+    "ref": "2Cor.12.9",
+    "prompt": "Ask God for His sufficient grace in a place where you feel weak, and for someone else who feels weak.",
+    "needsApollos": true,
+    "audience": "self-and-others"
+   },
+   {
+    "id": "acts-ask-isa-41-10",
+    "r": [
+     "Isa",
+     41,
+     10,
+     10
+    ],
+    "ref": "Isa.41.10",
+    "prompt": "Ask God to strengthen and uphold you wherever you are afraid.",
+    "needsApollos": true,
+    "audience": "self"
+   },
+   {
+    "id": "acts-ask-ps-10-17",
+    "r": [
+     "Ps",
+     10,
+     17,
+     18
+    ],
+    "ref": "Ps.10.17-18",
+    "prompt": "Ask the Lord to hear and defend the fatherless, the humble and the oppressed.",
+    "needsApollos": true,
+    "audience": "others"
+   },
+   {
+    "id": "acts-ask-ps-67-1",
+    "r": [
+     "Ps",
+     67,
+     1,
+     2
+    ],
+    "ref": "Ps.67.1-2",
+    "prompt": "Ask God to bless us and to make His way known among all nations.",
+    "needsApollos": true,
+    "audience": "others"
+   },
+   {
+    "id": "acts-ask-matt-9-37",
+    "r": [
+     "Matt",
+     9,
+     37,
+     38
+    ],
+    "ref": "Matt.9.37-38",
+    "prompt": "Ask the Lord of the harvest to send more workers into His harvest.",
+    "needsApollos": true,
+    "audience": "others"
+   },
+   {
+    "id": "acts-ask-luke-22-31",
+    "r": [
+     "Luke",
+     22,
+     31,
+     32
+    ],
+    "ref": "Luke.22.31-32",
+    "prompt": "Pray, as Jesus prayed for Simon, for a friend whose faith is being tested, that their faith would not fail.",
+    "needsApollos": true,
+    "audience": "others"
+   },
+   {
+    "id": "acts-ask-ps-122-6",
+    "r": [
+     "Ps",
+     122,
+     6,
+     8
+    ],
+    "ref": "Ps.122.6-8",
+    "prompt": "Pray for the peace of Jerusalem, and for peace among your own friends and neighbours.",
+    "needsApollos": true,
+    "audience": "others"
+   },
+   {
+    "id": "acts-ask-2thess-3-16",
+    "r": [
+     "2Thess",
+     3,
+     16,
+     16
+    ],
+    "ref": "2Thess.3.16",
+    "prompt": "Ask the Lord of peace to give peace to you and to everyone around you, always and in every way.",
+    "needsApollos": true,
+    "audience": "self-and-others"
+   }
+  ],
+  "needsApollos": true
+ },
+ "rotation": {
+  "rule": "Use the device's local calendar date and fix it for the whole session. Let d be the day of the year: January 1 = 1, December 31 = 365 (366 in a leap year). For confess, thank and ask, and for the adore fallback, start at index (d - 1) mod N, where N is the length of that list (zero-based index). For adore, use the entry in adore.votd whose ref equals the verse of the day that the app shows today; do not compute a separate verse of the day. If no verse of the day is available, use adore.fallback at index (d - 1) mod 30. A session runs adore, confess, thank, ask, with one item per step by default. Keep a list of everything already shown in this session, in memory only. Skip any candidate whose id was already shown or whose passage overlaps a passage already shown in the same session, and try the next index, wrapping to the start. If the user asks for another prompt in a step, continue from the next index after the last one shown in that step; for additional adore prompts continue through adore.fallback. Stop offering more prompts for a step when every item in it has been used or skipped. All indexes are recomputed from d each day; nothing about the session needs to be stored.",
+  "sampleNote": "Sample uses the day-of-year index into the app VOTD list. In the app, read the actual verse of the day instead.",
+  "sample": [
+   {
+    "date": "2026-12-28",
+    "dayOfYear": 362,
+    "adore": {
+     "source": "votd",
+     "index": 24,
+     "id": "acts-votd-deut-31-6",
+     "ref": "Deut.31.6"
+    },
+    "confess": {
+     "index": 1,
+     "id": "acts-confess-ps-51-10",
+     "ref": "Ps.51.10"
+    },
+    "thank": {
+     "index": 1,
+     "id": "acts-thank-ps-107-1",
+     "ref": "Ps.107.1"
+    },
+    "ask": {
+     "index": 1,
+     "id": "acts-ask-jas-1-5",
+     "ref": "Jas.1.5"
+    },
+    "adoreFallbackIndex": 1,
+    "adoreFallbackId": "acts-adore-ps-104-1"
+   },
+   {
+    "date": "2026-12-29",
+    "dayOfYear": 363,
+    "adore": {
+     "source": "votd",
+     "index": 25,
+     "id": "acts-votd-gen-1-1",
+     "ref": "Gen.1.1"
+    },
+    "confess": {
+     "index": 2,
+     "id": "acts-confess-ps-139-23",
+     "ref": "Ps.139.23-24"
+    },
+    "thank": {
+     "index": 2,
+     "id": "acts-thank-ps-103-2",
+     "ref": "Ps.103.2-4"
+    },
+    "ask": {
+     "index": 2,
+     "id": "acts-ask-matt-6-11",
+     "ref": "Matt.6.11-12"
+    },
+    "adoreFallbackIndex": 2,
+    "adoreFallbackId": "acts-adore-ps-19-1"
+   },
+   {
+    "date": "2026-12-30",
+    "dayOfYear": 364,
+    "adore": {
+     "source": "votd",
+     "index": 0,
+     "id": "acts-votd-john-3-16",
+     "ref": "John.3.16"
+    },
+    "confess": {
+     "index": 3,
+     "id": "acts-confess-1john-1-8",
+     "ref": "1John.1.8-9"
+    },
+    "thank": {
+     "index": 3,
+     "id": "acts-thank-lam-3-22",
+     "ref": "Lam.3.22-23"
+    },
+    "ask": {
+     "index": 3,
+     "id": "acts-ask-matt-5-44",
+     "ref": "Matt.5.44"
+    },
+    "adoreFallbackIndex": 3,
+    "adoreFallbackId": "acts-adore-ps-145-3"
+   },
+   {
+    "date": "2026-12-31",
+    "dayOfYear": 365,
+    "adore": {
+     "source": "votd",
+     "index": 1,
+     "id": "acts-votd-prov-3-5",
+     "ref": "Prov.3.5"
+    },
+    "confess": {
+     "index": 4,
+     "id": "acts-confess-prov-28-13",
+     "ref": "Prov.28.13"
+    },
+    "thank": {
+     "index": 4,
+     "id": "acts-thank-ps-65-9",
+     "ref": "Ps.65.9-11"
+    },
+    "ask": {
+     "index": 4,
+     "id": "acts-ask-col-4-2",
+     "ref": "Col.4.2-3"
+    },
+    "adoreFallbackIndex": 4,
+    "adoreFallbackId": "acts-adore-ps-96-4"
+   },
+   {
+    "date": "2027-01-01",
+    "dayOfYear": 1,
+    "adore": {
+     "source": "votd",
+     "index": 1,
+     "id": "acts-votd-prov-3-5",
+     "ref": "Prov.3.5"
+    },
+    "confess": {
+     "index": 0,
+     "id": "acts-confess-ps-32-5",
+     "ref": "Ps.32.5"
+    },
+    "thank": {
+     "index": 0,
+     "id": "acts-thank-ps-100-4",
+     "ref": "Ps.100.4"
+    },
+    "ask": {
+     "index": 0,
+     "id": "acts-ask-phil-4-6",
+     "ref": "Phil.4.6-7"
+    },
+    "adoreFallbackIndex": 0,
+    "adoreFallbackId": "acts-adore-isa-6-3"
+   },
+   {
+    "date": "2027-01-02",
+    "dayOfYear": 2,
+    "adore": {
+     "source": "votd",
+     "index": 2,
+     "id": "acts-votd-isa-40-31",
+     "ref": "Isa.40.31"
+    },
+    "confess": {
+     "index": 1,
+     "id": "acts-confess-ps-51-10",
+     "ref": "Ps.51.10"
+    },
+    "thank": {
+     "index": 1,
+     "id": "acts-thank-ps-107-1",
+     "ref": "Ps.107.1"
+    },
+    "ask": {
+     "index": 1,
+     "id": "acts-ask-jas-1-5",
+     "ref": "Jas.1.5"
+    },
+    "adoreFallbackIndex": 1,
+    "adoreFallbackId": "acts-adore-ps-104-1"
+   },
+   {
+    "date": "2027-01-03",
+    "dayOfYear": 3,
+    "adore": {
+     "source": "votd",
+     "index": 3,
+     "id": "acts-votd-rom-8-28",
+     "ref": "Rom.8.28"
+    },
+    "confess": {
+     "index": 2,
+     "id": "acts-confess-ps-139-23",
+     "ref": "Ps.139.23-24"
+    },
+    "thank": {
+     "index": 2,
+     "id": "acts-thank-ps-103-2",
+     "ref": "Ps.103.2-4"
+    },
+    "ask": {
+     "index": 2,
+     "id": "acts-ask-matt-6-11",
+     "ref": "Matt.6.11-12"
+    },
+    "adoreFallbackIndex": 2,
+    "adoreFallbackId": "acts-adore-ps-19-1"
+   }
+  ]
+ }
+}

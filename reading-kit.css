@@ -1,0 +1,156 @@
+/* Reading kit additions (slots keep Bezalel header sizes from img/reading-kit/reading-fx.css) */
+.rk-slot{margin:10px 0 14px;box-sizing:border-box}
+.rk-slot>picture{position:absolute;inset:0;z-index:-3;display:block}
+.rk-slot>picture img{width:100%;height:100%;object-fit:cover;display:block}
+.rk-slot.rk-fallback{background:linear-gradient(135deg,#2a2114,#0d0b08)}
+.rk-slot .rk-h{font-size:30px;margin:0;font-weight:400;color:#f8e7bc}
+.rk-slot-reader{aspect-ratio:4/1;min-height:120px}
+.rk-slot-reader .chap,.rk-inhead{margin:0;color:#f8e7bc}
+.rk-inhead small{color:#e7c980}
+.rk-inhead .chapabout,.rk-inhead span{color:#f3dca6}
+.jy-player .rk-moved{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.rk-dup{display:none!important}
+/* gold-ink verse reveal */
+@keyframes rkInk{0%{text-shadow:0 0 14px #f3dca6cc,0 0 2px #d9b56a;color:#f6e2ae}100%{text-shadow:none}}
+.rk-ink{animation:rkInk 560ms ease-out 1}
+@media (prefers-reduced-motion:reduce){.rk-ink{animation:none}}
+/* chips */
+.rk-chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.rk-chip{display:inline-flex;flex-direction:column;justify-content:center;min-height:40px;padding:4px 12px;border-radius:10px;color:#f3dca6;text-decoration:underline;text-decoration-color:#d9b56a;text-underline-offset:3px;background:#d9b56a14;border:1px solid #d9b56a44;font-size:15px}
+.rk-chip small{font:600 10px/1.2 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#d9b56a;text-decoration:none}
+.rk-stops-src{display:none!important}
+/* prompt */
+.rk-prompt{margin:12px 0;padding:10px 14px;border-left:3px solid #d9b56a;border-radius:8px;background:#d9b56a10}
+.rk-plabel{margin:0 0 4px;font:600 11px/1.2 system-ui,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#d9b56a}
+.rk-ptext{margin:0;font-size:16px;line-height:1.5}
+.rk-pref{display:inline-flex;align-items:center;min-height:40px;color:#e7c980;text-decoration:underline;text-decoration-color:#d9b56a}
+/* listen */
+button.rk-listen{display:inline-flex;align-items:center;gap:6px;min-height:40px;min-width:40px;margin:8px 0 8px 8px;padding:4px 14px;border-radius:999px;border:1px solid #d9b56a88;background:transparent;color:#e7c980;font:600 14px/1.2 system-ui,sans-serif;cursor:pointer}
+button.rk-listen[aria-pressed="true"]{background:#d9b56a;color:#17130a}
+/* VOTD card */
+a.votd.rk-votdcard{position:relative;overflow:hidden;isolation:isolate;color:#f8e7bc}
+a.votd.rk-votdcard .rk-votdbg{position:absolute;inset:0;z-index:-3;display:block}
+a.votd.rk-votdcard .rk-votdbg img{width:100%;height:100%;object-fit:cover;display:block}
+a.votd.rk-votdcard .rk-fxhost{position:absolute;inset:0;z-index:-2;border:0;border-radius:0;min-height:0;aspect-ratio:auto;background:none;pointer-events:none}
+a.votd.rk-votdcard::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse 70% 80% at 50% 50%,#0a0c12a6 0%,#0a0c1266 60%,#0a0c1233 100%)}
+a.votd.rk-votdcard .votdt,a.votd.rk-votdcard small{color:#f8e7bc;text-shadow:0 1px 2px #000c}
+html[data-color-mode="light"] a.votd.rk-votdcard,html[data-color-mode="light"] a.votd.rk-votdcard .votdt,html[data-color-mode="light"] a.votd.rk-votdcard small{color:#f8e7bc}
+/* feelings header */
+#lwfeel .feelhd.rk-head{aspect-ratio:5/1;min-height:110px;align-items:center;border-radius:0;border:0}
+#lwfeel .feelhd.rk-head>picture{position:absolute;inset:0;z-index:-3}
+#lwfeel .feelhd.rk-head h2{color:#f8e7bc}
+/* journey path seals */
+.rk-path .jy-step .jy-num.rk-seal{background:radial-gradient(circle at 35% 30%,#f6d98f,#c9963c 60%,#8a6420);border:1px solid #f3dca6;box-shadow:inset 0 0 0 2px #8a642055,0 1px 3px #0008;color:#3a2708;overflow:hidden;border-radius:50%}
+.rk-path .jy-num.rk-seal img{width:70%;height:70%;object-fit:contain;mix-blend-mode:multiply;opacity:.85}
+.rk-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.jy-step .jy-num{position:relative}
+/* Study Desk buttons: keep '+' with its label */
+.dk-toggle[data-desk-ref]{white-space:nowrap}
+.jy .jy-card-desk{white-space:nowrap;min-height:40px}
+/* hymn detail */
+.phbasis-hd{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.phbasis-ref{display:inline-flex;align-items:center;min-height:40px;color:#e7c980}
+.phdesk{display:inline-flex;align-items:center;gap:6px;min-height:40px;min-width:40px;padding:4px 12px;border-radius:999px;border:1px solid #d9b56a88;background:transparent;color:#e7c980;font:600 13px/1.2 system-ui,sans-serif;cursor:pointer;white-space:nowrap}
+.phbasis-v{display:block;margin:6px 0}
+button.phtag{cursor:pointer}
+/* guided prayer */
+.gp-dots{display:flex;justify-content:center;gap:10px;margin:8px 0 14px}
+.gp-dots i{width:10px;height:10px;border-radius:50%;border:1px solid #d9b56a;display:block}
+.gp-dots i.done{background:#d9b56a88}
+.gp-dots i.on{background:#d9b56a;box-shadow:0 0 8px #d9b56a99}
+.gp-ref a{display:inline-flex;align-items:center;min-height:40px;color:#e7c980}
+.gp-nav{display:flex;justify-content:center;margin:16px 0 4px}
+.gp-nav .btn{min-width:160px;min-height:44px}
+.gp-final{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 4px}
+.gp-final .btn{min-height:48px;width:100%}
+.gp-links{text-align:center;margin:6px 0}
+.gp-link{background:none;border:0;color:#cbb98f;font:500 14px/1.2 system-ui,sans-serif;min-height:44px;padding:0 14px;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.gp-amen{position:fixed;inset:0;z-index:90;display:grid;place-content:center;justify-items:center;gap:8px;pointer-events:none;background:#0a0c1266}
+.gp-amen span{font-size:56px;color:#f6e2ae;text-shadow:0 0 18px #f3dca6,0 0 40px #d9b56a;animation:gpAmen 1000ms ease-out both}
+.gp-amen small{color:#f3dca6;font:500 14px system-ui,sans-serif}
+@keyframes gpAmen{0%{opacity:0;transform:scale(.92)}30%{opacity:1;transform:scale(1)}100%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.gp-amen span{animation:none}}
+/* page-turn picker */
+.pt-sec{margin:18px 0}
+.pt-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media (min-width:700px),(orientation:landscape) and (min-width:600px){.pt-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.pt-tile{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:2px;min-height:64px;padding:8px 12px;border-radius:12px;border:1px solid #d9b56a66;background:#d9b56a0d;color:inherit;text-align:left;cursor:pointer}
+.pt-tile[aria-checked="true"]{border-color:#d9b56a;background:#d9b56a26;box-shadow:inset 0 0 0 1px #d9b56a}
+.pt-tile b{font-weight:600}
+.pt-tile small{opacity:.8;font-size:12px}
+.pt-tile[disabled]{opacity:.55;cursor:default}
+.ach-rw-always{display:inline-flex;align-items:center;min-height:40px;padding:0 12px;border-radius:999px;border:1px solid #d9b56a66;color:#e7c980;font:600 13px system-ui,sans-serif}
+/* BER-R1-005 flame preview animation */
+.ach-fx-prev[data-fx="ambience-flame"].play i{background:radial-gradient(circle,#ffe2a0 0 2px,transparent 3px) 10% 80%/14px 14px,radial-gradient(circle,#ffad45 0 2px,transparent 3px) 90% 70%/16px 16px,radial-gradient(circle,#ffd27a 0 1.5px,transparent 3px) 50% 90%/12px 12px;animation:achFlamePrev 1.2s ease-out infinite}
+@keyframes achFlamePrev{0%{opacity:.2;transform:translateY(6px)}40%{opacity:1}100%{opacity:0;transform:translateY(-10px)}}
+.ach-fx-prev[data-fx="ambience-flame"].play span{animation:achFlameGlow 1.2s ease-in-out infinite}
+@keyframes achFlameGlow{0%,100%{opacity:.55}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.ach-fx-prev.play i,.ach-fx-prev.play span{animation:none!important}}
+/* BER-R1-004 light mode ambience visibility */
+html[data-color-mode="light"] #ach-ambience.on{mix-blend-mode:multiply;filter:brightness(.42) saturate(2.2) contrast(1.35);opacity:1}
+html[data-color-mode="light"] canvas[data-ach-ripple]{mix-blend-mode:multiply;filter:brightness(.38) saturate(2) contrast(1.4)}
+@media (orientation:portrait){html:not([data-color-mode="light"]) #ach-ambience.on[data-amb="stars"]{filter:brightness(1.6) contrast(1.2)}}
+/* global press feedback */
+:where(button,a.btn,[role="button"],[role="tab"],[role="switch"],summary,.chip,.fichip,.phchip,.rk-chip,.pt-tile,.jy-step,.jy-btn,.hub,.tile,[data-theme-tile]):active{box-shadow:0 0 0 2px #d9b56a99,0 0 12px 2px #d9b56a66!important;transition:box-shadow 100ms ease-out}
+.gp .gp-ref .dk-toggle,.gp .gp-ref .dkadd{display:none!important}
+.rk-chips .dk-toggle,.rk-chips .dkadd,.rk-prompt .dk-toggle,.rk-prompt .dkadd,.gp .gp-ref .dk-toggle{display:none!important}
+/* BER-R2-006 hymn pills: center text vertically */
+button.phtag,.phchips .phtag{display:inline-flex;align-items:center;justify-content:center;line-height:1.2;min-height:40px}
+/* BER-R2-003 light share composer */
+html[data-color-mode="light"] #lwfeel .feelpersonal input#feelto,html[data-color-mode="light"] #lwfeel .feelpersonal input,html[data-color-mode="light"] #lwfeel .feelrow input{background:#fffdf7;color:#221b12;border-color:#9c7934}
+html[data-color-mode="light"] #lwfeel .feelpersonal input::placeholder,html[data-color-mode="light"] #lwfeel .feelrow input::placeholder{color:#5f5138;opacity:1}
+html[data-color-mode="light"] #lwfeel .vschip,html[data-color-mode="light"] #lwfeel .feelmoods .fichip,html[data-color-mode="light"] #lwfeel .feelopts .fichip{background:#fffdf7;color:#6b4e12;border-color:#9c7934}
+html[data-color-mode="light"] #lwfeel .vschip.on,html[data-color-mode="light"] #lwfeel .fichip.on{background:#f1e2bd;color:#4a3508;border-color:#7a5a16}
+/* BER-R2-007 light Study cover card */
+html:root:root:root[data-app-theme][data-color-mode="light"] body #view .dk2-page .dk2-hero .dk2-eyebrow{color:#f3dca6!important;-webkit-text-fill-color:#f3dca6!important}
+html[data-color-mode="light"] .dk2-hero .dk2-in-title,html[data-color-mode="light"] .dk2-hero .dk2-in-sub,html[data-color-mode="light"] .dk2-hero .dk2-input,html[data-color-mode="light"] .dk2-meta-box .dk2-in-title,html[data-color-mode="light"] .dk2-meta-box .dk2-in-sub,html[data-color-mode="light"] .dk2-meta-box .dk2-input{color:#f3ead8}
+html[data-color-mode="light"] .dk2-hero input::placeholder,html[data-color-mode="light"] .dk2-meta-box input::placeholder{color:#d9cdb4;opacity:1}
+html[data-color-mode="light"] .dk2-meta-box{background:#12151f;color:#f3ead8}
+html[data-color-mode="light"] .dk2-meta-box label{color:#e7c980}
+/* BER-R2-004: small translucent bug button; full content width restored */
+#view{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
+#bugbtn{width:32px;height:32px;min-width:32px;min-height:32px;border-radius:50%;background:#17130d66;backdrop-filter:blur(2px);opacity:.62;transition:opacity .15s,transform .15s}
+#bugbtn img{width:16px;height:16px}
+#bugbtn.bug-hidden{opacity:0!important;visibility:hidden;pointer-events:none!important}
+#bugbtn.bug-hidden{transform:translateY(8px)}
+body.bugon #bugbtn{opacity:0;pointer-events:none}
+@media(prefers-reduced-motion:reduce){#bugbtn{transition:none}}
+/* Fred share-a-verse: subtle Include link toggle */
+.feelshare .feellinktog{display:inline-flex;align-items:center;min-height:40px;margin:6px 0 0;padding:0 4px;border:0;background:transparent;color:#b9a77f;font:inherit;font-size:13px;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+html[data-color-mode="light"] .feelshare .feellinktog{color:#6b4e12}
+/* Inspector clickable audit (0.1.129) */
+span.ftcr.on{cursor:default}
+span.feelback{cursor:default;pointer-events:none}
+/* tap targets >= 40px hit area, visual size kept via ::after where noted */
+a.home{display:inline-flex;align-items:center;min-height:40px}
+label.thswl{display:inline-flex;align-items:center;min-height:40px}
+button#thsw{position:relative}
+button#thsw::after{content:"";position:absolute;left:50%;top:50%;width:max(100%,40px);height:max(100%,40px);transform:translate(-50%,-50%)}
+.p-days{gap:14px}
+button[data-p="day"]{position:relative}
+button[data-p="day"]::after{content:"";position:absolute;left:50%;top:50%;width:40px;height:max(100%,40px);transform:translate(-50%,-50%)}
+.cgr{gap:14px}
+a.cc{position:relative}
+a.cc::after{content:"";position:absolute;left:50%;top:50%;width:40px;height:40px;transform:translate(-50%,-50%)}
+#paz{gap:12px}
+#paz button{position:relative}
+#paz button::after{content:"";position:absolute;left:50%;top:50%;width:40px;height:40px;transform:translate(-50%,-50%)}
+.thtags{row-gap:12px}
+button.thtag{position:relative}
+button.thtag::after{content:"";position:absolute;left:0;right:0;top:50%;height:40px;transform:translateY(-50%)}
+html body section.profile a.pfl{display:inline-block;min-width:40px;min-height:40px;line-height:40px;padding:0 3px;box-sizing:border-box;vertical-align:middle}
+.nvfcards{margin-right:40px;padding-right:4px}
+.nvrail span{position:relative}
+.nvrail span::after{content:"";position:absolute;right:0;top:0;bottom:0;width:40px}
+/* Light-mode legibility of reading-kit text */
+html:root:root:root[data-color-mode="light"] body #view .rk-head .rk-copy,
+html:root:root:root[data-color-mode="light"] body #view .rk-head .rk-copy :is(h1,h2,h3,p,span,small,div,b,strong){color:#fff0c7!important;-webkit-text-fill-color:#fff0c7!important;text-shadow:0 1px 3px #000,0 0 8px #000d!important}
+html:root:root:root[data-color-mode="light"] body #view .rk-chip,
+html:root:root:root[data-color-mode="light"] body #view .rk-chip small,
+html:root:root:root[data-color-mode="light"] body #view .rk-prompt :is(.rk-plabel,.rk-pref),
+html:root:root:root[data-color-mode="light"] body #view button.rk-listen,
+html:root:root:root[data-color-mode="light"] body #view .gp-ref a,
+html:root:root:root[data-color-mode="light"] body #view .gp-link{color:#684809!important;-webkit-text-fill-color:#684809!important;text-decoration-color:#8a641d}
+html:root:root:root[data-color-mode="light"] body #view button.rk-listen[aria-pressed="true"]{background:#f1e2bd;color:#3d2b08!important;-webkit-text-fill-color:#3d2b08!important}
+html:root:root:root[data-color-mode="light"] body #view .rk-chip,html:root:root:root[data-color-mode="light"] body #view button.rk-listen{border-color:#9c7934;background:#fffdf7b3}
+html[data-color-mode="light"] #ach-ambience.on[data-amb="stars"]{filter:brightness(.42) saturate(2.2) contrast(1.35) drop-shadow(0 0 1px #2d235f) drop-shadow(0 0 1.5px #2d235f)}

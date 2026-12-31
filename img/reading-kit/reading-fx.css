@@ -1,0 +1,74 @@
+/* Living Word reading-kit: painted headers + subtle ambient FX.
+   Self-contained. Pair with reading-fx.js. Forge: see ./README.md. */
+
+/* ---------- header shell ---------- */
+.rk-head{
+  position:relative;isolation:isolate;overflow:hidden;
+  display:flex;align-items:flex-end;
+  aspect-ratio:3/1;min-height:150px;width:100%;
+  border-radius:12px;border:1px solid #d9b56a44;
+  background:#0a0c12 center/cover no-repeat;
+  color:#f8e7bc;
+}
+.rk-head>picture{position:absolute;inset:0;z-index:-2;display:block}
+.rk-head>picture img{width:100%;height:100%;object-fit:cover;display:block}
+/* art layer as background (alternative to <picture>) */
+.rk-journeys{background-image:image-set(url("./journeys.webp") type("image/webp"),url("./journeys.jpg") type("image/jpeg"))}
+.rk-reader{background-image:image-set(url("./reader.webp") type("image/webp"),url("./reader.jpg") type("image/jpeg"))}
+.rk-votd{background-image:image-set(url("./votd.webp") type("image/webp"),url("./votd.jpg") type("image/jpeg"))}
+.rk-feelings{background-image:image-set(url("./feelings.webp") type("image/webp"),url("./feelings.jpg") type("image/jpeg"))}
+@media (max-width:700px),(max-aspect-ratio:3/4) and (max-width:900px){
+  .rk-head{aspect-ratio:3/2;min-height:0}
+  .rk-journeys{background-image:image-set(url("./journeys-mobile-1080x720.webp") type("image/webp"),url("./journeys-mobile-1080x720.jpg") type("image/jpeg"))}
+  .rk-reader{background-image:image-set(url("./reader-mobile-1080x720.webp") type("image/webp"),url("./reader-mobile-1080x720.jpg") type("image/jpeg"))}
+  .rk-votd{background-image:image-set(url("./votd-mobile-1080x720.webp") type("image/webp"),url("./votd-mobile-1080x720.jpg") type("image/jpeg"))}
+  .rk-feelings{background-image:image-set(url("./feelings-mobile-1080x720.webp") type("image/webp"),url("./feelings-mobile-1080x720.jpg") type("image/jpeg"))}
+}
+
+/* ---------- scrims (sit above art + FX, below text) ---------- */
+.rk-head::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:linear-gradient(180deg,#0a0c1200 45%,#0a0c12b8 100%)}
+/* Journeys: title block is left aligned */
+.rk-journeys::before{background:
+  linear-gradient(90deg,#0a0c12a6 0%,#0a0c1266 38%,#0a0c1200 68%),
+  linear-gradient(180deg,#0a0c1200 50%,#0a0c12b0 100%)}
+/* VOTD: morning sky is the brightest; soft centre scrim behind the verse */
+.rk-votd::before{background:
+  radial-gradient(ellipse 62% 78% at 50% 50%,#0a0c1299 0%,#0a0c1266 55%,#0a0c1200 100%),
+  linear-gradient(180deg,#0a0c1200 55%,#0a0c1299 100%)}
+.rk-head.rk-noscrim::before{display:none}
+
+/* ---------- text ---------- */
+.rk-copy{position:relative;z-index:1;padding:14px 18px 16px;width:100%;
+  color:#f8e7bc;text-shadow:0 1px 2px #000c,0 0 12px #000a}
+.rk-copy .rk-eyebrow{display:block;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:#e7c980;margin:0 0 6px}
+.rk-copy h1,.rk-copy h2{margin:0;font-weight:400;color:#f8e7bc;line-height:1.1}
+.rk-copy p{margin:4px 0 0;color:#e2d7c2}
+.rk-center{text-align:center;align-self:center}
+.rk-head:has(>.rk-center){align-items:center}
+/* Keep header text light in light colour mode: the paintings are dark. */
+html[data-color-mode="light"] .rk-head{color:#f8e7bc}
+html[data-color-mode="light"] .rk-copy,html[data-color-mode="light"] .rk-copy h1,html[data-color-mode="light"] .rk-copy h2{color:#f8e7bc}
+html[data-color-mode="light"] .rk-copy .rk-eyebrow{color:#e7c980}
+html[data-color-mode="light"] .rk-copy p{color:#e2d7c2}
+
+/* ---------- FX layer ---------- */
+.rk-fx{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden;contain:strict}
+/* scrim is also z -1; DOM order puts the scrim (::before) before children? No: ::before paints before children,
+   so the canvas child paints above the scrim. Put FX under the scrim by giving the canvas a lower order via z-index. */
+.rk-fx{z-index:-2}
+.rk-head>picture{z-index:-3}
+.rk-fx canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+/* CSS-only fallback shimmer (used when JS is absent and motion is allowed): very faint */
+.rk-fx-css::after{content:"";position:absolute;inset:-20%;pointer-events:none;opacity:.10;
+  background:radial-gradient(ellipse 30% 60% at 30% 40%,#ffe2a055,transparent 70%);
+  animation:rkDrift 26s ease-in-out infinite alternate}
+@keyframes rkDrift{from{transform:translate3d(-4%,0,0)}to{transform:translate3d(6%,-2%,0)}}
+
+/* static fallback: reduced motion, low-end devices, Save-Data, hidden tab */
+@media (prefers-reduced-motion:reduce){
+  .rk-fx canvas{display:none}
+  .rk-fx-css::after{animation:none;opacity:.06}
+}
+.rk-static .rk-fx canvas{display:none}
+.rk-static .rk-fx-css::after{animation:none;opacity:.06}
