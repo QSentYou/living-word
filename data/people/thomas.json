@@ -61,10 +61,9 @@
     }
   ],
   "verses": [
-    "Acts.1.13",
+    "Matt.10.3",
     "Mark.3.18",
     "Luke.6.15",
-    "Matt.10.3",
     "John.11.15",
     "John.11.16",
     "John.14.5",
@@ -73,7 +72,8 @@
     "John.20.27",
     "John.20.28",
     "John.20.29",
-    "John.21.2"
+    "John.21.2",
+    "Acts.1.13"
   ],
   "nameVerses": [
     "Acts.1.13",
@@ -97,5 +97,100 @@
   "quoteRef": "John.11.16",
   "sceneStages": {
     "john-11-lazarus": "apostle"
-  }
+  },
+  "mentions": [
+    {
+      "ref": "Matt.10.3",
+      "kjv_quote": "Philip, and Bartholomew; Thomas, and Matthew the publican; James the son of Alpheus, and Lebbeus, whose surname was Thaddeus;"
+    },
+    {
+      "ref": "Mark.3.18",
+      "kjv_quote": "And Andrew, and Philip, and Bartholomew, and Matthew, and Thomas, and James the son of Alpheus, and Thaddeus, and Simon the Canaanite,"
+    },
+    {
+      "ref": "Luke.6.15",
+      "kjv_quote": "Matthew and Thomas, James the son of Alpheus, and Simon called Zelotes,"
+    },
+    {
+      "ref": "John.11.15",
+      "kjv_quote": "And I am glad for your sakes that I was not there, to the intent ye may believe; nevertheless let us go unto him."
+    },
+    {
+      "ref": "John.11.16",
+      "kjv_quote": "Then said Thomas, which is called Didymus, unto his fellowdisciples, Let us also go, that we may die with him."
+    },
+    {
+      "ref": "John.14.5",
+      "kjv_quote": "Thomas saith unto him, Lord, we know not whither thou goest; and how can we know the way?"
+    },
+    {
+      "ref": "John.20.24",
+      "kjv_quote": "But Thomas, one of the twelve, called Didymus, was not with them when Jesus came."
+    },
+    {
+      "ref": "John.20.26",
+      "kjv_quote": "And after eight days again his disciples were within, and Thomas with them: then came Jesus, the doors being shut, and stood in the midst, and said, Peace be unto you."
+    },
+    {
+      "ref": "John.20.27",
+      "kjv_quote": "Then saith he to Thomas, Reach hither thy finger, and behold my hands; and reach hither thy hand, and thrust it into my side: and be not faithless, but believing."
+    },
+    {
+      "ref": "John.20.28",
+      "kjv_quote": "And Thomas answered and said unto him, My Lord and my God."
+    },
+    {
+      "ref": "John.20.29",
+      "kjv_quote": "Jesus saith unto him, Thomas, because thou hast seen me, thou hast believed: blessed are they that have not seen, and yet have believed."
+    },
+    {
+      "ref": "John.21.2",
+      "kjv_quote": "There were together Simon Peter, and Thomas called Didymus, and Nathanael of Cana in Galilee, and the sons of Zebedee, and two other of his disciples."
+    },
+    {
+      "ref": "Acts.1.13",
+      "kjv_quote": "And when they were come in, they went up into an upper room, where abode both Peter, and James, and John, and Andrew, Philip, and Thomas, Bartholomew, and Matthew, James the son of Alpheus, and Simon Zelotes, and Judas the brother of James."
+    }
+  ],
+  "context": "One of the twelve apostles, called Didymus, who declared his readiness to go and die with Jesus before Lazarus was raised (John 11:16). Absent on resurrection evening, he doubted until the risen Lord showed him his hands and side, moving Thomas to confess, 'My Lord and my God' (John 20:24–28). Named across 13 KJV verses (Matt 10:3–Acts 1:13) in Matt, Mark, Luke, John, Acts.",
+  "lineage": {
+    "tribe": null,
+    "father": null,
+    "mother": null,
+    "spouses": [],
+    "children": [],
+    "siblings": [],
+    "refs": []
+  },
+  "role": "Apostle (Matt 10:3)",
+  "era": "Gospels (NT; Matt 10:3)",
+  "nameMeaning": {
+    "text": "The name means the twin.",
+    "source": "Strong's G2381"
+  },
+  "relatedLinks": {
+    "people": [
+      "alphaeus",
+      "andrew",
+      "bartholomew",
+      "jesus",
+      "matthew",
+      "peter",
+      "simon-zealot",
+      "thaddaeus"
+    ],
+    "places": [
+      "cana",
+      "galilee-region"
+    ],
+    "scenes": [
+      "john-11-lazarus",
+      "john-20-resurrection"
+    ]
+  },
+  "whyItMatters": "Plays a recurring role across 13 verses of Scripture (including John 11:16), contributing directly to the biblical record of God's dealings with His people.",
+  "scriptureSilent": [
+    "Scripture does not name the parents of this person.",
+    "Scripture does not record the circumstances of death."
+  ]
 }

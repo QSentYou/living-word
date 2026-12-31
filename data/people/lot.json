@@ -143,11 +143,189 @@
     {
       "rel": "Uncle",
       "id": "abraham"
+    },
+    {
+      "id": "haran-terah",
+      "rel": "Father"
     }
   ],
   "nave": "Lot",
   "quoteRef": "Gen.11.27",
   "sceneStages": {
     "gen-18-19-sodom": "sodom"
-  }
+  },
+  "mentions": [
+    {
+      "ref": "Gen.11.27",
+      "kjv_quote": "Now these are the generations of Terah: Terah begat Abram, Nahor, and Haran; and Haran begat Lot."
+    },
+    {
+      "ref": "Gen.11.31",
+      "kjv_quote": "And Terah took Abram his son, and Lot the son of Haran his son’s son, and Sarai his daughter in law, his son Abram’s wife; and they went forth with them from Ur of the Chaldees, to go into the land of Canaan; and they came unto Haran, and dwelt there."
+    },
+    {
+      "ref": "Gen.12.4",
+      "kjv_quote": "So Abram departed, as the Lord had spoken unto him; and Lot went with him: and Abram was seventy and five years old when he departed out of Haran."
+    },
+    {
+      "ref": "Gen.12.5",
+      "kjv_quote": "And Abram took Sarai his wife, and Lot his brother’s son, and all their substance that they had gathered, and the souls that they had gotten in Haran; and they went forth to go into the land of Canaan; and into the land of Canaan they came."
+    },
+    {
+      "ref": "Gen.13.1",
+      "kjv_quote": "And Abram went up out of Egypt, he, and his wife, and all that he had, and Lot with him, into the south."
+    },
+    {
+      "ref": "Gen.13.5",
+      "kjv_quote": "And Lot also, which went with Abram, had flocks, and herds, and tents."
+    },
+    {
+      "ref": "Gen.13.7",
+      "kjv_quote": "And there was a strife between the herdmen of Abram’s cattle and the herdmen of Lot’s cattle: and the Canaanite and the Perizzite dwelled then in the land."
+    },
+    {
+      "ref": "Gen.13.8",
+      "kjv_quote": "And Abram said unto Lot, Let there be no strife, I pray thee, between me and thee, and between my herdmen and thy herdmen; for we be brethren."
+    },
+    {
+      "ref": "Gen.13.10",
+      "kjv_quote": "And Lot lifted up his eyes, and beheld all the plain of Jordan, that it was well watered every where, before the Lord destroyed Sodom and Gomorrah, even as the garden of the Lord, like the land of Egypt, as thou comest unto Zoar."
+    },
+    {
+      "ref": "Gen.13.11",
+      "kjv_quote": "Then Lot chose him all the plain of Jordan; and Lot journeyed east: and they separated themselves the one from the other."
+    },
+    {
+      "ref": "Gen.13.12",
+      "kjv_quote": "Abram dwelled in the land of Canaan, and Lot dwelled in the cities of the plain, and pitched his tent toward Sodom."
+    },
+    {
+      "ref": "Gen.13.14",
+      "kjv_quote": "And the Lord said unto Abram, after that Lot was separated from him, Lift up now thine eyes, and look from the place where thou art northward, and southward, and eastward, and westward:"
+    },
+    {
+      "ref": "Gen.14.12",
+      "kjv_quote": "And they took Lot, Abram’s brother’s son, who dwelt in Sodom, and his goods, and departed."
+    },
+    {
+      "ref": "Gen.14.16",
+      "kjv_quote": "And he brought back all the goods, and also brought again his brother Lot, and his goods, and the women also, and the people."
+    },
+    {
+      "ref": "Gen.19.1",
+      "kjv_quote": "And there came two angels to Sodom at even; and Lot sat in the gate of Sodom: and Lot seeing them rose up to meet them; and he bowed himself with his face toward the ground;"
+    },
+    {
+      "ref": "Gen.19.3",
+      "kjv_quote": "And he pressed upon them greatly; and they turned in unto him, and entered into his house; and he made them a feast, and did bake unleavened bread, and they did eat."
+    },
+    {
+      "ref": "Gen.19.5",
+      "kjv_quote": "And they called unto Lot, and said unto him, Where are the men which came in to thee this night? bring them out unto us, that we may know them."
+    },
+    {
+      "ref": "Gen.19.6",
+      "kjv_quote": "And Lot went out at the door unto them, and shut the door after him,"
+    },
+    {
+      "ref": "Gen.19.9",
+      "kjv_quote": "And they said, Stand back. And they said again, This one fellow came in to sojourn, and he will needs be a judge: now will we deal worse with thee, than with them. And they pressed sore upon the man, even Lot, and came near to break the door."
+    },
+    {
+      "ref": "Gen.19.10",
+      "kjv_quote": "But the men put forth their hand, and pulled Lot into the house to them, and shut to the door."
+    },
+    {
+      "ref": "Gen.19.12",
+      "kjv_quote": "And the men said unto Lot, Hast thou here any besides? son in law, and thy sons, and thy daughters, and whatsoever thou hast in the city, bring them out of this place:"
+    },
+    {
+      "ref": "Gen.19.14",
+      "kjv_quote": "And Lot went out, and spake unto his sons in law, which married his daughters, and said, Up, get you out of this place; for the Lord will destroy this city. But he seemed as one that mocked unto his sons in law."
+    },
+    {
+      "ref": "Gen.19.15",
+      "kjv_quote": "And when the morning arose, then the angels hastened Lot, saying, Arise, take thy wife, and thy two daughters, which are here; lest thou be consumed in the iniquity of the city."
+    },
+    {
+      "ref": "Gen.19.16",
+      "kjv_quote": "And while he lingered, the men laid hold upon his hand, and upon the hand of his wife, and upon the hand of his two daughters; the Lord being merciful unto him: and they brought him forth, and set him without the city."
+    },
+    {
+      "ref": "Gen.19.18",
+      "kjv_quote": "And Lot said unto them, Oh, not so, my Lord:"
+    },
+    {
+      "ref": "Gen.19.23",
+      "kjv_quote": "The sun was risen upon the earth when Lot entered into Zoar."
+    },
+    {
+      "ref": "Gen.19.26",
+      "kjv_quote": "But his wife looked back from behind him, and she became a pillar of salt."
+    },
+    {
+      "ref": "Gen.19.29",
+      "kjv_quote": "And it came to pass, when God destroyed the cities of the plain, that God remembered Abraham, and sent Lot out of the midst of the overthrow, when he overthrew the cities in the which Lot dwelt."
+    },
+    {
+      "ref": "Gen.19.30",
+      "kjv_quote": "And Lot went up out of Zoar, and dwelt in the mountain, and his two daughters with him; for he feared to dwell in Zoar: and he dwelt in a cave, he and his two daughters."
+    },
+    {
+      "ref": "Gen.19.36",
+      "kjv_quote": "Thus were both the daughters of Lot with child by their father."
+    },
+    {
+      "ref": "Luke.17.28",
+      "kjv_quote": "Likewise also as it was in the days of Lot; they did eat, they drank, they bought, they sold, they planted, they builded;"
+    },
+    {
+      "ref": "Luke.17.29",
+      "kjv_quote": "But the same day that Lot went out of Sodom it rained fire and brimstone from heaven, and destroyed them all."
+    },
+    {
+      "ref": "Luke.17.32",
+      "kjv_quote": "Remember Lot’s wife."
+    }
+  ],
+  "context": "Son of Haran and nephew of Abraham who journeyed with him into Canaan and chose the well-watered plain of Jordan, pitching his tent toward Sodom (Gen 11:31; 13:10–12). Rescued by Abraham from invading kings and later led out of Sodom by two angels before fire and brimstone fell, he is called righteous Lot in Scripture (Gen 14:14–16; 19:15–26; 2 Pet 2:7). Named across 33 KJV verses (Gen 11:27–Luke 17:32) in Gen, Luke.",
+  "lineage": {
+    "tribe": null,
+    "father": "Haran (Gen 11:27)",
+    "mother": null,
+    "spouses": [],
+    "children": [],
+    "siblings": [],
+    "refs": [
+      "Gen.11.27"
+    ]
+  },
+  "role": "Nephew of Abraham (Gen 11:27)",
+  "era": "In the days of Lot (Luke 17:28)",
+  "nameMeaning": {
+    "text": "The name means Lot, Abraham's nephew.",
+    "source": "Strong's H3876"
+  },
+  "relatedLinks": {
+    "people": [
+      "abraham",
+      "canaan",
+      "terah"
+    ],
+    "places": [
+      "egypt",
+      "haran",
+      "sodom",
+      "zoar"
+    ],
+    "scenes": [
+      "gen-12-call-of-abram",
+      "gen-18-19-sodom"
+    ]
+  },
+  "whyItMatters": "Plays a recurring role across 33 verses of Scripture (including Gen 11:27), contributing directly to the biblical record of God's dealings with His people.",
+  "scriptureSilent": [
+    "Scripture does not name the mother of this person.",
+    "Scripture does not record the circumstances of death."
+  ]
 }

@@ -68,5 +68,43 @@
   "family": [],
   "easton": "Simeon",
   "eastonSense": 2,
-  "nave": "Simeon"
+  "nave": "Simeon",
+  "mentions": [
+    {
+      "ref": "Luke.2.25",
+      "kjv_quote": "And, behold, there was a man in Jerusalem, whose name was Simeon; and the same man was just and devout, waiting for the consolation of Israel: and the Holy Ghost was upon him."
+    },
+    {
+      "ref": "Luke.2.34",
+      "kjv_quote": "And Simeon blessed them, and said unto Mary his mother, Behold, this child is set for the fall and rising again of many in Israel; and for a sign which shall be spoken against;"
+    }
+  ],
+  "context": "Just and devout man in Jerusalem waiting for the consolation of Israel, to whom the Holy Ghost revealed he would not see death before seeing the Lord's Christ (Luke 2:25–26). Taking the infant Jesus in his arms in the temple, he blessed God and prophesied that the child would be a light to lighten the Gentiles and the glory of Israel (Luke 2:28–35). Named across 2 KJV verses (Luke 2:25–Luke 2:34) in Luke.",
+  "lineage": {
+    "tribe": null,
+    "father": null,
+    "mother": null,
+    "spouses": [],
+    "children": [],
+    "siblings": [],
+    "refs": []
+  },
+  "role": "Devout man (Luke 2:25)",
+  "era": "Gospels (NT; Luke 2:25)",
+  "nameMeaning": null,
+  "relatedLinks": {
+    "people": [],
+    "places": [
+      "jerusalem"
+    ],
+    "scenes": [
+      "luke-2-nativity"
+    ]
+  },
+  "whyItMatters": "Plays a recurring role across 2 verses of Scripture (including Luke 2:25), contributing directly to the biblical record of God's dealings with His people.",
+  "scriptureSilent": [
+    "Scripture does not name the parents of this person.",
+    "Scripture does not explicitly state tribal affiliation.",
+    "Scripture does not record the circumstances of death."
+  ]
 }

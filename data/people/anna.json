@@ -61,5 +61,43 @@
   "easton": "Anna",
   "eastonSense": null,
   "nave": "Anna",
-  "quoteRef": "Luke.2.36"
+  "quoteRef": "Luke.2.36",
+  "mentions": [
+    {
+      "ref": "Luke.2.36",
+      "kjv_quote": "And there was one Anna, a prophetess, the daughter of Phanuel, of the tribe of Aser: she was of a great age, and had lived with an husband seven years from her virginity;"
+    }
+  ],
+  "context": "Aged prophetess of the tribe of Asher, daughter of Phanuel, who served God in the temple with fastings and prayers night and day (Luke 2:36–37). Coming into the temple as Mary and Joseph brought the infant Jesus, she gave thanks unto the Lord and spake of him to all who looked for redemption in Jerusalem (Luke 2:38).",
+  "lineage": {
+    "tribe": "Asher (Luke 2:36)",
+    "father": null,
+    "mother": null,
+    "spouses": [],
+    "children": [],
+    "siblings": [],
+    "refs": [
+      "Luke.2.36"
+    ]
+  },
+  "role": "Prophetess (Luke 2:36)",
+  "era": "Gospels (NT; Luke 2:36)",
+  "nameMeaning": {
+    "text": "The name means favored.",
+    "source": "Strong's G451 (from H2584)"
+  },
+  "relatedLinks": {
+    "people": [
+      "asher"
+    ],
+    "places": [],
+    "scenes": [
+      "luke-2-nativity"
+    ]
+  },
+  "whyItMatters": "Though named only once in Scripture (Luke 2:36), this verse preserves a concrete historical detail in the unfolding biblical narrative.",
+  "scriptureSilent": [
+    "Scripture does not name the parents of this person.",
+    "Scripture does not record the circumstances of death."
+  ]
 }

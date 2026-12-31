@@ -83,7 +83,45 @@
  "stub": false,
  "family": [],
  "easton": "Salome",
- "eastonSense": null,
+ "eastonSense": 1,
  "nave": "Salome",
- "quoteRef": "Mark.15.40"
+ "quoteRef": "Mark.15.40",
+ "mentions": [
+  {
+   "ref": "Mark.15.40",
+   "kjv_quote": "There were also women looking on afar off: among whom was Mary Magdalene, and Mary the mother of James the less and of Joses, and Salome;"
+  },
+  {
+   "ref": "Mark.16.1",
+   "kjv_quote": "And when the sabbath was past, Mary Magdalene, and Mary the mother of James, and Salome, had bought sweet spices, that they might come and anoint him."
+  }
+ ],
+ "context": "Woman who followed Jesus, stood near the cross, and came to anoint his body on the resurrection morning (Mark 15:40, 16:1). Named across 2 KJV verses (Mark 15:40–Mark 16:1) in Mark. Closely connected in the biblical text with Mary Magdalene.",
+ "lineage": {
+  "tribe": null,
+  "father": null,
+  "mother": null,
+  "spouses": [],
+  "children": [],
+  "siblings": [],
+  "refs": []
+ },
+ "role": "Follower of Jesus (Mark 15:40)",
+ "era": "Gospels (NT; Mark 15:40)",
+ "nameMeaning": null,
+ "relatedLinks": {
+  "people": [
+   "mary-magdalene"
+  ],
+  "places": [],
+  "scenes": [
+   "john-20-resurrection"
+  ]
+ },
+ "whyItMatters": "Plays a recurring role across 2 verses of Scripture (including Matt 20:20), contributing directly to the biblical record of God's dealings with His people.",
+ "scriptureSilent": [
+  "Scripture does not name the parents of this person.",
+  "Scripture does not explicitly state tribal affiliation.",
+  "Scripture does not record the circumstances of death."
+ ]
 }

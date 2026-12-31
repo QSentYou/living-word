@@ -119,9 +119,119 @@
     {
       "rel": "Spouse",
       "id": "mary"
+    },
+    {
+      "id": "heli",
+      "rel": "Father"
+    },
+    {
+      "id": "jacob-matthan",
+      "rel": "Father"
     }
   ],
   "easton": "Joseph",
   "eastonSense": 4,
-  "nave": "Joseph"
+  "nave": "Joseph",
+  "mentions": [
+    {
+      "ref": "Matt.1.16",
+      "kjv_quote": "And Jacob begat Joseph the husband of Mary, of whom was born Jesus, who is called Christ."
+    },
+    {
+      "ref": "Matt.1.18",
+      "kjv_quote": "Now the birth of Jesus Christ was on this wise: When as his mother Mary was espoused to Joseph, before they came together, she was found with child of the Holy Ghost."
+    },
+    {
+      "ref": "Matt.1.19",
+      "kjv_quote": "Then Joseph her husband, being a just man, and not willing to make her a publick example, was minded to put her away privily."
+    },
+    {
+      "ref": "Matt.1.20",
+      "kjv_quote": "But while he thought on these things, behold, the angel of the Lord appeared unto him in a dream, saying, Joseph, thou son of David, fear not to take unto thee Mary thy wife: for that which is conceived in her is of the Holy Ghost."
+    },
+    {
+      "ref": "Matt.1.24",
+      "kjv_quote": "Then Joseph being raised from sleep did as the angel of the Lord had bidden him, and took unto him his wife:"
+    },
+    {
+      "ref": "Matt.2.13",
+      "kjv_quote": "And when they were departed, behold, the angel of the Lord appeareth to Joseph in a dream, saying, Arise, and take the young child and his mother, and flee into Egypt, and be thou there until I bring thee word: for Herod will seek the young child to destroy him."
+    },
+    {
+      "ref": "Matt.2.19",
+      "kjv_quote": "But when Herod was dead, behold, an angel of the Lord appeareth in a dream to Joseph in Egypt,"
+    },
+    {
+      "ref": "Matt.2.21",
+      "kjv_quote": "And he arose, and took the young child and his mother, and came into the land of Israel."
+    },
+    {
+      "ref": "Luke.1.27",
+      "kjv_quote": "To a virgin espoused to a man whose name was Joseph, of the house of David; and the virgin’s name was Mary."
+    },
+    {
+      "ref": "Luke.2.4",
+      "kjv_quote": "And Joseph also went up from Galilee, out of the city of Nazareth, into Judea, unto the city of David, which is called Bethlehem; (because he was of the house and lineage of David:)"
+    },
+    {
+      "ref": "Luke.2.16",
+      "kjv_quote": "And they came with haste, and found Mary, and Joseph, and the babe lying in a manger."
+    },
+    {
+      "ref": "Luke.3.23",
+      "kjv_quote": "And Jesus himself began to be about thirty years of age, being (as was supposed) the son of Joseph, which was the son of Heli,"
+    },
+    {
+      "ref": "Luke.4.22",
+      "kjv_quote": "And all bare him witness, and wondered at the gracious words which proceeded out of his mouth. And they said, Is not this Joseph’s son?"
+    },
+    {
+      "ref": "John.1.45",
+      "kjv_quote": "Philip findeth Nathanael, and saith unto him, We have found him, of whom Moses in the law, and the prophets, did write, Jesus of Nazareth, the son of Joseph."
+    },
+    {
+      "ref": "John.6.42",
+      "kjv_quote": "And they said, Is not this Jesus, the son of Joseph, whose father and mother we know? how is it then that he saith, I came down from heaven?"
+    }
+  ],
+  "context": "Carpenter of Nazareth of the house and lineage of David, espoused to Mary the mother of Jesus (Matt 1:16–20; Luke 2:4). A just man who obeyed the angel of the Lord in dreams, he took Mary as his wife, named the child Jesus, fled with the family into Egypt from Herod, and raised Jesus in Nazareth (Matt 1:24–25; 2:13–23). Named across 15 KJV verses (Matt 1:16–John 6:42) in Matt, Luke, John.",
+  "lineage": {
+    "tribe": null,
+    "father": "Jacob (Matt 1:16)",
+    "mother": null,
+    "spouses": [
+      "Mary"
+    ],
+    "children": [],
+    "siblings": [],
+    "refs": [
+      "Matt.1.16"
+    ]
+  },
+  "role": "Husband of Mary (Matt 1:16)",
+  "era": "Gospels (NT; Matt 1:16)",
+  "nameMeaning": {
+    "text": "The name means let him add (or perhaps simply active participle adding).",
+    "source": "Strong's G2501 (from H3130)"
+  },
+  "relatedLinks": {
+    "people": [
+      "david",
+      "jesus",
+      "mary"
+    ],
+    "places": [
+      "bethlehem",
+      "egypt",
+      "nazareth"
+    ],
+    "scenes": [
+      "luke-2-nativity"
+    ]
+  },
+  "whyItMatters": "Plays a recurring role across 15 verses of Scripture (including Matt 1:18), contributing directly to the biblical record of God's dealings with His people.",
+  "scriptureSilent": [
+    "Scripture does not name the mother of this person.",
+    "Scripture does not explicitly state tribal affiliation."
+  ]
 }

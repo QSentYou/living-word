@@ -105,24 +105,24 @@
   ],
   "related": [],
   "verses": [
-    "Luke.8.3",
+    "Matt.27.55",
+    "Matt.27.56",
+    "Matt.27.61",
+    "Matt.28.1",
+    "Matt.28.5",
     "Mark.15.40",
     "Mark.15.41",
     "Mark.15.47",
     "Mark.16.1",
     "Mark.16.2",
     "Mark.16.9",
+    "Luke.8.3",
+    "Luke.23.55",
+    "Luke.24.10",
     "John.19.25",
     "John.20.1",
     "John.20.2",
-    "John.20.18",
-    "Luke.23.55",
-    "Luke.24.10",
-    "Matt.27.55",
-    "Matt.27.56",
-    "Matt.27.61",
-    "Matt.28.1",
-    "Matt.28.5"
+    "John.20.18"
   ],
   "nameVerses": [
     "Mark.15.40",
@@ -141,5 +141,114 @@
   "family": [],
   "easton": "Mary",
   "eastonSense": 2,
-  "nave": "Mary"
+  "nave": "Mary",
+  "mentions": [
+    {
+      "ref": "Matt.27.55",
+      "kjv_quote": "And many women were there beholding afar off, which followed Jesus from Galilee, ministering unto him:"
+    },
+    {
+      "ref": "Matt.27.56",
+      "kjv_quote": "Among which was Mary Magdalene, and Mary the mother of James and Joses, and the mother of Zebedee’s children."
+    },
+    {
+      "ref": "Matt.27.61",
+      "kjv_quote": "And there was Mary Magdalene, and the other Mary, sitting over against the sepulchre."
+    },
+    {
+      "ref": "Matt.28.1",
+      "kjv_quote": "In the end of the sabbath, as it began to dawn toward the first day of the week, came Mary Magdalene and the other Mary to see the sepulchre."
+    },
+    {
+      "ref": "Matt.28.5",
+      "kjv_quote": "And the angel answered and said unto the women, Fear not ye: for I know that ye seek Jesus, which was crucified."
+    },
+    {
+      "ref": "Mark.15.40",
+      "kjv_quote": "There were also women looking on afar off: among whom was Mary Magdalene, and Mary the mother of James the less and of Joses, and Salome;"
+    },
+    {
+      "ref": "Mark.15.41",
+      "kjv_quote": "(Who also, when he was in Galilee, followed him, and ministered unto him;) and many other women which came up with him unto Jerusalem."
+    },
+    {
+      "ref": "Mark.15.47",
+      "kjv_quote": "And Mary Magdalene and Mary the mother of Joses beheld where he was laid."
+    },
+    {
+      "ref": "Mark.16.1",
+      "kjv_quote": "And when the sabbath was past, Mary Magdalene, and Mary the mother of James, and Salome, had bought sweet spices, that they might come and anoint him."
+    },
+    {
+      "ref": "Mark.16.2",
+      "kjv_quote": "And very early in the morning the first day of the week, they came unto the sepulchre at the rising of the sun."
+    },
+    {
+      "ref": "Mark.16.9",
+      "kjv_quote": "Now when Jesus was risen early the first day of the week, he appeared first to Mary Magdalene, out of whom he had cast seven devils."
+    },
+    {
+      "ref": "Luke.8.3",
+      "kjv_quote": "And Joanna the wife of Chuza Herod’s steward, and Susanna, and many others, which ministered unto him of their substance."
+    },
+    {
+      "ref": "Luke.23.55",
+      "kjv_quote": "And the women also, which came with him from Galilee, followed after, and beheld the sepulchre, and how his body was laid."
+    },
+    {
+      "ref": "Luke.24.10",
+      "kjv_quote": "It was Mary Magdalene, and Joanna, and Mary the mother of James, and other women that were with them, which told these things unto the apostles."
+    },
+    {
+      "ref": "John.19.25",
+      "kjv_quote": "Now there stood by the cross of Jesus his mother, and his mother’s sister, Mary the wife of Cleophas, and Mary Magdalene."
+    },
+    {
+      "ref": "John.20.1",
+      "kjv_quote": "The first day of the week cometh Mary Magdalene early, when it was yet dark, unto the sepulchre, and seeth the stone taken away from the sepulchre."
+    },
+    {
+      "ref": "John.20.2",
+      "kjv_quote": "Then she runneth, and cometh to Simon Peter, and to the other disciple, whom Jesus loved, and saith unto them, They have taken away the Lord out of the sepulchre, and we know not where they have laid him."
+    },
+    {
+      "ref": "John.20.18",
+      "kjv_quote": "Mary Magdalene came and told the disciples that she had seen the Lord, and that he had spoken these things unto her."
+    }
+  ],
+  "context": "Devoted follower of Jesus out of whom he cast seven devils, who ministered unto him from Galilee to Jerusalem (Luke 8:2–3). She stood by the cross, beheld where his body was laid, and became the first witness to see and speak with the risen Lord on the morning of the resurrection (John 19:25; 20:1–18). Named across 18 KJV verses (Matt 27:55–John 20:18) in Matt, Mark, Luke, John.",
+  "lineage": {
+    "tribe": null,
+    "father": null,
+    "mother": null,
+    "spouses": [],
+    "children": [],
+    "siblings": [],
+    "refs": []
+  },
+  "role": "Disciple (Matt 27:55)",
+  "era": "Gospels (NT; Matt 27:55)",
+  "nameMeaning": {
+    "text": "The name means rebelliously.",
+    "source": "Strong's G3137 (from H4813)"
+  },
+  "relatedLinks": {
+    "people": [
+      "jesus",
+      "salome",
+      "zebedee"
+    ],
+    "places": [
+      "galilee-region"
+    ],
+    "scenes": [
+      "john-20-resurrection",
+      "matt-26-27-crucifixion"
+    ]
+  },
+  "whyItMatters": "Plays a recurring role across 18 verses of Scripture (including Luke 8:2), contributing directly to the biblical record of God's dealings with His people.",
+  "scriptureSilent": [
+    "Scripture does not name the parents of this person.",
+    "Scripture does not explicitly state tribal affiliation."
+  ]
 }

@@ -69,5 +69,58 @@
   "family": [],
   "easton": "Nicodemus",
   "eastonSense": null,
-  "nave": "Nicodemus"
+  "nave": "Nicodemus",
+  "mentions": [
+    {
+      "ref": "John.3.1",
+      "kjv_quote": "There was a man of the Pharisees, named Nicodemus, a ruler of the Jews:"
+    },
+    {
+      "ref": "John.3.4",
+      "kjv_quote": "Nicodemus saith unto him, How can a man be born when he is old? can he enter the second time into his mother’s womb, and be born?"
+    },
+    {
+      "ref": "John.3.9",
+      "kjv_quote": "Nicodemus answered and said unto him, How can these things be?"
+    },
+    {
+      "ref": "John.7.50",
+      "kjv_quote": "Nicodemus saith unto them, (he that came to Jesus by night, being one of them,)"
+    },
+    {
+      "ref": "John.19.39",
+      "kjv_quote": "And there came also Nicodemus, which at the first came to Jesus by night, and brought a mixture of myrrh and aloes, about an hundred pound weight."
+    }
+  ],
+  "context": "Pharisee and ruler of the Jews who came to Jesus by night and heard his teaching on being born again and God's love in giving his only begotten Son (John 3:1–16). He later spoke up for a fair hearing before the council and brought myrrh and aloes with Joseph of Arimathaea to bury Jesus (John 7:50–51; 19:39–40). Named across 5 KJV verses (John 3:1–John 19:39) in John.",
+  "lineage": {
+    "tribe": null,
+    "father": null,
+    "mother": null,
+    "spouses": [],
+    "children": [],
+    "siblings": [],
+    "refs": []
+  },
+  "role": "Pharisee (John 3:1)",
+  "era": "Gospels (NT; John 3:1)",
+  "nameMeaning": {
+    "text": "The name means victorious among his people.",
+    "source": "Strong's G3530"
+  },
+  "relatedLinks": {
+    "people": [
+      "jesus"
+    ],
+    "places": [],
+    "scenes": [
+      "matt-26-27-crucifixion"
+    ]
+  },
+  "whyItMatters": "Plays a recurring role across 5 verses of Scripture (including John 3:1), contributing directly to the biblical record of God's dealings with His people.",
+  "scriptureSilent": [
+    "Scripture does not name the parents of this person.",
+    "Scripture does not explicitly state tribal affiliation.",
+    "Scripture does not record the circumstances of death."
+  ]
 }

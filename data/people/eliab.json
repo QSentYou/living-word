@@ -102,10 +102,66 @@
   }
  ],
  "easton": "Eliab",
- "eastonSense": null,
+ "eastonSense": 3,
  "nave": "Eliab",
  "quoteRef": "1Sam.16.6",
  "sceneStages": {
   "1sam-16-david-anointed": "soldier"
- }
+ },
+ "mentions": [
+  {
+   "ref": "1Sam.16.6",
+   "kjv_quote": "And it came to pass, when they were come, that he looked on Eliab, and said, Surely the Lord’s anointed is before him."
+  },
+  {
+   "ref": "1Sam.17.13",
+   "kjv_quote": "And the three eldest sons of Jesse went and followed Saul to the battle: and the names of his three sons that went to the battle were Eliab the firstborn, and next unto him Abinadab, and the third Shammah."
+  },
+  {
+   "ref": "1Sam.17.28",
+   "kjv_quote": "And Eliab his eldest brother heard when he spake unto the men; and Eliab’s anger was kindled against David, and he said, Why camest thou down hither? and with whom hast thou left those few sheep in the wilderness? I know thy pride, and the naughtiness of thine heart; for thou art come down that thou mightest see the battle."
+  },
+  {
+   "ref": "1Chr.2.13",
+   "kjv_quote": "And Jesse begat his firstborn Eliab, and Abinadab the second, and Shimma the third,"
+  }
+ ],
+ "context": "Jesse’s firstborn, a tall and good-looking man whom Samuel first thought was the LORD’s anointed (1Sam 16:6–7). He served in Saul’s army at the valley of Elah and burned with anger at David when he came to the camp asking about the giant (1Sam 17:13, 28). Named across 4 KJV verses (1 Sam 16:6–1 Chr 2:13) in 1 Sam, 1 Chr.",
+ "lineage": {
+  "tribe": null,
+  "father": "Jesse",
+  "mother": null,
+  "spouses": [],
+  "children": [],
+  "siblings": [
+   "David"
+  ],
+  "refs": []
+ },
+ "role": "Eldest brother of David (1 Sam 16:6)",
+ "era": "Kingdom (OT; 1 Sam 16:6)",
+ "nameMeaning": {
+  "text": "The name means God of (his) father.",
+  "source": "Strong's H446"
+ },
+ "relatedLinks": {
+  "people": [
+   "abinadab",
+   "david",
+   "jesse",
+   "saul-king",
+   "shammah"
+  ],
+  "places": [],
+  "scenes": [
+   "1sam-16-david-anointed",
+   "1sam-17-david-goliath"
+  ]
+ },
+ "whyItMatters": "Plays a recurring role across 4 verses of Scripture (including 1 Sam 16:6), contributing directly to the biblical record of God's dealings with His people.",
+ "scriptureSilent": [
+  "Scripture does not name the mother of this person.",
+  "Scripture does not explicitly state tribal affiliation.",
+  "Scripture does not record the circumstances of death."
+ ]
 }

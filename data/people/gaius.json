@@ -8,7 +8,7 @@
     "Gaius"
   ],
   "title": "Companion of Paul",
-  "meaning": "Lord; an earthly man",
+  "meaning": "Roman name of Latin origin (Strong's G1050)",
   "summary": "Macedonian companion of Paul in travel who was seized along with Aristarchus when the silversmiths' uproar swept Ephesus into the theatre (Acts 19:29). He stood among the faithful coworkers who accompanied the apostle through his Gentile ministry.",
   "label": "Companion of Paul",
   "notes": "Scripture gives no physical description. Where the text is silent, this look is a reverent reconstruction from the approved scene art and identity sheet; it is the one canonical look scenes use.",
@@ -63,5 +63,42 @@
   ],
   "easton": "Gaius",
   "eastonSense": 1,
-  "nave": "Gaius"
+  "nave": "Gaius",
+  "mentions": [
+    {
+      "ref": "Acts.19.29",
+      "kjv_quote": "And the whole city was filled with confusion: and having caught Gaius and Aristarchus, men of Macedonia, Paul’s companions in travel, they rushed with one accord into the theatre."
+    }
+  ],
+  "context": "Macedonian companion of Paul in travel who was seized along with Aristarchus when the silversmiths' uproar swept Ephesus into the theatre (Acts 19:29). He stood among the faithful coworkers who accompanied the apostle through his Gentile ministry. Closely connected in the biblical text with Aristarchus, Paul.",
+  "lineage": {
+    "tribe": null,
+    "father": null,
+    "mother": null,
+    "spouses": [],
+    "children": [],
+    "siblings": [],
+    "refs": []
+  },
+  "role": "Companion of Paul (Acts 19:29)",
+  "era": "Church (NT; Acts 19:29)",
+  "nameMeaning": null,
+  "relatedLinks": {
+    "people": [
+      "aristarchus",
+      "paul"
+    ],
+    "places": [
+      "macedonia"
+    ],
+    "scenes": [
+      "acts-19-ephesus"
+    ]
+  },
+  "whyItMatters": "Though named only once in Scripture (Acts 19:29), this verse preserves a concrete historical detail in the unfolding biblical narrative.",
+  "scriptureSilent": [
+    "Scripture does not name the parents of this person.",
+    "Scripture does not explicitly state tribal affiliation.",
+    "Scripture does not record the circumstances of death."
+  ]
 }

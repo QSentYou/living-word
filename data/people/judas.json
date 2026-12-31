@@ -110,12 +110,75 @@
   ],
   "portrait": "art/stages/judas-disciple.webp",
   "stub": false,
-  "family": [],
+  "family": [
+    {
+      "id": "simon-judas",
+      "rel": "Father"
+    }
+  ],
   "easton": "Judas",
-  "eastonSense": null,
+  "eastonSense": 2,
   "nave": "Judas (Jude)",
   "quoteRef": "Matt.26.14",
   "sceneStages": {
     "matt-26-27-crucifixion": "betrayer"
-  }
+  },
+  "mentions": [
+    {
+      "ref": "Matt.10.4",
+      "kjv_quote": "Simon the Canaanite, and Judas Iscariot, who also betrayed him."
+    },
+    {
+      "ref": "Matt.26.14",
+      "kjv_quote": "Then one of the twelve, called Judas Iscariot, went unto the chief priests,"
+    },
+    {
+      "ref": "John.6.71",
+      "kjv_quote": "He spake of Judas Iscariot the son of Simon: for he it was that should betray him, being one of the twelve."
+    },
+    {
+      "ref": "John.12.4",
+      "kjv_quote": "Then saith one of his disciples, Judas Iscariot, Simon’s son, which should betray him,"
+    },
+    {
+      "ref": "John.13.2",
+      "kjv_quote": "And supper being ended, the devil having now put into the heart of Judas Iscariot, Simon’s son, to betray him;"
+    },
+    {
+      "ref": "John.13.26",
+      "kjv_quote": "Jesus answered, He it is, to whom I shall give a sop, when I have dipped it. And when he had dipped the sop, he gave it to Judas Iscariot, the son of Simon."
+    }
+  ],
+  "context": "Judas Iscariot, son of Simon, one of the twelve apostles who kept the bag and betrayed Jesus to the chief priests for thirty pieces of silver (Matt 26:14–16; John 12:6). He identified Jesus with a kiss in Gethsemane, and afterward repented himself, cast down the silver in the temple, and went and hanged himself (Matt 26:48–49; 27:3–5). Named across 6 KJV verses (Matt 10:4–John 13:26) in Matt, John.",
+  "lineage": {
+    "tribe": null,
+    "father": "Simon (John 6:71)",
+    "mother": null,
+    "spouses": [],
+    "children": [],
+    "siblings": [],
+    "refs": [
+      "John.6.71"
+    ]
+  },
+  "role": "Apostle (Matt 10:4)",
+  "era": "Gospels (NT; Matt 10:4)",
+  "nameMeaning": {
+    "text": "The name means celebrated.",
+    "source": "Strong's G2455 (from H3063)"
+  },
+  "relatedLinks": {
+    "people": [
+      "jesus"
+    ],
+    "places": [],
+    "scenes": [
+      "matt-26-27-crucifixion"
+    ]
+  },
+  "whyItMatters": "Plays a recurring role across 6 verses of Scripture (including John 6:71), contributing directly to the biblical record of God's dealings with His people.",
+  "scriptureSilent": [
+    "Scripture does not name the mother of this person.",
+    "Scripture does not record the circumstances of death."
+  ]
 }

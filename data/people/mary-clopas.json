@@ -56,5 +56,44 @@
   "family": [],
   "easton": "Mary",
   "eastonSense": 4,
-  "nave": "Mary"
+  "nave": "Mary",
+  "mentions": [
+    {
+      "ref": "John.19.25",
+      "kjv_quote": "Now there stood by the cross of Jesus his mother, and his mother’s sister, Mary the wife of Cleophas, and Mary Magdalene."
+    }
+  ],
+  "context": "Mary the wife of Cleophas (Clopas), one of the faithful women who stood by the cross of Jesus alongside his mother and Mary Magdalene (John 19:25). She remained near the Lord in his suffering when most of the disciples had fled. Closely connected in the biblical text with Jesus, Mary Magdalene.",
+  "lineage": {
+    "tribe": null,
+    "father": null,
+    "mother": null,
+    "spouses": [],
+    "children": [],
+    "siblings": [],
+    "refs": []
+  },
+  "role": "Wife of Clopas (John 19:25)",
+  "era": "Gospels (NT; John 19:25)",
+  "nameMeaning": {
+    "text": "The name means rebelliously.",
+    "source": "Strong's G3137 (from H4813)"
+  },
+  "relatedLinks": {
+    "people": [
+      "jesus",
+      "mary-magdalene"
+    ],
+    "places": [],
+    "scenes": [
+      "john-20-resurrection",
+      "matt-26-27-crucifixion"
+    ]
+  },
+  "whyItMatters": "Though named only once in Scripture (John 19:25), this verse preserves a concrete historical detail in the unfolding biblical narrative.",
+  "scriptureSilent": [
+    "Scripture does not name the parents of this person.",
+    "Scripture does not explicitly state tribal affiliation.",
+    "Scripture does not record the circumstances of death."
+  ]
 }

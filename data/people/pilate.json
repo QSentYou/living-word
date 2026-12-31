@@ -18,7 +18,6 @@
     "John.18.33",
     "Luke.23.4",
     "Matt.27.19",
-    "Matt.27.28",
     "John.19.2"
   ],
   "lifeStages": [
@@ -66,16 +65,6 @@
     {
       "ref": "Matt.27.19",
       "label": "When he was set down on the judgment seat…",
-      "stage": "governor"
-    },
-    {
-      "ref": "Matt.27.27",
-      "label": "The soldiers of the governor took Jesus into the common hall…",
-      "stage": "governor"
-    },
-    {
-      "ref": "Matt.27.28",
-      "label": "They stripped him, and put on him a scarlet robe",
       "stage": "governor"
     }
   ],
@@ -143,5 +132,48 @@
   "easton": "Pilate, Pontius",
   "eastonSense": null,
   "nave": "Pilate, Pontius",
-  "quoteRef": "Matt.27.2"
+  "quoteRef": "Matt.27.2",
+  "mentions": [
+    {
+      "ref": "Matt.27.2",
+      "kjv_quote": "And when they had bound him, they led him away, and delivered him to Pontius Pilate the governor."
+    },
+    {
+      "ref": "Luke.3.1",
+      "kjv_quote": "Now in the fifteenth year of the reign of Tiberius Cesar, Pontius Pilate being governor of Judea, and Herod being tetrarch of Galilee, and his brother Philip tetrarch of Iturea and of the region of Trachonitis, and Lysanias the tetrarch of Abilene,"
+    },
+    {
+      "ref": "1Tim.6.13",
+      "kjv_quote": "I give thee charge in the sight of God, who quickeneth all things, and before Christ Jesus, who before Pontius Pilate witnessed a good confession;"
+    }
+  ],
+  "context": "Roman governor of Judaea under Tiberius Caesar before whom the chief priests brought Jesus for trial (Luke 3:1; Matt 27:2). Though he repeatedly declared he found no fault in Jesus and washed his hands before the multitude, he released Barabbas and delivered Jesus to be crucified, setting the title over the cross in Hebrew, Greek, and Latin (Matt 27:24–26; John 19:19–20). Named across 3 KJV verses (Matt 27:2–1 Tim 6:13) in Matt, Luke, 1 Tim.",
+  "lineage": {
+    "tribe": null,
+    "father": null,
+    "mother": null,
+    "spouses": [],
+    "children": [],
+    "siblings": [],
+    "refs": []
+  },
+  "role": "Governor (Matt 27:2)",
+  "era": "During the reign of Tiberius (Luke 3:1)",
+  "nameMeaning": null,
+  "relatedLinks": {
+    "people": [
+      "jesus"
+    ],
+    "places": [
+      "judea"
+    ],
+    "scenes": [
+      "matt-26-27-crucifixion"
+    ]
+  },
+  "whyItMatters": "Plays a recurring role across 3 verses of Scripture (including John 18:33), contributing directly to the biblical record of God's dealings with His people.",
+  "scriptureSilent": [
+    "Scripture does not name the parents of this person.",
+    "Scripture does not record the circumstances of death."
+  ]
 }

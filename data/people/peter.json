@@ -462,5 +462,681 @@
   "sceneStages": {
     "matt-14-feeding-walking-water": "fisher",
     "acts-2-pentecost": "apostle"
-  }
+  },
+  "mentions": [
+    {
+      "ref": "Matt.4.18",
+      "kjv_quote": "And Jesus, walking by the sea of Galilee, saw two brethren, Simon called Peter, and Andrew his brother, casting a net into the sea: for they were fishers."
+    },
+    {
+      "ref": "Matt.8.14",
+      "kjv_quote": "And when Jesus was come into Peter’s house, he saw his wife’s mother laid, and sick of a fever."
+    },
+    {
+      "ref": "Matt.10.2",
+      "kjv_quote": "Now the names of the twelve apostles are these; The first, Simon, who is called Peter, and Andrew his brother; James the son of Zebedee, and John his brother;"
+    },
+    {
+      "ref": "Matt.14.28",
+      "kjv_quote": "And Peter answered him and said, Lord, if it be thou, bid me come unto thee on the water."
+    },
+    {
+      "ref": "Matt.14.29",
+      "kjv_quote": "And he said, Come. And when Peter was come down out of the ship, he walked on the water, to go to Jesus."
+    },
+    {
+      "ref": "Matt.15.15",
+      "kjv_quote": "Then answered Peter and said unto him, Declare unto us this parable."
+    },
+    {
+      "ref": "Matt.16.16",
+      "kjv_quote": "And Simon Peter answered and said, Thou art the Christ, the Son of the living God."
+    },
+    {
+      "ref": "Matt.16.18",
+      "kjv_quote": "And I say also unto thee, That thou art Peter, and upon this rock I will build my church; and the gates of hell shall not prevail against it."
+    },
+    {
+      "ref": "Matt.16.22",
+      "kjv_quote": "Then Peter took him, and began to rebuke him, saying, Be it far from thee, Lord: this shall not be unto thee."
+    },
+    {
+      "ref": "Matt.16.23",
+      "kjv_quote": "But he turned, and said unto Peter, Get thee behind me, Satan: thou art an offence unto me: for thou savourest not the things that be of God, but those that be of men."
+    },
+    {
+      "ref": "Matt.17.1",
+      "kjv_quote": "And after six days Jesus taketh Peter, James, and John his brother, and bringeth them up into an high mountain apart,"
+    },
+    {
+      "ref": "Matt.17.4",
+      "kjv_quote": "Then answered Peter, and said unto Jesus, Lord, it is good for us to be here: if thou wilt, let us make here three tabernacles; one for thee, and one for Moses, and one for Elias."
+    },
+    {
+      "ref": "Matt.17.24",
+      "kjv_quote": "And when they were come to Capernaum, they that received tribute money came to Peter, and said, Doth not your master pay tribute?"
+    },
+    {
+      "ref": "Matt.17.26",
+      "kjv_quote": "Peter saith unto him, Of strangers. Jesus saith unto him, Then are the children free."
+    },
+    {
+      "ref": "Matt.18.21",
+      "kjv_quote": "Then came Peter to him, and said, Lord, how oft shall my brother sin against me, and I forgive him? till seven times?"
+    },
+    {
+      "ref": "Matt.19.27",
+      "kjv_quote": "Then answered Peter and said unto him, Behold, we have forsaken all, and followed thee; what shall we have therefore?"
+    },
+    {
+      "ref": "Matt.26.33",
+      "kjv_quote": "Peter answered and said unto him, Though all men shall be offended because of thee, yet will I never be offended."
+    },
+    {
+      "ref": "Matt.26.35",
+      "kjv_quote": "Peter said unto him, Though I should die with thee, yet will I not deny thee. Likewise also said all the disciples."
+    },
+    {
+      "ref": "Matt.26.37",
+      "kjv_quote": "And he took with him Peter and the two sons of Zebedee, and began to be sorrowful and very heavy."
+    },
+    {
+      "ref": "Matt.26.40",
+      "kjv_quote": "And he cometh unto the disciples, and findeth them asleep, and saith unto Peter, What, could ye not watch with me one hour?"
+    },
+    {
+      "ref": "Matt.26.58",
+      "kjv_quote": "But Peter followed him afar off unto the high priest’s palace, and went in, and sat with the servants, to see the end."
+    },
+    {
+      "ref": "Matt.26.69",
+      "kjv_quote": "Now Peter sat without in the palace: and a damsel came unto him, saying, Thou also wast with Jesus of Galilee."
+    },
+    {
+      "ref": "Matt.26.73",
+      "kjv_quote": "And after a while came unto him they that stood by, and said to Peter, Surely thou also art one of them; for thy speech bewrayeth thee."
+    },
+    {
+      "ref": "Matt.26.75",
+      "kjv_quote": "And Peter remembered the word of Jesus, which said unto him, Before the cock crow, thou shalt deny me thrice. And he went out, and wept bitterly."
+    },
+    {
+      "ref": "Mark.3.16",
+      "kjv_quote": "And Simon he surnamed Peter;"
+    },
+    {
+      "ref": "Mark.5.37",
+      "kjv_quote": "And he suffered no man to follow him, save Peter, and James, and John the brother of James."
+    },
+    {
+      "ref": "Mark.8.29",
+      "kjv_quote": "And he saith unto them, But whom say ye that I am? And Peter answereth and saith unto him, Thou art the Christ."
+    },
+    {
+      "ref": "Mark.8.32",
+      "kjv_quote": "And he spake that saying openly. And Peter took him, and began to rebuke him."
+    },
+    {
+      "ref": "Mark.8.33",
+      "kjv_quote": "But when he had turned about and looked on his disciples, he rebuked Peter, saying, Get thee behind me, Satan: for thou savourest not the things that be of God, but the things that be of men."
+    },
+    {
+      "ref": "Mark.9.2",
+      "kjv_quote": "And after six days Jesus taketh with him Peter, and James, and John, and leadeth them up into an high mountain apart by themselves: and he was transfigured before them."
+    },
+    {
+      "ref": "Mark.9.5",
+      "kjv_quote": "And Peter answered and said to Jesus, Master, it is good for us to be here: and let us make three tabernacles; one for thee, and one for Moses, and one for Elias."
+    },
+    {
+      "ref": "Mark.10.28",
+      "kjv_quote": "Then Peter began to say unto him, Lo, we have left all, and have followed thee."
+    },
+    {
+      "ref": "Mark.11.21",
+      "kjv_quote": "And Peter calling to remembrance saith unto him, Master, behold, the fig tree which thou cursedst is withered away."
+    },
+    {
+      "ref": "Mark.13.3",
+      "kjv_quote": "And as he sat upon the mount of Olives over against the temple, Peter and James and John and Andrew asked him privately,"
+    },
+    {
+      "ref": "Mark.14.29",
+      "kjv_quote": "But Peter said unto him, Although all shall be offended, yet will not I."
+    },
+    {
+      "ref": "Mark.14.33",
+      "kjv_quote": "And he taketh with him Peter and James and John, and began to be sore amazed, and to be very heavy;"
+    },
+    {
+      "ref": "Mark.14.37",
+      "kjv_quote": "And he cometh, and findeth them sleeping, and saith unto Peter, Simon, sleepest thou? couldest not thou watch one hour?"
+    },
+    {
+      "ref": "Mark.14.54",
+      "kjv_quote": "And Peter followed him afar off, even into the palace of the high priest: and he sat with the servants, and warmed himself at the fire."
+    },
+    {
+      "ref": "Mark.14.66",
+      "kjv_quote": "And as Peter was beneath in the palace, there cometh one of the maids of the high priest:"
+    },
+    {
+      "ref": "Mark.14.67",
+      "kjv_quote": "And when she saw Peter warming himself, she looked upon him, and said, And thou also wast with Jesus of Nazareth."
+    },
+    {
+      "ref": "Mark.14.70",
+      "kjv_quote": "And he denied it again. And a little after, they that stood by said again to Peter, Surely thou art one of them: for thou art a Galilean, and thy speech agreeth thereto."
+    },
+    {
+      "ref": "Mark.14.72",
+      "kjv_quote": "And the second time the cock crew. And Peter called to mind the word that Jesus said unto him, Before the cock crow twice, thou shalt deny me thrice. And when he thought thereon, he wept."
+    },
+    {
+      "ref": "Mark.16.7",
+      "kjv_quote": "But go your way, tell his disciples and Peter that he goeth before you into Galilee: there shall ye see him, as he said unto you."
+    },
+    {
+      "ref": "Luke.5.8",
+      "kjv_quote": "When Simon Peter saw it, he fell down at Jesus’ knees, saying, Depart from me; for I am a sinful man, O Lord."
+    },
+    {
+      "ref": "Luke.6.14",
+      "kjv_quote": "Simon, (whom he also named Peter,) and Andrew his brother, James and John, Philip and Bartholomew,"
+    },
+    {
+      "ref": "Luke.8.45",
+      "kjv_quote": "And Jesus said, Who touched me? When all denied, Peter and they that were with him said, Master, the multitude throng thee and press thee, and sayest thou, Who touched me?"
+    },
+    {
+      "ref": "Luke.8.51",
+      "kjv_quote": "And when he came into the house, he suffered no man to go in, save Peter, and James, and John, and the father and the mother of the maiden."
+    },
+    {
+      "ref": "Luke.9.20",
+      "kjv_quote": "He said unto them, But whom say ye that I am? Peter answering said, The Christ of God."
+    },
+    {
+      "ref": "Luke.9.28",
+      "kjv_quote": "And it came to pass about an eight days after these sayings, he took Peter and John and James, and went up into a mountain to pray."
+    },
+    {
+      "ref": "Luke.9.32",
+      "kjv_quote": "But Peter and they that were with him were heavy with sleep: and when they were awake, they saw his glory, and the two men that stood with him."
+    },
+    {
+      "ref": "Luke.9.33",
+      "kjv_quote": "And it came to pass, as they departed from him, Peter said unto Jesus, Master, it is good for us to be here: and let us make three tabernacles; one for thee, and one for Moses, and one for Elias: not knowing what he said."
+    },
+    {
+      "ref": "Luke.12.41",
+      "kjv_quote": "Then Peter said unto him, Lord, speakest thou this parable unto us, or even to all?"
+    },
+    {
+      "ref": "Luke.18.28",
+      "kjv_quote": "Then Peter said, Lo, we have left all, and followed thee."
+    },
+    {
+      "ref": "Luke.22.8",
+      "kjv_quote": "And he sent Peter and John, saying, Go and prepare us the passover, that we may eat."
+    },
+    {
+      "ref": "Luke.22.34",
+      "kjv_quote": "And he said, I tell thee, Peter, the cock shall not crow this day, before that thou shalt thrice deny that thou knowest me."
+    },
+    {
+      "ref": "Luke.22.54",
+      "kjv_quote": "Then took they him, and led him, and brought him into the high priest’s house. And Peter followed afar off."
+    },
+    {
+      "ref": "Luke.22.55",
+      "kjv_quote": "And when they had kindled a fire in the midst of the hall, and were set down together, Peter sat down among them."
+    },
+    {
+      "ref": "Luke.22.58",
+      "kjv_quote": "And after a little while another saw him, and said, Thou art also of them. And Peter said, Man, I am not."
+    },
+    {
+      "ref": "Luke.22.60",
+      "kjv_quote": "And Peter said, Man, I know not what thou sayest. And immediately, while he yet spake, the cock crew."
+    },
+    {
+      "ref": "Luke.22.61",
+      "kjv_quote": "And the Lord turned, and looked upon Peter. And Peter remembered the word of the Lord, how he had said unto him, Before the cock crow, thou shalt deny me thrice."
+    },
+    {
+      "ref": "Luke.22.62",
+      "kjv_quote": "And Peter went out, and wept bitterly."
+    },
+    {
+      "ref": "Luke.24.12",
+      "kjv_quote": "Then arose Peter, and ran unto the sepulchre; and stooping down, he beheld the linen clothes laid by themselves, and departed, wondering in himself at that which was come to pass."
+    },
+    {
+      "ref": "John.1.40",
+      "kjv_quote": "One of the two which heard John speak, and followed him, was Andrew, Simon Peter’s brother."
+    },
+    {
+      "ref": "John.1.44",
+      "kjv_quote": "Now Philip was of Bethsaida, the city of Andrew and Peter."
+    },
+    {
+      "ref": "John.6.8",
+      "kjv_quote": "One of his disciples, Andrew, Simon Peter’s brother, saith unto him,"
+    },
+    {
+      "ref": "John.6.68",
+      "kjv_quote": "Then Simon Peter answered him, Lord, to whom shall we go? thou hast the words of eternal life."
+    },
+    {
+      "ref": "John.13.6",
+      "kjv_quote": "Then cometh he to Simon Peter: and Peter saith unto him, Lord, dost thou wash my feet?"
+    },
+    {
+      "ref": "John.13.8",
+      "kjv_quote": "Peter saith unto him, Thou shalt never wash my feet. Jesus answered him, If I wash thee not, thou hast no part with me."
+    },
+    {
+      "ref": "John.13.9",
+      "kjv_quote": "Simon Peter saith unto him, Lord, not my feet only, but also my hands and my head."
+    },
+    {
+      "ref": "John.13.24",
+      "kjv_quote": "Simon Peter therefore beckoned to him, that he should ask who it should be of whom he spake."
+    },
+    {
+      "ref": "John.13.36",
+      "kjv_quote": "Simon Peter said unto him, Lord, whither goest thou? Jesus answered him, Whither I go, thou canst not follow me now; but thou shalt follow me afterwards."
+    },
+    {
+      "ref": "John.13.37",
+      "kjv_quote": "Peter said unto him, Lord, why cannot I follow thee now? I will lay down my life for thy sake."
+    },
+    {
+      "ref": "John.18.10",
+      "kjv_quote": "Then Simon Peter having a sword drew it, and smote the high priest’s servant, and cut off his right ear. The servant’s name was Malchus."
+    },
+    {
+      "ref": "John.18.11",
+      "kjv_quote": "Then said Jesus unto Peter, Put up thy sword into the sheath: the cup which my Father hath given me, shall I not drink it?"
+    },
+    {
+      "ref": "John.18.15",
+      "kjv_quote": "And Simon Peter followed Jesus, and so did another disciple: that disciple was known unto the high priest, and went in with Jesus into the palace of the high priest."
+    },
+    {
+      "ref": "John.18.16",
+      "kjv_quote": "But Peter stood at the door without. Then went out that other disciple, which was known unto the high priest, and spake unto her that kept the door, and brought in Peter."
+    },
+    {
+      "ref": "John.18.17",
+      "kjv_quote": "Then saith the damsel that kept the door unto Peter, Art not thou also one of this man’s disciples? He saith, I am not."
+    },
+    {
+      "ref": "John.18.18",
+      "kjv_quote": "And the servants and officers stood there, who had made a fire of coals; for it was cold: and they warmed themselves: and Peter stood with them, and warmed himself."
+    },
+    {
+      "ref": "John.18.25",
+      "kjv_quote": "And Simon Peter stood and warmed himself. They said therefore unto him, Art not thou also one of his disciples? He denied it, and said, I am not."
+    },
+    {
+      "ref": "John.18.26",
+      "kjv_quote": "One of the servants of the high priest, being his kinsman whose ear Peter cut off, saith, Did not I see thee in the garden with him?"
+    },
+    {
+      "ref": "John.18.27",
+      "kjv_quote": "Peter then denied again: and immediately the cock crew."
+    },
+    {
+      "ref": "John.20.2",
+      "kjv_quote": "Then she runneth, and cometh to Simon Peter, and to the other disciple, whom Jesus loved, and saith unto them, They have taken away the Lord out of the sepulchre, and we know not where they have laid him."
+    },
+    {
+      "ref": "John.20.3",
+      "kjv_quote": "Peter therefore went forth, and that other disciple, and came to the sepulchre."
+    },
+    {
+      "ref": "John.20.4",
+      "kjv_quote": "So they ran both together: and the other disciple did outrun Peter, and came first to the sepulchre."
+    },
+    {
+      "ref": "John.20.6",
+      "kjv_quote": "Then cometh Simon Peter following him, and went into the sepulchre, and seeth the linen clothes lie,"
+    },
+    {
+      "ref": "John.21.2",
+      "kjv_quote": "There were together Simon Peter, and Thomas called Didymus, and Nathanael of Cana in Galilee, and the sons of Zebedee, and two other of his disciples."
+    },
+    {
+      "ref": "John.21.3",
+      "kjv_quote": "Simon Peter saith unto them, I go a fishing. They say unto him, We also go with thee. They went forth, and entered into a ship immediately; and that night they caught nothing."
+    },
+    {
+      "ref": "John.21.7",
+      "kjv_quote": "Therefore that disciple whom Jesus loved saith unto Peter, It is the Lord. Now when Simon Peter heard that it was the Lord, he girt his fisher’s coat unto him, (for he was naked,) and did cast himself into the sea."
+    },
+    {
+      "ref": "John.21.11",
+      "kjv_quote": "Simon Peter went up, and drew the net to land full of great fishes, an hundred and fifty and three: and for all there were so many, yet was not the net broken."
+    },
+    {
+      "ref": "John.21.15",
+      "kjv_quote": "So when they had dined, Jesus saith to Simon Peter, Simon, son of Jonas, lovest thou me more than these? He saith unto him, Yea, Lord; thou knowest that I love thee. He saith unto him, Feed my lambs."
+    },
+    {
+      "ref": "John.21.17",
+      "kjv_quote": "He saith unto him the third time, Simon, son of Jonas, lovest thou me? Peter was grieved because he said unto him the third time, Lovest thou me? And he said unto him, Lord, thou knowest all things; thou knowest that I love thee. Jesus saith unto him, Feed my sheep."
+    },
+    {
+      "ref": "John.21.20",
+      "kjv_quote": "Then Peter, turning about, seeth the disciple whom Jesus loved following; which also leaned on his breast at supper, and said, Lord, which is he that betrayeth thee?"
+    },
+    {
+      "ref": "John.21.21",
+      "kjv_quote": "Peter seeing him saith to Jesus, Lord, and what shall this man do?"
+    },
+    {
+      "ref": "Acts.1.13",
+      "kjv_quote": "And when they were come in, they went up into an upper room, where abode both Peter, and James, and John, and Andrew, Philip, and Thomas, Bartholomew, and Matthew, James the son of Alpheus, and Simon Zelotes, and Judas the brother of James."
+    },
+    {
+      "ref": "Acts.1.15",
+      "kjv_quote": "And in those days Peter stood up in the midst of the disciples, and said, (the number of names together were about an hundred and twenty,)"
+    },
+    {
+      "ref": "Acts.2.14",
+      "kjv_quote": "But Peter, standing up with the eleven, lifted up his voice, and said unto them, Ye men of Judea, and all ye that dwell at Jerusalem, be this known unto you, and hearken to my words:"
+    },
+    {
+      "ref": "Acts.2.37",
+      "kjv_quote": "Now when they heard this, they were pricked in their heart, and said unto Peter and to the rest of the apostles, Men and brethren, what shall we do?"
+    },
+    {
+      "ref": "Acts.2.38",
+      "kjv_quote": "Then Peter said unto them, Repent, and be baptized every one of you in the name of Jesus Christ for the remission of sins, and ye shall receive the gift of the Holy Ghost."
+    },
+    {
+      "ref": "Acts.3.1",
+      "kjv_quote": "Now Peter and John went up together into the temple at the hour of prayer, being the ninth hour."
+    },
+    {
+      "ref": "Acts.3.3",
+      "kjv_quote": "Who seeing Peter and John about to go into the temple asked an alms."
+    },
+    {
+      "ref": "Acts.3.4",
+      "kjv_quote": "And Peter, fastening his eyes upon him with John, said, Look on us."
+    },
+    {
+      "ref": "Acts.3.6",
+      "kjv_quote": "Then Peter said, Silver and gold have I none; but such as I have give I thee: In the name of Jesus Christ of Nazareth rise up and walk."
+    },
+    {
+      "ref": "Acts.3.11",
+      "kjv_quote": "And as the lame man which was healed held Peter and John, all the people ran together unto them in the porch that is called Solomon’s, greatly wondering."
+    },
+    {
+      "ref": "Acts.3.12",
+      "kjv_quote": "And when Peter saw it, he answered unto the people, Ye men of Israel, why marvel ye at this? or why look ye so earnestly on us, as though by our own power or holiness we had made this man to walk?"
+    },
+    {
+      "ref": "Acts.4.8",
+      "kjv_quote": "Then Peter, filled with the Holy Ghost, said unto them, Ye rulers of the people, and elders of Israel,"
+    },
+    {
+      "ref": "Acts.4.13",
+      "kjv_quote": "Now when they saw the boldness of Peter and John, and perceived that they were unlearned and ignorant men, they marvelled; and they took knowledge of them, that they had been with Jesus."
+    },
+    {
+      "ref": "Acts.4.19",
+      "kjv_quote": "But Peter and John answered and said unto them, Whether it be right in the sight of God to hearken unto you more than unto God, judge ye."
+    },
+    {
+      "ref": "Acts.5.3",
+      "kjv_quote": "But Peter said, Ananias, why hath Satan filled thine heart to lie to the Holy Ghost, and to keep back part of the price of the land?"
+    },
+    {
+      "ref": "Acts.5.8",
+      "kjv_quote": "And Peter answered unto her, Tell me whether ye sold the land for so much? And she said, Yea, for so much."
+    },
+    {
+      "ref": "Acts.5.9",
+      "kjv_quote": "Then Peter said unto her, How is it that ye have agreed together to tempt the Spirit of the Lord? behold, the feet of them which have buried thy husband are at the door, and shall carry thee out."
+    },
+    {
+      "ref": "Acts.5.15",
+      "kjv_quote": "Insomuch that they brought forth the sick into the streets, and laid them on beds and couches, that at the least the shadow of Peter passing by might overshadow some of them."
+    },
+    {
+      "ref": "Acts.5.29",
+      "kjv_quote": "Then Peter and the other apostles answered and said, We ought to obey God rather than men."
+    },
+    {
+      "ref": "Acts.8.14",
+      "kjv_quote": "Now when the apostles which were at Jerusalem heard that Samaria had received the word of God, they sent unto them Peter and John:"
+    },
+    {
+      "ref": "Acts.8.20",
+      "kjv_quote": "But Peter said unto him, Thy money perish with thee, because thou hast thought that the gift of God may be purchased with money."
+    },
+    {
+      "ref": "Acts.9.32",
+      "kjv_quote": "And it came to pass, as Peter passed throughout all quarters, he came down also to the saints which dwelt at Lydda."
+    },
+    {
+      "ref": "Acts.9.34",
+      "kjv_quote": "And Peter said unto him, Eneas, Jesus Christ maketh thee whole: arise, and make thy bed. And he arose immediately."
+    },
+    {
+      "ref": "Acts.9.38",
+      "kjv_quote": "And forasmuch as Lydda was nigh to Joppa, and the disciples had heard that Peter was there, they sent unto him two men, desiring him that he would not delay to come to them."
+    },
+    {
+      "ref": "Acts.9.39",
+      "kjv_quote": "Then Peter arose and went with them. When he was come, they brought him into the upper chamber: and all the widows stood by him weeping, and shewing the coats and garments which Dorcas made, while she was with them."
+    },
+    {
+      "ref": "Acts.9.40",
+      "kjv_quote": "But Peter put them all forth, and kneeled down, and prayed; and turning him to the body said, Tabitha, arise. And she opened her eyes: and when she saw Peter, she sat up."
+    },
+    {
+      "ref": "Acts.10.5",
+      "kjv_quote": "And now send men to Joppa, and call for one Simon, whose surname is Peter:"
+    },
+    {
+      "ref": "Acts.10.9",
+      "kjv_quote": "On the morrow, as they went on their journey, and drew nigh unto the city, Peter went up upon the housetop to pray about the sixth hour:"
+    },
+    {
+      "ref": "Acts.10.13",
+      "kjv_quote": "And there came a voice to him, Rise, Peter; kill, and eat."
+    },
+    {
+      "ref": "Acts.10.14",
+      "kjv_quote": "But Peter said, Not so, Lord; for I have never eaten any thing that is common or unclean."
+    },
+    {
+      "ref": "Acts.10.17",
+      "kjv_quote": "Now while Peter doubted in himself what this vision which he had seen should mean, behold, the men which were sent from Cornelius had made enquiry for Simon’s house, and stood before the gate,"
+    },
+    {
+      "ref": "Acts.10.18",
+      "kjv_quote": "And called, and asked whether Simon, which was surnamed Peter, were lodged there."
+    },
+    {
+      "ref": "Acts.10.19",
+      "kjv_quote": "While Peter thought on the vision, the Spirit said unto him, Behold, three men seek thee."
+    },
+    {
+      "ref": "Acts.10.21",
+      "kjv_quote": "Then Peter went down to the men which were sent unto him from Cornelius; and said, Behold, I am he whom ye seek: what is the cause wherefore ye are come?"
+    },
+    {
+      "ref": "Acts.10.23",
+      "kjv_quote": "Then called he them in, and lodged them. And on the morrow Peter went away with them, and certain brethren from Joppa accompanied him."
+    },
+    {
+      "ref": "Acts.10.25",
+      "kjv_quote": "And as Peter was coming in, Cornelius met him, and fell down at his feet, and worshipped him."
+    },
+    {
+      "ref": "Acts.10.26",
+      "kjv_quote": "But Peter took him up, saying, Stand up; I myself also am a man."
+    },
+    {
+      "ref": "Acts.10.32",
+      "kjv_quote": "Send therefore to Joppa, and call hither Simon, whose surname is Peter; he is lodged in the house of one Simon a tanner by the sea side: who, when he cometh, shall speak unto thee."
+    },
+    {
+      "ref": "Acts.10.34",
+      "kjv_quote": "Then Peter opened his mouth, and said, Of a truth I perceive that God is no respecter of persons:"
+    },
+    {
+      "ref": "Acts.10.44",
+      "kjv_quote": "While Peter yet spake these words, the Holy Ghost fell on all them which heard the word."
+    },
+    {
+      "ref": "Acts.10.45",
+      "kjv_quote": "And they of the circumcision which believed were astonished, as many as came with Peter, because that on the Gentiles also was poured out the gift of the Holy Ghost."
+    },
+    {
+      "ref": "Acts.10.46",
+      "kjv_quote": "For they heard them speak with tongues, and magnify God. Then answered Peter,"
+    },
+    {
+      "ref": "Acts.11.2",
+      "kjv_quote": "And when Peter was come up to Jerusalem, they that were of the circumcision contended with him,"
+    },
+    {
+      "ref": "Acts.11.4",
+      "kjv_quote": "But Peter rehearsed the matter from the beginning, and expounded it by order unto them, saying,"
+    },
+    {
+      "ref": "Acts.11.7",
+      "kjv_quote": "And I heard a voice saying unto me, Arise, Peter; slay and eat."
+    },
+    {
+      "ref": "Acts.11.13",
+      "kjv_quote": "And he shewed us how he had seen an angel in his house, which stood and said unto him, Send men to Joppa, and call for Simon, whose surname is Peter;"
+    },
+    {
+      "ref": "Acts.12.3",
+      "kjv_quote": "And because he saw it pleased the Jews, he proceeded further to take Peter also. (Then were the days of unleavened bread.)"
+    },
+    {
+      "ref": "Acts.12.5",
+      "kjv_quote": "Peter therefore was kept in prison: but prayer was made without ceasing of the church unto God for him."
+    },
+    {
+      "ref": "Acts.12.6",
+      "kjv_quote": "And when Herod would have brought him forth, the same night Peter was sleeping between two soldiers, bound with two chains: and the keepers before the door kept the prison."
+    },
+    {
+      "ref": "Acts.12.7",
+      "kjv_quote": "And, behold, the angel of the Lord came upon him, and a light shined in the prison: and he smote Peter on the side, and raised him up, saying, Arise up quickly. And his chains fell off from his hands."
+    },
+    {
+      "ref": "Acts.12.11",
+      "kjv_quote": "And when Peter was come to himself, he said, Now I know of a surety, that the Lord hath sent his angel, and hath delivered me out of the hand of Herod, and from all the expectation of the people of the Jews."
+    },
+    {
+      "ref": "Acts.12.13",
+      "kjv_quote": "And as Peter knocked at the door of the gate, a damsel came to hearken, named Rhoda."
+    },
+    {
+      "ref": "Acts.12.14",
+      "kjv_quote": "And when she knew Peter’s voice, she opened not the gate for gladness, but ran in, and told how Peter stood before the gate."
+    },
+    {
+      "ref": "Acts.12.16",
+      "kjv_quote": "But Peter continued knocking: and when they had opened the door, and saw him, they were astonished."
+    },
+    {
+      "ref": "Acts.12.18",
+      "kjv_quote": "Now as soon as it was day, there was no small stir among the soldiers, what was become of Peter."
+    },
+    {
+      "ref": "Acts.15.7",
+      "kjv_quote": "And when there had been much disputing, Peter rose up, and said unto them, Men and brethren, ye know how that a good while ago God made choice among us, that the Gentiles by my mouth should hear the word of the gospel, and believe."
+    },
+    {
+      "ref": "Gal.1.18",
+      "kjv_quote": "Then after three years I went up to Jerusalem to see Peter, and abode with him fifteen days."
+    },
+    {
+      "ref": "Gal.2.7",
+      "kjv_quote": "But contrariwise, when they saw that the gospel of the uncircumcision was committed unto me, as the gospel of the circumcision was unto Peter;"
+    },
+    {
+      "ref": "Gal.2.8",
+      "kjv_quote": "(For he that wrought effectually in Peter to the apostleship of the circumcision, the same was mighty in me toward the Gentiles:)"
+    },
+    {
+      "ref": "Gal.2.11",
+      "kjv_quote": "But when Peter was come to Antioch, I withstood him to the face, because he was to be blamed."
+    },
+    {
+      "ref": "Gal.2.14",
+      "kjv_quote": "But when I saw that they walked not uprightly according to the truth of the gospel, I said unto Peter before them all, If thou, being a Jew, livest after the manner of Gentiles, and not as do the Jews, why compellest thou the Gentiles to live as do the Jews?"
+    },
+    {
+      "ref": "1Pet.1.1",
+      "kjv_quote": "Peter, an apostle of Jesus Christ, to the strangers scattered throughout Pontus, Galatia, Cappadocia, Asia, and Bithynia,"
+    },
+    {
+      "ref": "2Pet.1.1",
+      "kjv_quote": "Simon Peter, a servant and an apostle of Jesus Christ, to them that have obtained like precious faith with us through the righteousness of God and our Saviour Jesus Christ:"
+    }
+  ],
+  "context": "A Galilean fisherman, brother of Andrew, who left his nets to follow Jesus. He confessed “Thou art the Christ”, denied his Lord three times, and was restored. He proclaimed at Pentecost and wrote two letters (Matt 4:18). Named across 156 KJV verses (Matt 4:18–2 Pet 1:1) in Matt, Mark, Luke, John, Acts…. Closely connected in the biblical text with Andrew, Jesus, John, Paul.",
+  "lineage": {
+    "tribe": null,
+    "father": null,
+    "mother": null,
+    "spouses": [],
+    "children": [],
+    "siblings": [
+      "Andrew"
+    ],
+    "refs": []
+  },
+  "role": "Apostle, the fisherman called by Jesus (Matt 4:18)",
+  "era": "Church (NT; Matt 4:18) (app timeline approx. AD 1–AD 64)",
+  "nameMeaning": {
+    "text": "Scripture explains Cephas / Peter as meaning 'a stone.'",
+    "source": "John.1.42",
+    "strongsId": "G4074"
+  },
+  "relatedLinks": {
+    "people": [
+      "andrew",
+      "jesus",
+      "john",
+      "paul"
+    ],
+    "places": [
+      "antioch",
+      "bethsaida",
+      "caesarea",
+      "caesarea-philippi",
+      "capernaum",
+      "jerusalem",
+      "joppa",
+      "lydda",
+      "samaria"
+    ],
+    "scenes": [
+      "acts-2-pentecost",
+      "john-20-resurrection",
+      "matt-14-feeding-walking-water",
+      "matt-26-27-crucifixion"
+    ]
+  },
+  "whyItMatters": "Plays a recurring role across 156 verses of Scripture (including Matt 4:19), contributing directly to the biblical record of God's dealings with His people.",
+  "scriptureSilent": [
+    "Scripture does not name the parents of this person.",
+    "Scripture does not explicitly state tribal affiliation.",
+    "Scripture does not record the circumstances of death."
+  ]
 }

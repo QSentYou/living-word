@@ -7,11 +7,11 @@
    "Vashti"
   ],
   "aliases": [],
-  "role": "Queen of Persia",
-  "meaning": "That drinks; thread",
+  "role": "Queen of Persia (Esth 1:9)",
+  "meaning": "Of Persian origin (Strong's H2060)",
   "summary": "Queen removed by Ahasuerus after she refused to come before him, making way for Esther (Esth 1).",
   "testament": "OT",
-  "era": "Exile",
+  "era": "Exile (OT; Esth 1:9)",
   "books": [
    "Esth"
   ],
@@ -22,10 +22,6 @@
    }
   ],
   "timeline": [
-   {
-    "ref": "Esth.1.1",
-    "label": "It came to pass in the days of Ahasuerus…"
-   },
    {
     "ref": "Esth.1.9",
     "label": "Vashti the queen made a feast for the women in the…"
@@ -51,7 +47,6 @@
   "eastonSense": null,
   "nave": "Vashti",
   "keyRefs": [
-   "Esth.1.1",
    "Esth.1.10",
    "Esth.1.9",
    "Esth.2.1",
@@ -92,6 +87,76 @@
     "portrait": "art/stages/vashti.webp"
    }
   ],
-  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction.",
+  "mentions": [
+   {
+    "ref": "Esth.1.9",
+    "kjv_quote": "Also Vashti the queen made a feast for the women in the royal house which belonged to king Ahasuerus."
+   },
+   {
+    "ref": "Esth.1.11",
+    "kjv_quote": "To bring Vashti the queen before the king with the crown royal, to shew the people and the princes her beauty: for she was fair to look on."
+   },
+   {
+    "ref": "Esth.1.12",
+    "kjv_quote": "But the queen Vashti refused to come at the king’s commandment by his chamberlains: therefore was the king very wroth, and his anger burned in him."
+   },
+   {
+    "ref": "Esth.1.15",
+    "kjv_quote": "What shall we do unto the queen Vashti according to law, because she hath not performed the commandment of the king Ahasuerus by the chamberlains?"
+   },
+   {
+    "ref": "Esth.1.16",
+    "kjv_quote": "And Memucan answered before the king and the princes, Vashti the queen hath not done wrong to the king only, but also to all the princes, and to all the people that are in all the provinces of the king Ahasuerus."
+   },
+   {
+    "ref": "Esth.1.17",
+    "kjv_quote": "For this deed of the queen shall come abroad unto all women, so that they shall despise their husbands in their eyes, when it shall be reported, The king Ahasuerus commanded Vashti the queen to be brought in before him, but she came not."
+   },
+   {
+    "ref": "Esth.1.19",
+    "kjv_quote": "If it please the king, let there go a royal commandment from him, and let it be written among the laws of the Persians and the Medes, that it be not altered, That Vashti come no more before king Ahasuerus; and let the king give her royal estate unto another that is better than she."
+   },
+   {
+    "ref": "Esth.2.1",
+    "kjv_quote": "After these things, when the wrath of king Ahasuerus was appeased, he remembered Vashti, and what she had done, and what was decreed against her."
+   },
+   {
+    "ref": "Esth.2.4",
+    "kjv_quote": "And let the maiden which pleaseth the king be queen instead of Vashti. And the thing pleased the king; and he did so."
+   },
+   {
+    "ref": "Esth.2.17",
+    "kjv_quote": "And the king loved Esther above all the women, and she obtained grace and favour in his sight more than all the virgins; so that he set the royal crown upon her head, and made her queen instead of Vashti."
+   }
+  ],
+  "context": "Queen removed by Ahasuerus after she refused to come before him, making way for Esther (Esth 1) (Esth 1:9). Named across 10 KJV verses (Esth 1:9–Esth 2:17) in Esth. Closely connected in the biblical text with Esther.",
+  "lineage": {
+   "tribe": null,
+   "father": null,
+   "mother": null,
+   "spouses": [],
+   "children": [],
+   "siblings": [],
+   "refs": []
+  },
+  "nameMeaning": null,
+  "relatedLinks": {
+   "people": [
+    "esther"
+   ],
+   "places": [
+    "susa"
+   ],
+   "scenes": [
+    "esth-2-8-esther"
+   ]
+  },
+  "whyItMatters": "Plays a recurring role across 10 verses of Scripture (including Esth 1:1), contributing directly to the biblical record of God's dealings with His people.",
+  "scriptureSilent": [
+   "Scripture does not name the parents of this person.",
+   "Scripture does not explicitly state tribal affiliation.",
+   "Scripture does not record the circumstances of death."
+  ]
  }
 }

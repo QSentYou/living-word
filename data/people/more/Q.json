@@ -5,11 +5,11 @@
   "title": "Visited Solomon",
   "names": [],
   "aliases": [],
-  "role": "Visited Solomon",
+  "role": "Visited Solomon (1 Kgs 10:1)",
   "meaning": "",
   "summary": "Queen who came to test Solomon with hard questions and marveled at his wisdom (1Kgs 10).",
   "testament": "OT",
-  "era": "Kingdom",
+  "era": "Kingdom (OT; 1 Kgs 10:1)",
   "books": [
    "1Kgs"
   ],
@@ -26,7 +26,7 @@
    }
   ],
   "easton": "Sheba",
-  "eastonSense": null,
+  "eastonSense": 4,
   "nave": null,
   "keyRefs": [
    "1Kgs.10.1"
@@ -52,6 +52,50 @@
     "portrait": "art/stages/queen-sheba.webp"
    }
   ],
-  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction.",
+  "mentions": [
+   {
+    "ref": "1Kgs.10.1",
+    "kjv_quote": "And when the queen of Sheba heard of the fame of Solomon concerning the name of the Lord, she came to prove him with hard questions."
+   },
+   {
+    "ref": "1Kgs.10.4",
+    "kjv_quote": "And when the queen of Sheba had seen all Solomon’s wisdom, and the house that he had built,"
+   },
+   {
+    "ref": "1Kgs.10.10",
+    "kjv_quote": "And she gave the king an hundred and twenty talents of gold, and of spices very great store, and precious stones: there came no more such abundance of spices as these which the queen of Sheba gave to king Solomon."
+   },
+   {
+    "ref": "1Kgs.10.13",
+    "kjv_quote": "And king Solomon gave unto the queen of Sheba all her desire, whatsoever she asked, beside that which Solomon gave her of his royal bounty. So she turned and went to her own country, she and her servants."
+   }
+  ],
+  "context": "Queen who came to test Solomon with hard questions and marveled at his wisdom (1Kgs 10) (1 Kgs 10:1). Named across 4 KJV verses (1 Kgs 10:1–1 Kgs 10:13) in 1 Kgs. Closely connected in the biblical text with Solomon.",
+  "lineage": {
+   "tribe": null,
+   "father": null,
+   "mother": null,
+   "spouses": [],
+   "children": [],
+   "siblings": [],
+   "refs": []
+  },
+  "nameMeaning": null,
+  "relatedLinks": {
+   "people": [
+    "solomon"
+   ],
+   "places": [
+    "jerusalem"
+   ],
+   "scenes": []
+  },
+  "whyItMatters": "Plays a recurring role across 4 verses of Scripture (including 1 Kgs 10:1), contributing directly to the biblical record of God's dealings with His people.",
+  "scriptureSilent": [
+   "Scripture does not record this person's personal name.",
+   "Scripture does not name the parents of this person.",
+   "Scripture does not explicitly state tribal affiliation."
+  ]
  }
 }

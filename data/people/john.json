@@ -5,7 +5,7 @@
  "names": [
   "John"
  ],
- "title": "Apostle and evangelist, the disciple whom Jesus loved",
+ "title": "Apostle, son of Zebedee (traditionally the disciple whom Jesus loved)",
  "meaning": "Hebrew Yochanan: “the LORD is gracious”",
  "scope": {
   "books": [
@@ -35,7 +35,7 @@
    "John.21.20-24"
   ]
  },
- "summary": "Son of Zebedee, a fisherman called with his brother James. There at the Transfiguration and the cross, where Jesus entrusted Mary to him. Traditionally the writer of the fourth Gospel, three letters and Revelation.",
+ "summary": "Son of Zebedee, a fisherman called with his brother James (Matt 4:21). There at the Transfiguration (Matt 17:1) and a pillar of the Jerusalem church (Gal 2:9). Traditionally identified with 'the disciple whom Jesus loved' (to whom Jesus entrusted Mary at the cross, John 19:26-27) and the writer of the fourth Gospel, three letters, and Revelation.",
  "keyVerses": [
   "Matt.4.21",
   "John.13.23",
@@ -111,24 +111,9 @@
    "stage": "apostle"
   },
   {
-   "label": "Beside Jesus at the supper",
-   "ref": "John.13.23",
-   "stage": "apostle"
-  },
-  {
-   "label": "At the cross; takes Mary home",
-   "ref": "John.19.26",
-   "stage": "apostle"
-  },
-  {
    "label": "Heals the lame man with Peter",
    "ref": "Acts.3.1",
    "stage": "apostle"
-  },
-  {
-   "label": "Receives the Revelation on Patmos",
-   "ref": "Rev.1.9",
-   "stage": "elder"
   }
  ],
  "related": [
@@ -212,5 +197,218 @@
  ],
  "sceneStages": {
   "rev-21-new-jerusalem": "elder"
- }
+ },
+ "mentions": [
+  {
+   "ref": "Matt.4.21",
+   "kjv_quote": "And going on from thence, he saw other two brethren, James the son of Zebedee, and John his brother, in a ship with Zebedee their father, mending their nets; and he called them."
+  },
+  {
+   "ref": "Matt.4.22",
+   "kjv_quote": "And they immediately left the ship and their father, and followed him."
+  },
+  {
+   "ref": "Matt.10.2",
+   "kjv_quote": "Now the names of the twelve apostles are these; The first, Simon, who is called Peter, and Andrew his brother; James the son of Zebedee, and John his brother;"
+  },
+  {
+   "ref": "Matt.17.1",
+   "kjv_quote": "And after six days Jesus taketh Peter, James, and John his brother, and bringeth them up into an high mountain apart,"
+  },
+  {
+   "ref": "Mark.1.19",
+   "kjv_quote": "And when he had gone a little further thence, he saw James the son of Zebedee, and John his brother, who also were in the ship mending their nets."
+  },
+  {
+   "ref": "Mark.1.20",
+   "kjv_quote": "And straightway he called them: and they left their father Zebedee in the ship with the hired servants, and went after him."
+  },
+  {
+   "ref": "Mark.3.17",
+   "kjv_quote": "And James the son of Zebedee, and John the brother of James; and he surnamed them Boanerges, which is, The sons of thunder:"
+  },
+  {
+   "ref": "Mark.5.37",
+   "kjv_quote": "And he suffered no man to follow him, save Peter, and James, and John the brother of James."
+  },
+  {
+   "ref": "Mark.9.2",
+   "kjv_quote": "And after six days Jesus taketh with him Peter, and James, and John, and leadeth them up into an high mountain apart by themselves: and he was transfigured before them."
+  },
+  {
+   "ref": "Mark.10.35",
+   "kjv_quote": "And James and John, the sons of Zebedee, come unto him, saying, Master, we would that thou shouldest do for us whatsoever we shall desire."
+  },
+  {
+   "ref": "Luke.5.10",
+   "kjv_quote": "And so was also James, and John, the sons of Zebedee, which were partners with Simon. And Jesus said unto Simon, Fear not; from henceforth thou shalt catch men."
+  },
+  {
+   "ref": "Luke.8.51",
+   "kjv_quote": "And when he came into the house, he suffered no man to go in, save Peter, and James, and John, and the father and the mother of the maiden."
+  },
+  {
+   "ref": "Luke.9.28",
+   "kjv_quote": "And it came to pass about an eight days after these sayings, he took Peter and John and James, and went up into a mountain to pray."
+  },
+  {
+   "ref": "Luke.9.49",
+   "kjv_quote": "And John answered and said, Master, we saw one casting out devils in thy name; and we forbad him, because he followeth not with us."
+  },
+  {
+   "ref": "John.13.23",
+   "kjv_quote": "Now there was leaning on Jesus’ bosom one of his disciples, whom Jesus loved."
+  },
+  {
+   "ref": "John.19.26",
+   "kjv_quote": "When Jesus therefore saw his mother, and the disciple standing by, whom he loved, he saith unto his mother, Woman, behold thy son!"
+  },
+  {
+   "ref": "John.19.27",
+   "kjv_quote": "Then saith he to the disciple, Behold thy mother! And from that hour that disciple took her unto his own home."
+  },
+  {
+   "ref": "John.20.2",
+   "kjv_quote": "Then she runneth, and cometh to Simon Peter, and to the other disciple, whom Jesus loved, and saith unto them, They have taken away the Lord out of the sepulchre, and we know not where they have laid him."
+  },
+  {
+   "ref": "John.20.3",
+   "kjv_quote": "Peter therefore went forth, and that other disciple, and came to the sepulchre."
+  },
+  {
+   "ref": "John.20.4",
+   "kjv_quote": "So they ran both together: and the other disciple did outrun Peter, and came first to the sepulchre."
+  },
+  {
+   "ref": "John.20.5",
+   "kjv_quote": "And he stooping down, and looking in, saw the linen clothes lying; yet went he not in."
+  },
+  {
+   "ref": "John.20.6",
+   "kjv_quote": "Then cometh Simon Peter following him, and went into the sepulchre, and seeth the linen clothes lie,"
+  },
+  {
+   "ref": "John.20.7",
+   "kjv_quote": "And the napkin, that was about his head, not lying with the linen clothes, but wrapped together in a place by itself."
+  },
+  {
+   "ref": "John.20.8",
+   "kjv_quote": "Then went in also that other disciple, which came first to the sepulchre, and he saw, and believed."
+  },
+  {
+   "ref": "John.21.7",
+   "kjv_quote": "Therefore that disciple whom Jesus loved saith unto Peter, It is the Lord. Now when Simon Peter heard that it was the Lord, he girt his fisher’s coat unto him, (for he was naked,) and did cast himself into the sea."
+  },
+  {
+   "ref": "John.21.20",
+   "kjv_quote": "Then Peter, turning about, seeth the disciple whom Jesus loved following; which also leaned on his breast at supper, and said, Lord, which is he that betrayeth thee?"
+  },
+  {
+   "ref": "John.21.21",
+   "kjv_quote": "Peter seeing him saith to Jesus, Lord, and what shall this man do?"
+  },
+  {
+   "ref": "John.21.22",
+   "kjv_quote": "Jesus saith unto him, If I will that he tarry till I come, what is that to thee? follow thou me."
+  },
+  {
+   "ref": "John.21.23",
+   "kjv_quote": "Then went this saying abroad among the brethren, that that disciple should not die: yet Jesus said not unto him, He shall not die; but, If I will that he tarry till I come, what is that to thee?"
+  },
+  {
+   "ref": "John.21.24",
+   "kjv_quote": "This is the disciple which testifieth of these things, and wrote these things: and we know that his testimony is true."
+  },
+  {
+   "ref": "Acts.1.13",
+   "kjv_quote": "And when they were come in, they went up into an upper room, where abode both Peter, and James, and John, and Andrew, Philip, and Thomas, Bartholomew, and Matthew, James the son of Alpheus, and Simon Zelotes, and Judas the brother of James."
+  },
+  {
+   "ref": "Acts.3.1",
+   "kjv_quote": "Now Peter and John went up together into the temple at the hour of prayer, being the ninth hour."
+  },
+  {
+   "ref": "Acts.3.3",
+   "kjv_quote": "Who seeing Peter and John about to go into the temple asked an alms."
+  },
+  {
+   "ref": "Acts.3.4",
+   "kjv_quote": "And Peter, fastening his eyes upon him with John, said, Look on us."
+  },
+  {
+   "ref": "Acts.3.11",
+   "kjv_quote": "And as the lame man which was healed held Peter and John, all the people ran together unto them in the porch that is called Solomon’s, greatly wondering."
+  },
+  {
+   "ref": "Acts.4.13",
+   "kjv_quote": "Now when they saw the boldness of Peter and John, and perceived that they were unlearned and ignorant men, they marvelled; and they took knowledge of them, that they had been with Jesus."
+  },
+  {
+   "ref": "Acts.4.19",
+   "kjv_quote": "But Peter and John answered and said unto them, Whether it be right in the sight of God to hearken unto you more than unto God, judge ye."
+  },
+  {
+   "ref": "Acts.8.14",
+   "kjv_quote": "Now when the apostles which were at Jerusalem heard that Samaria had received the word of God, they sent unto them Peter and John:"
+  },
+  {
+   "ref": "Gal.2.9",
+   "kjv_quote": "And when James, Cephas, and John, who seemed to be pillars, perceived the grace that was given unto me, they gave to me and Barnabas the right hands of fellowship; that we should go unto the heathen, and they unto the circumcision."
+  },
+  {
+   "ref": "Rev.1.1",
+   "kjv_quote": "The Revelation of Jesus Christ, which God gave unto him, to shew unto his servants things which must shortly come to pass; and he sent and signified it by his angel unto his servant John:"
+  },
+  {
+   "ref": "Rev.1.4",
+   "kjv_quote": "John to the seven churches which are in Asia: Grace be unto you, and peace, from him which is, and which was, and which is to come; and from the seven Spirits which are before his throne;"
+  },
+  {
+   "ref": "Rev.1.9",
+   "kjv_quote": "I John, who also am your brother, and companion in tribulation, and in the kingdom and patience of Jesus Christ, was in the isle that is called Patmos, for the word of God, and for the testimony of Jesus Christ."
+  },
+  {
+   "ref": "Rev.22.8",
+   "kjv_quote": "And I John saw these things, and heard them. And when I had heard and seen, I fell down to worship before the feet of the angel which shewed me these things."
+  }
+ ],
+ "context": "Son of Zebedee, a fisherman called with his brother James (Matt 4:21). There at the Transfiguration (Matt 17:1) and a pillar of the Jerusalem church (Gal 2:9). Traditionally identified with 'the disciple whom Jesus loved' (to whom Jesus entrusted Mary at the cross, John 19:26-27) and the writer of the fourth Gospel, three letters, and Revelation. Named across 43 KJV verses (Matt 4:21–Rev 22:8) in Matt, Mark, Luke, John, Acts….",
+ "lineage": {
+  "tribe": null,
+  "father": null,
+  "mother": null,
+  "spouses": [],
+  "children": [],
+  "siblings": [
+   "James son of Zebedee"
+  ],
+  "refs": []
+ },
+ "role": "Apostle, son of Zebedee (traditionally the disciple whom Jesus loved) (Matt 4:21)",
+ "era": "Gospels (NT; Matt 4:21) (app timeline approx. AD 6–AD 98)",
+ "nameMeaning": null,
+ "relatedLinks": {
+  "people": [
+   "james-zebedee",
+   "jesus",
+   "mary",
+   "peter"
+  ],
+  "places": [
+   "galilee",
+   "patmos",
+   "samaria"
+  ],
+  "scenes": [
+   "john-20-resurrection",
+   "matt-26-27-crucifixion",
+   "rev-21-new-jerusalem"
+  ]
+ },
+ "whyItMatters": "Plays a recurring role across 43 verses of Scripture (including Matt 4:21), contributing directly to the biblical record of God's dealings with His people.",
+ "scriptureSilent": [
+  "Scripture does not name the parents of this person.",
+  "Scripture does not explicitly state tribal affiliation.",
+  "Scripture does not record the circumstances of death."
+ ]
 }

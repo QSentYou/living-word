@@ -7,15 +7,20 @@
    "Felix"
   ],
   "aliases": [],
-  "role": "governor",
+  "role": "Governor (Acts 23:24)",
   "meaning": "Happy, prosperous",
   "summary": "Governor who heard Paul.",
   "testament": "NT",
-  "era": "Church",
+  "era": "Church (NT; Acts 23:24)",
   "books": [
    "Acts"
   ],
-  "family": [],
+  "family": [
+   {
+    "id": "drusilla",
+    "rel": "Wife"
+   }
+  ],
   "timeline": [
    {
     "ref": "Acts.24.25",
@@ -57,7 +62,71 @@
     "portrait": "art/stages/felix.webp"
    }
   ],
-  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction.",
+  "mentions": [
+   {
+    "ref": "Acts.23.24",
+    "kjv_quote": "And provide them beasts, that they may set Paul on, and bring him safe unto Felix the governor."
+   },
+   {
+    "ref": "Acts.23.26",
+    "kjv_quote": "Claudius Lysias unto the most excellent governor Felix sendeth greeting."
+   },
+   {
+    "ref": "Acts.24.3",
+    "kjv_quote": "We accept it always, and in all places, most noble Felix, with all thankfulness."
+   },
+   {
+    "ref": "Acts.24.22",
+    "kjv_quote": "And when Felix heard these things, having more perfect knowledge of that way, he deferred them, and said, When Lysias the chief captain shall come down, I will know the uttermost of your matter."
+   },
+   {
+    "ref": "Acts.24.24",
+    "kjv_quote": "And after certain days, when Felix came with his wife Drusilla, which was a Jewess, he sent for Paul, and heard him concerning the faith in Christ."
+   },
+   {
+    "ref": "Acts.24.25",
+    "kjv_quote": "And as he reasoned of righteousness, temperance, and judgment to come, Felix trembled, and answered, Go thy way for this time; when I have a convenient season, I will call for thee."
+   },
+   {
+    "ref": "Acts.24.27",
+    "kjv_quote": "But after two years Porcius Festus came into Felix’ room: and Felix, willing to shew the Jews a pleasure, left Paul bound."
+   },
+   {
+    "ref": "Acts.25.14",
+    "kjv_quote": "And when they had been there many days, Festus declared Paul’s cause unto the king, saying, There is a certain man left in bonds by Felix:"
+   }
+  ],
+  "context": "Governor who heard Paul (first named at Acts 23:24: “And provide them beasts, that they may set Paul on, and bring him safe unto Felix the governor.”). Named across 8 KJV verses (Acts 23:24–Acts 25:14) in Acts. Closely connected in the biblical text with Drusilla, Festus, Paul.",
+  "lineage": {
+   "tribe": null,
+   "father": null,
+   "mother": null,
+   "spouses": [],
+   "children": [],
+   "siblings": [],
+   "refs": []
+  },
+  "nameMeaning": {
+   "text": "The name means happy.",
+   "source": "Strong's G5344"
+  },
+  "relatedLinks": {
+   "people": [
+    "drusilla",
+    "festus",
+    "paul"
+   ],
+   "places": [
+    "caesarea"
+   ],
+   "scenes": []
+  },
+  "whyItMatters": "Plays a recurring role across 8 verses of Scripture (including Acts 24:25), contributing directly to the biblical record of God's dealings with His people.",
+  "scriptureSilent": [
+   "Scripture does not name the parents of this person.",
+   "Scripture does not record the circumstances of death."
+  ]
  },
  "festus": {
   "id": "festus",
@@ -67,11 +136,11 @@
    "Festus"
   ],
   "aliases": [],
-  "role": "governor",
+  "role": "Governor (Acts 24:27)",
   "meaning": "Festive, joyful",
   "summary": "Governor before whom Paul appealed to Caesar.",
   "testament": "NT",
-  "era": "Church",
+  "era": "Church (NT; Acts 24:27)",
   "books": [
    "Acts"
   ],
@@ -141,6 +210,100 @@
     "portrait": "art/stages/festus.webp"
    }
   ],
-  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction."
+  "notes": "Scripture gives no physical description of this person. Where the text is silent, any look shown is a reverent reconstruction.",
+  "mentions": [
+   {
+    "ref": "Acts.24.27",
+    "kjv_quote": "But after two years Porcius Festus came into Felix’ room: and Felix, willing to shew the Jews a pleasure, left Paul bound."
+   },
+   {
+    "ref": "Acts.25.1",
+    "kjv_quote": "Now when Festus was come into the province, after three days he ascended from Cesarea to Jerusalem."
+   },
+   {
+    "ref": "Acts.25.2",
+    "kjv_quote": "Then the high priest and the chief of the Jews informed him against Paul, and besought him,"
+   },
+   {
+    "ref": "Acts.25.4",
+    "kjv_quote": "But Festus answered, that Paul should be kept at Cesarea, and that he himself would depart shortly thither."
+   },
+   {
+    "ref": "Acts.25.6",
+    "kjv_quote": "And when he had tarried among them more than ten days, he went down unto Cesarea; and the next day sitting on the judgment seat commanded Paul to be brought."
+   },
+   {
+    "ref": "Acts.25.9",
+    "kjv_quote": "But Festus, willing to do the Jews a pleasure, answered Paul, and said, Wilt thou go up to Jerusalem, and there be judged of these things before me?"
+   },
+   {
+    "ref": "Acts.25.12",
+    "kjv_quote": "Then Festus, when he had conferred with the council, answered, Hast thou appealed unto Cesar? unto Cesar shalt thou go."
+   },
+   {
+    "ref": "Acts.25.13",
+    "kjv_quote": "And after certain days king Agrippa and Bernice came unto Cesarea to salute Festus."
+   },
+   {
+    "ref": "Acts.25.14",
+    "kjv_quote": "And when they had been there many days, Festus declared Paul’s cause unto the king, saying, There is a certain man left in bonds by Felix:"
+   },
+   {
+    "ref": "Acts.25.22",
+    "kjv_quote": "Then Agrippa said unto Festus, I would also hear the man myself. To morrow, said he, thou shalt hear him."
+   },
+   {
+    "ref": "Acts.25.23",
+    "kjv_quote": "And on the morrow, when Agrippa was come, and Bernice, with great pomp, and was entered into the place of hearing, with the chief captains, and principal men of the city, at Festus’ commandment Paul was brought forth."
+   },
+   {
+    "ref": "Acts.25.24",
+    "kjv_quote": "And Festus said, King Agrippa, and all men which are here present with us, ye see this man, about whom all the multitude of the Jews have dealt with me, both at Jerusalem, and also here, crying that he ought not to live any longer."
+   },
+   {
+    "ref": "Acts.26.24",
+    "kjv_quote": "And as he thus spake for himself, Festus said with a loud voice, Paul, thou art beside thyself; much learning doth make thee mad."
+   },
+   {
+    "ref": "Acts.26.25",
+    "kjv_quote": "But he said, I am not mad, most noble Festus; but speak forth the words of truth and soberness."
+   },
+   {
+    "ref": "Acts.26.32",
+    "kjv_quote": "Then said Agrippa unto Festus, This man might have been set at liberty, if he had not appealed unto Cesar."
+   }
+  ],
+  "context": "Governor before whom Paul appealed to Caesar (first named at Acts 24:27: “But after two years Porcius Festus came into Felix’ room: and Felix, willing to shew the Jews a pleasure, left Paul bound.”). Named across 15 KJV verses (Acts 24:27–Acts 26:32) in Acts. Closely connected in the biblical text with Agrippa, Bernice, Felix, Paul.",
+  "lineage": {
+   "tribe": null,
+   "father": null,
+   "mother": null,
+   "spouses": [],
+   "children": [],
+   "siblings": [],
+   "refs": []
+  },
+  "nameMeaning": {
+   "text": "The name means festal.",
+   "source": "Strong's G5347"
+  },
+  "relatedLinks": {
+   "people": [
+    "agrippa",
+    "bern",
+    "felix",
+    "paul"
+   ],
+   "places": [
+    "caesarea",
+    "jerusalem"
+   ],
+   "scenes": []
+  },
+  "whyItMatters": "Plays a recurring role across 15 verses of Scripture (including Acts 24:27), contributing directly to the biblical record of God's dealings with His people.",
+  "scriptureSilent": [
+   "Scripture does not name the parents of this person.",
+   "Scripture does not record the circumstances of death."
+  ]
  }
 }

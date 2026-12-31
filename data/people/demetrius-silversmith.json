@@ -59,5 +59,45 @@
   "family": [],
   "easton": "Demetrius",
   "eastonSense": 1,
-  "nave": "Demetrius"
+  "nave": "Demetrius",
+  "mentions": [
+    {
+      "ref": "Acts.19.24",
+      "kjv_quote": "For a certain man named Demetrius, a silversmith, which made silver shrines for Diana, brought no small gain unto the craftsmen;"
+    },
+    {
+      "ref": "Acts.19.25",
+      "kjv_quote": "Whom he called together with the workmen of like occupation, and said, Sirs, ye know that by this craft we have our wealth."
+    },
+    {
+      "ref": "Acts.19.38",
+      "kjv_quote": "Wherefore if Demetrius, and the craftsmen which are with him, have a matter against any man, the law is open, and there are deputies: let them implead one another."
+    }
+  ],
+  "context": "Silversmith of Ephesus who made silver shrines for Diana and brought no small gain unto the craftsmen (Acts 19:24). Alarmed that Paul's message turned many away from idols, he stirred up his fellow workmen and filled the city with an uproar that packed the theatre (Acts 19:25–29). Named across 3 KJV verses (Acts 19:24–Acts 19:38) in Acts.",
+  "lineage": {
+    "tribe": null,
+    "father": null,
+    "mother": null,
+    "spouses": [],
+    "children": [],
+    "siblings": [],
+    "refs": []
+  },
+  "role": "Silversmith of Ephesus (Acts 19:24)",
+  "era": "Church (NT; Acts 19:24)",
+  "nameMeaning": null,
+  "relatedLinks": {
+    "people": [],
+    "places": [],
+    "scenes": [
+      "acts-19-ephesus"
+    ]
+  },
+  "whyItMatters": "Plays a recurring role across 3 verses of Scripture (including Acts 19:24), contributing directly to the biblical record of God's dealings with His people.",
+  "scriptureSilent": [
+    "Scripture does not name the parents of this person.",
+    "Scripture does not explicitly state tribal affiliation.",
+    "Scripture does not record the circumstances of death."
+  ]
 }

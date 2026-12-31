@@ -93,5 +93,68 @@
  "nave": "Aristarchus",
  "sceneStages": {
   "acts-27-paul-shipwreck": "ephesus"
- }
+ },
+ "mentions": [
+  {
+   "ref": "Acts.19.29",
+   "kjv_quote": "And the whole city was filled with confusion: and having caught Gaius and Aristarchus, men of Macedonia, Paul’s companions in travel, they rushed with one accord into the theatre."
+  },
+  {
+   "ref": "Acts.20.4",
+   "kjv_quote": "And there accompanied him into Asia Sopater of Berea; and of the Thessalonians, Aristarchus and Secundus; and Gaius of Derbe, and Timotheus; and of Asia, Tychicus and Trophimus."
+  },
+  {
+   "ref": "Acts.27.2",
+   "kjv_quote": "And entering into a ship of Adramyttium, we launched, meaning to sail by the coasts of Asia; one Aristarchus, a Macedonian of Thessalonica, being with us."
+  },
+  {
+   "ref": "Col.4.10",
+   "kjv_quote": "Aristarchus my fellowprisoner saluteth you, and Marcus, sister’s son to Barnabas, (touching whom ye received commandments: if he come unto you, receive him;)"
+  },
+  {
+   "ref": "Phlm.1.24",
+   "kjv_quote": "Marcus, Aristarchus, Demas, Lucas, my fellowlabourers."
+  }
+ ],
+ "context": "Macedonian from Thessalonica who traveled with Paul and shared his imprisonment (Acts 19:29, Col 4:10). Named across 5 KJV verses (Acts 19:29–Phlm 1:24) in Acts, Col, Phlm. Closely connected in the biblical text with Barnabas, Demas, Luke, Mark.",
+ "lineage": {
+  "tribe": null,
+  "father": null,
+  "mother": null,
+  "spouses": [],
+  "children": [],
+  "siblings": [],
+  "refs": []
+ },
+ "role": "Companion of Paul (Acts 19:29)",
+ "era": "Church (NT; Acts 19:29)",
+ "nameMeaning": {
+  "text": "The name means best ruling.",
+  "source": "Strong's G708"
+ },
+ "relatedLinks": {
+  "people": [
+   "barnabas",
+   "demas",
+   "luke",
+   "mark",
+   "paul",
+   "timothy",
+   "trophimus",
+   "tychicus"
+  ],
+  "places": [
+   "thessalonica"
+  ],
+  "scenes": [
+   "acts-19-ephesus",
+   "acts-27-paul-shipwreck"
+  ]
+ },
+ "whyItMatters": "Plays a recurring role across 5 verses of Scripture (including Acts 19:29), contributing directly to the biblical record of God's dealings with His people.",
+ "scriptureSilent": [
+  "Scripture does not name the parents of this person.",
+  "Scripture does not explicitly state tribal affiliation.",
+  "Scripture does not record the circumstances of death."
+ ]
 }

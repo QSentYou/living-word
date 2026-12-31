@@ -64,5 +64,45 @@
   "family": [],
   "easton": "Simon",
   "eastonSense": 6,
-  "nave": "Simon"
+  "nave": "Simon",
+  "mentions": [
+    {
+      "ref": "Mark.15.21",
+      "kjv_quote": "And they compel one Simon a Cyrenian, who passed by, coming out of the country, the father of Alexander and Rufus, to bear his cross."
+    }
+  ],
+  "context": "Man of Cyrene, father of Alexander and Rufus, who was coming out of the country when Roman soldiers compelled him to bear the cross of Jesus along the road to Golgotha (Mark 15:21; Luke 23:26). Closely connected in the biblical text with Alexander, Rufus.",
+  "lineage": {
+    "tribe": null,
+    "father": null,
+    "mother": null,
+    "spouses": [],
+    "children": [],
+    "siblings": [],
+    "refs": []
+  },
+  "role": "Carried Jesus' cross (Mark 15:21)",
+  "era": "Gospels (NT; Mark 15:21)",
+  "nameMeaning": {
+    "text": "The name means hearing.",
+    "source": "Strong's G4613 (from H8095)"
+  },
+  "relatedLinks": {
+    "people": [
+      "alexander-coppersmith",
+      "rufus"
+    ],
+    "places": [
+      "cyrene"
+    ],
+    "scenes": [
+      "matt-26-27-crucifixion"
+    ]
+  },
+  "whyItMatters": "Though named only once in Scripture (Mark 15:21), this verse preserves a concrete historical detail in the unfolding biblical narrative.",
+  "scriptureSilent": [
+    "Scripture does not name the parents of this person.",
+    "Scripture does not explicitly state tribal affiliation.",
+    "Scripture does not record the circumstances of death."
+  ]
 }
