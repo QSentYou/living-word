@@ -1,6 +1,6 @@
 /* Home epic redesign (feat/home-epic). Dresses the existing Home (.hh2) after app.js renders it.
    Reuses the shared living-scene FX engine (livingfx.js drawLoopFx) + the feelings Dawn-break reveal (LW_FEEL.REVEALS.dawn). Existing art only. */
-import { drawLoopFx } from './livingfx.js?v=0.1.107-559dcc20';
+import { drawLoopFx } from './livingfx.js?v=0.1.108-572b1b9c';
 const ls = { get(k){ try { return localStorage.getItem(k) } catch (e) { return null } }, set(k, v){ try { localStorage.setItem(k, v) } catch (e) {} } };
 const reduced = () => { try { return matchMedia('(prefers-reduced-motion: reduce)').matches } catch (e) { return false } };
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -59,6 +59,20 @@ const X = { hero: null, cv: null, amb: null, raf: 0, t0: 0, fx: 'dust', vis: tru
 const DPR = () => Math.min(window.devicePixelRatio || 1, 1.5);
 function fit(cv){ const r = cv.getBoundingClientRect(), d = DPR(), w = Math.max(1, Math.round(r.width * d)), h = Math.max(1, Math.round(r.height * d)); if (cv.width !== w || cv.height !== h) { cv.width = w; cv.height = h } }
 function feel(){ const F = window.LW_FEEL; return F && F.REVEALS && F.REVEALS.dawn ? { drawLoopFx, REVEALS: F.REVEALS, LOOP_S: 6, INTRO_S: F.REVEALS.dawn.dur || 2.5 } : null }
+const HERO_FX = { 'golden-hour': 'embers', 'starlit-watch': 'stars', 'living-waters': 'ripples' };
+function applyHeroFx(){
+ const fx=window.lw?.ach?.activeHomeHeroFx?.();
+ X.variant=fx ? (HERO_FX[fx.id] || fx.fx || null) : null;
+ X.mood=fx?.mood || null;
+ if(X.hero){
+  if(fx)X.hero.dataset.heroFx=fx.id;else delete X.hero.dataset.heroFx;
+ }
+ if(X.cv?.isConnected && !running())still();
+}
+function heroDraw(){
+ return X.variant ? {fx:X.variant,mood:X.mood||FXMOOD[X.fx]||'love'} : {mood:FXMOOD[X.fx]||'love'};
+}
+window.addEventListener('lw:hero-fx-change',()=>applyHeroFx());
 function frame(now){
  X.raf = 0;
  const F = feel(); if (!F || !X.cv || !X.cv.isConnected) return;
@@ -67,7 +81,7 @@ function frame(now){
  const t = (now - X.t0) / 1000, loop = F.LOOP_S || 6;
  fit(X.cv); const c = X.cv.getContext('2d'), W = X.cv.width, H = X.cv.height;
  c.setTransform(1, 0, 0, 1, 0, 0); c.clearRect(0, 0, W, H);
- F.drawLoopFx(c, { W, H, mood: FXMOOD[X.fx] || 'love' }, t % loop);
+ F.drawLoopFx(c, { W, H, ...heroDraw() }, t % loop);
  if (X.dawn) {
   const p = Math.min(1, (now - X.d0) / ((F.INTRO_S || 2.5) * 1000));
   (F.REVEALS.dawn).draw(c, { W, H }, p);
@@ -79,7 +93,7 @@ function frame(now){
 function still(){ /* reduced motion / paused: one static FX frame, verse fully lit */
  const F = feel(); if (!F || !X.cv) return;
  fit(X.cv); const c = X.cv.getContext('2d'); c.clearRect(0, 0, X.cv.width, X.cv.height);
- F.drawLoopFx(c, { W: X.cv.width, H: X.cv.height, mood: FXMOOD[X.fx] || 'love' }, 1.5);
+ F.drawLoopFx(c, { W: X.cv.width, H: X.cv.height, ...heroDraw() }, 1.5);
  if (X.amb) { fit(X.amb); X.amb.getContext('2d').clearRect(0, 0, X.amb.width, X.amb.height) }
  X.dawn = false; X.hero && X.hero.classList.add('h2lit');
 }
@@ -146,6 +160,8 @@ async function dress(hh){
  hero.innerHTML = '<div class="h2art" aria-hidden="true"><img src="' + art[0] + '" alt="" decoding="async" fetchpriority="high"></div><canvas class="h2fx" aria-hidden="true"></canvas><div class="h2scrim" aria-hidden="true"></div>'
   + '<div class="h2brand"><p class="eyebrow">The Holy Bible</p><h1 class="display">Living Word</h1><small>' + esc(art[1]) + '</small></div>';
  votd.classList.add('h2votd');
+ votd.dataset.h2votd='1';
+ votd.addEventListener('click',()=>window.lw?.ach?.emit('votd:opened',{ref:votd.dataset.votd||votd.getAttribute('href')}));
  const vw = document.createElement('div'); vw.className = 'hcont h2vw'; hero.appendChild(vw); vw.appendChild(votd); /* .hcont wrapper: teach.js opens verse links as a preview, this lets the tap go straight to the Reader */
  const share = document.createElement('button'); share.type = 'button'; share.className = 'h2share'; share.setAttribute('aria-label', 'Share verse of the day'); share.title = 'Share'; share.innerHTML = SHARE_SVG;
  share.addEventListener('click', e => { e.preventDefault(); e.stopPropagation(); shareVotd(votd) });
@@ -181,7 +197,7 @@ async function dress(hh){
  if (!X.dawn) hero.classList.add('h2lit');
  hero.classList.add('h2-' + art[2]);
  placeSermon(hh); placeTheme(hh);
- watchHero(hero); sync();
+ applyHeroFx(); watchHero(hero); sync();
 }
 function placeSermon(hh){
  const s = hh.querySelector('.whomesod'); if (!s) return;

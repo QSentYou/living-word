@@ -25,7 +25,7 @@ function sheetHtml(p){
   +(ev?'<h3 class="h2">What happened here</h3><ul class="plev">'+ev+'</ul>':'')+(pp?'<h3 class="h2">People</h3><div class="chips plpp">'+pp+'</div>':'')
   +((cur.map==='ane'&&p.holy)?'<div class="row"><button class="btn" data-pl-map="holy" data-pl-focus="'+p.id+'">Show on the Holy Land map</button></div>':'');
 }
-function openPlace(id){const p=byId(id);if(!p)return;const sh=document.getElementById('sheet'),sb=sh&&!sh.hidden&&sh.querySelector('.sbody');if(sb){sb.innerHTML=sheetHtml(p);sb.scrollTop=0}else C.openSheet(sheetHtml(p))}
+function openPlace(id){const p=byId(id);if(!p)return;window.lw?.ach?.emit('place:opened',{id});const sh=document.getElementById('sheet'),sb=sh&&!sh.hidden&&sh.querySelector('.sbody');if(sb){sb.innerHTML=sheetHtml(p);sb.scrollTop=0}else C.openSheet(sheetHtml(p))}
 function pinsHtml(){const m=cur.map;return D.places.filter(p=>p[m]).map(p=>'<button class="pin t'+p.tier+((p.scenes||[]).length?' psc':' ppl')+'" data-pl="'+p.id+'" style="left:'+p[m][0]+'%;top:'+p[m][1]+'%" aria-label="'+E(p.name)+'"><i></i><span>'+E(p.name)+'</span></button>').join('')}
 /* map transform layer: pan/zoom by translate3d+scale on .plin; scroll offsets stay the logical position */
 const VS=new WeakMap();function vs(b){let v=VS.get(b);if(!v){v={l:0,t:0};VS.set(b,v)}return v}

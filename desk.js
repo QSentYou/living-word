@@ -1,4 +1,4 @@
-import { findChainsForVerse, loadRichBookIntros, getOutlineForChapter, findParallelsForVerse, openCompareSheet, rangeHref, rangeLabel, rangeContains, findQuotationsForVerse, loadKjvPreview, openQuotationCompare } from './wave2.js?v=0.1.107-559dcc20';
+import { findChainsForVerse, loadRichBookIntros, getOutlineForChapter, findParallelsForVerse, openCompareSheet, rangeHref, rangeLabel, rangeContains, findQuotationsForVerse, loadKjvPreview, openQuotationCompare } from './wave2.js?v=0.1.108-572b1b9c';
 /* Wave 1 Theology UI: Reader Binder (Passage Study tabs), Word Lab, Strong\'s verse search, Study Desk (lw_study_desk). */
 let C = null;
 const DESK_KEY = 'lw_study_desk';
@@ -179,6 +179,7 @@ export function addToDesk(item) {
   s.items.push(entry);
   s.updated = Date.now();
   saveDesk(d);
+  window.lw?.ach?.emit('study:created', { id: s.id });
   return { added: true, studyName: s.name };
 }
 
@@ -477,6 +478,7 @@ export function deskRoute() {
       if (formMode === 'new') {
         const id = 's' + Date.now().toString(36);
         st.studies.push({ id, name: nm, updated: Date.now(), items: [] });
+        window.lw?.ach?.emit('study:created', { id });
         st.activeId = id;
         saveDesk(st);
         C.toast('Created “' + nm + '”');
@@ -537,12 +539,14 @@ export function deskRoute() {
       const curS = activeStudy();
       const slug = curS.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'study';
       downloadFile(formatDeskExport(curS, 'md'), 'living-word-' + slug + '.md', 'text/markdown');
+      window.lw?.ach?.emit('study:exported', { format: 'md' });
       return;
     }
     if (act === 'exp-txt') {
       const curS = activeStudy();
       const slug = curS.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'study';
       downloadFile(formatDeskExport(curS, 'txt'), 'living-word-' + slug + '.txt', 'text/plain');
+      window.lw?.ach?.emit('study:exported', { format: 'txt' });
       return;
     }
   });

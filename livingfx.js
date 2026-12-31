@@ -1,7 +1,7 @@
 /* Shared living-scene effects for Share and the Scenes player. */
 function hash(s){ let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return (h >>> 0).toString(36); }
-const LOOP_S = 6;
-const MOOD_FX = { 'peace': 'ripples', 'hope': 'birds', 'doubt-faith': 'rays', 'strength': 'embers', 'fear-courage': 'embers', 'grief-comfort': 'rain', 'loneliness': 'rain', 'joy-gratitude': 'dust', 'love': 'dust', 'guilt-forgiveness': 'petals', 'anxiety-worry': 'ripples', 'anxiety': 'ripples', 'weariness-rest': 'stars', 'anger': 'mist', 'temptation': 'mist' };
+export const LOOP_S = 6;
+export const MOOD_FX = { 'peace': 'ripples', 'hope': 'birds', 'doubt-faith': 'rays', 'strength': 'embers', 'fear-courage': 'embers', 'grief-comfort': 'rain', 'loneliness': 'rain', 'joy-gratitude': 'dust', 'love': 'dust', 'guilt-forgiveness': 'petals', 'anxiety-worry': 'ripples', 'anxiety': 'ripples', 'weariness-rest': 'stars', 'anger': 'mist', 'temptation': 'mist' };
 function rnd(seed){ let s = seed >>> 0; return () => { s = (s * 1664525 + 1013904223) >>> 0; return s / 4294967296; }; }
 export function drawLoopFx(c, S, tl){
   const { W, H } = S, fx = S.fx || MOOD_FX[S.mood] || 'dust', u = tl / LOOP_S, TAU = Math.PI * 2;

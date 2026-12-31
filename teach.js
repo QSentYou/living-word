@@ -1,5 +1,6 @@
-import {settingsRow as homeThemeRow} from './hometheme.js?v=0.1.107-559dcc20';
-import {themeSettingsSection} from './themes.js?v=0.1.107-559dcc20';
+import {settingsRow as homeThemeRow} from './hometheme.js?v=0.1.108-572b1b9c';
+import {themeSettingsSection} from './themes.js?v=0.1.108-572b1b9c';
+import {ensureAchievementsData,rewardsSettingsSection,handleRewardsClick} from './achievements.js?v=0.1.108-572b1b9c';
 let C=null;
 const E=s=>C.esc(s);
 const XC=back=>'<a class="xclose" href="'+back+'" aria-label="Close">'+C.I.x+'</a>';
@@ -39,7 +40,7 @@ function hookPreview(){document.addEventListener('click',e=>{
 
 
 /* ---- settings ---- */
-async function settings(){const sa=!!(C.standaloneOn&&C.standaloneOn()),sr=!!(C.startInReaderOn&&C.startInReaderOn());
+async function settings(){await ensureAchievementsData();const sa=!!(C.standaloneOn&&C.standaloneOn()),sr=!!(C.startInReaderOn&&C.startInReaderOn());
  const saRow='<div class="setrow'+(sa?' setrow-hi':'')+'"><div><b>Standalone Bible Mode</b><p class="dim">Distraction-free Bible reader with KJV &amp; BSB, search, notes, and tappable people and place names. Hides Home, Scenes, and the study sections.</p></div><button class="btn'+(sa?' gold':'')+'" data-tt="standalone" role="switch" aria-checked="'+(sa?'true':'false')+'">'+(sa?'On':'Off')+'</button></div>';
  const srRow='<div class="setrow"><div><b>Always open to Bible Reader</b><p class="dim">Open straight to your last-read Bible chapter on launch instead of Home. Home stays reachable anytime.</p></div><button class="btn'+(sr?' gold':'')+'" data-tt="startreader" role="switch" aria-checked="'+(sr?'true':'false')+'">'+(sr?'On':'Off')+'</button></div>';
  const closeHref=sa?'#/read/'+(window.LW_LS&&window.LW_LS.get('lw.last')||'Gen/1'):'#/' ;
@@ -48,7 +49,7 @@ async function settings(){const sa=!!(C.standaloneOn&&C.standaloneOn()),sr=!!(C.
  +'<div class="setrow"><div><b>Guide</b><p class="dim">Short help for each part of Living Word, and the welcome tour.</p></div><a class="btn" href="#/guide">Open the Guide</a></div>'
  + '<div class="setrow"><div><b>Scene effects</b><p class="dim">Subtle light, weather, and movement at the edges of scenes. Turned off automatically when Reduce Motion is on.</p></div><button class="btn" data-tt="scenefx" role="switch" aria-checked="'+((()=>{try{return localStorage.getItem('lw.sceneFx')!=='off'}catch(e){return true}})()?'true':'false')+'">'+((()=>{try{return localStorage.getItem('lw.sceneFx')!=='off'}catch(e){return true}})()?'On':'Off')+'</button></div>'+ '<div class="setrow"><div><b>Show landscape hint</b><p class="dim">In portrait, scenes suggest turning the phone sideways, the first 3 times only.</p></div><button class="btn" data-tt="landhint" role="switch" aria-checked="'+((()=>{try{return localStorage.getItem('lw.landHint')!=='off'}catch(e){return true}})()?'true':'false')+'">'+((()=>{try{return localStorage.getItem('lw.landHint')!=='off'}catch(e){return true}})()?'On':'Off')+'</button></div>'
  +'<div class="setrow"><div><b>Kids mode</b><p class="dim">On: scenes leave out the paintings of violent moments, and the sounds of those moments are muted. Scripture stays the full KJV. Off: the full adult experience.</p></div><button class="btn" data-tt="kids" role="switch" aria-checked="'+((()=>{try{return localStorage.getItem('lw.audience')!=='adult'}catch(e){return true}})()?'true':'false')+'">'+((()=>{try{return localStorage.getItem('lw.audience')!=='adult'}catch(e){return true}})()?'On':'Off')+'</button></div>'
- +homeThemeRow()))+'<p class="dim tiny">About: Hebrew letters in Strong\'s Hebrew entries are from the Open Scriptures Hebrew Bible Project (HebrewLexicon, HebrewStrong.xml), CC BY 4.0. Verse previews: tap any verse reference to see its text.</p><details class="credl" id="credl"><summary>Credits &amp; Licenses</summary><div class="credbody"></div></details></section>'}
+ +homeThemeRow()))+rewardsSettingsSection()+'<p class="dim tiny">About: Hebrew letters in Strong\'s Hebrew entries are from the Open Scriptures Hebrew Bible Project (HebrewLexicon, HebrewStrong.xml), CC BY 4.0. Verse previews: tap any verse reference to see its text.</p><details class="credl" id="credl"><summary>Credits &amp; Licenses</summary><div class="credbody"></div></details></section>'}
 
 function act(b){const a=b.dataset.tt;if(a==='scenefx'){try{if(localStorage.getItem('lw.sceneFx')==='off')localStorage.removeItem('lw.sceneFx');else localStorage.setItem('lw.sceneFx','off')}catch(e){}return settings()}
  if(a==='startreader'){const nx=!(C.startInReaderOn&&C.startInReaderOn());if(C.setStartInReader)C.setStartInReader(nx);C.toast(nx?'Opens to Bible Reader on launch':'Opens to Home on launch');return settings()}
@@ -57,7 +58,7 @@ function act(b){const a=b.dataset.tt;if(a==='scenefx'){try{if(localStorage.getIt
  if(a==='landhint'){try{if(localStorage.getItem('lw.landHint')==='off')localStorage.removeItem('lw.landHint');else localStorage.setItem('lw.landHint','off')}catch(e){}return settings()}}
 
 export function initTeach(ctx){C=ctx;hookPreview();
- document.addEventListener('click',e=>{const b=e.target.closest('[data-tt]');if(b)act(b)})}
+ document.addEventListener('click',e=>{const b=e.target.closest('[data-tt]');if(b){act(b);return}const rw=e.target.closest('[data-ach-rw]');if(rw&&handleRewardsClick(rw))settings()})}
 export async function teachRoute(p){if(p[0]==='settings'){await settings();return true}return false}
 export function settingsLink(){return '<a class="setlink" href="#/settings" aria-label="Settings">Settings</a>'}
 

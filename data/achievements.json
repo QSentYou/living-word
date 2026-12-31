@@ -1,0 +1,617 @@
+{
+  "version": 1,
+  "seals": [
+    "open-scroll",
+    "flame",
+    "dove",
+    "crown",
+    "lamp",
+    "ark",
+    "star",
+    "sheaf",
+    "harp",
+    "fish",
+    "tablets",
+    "cross",
+    "tent",
+    "sword-of-spirit",
+    "well",
+    "olive-branch",
+    "sunrise",
+    "mountain",
+    "shepherds-staff",
+    "book"
+  ],
+  "tracks": [
+    {
+      "id": "streak",
+      "title": "Reading Rhythm",
+      "subtitle": "Steady days spent in Scripture"
+    },
+    {
+      "id": "chapters",
+      "title": "Chapters Read",
+      "subtitle": "Walking through the 1,189 chapters"
+    },
+    {
+      "id": "books",
+      "title": "Books Completed",
+      "subtitle": "Whole books and Testaments finished"
+    },
+    {
+      "id": "scenes",
+      "title": "Scenes Watched",
+      "subtitle": "Scripture beheld in motion"
+    },
+    {
+      "id": "people",
+      "title": "People Met",
+      "subtitle": "Witnesses across the biblical story"
+    },
+    {
+      "id": "places",
+      "title": "Map Places",
+      "subtitle": "Lands where the Word unfolded"
+    },
+    {
+      "id": "study",
+      "title": "Study Desk",
+      "subtitle": "Gathering and sharing your notes"
+    },
+    {
+      "id": "shares",
+      "title": "Verses Shared",
+      "subtitle": "Sending Scripture to others"
+    },
+    {
+      "id": "feelings",
+      "title": "Feelings Explored",
+      "subtitle": "Meeting Scripture in every season"
+    },
+    {
+      "id": "votd",
+      "title": "Verse of the Day",
+      "subtitle": "Returning for daily bread"
+    }
+  ],
+  "bookGroups": {
+    "torah": [
+      "Gen",
+      "Exod",
+      "Lev",
+      "Num",
+      "Deut"
+    ],
+    "psalms": [
+      "Ps"
+    ],
+    "gospels": [
+      "Matt",
+      "Mark",
+      "Luke",
+      "John"
+    ],
+    "paul": [
+      "Rom",
+      "1Cor",
+      "2Cor",
+      "Gal",
+      "Eph",
+      "Phil",
+      "Col",
+      "1Thess",
+      "2Thess",
+      "1Tim",
+      "2Tim",
+      "Titus",
+      "Phlm"
+    ]
+  },
+  "rewards": [
+    {
+      "id": "ambience-candle",
+      "category": "ambience",
+      "title": "Candlelight Flicker",
+      "description": "A warm, gentle candle glow along the margins of the Bible Reader.",
+      "unlockedBy": "streak-3",
+      "mode": "candle"
+    },
+    {
+      "id": "ambience-dust",
+      "category": "ambience",
+      "title": "Golden Dust",
+      "description": "Slow-drifting motes of warm light while reading Scripture.",
+      "unlockedBy": "chapters-10",
+      "mode": "dust"
+    },
+    {
+      "id": "ambience-dawn",
+      "category": "ambience",
+      "title": "Dawn Rays",
+      "description": "Soft shafts of morning light across the Reader.",
+      "unlockedBy": "votd-7",
+      "mode": "rays"
+    },
+    {
+      "id": "ambience-stars",
+      "category": "ambience",
+      "title": "Abraham's Starfield",
+      "description": "Quiet night stars twinkling gently behind dark Reader themes.",
+      "unlockedBy": "book-torah",
+      "mode": "stars"
+    },
+    {
+      "id": "ambience-flame",
+      "category": "ambience",
+      "title": "Pentecost Flame Page-Turn",
+      "description": "A brief warm amber veil when turning from one chapter to the next.",
+      "unlockedBy": "book-gospels",
+      "mode": "flame-turn"
+    },
+    {
+      "id": "ambience-waters",
+      "category": "ambience",
+      "title": "Still-Waters Ripple",
+      "description": "A calm ripple of light as you reach the close of a chapter.",
+      "unlockedBy": "book-psalms",
+      "mode": "waters"
+    },
+    {
+      "id": "reveal-golden-ink",
+      "category": "share-reveal",
+      "revealId": "golden-ink",
+      "title": "Golden Ink Share Reveal",
+      "description": "Unveils shared verses in a sweep of burnished gold ink.",
+      "unlockedBy": "share-1"
+    },
+    {
+      "id": "reveal-cloud-parting",
+      "category": "share-reveal",
+      "revealId": "cloud-parting",
+      "title": "Cloud Parting Share Reveal",
+      "description": "Parts luminous clouds from the center to unveil shared Scripture.",
+      "unlockedBy": "feelings-3"
+    },
+    {
+      "id": "hero-fx-golden-hour",
+      "category": "home-hero",
+      "heroFxId": "golden-hour",
+      "title": "Golden Hour Drift",
+      "description": "Warm sunset rays and gentle embers for the Home scene of the day.",
+      "unlockedBy": "scenes-5"
+    },
+    {
+      "id": "hero-fx-starlit-watch",
+      "category": "home-hero",
+      "heroFxId": "starlit-watch",
+      "title": "Starlit Watch",
+      "description": "Quiet night-sky starlight for the Home scene of the day.",
+      "unlockedBy": "people-25"
+    },
+    {
+      "id": "hero-fx-living-waters",
+      "category": "home-hero",
+      "heroFxId": "living-waters",
+      "title": "Living Waters",
+      "description": "Soft shimmering water ripples for the Home scene of the day.",
+      "unlockedBy": "places-5"
+    },
+    {
+      "id": "fx-chapter-seal",
+      "category": "reader-fx",
+      "title": "Chapter-Complete Gold Seal",
+      "description": "A brief gold wax-seal stamp when you finish a chapter.",
+      "unlockedBy": "book-first"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "streak-3",
+      "track": "streak",
+      "title": "Steadfast Lamp",
+      "desc": "Read Scripture 3 days in a row.",
+      "verse": "Ps 119:105",
+      "seal": "lamp",
+      "badge": "3d",
+      "metric": "streak",
+      "target": 3,
+      "reward": "ambience-candle"
+    },
+    {
+      "id": "streak-7",
+      "track": "streak",
+      "title": "Sabbath Rhythm",
+      "desc": "Read Scripture 7 days in a row.",
+      "verse": "Josh 1:8",
+      "seal": "lamp",
+      "badge": "7d",
+      "metric": "streak",
+      "target": 7
+    },
+    {
+      "id": "streak-30",
+      "track": "streak",
+      "title": "Month in the Word",
+      "desc": "Read Scripture 30 days in a row.",
+      "verse": "Ps 1:2",
+      "seal": "flame",
+      "badge": "30d",
+      "metric": "streak",
+      "target": 30
+    },
+    {
+      "id": "streak-100",
+      "track": "streak",
+      "title": "Hundred Days of Light",
+      "desc": "Read Scripture 100 days in a row.",
+      "verse": "Col 3:16",
+      "seal": "flame",
+      "badge": "100d",
+      "metric": "streak",
+      "target": 100
+    },
+    {
+      "id": "streak-365",
+      "track": "streak",
+      "title": "Year of Devotion",
+      "desc": "Read Scripture 365 days in a row.",
+      "verse": "Ps 119:97",
+      "seal": "crown",
+      "badge": "365d",
+      "metric": "streak",
+      "target": 365
+    },
+    {
+      "id": "chapters-10",
+      "track": "chapters",
+      "title": "Opening the Scroll",
+      "desc": "Read 10 chapters of Scripture.",
+      "verse": "Luke 4:17",
+      "seal": "open-scroll",
+      "badge": "10",
+      "metric": "chapters",
+      "target": 10,
+      "reward": "ambience-dust"
+    },
+    {
+      "id": "chapters-50",
+      "track": "chapters",
+      "title": "Faithful Reader",
+      "desc": "Read 50 chapters of Scripture.",
+      "verse": "1 Tim 4:13",
+      "seal": "open-scroll",
+      "badge": "50",
+      "metric": "chapters",
+      "target": 50
+    },
+    {
+      "id": "chapters-250",
+      "track": "chapters",
+      "title": "Abundant Harvest",
+      "desc": "Read 250 chapters of Scripture.",
+      "verse": "Matt 13:23",
+      "seal": "sheaf",
+      "badge": "250",
+      "metric": "chapters",
+      "target": 250
+    },
+    {
+      "id": "chapters-all",
+      "track": "chapters",
+      "title": "Every Chapter Read",
+      "desc": "Read all 1,189 chapters of the Bible.",
+      "verse": "2 Tim 3:16",
+      "seal": "book",
+      "badge": "1189",
+      "metric": "chapters",
+      "target": 1189
+    },
+    {
+      "id": "book-first",
+      "track": "books",
+      "title": "First Book Completed",
+      "desc": "Read every chapter of any book of the Bible.",
+      "verse": "Rev 1:3",
+      "seal": "book",
+      "badge": "1",
+      "metric": "booksCount",
+      "target": 1,
+      "reward": "fx-chapter-seal"
+    },
+    {
+      "id": "book-torah",
+      "track": "books",
+      "title": "The Law of Moses",
+      "desc": "Complete all 5 books of the Torah.",
+      "verse": "Deut 31:26",
+      "seal": "tablets",
+      "badge": "Torah",
+      "metric": "group:torah",
+      "target": 5,
+      "reward": "ambience-stars"
+    },
+    {
+      "id": "book-psalms",
+      "track": "books",
+      "title": "Songs of David",
+      "desc": "Complete all 150 chapters of the Psalms.",
+      "verse": "Ps 150:6",
+      "seal": "harp",
+      "badge": "150",
+      "metric": "group:psalms",
+      "target": 150,
+      "reward": "ambience-waters"
+    },
+    {
+      "id": "book-gospels",
+      "track": "books",
+      "title": "The Four Gospels",
+      "desc": "Complete Matthew, Mark, Luke, and John.",
+      "verse": "John 20:31",
+      "seal": "cross",
+      "badge": "4",
+      "metric": "group:gospels",
+      "target": 4,
+      "reward": "ambience-flame"
+    },
+    {
+      "id": "book-paul",
+      "track": "books",
+      "title": "Letters of Paul",
+      "desc": "Complete all 13 epistles of Paul.",
+      "verse": "2 Tim 4:7",
+      "seal": "sword-of-spirit",
+      "badge": "13",
+      "metric": "group:paul",
+      "target": 13
+    },
+    {
+      "id": "book-ot",
+      "track": "books",
+      "title": "The Old Testament",
+      "desc": "Complete all 39 books of the Old Testament.",
+      "verse": "Luke 24:27",
+      "seal": "ark",
+      "badge": "OT",
+      "metric": "group:ot",
+      "target": 39
+    },
+    {
+      "id": "book-nt",
+      "track": "books",
+      "title": "The New Testament",
+      "desc": "Complete all 27 books of the New Testament.",
+      "verse": "Heb 8:6",
+      "seal": "fish",
+      "badge": "NT",
+      "metric": "group:nt",
+      "target": 27
+    },
+    {
+      "id": "book-bible",
+      "track": "books",
+      "title": "The Whole Counsel",
+      "desc": "Complete all 66 books of the Holy Bible.",
+      "verse": "Acts 20:27",
+      "seal": "crown",
+      "badge": "66",
+      "metric": "group:bible",
+      "target": 66
+    },
+    {
+      "id": "scenes-5",
+      "track": "scenes",
+      "title": "Witness to the Word",
+      "desc": "Watch 5 Living Word scenes to the end.",
+      "verse": "Ps 19:1",
+      "seal": "star",
+      "badge": "5",
+      "metric": "scenes",
+      "target": 5,
+      "reward": "hero-fx-golden-hour"
+    },
+    {
+      "id": "scenes-all",
+      "track": "scenes",
+      "title": "Every Scene Beheld",
+      "desc": "Watch every available Living Word scene.",
+      "verse": "Heb 12:1",
+      "seal": "star",
+      "badge": "All",
+      "metric": "scenes",
+      "target": "all"
+    },
+    {
+      "id": "people-25",
+      "track": "people",
+      "title": "Cloud of Witnesses",
+      "desc": "Open 25 People profiles.",
+      "verse": "Heb 12:1",
+      "seal": "shepherds-staff",
+      "badge": "25",
+      "metric": "people",
+      "target": 25,
+      "reward": "hero-fx-starlit-watch"
+    },
+    {
+      "id": "people-100",
+      "track": "people",
+      "title": "Generations of Faith",
+      "desc": "Open 100 People profiles.",
+      "verse": "Ps 145:4",
+      "seal": "shepherds-staff",
+      "badge": "100",
+      "metric": "people",
+      "target": 100
+    },
+    {
+      "id": "people-all",
+      "track": "people",
+      "title": "Every Name Remembered",
+      "desc": "Open every profile in the People directory.",
+      "verse": "Mal 3:16",
+      "seal": "tent",
+      "badge": "All",
+      "metric": "people",
+      "target": "all"
+    },
+    {
+      "id": "places-5",
+      "track": "places",
+      "title": "Footsteps of the Faithful",
+      "desc": "Visit 5 biblical places on the Map.",
+      "verse": "Gen 13:17",
+      "seal": "mountain",
+      "badge": "5",
+      "metric": "places",
+      "target": 5,
+      "reward": "hero-fx-living-waters"
+    },
+    {
+      "id": "places-25",
+      "track": "places",
+      "title": "Pilgrim of the Land",
+      "desc": "Visit 25 biblical places on the Map.",
+      "verse": "Ps 121:1",
+      "seal": "mountain",
+      "badge": "25",
+      "metric": "places",
+      "target": 25
+    },
+    {
+      "id": "places-all",
+      "track": "places",
+      "title": "Across the Promised Land",
+      "desc": "Visit every place on the Living Word Map.",
+      "verse": "Deut 11:24",
+      "seal": "tent",
+      "badge": "All",
+      "metric": "places",
+      "target": "all"
+    },
+    {
+      "id": "study-built-1",
+      "track": "study",
+      "title": "First Study Built",
+      "desc": "Create and build a study in the Study Desk.",
+      "verse": "2 Tim 2:15",
+      "seal": "open-scroll",
+      "badge": "1",
+      "metric": "studiesBuilt",
+      "target": 1
+    },
+    {
+      "id": "study-built-5",
+      "track": "study",
+      "title": "Diligent Student",
+      "desc": "Build 5 studies in the Study Desk.",
+      "verse": "Prov 2:4",
+      "seal": "sword-of-spirit",
+      "badge": "5",
+      "metric": "studiesBuilt",
+      "target": 5
+    },
+    {
+      "id": "study-exported",
+      "track": "study",
+      "title": "Shared Study",
+      "desc": "Export a study sheet or notes from Living Word.",
+      "verse": "Ezra 7:10",
+      "seal": "sheaf",
+      "badge": "1",
+      "metric": "studiesExported",
+      "target": 1
+    },
+    {
+      "id": "share-1",
+      "track": "shares",
+      "title": "Word Sent Forth",
+      "desc": "Share a verse from Living Word.",
+      "verse": "Isa 55:11",
+      "seal": "olive-branch",
+      "badge": "1",
+      "metric": "versesShared",
+      "target": 1,
+      "reward": "reveal-golden-ink"
+    },
+    {
+      "id": "share-10",
+      "track": "shares",
+      "title": "Bearer of Good News",
+      "desc": "Share 10 verses with others.",
+      "verse": "Rom 10:15",
+      "seal": "olive-branch",
+      "badge": "10",
+      "metric": "versesShared",
+      "target": 10
+    },
+    {
+      "id": "share-50",
+      "track": "shares",
+      "title": "Herald of Peace",
+      "desc": "Share 50 verses with others.",
+      "verse": "Isa 52:7",
+      "seal": "dove",
+      "badge": "50",
+      "metric": "versesShared",
+      "target": 50
+    },
+    {
+      "id": "feelings-3",
+      "track": "feelings",
+      "title": "Living Water",
+      "desc": "Explore 3 topics in What I'm Feeling.",
+      "verse": "John 4:14",
+      "seal": "well",
+      "badge": "3",
+      "metric": "feelings",
+      "target": 3,
+      "reward": "reveal-cloud-parting"
+    },
+    {
+      "id": "feelings-15",
+      "track": "feelings",
+      "title": "Heart Anchored in Truth",
+      "desc": "Explore 15 topics in What I'm Feeling.",
+      "verse": "Heb 6:19",
+      "seal": "well",
+      "badge": "15",
+      "metric": "feelings",
+      "target": 15
+    },
+    {
+      "id": "feelings-all",
+      "track": "feelings",
+      "title": "In Every Season",
+      "desc": "Explore every topic in What I'm Feeling.",
+      "verse": "Eccl 3:1",
+      "seal": "dove",
+      "badge": "All",
+      "metric": "feelings",
+      "target": "all"
+    },
+    {
+      "id": "votd-7",
+      "track": "votd",
+      "title": "Morning Mercies",
+      "desc": "Open the Verse of the Day on 7 different days.",
+      "verse": "Lam 3:23",
+      "seal": "sunrise",
+      "badge": "7d",
+      "metric": "votdDays",
+      "target": 7,
+      "reward": "ambience-dawn"
+    },
+    {
+      "id": "votd-30",
+      "track": "votd",
+      "title": "Daily Bread",
+      "desc": "Open the Verse of the Day on 30 different days.",
+      "verse": "Matt 6:11",
+      "seal": "sunrise",
+      "badge": "30d",
+      "metric": "votdDays",
+      "target": 30
+    }
+  ]
+}
