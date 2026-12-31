@@ -1,4 +1,5 @@
-import {loadTreeLinks,treeLink} from './treelinks.js?v=0.1.105-d60bdb13';
+import {SermonCard} from './sermoncard.js?v=0.1.106-a6b08ad6';
+import {loadTreeLinks,treeLink} from './treelinks.js?v=0.1.106-a6b08ad6';
 /* Live offline suggestions for universal Search and the Study Desk. */
 const V=new URL(import.meta.url).search;
 const esc=s=>String(s??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
@@ -12,7 +13,7 @@ const THUMBS={"gen-1-creation":"creation","gen-2-eden":"eden","gen-4-cain-abel":
 const ABBR={gen:'Gen',gn:'Gen',ex:'Exod',exo:'Exod',lev:'Lev',num:'Lev',dt:'Deut',deut:'Deut',ps:'Ps',psa:'Ps',psalm:'Ps',pss:'Ps',prov:'Prov',pr:'Prov',eccl:'Eccl',song:'Song',songs:'Song',isa:'Isa',jer:'Jer',ezek:'Ezek',dan:'Dan',obad:'Obad',mt:'Matt',matt:'Matt',mat:'Matt',mk:'Mark',mar:'Mark',lk:'Luke',lkj:'Luke',jn:'John',jhn:'John',joh:'John',ac:'Acts',act:'Acts',rom:'Rom',co:'1Cor',phil:'Phil',phl:'Phil',phlm:'Phlm',heb:'Heb',jas:'Jas',jm:'Jas',rev:'Rev',re:'Rev',apoc:'Rev'};
 ABBR.num='Num';
 const ICONS={book:'M4 4h6a3 3 0 0 1 2 1 3 3 0 0 1 2-1h6v15h-6a3 3 0 0 0-2 1 3 3 0 0 0-2-1H4z',ref:'M5 4h14v16H5zM8 9h8M8 13h8M8 16h5',verse:'M5 4h14v16H5zM8 9h8M8 13h8M8 16h5',person:'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21v-2a8 8 0 0 1 16 0v2',place:'M12 21s7-7 7-12a7 7 0 0 0-14 0c0 5 7 12 7 12zM12 12a3 3 0 1 0 0-6 3 3 0 0 0 0 6z',scene:'M4 4h16v16H4zM10 8l6 4-6 4z',topic:'M12 3l2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5z',feeling:'M12 20s-8-5-8-11a4.5 4.5 0 0 1 8-2.5A4.5 4.5 0 0 1 20 9c0 6-8 11-8 11z',recent:'M4 12a8 8 0 1 0 3-6.2M4 4v5h5M12 8v5l3 2'};
-const LABELS={book:'Book',ref:'Passage',verse:'Verse',person:'Person',place:'Place',scene:'Scene',topic:'Topic',feeling:'Feeling'};
+const LABELS={book:'Book',ref:'Passage',verse:'Verse',person:'Person',place:'Place',scene:'Scene',sermon:'Sermon',topic:'Topic',feeling:'Feeling'};
 let data=null,loading=null,verses=[],verseLoading=null,verseTr='';
 const bookKey=s=>{let n=norm(s);n=n.replace(/^(first|iii|ii|i|1st|2nd|3rd)\s+/,m=>({first:'1',i:'1','1st':'1',ii:'2','2nd':'2',iii:'3','3rd':'3'}[m.trim()]||m)+ ' ');return n.replace(/\s+/g,'')};
 function dist(a,b,max=2){
@@ -38,7 +39,7 @@ function entity(kind,title,sub,href,extra={}){
  return e;
 }
 async function load(){
- if(data){treeMap=await loadTreeLinks();return data;}
+ if(data){treeMap=await loadTreeLinks();await loadSuggestedSermons();return data;}
  if(!loading)loading=(async()=>{
   const [b,p,pl,sc,ix,fd,intro,rich]=await Promise.all([
    get('data/books.json',{books:[]}),get('data/people/catalog.json',[]),get('data/places.json',{places:[]}),get('data/scenes/index.json',[]),
@@ -54,6 +55,7 @@ async function load(){
   for(const x of fd.feelings||[])items.push(entity('feeling',x.label,'Feeling'+(x.refs?.[0]?' · '+labelRef(by,x.refs[0]):''),x.refs?.[0]?readRef(x.refs[0]):'#/search/'+encodeURIComponent(x.label),{feeling:x.id,aliases:[...arr(x.synonyms),...arr(x.phrases)]}));
   const outlines=new Map((rich.books||[]).map(x=>[x.book_id,x.structure_outline||[]]));
   data={books,by,items,outlines};
+  await loadSuggestedSermons();
   return data;
  })().finally(()=>{loading=null});
  return loading;
@@ -174,13 +176,38 @@ function matchEntity(e,q){
  return total/qs.length;
 }
 const STOP=new Set(['a','an','the','of','and','to','in','on','is','i']);
-const rank={book:1,person:2,place:2.5,topic:3,feeling:3,scene:3.5,verse:4};
+const rank={book:1,person:2,place:2.5,topic:3,feeling:3,scene:3.5,verse:4,sermon:3.6};
 function snippet(text,ts){
  const low=text.toLowerCase();let at=-1;
  for(const t of ts){const i=low.indexOf(t);if(i>=0&&(at<0||i<at))at=i}
  if(text.length<=115||at<45)return clip(text,115);
  let start=text.lastIndexOf(' ',Math.max(0,at-35));start=start<0?0:start+1;
  return '…'+clip(text.slice(start),114);
+}
+
+let sermonsLoading=null;
+function sermonsEnabled(){
+ if(document.body.classList.contains('standalone'))return false;
+ return store.get('lw.watchQA',false)===true||sermonFlag;
+}
+let sermonFlag=false;
+function loadSuggestedSermons(){
+ if(!data)return Promise.resolve();
+ if(sermonsLoading)return sermonsLoading;
+ sermonsLoading=(async()=>{
+  const flags=await get('data/flags.json',{});
+  sermonFlag=!!(flags&&flags.on&&flags.on['feature.watch']===true);
+  if(!sermonsEnabled()){sermonsLoading=null;return}
+  const [w,c]=await Promise.all([get('data/watch/index.json',{videos:[]}),get('data/watch/classics.json',{sermons:[]})]);
+  const add=(v,classic)=>{
+   if(!v||!v.id||!v.title||v.sample)return;
+   const by=classic?(v.preacher||''):(v.speaker||'');
+   data.items.push(entity('sermon',v.title,by||'Sermon',(classic?'#/watch/c/':'#/watch/')+encodeURIComponent(v.id),{id:v.id,aliases:[by],sermon:{id:v.id,title:v.title,speaker:v.speaker||'',preacher:v.preacher||''},classic}));
+  };
+  for(const v of (w&&w.videos)||[])add(v,false);
+  for(const v of (c&&c.sermons)||[])add(v,true);
+ })().catch(e=>{sermonsLoading=null;console.error(e)});
+ return sermonsLoading;
 }
 function search(query){
  if(!data)return [];
@@ -200,7 +227,7 @@ function search(query){
  }
  const scored=[],bm=new Map(bookMatches(query).map(x=>[x.b.id,x.score]));
  for(const e of data.items){
-  if(sa&&['person','place','scene'].includes(e.kind))continue;
+  if(sa&&['person','place','scene','sermon'].includes(e.kind))continue;
   let s=0;
   if(e.kind==='book'){
    if(bm.has(e.book))s=120-bm.get(e.book)*10;
@@ -208,7 +235,7 @@ function search(query){
   if(s)scored.push({e,s});
  }
  scored.sort((a,b)=>rank[a.e.kind]-rank[b.e.kind]||b.s-a.s||a.e.title.length-b.e.title.length);
- const counts={},limit={book:4,person:3,place:2,topic:3,feeling:3,scene:2};
+ const counts={},limit={book:4,person:3,place:2,topic:3,feeling:3,scene:2,sermon:3};
  for(const {e} of scored){
   const group=e.kind==='feeling'?'topic':e.kind;
   if((counts[group]||0)>=limit[e.kind])continue;
@@ -234,9 +261,16 @@ function search(query){
  }
  if(out.length<5&&q.length>=3&&!numericBook){
   for(const e of data.items){
-   if(sa&&['person','place','scene'].includes(e.kind))continue;
+   if(sa&&['person','place','scene','sermon'].includes(e.kind))continue;
    if(e.kind!=='book'&&q.split(' ').every(t=>(' '+e.body).includes(' '+t)))add(e);
    if(out.length>=8)break;
+  }
+ }
+ if(sermonsEnabled()){
+  const found=scored.filter(x=>x.e.kind==='sermon').slice(0,3).map(x=>x.e);
+  for(const e of found.reverse()){
+   if(out.includes(e))out.splice(out.indexOf(e),1);
+   out.unshift(e);
   }
  }
  return out.slice(0,10);
@@ -288,6 +322,14 @@ function suggestionTree(e){
  const id=href.slice('#/person/'.length);
  return treeLink(treeMap,id,e.title);
 }
+function sermonSuggestion(e){
+ const href=String(e.href||'');
+ if(!href.startsWith('#/watch/'))return '';
+ if(!data||!sermonsEnabled())return '';
+ const x=data.items.find(v=>v.kind==='sermon'&&v.href===href);
+ if(!x)return '';
+ return SermonCard(x.sermon,{layout:'suggestion',classic:x.classic,meta:x.sermon.speaker||x.sermon.preacher||''});
+}
 function render(list,q){
  items=list;active=-1;shownQuery=q;
  if(!treeRequested){treeRequested=true;loadTreeLinks().then(m=>{treeMap=m;if(input&&input.isConnected&&!panel.hidden)render(items,shownQuery)})}
@@ -295,7 +337,7 @@ function render(list,q){
  input.removeAttribute('aria-activedescendant');
  if(!list.length){panel.hidden=!q;if(q){panel.innerHTML='<div class="lwsg-empty">No suggestions yet</div>';}input.setAttribute('aria-expanded',String(!panel.hidden));position();return}
  const desk=input.id==='dksearch';
- panel.innerHTML=(!q?'<div class="lwsg-head">Recent searches</div>':'')+list.map((e,i)=>'<div class="lwsg-row'+(suggestionTree(e)?' lw-tree-suggestion':'')+'" id="lwsg-'+i+'"><button type="button" class="lwsg-main" role="option" aria-selected="false" data-go="'+i+'"><span class="lwsg-icon">'+icon(e)+'</span><span class="lwsg-text"><b>'+esc(e.title)+'</b><small>'+esc(e.kind==='recent'?e.sub:(e.kind==='book'||e.sub.startsWith((LABELS[e.kind]||'')+' · ' )?'':(LABELS[e.kind]||'')+' · ')+e.sub)+'</small></span></button>'+(desk&&addable(e)?'<button type="button" class="lwsg-add" data-add="'+i+'" aria-label="Add '+esc(e.title)+' to study" title="Add to study">+</button>':'')+'<button type="button" class="lwsg-fill" data-fill="'+i+'" aria-label="Fill search with '+esc(e.fill||e.title)+'">↖</button>'+suggestionTree(e)+'</div>').join('');
+ panel.innerHTML=(!q?'<div class="lwsg-head">Recent searches</div>':'')+list.map((e,i)=>'<div class="lwsg-row'+(suggestionTree(e)?' lw-tree-suggestion':'')+'" id="lwsg-'+i+'"><button type="button" class="lwsg-main" role="option" aria-selected="false" data-go="'+i+'">'+(sermonSuggestion(e)||('<span class="lwsg-icon">'+icon(e)+'</span><span class="lwsg-text"><b>'+esc(e.title)+'</b><small>'+esc(e.kind==='recent'?e.sub:(e.kind==='book'||e.sub.startsWith((LABELS[e.kind]||'')+' · ' )?'':(LABELS[e.kind]||'')+' · ')+e.sub)+'</small></span>'))+'</button>'+(desk&&addable(e)?'<button type="button" class="lwsg-add" data-add="'+i+'" aria-label="Add '+esc(e.title)+' to study" title="Add to study">+</button>':'')+'<button type="button" class="lwsg-fill" data-fill="'+i+'" aria-label="Fill search with '+esc(e.fill||e.title)+'">↖</button>'+suggestionTree(e)+'</div>').join('');
  panel.hidden=false;input.setAttribute('aria-expanded','true');
  if(desk)input.closest('.dksearch')?.classList.add('lwsg-desk-open');
  position();

@@ -289,7 +289,7 @@
       "id": "gh-011",
       "order": 11,
       "section": "prologue-infancy",
-      "title": "Circumcision and Presentation of Jesus in the Temple",
+      "title": "Circumcision and Dedication of Jesus in the Temple",
       "setting": "Jerusalem",
       "tags": [
         "temple",
@@ -489,7 +489,7 @@
         ],
         "John": null
       },
-      "note": "Matthew and Luke present the second and third temptations in reversed order; Mark gives a brief summary."
+      "note": "Matthew and Luke show the second and third temptations in reversed order; Mark gives a brief summary."
     },
     {
       "id": "gh-020",
@@ -714,7 +714,7 @@
       "id": "gh-030",
       "order": 30,
       "section": "galilean-early",
-      "title": "Jesus Preaches and Is Rejected at Nazareth",
+      "title": "Jesus Proclaims and Is Rejected at Nazareth",
       "setting": "Nazareth",
       "tags": [
         "synagogue",
@@ -810,11 +810,11 @@
       "id": "gh-034",
       "order": 34,
       "section": "galilean-early",
-      "title": "Preaching Tour Through Galilee",
+      "title": "Teaching Tour Through Galilee",
       "setting": "Galilee",
       "tags": [
         "prayer",
-        "preaching",
+        "proclamation",
         "healing"
       ],
       "parallels": {

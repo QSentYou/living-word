@@ -359,7 +359,7 @@
     ]
    },
    "author": {
-    "statement": "Much of the book is presented as words the LORD spoke to Moses; tradition credits Moses with writing it.",
+    "statement": "Much of the book is shown as words the LORD spoke to Moses; tradition credits Moses with writing it.",
     "basis": "traditional",
     "cites": [
      {
@@ -545,7 +545,7 @@
     ]
    },
    "author": {
-    "statement": "The book presents itself as Moses' words; its last chapter records his death.",
+    "statement": "The book appears as Moses' words; its last chapter records his death.",
     "basis": "text",
     "cites": [
      {
@@ -1893,7 +1893,7 @@
    "section": "wisdom",
    "chapters": 12,
    "simple": {
-    "text": "Ecclesiastes, in the voice of 'the Preacher', weighs life 'under the sun' and concludes: fear God and keep His commandments.",
+    "text": "Ecclesiastes, in the voice of 'the Teacher', weighs life 'under the sun' and concludes: fear God and keep His commandments.",
     "cites": [
      {
       "src": "kjv",
@@ -1918,7 +1918,7 @@
     ]
    },
    "author": {
-    "statement": "The writer calls himself the Preacher, 'son of David, king in Jerusalem'.",
+    "statement": "The writer calls himself the Teacher, 'son of David, king in Jerusalem'.",
     "basis": "text",
     "cites": [
      {
@@ -1937,7 +1937,7 @@
     "views": [
      {
       "label": "Traditional view",
-      "summary": "Solomon is the Preacher, as the opening implies. Archer (1964) defends Solomon, though many conservatives disagree.",
+      "summary": "Solomon is the Teacher, as the opening implies. Archer (1964) defends Solomon, though many conservatives disagree.",
       "cites": [
        {
         "src": "kjv",
@@ -1961,7 +1961,7 @@
      },
      {
       "label": "Many modern scholars",
-      "summary": "It dates from the mid-3rd century BC; presenting Solomon as author is a literary device.",
+      "summary": "It dates from the mid-3rd century BC; depicting Solomon as author is a literary device.",
       "cites": [
        {
         "src": "wiki-authorship",
@@ -2185,7 +2185,7 @@
     ]
    },
    "author": {
-    "statement": "The book presents Jeremiah's words, and tells of his scribe Baruch writing them down at his dictation.",
+    "statement": "The book shows Jeremiah's words, and tells of his scribe Baruch writing them down at his dictation.",
     "basis": "text",
     "cites": [
      {
@@ -2353,7 +2353,7 @@
     ]
    },
    "author": {
-    "statement": "The book presents itself as the words of Ezekiel, a priest in exile.",
+    "statement": "The book appears as the words of Ezekiel, a priest in exile.",
     "basis": "text",
     "cites": [
      {
@@ -2440,13 +2440,13 @@
     ]
    },
    "author": {
-    "statement": "The book presents itself as the work of Daniel, an exile at the Babylonian court.",
+    "statement": "The book appears as the work of Daniel, an exile at the Babylonian court.",
     "basis": "text",
     "cites": [
      {
       "src": "wiki-authorship",
       "loc": "Daniel",
-      "check": "presents itself as the work of a prophet named Daniel who lived during the 6th century BCE"
+      "check": "appears as the work of a prophet named Daniel who lived during the 6th century BCE"
      },
      {
       "src": "kjv",
@@ -3173,7 +3173,7 @@
    "section": "gospels",
    "chapters": 28,
    "simple": {
-    "text": "Matthew presents Jesus as the son of David who fulfils the Scriptures, and gathers His teaching into long discourses such as the Sermon on the Mount.",
+    "text": "Matthew shows Jesus as the son of David who fulfils the Scriptures, and gathers His teaching into long discourses such as the Sermon on the Mount.",
     "cites": [
      {
       "src": "kjv",
@@ -3310,7 +3310,7 @@
     "views": [
      {
       "label": "Traditional view",
-      "summary": "Mark, Peter's companion, wrote it, drawing on Peter's preaching (tradition from Papias; Easton agrees). Guthrie (1990) judges the tradition of Mark's authorship challenged but not disproved.",
+      "summary": "Mark, Peter's companion, wrote it, drawing on Peter's message (tradition from Papias; Easton agrees). Guthrie (1990) judges the tradition of Mark's authorship challenged but not disproved.",
       "cites": [
        {
         "src": "wiki-authorship",
@@ -3334,7 +3334,7 @@
      },
      {
       "label": "Many modern scholars",
-      "summary": "The author is anonymous; some argue its varied sources tell against the tradition that it rests on Peter's preaching.",
+      "summary": "The author is anonymous; some argue its varied sources tell against the tradition that it rests on Peter's message.",
       "cites": [
        {
         "src": "wiki-authorship",
@@ -3460,7 +3460,7 @@
    "section": "gospels",
    "chapters": 21,
    "simple": {
-    "text": "John presents Jesus as the Word made flesh through signs and long discourses, written so that readers may believe and have life.",
+    "text": "John shows Jesus as the Word made flesh through signs and long discourses, written so that readers may believe and have life.",
     "cites": [
      {
       "src": "kjv",
@@ -4240,7 +4240,7 @@
      }
     ],
     "disputed": true,
-    "disputeNote": "Scholars debate whether Paul wrote the Pastoral letters (1–2 Timothy and Titus).",
+    "disputeNote": "Scholars debate whether Paul wrote the letters to Timothy and Titus (1–2 Timothy and Titus).",
     "views": [
      {
       "label": "Traditional view",
@@ -4257,7 +4257,7 @@
        },
        {
         "src": "guthrie-nti",
-        "loc": "Pastorals",
+        "loc": "1\u20132 Timothy and Titus",
         "check": "most reasonable to suppose that the early church was right"
        }
       ],
@@ -4267,7 +4267,7 @@
      },
      {
       "label": "Most critical scholars",
-      "summary": "The three Pastoral letters probably share one author, whom most historical-critical scholars think was someone other than Paul.",
+      "summary": "The three letters to Timothy and Titus probably share one author, whom most historical-critical scholars think was someone other than Paul.",
       "cites": [
        {
         "src": "wiki-authorship",
@@ -4306,7 +4306,7 @@
      {
       "src": "kjv",
       "ref": "2Tim.4.2",
-      "check": "Preach the word"
+      "check": "Proclaim the word"
      },
      {
       "src": "kjv",
@@ -4326,7 +4326,7 @@
      }
     ],
     "disputed": true,
-    "disputeNote": "Scholars debate whether Paul wrote the Pastoral letters (1–2 Timothy and Titus).",
+    "disputeNote": "Scholars debate whether Paul wrote the letters to Timothy and Titus (1–2 Timothy and Titus).",
     "views": [
      {
       "label": "Traditional view",
@@ -4343,7 +4343,7 @@
        },
        {
         "src": "guthrie-nti",
-        "loc": "Pastorals",
+        "loc": "1\u20132 Timothy and Titus",
         "check": "most reasonable to suppose that the early church was right"
        }
       ],
@@ -4353,7 +4353,7 @@
      },
      {
       "label": "Most critical scholars",
-      "summary": "The three Pastoral letters probably share one author, whom most historical-critical scholars think was someone other than Paul.",
+      "summary": "The three letters to Timothy and Titus probably share one author, whom most historical-critical scholars think was someone other than Paul.",
       "cites": [
        {
         "src": "wiki-authorship",
@@ -4412,7 +4412,7 @@
      }
     ],
     "disputed": true,
-    "disputeNote": "Scholars debate whether Paul wrote the Pastoral letters (1–2 Timothy and Titus).",
+    "disputeNote": "Scholars debate whether Paul wrote the letters to Timothy and Titus (1–2 Timothy and Titus).",
     "views": [
      {
       "label": "Traditional view",
@@ -4429,7 +4429,7 @@
        },
        {
         "src": "guthrie-nti",
-        "loc": "Pastorals",
+        "loc": "1\u20132 Timothy and Titus",
         "check": "most reasonable to suppose that the early church was right"
        }
       ],
@@ -4439,7 +4439,7 @@
      },
      {
       "label": "Most critical scholars",
-      "summary": "The three Pastoral letters probably share one author, whom most historical-critical scholars think was someone other than Paul.",
+      "summary": "The three letters to Timothy and Titus probably share one author, whom most historical-critical scholars think was someone other than Paul.",
       "cites": [
        {
         "src": "wiki-authorship",

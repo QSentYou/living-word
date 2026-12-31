@@ -1,4 +1,5 @@
-import {loadTreeLinks,treeLink} from './treelinks.js?v=0.1.105-d60bdb13';
+import {SermonCard} from './sermoncard.js?v=0.1.106-a6b08ad6';
+import {loadTreeLinks,treeLink} from './treelinks.js?v=0.1.106-a6b08ad6';
 /* 0.1.78 Find It in the Bible: offline smart search over the curated index, Nave's, Easton's, scenes, people, places and KJV/BSB verses. */
 const CATL={feeling:'Feeling','dream':'Dream & Symbol',situation:'Life Situation',question:'Question'};
 const CHIPS=['Anxious','Dreams & symbols','Idolatry','Forgiveness','Grief','Marriage','Strength'];
@@ -279,7 +280,7 @@ export function createFindIt(C){
   G.topics=section('topics','Topics',topicHTML);
   G.words=section('words','Words',wordsHTML);
   G.timeline=section('timeline','Timeline',tl.map(e=>row(e.refs&&e.refs.length?readHref(e.refs[0]):'#/timeline',e.name,[e.label,'Timeline'].filter(Boolean).join(' · '))).join('')+(tl.length?'<a class="usrow" href="#/timeline"><b>Open Timeline</b></a>':''));
-  G.sermons=section('sermons','Sermons',sers.map(v=>row(v.href,v.title,v.by||'')).join(''));
+  G.sermons=section('sermons','Sermons',sers.map(v=>SermonCard(v,{layout:'row',classic:v.href.startsWith('#/watch/c/'),href:v.href,meta:v.by||''})).join(''));
   G.notes=section('notes','Study Desk &amp; Notes',ns.map(n=>row(n.href,n.title,clip([n.text,n.sub].filter(Boolean).join(' · '),160))).join(''));
 
   let order=['verses','people','places','scenes','words','topics','timeline','sermons','notes','feelings'];

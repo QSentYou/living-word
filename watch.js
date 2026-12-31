@@ -1,3 +1,4 @@
+import {SermonCard} from './sermoncard.js?v=0.1.106-a6b08ad6';
 /* 0.1.53 Watch sermon hub (mechanics). Behind flag feature.watch (off on the live site). Data: data/watch/index.json (docs/WATCH-PACK-FORMAT.md).
    Player: official YouTube embed only (https://www.youtube-nocookie.com/embed/<id>), never rehosted or downloaded. No YouTube JS API, no third-party scripts. */
 let C=null,D=null,loading=null;
@@ -14,7 +15,7 @@ const byId=id=>(D||[]).find(v=>v.id===id);
 /* 0.1.57: classic sermons (public-domain text and audio, opened on their source sites) */
 let CL=null;async function loadCL(){if(CL)return CL;try{const r=await fetch('data/watch/classics.json');CL=r.ok?((await r.json()).sermons||[]):[]}catch(e){CL=[]}return CL}
 const TYPE={lecture:'Lecture',class:'Class'};const typeTag=v=>TYPE[v.type]?'<i class="wtype">'+TYPE[v.type]+'</i>':'';const dispTag=v=>v.disputed?'<i class="wdisp">Disputed</i>':'';
-const ccard=c=>'<a class="wcard wclassic" href="#/watch/c/'+E(c.id)+'"><span class="wthumb" aria-hidden="true">'+PLAY+'</span><b>'+E(c.title)+'</b><small>'+[c.preacher,c.year].filter(Boolean).map(E).join(' \u00b7 ')+'</small>'+dispTag(c)+'</a>';
+const ccard=c=>SermonCard(c,{classic:true,className:"wclassic"});
 async function classic(id){const L=await loadCL();const c=L.find(x=>x.id===id);if(!c){location.replace('#/watch');return}
  const refs=(c.passages||[]).map(p=>E(p.asPrinted||p.ref)).join('; ');const ex=u=>/^https:\/\//.test(u||'')?E(u):'';
  C.view.innerHTML='<section class="page watchv wcl"><a class="xclose" href="#/watch" aria-label="Close">'+C.I.x+'</a>'+C.top()+'<p class="eyebrow">Classic sermon'+(c.disputed?' \u00b7 Disputed':'')+'</p><h1 class="ptitle">'+E(c.title)+'</h1><p class="dim">'+[c.preacher,c.year,c.tradition].filter(Boolean).map(E).join(' \u00b7 ')+'</p>'+(refs?'<p class="wrefs">'+refs+'</p>':'')+(c.disputed&&c.disputedNote?'<p class="dim small">'+E(c.disputedNote)+'</p>':'')
@@ -30,8 +31,7 @@ const refText=v=>(v.refs||[]).map(r=>{const c=r[1];const cs=Array.isArray(c)?((r
 const dateText=v=>v.date?(v.approx?'about ':'')+v.date:'';
 const meta=v=>[v.speaker,dateText(v),v.duration].filter(Boolean).map(E).join(' \u00b7 ');
 const later=()=>g('lw.watchLater',[]),cont=()=>g('lw.watchCont',[]);
-const PLAY='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';
-function card(v,wide){return '<a class="wcard'+(wide?' wide':'')+'" href="#/watch/'+E(v.id)+'"><span class="wthumb" aria-hidden="true">'+PLAY+'</span><b>'+E(v.title)+'</b><small>'+meta(v)+'</small>'+typeTag(v)+dispTag(v)+(v.sample?'<i class="wsample">Sample</i>':'')+'</a>'}
+function card(v,wide){return SermonCard(v,{className:wide?"wide":""})}
 function row(title,list,empty){if(!list.length&&!empty)return '';return '<section class="wrow"><h2 class="h2">'+E(title)+'</h2>'+(list.length?'<div class="wstrip">'+list.map(v=>card(v)).join('')+'</div>':'<p class="dim wempty">'+E(empty)+'</p>')+'</section>'}
 function groups(list,key){const m=new Map();list.forEach(v=>{const ks=key(v)||[];(Array.isArray(ks)?ks:[ks]).forEach(k=>{if(!k)return;if(!m.has(k))m.set(k,[]);m.get(k).push(v)})});return m}
 function groupRows(title,m){if(!m.size)return '';let h='<h2 class="h2 wsec">'+E(title)+'</h2>';for(const [k,l] of m)h+=row(k,l);return h}
@@ -40,10 +40,10 @@ async function hub(){await load();const V=D,L=later().map(byId).filter(Boolean),
  let h='<section class="page watchp">'+C.top()+'<p class="eyebrow">Watch</p><h1 class="ptitle">Sermons</h1>';
  if(!V.length){h+='<p class="dim">Sermons are coming soon.</p></section>';C.view.innerHTML=h;return}
  if(V.some(v=>v.sample))h+='<p class="wnote">Sample entries for testing. These are placeholders, not real sermons.</p>';
- const sod=dayPick();h+='<a class="wsod" href="#/watch/'+E(sod.id)+'"><span class="wthumb" aria-hidden="true">'+PLAY+'</span><span><small class="eyebrow">Sermon of the day</small><b>'+E(sod.title)+'</b><small>'+meta(sod)+'</small></span></a>';
+ const sod=dayPick();h+=SermonCard(sod,{layout:'day',label:'Sermon of the day'});
  h+=row('Continue watching',K,'Nothing watched yet. Open a sermon and it will appear here.');
  h+=row('Watch later',L,'Nothing saved yet. Use Watch later on a sermon to keep it here.');
- h+=groupRows('Pastors',groups(V.filter(v=>v.kind!=='classic'),v=>v.speaker));
+ h+=groupRows('Teachers',groups(V.filter(v=>v.kind!=='classic'),v=>v.speaker));
  {const CLs=await loadCL();if(CLs.length)h+='<h2 class="h2 wsec">Classic sermons</h2><section class="wrow"><div class="wstrip">'+CLs.map(ccard).join('')+'</div></section>'}
  h+=groupRows('Topics',groups(V,v=>v.topics));
  C.view.innerHTML=h+'</section>';document.title='Watch \u00b7 Living Word'}
@@ -66,24 +66,12 @@ async function exportNotes(fmt){await load();const o=notes();const ids=Object.ke
  const L=['Living Word: sermon notes',''];ids.forEach(id=>{const v=byId(id)||{};L.push((v.title||id)+(v.speaker?' ('+v.speaker+')':''));L.push(o[id]);L.push('')});dl(L.join('\n'),'text/plain','living-word-sermon-notes.txt')}
 export async function watchRoute(p){if(!watchOn()){C.view.innerHTML='<section class="page">'+C.top()+'<p class="dim" style="padding-top:40px">Watch is not available yet.</p></section>';return}
  if(p[1]==='c'&&p[2])await classic(decodeURIComponent(p[2]));else if(p[1])await player(decodeURIComponent(p[1]));else await hub()}
-/* Home sermon thumbnail: max resolution, then standard thumbnail, otherwise the existing dark box. */
-function homeThumb(box,id){
- if(!box||!VID.test(id||''))return;
- const img=new Image();img.alt='';img.decoding='async';img.className='wthumbimg';
- let fallback=false;
- const set=kind=>{img.src='https://i.ytimg.com/vi/'+encodeURIComponent(id)+'/'+kind+'.jpg'};
- const fail=()=>{if(!fallback){fallback=true;set('hqdefault')}else{img.onload=img.onerror=null;img.remove()}};
- img.onload=()=>{if(img.naturalWidth<=120){fail();return}box.prepend(img)};
- img.onerror=fail;
- set('maxresdefault');
-}
 /* Home card */
 export async function homeCard(){if(!watchOn())return;await load();if(!D.length)return;const home=location.hash||'#/';if(home!=='#/'&&home!=='#')return;const v=dayPick();const host=C.view.querySelector('a.votd');if(!host||C.view.querySelector('.wsod'))return;
- host.insertAdjacentHTML('afterend','<a class="wsod whomesod" href="#/watch/'+E(v.id)+'"><span class="wthumb" aria-hidden="true">'+PLAY+'</span><span><small class="eyebrow">Sermon of the day'+(v.sample?' \u00b7 Sample':'')+'</small><b>'+E(v.title)+'</b><small>'+meta(v)+'</small></span></a>');
- homeThumb(C.view.querySelector('.whomesod .wthumb'),v.id)}
+ host.insertAdjacentHTML('afterend',SermonCard(v,{layout:'day',className:'whomesod',label:'Sermon of the day'+(v.sample?' · Sample':'')}));}
 /* Reader button, only when a sermon matches this chapter */
 export async function readerButton(b,c){if(!watchOn())return;await load();const m=D.filter(v=>matches(v,b,c));if(!m.length)return;if(!location.hash.startsWith('#/read/'))return;
- dispatchEvent(new CustomEvent('lw-reader-watch',{detail:{b,c:+c,html:'<a class="rtlink wread" href="#/watch/chapter/'+E(b)+'/'+(+c)+'">'+PLAY+'Watch on this passage'+(m.length>1?' ('+m.length+')':'')+'</a>'}}))}
+ dispatchEvent(new CustomEvent('lw-reader-watch',{detail:{b,c:+c,html:SermonCard(m[0],{layout:'row',className:'wread',href:'#/watch/chapter/'+encodeURIComponent(b)+'/'+(+c),label:'Watch on this passage'+(m.length>1?' · '+m.length+' sermons':'')})}}))}
 async function chapterList(b,c){await load();const m=D.filter(v=>matches(v,b,c));if(!m.length){location.replace('#/read/'+b+'/'+c);return}
  if(m.length===1){location.replace('#/watch/'+m[0].id);return}
  C.view.innerHTML='<section class="page watchp"><a class="xclose" href="#/read/'+E(b)+'/'+(+c)+'" aria-label="Close">'+C.I.x+'</a>'+C.top()+'<p class="eyebrow">Watch on this passage</p><h1 class="ptitle">'+E(C.refLabel(b,+c))+'</h1><div class="wgrid">'+m.map(v=>card(v,1)).join('')+'</div></section>'}

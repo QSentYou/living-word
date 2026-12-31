@@ -1756,7 +1756,7 @@
    ],
    "easton": "Lord’s Supper",
    "disputed": true,
-   "disputeNote": "Churches differ on how Christ is present in the Supper.",
+   "disputeNote": "Churches differ on how Christ is with us in the Supper.",
    "views": [
     {
      "label": "Roman Catholic",
@@ -1771,12 +1771,12 @@
     },
     {
      "label": "Lutheran",
-     "summary": "Christ's body and blood are truly present and are given to those who eat (Augsburg Confession, article 10).",
+     "summary": "Christ's body and blood are truly here and are given to those who eat (Augsburg Confession, article 10).",
      "cites": [
       {
        "src": "augsburg",
        "loc": "Article X",
-       "check": "the Body and Blood of Christ are truly present"
+       "check": "the Body and Blood of Christ are truly here"
       }
      ]
     },
@@ -2137,7 +2137,7 @@
     },
     {
      "label": "Amillennial",
-     "summary": "The thousand years is a symbolic picture of Christ's present reign through the church, not a future earthly reign.",
+     "summary": "The thousand years is a symbolic picture of Christ's current reign through the church, not a future earthly reign.",
      "cites": [
       {
        "src": "wiki-millennialism",
@@ -2825,7 +2825,7 @@
    "term": "Sacrifice",
    "category": "practice",
    "simple": {
-    "text": "A sacrifice is an offering made to God. Hebrews presents Israel's sacrifices as a shadow of Christ's once-for-all sacrifice of Himself.",
+    "text": "A sacrifice is an offering made to God. Hebrews shows Israel's sacrifices as a shadow of Christ's once-for-all sacrifice of Himself.",
     "cites": [
      {
       "src": "easton",
@@ -3293,7 +3293,7 @@
      {
       "src": "webster1913",
       "loc": "Transliteration",
-      "check": "by means of the characters of another alphabet"
+      "check": "by means of the people of another alphabet"
      },
      {
       "src": "strongs",
@@ -3379,7 +3379,7 @@
    "term": "Typology",
    "category": "method",
    "simple": {
-    "text": "Typology is the study of types: people, events or things in Scripture that the New Testament presents as pictures pointing ahead, often to Christ.",
+    "text": "Typology is the study of types: people, events or things in Scripture that the New Testament shows as pictures pointing ahead, often to Christ.",
     "cites": [
      {
       "src": "webster1913",
