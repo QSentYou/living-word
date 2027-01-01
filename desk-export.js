@@ -1,4 +1,4 @@
-import { formatDate, prepareOutput, scriptureRef, fillTokens, validFill, emitStudy } from './desk-common.js?v=0.1.140-1bd7c1c8';
+import { formatDate, prepareOutput, scriptureRef, fillTokens, validFill, emitStudy } from './desk-common.js?v=0.1.141-22d6d5e2';
 /* Living Word — Study Desk Client-Side Export Engine (PDF 1.4 + 1080x1350 Images)
  * Zero app branding/watermarks/URLs/ads in exported artifacts.
  */

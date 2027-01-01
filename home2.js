@@ -1,6 +1,6 @@
 /* Home epic redesign (feat/home-epic). Dresses the existing Home (.hh2) after app.js renders it.
    Reuses the shared living-scene FX engine (livingfx.js drawLoopFx) + the feelings Dawn-break reveal (LW_FEEL.REVEALS.dawn). Existing art only. */
-import { drawLoopFx } from './livingfx.js?v=0.1.140-1bd7c1c8';
+import { drawLoopFx } from './livingfx.js?v=0.1.141-22d6d5e2';
 const ls = { get(k){ try { return localStorage.getItem(k) } catch (e) { return null } }, set(k, v){ try { localStorage.setItem(k, v) } catch (e) {} } };
 const reduced = () => { try { return matchMedia('(prefers-reduced-motion: reduce)').matches } catch (e) { return false } };
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -155,15 +155,68 @@ async function shareVotd(a){
  try { const t = document.createElement('textarea'); t.value = text; t.setAttribute('readonly', ''); t.style.cssText = 'position:fixed;opacity:0'; document.body.appendChild(t); t.select(); const ok = document.execCommand('copy'); t.remove(); toast(ok ? 'Verse copied' : 'Sharing is not available here') } catch (e) { toast('Sharing is not available here') }
 }
 
+/* Keep the key subject between the Home title and the Verse of the Day. */
+let focalData = {};
+const portraitHero = () => matchMedia('(orientation: portrait)').matches;
+function heroImage(art) {
+ const f = focalData[art[0]];
+ if (f && f.portrait && portraitHero()) return { src: f.portrait.src, ...f.portrait };
+ return f ? { src: art[0], ...f } : null;
+}
+function heroImageSrc(src) {
+ return src + (src === 'art/noah/n10-rainbow-r32.jpg' ? '?v=02149ca8' : '');
+}
+function heroZone(hero) {
+ const h = hero.getBoundingClientRect(), title = hero.querySelector('.h2brand'), card = hero.querySelector('a.h2votd');
+ const top = title ? title.getBoundingClientRect().bottom - h.top + 6 : 0;
+ const bottom = card ? card.getBoundingClientRect().top - h.top - 6 : h.height;
+ return { left: 8, top, right: h.width - 8, bottom };
+}
+function fitHero(hero, f) {
+ const img = hero.querySelector('.h2art img'), W = img.offsetWidth, H = img.offsetHeight;
+ if (!f || !W || !H) return null;
+ const h = hero.getBoundingClientRect();
+ // Account for the art layer's offset without including animated transforms.
+ const art = img.parentElement;
+ const ox = art.offsetLeft - hero.clientLeft, oy = art.offsetTop - hero.clientTop;
+ const scale = Math.max(W / f.width, H / f.height), dw = f.width * scale, dh = f.height * scale;
+ const [x, y, w, ht] = f.face, z = heroZone(hero);
+ function axis(size, disp, start, extent, lo, hi, offset) {
+  const rendered = extent * disp;
+  if (hi - lo < rendered) return null;
+  const center = (lo + hi) / 2;
+  const desired = center - (start + extent / 2) * disp - offset;
+  if (Math.abs(size - disp) < .5) {
+   const actual = offset + start * disp;
+   return actual >= lo - .1 && actual + rendered <= hi + .1 ? 50 : null;
+  }
+  const positions = [];
+  // object-position percentage: offset = (container - rendered image) * position.
+  const min = lo - offset - start * disp, max = hi - offset - (start + extent) * disp;
+  const limit = size - disp;
+  const a = Math.min(0, limit), b = Math.max(0, limit);
+  const low = Math.max(min, a), high = Math.min(max, b);
+  if (low > high + .1) return null;
+  const chosen = Math.max(low, Math.min(high, desired));
+  return Math.max(0, Math.min(100, chosen / limit * 100));
+ }
+ const px = axis(W, dw, x, w, z.left, z.right, ox);
+ const py = axis(H, dh, y, ht, z.top, z.bottom, oy);
+ return px == null || py == null ? null : px.toFixed(2) + '% ' + py.toFixed(2) + '%';
+}
+
 /* ---------- build ---------- */
 let building = null;
 async function dress(hh){
  if (hh.dataset.h2) return; hh.dataset.h2 = '1';
  const votd = hh.querySelector('a.votd'), hcont = hh.querySelector('.hcont'), hubs = hh.querySelector('nav.hubs'), hmode = hh.querySelector('.hmode');
  if (!votd || !hubs) return;
- const art = ART[dayNum() % ART.length];
+ const fd = await j('data/hero-focal.json' + new URL(import.meta.url).search);
+ if (!hh.isConnected || !votd.isConnected) { delete hh.dataset.h2; return }
+ focalData = fd && fd.images || {};
+ let art = ART[dayNum() % ART.length];
  const hero = document.createElement('div'); hero.className = 'h2hero';
- hero.innerHTML = '<div class="h2art" aria-hidden="true"><img src="' + art[0] + (art[0]==='art/noah/n10-rainbow-r32.jpg'?'?v=02149ca8':'') + '" alt="" decoding="async" fetchpriority="high"></div><canvas class="h2fx" aria-hidden="true"></canvas><div class="h2scrim" aria-hidden="true"></div>'
+ hero.innerHTML = '<div class="h2art" aria-hidden="true"><img src="' + heroImageSrc((heroImage(art) || {src:art[0]}).src) + '" alt="" decoding="async" fetchpriority="high"></div><canvas class="h2fx" aria-hidden="true"></canvas><div class="h2scrim" aria-hidden="true"></div>'
   + '<div class="h2brand"><p class="eyebrow">The Holy Bible</p><h1 class="display">Living Word</h1></div><small class="h2caption">' + esc(art[1]) + '</small>';
  votd.classList.add('h2votd');
  votd.dataset.h2votd='1';
@@ -176,6 +229,47 @@ async function dress(hh){
  pray.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M8 21h8M9 11c0-2 1.2-4 3-4s3 2 3 4v6H9z"/></svg><span>Pray</span>';
  actions.append(pray, share);
  hh.insertBefore(hero, hh.firstChild.nextSibling && hh.querySelector('.hht') ? hh.querySelector('.eyebrow') || hh.querySelector('.hht') : hh.firstChild);
+ const heroCaption = hero.querySelector('.h2caption');
+ let heroPick = null;
+ function selectHero() {
+  hero.querySelector('.h2art').hidden = false;
+  const fits = ART.filter(a => !!fitHero(hero, heroImage(a)));
+  if (!fits.length) {
+   // Do not show an unverified crop.
+   hero.querySelector('.h2art').hidden = true;
+   return;
+  }
+  hero.querySelector('.h2art').hidden = false;
+  art = fits.find(a => a[0] === heroPick) || fits[dayNum() % fits.length];
+  hero.dataset.heroRotation = JSON.stringify(fits.map(a => a[0]));
+  const f = heroImage(art), img = hero.querySelector('.h2art img');
+  const src = heroImageSrc(f.src);
+  if (img.getAttribute('src') !== src) img.setAttribute('src', src);
+  img.style.objectPosition = fitHero(hero, f);
+  hero.dataset.heroArt = art[0];
+  heroCaption.textContent = art[1];
+  X.fx = art[2];
+  if (X.hero === hero) {
+   ART.forEach(a => hero.classList.remove('h2-' + a[2]));
+   hero.classList.add('h2-' + art[2]);
+  }
+ }
+ window.lwHomeHero = {
+  list: () => ART.map(a => ({src:a[0],title:a[1]})),
+  show: src => { heroPick = src; selectHero(); },
+  reset: () => { heroPick = null; selectHero(); }
+ };
+ let heroFrame = 0;
+ const heroObserver = new ResizeObserver(() => {
+  if (!hero.isConnected) { heroObserver.disconnect(); return }
+  cancelAnimationFrame(heroFrame);
+  heroFrame = requestAnimationFrame(selectHero);
+ });
+ heroObserver.observe(hero);
+ heroObserver.observe(votd);
+ heroObserver.observe(hero.querySelector('.h2brand'));
+ selectHero();
+
  /* hide the old title block (moved into hero) */
  hh.querySelectorAll(':scope > .eyebrow, :scope > .hht').forEach(e => e.classList.add('h2hide'));
 
@@ -215,6 +309,7 @@ async function dress(hh){
  if (!X.dawn) hero.classList.add('h2lit');
  hero.classList.add('h2-' + art[2]);
  placeSermon(hh); placeTheme(hh);
+ selectHero();
  applyHeroFx(); watchHero(hero); sync();
 }
 function placeSermon(hh){

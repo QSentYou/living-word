@@ -72,6 +72,25 @@ export function createSpeakerView(opts) {
     if (win.closed) { clearInterval(timer); timer = 0; win = null; return; }
     const doc = win.document;
     const { slides, idx, blank } = opts.state();
+    let fx = doc.getElementById('lw-speaker-fx');
+    if (!fx) {
+      fx = doc.createElement('canvas');
+      fx.id = 'lw-speaker-fx';
+      fx.setAttribute('aria-hidden', 'true');
+      fx.style.cssText = 'position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none';
+      doc.getElementById('lwstudybg')?.after(fx);
+    }
+    const source = [document.getElementById('lwfx'), document.getElementById('cfembers')].find(c => {
+      if (!c || !c.width || !c.height) return false;
+      const cs = getComputedStyle(c);
+      return cs.display !== 'none' && cs.visibility !== 'hidden' && +cs.opacity > 0;
+    });
+    if (fx.width !== win.innerWidth || fx.height !== win.innerHeight) {
+      fx.width = win.innerWidth; fx.height = win.innerHeight;
+    }
+    const ctx = fx.getContext('2d');
+    ctx.clearRect(0, 0, fx.width, fx.height);
+    if (source) ctx.drawImage(source, 0, 0, fx.width, fx.height);
     const sl = slides[idx], next = slides[idx + 1];
     const set = (id, text) => { const el = doc.getElementById(id); if (el && el.textContent !== text) el.textContent = text; };
     set('sp-count', (idx + 1) + ' / ' + slides.length + (blank ? ' · Projection blanked' : ''));
@@ -100,6 +119,16 @@ export function createSpeakerView(opts) {
     style.textContent = 'html,body{margin:0;background:#100e0b;color:#f4ead8;font-family:system-ui,sans-serif}body{padding:20px;box-sizing:border-box}header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}h1{font-size:20px;margin:0}h2{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#d9b56a;margin:0 0 8px}.grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:14px;margin-top:16px}section{background:#211c15;border:1px solid #51432d;border-radius:12px;padding:16px}.stack{display:grid;gap:14px;align-content:start}#sp-time{font-size:56px;font-variant-numeric:tabular-nums;text-align:center;line-height:1.1}#sp-status{text-align:center;margin:6px 0 12px;color:#d8ccb6}.text{white-space:pre-wrap;line-height:1.45}#sp-notes{font-size:19px}#sp-current,#sp-next{max-height:20vh;overflow:auto}button,input{font:inherit;color:#f4ead8;background:#332a1e;border:1px solid #796343;border-radius:8px;min-height:44px;padding:6px 12px}button{cursor:pointer}button:disabled{opacity:.4}.acts{display:flex;gap:8px;align-items:center;justify-content:center;flex-wrap:wrap}input{width:72px}#lw-speaker{max-width:1400px;margin:auto}@media(max-width:650px){.grid{grid-template-columns:1fr}}';
     doc.head.appendChild(style);
     doc.body.innerHTML = '<main id="lw-speaker"><header><h1>Speaker view</h1><span id="sp-count"></span><div class="acts"><button type="button" id="sp-prev">← Prev</button><button type="button" id="sp-next-btn">Next →</button><button type="button" id="sp-close" aria-label="Close speaker view">Close</button></div></header><div class="grid"><div class="stack"><section><h2>Notes</h2><div class="text" id="sp-notes"></div></section></div><div class="stack"><section><h2>Message clock</h2><div id="sp-time" role="timer"></div><div id="sp-status"></div><div class="acts"><button type="button" id="sp-toggle">Start</button><button type="button" id="sp-reset">Reset</button><label><input id="sp-min" type="number" min="1" max="600" aria-label="Message length in minutes"> min</label></div></section><section><h2>Current slide</h2><div class="text" id="sp-current"></div></section><section><h2>Next slide</h2><div class="text" id="sp-next"></div></section></div></div></main>';
+    const bg = doc.createElement('div');
+    bg.id = 'lwstudybg';
+    bg.setAttribute('aria-hidden', 'true');
+    const bgStyle = doc.createElement('style');
+    const portrait = new URL('./art/study-bg-portrait.webp', import.meta.url);
+    const landscape = new URL('./art/study-bg-landscape.webp', import.meta.url);
+    portrait.search = landscape.search = new URL(import.meta.url).search;
+    bgStyle.textContent = '#lwstudybg{position:fixed;inset:0;z-index:0;pointer-events:none;background:#100e0b url("' + portrait.href + '") center bottom/cover no-repeat}#lw-speaker{position:relative;z-index:1}#lw-speaker h1{display:inline-block;background:rgba(16,14,11,.85);padding:4px 10px;border-radius:6px}@media(min-aspect-ratio:1/1){#lwstudybg{background-image:url("' + landscape.href + '")}}';
+    doc.head.appendChild(bgStyle);
+    doc.body.prepend(bg);
     win = w;
     const on = (id, fn) => { doc.getElementById(id).onclick = () => { fn(); sync(); }; };
     on('sp-prev', () => opts.step(-1));

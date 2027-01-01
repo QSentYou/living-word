@@ -223,10 +223,6 @@ button:active, a.btn:active, .chip:active, .pill:active {
 .ppl .az{display:flex;flex-wrap:nowrap;overflow-x:auto;gap:4px;padding:4px 0;scrollbar-width:none}
 .ppl .az button{min-width:30px;min-height:36px;padding:0 6px;font-size:12px;flex:none}
 
-/* R12 #/search grouped feelings chips in even 2-col rows */
-.sp2-feel-groups{display:flex;flex-direction:column;gap:14px;margin:14px 0 18px}
-.sp2-fg-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
-.sp2-fg-grid .sp2-feel{width:100%;justify-content:center}
 
 @layer lw-visual{
 html body,html body *,html body *::before,html body *::after{

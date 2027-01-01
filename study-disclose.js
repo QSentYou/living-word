@@ -3,7 +3,7 @@ const GROUPS = ['Build', 'Present', 'Share', 'Manage'];
 
 function studyRoute(){
   const h = (location.hash || '').split('?')[0];
-  return /^#\/(study|desk|study-desk|hub-study)(\/|$)/.test(h);
+  return /^#\/(study|desk|study-desk|hub-study)/.test(h);
 }
 
 function ensureBg(){
@@ -17,7 +17,7 @@ function ensureBg(){
   }
   const cf = document.getElementById('cfbg');
   if (cf && cf.parentElement === document.body) {
-    if (cf.nextElementSibling !== box) cf.after(box);
+    if (box.parentElement !== document.body || !(box.compareDocumentPosition(cf) & Node.DOCUMENT_POSITION_FOLLOWING)) cf.before(box);
   } else if (box.parentElement !== document.body) document.body.insertBefore(box, document.body.firstChild);
 }
 
@@ -243,6 +243,10 @@ function schedule(){
   requestAnimationFrame(() => { queued = false; apply(); });
 }
 new MutationObserver(schedule).observe(document.documentElement, { childList: true, subtree: true });
-window.addEventListener('hashchange', () => { closeSheet(); schedule(); });
+window.addEventListener('hashchange', () => { closeSheet(); syncBg(); schedule(); });
+for (const ev of ['fullscreenchange','webkitfullscreenchange']) document.addEventListener(ev, () => {
+  document.documentElement.classList.toggle('lw-study-projecting', !!(document.fullscreenElement || document.webkitFullscreenElement));
+  window.lwTranslucent?.apply?.(true);
+});
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', schedule);
 else schedule();

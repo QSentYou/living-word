@@ -1,8 +1,8 @@
-import { renderWordsTab } from './words-tab.js?v=0.1.140-1bd7c1c8';
-import { renderDesk2, migrateDeskState } from './desk2.js?v=0.1.140-1bd7c1c8';
-import { initDeskToggle, deskChangeSource } from './desk-toggle.js?v=0.1.140-1bd7c1c8';
-import { emitStudy, identifyPassage } from './desk-common.js?v=0.1.140-1bd7c1c8';
-import { findChainsForVerse, loadRichBookIntros, getOutlineForChapter, findParallelsForVerse, openCompareSheet, rangeHref, rangeLabel, rangeContains, findQuotationsForVerse, loadKjvPreview, openQuotationCompare } from './wave2.js?v=0.1.140-1bd7c1c8';
+import { renderWordsTab } from './words-tab.js?v=0.1.141-22d6d5e2';
+import { renderDesk2, migrateDeskState } from './desk2.js?v=0.1.141-22d6d5e2';
+import { initDeskToggle, deskChangeSource } from './desk-toggle.js?v=0.1.141-22d6d5e2';
+import { emitStudy, identifyPassage } from './desk-common.js?v=0.1.141-22d6d5e2';
+import { findChainsForVerse, loadRichBookIntros, getOutlineForChapter, findParallelsForVerse, openCompareSheet, rangeHref, rangeLabel, rangeContains, findQuotationsForVerse, loadKjvPreview, openQuotationCompare } from './wave2.js?v=0.1.141-22d6d5e2';
 /* Wave 1 Theology UI: Reader Binder (Passage Study tabs), Word Lab, Strong\'s verse search, Study Desk (lw_study_desk). */
 let C = null;
 const DESK_KEY = 'lw_study_desk';
@@ -18,7 +18,7 @@ export function initDesk(ctx) {
   C = ctx;
   const beginToggle = () => initDeskToggle(C, { getState: deskState, saveState: saveDesk });
   if (document.body) beginToggle(); else document.addEventListener('DOMContentLoaded', beginToggle, { once: true });
-  import('./desk-teach.js?v=0.1.140-1bd7c1c8').then(m => m.initTeachDesk(C, { getState: deskState, saveState: saveDesk }))
+  import('./desk-teach.js?v=0.1.141-22d6d5e2').then(m => m.initTeachDesk(C, { getState: deskState, saveState: saveDesk }))
     .catch(e => console.error('Study Desk tools could not load', e));
 }
 

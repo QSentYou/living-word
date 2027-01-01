@@ -1,5 +1,5 @@
-import {SermonCard} from './sermoncard.js?v=0.1.140-1bd7c1c8';
-import {loadTreeLinks,treeLink} from './treelinks.js?v=0.1.140-1bd7c1c8';
+import {SermonCard} from './sermoncard.js?v=0.1.141-22d6d5e2';
+import {loadTreeLinks,treeLink} from './treelinks.js?v=0.1.141-22d6d5e2';
 /* 0.1.78 Find It in the Bible: offline smart search over the curated index, Nave's, Easton's, scenes, people, places and KJV/BSB verses. */
 const CATL={feeling:'Feeling','dream':'Dream & Symbol',situation:'Life Situation',question:'Question'};
 const CHIPS=['Anxious','Dreams & symbols','Idolatry','Forgiveness','Grief','Marriage','Strength'];
@@ -309,12 +309,10 @@ export function createFindIt(C){
 
  async function empty(root,id){
   const out=root.querySelector('.fires'),info=root.querySelector('.sinfo');
-  const d=await (window.LW_FEEL?window.LW_FEEL.list().catch(()=>[]):Promise.resolve([]));
   if(id!==seq||!out.isConnected)return;
   const rec=recent();
   info.textContent='';
-  out.innerHTML=section('feeling-chips','How are you feeling?','<div class="fichips">'+(d.length?d:[{id:'anxious',label:'Anxious'}]).map(f=>'<button type="button" class="fichip" data-fiq="'+esc(f.label)+'">'+esc(f.label)+'</button>').join('')+'</div>')
-   +section('recent','Recent searches',rec.length?'<div class="fichips">'+rec.map(r=>'<button type="button" class="fichip" data-fiq="'+esc(r)+'">'+esc(r)+'</button>').join('')+'</div><button type="button" class="usclear" data-usclear>Clear recent searches</button>':'<p class="dim tiny">Your recent searches will appear here.</p>');
+  out.innerHTML=section('recent','Recent searches',rec.length?'<div class="fichips">'+rec.map(r=>'<button type="button" class="fichip" data-fiq="'+esc(r)+'">'+esc(r)+'</button>').join('')+'</div><button type="button" class="usclear" data-usclear>Clear recent searches</button>':'<p class="dim tiny">Your recent searches will appear here.</p>');
  }
  async function show(q,root){
   const h=location.hash,id=++seq;root.innerHTML=shell(q);

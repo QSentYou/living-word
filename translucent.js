@@ -179,6 +179,7 @@ function markOverlays(){
    continue;
   }
   if(e.matches(OVERLAY_SKIP))continue;
+  if(e.matches('.dk2-slides')&&document.documentElement.classList.contains('lw-study-bg')&&!document.fullscreenElement&&!document.webkitFullscreenElement)continue;
   const r=e.getBoundingClientRect();
   if(!r.width||!r.height||!e.textContent.trim())continue;
   if(e.matches(OVERLAY_SURFACES)){found.add(e);continue;}

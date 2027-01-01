@@ -96,3 +96,8 @@ html.ht-scenes:has(.h2e) #htbg{opacity:0;visibility:hidden}
 
 /* wide screens: hero a touch shorter, content breathes */
 @media(min-width:900px){.h2hero{height:min(58vh,500px)}.h2brand h1{font-size:38px}}
+
+/* Fixed focal framing: drift would move the subject back under the title or verse card. */
+html body #view .hh2 .h2hero .h2art,
+html body #view .hh2 .h2hero .h2art img{animation:none!important;transform:none!important}
+html body #view .hh2 .h2hero .h2art[hidden]{display:none!important}

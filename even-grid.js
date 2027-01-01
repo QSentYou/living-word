@@ -48,7 +48,7 @@
   const candidates=[...document.body.querySelectorAll('*')].filter(g=>g.children.length>=3&&g.children.length<=100&&!(g instanceof SVGElement));
   const grids=[];
   for(const g of candidates){
-   if(g.closest('[hidden]')||g.matches('.feel-export-grid'))continue;
+   if(g.closest('[hidden]')||g.matches('.feel-export-grid,.sp2-fams'))continue;
    const c=getComputedStyle(g);
    const grid=c.display==='grid'||c.display==='inline-grid';
    const flex=(c.display==='flex'||c.display==='inline-flex')&&c.flexWrap==='wrap'&&!c.flexDirection.startsWith('column');

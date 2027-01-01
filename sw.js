@@ -1,5 +1,5 @@
 /* Living Word cache refresh. Cache names follow the release build. */
-const BUILD = '0.1.140-1bd7c1c8';
+const BUILD = '0.1.141-22d6d5e2';
 const CACHE = 'lw-assets-' + BUILD;
 
 self.addEventListener('install', event => {

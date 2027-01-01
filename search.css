@@ -37,11 +37,13 @@
 .sp2-x:active svg{filter:drop-shadow(0 0 6px var(--lw-accent))}
 .sp2-tell input{width:100%;min-height:44px;border-radius:22px;padding:0 16px;font:inherit;box-sizing:border-box}
 .sp2-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-.sp2-fams{display:grid;grid-template-columns:repeat(4,1fr);gap:10px 6px}
-.sp2-fam{display:flex;flex-direction:column;align-items:center;gap:4px;min-height:76px;background:none;border:0;color:inherit;font:inherit;font-size:12px;padding:2px}
-.sp2-circ{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:color-mix(in srgb,var(--tint) 28%,transparent);border:1px solid color-mix(in srgb,var(--tint) 55%,transparent);color:var(--tint)}
-.sp2-circ svg{width:24px;height:24px}
-.sp2-fam.on .sp2-circ{background:color-mix(in srgb,var(--tint) 50%,transparent);box-shadow:0 0 0 2px var(--tint)}
+.sp2-fams{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-flow:row;gap:8px;align-items:stretch}
+.sp2-fams>.sp2-fam{grid-column:auto;box-sizing:border-box;min-width:0;width:100%;min-height:64px;gap:4px;padding:8px 3px;font:inherit;font-size:12px;line-height:1.2;overflow-wrap:anywhere;cursor:pointer}
+.sp2-fam svg{width:20px;height:20px;flex:none;color:var(--lw-accent)}
+.sp2-fam.on{border-color:var(--lw-accent);box-shadow:inset 0 0 0 1px var(--lw-accent)}
+html body #view .fi-universal:has(.sp2-doorview)>.sform,
+html body #view .fi-universal:has(.sp2-doorview)>.sinfo,
+html body #view .fi-universal:has(.sp2-doorview)>.sp2-rdoors{display:none!important}
 .sp2-fan,.sp2-tellres:not(:empty){padding:10px;border-radius:14px;border:1px solid color-mix(in srgb,var(--tint,var(--lw-accent)) 40%,transparent);background:color-mix(in srgb,var(--tint,var(--lw-accent)) 10%,transparent)}
 .sp2-fanlbl{margin:0 0 6px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--tint,var(--lw-accent))}
 .sp2-feels{display:flex;flex-wrap:wrap;gap:6px}
@@ -59,7 +61,7 @@
 .sp2-pinit{display:grid;place-items:center;background:var(--lw-border-subtle);color:var(--lw-accent);font-size:20px}
 .sp2-pcard b{font-size:14px}
 .sp2-pcard small{font-size:11px;color:var(--lw-text-dim)}
-@media (min-width:700px){.sp2-fams{grid-template-columns:repeat(7,1fr)}.sp2-doors{max-width:560px}}
+@media (min-width:700px){.sp2-fams{grid-template-columns:repeat(6,minmax(0,1fr));}.sp2-doors{max-width:560px}}
 .sp2 .fi-universal .fiv:not(.fialtw),.sp2 .fiv:not(.fialtw){grid-template-columns:minmax(0,1fr) 40px 40px}
 .sp2 .fiv:not(.fialtw) > .vshare{grid-column:3;grid-row:1;width:40px;min-width:40px;margin:0}
 .sp2 .fiv:not(.fialtw) > .dkadd{grid-column:2;grid-row:1}

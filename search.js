@@ -54,6 +54,15 @@ const isSearch = () => /^#\/search(\/|$|\?)/.test(location.hash || '#/search') &
 const routeQ = () => { const h = location.hash || ''; if (!h.startsWith('#/search')) return null; const q = h.slice(8).replace(/^\//, ''); try { return decodeURIComponent(q) } catch (e) { return q } };
 const root = () => { const v = view(); return v && v.querySelector(':scope > .fi-universal') };
 let FILTER = null, DOOR = false, FEELINGS = null, LASTQ = '';
+let savedResults = null;
+function restoreResults(r) {
+ const saved = savedResults; savedResults = null;
+ const o = r && r.querySelector('.fires');
+ if (saved && o && saved.out === o && saved.q === routeQ()) {
+  o.replaceChildren(...saved.nodes); delete o.dataset.sp2dirty; return true;
+ }
+ return false;
+}
 
 async function feelings() { if (FEELINGS) return FEELINGS; FEELINGS = (await load('data/feelings.json')).feelings; return FEELINGS }
 const recent = () => { const a = J('lw.recentSearches', []); return Array.isArray(a) ? a.filter(x => typeof x === 'string' && x.trim()) : [] };
@@ -98,21 +107,39 @@ async function todayHTML() {
   + '</div></section>';
 }
 
-function feelGroupsHTML() {
-  const groups = [
-    { name: 'Struggling', items: [['anxious','Anxious'],['sad','Sad'],['overwhelmed','Overwhelmed'],['lonely','Lonely'],['afraid','Afraid'],['discouraged','Discouraged']] },
-    { name: 'Seeking', items: [['confused','Seeking wisdom'],['tempted','Tempted'],['weak','Feeling weak'],['guilty','Need forgiveness'],['grieving-loved-one','Grieving'],['restless','Restless']] },
-    { name: 'Thankful', items: [['grateful','Grateful'],['joyful','Joyful'],['hopeful','Hopeful'],['peaceful','Peaceful']] }
-  ];
-  return '<div class="sp2-feel-groups" aria-label="How are you feeling?">'
-    + groups.map(g => '<div class="sp2-fg"><h3 class="lw-sec-head">' + esc(g.name) + '</h3><div class="sp2-fg-grid">'
-      + g.items.map(([id, lbl]) => '<button type="button" class="lw-chip sp2-feel" data-sp2feel="' + esc(id) + '">' + esc(lbl) + '</button>').join('')
-      + '</div></div>').join('')
-    + '</div>';
+/* Previous Search moods, now sub-moods and search aliases of the single Feelings page. */
+const OLD_MOODS = [
+ ['anxious','Anxious'],['sad','Sad'],['overwhelmed','Overwhelmed'],['lonely','Lonely'],['afraid','Afraid'],['discouraged','Discouraged'],
+ ['confused','Seeking wisdom'],['tempted','Tempted'],['weak','Feeling weak'],['guilty','Need forgiveness'],['grieving-loved-one','Grieving'],['restless','Restless'],
+ ['thankful','Grateful'],['joyful','Joyful'],['joyful','Hopeful'],['need-peace','Peaceful']
+];
+function moodBtn(f, tint) {
+ const aliases = OLD_MOODS.filter(([id, l]) => id === f.id && l !== 'Hopeful' && !f.label.toLowerCase().includes(l.toLowerCase())).map(([, l]) => l);
+ return feelBtn(Object.assign({}, f, { label: aliases.length ? f.label + ' / ' + aliases.join(' / ') : f.label }), tint);
 }
+function moodBtnAlias() { return feelBtn({ id: 'joyful', label: 'Hopeful' }, famById('grateful').tint) }
+function moodTile(f) {
+ const inner = svg(f.icon) + '<span>' + esc(f.name) + '</span>';
+ return f.direct
+  ? '<button type="button" class="lw-tile sp2-fam" data-sp2feel="' + f.direct + '">' + inner + '</button>'
+  : '<button type="button" class="lw-tile sp2-fam" data-sp2fam="' + f.id + '" aria-expanded="false">' + inner + '</button>';
+}
+const directMood = (id, name, icon) => ({ name, direct: id, icon });
+const famById = id => FAMILIES.find(f => f.id === id);
+const MOOD_TILES = [
+ famById('heavy'), famById('anxious'), famById('hurt'), famById('angry'),
+ famById('weak'),
+ directMood('lonely', 'Lonely', '<circle cx="12" cy="8" r="3"/><path d="M6 20v-2a6 6 0 0 1 12 0v2"/>'),
+ directMood('afraid', 'Afraid', '<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/>'),
+ famById('guilty'),
+ famById('grateful'),
+ directMood('sad', 'Sad', '<path d="M12 3s-6 7-6 11a6 6 0 0 0 12 0c0-4-6-11-6-11z"/>'),
+ directMood('tempted', 'Tempted', '<path d="M12 21v-7M12 14L5 5M12 14l7-9M5 10V5h5M14 5h5v5"/>'),
+ directMood('joyful', 'Hopeful', '<path d="M3 18h18M6 18a6 6 0 0 1 12 0M12 4v3M4 8l2 2M20 8l-2 2"/>')
+];
 
 async function emptyHTML() {
- return '<div class="sp2-empty">' + feelGroupsHTML() + recentHTML() + doorsHTML()
+ return '<div class="sp2-empty">' + recentHTML() + doorsHTML()
   + (FILTER && FILTER !== 'feelings' ? '<p class="sp2-fnote">Showing ' + esc(FILTER) + ' only. <button type="button" data-sp2clearf>Show all</button></p>' : '')
   + await todayHTML() + '</div>';
 }
@@ -126,7 +153,7 @@ async function doorHTML() {
  return '<div class="sp2-doorview"><div class="sp2-dh"><button type="button" class="sp2-back" data-sp2doorclose aria-label="Back">\u2039</button><h2>How are you feeling?</h2><button type="button" class="sp2-x" data-sp2doorclose aria-label="Close">' + X_SVG + '</button></div>'
   + '<form class="sp2-tell" role="search"><label class="sp2-sr" for="sp2tell">Tell me how you feel</label><input id="sp2tell" type="search" placeholder="Tell me how you feel\u2026" autocomplete="off" enterkeyhint="search"></form>'
   + '<div class="sp2-tellres" aria-live="polite"></div>'
-  + '<div class="sp2-fams">' + FAMILIES.map(f => '<button type="button" class="sp2-fam" data-sp2fam="' + f.id + '" aria-expanded="false" style="--tint:' + f.tint + '"><span class="sp2-circ">' + svg(f.icon) + '</span><span>' + f.name + '</span></button>').join('') + '</div>'
+  + '<div class="sp2-fams">' + MOOD_TILES.map(moodTile).join('') + '</div>'
   + '<div class="sp2-fan" hidden></div></div>';
 }
 function feelBtn(f, tint) { return '<button type="button" class="sp2-feel" data-sp2feel="' + esc(f.id) + '"' + (tint ? ' style="--tint:' + tint + '"' : '') + '>' + esc(f.label) + '</button>' }
@@ -220,8 +247,10 @@ async function decorate() {
    else if (!out.querySelector('.sp2-empty') || out.dataset.sp2dirty) { out.innerHTML = await emptyHTML(); delete out.dataset.sp2dirty }
    r.querySelector('.sp2-rdoors')?.remove();
    const info = r.querySelector('.sinfo'); if (info && info.textContent) info.textContent = '';
+  } else if (DOOR && savedResults && savedResults.out === out && savedResults.q === q) {
+   // The Feelings page temporarily replaces these Bible search results.
   } else {
-   LASTQ = q; DOOR = false;
+   LASTQ = q; DOOR = false; savedResults = null;
    const info = r.querySelector('.sinfo');
    if (info && /Searching/.test(info.textContent)) return;
    if (out.dataset.sp2q !== q + '|' + out.querySelectorAll('.fig').length || !out.querySelector('.sp2-card')) { await decorateResults(r, q); out.dataset.sp2q = q + '|' + out.querySelectorAll('.fig').length }
@@ -233,7 +262,7 @@ let t = 0;
 const schedule = () => { clearTimeout(t); t = setTimeout(decorate, 30) };
 new MutationObserver(schedule).observe(document.documentElement, { childList: true, subtree: true });
 addEventListener('hashchange', () => { if (!isSearch()) { DOOR = false } schedule() });
-addEventListener('popstate', () => { if (DOOR && !(history.state && history.state.sp2door)) { DOOR = false; const r = root(); const o = r && r.querySelector('.fires'); if (o) { o.dataset.sp2dirty = '1'; o.innerHTML = '' } const y = DOORY; decorate().then(() => scrollTo(0, y)) } });
+addEventListener('popstate', () => { if (DOOR && !(history.state && history.state.sp2door)) { DOOR = false; const r = root(); const o = r && r.querySelector('.fires'); if (o && !restoreResults(r)) { o.dataset.sp2dirty = '1'; o.innerHTML = '' } const y = DOORY; decorate().then(() => scrollTo(0, y)) } });
 let DOORY = 0;
 schedule();
 
@@ -253,7 +282,15 @@ document.addEventListener('click', async e => {
  const d = e.target.closest('[data-sp2door]');
  if (d) {
   const k = d.dataset.sp2door;
-  if (k === 'feelings') { DOOR = true; LASTQ = ''; DOORY = scrollY; history.pushState(Object.assign({}, history.state || {}, { sp2door: 1 }), ''); const o = r.querySelector('.fires'); if (o) o.innerHTML = await doorHTML(); scrollTo(0, 0); return }
+  if (k === 'feelings') {
+   const o = r.querySelector('.fires'); if (!o || DOOR) return;
+   const q = routeQ(), html = await doorHTML();
+   if (!r.isConnected || q !== routeQ() || DOOR) return;
+   DOOR = true; LASTQ = ''; DOORY = scrollY;
+   history.pushState(Object.assign({}, history.state || {}, { sp2door: 1 }), '');
+   if (q) savedResults = { out: o, q, nodes: [...o.childNodes] };
+   o.innerHTML = html; scrollTo(0, 0); return;
+  }
   FILTER = FILTER === k ? null : k;
   const o = r.querySelector('.fires'); if (o) o.dataset.sp2dirty = '1';
   if (!routeQ()) { r.querySelectorAll('.sp2-door').forEach(b => { const on = FILTER === b.dataset.sp2door; b.classList.toggle('on', on); b.setAttribute('aria-pressed', String(on)) }); const em = r.querySelector('.sp2-empty'); if (em) { em.querySelector('.sp2-fnote')?.remove(); if (FILTER) em.querySelector('.sp2-doors').insertAdjacentHTML('afterend', '<p class="sp2-fnote">Showing ' + esc(FILTER) + ' only. <button type="button" data-sp2clearf>Show all</button></p>') } r.querySelector('#sq')?.focus() }
@@ -263,7 +300,7 @@ document.addEventListener('click', async e => {
  if (e.target.closest('[data-sp2clearf]')) { FILTER = null; const o = r.querySelector('.fires'); if (o) o.dataset.sp2dirty = '1'; decorate(); return }
  if (e.target.closest('[data-usclear]')) { setTimeout(() => { const o = r.querySelector('.fires'); if (o) o.dataset.sp2dirty = '1'; decorate() }, 40); return }
  const rr = e.target.closest('[data-sp2rq]'); if (rr) { go(rr.dataset.sp2rq); return }
- if (e.target.closest('[data-sp2doorclose]')) { if (history.state && history.state.sp2door) { history.back(); return } DOOR = false; const o = r.querySelector('.fires'); if (o) { o.dataset.sp2dirty = '1'; o.innerHTML = '' } decorate(); return }
+ if (e.target.closest('[data-sp2doorclose]')) { if (history.state && history.state.sp2door) { history.back(); return } DOOR = false; const o = r.querySelector('.fires'); if (o && !restoreResults(r)) { o.dataset.sp2dirty = '1'; o.innerHTML = '' } decorate(); return }
  const fm = e.target.closest('[data-sp2fam]');
  if (fm) {
   const fam = FAMILIES.find(f => f.id === fm.dataset.sp2fam), fan = r.querySelector('.sp2-fan');
@@ -273,7 +310,7 @@ document.addEventListener('click', async e => {
   fm.setAttribute('aria-expanded', 'true'); fm.classList.add('on');
   const F = await feelings(), by = new Map(F.map(f => [f.id, f]));
   fan.style.setProperty('--tint', fam.tint);
-  fan.innerHTML = '<p class="sp2-fanlbl">' + esc(fam.name) + '</p><div class="sp2-feels">' + fam.ids.map(i => by.get(i)).filter(Boolean).map(f => feelBtn(f, fam.tint)).join('') + '</div>';
+  fan.innerHTML = '<p class="sp2-fanlbl">' + esc(fam.name) + '</p><div class="sp2-feels">' + fam.ids.map(i => by.get(i)).filter(Boolean).map(f => moodBtn(f, fam.tint)).join('') + (fam.id === 'grateful' ? moodBtnAlias() : '') + '</div>';
   fan.hidden = false; fan.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
   return;
  }
@@ -293,13 +330,33 @@ document.addEventListener('click', async e => {
  }
 }, true);
 
-document.addEventListener('submit', async e => {
- if (!e.target.classList.contains('sp2-tell')) return;
- e.preventDefault();
- const q = e.target.querySelector('#sp2tell').value.trim(), box = root()?.querySelector('.sp2-tellres'); if (!box) return;
+let moodSearchSeq = 0;
+async function searchMoods(input) {
+ const q = input.value.trim(), box = input.closest('.sp2-doorview')?.querySelector('.sp2-tellres'); if (!box) return;
+ const seq = ++moodSearchSeq;
  if (!q) { box.innerHTML = ''; return }
  let res = []; try { res = window.LW_FEEL ? await window.LW_FEEL.rank(q) : [] } catch (x) {}
- box.innerHTML = res.length ? '<p class="sp2-fanlbl">Closest feelings</p><div class="sp2-feels">' + res.map(x => feelBtn(x.f, (FAMILIES.find(f => f.id === FAM_OF[x.f.id]) || {}).tint)).join('') + '</div>' : '<p class="dim tiny">No close match yet. Try a mood above.</p>';
+ const F = await feelings(), by = new Map(F.map(f => [f.id, f]));
+ if (seq !== moodSearchSeq || !box.isConnected) return;
+ const nq = q.toLowerCase();
+ const aliases = OLD_MOODS.filter(([, l]) => {
+  const lq = l.toLowerCase();
+  return lq === nq || (nq.length >= 2 && lq.includes(nq)) || (' ' + nq + ' ').includes(' ' + lq + ' ');
+ }).sort((a, b) => Number(b[1].toLowerCase() === nq) - Number(a[1].toLowerCase() === nq));
+ const merged = [], seen = new Set();
+ for (const [id, l] of aliases) if (by.has(id) && !seen.has(id)) {
+  seen.add(id); merged.push(Object.assign({}, by.get(id), { label: l }));
+ }
+ for (const x of res) if (!seen.has(x.f.id)) { seen.add(x.f.id); merged.push(x.f) }
+ box.innerHTML = merged.length
+  ? '<p class="sp2-fanlbl">Closest feelings</p><div class="sp2-feels">' + merged.map(f => (aliases.some(([id]) => id === f.id) ? feelBtn(f, (famById(FAM_OF[f.id]) || {}).tint) : moodBtn(f, (famById(FAM_OF[f.id]) || {}).tint))).join('') + '</div>'
+  : '<p class="dim tiny">No close match yet. Try one of the moods below, or different words.</p>';
+}
+document.addEventListener('submit', e => {
+ if (!e.target.classList.contains('sp2-tell')) return;
+ e.preventDefault();
+ searchMoods(e.target.querySelector('#sp2tell'));
 }, true);
+document.addEventListener('input', e => { if (e.target.id === 'sp2tell') searchMoods(e.target) });
 
 window.LW_SEARCH2 = { families: FAMILIES, check: async () => { const F = await feelings(); const ids = F.map(f => f.id); const all = FAMILIES.flatMap(f => f.ids); return { total: ids.length, mapped: all.length, unique: new Set(all).size, missing: ids.filter(i => !all.includes(i)), unknown: all.filter(i => !ids.includes(i)), sizes: Object.fromEntries(FAMILIES.map(f => [f.id, f.ids.length])) } } };

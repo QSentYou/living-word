@@ -4,7 +4,7 @@
  * Optional: data-desk-label, data-desk-text, data-desk-tr, data-desk-study, data-desk-section.
  */
 import { deskUI } from './desk2.js';
-import { initPopupActions, popupRefresh } from './popup-actions.js?v=0.1.140-1bd7c1c8';
+import { initPopupActions, popupRefresh } from './popup-actions.js?v=0.1.141-22d6d5e2';
 import { loadPassage, joinPassage, emitStudy } from './desk-common.js';
 
 let C, getState, saveState;

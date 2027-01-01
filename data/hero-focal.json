@@ -1,0 +1,257 @@
+{
+ "coordinateFormat": "face = [x, y, width, height], normalized",
+ "images": {
+  "art/d1-light.jpg": {
+   "title": "In the Beginning",
+   "subject": "Light",
+   "face": [
+    0.45,
+    0.28,
+    0.1,
+    0.14
+   ],
+   "width": 1920,
+   "height": 1080
+  },
+  "art/eden/e2-garden.jpg": {
+   "title": "Eden and the Fall",
+   "subject": "Garden river",
+   "face": [
+    0.69,
+    0.42,
+    0.08,
+    0.12
+   ],
+   "width": 1920,
+   "height": 1080
+  },
+  "art/cain/c7-dawn.jpg": {
+   "title": "Cain and Abel",
+   "subject": "Dwelling",
+   "face": [
+    0.7,
+    0.39,
+    0.08,
+    0.12
+   ],
+   "width": 1920,
+   "height": 1080
+  },
+  "art/noah/n10-rainbow-r32.jpg": {
+   "title": "Noah and the Flood",
+   "subject": "Noah",
+   "face": [
+    0.6105,
+    0.46,
+    0.055,
+    0.11
+   ],
+   "width": 1920,
+   "height": 1080
+  },
+  "art/babel/k3-tower.jpg": {
+   "title": "The Tower of Babel",
+   "subject": "Tower",
+   "face": [
+    0.56,
+    0.28,
+    0.1,
+    0.16
+   ],
+   "width": 1920,
+   "height": 1080
+  },
+  "art/abram/ab8-altar-shechem.jpg": {
+   "title": "The Call of Abram",
+   "subject": "Abram",
+   "face": [
+    0.4325,
+    0.12,
+    0.065,
+    0.15
+   ],
+   "width": 1920,
+   "height": 1080
+  },
+  "art/sodom/sd1-mamre.jpg": {
+   "title": "Sodom and Gomorrah",
+   "subject": "Abraham",
+   "face": [
+    0.395,
+    0.496,
+    0.065,
+    0.131
+   ],
+   "width": 1920,
+   "height": 1080
+  },
+  "art/isaac/ai7-ram.jpg": {
+   "title": "Abraham and Isaac",
+   "subject": "Isaac",
+   "face": [
+    0.7795,
+    0.153,
+    0.055,
+    0.12
+   ],
+   "width": 1920,
+   "height": 1080
+  },
+  "art/ladder/jl3-stairway.jpg": {
+   "title": "Jacob's Ladder",
+   "subject": "Jacob",
+   "face": [
+    0.247,
+    0.515,
+    0.049,
+    0.094
+   ],
+   "width": 1920,
+   "height": 1080
+  },
+  "art/peniel/pn5-sunrise-limp.jpg": {
+   "title": "Peniel: Jacob Wrestles",
+   "subject": "Jacob",
+   "face": [
+    0.496,
+    0.105,
+    0.052,
+    0.12
+   ],
+   "width": 1920,
+   "height": 1080
+  },
+  "art/joseph/jo1-coat.jpg": {
+   "title": "Joseph: Sold, then Revealed",
+   "subject": "Joseph",
+   "face": [
+    0.4495,
+    0.165,
+    0.075,
+    0.16
+   ],
+   "width": 1920,
+   "height": 1080
+  },
+  "art/bush/bb2-burning.jpg": {
+   "title": "The Burning Bush",
+   "subject": "Moses",
+   "face": [
+    0.2975,
+    0.11,
+    0.055,
+    0.12
+   ],
+   "width": 1920,
+   "height": 1080
+  },
+  "art/plagues/pp10-doorposts.jpg": {
+   "title": "Plagues and Passover",
+   "subject": "Passover father",
+   "face": [
+    0.2725,
+    0.145,
+    0.065,
+    0.12
+   ],
+   "width": 1920,
+   "height": 1080
+  },
+  "art/redsea/r4-pillar.jpg": {
+   "title": "The Red Sea Crossing",
+   "subject": "Moses",
+   "face": [
+    0.3075,
+    0.465,
+    0.035,
+    0.08
+   ],
+   "width": 1920,
+   "height": 1080
+  },
+  "art/sinai/sg3-smoke.jpg": {
+   "title": "Sinai and the Golden Calf",
+   "subject": "Moses",
+   "face": [
+    0.2705,
+    0.465,
+    0.035,
+    0.08
+   ],
+   "width": 1920,
+   "height": 1080
+  },
+  "art/goliath/dg1-elah.jpg": {
+   "title": "David and Goliath",
+   "subject": "David",
+   "face": [
+    0.7295,
+    0.53,
+    0.045,
+    0.09
+   ],
+   "width": 1920,
+   "height": 1080
+  },
+  "art/nativity/nat2-manger.jpg": {
+   "title": "The Birth of Jesus",
+   "subject": "Infant Jesus",
+   "face": [
+    0.3175,
+    0.63,
+    0.055,
+    0.09
+   ],
+   "width": 1920,
+   "height": 1080
+  },
+  "art/passion/cx5-darkness.jpg": {
+   "title": "The Crucifixion",
+   "subject": "Mary",
+   "face": [
+    0.575,
+    0.2245,
+    0.062,
+    0.143
+   ],
+   "width": 1920,
+   "height": 1080
+  },
+  "art/resurrection/rz1-dawn.jpg": {
+   "title": "The Resurrection",
+   "subject": "Mary Magdalene",
+   "face": [
+    0.4475,
+    0.2,
+    0.065,
+    0.13
+   ],
+   "width": 1920,
+   "height": 1080
+  },
+  "art/resurrection/rz7-ascension.jpg": {
+   "title": "The Ascension",
+   "subject": "Jesus",
+   "face": [
+    0.4075,
+    0.35,
+    0.035,
+    0.07
+   ],
+   "width": 1920,
+   "height": 1080
+  },
+  "art/ephesus/ep3-books.jpg": {
+   "title": "Paul at Ephesus",
+   "subject": "Paul",
+   "face": [
+    0.303,
+    0.265,
+    0.06,
+    0.12
+   ],
+   "width": 1920,
+   "height": 1080
+  }
+ }
+}

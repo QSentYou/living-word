@@ -167,10 +167,9 @@ async function decorateReader(sec) {
   sec.querySelectorAll('.rk-prompt, .rk-listen, .rk-votdhead').forEach(e => e.remove());
   if (isVotd && chap) { /* VOTD reading uses the votd painting */ const hd = sec.querySelector('.rk-slot-reader'); if (hd) { hd.classList.replace('rk-reader', 'rk-votd'); hd.dataset.rkFx = 'shimmer'; hd.querySelector('picture').outerHTML = picture('votd'); hd.classList.add('rk-votdhead'); } }
   const pb = promptBox(pr, showRef);
-  const lb = listenBtn(async () => kjvText(b, c));
   const tail = sec.querySelector('.rk-chips') || vs;
   if (pb && tail) tail.after(pb);
-  if (lb && chap) { const bar = document.createElement('div'); bar.className = 'rk-actions rk-listen'; bar.replaceWith; lb.classList.add('rk-listen'); (pb || tail).after(lb); }
+  if (window.LWListen) window.LWListen.mount(sec, b, c);
   mountFx();
 }
 function dayOfYear(d = new Date()) { return Math.round((Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) - Date.UTC(d.getFullYear(), 0, 0)) / 864e5); }

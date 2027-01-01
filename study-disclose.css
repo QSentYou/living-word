@@ -3,18 +3,52 @@
 .lw-sd-more{white-space:nowrap}
 html.lw-study-bg #lwstudybg{display:block!important;opacity:1!important;visibility:visible!important}
 #lwstudybg{display:none;position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;background-color:var(--bg,#0c0a08)}
-html:root:root:root:root.lw-study-bg:is([data-app-theme],:not([data-app-theme])) body :is(#cfbg,#htbg){visibility:hidden!important;opacity:0!important}
+html:root:root:root:root.lw-study-bg:is([data-app-theme],:not([data-app-theme])) body #htbg{visibility:hidden!important;opacity:0!important}
+html:root:root:root:root.lw-study-bg:is([data-app-theme],:not([data-app-theme])) body #cfbg{
+ visibility:visible!important;opacity:1!important;background:transparent!important;background-image:none!important;z-index:0!important;
+}
+html:root:root:root:root.lw-study-bg body #cfbg > :is(.cf-img,.cf-vignette,.cf-tod-fade){visibility:hidden!important;opacity:0!important}
+html:root:root:root:root.lw-study-bg body #lwstudybg{z-index:0!important;isolation:isolate}
+html.lw-study-bg #view,
+html.lw-study-bg #view > :is(section,article,.dk2-page,.mystudy-page,.page,.dk2-editor,.dk2-shelf){background:transparent!important}
+
+html:root{--lw-study-image:url("art/study-bg-portrait.webp?v=0.1.141-22d6d5e2")}
+@media(min-aspect-ratio:1/1){html:root{--lw-study-image:url("art/study-bg-landscape.webp?v=0.1.141-22d6d5e2")}}
+
+@layer lw-visual{
+@media screen{
+html:root:root.lw-study-bg:not(.lw-study-projecting) body .dk2-slides{
+ background:transparent!important;background-color:transparent!important;background-image:none!important;
+ backdrop-filter:none!important;-webkit-backdrop-filter:none!important;box-shadow:none!important;isolation:isolate!important;
+}
+html:root:root.lw-study-bg:not(.lw-study-projecting) body .dk2-slides > :is(.dk2-slide-bg,.dk2-slide-scrim){visibility:hidden!important}
+html:root:root.lw-study-bg:not(.lw-study-projecting) body.dk2-slides-on > :is(#view,.dk2-nav,#lt-nav,.foot,header,footer){visibility:hidden!important}
+html:root:root.lw-study-bg:not(.lw-study-projecting) body .dk2-slides :is(.dk2-slide-content,.dk2-slide-top,.dk2-slide-bot){
+ background-color:var(--lw-surface-overlay)!important;background-image:none!important;
+ border-radius:var(--lw-radius-sm);box-sizing:border-box;
+}
+html:root:root.lw-study-bg:not(.lw-study-projecting) body .dk2-slides .dk2-slide-content{padding:20px 16px}
+
+html:root:root body #lt-drawer,
+html:root:root.lw-study-bg body :is(.dk2-modal,.lw-shared-panel,#lw-sd-sheet > .lw-sd-panel){
+ background-color:var(--lw-bg)!important;
+ background-image:linear-gradient(color-mix(in srgb,var(--lw-bg) 72%,transparent),color-mix(in srgb,var(--lw-bg) 60%,transparent)),var(--lw-study-image)!important;
+ background-size:cover!important;background-position:center bottom!important;background-repeat:no-repeat!important;
+ background-attachment:fixed!important;
+}
+}
+}
 html.lw-study-bg #view{position:relative;z-index:1}
 .lw-study-fill{display:none!important}
 .lw-study-port{
   position:absolute;left:0;right:0;top:0;
-  bottom:calc(var(--bnavh, 56px) + env(safe-area-inset-bottom, 0px));
-  background-image:url("art/study-bg-portrait.webp?v=0.1.140-1bd7c1c8");
+  bottom:0;
+  background-image:url("art/study-bg-portrait.webp?v=0.1.141-22d6d5e2");
   background-repeat:no-repeat;
   background-size:cover;background-position:center bottom;
 }
 @media (min-aspect-ratio: 1/1){
-  .lw-study-port{background-image:url("art/study-bg-landscape.webp?v=0.1.140-1bd7c1c8");background-size:cover;background-position:center bottom}
+  .lw-study-port{background-image:url("art/study-bg-landscape.webp?v=0.1.141-22d6d5e2");background-size:cover;background-position:center bottom}
 }
 html.lw-study-bg #view .dk2-page,
 html.lw-study-bg #view .mystudy-page{background:transparent!important}
