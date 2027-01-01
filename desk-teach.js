@@ -1,6 +1,6 @@
 /* Living Word — Reader and teaching tools for Study Desk. All data stays on this device. */
-import { deskUI } from './desk2.js?v=0.1.138-3cfbd8c8';
-import { localDate, formatDate, loadPassage, joinPassage, scriptureRef, fillTokens, validFill, emitStudy, prepareOutput, notesFor } from './desk-common.js?v=0.1.138-3cfbd8c8';
+import { deskUI } from './desk2.js?v=0.1.139-77d32295';
+import { localDate, formatDate, loadPassage, joinPassage, scriptureRef, fillTokens, validFill, emitStudy, prepareOutput, notesFor } from './desk-common.js?v=0.1.139-77d32295';
 
 let C = null, getState = null, saveState = null;
 let reader = null;
@@ -70,7 +70,37 @@ function href(ref) {
   const p = parse(ref);
   return '#/read/' + p.b + '/' + p.c + '/' + p.v;
 }
+function copyStudyName(name, studies) {
+  const base = String(name || 'Study').replace(/(?: \(Copy(?: \d+)?\))+$/g, '').trim() || 'Study';
+  const names = new Set((studies || []).map(s => s.name));
+  if (!names.has(base + ' (Copy)')) return base + ' (Copy)';
+  let n = 2;
+  while (names.has(base + ' (Copy ' + n + ')')) n++;
+  return base + ' (Copy ' + n + ')';
+}
 function toast(m) { if (C && C.toast) C.toast(m); }
+function toastAdded(msg, studyId, duplicate) {
+  toast(msg);
+  if (duplicate) return;
+  const old = document.getElementById('lw-study-toast');
+  if (old) old.remove();
+  const el = document.createElement('div');
+  el.id = 'lw-study-toast';
+  el.setAttribute('role', 'status');
+  el.innerHTML = '<span></span><button type="button" data-lw-view-study>View</button>';
+  el.querySelector('span').textContent = msg;
+  el.querySelector('button').onclick = () => { el.remove(); location.hash = '#/desk/study/' + encodeURIComponent(studyId); };
+  document.body.appendChild(el);
+  setTimeout(() => el.remove(), 5000);
+}
+function suggestTitle(studyId, it) {
+  const s = getStudy(studyId);
+  if (!s || (s.name && s.name.trim() && s.name.trim() !== 'Untitled Study')) return;
+  const words = String(it.text || '').replace(/[“”"]/g, '').replace(/^\d+\s*/, '').trim().split(/\s+/).slice(0, 6).map(w=>w.replace(/[,:;.]+$/,'')).join(' ');
+  const ref = scriptureRef(it) || it.label || '';
+  const name = (words ? words + ' · ' : '') + ref;
+  changeStudy(studyId, st => { if (!st.name || !st.name.trim() || st.name.trim() === 'Untitled Study') st.name = name; });
+}
 
 function dialog(title, body) {
   closeOnePanel();
@@ -130,7 +160,8 @@ async function addSelection(studyId, sectionId, asCross = '') {
       s.items.splice(end, 0, it);
     });
     const s = getState().studies.find(x => x.id === studyId);
-    toast(duplicate ? it.label + ' is already in ' + s.name : 'Added ' + scriptureRef(it) + ' to ' + (asCross ? 'cross-references' : sectionName));
+    toastAdded(duplicate ? it.label + ' is already in ' + s.name : 'Added ' + scriptureRef(it) + ' to ' + (asCross ? 'cross-references' : sectionName), studyId, duplicate);
+    if (!duplicate) suggestTitle(studyId, it);
     if (!duplicate) {
       emitStudy('study:reader-passage-added', { studyId, ref: it.ref });
       clearSelection(false);
@@ -145,7 +176,9 @@ async function addSelection(studyId, sectionId, asCross = '') {
 function defaultSection(s) {
   if (!s) return '';
   const valid = id => s.items.some(x => x.kind === 'section' && x.id === id);
-  if (typeof s.lastSection === 'string' && (s.lastSection === '' || valid(s.lastSection))) return s.lastSection;
+  if (typeof s.lastSection === 'string' && valid(s.lastSection)) return s.lastSection;
+  const first = s.items.find(x => x.kind === 'section');
+  if (first && !(typeof s.lastSection === 'string' && s.lastSection && valid(s.lastSection))) return first.id;
   // Older studies: use the section containing the most recently added item.
   let current = '', latest = 0, found = '';
   for (const it of s.items) {
@@ -270,7 +303,7 @@ function drawReaderUIInner() {
       + '<div class="lt-bar-target"><select class="dk2-input" data-lt-study aria-label="Study">' + studyOptions(d, s.id) + '</select>'
       + '<select class="dk2-input" data-lt-section aria-label="Section">' + sectionOptions(s, drawerSection) + '</select></div>'
       + '<div class="lt-actions">'
-      + '<button type="button" class="dk2-btn" data-lt="add" data-desk-reader' + ' data-desk-ref="' + esc(selection.b + '.' + selection.c + '.' + selection.a + (selection.z > selection.a ? '-' + selection.z : '')) + '" data-desk-study="' + esc(s.id) + '" data-desk-tr="' + esc(selection.tr) + '"' + (selection.excerpt ? ' data-desk-excerpt="' + esc(selection.excerpt) + '"' : '') + ' data-desk-section="' + esc(drawerSection || '') + '">Add to study</button>'
+      + '<button type="button" class="dk2-btn" data-lt="add" data-desk-reader-keep' + ' data-desk-study="' + esc(s.id) + '" data-desk-tr="' + esc(selection.tr) + '"' + (selection.excerpt ? ' data-desk-excerpt="' + esc(selection.excerpt) + '"' : '') + ' data-desk-section="' + esc(drawerSection || '') + '">Add to study</button>'
       + '<button type="button" class="dk2-btn" data-lt-share="' + esc(JSON.stringify([selection.b + '.' + selection.c + '.' + selection.a + (selection.z > selection.a ? '-' + selection.z : '')])) + '">Share</button>'
       + '<button type="button" class="dk2-btn lt-drag" data-lt-drag aria-label="Drag passage into a section">⠿ Drag to section</button>'
       + '<button type="button" class="dk2-btn" data-lt="xref">Cross-references</button>'
@@ -1477,7 +1510,7 @@ function seriesDialog(studyId = '', duplicate = false, presetDay = '') {
   }
   const title = duplicate ? 'Duplicate as a study' : orig ? 'Series and day' : 'New series study';
   const dlg = dialog(title, seriesList()
-    + field('Study title', '<input id="lt-ser-name" class="dk2-input" value="' + esc(orig ? orig.name + (duplicate ? ' (Copy)' : '') : '') + '" placeholder="Study title">')
+    + field('Study title', '<input id="lt-ser-name" class="dk2-input" value="' + esc(orig ? duplicate ? copyStudyName(orig.name, getState().studies) : orig.name : '') + '" placeholder="Study title">')
     + field('Series', '<input id="lt-ser-series" class="dk2-input" list="lt-series-list" value="' + esc(orig ? orig.series : '') + '" placeholder="Series name">')
     + '<div class="lt-two">' + field('Day', '<select id="lt-ser-day" class="dk2-input">' + meetingOptions(day) + '</select>')
     + field('Date', '<input id="lt-ser-daydate" type="date" class="dk2-input" value="' + esc(date) + '">') + '</div>'

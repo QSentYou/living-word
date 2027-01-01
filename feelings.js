@@ -1,7 +1,7 @@
-import {drawLoopFx,MOOD_FX,LOOP_S as FX_LOOP_S} from './livingfx.js?v=0.1.138-3cfbd8c8';
+import {drawLoopFx,MOOD_FX,LOOP_S as FX_LOOP_S} from './livingfx.js?v=0.1.139-77d32295';
 /* QF-91 Living Word: "What I'm feeling" verse finder + share image (still + Dawn Break / Living Scene animation). Offline. */
-import { parseBulkRefTokens as parseSceneBeat } from './desk2.js?v=0.1.138-3cfbd8c8';
-import { addToDesk, hasDeskItem } from './desk.js?v=0.1.138-3cfbd8c8';
+import { parseBulkRefTokens as parseSceneBeat } from './desk2.js?v=0.1.139-77d32295';
+import { addToDesk, hasDeskItem } from './desk.js?v=0.1.139-77d32295';
 
 const LS = { get(k){try{return localStorage.getItem(k)}catch(e){return null}}, set(k,v){try{localStorage.setItem(k,v)}catch(e){}} };
 const J = (k, d) => { try { const v = JSON.parse(LS.get(k)); return v == null ? d : v; } catch (e) { return d; } };
@@ -47,7 +47,55 @@ function rank(q, F){
 function keyStems(f){ const S = new Set(); for (const x of [f.label, ...(f.synonyms || [])]) for (const w of words(x)) if (w.length >= 4 && !STOP.has(w)) S.add(stem(w)); return S; }
 
 /* ---------- backgrounds ---------- */
-async function bgList(mood){ const m = await bgManifest(); const L = (m.moods && (m.moods[mood] || m.moods[mood.replace(/-.*$/, '')])) || []; return L.filter(x => x && x.file && x.kids !== false); }
+async function bgList(mood){ const m = await bgManifest(); const L = (m.moods && (m.moods[mood] || m.moods[mood.replace(/-.*$/, '')])) || []; return L.filter(x => x && x.file && x.kids !== false).concat(await extraBgs()); }
+/* 0.1.139: reuse existing scene and People art, plus code-made gradients and textures. */
+let EXTRA = null;
+function genThumb(kind){
+ const g = {
+  'gen-night': '<linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c2440"/><stop offset="1" stop-color="#05060a"/></linearGradient>',
+  'gen-dawn': '<linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2a3e"/><stop offset=".55" stop-color="#8a5a3a"/><stop offset="1" stop-color="#1a100a"/></linearGradient>',
+  'gen-gold': '<radialGradient id="g" cx=".5" cy=".35" r=".8"><stop offset="0" stop-color="#6b5226"/><stop offset="1" stop-color="#0c0906"/></radialGradient>',
+  'gen-parchment': '<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5a4630"/><stop offset="1" stop-color="#241a10"/></linearGradient>',
+  'gen-linen': '<linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2e3440"/><stop offset="1" stop-color="#0b0d12"/></linearGradient>',
+  'gen-stone': '<radialGradient id="g" cx=".5" cy=".5" r=".75"><stop offset="0" stop-color="#3c3a36"/><stop offset="1" stop-color="#0a0908"/></radialGradient>'
+ }[kind];
+ const tex = kind === 'gen-linen' ? '<path d="M0 0H64V80H0z" fill="url(#g)"/><g stroke="#ffffff" stroke-opacity=".07">' + Array.from({length: 16}, (_, i) => '<path d="M' + i * 4 + ' 0V80M0 ' + i * 5 + 'H64"/>').join('') + '</g>'
+  : kind === 'gen-stone' ? '<rect width="64" height="80" fill="url(#g)"/><g fill="#ffffff" fill-opacity=".05">' + Array.from({length: 40}, (_, i) => '<circle cx="' + (i * 17 % 64) + '" cy="' + (i * 29 % 80) + '" r="' + (1 + i % 3) + '"/>').join('') + '</g>'
+  : kind === 'gen-parchment' ? '<rect width="64" height="80" fill="url(#g)"/><g fill="#000" fill-opacity=".08">' + Array.from({length: 30}, (_, i) => '<ellipse cx="' + (i * 23 % 64) + '" cy="' + (i * 31 % 80) + '" rx="6" ry="3"/>').join('') + '</g>'
+  : '<rect width="64" height="80" fill="url(#g)"/>';
+ return 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="64" height="80"><defs>' + g + '</defs>' + tex + '</svg>');
+}
+async function extraBgs(){
+ if (EXTRA) return EXTRA;
+ const out = [];
+ try {
+  const idx = await j('data/scenes/index.json');
+  const seen = new Set();
+  for (const s of idx) if (s && s.status === 'ready' && s.thumb && !seen.has(s.thumb)) { seen.add(s.thumb); out.push({ file: s.thumb, kind: 'scene', label: s.title || 'Scene' }); }
+ } catch (e) {}
+ try {
+  const ppl = await j('data/people/index.json');
+  for (const p of (Array.isArray(ppl) ? ppl : [])) {
+   if (!p || !p.portrait || p.stub) continue;
+   out.push({ file: p.portrait, kind: 'person', label: p.name || p.id });
+  }
+ } catch (e) {}
+ for (const [k, label] of [['gen-night','Night gradient'],['gen-dawn','Dawn gradient'],['gen-gold','Gold glow'],['gen-parchment','Parchment'],['gen-linen','Linen'],['gen-stone','Stone']]) out.push({ file: genThumb(k), kind: 'gen', gen: k, label });
+ EXTRA = out; return out;
+}
+function paintGenerated(c, W, H, kind){
+ let g;
+ if (kind === 'gen-gold' || kind === 'gen-stone') { g = c.createRadialGradient(W / 2, H * (kind === 'gen-gold' ? .35 : .5), 0, W / 2, H * .5, Math.max(W, H) * .8); }
+ else g = c.createLinearGradient(0, 0, kind === 'gen-parchment' ? W : 0, H);
+ const stops = { 'gen-night': ['#1c2440', '#05060a'], 'gen-dawn': ['#3a2a3e', '#1a100a'], 'gen-gold': ['#6b5226', '#0c0906'], 'gen-parchment': ['#5a4630', '#241a10'], 'gen-linen': ['#2e3440', '#0b0d12'], 'gen-stone': ['#3c3a36', '#0a0908'] }[kind] || ['#1a140c', '#070605'];
+ g.addColorStop(0, stops[0]);
+ if (kind === 'gen-dawn') g.addColorStop(.55, '#8a5a3a');
+ g.addColorStop(1, stops[1]);
+ c.fillStyle = g; c.fillRect(0, 0, W, H);
+ let seed = 7; const rnd = () => { seed = (seed * 16807) % 2147483647; return seed / 2147483647; };
+ if (kind === 'gen-linen') { c.strokeStyle = 'rgba(255,255,255,.05)'; c.lineWidth = Math.max(1, W / 540); for (let x = 0; x < W; x += W / 90) { c.beginPath(); c.moveTo(x, 0); c.lineTo(x, H); c.stroke(); } for (let y = 0; y < H; y += W / 90) { c.beginPath(); c.moveTo(0, y); c.lineTo(W, y); c.stroke(); } }
+ if (kind === 'gen-stone' || kind === 'gen-parchment') { for (let i = 0; i < 900; i++) { c.fillStyle = (kind === 'gen-stone' ? 'rgba(255,255,255,' : 'rgba(0,0,0,') + (0.02 + rnd() * 0.05).toFixed(3) + ')'; c.beginPath(); c.arc(rnd() * W, rnd() * H, 1 + rnd() * W / 180, 0, Math.PI * 2); c.fill(); } }
+}
 function pickBg(fid, selKey, list, forceNext){
   if (!list.length) return null;
   const mem = J('lw.shareBg', {}); const m = mem[fid] || { last: -1, sel: {} };
@@ -94,10 +142,20 @@ registerReveal('dawn', { dur: INTRO_S, draw(c, S, p){
 /* ---------- card drawing ---------- */
 const SERIF = '"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif';
 const SANS = 'system-ui,-apple-system,"Segoe UI",Roboto,sans-serif';
-function cover(c, img, W, H, S){
-  if (S) { const k = W + 'x' + H; if (!S._bg || S._bgK !== k || S._bgImg !== img) { const o = S._bg && S._bgK === k ? S._bg : document.createElement('canvas'); o.width = W; o.height = H; cover(o.getContext('2d'), img, W, H); S._bg = o; S._bgK = k; S._bgImg = img; } c.drawImage(S._bg, 0, 0); return; }
-  if (!img) { const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#1a140c'); g.addColorStop(1, '#070605'); c.fillStyle = g; c.fillRect(0, 0, W, H); return; }
-  const s = Math.max(W / img.width, H / img.height), w = img.width * s, h = img.height * s; c.drawImage(img, (W - w) / 2, (H - h) / 2, w, h);
+function cover(c, img, W, H, S, raw){
+  if (S && !raw) {
+    if (S._zoom && S._zoom !== 1) { cover(c, img, W, H, S, true); return; }
+    const k = W + 'x' + H + (S.bgGen || '') + (S.bgDark ? 'd' : '');
+    if (!S._bg || S._bgK !== k || S._bgImg !== img) { const o = S._bg && S._bgK === k ? S._bg : document.createElement('canvas'); o.width = W; o.height = H; cover(o.getContext('2d'), img, W, H, S, true); S._bg = o; S._bgK = k; S._bgImg = img; }
+    c.drawImage(S._bg, 0, 0); return;
+  }
+  if (S && S.bgGen) { paintGenerated(c, W, H, S.bgGen); }
+  else if (!img) { const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#1a140c'); g.addColorStop(1, '#070605'); c.fillStyle = g; c.fillRect(0, 0, W, H); return; }
+  else {
+    const zoom = S && S._zoom || 1;
+    const s = Math.max(W / img.width, H / img.height) * zoom, w = img.width * s, h = img.height * s; c.drawImage(img, (W - w) / 2, (H - h) / 2, w, h);
+  }
+  if (S && S.bgDark) { c.fillStyle = 'rgba(4,3,2,0.38)'; c.fillRect(0, 0, W, H); const v = c.createRadialGradient(W / 2, H / 2, Math.min(W, H) * .3, W / 2, H / 2, Math.max(W, H) * .75); v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, 'rgba(0,0,0,.45)'); c.fillStyle = v; c.fillRect(0, 0, W, H); }
 }
 function wrap(c, text, maxW){ const out = []; let line = ''; for (const w of text.split(/\s+/)) { const t = line ? line + ' ' + w : w; if (c.measureText(t).width > maxW && line) { out.push(line); line = w; } else line = t; } if (line) out.push(line); return out; }
 function layoutCard(c, S){
@@ -262,6 +320,7 @@ function drawCard(c, S, o){
   const total = L.lines.reduce((a, l) => a + l.length * lh + refH, 0);
   const P = cardPlacement(c, S);
   let y = P.y;
+  S._lineNo = 0; S._lineCount = L.lines.reduce((a, l) => a + l.length, 0);
   /* soft veil behind text for legibility on any background */
   const vy0 = P.ded ? Math.min(y - fs * 1.6, P.ded.ys[0] - P.ded.size * 1.8) : y - fs * 1.6;
   const vy1 = P.sig ? Math.max(y + total + fs * 0.4, P.sig.ys[P.sig.ys.length - 1] + P.sig.size) : y + total + fs * 0.4;
@@ -288,13 +347,15 @@ function drawCard(c, S, o){
         }
         c.save(); c.shadowColor = 'rgba(0,0,0,.85)'; c.shadowBlur = fs * 0.22; c.shadowOffsetY = 2;
         c.fillStyle = '#fbf4e4'; c.textAlign = 'left';
-        const alpha = o.textAlpha == null ? 1 : o.textAlpha; c.globalAlpha = alpha;
+        let alpha = o.textAlpha == null ? 1 : o.textAlpha;
+        if (o.lineP != null && o.lineP < 1) { const li = S._lineNo || 0, n = Math.max(1, S._lineCount || 1); alpha *= Math.max(0, Math.min(1, o.lineP * (n + 1) - li)); }
+        c.globalAlpha = alpha;
         c.fillText(w, x, y);
         if (glow > 0.01) { c.shadowColor = 'rgba(243,200,110,' + Math.min(1, glow * 1.4).toFixed(3) + ')'; c.shadowBlur = fs * (0.35 + 0.5 * glow); c.shadowOffsetY = 0; c.fillStyle = '#ffe6a8'; c.globalAlpha = alpha * Math.min(1, 0.35 + glow); c.fillText(w, x, y); c.fillText(w, x, y); }
         c.restore();
         x += widths[wi];
       });
-      y += lh;
+      y += lh; S._lineNo = (S._lineNo || 0) + 1;
     }
     y += fs * 0.15;
     c.save(); c.textAlign = 'center'; c.font = '500 ' + Math.round(fs * 0.58) + 'px ' + SANS; c.fillStyle = '#d9b56a'; c.shadowColor = 'rgba(0,0,0,.85)'; c.shadowBlur = 10;
@@ -307,10 +368,56 @@ function drawCard(c, S, o){
 }
 
 /* t in seconds. Returns nothing; draws full frame. */
+const CARD_FX = [['none','None'],['rays','Light rays'],['dust','Dust & embers'],['kenburns','Slow zoom'],['candle','Candle glow'],['pageturn','Page turn'],['lines','Fade in by line']];
+function fxTime(S, t, animated){ return animated ? t : 0; }
+function drawCardFx(c, S, t, animated, phase){
+  const fx = S.fx || 'none'; if (fx === 'none') return;
+  const { W, H } = S; const tt = animated ? t : 0;
+  c.save();
+  if (fx === 'rays' && phase === 'over') {
+    c.globalCompositeOperation = 'screen';
+    const sway = Math.sin(tt * .25) * .08;
+    for (let i = 0; i < 5; i++) {
+      const a = -.55 + i * .2 + sway, w = W * (.05 + (i % 2) * .03);
+      c.save(); c.translate(W * (.2 + i * .15), -H * .05); c.rotate(a);
+      const g = c.createLinearGradient(0, 0, 0, H * 1.2); g.addColorStop(0, 'rgba(255,226,160,' + (.16 + .05 * Math.sin(tt * .7 + i)).toFixed(3) + ')'); g.addColorStop(1, 'rgba(255,226,160,0)');
+      c.fillStyle = g; c.beginPath(); c.moveTo(-w * .3, 0); c.lineTo(w * .3, 0); c.lineTo(w * 1.6, H * 1.2); c.lineTo(-w * 1.6, H * 1.2); c.closePath(); c.fill(); c.restore();
+    }
+  } else if (fx === 'dust' && phase === 'over') {
+    c.globalCompositeOperation = 'screen';
+    for (let i = 0; i < 46; i++) {
+      const sp = .015 + (i % 5) * .006, x = ((i * 97) % 100) / 100 * W + Math.sin(tt * .6 + i) * W * .02;
+      const y = H - (((i * 53) % 100) / 100 * H + tt * sp * H) % H;
+      const ember = i % 3 === 0, r = (ember ? 2.2 : 1.3) * W / 540;
+      c.fillStyle = ember ? 'rgba(255,170,80,' + (.45 + .3 * Math.sin(tt * 3 + i)).toFixed(3) + ')' : 'rgba(255,240,210,.38)';
+      c.beginPath(); c.arc(x, (y + H) % H, r, 0, Math.PI * 2); c.fill();
+    }
+  } else if (fx === 'candle' && phase === 'over') {
+    const f = .5 + .25 * Math.sin(tt * 7.3) + .15 * Math.sin(tt * 13.1 + 1) + .1 * Math.sin(tt * 23.7);
+    c.globalCompositeOperation = 'screen';
+    const g = c.createRadialGradient(W / 2, H * .92, 0, W / 2, H * .92, H * .7);
+    g.addColorStop(0, 'rgba(255,190,100,' + (.22 + .16 * f).toFixed(3) + ')'); g.addColorStop(1, 'rgba(255,160,60,0)');
+    c.fillStyle = g; c.fillRect(0, 0, W, H);
+  } else if (fx === 'pageturn' && phase === 'intro') {
+    const p = Math.min(1, tt / 2.2);
+    if (p < 1) {
+      const x = W * (1 - p);
+      c.fillStyle = 'rgba(232,220,196,.96)';
+      c.beginPath(); c.moveTo(x, 0); c.lineTo(W, 0); c.lineTo(W, H); c.lineTo(x, H); c.closePath(); c.fill();
+      const sh = c.createLinearGradient(x - W * .08, 0, x, 0); sh.addColorStop(0, 'rgba(0,0,0,0)'); sh.addColorStop(1, 'rgba(0,0,0,.45)');
+      c.fillStyle = sh; c.fillRect(Math.max(0, x - W * .08), 0, Math.min(x, W * .08), H);
+      c.strokeStyle = 'rgba(120,96,60,.6)'; c.lineWidth = Math.max(1, W / 400); c.beginPath(); c.moveTo(x, 0); c.lineTo(x, H); c.stroke();
+    }
+  }
+  c.restore();
+}
 function renderFrame(c, S, t, animated){
   const { W, H } = S;
   c.setTransform(1, 0, 0, 1, 0, 0);
+  const fx = S.fx || 'none';
+  S._zoom = fx === 'kenburns' && animated ? 1 + .08 * Math.min(1, t / (INTRO_S + LOOP_S)) : 1;
   cover(c, S.img, W, H, S);
+  S._zoom = 1;
   const plugin = REVEALS[S.reveal] || REVEALS.dawn;
   const intro = animated ? plugin.dur : 0;
   if (animated && t < intro) {
@@ -326,8 +433,11 @@ function renderFrame(c, S, t, animated){
       c.save(); c.globalCompositeOperation = 'screen'; c.fillStyle = 'rgba(255,210,140,' + (0.025 + 0.02 * Math.sin(Math.PI * 2 * tl / LOOP_S)).toFixed(3) + ')'; c.fillRect(0, 0, W, H); c.restore();
       drawLoopFx(c, S, tl);
     }
-    drawCard(c, S, animated ? { loopT: tl } : { still: false });
+    const lineP = fx === 'lines' && animated ? Math.min(1, Math.max(0, (t - intro) / 3)) : 1;
+    drawCard(c, S, animated ? { loopT: tl, lineP } : { still: false });
   }
+  if (fx === 'pageturn' && animated) drawCardFx(c, S, t, true, 'intro');
+  drawCardFx(c, S, t, animated, 'over');
 }
 /* redraw key words with glow on top (positions recomputed identically) */
 function drawKeyGlowOnly(c, S, edge, amt){
@@ -569,9 +679,9 @@ async function openShare(){
   F.bgs = await bgList(f.mood);
   const selKey = hash(F.sel.slice().sort().join('|'));
   F.bgIdx = pickBg(f.id, selKey, F.bgs, false) || 0; F.selKey = selKey;
-  const img = F.bgs.length ? await loadImg(F.bgs[F.bgIdx].file) : null;
+  const bgSel = F.bgs[F.bgIdx]; const img = bgSel && !bgSel.gen ? await loadImg(bgSel.file) : null;
   F.anim = LS.get('lw.shareAnim') !== '0';
-  F.S = { W: 1080, H: F.size === 'story' ? 1920 : 1350, verses: vs, img, mood: f.mood, keys: keyStems(f), to: '', from: savedSignature(), reveal: revealId(), feeling: f };
+  F.S = { W: 1080, H: F.size === 'story' ? 1920 : 1350, verses: vs, img, mood: f.mood, keys: keyStems(f), to: '', from: savedSignature(), reveal: revealId(), feeling: f, fx: LS.get('lw.shareFx') || 'none', bgGen: bgSel && bgSel.gen || '', bgDark: !!bgSel && (bgSel.kind === 'scene' || bgSel.kind === 'person') };
   renderShareUI();
 }
 function renderShareUI(){
@@ -582,7 +692,8 @@ function renderShareUI(){
     + '<div class="feelopts"><div class="feelseg" role="group" aria-label="Size"><button type="button" class="fichip' + (F.size === 'post' ? ' on' : '') + '" data-feelsize="post">Post 4:5</button><button type="button" class="fichip' + (F.size === 'story' ? ' on' : '') + '" data-feelsize="story">Story 9:16</button></div>'
     + '<button type="button" class="fichip feeltog' + (F.anim ? ' on' : '') + '" data-feelanim aria-pressed="' + F.anim + '">Animated</button>'
     + '<button type="button" class="fichip feeltog' + (muted() ? '' : ' on') + '" data-feelmute aria-pressed="' + (!muted()) + '">' + (muted() ? 'Sound off' : 'Sound on') + '</button></div>'
-    + '<p class="feellbl">Background</p><div class="feelbgrow"><div class="feelbgs">' + F.bgs.map((b, i) => '<button type="button" class="feelbg' + (i === F.bgIdx ? ' on' : '') + '" data-feelbg="' + i + '" aria-label="Background ' + (i + 1) + '"><img src="' + esc(b.file) + '" alt="" loading="lazy"></button>').join('') + '</div><button type="button" class="fichip" data-feelshuffle>Shuffle</button></div>'
+    + '<p class="feellbl">Background</p><div class="feelbgrow"><div class="feelbgs">' + F.bgs.map((b, i) => '<button type="button" class="feelbg' + (i === F.bgIdx ? ' on' : '') + '" data-feelbg="' + i + '" aria-label="' + esc(b.label ? 'Background: ' + b.label : 'Background ' + (i + 1)) + '" data-bgkind="' + (b.kind || 'mood') + '"><img src="' + esc(b.thumb || b.file) + '" alt="" loading="lazy" decoding="async"' + (b.optional ? ' data-optional="1"' : '') + '></button>').join('') + '</div><button type="button" class="fichip" data-feelshuffle>Shuffle</button></div>'
+    + '<p class="feellbl">Effect</p><div class="feelfxrow feelbgrow" role="group" aria-label="Effect">' + CARD_FX.map(([k, l]) => '<button type="button" class="fichip' + ((S.fx || 'none') === k ? ' on' : '') + '" data-feelfx="' + k + '" aria-pressed="' + ((S.fx || 'none') === k) + '">' + l + '</button>').join('') + '</div>'
     + '<div class="feelpersonal"><label class="feellbl" for="feelto">Dedication</label><input id="feelto" type="text" autocomplete="off" placeholder="Add a dedication (optional)" value="' + esc(S.to) + '">'
     + '<label class="feellbl" for="feelfrom">Signature</label><input id="feelfrom" type="text" autocomplete="off" placeholder="Add a closing line (optional)" value="' + esc(S.from) + '"></div>'
     + '<button type="button" class="feellinktog" data-feellink aria-pressed="' + includeLink() + '">' + (includeLink() ? 'Include link: on' : 'Include link: off') + '</button>'
@@ -592,17 +703,27 @@ function renderShareUI(){
 }
 function syncAnimUI(){ const e = el(); e.querySelectorAll('.feelexanim').forEach(b => { b.hidden = false; b.disabled = !F.anim; b.title = F.anim ? '' : 'Turn on Animated to use this export'; }); const m = e.querySelector('[data-feelmute]'); if (m) m.hidden = !F.anim; const rp = e.querySelector('.feelreplay'); if (rp) rp.hidden = !F.anim; }
 function stopPreview(){ if (F.raf) cancelAnimationFrame(F.raf); F.raf = 0; }
-function startPreview(playTone){
+function dropMissingThumbs(){ el().querySelectorAll('.feelbg img[data-optional]').forEach(im => { if (!im.dataset.bound) { im.dataset.bound = '1'; im.addEventListener('error', () => { im.parentElement.hidden = true; }); if (im.complete && !im.naturalWidth) im.parentElement.hidden = true; } }); }
+function startPreview(playTone){ dropMissingThumbs();
   stopPreview(); const cv = el().querySelector('.feelcv'); if (!cv || !F.S) return;
   const S = F.S; cv.width = S.W; cv.height = S.H; const c = cv.getContext('2d');
-  if (!F.anim) { renderFrame(c, S, 99, false); F.lastT = 99; return; }
+  if (!F.anim || matchMedia('(prefers-reduced-motion: reduce)').matches) { renderFrame(c, S, 99, false); F.lastT = 99; return; }
   if (playTone && !muted()) { const ac = actx(); if (ac) toneNode(ac, S.mood, ac.destination).catch(() => {}); }
   F.t0 = performance.now();
   const step = () => { const t = (performance.now() - F.t0) / 1000; F.lastT = t; renderFrame(c, S, t, true); F.raf = requestAnimationFrame(step); };
   step();
 }
+async function applyBg(b){
+  if (!b || !F.S) return;
+  F.S.bgGen = b.gen || ''; F.S.bgDark = b.kind === 'scene' || b.kind === 'person';
+  F.S._bg = null;
+  if (b.gen) { F.S.img = null; return; }
+  const im = await loadImg(b.file);
+  if (!im && b.optional) return;
+  F.S.img = im;
+}
 function setBg(i){ F.bgIdx = i; const mem = J('lw.shareBg', {}); const fid = F.S.feeling.id; const m = mem[fid] || { last: -1, sel: {} }; m.sel[F.selKey] = i; m.last = i; mem[fid] = m; LS.set('lw.shareBg', JSON.stringify(mem));
-  loadImg(F.bgs[i].file).then(im => { F.S.img = im; startPreview(false); });
+  applyBg(F.bgs[i]).then(() => startPreview(false));
   el().querySelectorAll('.feelbg').forEach((b, k) => b.classList.toggle('on', k === i)); }
 function rememberSignature(){ LS.set('lw.shareSignature', cleanPersonal(F.S.from)); }
 
@@ -704,9 +825,9 @@ async function applyMood(mood, keepBg){
   F.bgs = await bgList(mood);
   const selKey = hash(F.sel.slice().sort().join('|')); F.selKey = selKey;
   F.bgIdx = keepBg ? 0 : (pickBg(f.id, selKey, F.bgs, false) || 0);
-  const img = F.bgs.length ? await loadImg(F.bgs[F.bgIdx].file) : null;
+  const bgSel = F.bgs[F.bgIdx]; const img = bgSel && !bgSel.gen ? await loadImg(bgSel.file) : null;
   const old = F.S || {};
-  F.S = { W: 1080, H: F.size === 'story' ? 1920 : 1350, verses: F.vv, img, mood, keys: new Set(), to: old.to || '', from: F.S ? (old.from || '') : savedSignature(), reveal: revealId(), feeling: f };
+  F.S = { W: 1080, H: F.size === 'story' ? 1920 : 1350, verses: F.vv, img, mood, keys: new Set(), to: old.to || '', from: F.S ? (old.from || '') : savedSignature(), reveal: revealId(), feeling: f, fx: LS.get('lw.shareFx') || 'none', bgGen: bgSel && bgSel.gen || '', bgDark: !!bgSel && (bgSel.kind === 'scene' || bgSel.kind === 'person') };
 }
 async function openVerseShare(refs){
   refs = (Array.isArray(refs) ? refs : String(refs || '').split(',')).map(x => String(x).trim()).filter(Boolean);
@@ -773,11 +894,7 @@ async function parseTypedRef(q){
 const SHARE_ICO = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="2.6"/><circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="19" r="2.6"/><path d="M8.3 10.7l7.4-4.4M8.3 13.3l7.4 4.4"/></svg>';
 function decorateShare(root){
   const scope = root && root.querySelectorAll ? root : document;
-  scope.querySelectorAll('.fiv[data-k]').forEach(x => {
-    if (x.dataset.vsh || x.classList.contains('fialtw')) return; x.dataset.vsh = '1';
-    const b = document.createElement('button'); b.type = 'button'; b.className = 'vshare'; b.dataset.vshare = x.dataset.k; b.setAttribute('aria-label', 'Share this verse'); b.title = 'Share'; b.innerHTML = SHARE_ICO;
-    const dk = x.querySelector('[data-dkadd]'); (dk || x).insertAdjacentElement(dk ? 'afterend' : 'beforeend', b);
-  });
+  /* 0.1.139: search/feelings list rows carry no share icon; share lives in the verse pop-up. */
   scope.querySelectorAll('.dkitem').forEach(x => {
     if (x.dataset.vsh) return; const a = x.querySelector('a.dklink[href^="#/read/"]'); if (!a) return;
     const m = REF_HREF.exec(a.getAttribute('href') || ''); if (!m) return; x.dataset.vsh = '1';
@@ -1024,7 +1141,7 @@ function checkShared(){ const x = sharedFromHash(); if (!x) { lastShared = ''; r
 
 /* ---------- GET-THE-APP prompt (flags in store.js, both OFF by default) ---------- */
 let STORE = { android: { enabled: false, url: '' }, ios: { enabled: false, url: '' } };
-async function loadStore(){ try { const m = await import('./store.js?v=0.1.138-3cfbd8c8'); if (m.STORE) STORE = Object.assign(STORE, m.STORE); } catch (e) {} if (window.LW_STORE_TEST) STORE = window.LW_STORE_TEST; }
+async function loadStore(){ try { const m = await import('./store.js?v=0.1.139-77d32295'); if (m.STORE) STORE = Object.assign(STORE, m.STORE); } catch (e) {} if (window.LW_STORE_TEST) STORE = window.LW_STORE_TEST; }
 function platform(){ const ua = navigator.userAgent || ''; if (/android/i.test(ua)) return 'android'; if (/iphone|ipad|ipod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) return 'ios'; return ''; }
 function inApp(){ try { if (matchMedia('(display-mode: standalone)').matches || navigator.standalone === true) return true; } catch (e) {} return !!(window.LW_APP || window.LWNative || window.AndroidBridge || /LivingWordApp/i.test(navigator.userAgent || '')); }
 const GA_WEEK = 7 * 864e5;
@@ -1057,6 +1174,8 @@ document.addEventListener('click', ev => { const x = ev.target.closest && ev.tar
 document.addEventListener('click', async ev => {
   const b = ev.target.closest && ev.target.closest('[data-lt-share]');
   if (!b) return;
+  const card = b.closest('.dk2-scard');
+  if (card && card.dataset.sid && window.lwOpenStudyExport) { ev.preventDefault(); ev.stopPropagation(); window.lwOpenStudyExport(card.dataset.sid); return; }
   ev.preventDefault(); ev.stopPropagation();
   try {
     const source = JSON.parse(b.dataset.ltShare || '[]');
@@ -1140,6 +1259,7 @@ document.addEventListener('click', async ev => {
   if (t.closest('[data-feelanim]')) { F.anim = !F.anim; LS.set('lw.shareAnim', F.anim ? '1' : '0'); const b = t.closest('[data-feelanim]'); b.classList.toggle('on', F.anim); b.setAttribute('aria-pressed', F.anim); syncAnimUI(); startPreview(false); return; }
   if (t.closest('[data-feelmute]')) { const m = !muted(); LS.set('lw.shareMute', m ? '1' : '0'); const b = t.closest('[data-feelmute]'); b.classList.toggle('on', !m); b.textContent = m ? 'Sound off' : 'Sound on'; b.setAttribute('aria-pressed', !m); return; }
   if (t.closest('[data-feelreplay]')) { startPreview(true); return; }
+  const fxb = t.closest('[data-feelfx]'); if (fxb) { F.S.fx = fxb.dataset.feelfx; LS.set('lw.shareFx', F.S.fx); el().querySelectorAll('[data-feelfx]').forEach(b => { b.classList.toggle('on', b === fxb); b.setAttribute('aria-pressed', String(b === fxb)); }); startPreview(false); return; }
   const bg = t.closest('[data-feelbg]'); if (bg) { setBg(+bg.dataset.feelbg); return; }
   if (t.closest('[data-feelshuffle]')) { if (F.bgs.length > 1) { let i = F.bgIdx; while (i === F.bgIdx) i = Math.floor(Math.random() * F.bgs.length); setBg(i); } return; }
   if (t.closest('[data-feelsharenow]')) { shareNow(); return; }

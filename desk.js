@@ -1,8 +1,8 @@
-import { renderWordsTab } from './words-tab.js?v=0.1.138-3cfbd8c8';
-import { renderDesk2, migrateDeskState } from './desk2.js?v=0.1.138-3cfbd8c8';
-import { initDeskToggle, deskChangeSource } from './desk-toggle.js?v=0.1.138-3cfbd8c8';
-import { emitStudy, identifyPassage } from './desk-common.js?v=0.1.138-3cfbd8c8';
-import { findChainsForVerse, loadRichBookIntros, getOutlineForChapter, findParallelsForVerse, openCompareSheet, rangeHref, rangeLabel, rangeContains, findQuotationsForVerse, loadKjvPreview, openQuotationCompare } from './wave2.js?v=0.1.138-3cfbd8c8';
+import { renderWordsTab } from './words-tab.js?v=0.1.139-77d32295';
+import { renderDesk2, migrateDeskState } from './desk2.js?v=0.1.139-77d32295';
+import { initDeskToggle, deskChangeSource } from './desk-toggle.js?v=0.1.139-77d32295';
+import { emitStudy, identifyPassage } from './desk-common.js?v=0.1.139-77d32295';
+import { findChainsForVerse, loadRichBookIntros, getOutlineForChapter, findParallelsForVerse, openCompareSheet, rangeHref, rangeLabel, rangeContains, findQuotationsForVerse, loadKjvPreview, openQuotationCompare } from './wave2.js?v=0.1.139-77d32295';
 /* Wave 1 Theology UI: Reader Binder (Passage Study tabs), Word Lab, Strong\'s verse search, Study Desk (lw_study_desk). */
 let C = null;
 const DESK_KEY = 'lw_study_desk';
@@ -18,7 +18,7 @@ export function initDesk(ctx) {
   C = ctx;
   const beginToggle = () => initDeskToggle(C, { getState: deskState, saveState: saveDesk });
   if (document.body) beginToggle(); else document.addEventListener('DOMContentLoaded', beginToggle, { once: true });
-  import('./desk-teach.js?v=0.1.138-3cfbd8c8').then(m => m.initTeachDesk(C, { getState: deskState, saveState: saveDesk }))
+  import('./desk-teach.js?v=0.1.139-77d32295').then(m => m.initTeachDesk(C, { getState: deskState, saveState: saveDesk }))
     .catch(e => console.error('Study Desk tools could not load', e));
 }
 
@@ -882,7 +882,7 @@ export async function openPassageStudy(b, c, v, initialTab) {
 
   const studyHtml = '<p class="vq">' + (C.linkNames ? C.linkNames(t, key) : esc(t)) + '</p>'
     + (sc ? '<div class="row"><a class="btn gold" href="#/scene/' + esc(sc.id) + '" data-vsb="' + esc(sc.id + '|' + b + '|' + c + '|' + v) + '">' + C.I.play + ' Watch ' + esc(sc.title) + '</a></div>' : '')
-    + '<div class="psHL"><span class="sh3">Highlight</span><div class="swatches psdots">'
+    + '<div class="psHL"><span class="sh3">Highlight</span><button type="button" class="psact lw-hl-words" data-lw-hlwords="' + esc(key) + '">Highlight words</button><div class="swatches psdots">'
     + ['gold', 'rose', 'sky', 'sage'].map(n => '<button class="sw sw-' + n + (hl === n ? ' on' : '') + '" data-a="hl" data-c="' + n + '" aria-label="Highlight ' + n + '"></button>').join('')
     + '<button class="psclear" data-a="hl" data-c="">Clear</button></div></div>'
     + '<div class="psacts" role="group" aria-label="Verse actions">'

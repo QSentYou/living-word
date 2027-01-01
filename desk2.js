@@ -2,8 +2,8 @@
  * Shelf, Study Editor, Bulk Ref Parser, Sections, Long-Press Drag Reorder,
  * Tap-to-Highlight Words, Cover Scene Picker, Export Sheet, and Slides Mode.
  */
-import { EXPORT_TEMPLATES, exportStudyPdf, exportStudyImages, ExportError } from './desk-export.js?v=0.1.138-3cfbd8c8';
-import { localDate, formatDate, notesFor, defaultNotes, loadPassage, joinPassage, identifyPassage, scriptureRef, validFill, fillTokens, fillHtml, prepareOutput, emitStudy, matchesPassage } from './desk-common.js?v=0.1.138-3cfbd8c8';
+import { EXPORT_TEMPLATES, exportStudyPdf, exportStudyImages, ExportError } from './desk-export.js?v=0.1.139-77d32295';
+import { localDate, formatDate, notesFor, defaultNotes, loadPassage, joinPassage, identifyPassage, scriptureRef, validFill, fillTokens, fillHtml, prepareOutput, emitStudy, matchesPassage } from './desk-common.js?v=0.1.139-77d32295';
 
 const SCTH = {
   'gen-1-creation':'creation','gen-2-eden':'eden','gen-4-cain-abel':'cain','gen-6-noah':'noah',
@@ -124,6 +124,23 @@ class LastSections extends Map {
     return true;
   }
 }
+
+function nextSunday(d = new Date()) {
+  const x = new Date(d.getFullYear(), d.getMonth(), d.getDate());
+  const add = (7 - x.getDay()) % 7 || 7;
+  x.setDate(x.getDate() + add);
+  const m = String(x.getMonth() + 1).padStart(2, '0'), day = String(x.getDate()).padStart(2, '0');
+  return x.getFullYear() + '-' + m + '-' + day;
+}
+function copyStudyName(name, studies) {
+  const base = String(name || 'Study').replace(/(?: \(Copy(?: \d+)?\))+$/g, '').trim() || 'Study';
+  const names = new Set((studies || []).map(s => s.name));
+  if (!names.has(base + ' (Copy)')) return base + ' (Copy)';
+  let n = 2;
+  while (names.has(base + ' (Copy ' + n + ')')) n++;
+  return base + ' (Copy ' + n + ')';
+}
+
 function persistLastSection(id, value) {
   try {
     const d = JSON.parse(localStorage.getItem('lw_study_desk') || 'null');
@@ -717,7 +734,7 @@ function renderShelf(C, api) {
       if (!orig) return;
       const copy = JSON.parse(JSON.stringify(orig));
       copy.id = uid('s');
-      copy.name = orig.name + ' (Copy)';
+      copy.name = copyStudyName(orig.name, state.studies);
       copy.updated = Date.now();
       const copiedIds = new Map();
       copy.items = (copy.items || []).map(it => {
@@ -780,11 +797,11 @@ async function openNewStudy(C, api) {
     e.stopPropagation();
     const state = api.getState();
     const t = data.templates.find(x => x.id === selected);
-    const date = localDate();
+    const date = nextSunday();
     const now = Date.now();
     const ns = {
       id: uid('s'),
-      name: t ? t.defaultTitleFormat.replace('{date}', formatDate(date)) : 'New Study',
+      name: '',
       subtitle: '', date, speaker: '',
       series: activeSeriesFilter !== '__all__' && activeSeriesFilter !== '__standalone__' ? activeSeriesFilter : '',
       coverSceneId: '', updated: now, items: []
@@ -809,10 +826,22 @@ async function openNewStudy(C, api) {
 
 /* ==================== Study Editor ==================== */
 function renderStudyEditor(C, api, studyId) {
+  const wantHl = sessionStorage.getItem('lw.hlWords');
+  if (wantHl) {
+    sessionStorage.removeItem('lw.hlWords');
+    const st = api.getState().studies.find(x => x.id === studyId);
+    const hit = st && (st.items || []).find(it => String(it.ref || '').split('-')[0] === wantHl || String(it.ref || '') === wantHl);
+    if (hit) highlightItemId = hit.id;
+  }
+  if (sessionStorage.getItem('lw.openExport') === studyId) {
+    sessionStorage.removeItem('lw.openExport');
+    setTimeout(() => openExportModal(C, api, studyId), 0);
+  }
   const esc = C.esc;
   const d = api.getState();
   const s = d.studies.find(x => x.id === studyId) || d.studies[0];
   if (!s) { location.hash = '#/desk'; return; }
+  if (!s.name) setTimeout(() => C.view.querySelector('.dk2-in-title')?.focus(), 0);
   if (d.activeId !== s.id) {
     d.activeId = s.id;
     api.saveState(d);
@@ -973,7 +1002,9 @@ function renderCardHtml(it, idx, total, esc) {
 function targetKey(s) { return 'study:' + s.id; }
 function targetSection(s) {
   const v = typeof s.lastSection === 'string' ? s.lastSection : addTargets.get(s.id);
-  return v && s.items.some(x => x.id === v && x.kind === 'section') ? v : '';
+  if (v && s.items.some(x => x.id === v && x.kind === 'section')) return v;
+  const first = s.items.find(x => x.kind === 'section');
+  return first ? first.id : '';
 }
 function insertInto(s, item, sectionId = targetSection(s)) {
   if (sectionId) s.items.splice(sectionEnd(s.items, sectionId), 0, item);
@@ -1004,7 +1035,6 @@ function renderCardMenuHtml(it, idx, total, esc) {
   const canHighlight = it.kind !== 'section' && it.kind !== 'teaching-note' && it.kind !== 'fill-in';
   const canNote = it.kind !== 'section' && it.kind !== 'teaching-note';
   return '<div class="dk2-menu" role="menu" data-menu="' + id + '">'
-    + (canHighlight ? '<button type="button" role="menuitem" data-mact="hl" data-id="' + id + '">' + (highlightItemId === it.id ? 'Finish highlighting' : 'Highlight words') + '</button>' : '')
     + (canNote ? '<button type="button" role="menuitem" data-mact="note" data-id="' + id + '">' + (it.note ? 'Edit note' : 'Add note') + '</button>' : '')
     + (it.kind === 'section' ? '<button type="button" role="menuitem" data-mact="sec-scene" data-id="' + id + '">Scene vignette</button>' : '')
     + (idx > 0 ? '<button type="button" role="menuitem" data-mact="up" data-id="' + id + '">Move up</button>' : '')
@@ -1035,6 +1065,12 @@ function wireEditorEvents(C, api, studyId) {
   }
 
   // Inline metadata edits
+  sec.addEventListener('focusout', e => {
+    const tn = e.target.closest && e.target.closest('[data-tnote-text]');
+    if (!tn || String(tn.value || '').trim()) return;
+    const id = tn.dataset.tnoteText;
+    mutateStudy(s => { s.items = s.items.filter(x => x.id !== id); }, true);
+  });
   sec.addEventListener('input', e => {
     const meta = e.target.closest('[data-meta]');
     if (meta) {
@@ -1157,7 +1193,7 @@ function wireEditorEvents(C, api, studyId) {
       if (!orig) return;
       const copy = JSON.parse(JSON.stringify(orig));
       copy.id = uid('s');
-      copy.name = orig.name + ' (Copy)';
+      copy.name = copyStudyName(orig.name, state.studies);
       copy.updated = Date.now();
       const copiedIds = new Map();
       copy.items = (copy.items || []).map(it => {
@@ -1233,6 +1269,10 @@ function wireEditorEvents(C, api, studyId) {
         }
       }, true);
       C.toast(kind === 'section' ? 'Added section' : 'Added Teaching note');
+      if (kind !== 'section') {
+        const ta = [...C.view.querySelectorAll('[data-tnote-text]')].pop();
+        ta?.focus();
+      }
       return;
     }
 
@@ -2147,9 +2187,18 @@ function renderSlidesMode(C, api, studyId) {
     for (const it of prepareOutput(s, 'slides')) {
       if (it.kind === 'section') {
         if (it.sceneId) curArt = sceneArtUrl(it.sceneId) || curArt;
-        base.push({ key: it.id, type: 'section', eyebrow: 'Section', ref: it.title || 'Section', body: '', note: '', art: curArt });
+        const items = prepareOutput(s, 'slides');
+        const at = items.indexOf(it);
+        let has = false;
+        for (let k = at + 1; k < items.length; k++) {
+          if (items[k].kind === 'section') break;
+          if (items[k].kind === 'teaching-note' && !String(items[k].text || '').trim()) continue;
+          has = true; break;
+        }
+        if (has) base.push({ key: it.id, type: 'section', eyebrow: 'Section', ref: it.title || 'Section', body: '', note: '', art: curArt });
         continue;
       }
+      if (it.kind === 'teaching-note' && !String(it.text || '').trim()) continue;
       if (it.kind === 'teaching-note') {
         base.push({
           key: it.id, type: 'tnote',
@@ -2539,3 +2588,10 @@ function highlightedOffset(text, hlArr, offset, esc) {
 }
 
 export const deskUI = { renderCards, openDialog, undoToast, openExportModal, openFillDialog, renderDesk2, navigateReplace, parseBulkRefTokens };
+
+window.lwOpenStudyExport = function(id) {
+  const b = document.querySelector('[data-dk-export]');
+  if (b && location.hash.includes(id)) { b.click(); return; }
+  sessionStorage.setItem('lw.openExport', id);
+  location.hash = '#/desk/study/' + encodeURIComponent(id);
+};

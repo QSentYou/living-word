@@ -383,6 +383,7 @@ function activateHost(e,host){
 }
 function click(e){
  if(!(e.target instanceof Element)||e.button>0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+ if(e.target.closest('#dk2-list a.dk2-ref[href^="#/read/"], [data-lt-xref], [data-lt-concord]'))return;
  const t=e.target;
  const vp=document.getElementById('vprev');
 
@@ -392,6 +393,39 @@ function click(e){
    const ref=entityMark.getAttribute('data-lw-entity-bookmark'),marks=C.st.get('entityMarks',{})||{};
    const on=!marks[ref];if(on)marks[ref]=Date.now();else delete marks[ref];
    C.st.set('entityMarks',marks);C.toast(on?'Bookmarked':'Bookmark removed');api.refresh();return;
+ }
+ const words=t.closest('[data-lw-hlwords]');
+ if(words){
+   stop(e);
+   const key=words.getAttribute('data-lw-hlwords');
+   let found=null;
+   try {
+     const raw=localStorage.getItem('lw_study_desk');
+     const d=raw?JSON.parse(raw):null;
+     for (const s of (d&&d.studies)||[]) {
+       const it=(s.items||[]).find(x => String(x.ref||'')===key || String(x.ref||'').split('-')[0]===key);
+       if (it) { found=s; break; }
+     }
+   } catch (e) {}
+   if (found) {
+     sessionStorage.setItem('lw.hlWords', key);
+     const sh=document.getElementById('sheet'); if (sh) sh.hidden=true;
+     location.hash='#/desk/study/'+encodeURIComponent(found.id);
+   } else if (C.toast) C.toast('Add this verse to a study to highlight its words');
+   return;
+ }
+ const hlb=t.closest('[data-lw-hl]');
+ if(hlb){
+   stop(e);
+   const key=hlb.getAttribute('data-lw-hl');
+   const all=C.st.get('hl',{})||{};
+   if(all[key]) delete all[key]; else all[key]='gold';
+   C.st.set('hl',all);
+   hlb.classList.toggle('on', !!all[key]);
+   hlb.setAttribute('aria-pressed', String(!!all[key]));
+   if (C.toast) C.toast(all[key]?'Highlighted':'Highlight cleared');
+   api.refresh();
+   return;
  }
  const note=t.closest('.lw-popup-actions [data-lw-note]');
  if(note){
