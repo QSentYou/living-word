@@ -1,5 +1,5 @@
 /* Study Desk and bookmark controls belong only in pop-ups and detail sheets. */
-import { loadPassage, joinPassage } from './desk-common.js?v=0.1.136-b03f17e8';
+import { loadPassage, joinPassage } from './desk-common.js?v=0.1.137-8f12a261';
 
 let C,api;
 const TOGGLES='button[data-desk-ref],button[data-lw-bookmark],button[data-dkadd],button[data-ps-xref],button[data-ps-desk],button[data-wl-desk],button[data-lw-entity-bookmark],button.lwsg-add,button.xrdk,[data-a="mark"],[data-lw-action="desk"],[data-lw-action="bookmark"]';

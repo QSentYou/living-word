@@ -1,6 +1,6 @@
-import { createSwitch } from './switch.js?v=0.1.136-b03f17e8';
+import { createSwitch } from './switch.js?v=0.1.137-8f12a261';
 /* Theology packs: glossary, walkthroughs (12), study paths (9), book intros (66/66 rich), word studies (67). All text set with textContent. */
-import { loadRichBookIntros, getOutlineForChapter, rangeHref, rangeLabel } from './wave2.js?v=0.1.136-b03f17e8';
+import { loadRichBookIntros, getOutlineForChapter, rangeHref, rangeLabel } from './wave2.js?v=0.1.137-8f12a261';
 let C=null;const D={};
 export function initTheology(ctx){C=ctx}
 const j=async n=>D[n]||(D[n]=await (await fetch('data/theology/'+n+'.json')).json());
