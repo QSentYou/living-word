@@ -1,6 +1,7 @@
-import {drawLoopFx,MOOD_FX,LOOP_S as FX_LOOP_S} from './livingfx.js?v=0.1.134-e910ad5c';
+import {drawLoopFx,MOOD_FX,LOOP_S as FX_LOOP_S} from './livingfx.js?v=0.1.136-c0b94db1';
 /* QF-91 Living Word: "What I'm feeling" verse finder + share image (still + Dawn Break / Living Scene animation). Offline. */
-import { addToDesk, hasDeskItem } from './desk.js?v=0.1.134-e910ad5c';
+import { parseBulkRefTokens as parseSceneBeat } from './desk2.js?v=0.1.136-c0b94db1';
+import { addToDesk, hasDeskItem } from './desk.js?v=0.1.136-c0b94db1';
 
 const LS = { get(k){try{return localStorage.getItem(k)}catch(e){return null}}, set(k,v){try{localStorage.setItem(k,v)}catch(e){}} };
 const J = (k, d) => { try { const v = JSON.parse(LS.get(k)); return v == null ? d : v; } catch (e) { return d; } };
@@ -537,11 +538,11 @@ function renderShareUI(){
     + '<div class="feelpersonal"><label class="feellbl" for="feelto">Dedication</label><input id="feelto" type="text" autocomplete="off" placeholder="Add a dedication (optional)" value="' + esc(S.to) + '">'
     + '<label class="feellbl" for="feelfrom">Signature</label><input id="feelfrom" type="text" autocomplete="off" placeholder="Add a closing line (optional)" value="' + esc(S.from) + '"></div>'
     + '<button type="button" class="feellinktog" data-feellink aria-pressed="' + includeLink() + '">' + (includeLink() ? 'Include link: on' : 'Include link: off') + '</button>'
-    + '<div class="feelexp"><button type="button" class="btn gold" data-feelshare="auto">Share</button><button type="button" class="btn" data-feelexport="png">Save picture</button><button type="button" class="btn feelexanim" data-feelexport="video">Save video</button><button type="button" class="btn feelexanim" data-feelexport="gif">Save GIF</button></div>'
+    + '<div class="feelexp feel-export-grid"><button type="button" class="btn gold" aria-label="Share" data-feelshare="auto"><span class="feelex-label">Share</span></button><button type="button" class="btn" aria-label="Save picture" data-feelexport="png"><span class="feelex-label">Save picture</span></button><button type="button" class="btn feelexanim" aria-label="Save video" data-feelexport="video"><span class="feelex-label">Save video</span></button><button type="button" class="btn feelexanim" aria-label="Save GIF" data-feelexport="gif"><span class="feelex-label">Save GIF</span></button></div>'
     + '<p class="dim tiny feelstat" aria-live="polite"></p></div></div>';
   syncAnimUI(); startPreview(true); e.scrollTop = 0;
 }
-function syncAnimUI(){ const e = el(); e.querySelectorAll('.feelexanim').forEach(b => b.hidden = !F.anim); const m = e.querySelector('[data-feelmute]'); if (m) m.hidden = !F.anim; const rp = e.querySelector('.feelreplay'); if (rp) rp.hidden = !F.anim; }
+function syncAnimUI(){ const e = el(); e.querySelectorAll('.feelexanim').forEach(b => { b.hidden = false; b.disabled = !F.anim; b.title = F.anim ? '' : 'Turn on Animated to use this export'; }); const m = e.querySelector('[data-feelmute]'); if (m) m.hidden = !F.anim; const rp = e.querySelector('.feelreplay'); if (rp) rp.hidden = !F.anim; }
 function stopPreview(){ if (F.raf) cancelAnimationFrame(F.raf); F.raf = 0; }
 function startPreview(playTone){
   stopPreview(); const cv = el().querySelector('.feelcv'); if (!cv || !F.S) return;
@@ -557,7 +558,21 @@ function setBg(i){ F.bgIdx = i; const mem = J('lw.shareBg', {}); const fid = F.S
   el().querySelectorAll('.feelbg').forEach((b, k) => b.classList.toggle('on', k === i)); }
 function rememberSignature(){ LS.set('lw.shareSignature', cleanPersonal(F.S.from)); }
 
+let exportBusy = false;
 async function doExport(kind, share){
+ if(exportBusy)return;
+ if(!share&&!F.anim&&(kind==='video'||kind==='gif'))return;
+ exportBusy=true;
+ const selector=share?'[data-feelshare]':'[data-feelexport="'+kind+'"]';
+ const button=el().querySelector('.feel-export-grid '+selector);
+ if(button)button.setAttribute('aria-busy','true');
+ try{return await runExport(kind,share);}
+ finally{
+   exportBusy=false;
+   if(button)button.removeAttribute('aria-busy');
+ }
+}
+async function runExport(kind, share){
   const S = F.S, stat = el().querySelector('.feelstat');
   const say = m => { if (stat) stat.textContent = m; };
   rememberSignature();
@@ -565,7 +580,7 @@ async function doExport(kind, share){
   const cardLink = share ? shareLink(S.verses.map(v => v.ref), S.feeling.verse ? '' : S.feeling.id, sharedBg ? String(sharedBg.file).split('/').pop().replace(/\.jpg$/i, '') : (document.documentElement.dataset.appTheme || 'classic')) : '';
   const cardText = share ? window.LWShortLink.shareText(S.verses, cardLink) : '';
   try {
-    say('Preparing\u2026');
+    say('');
     let out;
     const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (share) {
@@ -654,10 +669,10 @@ function renderVerseShareUI(){
   const e = el(), body = e.querySelector('.feelbody'); if (!body) return;
   const D = F.moods || [];
   const vlist = '<div class="vsverses"><p class="feellbl">Verses <small class="dim">' + F.vv.length + ' of 3</small></p><ul class="vslist">'
-    + F.vv.map((v, i) => '<li><b>' + esc(v.label) + '</b>' + (F.vv.length > 1 ? '<button type="button" class="vsrm" data-vsrm="' + i + '" aria-label="Remove ' + esc(v.label) + '">\u00d7</button>' : '') + '</li>').join('')
+    + F.vv.map((v, i) => '<li><b>' + esc(v.label) + '</b>' + (F.vv.length > 1 ? '<button type="button" class="vsrm" data-vsrm="' + i + '" aria-label="Remove ' + esc(v.label) + '">Remove</button>' : '') + '</li>').join('')
     + '</ul>' + (F.vv.length < 3 ? (F.adding
       ? '<form class="vsaddf"><input id="vsaddq" type="text" autocomplete="off" enterkeyhint="done" placeholder="John 3:17 or Psalm 23:1-3" aria-label="Verse to add"><button type="submit" class="vschip">Add</button></form>'
-      : '<button type="button" class="vschip vsadd" data-vsadd>+ add verse</button>') : '') + '</div>';
+      : '<button type="button" class="vschip vsadd" data-vsadd>Add verse</button>') : '') + '</div>';
   const moods = '<p class="feellbl">Mood' + (F.mood === F.suggested ? ' <small class="dim">suggested from this verse</small>' : '') + '</p><div class="vsmoods" role="group" aria-label="Mood">'
     + D.map(m => '<button type="button" class="vschip' + (m.id === F.mood ? ' on' : '') + '" data-vsmood="' + esc(m.id) + '" aria-pressed="' + (m.id === F.mood) + '">' + esc(m.label) + '</button>').join('') + '</div>';
   const prev = body.querySelector('.feelprev'); prev.insertAdjacentHTML('afterend', vlist);
@@ -821,11 +836,13 @@ function decorateDesk(root){
   if (document.body.classList.contains('standalone')) return;
   const scope = root && root.querySelectorAll ? root : document;
   scope.querySelectorAll('a[href^="#/read/"]').forEach(a => {
-    if (a.dataset.dkd || a.closest('#lwfeel') || a.classList.contains('usrow') || a.closest('.reader .v') || a.classList.contains('home') || a.classList.contains('votd') || a.closest('#bnav')) return;
+    if (a.dataset.dkd || a.closest('.ftpage .ftorigin') || a.closest('#lwfeel') || a.classList.contains('usrow') || a.closest('.reader .v') || a.classList.contains('home') || a.classList.contains('votd') || a.closest('#bnav')) return;
     const m = REF_HREF.exec(a.getAttribute('href') || ''); if (!m) return;
     a.dataset.dkd = '1';
-    const host = a.closest('.thref-hd,.xr,.fiv') || a.parentElement;
+    const host = a.closest('.xrrow,.lt-xref,.lw-toggle-card,.thref-hd,.xr,.fiv') || a.parentElement;
     if (host && host.querySelector(DESK_ANY)) return;
+    const owner = a.closest('.xrrow,.lt-xref');
+    if (owner) return;
     const journeyCard=a.closest('.jy article,.jy .jy-day,.jy .pass,.page.pset > .pass');
     if(journeyCard&&journeyCard.querySelector(DESK_ANY))return;
     const hm=a.getAttribute('href').match(/^#\/read\/[^/]+\/\d+\/(\d+)-(\d+)/);
@@ -836,6 +853,14 @@ function decorateDesk(root){
   scope.querySelectorAll('button.cref[data-b]').forEach(bt => {
     if (bt.dataset.dkd) return; bt.dataset.dkd = '1';
     const ref = bt.dataset.b + '.' + bt.dataset.c + '.' + bt.dataset.v;
+    if(bt.dataset.sceneBeat){
+      const parsed=parseSceneBeat(bt.dataset.sceneBeat);
+      const refs=parsed.invalid.length?[]:parsed.results.map(r=>r.b+'.'+r.c+'.'+r.v1+(r.v2>r.v1?'-'+r.v2:''));
+      const button=deskBtn(refs.length?refs.join(';'):ref,bt.dataset.sceneBeat);
+      button.dataset.sceneDesk='';
+      bt.insertAdjacentElement('afterend',button);
+      return;
+    }
     const card=deskCard(bt);
     if(card&&card.querySelector(DESK_ANY))return;
     if(proseHost(bt)){headerDesk(bt,deskBtn(ref,bt.textContent.trim()));return;}
@@ -936,7 +961,7 @@ function checkShared(){ const x = sharedFromHash(); if (!x) { lastShared = ''; r
 
 /* ---------- GET-THE-APP prompt (flags in store.js, both OFF by default) ---------- */
 let STORE = { android: { enabled: false, url: '' }, ios: { enabled: false, url: '' } };
-async function loadStore(){ try { const m = await import('./store.js?v=0.1.134-e910ad5c'); if (m.STORE) STORE = Object.assign(STORE, m.STORE); } catch (e) {} if (window.LW_STORE_TEST) STORE = window.LW_STORE_TEST; }
+async function loadStore(){ try { const m = await import('./store.js?v=0.1.136-c0b94db1'); if (m.STORE) STORE = Object.assign(STORE, m.STORE); } catch (e) {} if (window.LW_STORE_TEST) STORE = window.LW_STORE_TEST; }
 function platform(){ const ua = navigator.userAgent || ''; if (/android/i.test(ua)) return 'android'; if (/iphone|ipad|ipod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) return 'ios'; return ''; }
 function inApp(){ try { if (matchMedia('(display-mode: standalone)').matches || navigator.standalone === true) return true; } catch (e) {} return !!(window.LW_APP || window.LWNative || window.AndroidBridge || /LivingWordApp/i.test(navigator.userAgent || '')); }
 const GA_WEEK = 7 * 864e5;

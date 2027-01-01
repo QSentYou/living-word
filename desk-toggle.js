@@ -4,6 +4,7 @@
  * Optional: data-desk-label, data-desk-text, data-desk-tr, data-desk-study, data-desk-section.
  */
 import { deskUI } from './desk2.js';
+import { initPopupActions, popupRefresh } from './popup-actions.js?v=0.1.136-c0b94db1';
 import { loadPassage, joinPassage, emitStudy } from './desk-common.js';
 
 let C, getState, saveState;
@@ -226,7 +227,7 @@ async function toggle(ref, options = {}) {
     if (options.fromReader && ['verse','xref','fill-in'].includes(item.kind) && item.ref) {
       emitStudy('study:reader-passage-added', { studyId: s.id, ref: item.ref });
     }
-    if (C && C.toast && !options.silent) toggleMessage(true);
+    if (C && C.toast && !options.silent) toggleMessage(true, options.sceneView ? sid : undefined);
     return { ok: true, added: true, removed: false, studyId: sid, ref: key, item };
   } catch (e) {
     if (C && C.toast) C.toast(e.message || 'Could not update Study Desk.');
@@ -375,6 +376,103 @@ function normalizeXref(ref) {
   return m && m[1] === m[4] ? m[1] + '.' + m[2] + '.' + m[3] + '-' + m[5] + '.' + m[6] : '';
 }
 
+/* Keep one toggle per action in each verse card, inside that card. */
+const LW_TOGGLE = 'button[data-desk-ref],button[data-lw-bookmark],button[data-dkadd],button[data-ps-xref]';
+const LW_CARD = '.xrrow,.lt-xref,.fiv:not(.fialtw),.feelv,.nvv,.jy-v,.jy-dayref,.dk-cardhead,.sitem,.dk-toggle-row,.lw-toggle-card,.thref,.jy-refs';
+
+function toggleIdentity(e) {
+  if (e.classList.contains('nvall') || e.closest('.dk2-editor')) return '';
+  const bookmark = e.hasAttribute('data-lw-bookmark');
+  const raw = bookmark ? e.getAttribute('data-lw-bookmark') :
+    (e.getAttribute('data-desk-ref') || e.getAttribute('data-dkadd') || e.getAttribute('data-ps-xref') || '');
+  if (!raw) return '';
+  const key = multiple(raw) ? raw : (normalize(raw) || normalizeXref(raw) || raw);
+  return (bookmark ? 'bookmark' : 'desk') + '|' + (bookmark ? '' : (e.getAttribute('data-desk-study') || '') + '|' + (e.getAttribute('data-desk-section') || '')) + '|' + key;
+}
+function automaticToggle(e) {
+  return e.classList.contains('dk-toggle-added') || (e.classList.contains('dkadd') && e.hasAttribute('data-dkadd'));
+}
+function dedupeToggles(list) {
+  const seen = new Map();
+  for (const e of list) {
+    if (!e.isConnected) continue;
+    const id = toggleIdentity(e);
+    if (!id) continue;
+    const old = seen.get(id);
+    if (!old) { seen.set(id, e); continue; }
+    if (automaticToggle(old) && !automaticToggle(e)) {
+      old.remove(); seen.set(id, e);
+    } else e.remove();
+  }
+}
+function toggleSurface(e) {
+  if (!e) return false;
+  const c = getComputedStyle(e);
+  const border = ['Top','Right','Bottom','Left'].every(side =>
+    parseFloat(c['border' + side + 'Width']) > 0 &&
+    !['none','hidden'].includes(c['border' + side + 'Style']) &&
+    !['transparent','rgba(0, 0, 0, 0)'].includes(c['border' + side + 'Color']));
+  return border;
+}
+function arrangeCardToggles() {
+  document.querySelectorAll(LW_CARD).forEach(card => {
+    const list = [...card.children].filter(e => e.matches(LW_TOGGLE));
+    if (list.length > 1) dedupeToggles(list);
+  });
+
+  // Adjacent toggles added to individual links, including links in a larger card.
+  document.querySelectorAll('a[href^="#/read/"],a[href^="#/person/"],a[href^="#/place/"]').forEach(a => {
+    const list = [];
+    for (let n = a.nextElementSibling; n && n.matches(LW_TOGGLE); n = n.nextElementSibling) list.push(n);
+    if (list.length > 1) dedupeToggles(list);
+  });
+
+  document.querySelectorAll('.xrrow').forEach(row => {
+    if (!row.classList.contains('lw-toggle-card') && row.querySelector(':scope > a.xr')) {
+      row.classList.add('lw-toggle-card','lw-toggle-verse');
+    }
+  });
+
+  document.querySelectorAll(LW_TOGGLE).forEach(t => {
+    const parent = t.parentElement;
+    if (!parent || parent.closest('.sitem,.lw-toggle-card,.dk2-editor')) return;
+    if (t.hasAttribute('data-lw-layout')) return;
+    let link = t.previousElementSibling;
+    while (link && link.matches(LW_TOGGLE)) link = link.previousElementSibling;
+    if (!link || !link.matches('a[href]')) {
+      t.setAttribute('data-lw-layout','');
+      return;
+    }
+    const known = link.matches('a.xr,a.chip,.vlist > a,a.rk-chip,a.ficc,a.usrow');
+    if (!known && !toggleSurface(link)) {
+      // Hidden content may not have its final styles yet; check again when visible.
+      if (link.getClientRects().length) t.setAttribute('data-lw-layout','');
+      return;
+    }
+    const controls = [];
+    for (let n = link.nextElementSibling; n && n.matches(LW_TOGGLE); n = n.nextElementSibling) controls.push(n);
+    const chip = !link.matches('a.xr');
+    let wrap = parent;
+    if (!(parent.matches('.xrrow,.dk-toggle-row') && parent.firstElementChild === link &&
+          [...parent.children].every(e => e === link || controls.includes(e)))) {
+      wrap = document.createElement(parent.closest('p,span,cite,h1,h2,h3,h4,h5,h6,summary,a') ? 'span' : 'div');
+      link.insertAdjacentElement('beforebegin',wrap);
+      wrap.append(link,...controls);
+    }
+    wrap.classList.add('lw-toggle-card',chip ? 'lw-toggle-chip' : 'lw-toggle-verse');
+    if (link.classList.contains('on')) wrap.classList.add('lw-toggle-current');
+    controls.forEach(e => e.setAttribute('data-lw-layout',''));
+  });
+
+  // An inline note field is the only note entry point in its own section.
+  document.querySelectorAll('[data-ps-note],[data-lw-note],[data-a="note"],[data-a="addnote"]').forEach(b => {
+    const scope = b.closest('[data-panel],article,.jy-passage,li,.scard') || b.closest('#sheet,#modal');
+    if (!scope) return;
+    const field = [...scope.querySelectorAll('#note,.psnote textarea,textarea[data-note],textarea[data-lw-note-field]')].find(f => !f.hidden);
+    if (field) b.remove();
+  });
+}
+
 function refresh() {
   if (!C) return;
   adapt();
@@ -397,7 +495,7 @@ function refresh() {
     }
     const on = isMulti ? raw.split(';').every(r => set.has(normalize(r))) : !!key && set.has(key);
     const label = el.getAttribute('data-desk-label') || el.getAttribute('data-ps-xlbl') || key;
-    const aria = (on ? 'Remove ' : 'Add ') + label + (on ? ' from ' : ' to ') + 'Study Desk';
+    const aria = (on ? 'Remove from Study Desk' : 'Add to Study Desk') + (label ? ': ' + label : '');
     const bulk = el.classList.contains('nvall') ? (on ? 'All in Study Desk' : 'Add all to Study Desk') : '';
     renderSavedToggle(el, 'desk', on, aria, bulk);
     if (!el.classList.contains('dk-toggle')) el.classList.add('dk-toggle');
@@ -405,28 +503,91 @@ function refresh() {
     if (el.classList.contains('on') !== on) el.classList.toggle('on', on);
   });
   refreshBookmarks();
+  refreshNotes();
+  refreshReaderActions();
+  arrangeCardToggles();
+  popupRefresh();
 }
 
 /* One visual component for Study Desk and bookmark toggles. */
 function setAttr(el, name, value) {
   if (el.getAttribute(name) !== value) el.setAttribute(name, value);
 }
-function renderSavedToggle(el, kind, on, aria, bulk = '') {
-  const state = kind + ':' + (on ? 'on' : 'off') + ':' + bulk;
-  const current = el.firstElementChild;
-  if (!current || !current.classList.contains('lw-save-icon') || current.getAttribute('data-state') !== state ||
-      el.children.length !== 1 + (bulk ? 1 : 0) || [...el.childNodes].some(n => n.nodeType === 3 && n.textContent)) {
-    let path;
-    if (kind === 'bookmark') path = '<path class="lw-bookmark-shape" d="M6.5 3.5h11v17l-5.5-4-5.5 4Z"/>';
-    else path = on ? '<path d="m5.5 12.5 4.2 4.2L18.8 7.5"/>' : '<path d="M12 5.5v13M5.5 12h13"/>';
-    el.innerHTML = '<span class="lw-save-icon" aria-hidden="true" data-state="' + esc(state) + '"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">' + path + '</svg></span>' +
-      (bulk ? '<span class="lw-save-label">' + esc(bulk) + '</span>' : '');
-  }
-  if (el.tagName === 'BUTTON') setAttr(el, 'type', 'button');
-  setAttr(el, 'aria-pressed', String(on));
-  setAttr(el, 'aria-label', aria);
-  setAttr(el, 'title', aria);
-  if (!el.classList.contains('lw-save-toggle')) el.classList.add('lw-save-toggle');
+const SAVE_ACTIONS = {
+ desk: {
+   path:'<text class="lw-desk-letter" x="12" y="12" dominant-baseline="central" text-anchor="middle">S</text>',
+   label:'Add to Study Desk'
+ },
+ bookmark: {
+   path:'<path class="lw-bookmark-shape lw-action-shape" d="M6.5 3.5h11v17l-5.5-4-5.5 4Z"/>',
+   label:'Bookmark'
+ },
+ note: {
+   path:'<path class="lw-action-shape" d="m15.5 4.5 4 4L9 19l-5.5 1.5L5 15 15.5 4.5ZM13.5 6.5l4 4"/>',
+   label:'Note'
+ }
+};
+function renderSavedToggle(el, actionType, on, aria, bulk = '') {
+ const action=SAVE_ACTIONS[actionType]||SAVE_ACTIONS.desk;
+ const popup=el.matches('.psact')&&actionType!=='note';
+ const visible=bulk||(popup?(actionType==='desk'?'Study Desk':'Bookmark'):(actionType==='note'&&el.matches('[data-a="savenote"]')?'':'')+(actionType==='note'&&el.matches('[data-ps-note],[data-lw-note],[data-lt="margin"]')?'Note':''));
+ const readerDesk=actionType==='desk'&&el.matches('[data-desk-reader]');
+ const shown=visible||(readerDesk?'Study Desk':'');
+ const state=actionType+':'+(on?'on':'off')+':'+shown;
+ const current=el.firstElementChild;
+ if(!current||!current.classList.contains('lw-save-icon')||current.getAttribute('data-state')!==state||
+    el.children.length!==1+(shown?1:0)||[...el.childNodes].some(n=>n.nodeType===3&&n.textContent)){
+   el.innerHTML='<span class="lw-save-icon" aria-hidden="true" data-state="'+esc(state)+'"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">'+action.path+'</svg></span>'+
+     (shown?'<span class="lw-save-label">'+esc(shown)+'</span>':'');
+ }
+ setAttr(el,'data-lw-action',actionType);
+ if(el.tagName==='BUTTON')setAttr(el,'type','button');
+ setAttr(el,'aria-pressed',String(!!on));
+ const label=aria||action.label;
+ setAttr(el,'aria-label',label);
+ setAttr(el,'title',label);
+ if(!el.classList.contains('lw-save-toggle'))el.classList.add('lw-save-toggle');
+}
+export function createSavedToggle(actionType,ref,on=false){
+ const b=document.createElement('button');
+ b.type='button';
+ if(actionType==='bookmark')b.setAttribute('data-lw-bookmark',ref);
+ else if(actionType==='note')b.setAttribute('data-lw-note',ref);
+ else setRef(b,ref);
+ renderSavedToggle(b,actionType,on,(SAVE_ACTIONS[actionType]||SAVE_ACTIONS.desk).label);
+ return b;
+}
+function refreshNotes(){
+ const sheet=document.querySelector('#sheet');
+ const buttons=document.querySelectorAll('[data-ps-note],[data-lw-note],[data-a="savenote"],[data-a="note"]');
+ if(!buttons.length)return;
+ const notes=C.st&&C.st.get?C.st.get('notes',{})||{}:{};
+ buttons.forEach(b=>{
+   const key=b.getAttribute('data-lw-note')||(sheet&&sheet.contains(b)?sheet.dataset.key:'')||'';
+   const value=notes[key];
+   const on=Array.isArray(value)?value.length>0:!!value;
+   if(b.matches('[data-a="savenote"]')&&!b.classList.contains('psok'))return;
+   renderSavedToggle(b,'note',on,b.matches('[data-a="savenote"]')?'Save note':'Note');
+ });
+}
+function refreshReaderActions(){
+ document.querySelectorAll('button.lwsg-add[data-add]').forEach(b=>{
+   const name=b.getAttribute('data-lw-suggest')||(b.getAttribute('aria-label')||'').replace(/^Add /,'').replace(/ to study$/,'');
+   setAttr(b,'data-lw-suggest',name);
+   renderSavedToggle(b,'desk',b.classList.contains('on'),'Add to Study Desk'+(name?': '+name:''));
+ });
+ document.querySelectorAll('i.ic-mark:empty,i.ic-note:empty').forEach(e=>{
+   const action=e.classList.contains('ic-mark')?SAVE_ACTIONS.bookmark:SAVE_ACTIONS.note;
+   e.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">'+action.path+'</svg>';
+   e.setAttribute('role','img');
+   e.setAttribute('aria-label',action.label);
+ });
+ const field=document.querySelector('#lt-drawer #lt-margin-input');
+ const open=!!field&&!document.body.classList.contains('lt-drawer-collapsed')&&field.getClientRects().length>0;
+ document.querySelectorAll('#lt-bar [data-lt="margin"]').forEach(e=>{
+   renderSavedToggle(e,'note',false,'Note');
+   if(e.hidden!==open)e.hidden=open;
+ });
 }
 function bookmarkKey(ref) {
   if (!ref || multiple(ref)) return '';
@@ -461,12 +622,24 @@ function refreshBookmarks() {
     const on = !!marks[key];
     let label = key;
     try { label = C.refLabel(b, +c, +v) || key; } catch (e) {}
-    renderSavedToggle(bm, 'bookmark', on, (on ? 'Remove bookmark for ' : 'Bookmark ') + label);
+    renderSavedToggle(bm, 'bookmark', on, on ? 'Remove bookmark: ' + label : 'Bookmark: ' + label);
   });
 }
-function toggleMessage(on) {
+function toggleMessage(on, viewStudy) {
   document.querySelectorAll('.lt-toggle-toast,.dk2-undo').forEach(e => e.remove());
-  if (C && C.toast) C.toast(on ? 'Added to Study Desk' : 'Removed from Study Desk');
+  if (!(C && C.toast)) return;
+  C.toast(on ? 'Added to Study Desk' : 'Removed from Study Desk', viewStudy && on ? 4500 : undefined);
+  if (on && viewStudy) {
+    const t=document.getElementById('toast');
+    if(t){
+      const a=document.createElement('a');
+      a.className='lw-toast-view';
+      a.href='#/desk/study/'+encodeURIComponent(viewStudy);
+      a.textContent='View';
+      a.addEventListener('click',()=>{t.className='';});
+      t.append(' · ',a);
+    }
+  }
 }
 function toggleBookmark(bm) {
   const key = bm.getAttribute('data-lw-bookmark');
@@ -571,6 +744,10 @@ function onClick(e) {
     if (target) { options.sectionId = target.value; options.rememberSection = true; }
   }
   if (el.getAttribute('data-desk-begin') === '1') options.beginning = true;
+  if (el.closest('.player,#vprev') && el.hasAttribute('data-scene-desk')) {
+    options.sceneView = true;
+    options.translation = 'KJV';
+  }
   const reader = el.hasAttribute('data-desk-reader') || el.hasAttribute('data-lt-addto');
   if (location.hash.startsWith('#/read/') && !el.closest('.dk2-editor,#lwfeel') &&
       (reader || el.closest('.reader,#sheet,.lt-drawer,#lt-drawer,[id^="lt-"]'))) {
@@ -589,6 +766,7 @@ export function initDeskToggle(ctx, api) {
   link.rel = 'stylesheet'; link.href = 'desk-toggle.css';
   document.head.appendChild(link);
 
+  initPopupActions(C,{normalize,create:createSavedToggle,render:renderSavedToggle,refresh});
   window.addEventListener('click', onClick, true);
   const changed = e => {
     refresh();
@@ -645,7 +823,7 @@ async function publicToggle(ref, options = {}) {
       if (!out.ok) result = out;
     }
   }
-  if (result.ok) toggleMessage(true);
+  if (result.ok) toggleMessage(true, options.sceneView ? sid : undefined);
   return result;
 }
 function toggleGroupRemove(sid, refs) {

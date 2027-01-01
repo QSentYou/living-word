@@ -2,8 +2,8 @@
  * Shelf, Study Editor, Bulk Ref Parser, Sections, Long-Press Drag Reorder,
  * Tap-to-Highlight Words, Cover Scene Picker, Export Sheet, and Slides Mode.
  */
-import { EXPORT_TEMPLATES, exportStudyPdf, exportStudyImages, ExportError } from './desk-export.js?v=0.1.134-e910ad5c';
-import { localDate, formatDate, notesFor, defaultNotes, loadPassage, joinPassage, identifyPassage, scriptureRef, validFill, fillTokens, fillHtml, prepareOutput, emitStudy, matchesPassage } from './desk-common.js?v=0.1.134-e910ad5c';
+import { EXPORT_TEMPLATES, exportStudyPdf, exportStudyImages, ExportError } from './desk-export.js?v=0.1.136-c0b94db1';
+import { localDate, formatDate, notesFor, defaultNotes, loadPassage, joinPassage, identifyPassage, scriptureRef, validFill, fillTokens, fillHtml, prepareOutput, emitStudy, matchesPassage } from './desk-common.js?v=0.1.136-c0b94db1';
 
 const SCTH = {
   'gen-1-creation':'creation','gen-2-eden':'eden','gen-4-cain-abel':'cain','gen-6-noah':'noah',
@@ -252,7 +252,9 @@ function sceneThumbUrl(sceneId) {
 
 function sceneArtUrl(sceneId) {
   if (!sceneId) return '';
-  return FULL_ART[sceneId] || sceneThumbUrl(sceneId);
+  const art = FULL_ART[sceneId];
+  if (art === 'art/feeding-walking-water/feeding-walking-water-b6.jpg') return art + '?v=629584e1';
+  return art || sceneThumbUrl(sceneId);
 }
 
 function getReadyScenes(C) {

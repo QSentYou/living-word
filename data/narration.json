@@ -1,0 +1,9 @@
+{
+  "voice": "voice1",
+  "format": "m4a",
+  "baseUrls": {
+    "OT": "https://github.com/QSentYou/living-word/releases/download/narration-kjv-voice1-ot/",
+    "NT": "https://github.com/QSentYou/living-word/releases/download/narration-kjv-voice1-nt/"
+  },
+  "chapters": {}
+}

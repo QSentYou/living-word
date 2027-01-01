@@ -1,6 +1,6 @@
 /* Home epic redesign (feat/home-epic). Dresses the existing Home (.hh2) after app.js renders it.
    Reuses the shared living-scene FX engine (livingfx.js drawLoopFx) + the feelings Dawn-break reveal (LW_FEEL.REVEALS.dawn). Existing art only. */
-import { drawLoopFx } from './livingfx.js?v=0.1.134-e910ad5c';
+import { drawLoopFx } from './livingfx.js?v=0.1.136-c0b94db1';
 const ls = { get(k){ try { return localStorage.getItem(k) } catch (e) { return null } }, set(k, v){ try { localStorage.setItem(k, v) } catch (e) {} } };
 const reduced = () => { try { return matchMedia('(prefers-reduced-motion: reduce)').matches } catch (e) { return false } };
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -163,7 +163,7 @@ async function dress(hh){
  if (!votd || !hubs) return;
  const art = ART[dayNum() % ART.length];
  const hero = document.createElement('div'); hero.className = 'h2hero';
- hero.innerHTML = '<div class="h2art" aria-hidden="true"><img src="' + art[0] + '" alt="" decoding="async" fetchpriority="high"></div><canvas class="h2fx" aria-hidden="true"></canvas><div class="h2scrim" aria-hidden="true"></div>'
+ hero.innerHTML = '<div class="h2art" aria-hidden="true"><img src="' + art[0] + (art[0]==='art/noah/n10-rainbow-r32.jpg'?'?v=02149ca8':'') + '" alt="" decoding="async" fetchpriority="high"></div><canvas class="h2fx" aria-hidden="true"></canvas><div class="h2scrim" aria-hidden="true"></div>'
   + '<div class="h2brand"><p class="eyebrow">The Holy Bible</p><h1 class="display">Living Word</h1></div><small class="h2caption">' + esc(art[1]) + '</small>';
  votd.classList.add('h2votd');
  votd.dataset.h2votd='1';

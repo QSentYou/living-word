@@ -1,6 +1,6 @@
-import {settingsRow as homeThemeRow} from './hometheme.js?v=0.1.134-e910ad5c';
-import {themeSettingsSection} from './themes.js?v=0.1.134-e910ad5c';
-import {ensureAchievementsData,rewardsSettingsSection,handleRewardsClick} from './achievements.js?v=0.1.134-e910ad5c';
+import {settingsRow as homeThemeRow} from './hometheme.js?v=0.1.136-c0b94db1';
+import {themeSettingsSection} from './themes.js?v=0.1.136-c0b94db1';
+import {ensureAchievementsData,rewardsSettingsSection,handleRewardsClick} from './achievements.js?v=0.1.136-c0b94db1';
 let C=null;
 const E=s=>C.esc(s);
 const XC=back=>'<a class="xclose" href="'+back+'" aria-label="Close">'+C.I.x+'</a>';
@@ -13,7 +13,7 @@ window.lwSheetPreview=1;async function sheetPreview(href){const sh=document.getE
  const body=sh.querySelector('.sbody');if(!body||sh.hidden)return;/* 0.1.47: sheet closed while the verse loaded */
  SST.push({html:sh.innerHTML,top:sh.querySelector('.scard')?sh.querySelector('.scard').scrollTop:0});history.pushState({lw:'app',panel:1,sub:SST.length},'');
  body.replaceChildren();const back=document.createElement('button');back.className='btn sm sback';back.type='button';back.dataset.sback='1';back.textContent='Back';body.appendChild(back);
- const eb=document.createElement('p');eb.className='eyebrow';eb.textContent=C.refLabel(b,c,v)+' · '+tr.toUpperCase();body.appendChild(eb);
+ const eb=document.createElement('p');eb.className='eyebrow';eb.textContent=C.refLabel(b,c,v)+' · '+tr.toUpperCase();eb.setAttribute('data-lw-sheet-ref',b+'.'+c+'.'+v);body.appendChild(eb);
  const pt=document.createElement('p');pt.className='vq';pt.innerHTML=C.linkNames?C.linkNames(t,b+'.'+c+'.'+v):E(t);if(C.linkPlaces)C.linkPlaces(pt);body.appendChild(pt);
  const row=document.createElement('div');row.className='row';const go=document.createElement('a');go.className='btn gold';go.href='#/read/'+b+'/'+c+'/'+v;go.textContent='Open in Reader';row.appendChild(go);body.appendChild(row);sh.querySelector('.scard').scrollTop=0}
 window.lwSheetSub=()=>{const sh=document.getElementById('sheet');if(sh.hidden)return false;SST.push({html:sh.innerHTML,top:sh.querySelector('.scard')?sh.querySelector('.scard').scrollTop:0});history.pushState({lw:'app',panel:1,sub:SST.length},'');return true};/* 0.1.51: a locked-link card inside a sheet is one sub-step; Back restores the sheet and its scroll */
@@ -25,7 +25,10 @@ async function preview(href){const m=/^#\/read\/([^\/]+)\/(\d+)(?:\/(\d+))?/.exe
  if(!vp){vp=document.createElement('div');vp.id='vprev';vp.setAttribute('role','dialog');document.body.appendChild(vp)}
  vp.innerHTML='<div class="vpc"><button class="x" data-vpx aria-label="Close">'+C.I.x+'</button><p class="eyebrow">'+E(C.refLabel(b,c,v))+' · '+tr.toUpperCase()+'</p><p class="vpt">'+(C.linkNames?C.linkNames(t,b+'.'+c+'.'+v):E(t))+'</p><div class="row"><a class="btn gold" href="#/read/'+b+'/'+c+'/'+v+'" data-vpgo>Open in Reader</a></div></div>';
  if(C.linkPlaces){const vpt=vp.querySelector('.vpt');if(vpt)C.linkPlaces(vpt)}vp.hidden=false;C.pushPanel()}
-function closePrev(){if(vp&&!vp.hidden){vp.hidden=true;C.dropPanel()}}
+function closePrev(){if(vp&&!vp.hidden){vp.hidden=true;vp._lwNested=false;C.dropPanel()}}
+window.lwQuickHost=()=>{if(!vp){vp=document.createElement('div');vp.id='vprev';vp.hidden=true;vp.setAttribute('role','dialog');vp.setAttribute('aria-modal','true');document.body.appendChild(vp)}const was=vp.hidden;vp.hidden=false;if(was){if(history.state&&history.state.panel)history.pushState({lw:'app',panel:1,sub:(history.state.sub||0)+0.5,lwQuick:1},'');else C.pushPanel();}return vp};
+window.addEventListener('popstate',e=>{if(vp&&!vp.hidden&&vp.querySelector('.lw-quick')&&(vp._lwNested)&&!(e.state&&e.state.lwQuick)){vp.hidden=true;vp._lwNested=false;e.stopImmediatePropagation();}});
+window.lwQuickClose=closePrev;
 function hookPreview(){document.addEventListener('click',e=>{
   if(e.target.closest('[data-vpx]')){closePrev();return}
   {const sh=document.getElementById('sheet');const xa=e.target.closest('#sheet a[href^="#/read/"]');if(xa&&sh&&!sh.hidden&&!xa.hasAttribute('data-vsb')&&!xa.classList.contains('bsgo')){const mm=/^#\/read\/([^\/]+)\/(\d+)\/(\d+)$/.exec(xa.getAttribute('href'));if(mm&&C.bm(mm[1])){e.preventDefault();e.stopPropagation();sheetPreview(xa.getAttribute('href'));return}}}
@@ -33,7 +36,7 @@ function hookPreview(){document.addEventListener('click',e=>{
   if(e.target.closest('[data-vpgo]')){if(vp)vp.hidden=true;return}
   if(vp&&!vp.hidden&&e.target===vp){closePrev();return}
   const a=e.target.closest('a[href^="#/read/"]');if(!a)return;
-  if(a.closest('.rbar,.chnav,.tools,.hcont')||a.classList.contains('home')||a.hasAttribute('data-vsb')||a.hasAttribute('data-tgo')||a.closest('#vprev')||a.classList.contains('bsgo'))return;/* 0.1.47: picker Go-to navigates */
+  if(a.closest('.rbar,.chnav,.tools,.hcont,.ftpage .ftorigin')||a.classList.contains('home')||a.hasAttribute('data-vsb')||a.hasAttribute('data-tgo')||a.closest('#vprev')||a.classList.contains('bsgo'))return;/* 0.1.47: picker Go-to navigates */
   const m=/^#\/read\/([^\/]+)\/(\d+)\/(\d+)$/.exec(a.getAttribute('href'));if(!m||!C.bm(m[1]))return;
   if(document.body.classList.contains('playing'))return;
   e.preventDefault();e.stopPropagation();preview(a.getAttribute('href'))},true)}

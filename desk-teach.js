@@ -1,6 +1,6 @@
 /* Living Word — Reader and teaching tools for Study Desk. All data stays on this device. */
-import { deskUI } from './desk2.js?v=0.1.134-e910ad5c';
-import { localDate, formatDate, loadPassage, joinPassage, scriptureRef, fillTokens, validFill, emitStudy, prepareOutput, notesFor } from './desk-common.js?v=0.1.134-e910ad5c';
+import { deskUI } from './desk2.js?v=0.1.136-c0b94db1';
+import { localDate, formatDate, loadPassage, joinPassage, scriptureRef, fillTokens, validFill, emitStudy, prepareOutput, notesFor } from './desk-common.js?v=0.1.136-c0b94db1';
 
 let C = null, getState = null, saveState = null;
 let reader = null;
@@ -238,17 +238,14 @@ function drawReaderUIInner() {
     updateReturn();
     return;
   }
-  let tools = $('.lt-reader-tools', root);
-  if (!tools) {
-    tools = document.createElement('div');
-    tools.className = 'lt-reader-tools';
-    const rb = $('.rbar', root);
-    if (rb) rb.insertAdjacentElement('afterend', tools); else root.prepend(tools);
-  }
-  tools.innerHTML =
-    '<button type="button" class="dk2-btn' + (drawerOpen ? ' on' : '') + '" data-lt="drawer" aria-expanded="' + drawerOpen + '">Study Drawer</button>'
-    + '<button type="button" class="dk2-btn' + (mode === 'select' ? ' on' : '') + '" data-lt="select" aria-pressed="' + (mode === 'select') + '">Select verses</button>'
-    + '<button type="button" class="dk2-btn' + (mode === 'words' ? ' on' : '') + '" data-lt="words" aria-pressed="' + (mode === 'words') + '">Word look</button>';
+  const oldTools = $('.lt-reader-tools', root);
+  if (oldTools) oldTools.remove();
+  window.__lwToggleMyStudyDrawer = () => {
+    drawerOpen = !drawerOpen;
+    if (drawerOpen) drawerCollapsed = false;
+    renderDrawer();
+    renderReaderTools();
+  };
 
   const d = getState();
   if (!drawerStudy || !d.studies.some(s => s.id === drawerStudy)) drawerStudy = active(d).id;
@@ -273,7 +270,7 @@ function drawReaderUIInner() {
       + '<div class="lt-bar-target"><select class="dk2-input" data-lt-study aria-label="Study">' + studyOptions(d, s.id) + '</select>'
       + '<select class="dk2-input" data-lt-section aria-label="Section">' + sectionOptions(s, drawerSection) + '</select></div>'
       + '<div class="lt-actions">'
-      + '<button type="button" class="dk2-btn" data-lt="add" data-desk-reader' + ' data-desk-ref="' + esc(selection.b + '.' + selection.c + '.' + selection.a + (selection.z > selection.a ? '-' + selection.z : '')) + '" data-desk-study="' + esc(s.id) + '" data-desk-tr="' + esc(selection.tr) + '"' + (selection.excerpt ? ' data-desk-excerpt="' + esc(selection.excerpt) + '"' : '') + ' data-desk-section="' + esc(drawerSection || '') + '">+ Add to study</button>'
+      + '<button type="button" class="dk2-btn" data-lt="add" data-desk-reader' + ' data-desk-ref="' + esc(selection.b + '.' + selection.c + '.' + selection.a + (selection.z > selection.a ? '-' + selection.z : '')) + '" data-desk-study="' + esc(s.id) + '" data-desk-tr="' + esc(selection.tr) + '"' + (selection.excerpt ? ' data-desk-excerpt="' + esc(selection.excerpt) + '"' : '') + ' data-desk-section="' + esc(drawerSection || '') + '">Add to study</button>'
       + '<button type="button" class="dk2-btn" data-lt-share="' + esc(JSON.stringify([selection.b + '.' + selection.c + '.' + selection.a + (selection.z > selection.a ? '-' + selection.z : '')])) + '">Share</button>'
       + '<button type="button" class="dk2-btn lt-drag" data-lt-drag aria-label="Drag passage into a section">⠿ Drag to section</button>'
       + '<button type="button" class="dk2-btn" data-lt="xref">Cross-references</button>'
@@ -459,8 +456,8 @@ function setDrawerCollapsed(value) {
     const h = $('.lt-drawer-handle', dr);
     if (h) {
       h.setAttribute('aria-expanded', String(!drawerCollapsed));
-      h.textContent = drawerCollapsed ? '▴ Study Drawer · ' + (getState().studies.find(x => x.id === drawerStudy)?.name || '') 
-                                      : '▾ Collapse Study Drawer';
+      h.textContent = drawerCollapsed ? '▴ My Study · ' + (getState().studies.find(x => x.id === drawerStudy)?.name || '') 
+                                      : '▾ Collapse My Study';
     }
   }
   document.body.classList.toggle('lt-drawer-collapsed', drawerOpen && drawerCollapsed);
@@ -498,7 +495,7 @@ function drawDrawer() {
   if (!dr) {
     dr = document.createElement('aside');
     dr.id = 'lt-drawer';
-    dr.setAttribute('aria-label', 'Study Drawer');
+    dr.setAttribute('aria-label', 'My Study');
     document.body.appendChild(dr);
   }
   document.body.classList.add('lt-drawer-open');
@@ -552,9 +549,9 @@ function drawDrawer() {
   dr.classList.toggle('lt-collapsed', drawerCollapsed);
   document.body.classList.toggle('lt-drawer-collapsed', drawerCollapsed);
   dr.innerHTML = '<div class="lt-drawer-handle-row"><button type="button" class="lt-drawer-handle" data-lt="toggle-drawer" aria-expanded="' + !drawerCollapsed + '">'
-    + esc(drawerCollapsed ? '▴ Study Drawer · ' + s.name : '▾ Collapse Study Drawer') + '</button>'
-    + '<button type="button" class="lt-x lt-handle-close" data-lt="close-drawer" aria-label="Close Study Drawer">' + X + '</button></div>'
-    + '<div class="lt-drawer-head"><h2>Study Drawer</h2><button type="button" class="lt-x" data-lt="close-drawer" aria-label="Close Study Drawer">' + X + '</button></div>'
+    + esc(drawerCollapsed ? '▴ My Study · ' + s.name : '▾ Collapse My Study') + '</button>'
+    + '<button type="button" class="lt-x lt-handle-close" data-lt="close-drawer" aria-label="Close My Study">' + X + '</button></div>'
+    + '<div class="lt-drawer-head"><h2>My Study</h2><button type="button" class="lt-x" data-lt="close-drawer" aria-label="Close My Study">' + X + '</button></div>'
     + '<div class="lt-drawer-pick"><select class="dk2-input" data-lt-study aria-label="Study">' + studyOptions(d, s.id) + '</select>'
     + '<a class="dk2-btn" href="#/desk/study/' + encodeURIComponent(s.id) + '">Open study</a></div>'
     + '<div class="lt-tabs" role="tablist">' + [['outline','Outline'],['xref','Cross-references'],['margin','Thoughts']].map(([k,l]) =>
@@ -2403,7 +2400,7 @@ function onClick(e) {
     const sid = drawerStudy || active().id;
     saveMarginNote(sid, defaultSection(getStudy(sid)), m);
     if (window.innerWidth < 720) setDrawerCollapsed(true);
-    decorateReader(); drawDrawer(); toast('Saved teaching note');
+    decorateReader(); drawDrawer(); toast('Note saved');
   }
   else if (a === 'shelf-sun') seriesDialog('', false, 'sun');
   else if (a === 'shelf-wed') seriesDialog('', false, 'wed');
@@ -2744,3 +2741,24 @@ function schedule() {
   });
 }
 document.addEventListener('click', () => setTimeout(cleanNav, 0));
+
+/* 0.1.136: Long-press a verse in Reader to enter multi-select mode */
+(function bindLongPressSelect(){
+  let timer = null, startV = null;
+  document.addEventListener('pointerdown', e => {
+    const vEl = e.target && e.target.closest && e.target.closest('.reader .v[data-v]');
+    if (!vEl || e.button > 0) return;
+    startV = +vEl.dataset.v;
+    clearTimeout(timer);
+    timer = setTimeout(() => {
+      if (!startV || !vEl.isConnected) return;
+      try { navigator.vibrate && navigator.vibrate(15); } catch (_) {}
+      vEl.classList.add('lt-sel');
+      document.dispatchEvent(new CustomEvent('lw-longpress-select', { detail: { v: startV } }));
+    }, 450);
+  }, { passive: true });
+  const cancel = () => { clearTimeout(timer); timer = null; };
+  document.addEventListener('pointerup', cancel, { passive: true });
+  document.addEventListener('pointercancel', cancel, { passive: true });
+  document.addEventListener('pointermove', cancel, { passive: true });
+})();

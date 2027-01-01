@@ -347,7 +347,20 @@ export async function navesList() {
 /* ---------- topic page ---------- */
 function verseRows(refs) {
   if (!refs.length) return '';
-  return '<ul class="nvvlist">' + refs.map(r => '<li class="nvv"><button type="button" class="nvref" data-b="' + r.b + '" data-c="' + r.c + '" data-v="' + (r.v || 1) + '">' + esc(r.label) + '</button><button type="button" class="nvadd" data-desk-ref="' + deskRef(r) + '" aria-label="Add ' + esc(r.label) + ' to Study Desk" title="Add to Study Desk">+</button><button type="button" class="nvshare" data-share="' + deskRef(r) + '" aria-label="Share ' + esc(r.label) + '" title="Share">Share</button></li>').join('') + '</ul>';
+  return '<ul class="nvvlist">' + refs.map(r => {
+    const key = deskRef(r);
+    return '<li class="nvv"><button type="button" class="nvref lw-card" data-b="' + r.b + '" data-c="' + r.c + '" data-v="' + (r.v || 1) + '" data-ref="' + esc(key) + '"><strong class="nvref-lbl">' + esc(r.label) + '</strong><span class="nvprev" data-prev-ref="' + esc(key) + '"></span></button></li>';
+  }).join('') + '</ul>';
+}
+async function fillNavePreviews(root) {
+  if (!root) return;
+  const nodes = [...root.querySelectorAll('.nvprev[data-prev-ref]:not([data-loaded])')].slice(0, 60);
+  if (!nodes.length) return;
+  await Promise.all(nodes.map(async el => {
+    el.dataset.loaded = '1';
+    const txt = await verseText(el.dataset.prevRef);
+    if (txt && el.isConnected) el.textContent = txt;
+  }));
 }
 function proseHtml(text) {
   /* the line's own words, with the inline refs removed (they are listed as rows below) */
@@ -413,7 +426,8 @@ export async function navesTopic(id) {
     + ((all.length || secs.some(s => [s.head].concat(s.items).some(it => it && (it.sees || !/^(see( also)?)?$/i.test((it.text || '').trim()))))) ? '<div class="nvsecs">' + body + '</div>' : '')
     + (related.length ? '<h2 class="h2 nvrelh">Related topics</h2><div class="nvrelated">' + related.map(t => '<a class="nvlink nvrel" href="' + topicHref(t) + '">' + esc(displayTitle(t)) + '</a>').join('') + '</div>' : '')
     + '<p class="dim tiny nvfoot">Nave\'s Topical Bible (Orville J. Nave, 1896), public domain, via CCEL.</p></section>';
-  v.querySelectorAll('details.nvsec').forEach(d => d.addEventListener('toggle', () => { (S.open[term] ||= {})[d.dataset.i] = d.open; }));
+  v.querySelectorAll('details.nvsec').forEach(d => d.addEventListener('toggle', () => { (S.open[term] ||= {})[d.dataset.i] = d.open; if (d.open) fillNavePreviews(d); }));
+  v.querySelectorAll('details.nvsec[open], .nvflat').forEach(d => fillNavePreviews(d));
   document.title = displayTitle(term) + ' · Living Word';
   scrollTo(0, 0);
 }

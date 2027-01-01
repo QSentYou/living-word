@@ -27,7 +27,10 @@ function stageSpec(stageEl){
     if(kids[i].tagName!=='DT')continue;
     const k=kids[i].textContent.trim(),dd=kids[i+1];
     if(!dd||!dd.textContent.trim()||['Height','Palette','Prompt tag'].includes(k))continue;
-    const row='<div class="pcrow"><dt>'+esc(k)+'</dt><dd>'+dd.innerHTML+'</dd></div>';
+    const value=dd.textContent.trim();
+    const full=!k||/^[-–—]$/.test(value)||(k==='Marks'&&(/^[“"‘']/.test(value)));
+    if(k==='Marks'&&/^(?:[-–—]|none|n\/a)$/i.test(value))continue;
+    const row=full?'<div class="pcrow pcrow-full"><dd>'+dd.innerHTML+'</dd></div>':'<div class="pcrow"><dt>'+esc(k)+'</dt><dd>'+dd.innerHTML+'</dd></div>';
     if((artistic.has(k)||k==='Marks')&&!cited(dd.textContent))art.push(row);
     else main.push(row);
   }

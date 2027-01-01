@@ -1,0 +1,229 @@
+/* Living Word Design System — Shared Components (Token-only)
+ * Components: .lw-tile, .lw-card, .lw-chip, .lw-text, .lw-link,
+ * .lw-icon-toggle, .lw-sec-head, .lw-rel-card, .lw-primary-action, .lw-more-btn
+ */
+
+.lw-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: var(--lw-tap);
+  padding: 14px 12px;
+  border-radius: var(--lw-radius-md);
+  border: 1px solid var(--lw-border);
+  background: var(--lw-surface);
+  color: var(--lw-text);
+  text-shadow: var(--lw-text-shadow);
+  text-align: center;
+  transition: border-color .18s ease, box-shadow .18s ease, transform .14s ease;
+}
+.lw-tile:hover, .lw-tile:focus-visible { border-color: var(--lw-border-strong); outline: none; }
+.lw-tile:active { box-shadow: 0 0 14px var(--lw-accent-glow); }
+
+.lw-card {
+  display: block;
+  padding: 14px 16px;
+  border-radius: var(--lw-radius-md);
+  border: 1px solid var(--lw-border);
+  background: var(--lw-surface-card);
+  color: var(--lw-text);
+  text-shadow: var(--lw-text-shadow);
+  box-shadow: var(--lw-shadow-sm);
+}
+
+.lw-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 40px;
+  padding: 6px 14px;
+  border-radius: var(--lw-radius-pill);
+  border: 1px solid var(--lw-border);
+  background: var(--lw-surface);
+  color: var(--lw-text);
+  font-family: var(--lw-sans);
+  font-size: 13px;
+  text-shadow: var(--lw-text-shadow);
+  transition: border-color .18s ease, background-color .18s ease, box-shadow .18s ease;
+}
+.lw-chip.on, .lw-chip[aria-pressed="true"], .lw-chip[aria-selected="true"] {
+  border-color: var(--lw-accent);
+  background: var(--lw-accent-soft);
+  color: var(--lw-accent-2);
+}
+.lw-chip:active { box-shadow: 0 0 12px var(--lw-accent-glow); }
+
+.lw-text {
+  color: var(--lw-text);
+  text-shadow: var(--lw-text-shadow);
+  background: transparent;
+  line-height: 1.65;
+}
+
+.lw-link {
+  display: inline;
+  padding: 0;
+  margin: 0;
+  background: transparent;
+  border: 0;
+  color: var(--lw-accent-2);
+  text-decoration: underline;
+  text-decoration-color: var(--lw-accent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.lw-icon-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: var(--lw-tap);
+  min-height: var(--lw-tap);
+  padding: 0;
+  border-radius: var(--lw-radius-sm);
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--lw-accent);
+  transition: color .16s ease, box-shadow .16s ease, background-color .16s ease;
+}
+.lw-icon-toggle svg {
+  width: var(--lw-icon-size);
+  height: var(--lw-icon-size);
+  flex: none;
+}
+.lw-icon-toggle.on, .lw-icon-toggle[aria-pressed="true"] {
+  color: var(--lw-accent-2);
+  background: var(--lw-accent-soft);
+  border-color: var(--lw-border);
+}
+.lw-icon-toggle:active { box-shadow: 0 0 12px var(--lw-accent-glow); }
+
+.lw-sec-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 22px 0 10px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--lw-border-subtle);
+  color: var(--lw-accent-2);
+  font-family: var(--lw-sans);
+  font-size: 12px;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  text-shadow: var(--lw-text-shadow);
+}
+
+.lw-rel-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  padding: 10px 12px;
+  border-radius: var(--lw-radius-md);
+  border: 1px solid var(--lw-border);
+  background: var(--lw-surface-card);
+  color: var(--lw-text);
+  text-shadow: var(--lw-text-shadow);
+  overflow: hidden;
+}
+.lw-rel-card .lw-rel-info {
+  min-width: 0;
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.lw-rel-card .lw-rel-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--lw-text-strong);
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+.lw-rel-card .lw-rel-role {
+  font-family: var(--lw-sans);
+  font-size: 11px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--lw-accent);
+  line-height: 1.25;
+}
+
+.lw-primary-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: var(--lw-tap);
+  padding: 0 18px;
+  border-radius: var(--lw-radius-pill);
+  border: 1px solid var(--lw-accent);
+  background: var(--lw-accent-soft);
+  color: var(--lw-accent-2);
+  font-family: var(--lw-sans);
+  font-size: 13px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+.lw-primary-action:active { box-shadow: 0 0 14px var(--lw-accent-glow); }
+
+.lw-more-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: var(--lw-tap);
+  min-height: var(--lw-tap);
+  padding: 0 10px;
+  border-radius: var(--lw-radius-sm);
+  border: 1px solid var(--lw-border-subtle);
+  background: transparent;
+  color: var(--lw-accent);
+  font-family: var(--lw-sans);
+  font-size: 13px;
+}
+.lw-more-btn:active { box-shadow: 0 0 12px var(--lw-accent-glow); }
+
+/* Uniform press glow on interactive controls */
+button:active, a.btn:active, .chip:active, .pill:active {
+  box-shadow: 0 0 10px var(--lw-accent-glow);
+}
+
+/* 0.1.136 Study-Tools IA, Reader Top, Explore 3x3, Scenes Thumbnails, My Study */
+.rbar-compact{display:flex;justify-content:flex-end;align-items:center;gap:8px;padding:6px 0}
+.rtools-toggle{min-height:40px;padding:4px 12px;font-size:12px}
+.rtools-panel{display:flex;flex-direction:column;gap:8px;padding:10px 12px;margin:0 0 10px;border-radius:var(--lw-radius-md);border:1px solid var(--lw-border-subtle);background:var(--lw-surface)}
+.rtools-panel[hidden]{display:none}
+.rtools-sub{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.rtools-font{display:inline-flex;gap:6px}
+.chap-nav{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:var(--lw-tap);padding:6px 14px;border-radius:var(--lw-radius-md);border:1px solid transparent;background:transparent;color:inherit;cursor:pointer;transition:border-color .16s ease,box-shadow .16s ease}
+.chap-nav:hover,.chap-nav:focus-visible{border-color:var(--lw-border);outline:none}
+.chap-nav:active{box-shadow:0 0 14px var(--lw-accent-glow)}
+.chap-num-row{display:inline-flex;align-items:center;gap:6px}
+.chap-chev{font-size:18px;color:var(--lw-accent);opacity:.85;line-height:1}
+.reader .verses{font-size:calc(1em * var(--reader-font-scale, 1))}
+.vjump{display:flex;align-items:center;gap:8px;margin:14px 0}
+.vjump input{width:84px;min-height:40px;padding:6px 10px;border-radius:var(--lw-radius-sm);border:1px solid var(--lw-border);background:var(--lw-surface);color:var(--lw-text);font:inherit}
+.hubs.hubs-explore{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.hubs.hubs-explore a,.hubs.hubs-explore button{flex-direction:column;text-align:center;padding:12px 6px;gap:6px;min-height:84px}
+.hubs.hubs-explore small{font-size:11px;line-height:1.25}
+.mcard.has-thumb{display:flex;align-items:center;gap:12px;padding:8px 10px}
+.mcard.has-thumb .scthumb{width:76px;height:48px;object-fit:cover;border-radius:var(--lw-radius-sm);flex:none;border:1px solid var(--lw-border-subtle)}
+.mcard.has-thumb .mcbody{display:flex;flex-direction:column;min-width:0;gap:2px}
+.study-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 16px}
+.study-panel{display:flex;flex-direction:column;gap:10px}
+.study-panel[hidden]{display:none}
+.mystudy-page .sitem{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.mystudy-page .sitem .xr{display:flex;flex-direction:column;gap:2px;min-width:0;flex:1}
+.mystudy-page .srm-link{font-family:var(--lw-sans);font-size:12px;min-height:40px;display:inline-flex;align-items:center;padding:0 6px}
+.ppl .pfil{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}
+.ppl .az{display:flex;flex-wrap:nowrap;overflow-x:auto;gap:4px;padding:4px 0;scrollbar-width:none}
+.ppl .az button{min-width:30px;min-height:36px;padding:0 6px;font-size:12px;flex:none}
+
+/* R12 #/search grouped feelings chips in even 2-col rows */
+.sp2-feel-groups{display:flex;flex-direction:column;gap:14px;margin:14px 0 18px}
+.sp2-fg-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.sp2-fg-grid .sp2-feel{width:100%;justify-content:center}

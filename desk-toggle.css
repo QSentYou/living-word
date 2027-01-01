@@ -1,7 +1,7 @@
-html body .dk-toggle[data-desk-ref]{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:4px;min-height:36px;min-width:36px;padding:4px 12px;border:1px solid rgba(217,181,106,.55);border-radius:999px;background:transparent;color:#d9b56a;font:600 13px/1.2 system-ui,sans-serif;vertical-align:middle;cursor:pointer;white-space:normal;text-align:center}
+html body .dk-toggle[data-desk-ref]{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:4px;min-height:36px;min-width:36px;padding:4px 12px;border:1px solid var(--lw-border-strong);border-radius:999px;background:transparent;color:var(--lw-accent);font:600 13px/1.2 system-ui,sans-serif;vertical-align:middle;cursor:pointer;white-space:normal;text-align:center}
 html body .dk-toggle.dkadd[data-desk-ref],html body .dk-toggle.dk-toggle-compact[data-desk-ref]{width:36px;height:36px;min-height:36px;min-width:36px;padding:0;flex:none;font-size:18px;border-radius:50%}
-html body .dk-toggle[data-desk-ref].dk-on{background:#d9b56a;border-color:#d9b56a;color:#17130a}
-html body .dk-toggle[data-desk-ref]:focus-visible{outline:2px solid #f5dfa9;outline-offset:2px}
+html body .dk-toggle[data-desk-ref].dk-on{background:var(--lw-accent);border-color:var(--lw-accent);color:var(--lw-bg)}
+html body .dk-toggle[data-desk-ref]:focus-visible{outline:2px solid var(--lw-accent-2);outline-offset:2px}
 html body .dk-toggle[data-desk-ref]:disabled{opacity:.5;cursor:default}
 html body [data-desk-profile]{display:inline-flex;margin:8px 0}
 .dk-toggle-profile{padding:8px 0 8px 48px}
@@ -12,7 +12,7 @@ html body [data-desk-profile]{display:inline-flex;margin:8px 0}
 .dk2-srow>[data-sadd]{flex:none}
 .lt-toggle-toast{z-index:11000}
 .lt-toggle-toast>span{display:flex;align-items:center;gap:10px}
-html[data-color-mode="light"] body .dk-toggle[data-desk-ref]:not(.dk-on){color:#80601d;border-color:#9c7934}
+html[data-color-mode="light"] body .dk-toggle[data-desk-ref]:not(.dk-on){color:var(--lw-bg-elev);border-color:var(--lw-bg-elev)}
 
 /* Reading views: Study Desk controls sit in a separate header row or action column. */
 .jy-v{display:grid;grid-template-columns:minmax(0,1fr) 36px;column-gap:8px;row-gap:2px;align-items:center;margin:10px 0 0}
@@ -35,7 +35,7 @@ html[data-color-mode="light"] body .dk-toggle[data-desk-ref]:not(.dk-on){color:#
 /* One labeled Study Desk control per card header. */
 .jy .jy-refs{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
 .jy .jy-card-desk{margin-left:auto;flex:none;max-width:100%}
-.jy-tcard{border-radius:9px;background:#ffffff05;overflow:hidden;min-width:0}
+.jy-tcard{border-radius:9px;background:var(--lw-surface-subtle);overflow:hidden;min-width:0}
 .jy-cardhead{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:4px 8px 0 0}
 .jy .jy-tcard .jy-thead{flex:1;min-width:0;min-height:44px;justify-content:center;background:none;padding:4px 10px;align-items:flex-start}
 .jy .jy-tcard .jy-tbody{min-height:44px;background:none;padding:4px 10px 8px}
@@ -44,16 +44,16 @@ html[data-color-mode="light"] body .dk-toggle[data-desk-ref]:not(.dk-on){color:#
 .dk-cardhead{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px 10px;margin:0 0 6px;min-width:0}
 .dk-cardhead>:first-child{flex:1 1 100px;min-width:0;overflow-wrap:anywhere}
 .dk-cardhead>:is(h2,h3,h4,h5){margin:0}
-.dk-cardref{font-size:13px;color:#e7c980}
+.dk-cardref{font-size:13px;color:var(--lw-accent-2)}
 .dk-auto-row{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;min-width:0;max-width:100%}
 .dk-auto-row>a:first-child,.dk-auto-row>button:first-child{flex:1 1 auto;min-width:0}
 .dk-auto-row>[data-desk-ref]{flex:0 1 auto;max-width:46%}
-html[data-color-mode="light"] body .dk-cardref{color:#714f0b}
-html[data-color-mode="light"] body .jy-tcard{background:#fffdf7}
+html[data-color-mode="light"] body .dk-cardref{color:var(--lw-bg-elev)}
+html[data-color-mode="light"] body .jy-tcard{background:var(--lw-text-strong)}
 
 /* Shared Study Desk and bookmark toggle: 40px target, small contained icon. */
 html:root:root body button.lw-save-toggle{
- --save-gold:#d9b56a;--save-ink:#19140b;
+ --save-gold:var(--lw-accent);--save-ink:var(--lw-bg-elev);
  box-sizing:border-box!important;width:40px;height:40px;min-width:40px!important;min-height:40px!important;
  flex:0 0 40px;padding:0!important;border:0!important;border-radius:8px!important;
  background:transparent!important;box-shadow:none!important;align-items:center;justify-content:center;
@@ -63,17 +63,17 @@ html:root:root body button.lw-save-toggle{
 html:root:root body button.lw-save-toggle:not(.nvall){width:40px!important;height:40px!important;max-width:40px!important}
 html:root:root body button.lw-save-toggle.nvall{width:auto!important;flex:0 1 auto;max-width:100%;padding:0 8px 0 0!important}
 html:root:root body button.lw-save-toggle{display:inline-flex}
-html:root:root[data-color-mode="light"] body button.lw-save-toggle{--save-gold:#805f1d;--save-ink:#fff9e9}
+html:root:root[data-color-mode="light"] body button.lw-save-toggle{--save-gold:var(--lw-bg-elev);--save-ink:var(--lw-text-strong)}
 html:root:root body button.lw-save-toggle > .lw-save-icon{
  box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;flex:none;
- width:28px;height:28px;border:1.5px solid var(--save-gold);border-radius:7px;
+ width:28px;height:28px;border:0;border-radius:7px;
  background:transparent!important;color:var(--save-gold)!important;
 }
 html:root:root body button.lw-save-toggle[aria-pressed="true"] > .lw-save-icon{
- background:var(--save-gold)!important;color:var(--save-ink)!important;
+ background:transparent!important;color:var(--save-gold)!important;
 }
 html:root:root body button.lw-save-toggle > .lw-save-icon > svg{
- display:block;width:20px;height:20px;fill:none!important;stroke:currentColor!important;
+ display:block;width:24px;height:24px;fill:none!important;stroke:currentColor!important;
  stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;opacity:1;pointer-events:none;color:inherit!important;
 }
 html:root:root body button.lw-save-toggle[aria-pressed="true"] > .lw-save-icon svg .lw-bookmark-shape{fill:currentColor!important}
@@ -124,3 +124,94 @@ html:root:root body #toast{z-index:12000!important}
 html:root:root body .jy-refs > button[data-lw-bookmark]{margin:0}
 html:root:root body .jy-dayref:has(> [data-lw-bookmark]){display:grid;grid-template-columns:minmax(0,1fr) 40px 40px;column-gap:4px}
 html:root:root body .jy-dayref > [data-lw-bookmark]{grid-column:3;justify-self:end;margin:0}
+
+/* 0.1.135: link cards and their toggles share one card boundary. */
+html:root:root body .lw-toggle-card{
+ box-sizing:border-box;display:flex;flex-wrap:nowrap;align-items:center;gap:2px;
+ min-width:0;max-width:100%;margin:0 0 8px;padding:8px 4px 8px 12px;
+ border:1px solid var(--lw-border);border-radius:14px;
+ background:var(--lw-surface-subtle);
+}
+html:root:root[data-color-mode="light"] body .lw-toggle-card{
+ background:var(--lw-text);border-color:var(--lw-surface);
+}
+html:root:root body .lw-toggle-chip{
+ display:inline-flex;width:auto;margin:0;padding:0 0 0 4px;border-radius:999px;vertical-align:middle;
+}
+html:root:root body .lw-toggle-current{border-color:var(--lw-accent);}
+html:root:root body .lw-toggle-card > a{
+ box-sizing:border-box;flex:1 1 auto;min-width:0;max-width:100%;
+ display:block;margin:0!important;padding:4px 2px!important;
+ border:0!important;border-radius:0!important;background:transparent!important;
+ background-image:none!important;box-shadow:none!important;
+ -webkit-backdrop-filter:none!important;backdrop-filter:none!important;
+ overflow-wrap:anywhere;
+}
+html:root:root body .lw-toggle-chip > a{padding:6px 2px 6px 8px!important;line-height:1.3;}
+html:root:root body .lw-toggle-card > button.lw-save-toggle{
+ flex:0 0 40px;align-self:flex-start;margin:0!important;
+}
+html:root:root body .lw-toggle-chip > button.lw-save-toggle{align-self:center;}
+html:root:root body button.lw-save-toggle > .lw-save-icon > svg .lw-action-shape{fill:none!important;}
+html:root:root body button.lw-save-toggle[aria-pressed="true"] > .lw-save-icon svg .lw-action-shape{fill:currentColor!important;}
+
+/* Visible action names in the verse popup. */
+html:root:root body .psacts > button.psact.lw-save-toggle{
+ display:flex;flex:1 1 0!important;width:auto!important;max-width:none!important;
+ height:auto!important;min-height:56px!important;flex-direction:column;gap:3px;
+ padding:6px 2px!important;border:1px solid var(--lw-border)!important;border-radius:12px!important;
+}
+html:root:root body .psacts .lw-save-label{font:500 10.5px/1.1 system-ui,sans-serif;text-align:center;overflow-wrap:anywhere;}
+html:root:root body .lw-toggle-chip > a.btn,
+html:root:root body .lw-toggle-chip > a.conn.on{
+ color:var(--gold2,var(--ink,var(--lw-accent-2)))!important;
+ -webkit-text-fill-color:var(--gold2,var(--ink,var(--lw-accent-2)))!important;
+}
+
+html body i.ic.ic-mark,html body i.ic.ic-note{display:inline-flex;width:16px;height:16px;background:none;border-radius:0;color:var(--gold,var(--lw-accent));vertical-align:middle}
+html body i.ic:is(.ic-mark,.ic-note) svg{width:16px;height:16px;fill:currentColor;stroke:currentColor;stroke-width:1.5;stroke-linejoin:round}
+html:root:root[data-color-mode="light"] body i.ic:is(.ic-mark,.ic-note){color:var(--lw-bg-elev)}
+html:root:root body #lt-bar button.lw-save-toggle:is([data-desk-ref],[data-lt="margin"]){display:inline-flex;width:auto!important;max-width:100%!important;flex:0 0 auto;padding:0 8px!important;font:500 13px/1.2 system-ui,sans-serif}
+html:root:root body #lt-bar button.lw-save-toggle[hidden]{display:none!important}
+
+/* Study Desk: subtle serif S, with an invisible touch target. */
+html:root:root body button.lw-save-toggle[data-lw-action="desk"],
+html:root:root body .psacts > button.psact.lw-save-toggle[data-lw-action="desk"]{
+ min-width:40px!important;min-height:40px!important;
+ border:0!important;background:transparent!important;box-shadow:none!important;
+ -webkit-backdrop-filter:none!important;backdrop-filter:none!important;
+}
+html:root:root body button.lw-save-toggle[data-lw-action="desk"] > .lw-save-icon{
+ border:0!important;background:transparent!important;box-shadow:none!important;
+}
+html:root:root body button.lw-save-toggle[data-lw-action="desk"] > .lw-save-icon > svg{
+ overflow:visible;
+}
+html:root:root body button.lw-save-toggle[data-lw-action="desk"] > .lw-save-icon > svg text.lw-desk-letter{
+ fill:var(--save-gold)!important;-webkit-text-fill-color:var(--save-gold)!important;stroke:none!important;
+ font:400 17px/1 Georgia,"Times New Roman",serif!important;
+ opacity:.6;filter:none;text-shadow:none;
+}
+html:root:root body button.lw-save-toggle[data-lw-action="desk"][aria-pressed="true"] > .lw-save-icon > svg text.lw-desk-letter{
+ fill:var(--save-gold)!important;-webkit-text-fill-color:var(--save-gold)!important;
+ opacity:1;filter:drop-shadow(0 0 3px color-mix(in srgb,var(--save-gold) 75%,transparent));
+}
+
+/* Scene captions ignore pointer events; their Study Desk control must receive them. */
+html body .player .p-cap cite{
+ display:flex;align-items:center;justify-content:center;gap:6px;letter-spacing:normal;
+}
+html body .player .p-cap cite .cref{letter-spacing:.12em}
+html:root:root body .player button.lw-save-toggle[data-scene-desk]{
+ --save-gold:var(--lw-accent);
+ pointer-events:auto;position:relative;z-index:4;display:inline-flex;flex:none;
+ margin:0;touch-action:manipulation;letter-spacing:normal;
+}
+html body #toast:has(.lw-toast-view){
+ width:max-content;max-width:calc(100vw - 16px);white-space:nowrap;
+ display:flex;align-items:center;justify-content:center;padding-top:4px;padding-bottom:4px;
+}
+html body #toast .lw-toast-view{
+ pointer-events:auto;display:inline-flex;align-items:center;justify-content:center;
+ min-width:44px;min-height:40px;color:inherit;text-decoration:underline;
+}

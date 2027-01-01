@@ -6,9 +6,9 @@
   position:relative;isolation:isolate;overflow:hidden;
   display:flex;align-items:flex-end;
   aspect-ratio:3/1;min-height:150px;width:100%;
-  border-radius:12px;border:1px solid #d9b56a44;
-  background:#0a0c12 center/cover no-repeat;
-  color:#f8e7bc;
+  border-radius:12px;border:1px solid var(--lw-border);
+  background:var(--lw-bg) center/cover no-repeat;
+  color:var(--lw-text);
 }
 .rk-head>picture{position:absolute;inset:0;z-index:-2;display:block}
 .rk-head>picture img{width:100%;height:100%;object-fit:cover;display:block}
@@ -27,30 +27,30 @@
 
 /* ---------- scrims (sit above art + FX, below text) ---------- */
 .rk-head::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
-  background:linear-gradient(180deg,#0a0c1200 45%,#0a0c12b8 100%)}
+  background:linear-gradient(180deg,var(--lw-surface) 45%,var(--lw-scrim) 100%)}
 /* Journeys: title block is left aligned */
 .rk-journeys::before{background:
-  linear-gradient(90deg,#0a0c12a6 0%,#0a0c1266 38%,#0a0c1200 68%),
-  linear-gradient(180deg,#0a0c1200 50%,#0a0c12b0 100%)}
+  linear-gradient(90deg,var(--lw-scrim) 0%,var(--lw-scrim) 38%,var(--lw-surface) 68%),
+  linear-gradient(180deg,var(--lw-surface) 50%,var(--lw-scrim) 100%)}
 /* VOTD: morning sky is the brightest; soft centre scrim behind the verse */
 .rk-votd::before{background:
-  radial-gradient(ellipse 62% 78% at 50% 50%,#0a0c1299 0%,#0a0c1266 55%,#0a0c1200 100%),
-  linear-gradient(180deg,#0a0c1200 55%,#0a0c1299 100%)}
+  radial-gradient(ellipse 62% 78% at 50% 50%,var(--lw-scrim) 0%,var(--lw-scrim) 55%,var(--lw-surface) 100%),
+  linear-gradient(180deg,var(--lw-surface) 55%,var(--lw-scrim) 100%)}
 .rk-head.rk-noscrim::before{display:none}
 
 /* ---------- text ---------- */
 .rk-copy{position:relative;z-index:1;padding:14px 18px 16px;width:100%;
-  color:#f8e7bc;text-shadow:0 1px 2px #000c,0 0 12px #000a}
-.rk-copy .rk-eyebrow{display:block;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:#e7c980;margin:0 0 6px}
-.rk-copy h1,.rk-copy h2{margin:0;font-weight:400;color:#f8e7bc;line-height:1.1}
-.rk-copy p{margin:4px 0 0;color:#e2d7c2}
+  color:var(--lw-text);text-shadow:0 1px 2px var(--lw-bg),0 0 12px var(--lw-scrim)}
+.rk-copy .rk-eyebrow{display:block;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--lw-accent-2);margin:0 0 6px}
+.rk-copy h1,.rk-copy h2{margin:0;font-weight:400;color:var(--lw-text);line-height:1.1}
+.rk-copy p{margin:4px 0 0;color:var(--lw-text)}
 .rk-center{text-align:center;align-self:center}
 .rk-head:has(>.rk-center){align-items:center}
 /* Keep header text light in light colour mode: the paintings are dark. */
-html[data-color-mode="light"] .rk-head{color:#f8e7bc}
-html[data-color-mode="light"] .rk-copy,html[data-color-mode="light"] .rk-copy h1,html[data-color-mode="light"] .rk-copy h2{color:#f8e7bc}
-html[data-color-mode="light"] .rk-copy .rk-eyebrow{color:#e7c980}
-html[data-color-mode="light"] .rk-copy p{color:#e2d7c2}
+html[data-color-mode="light"] .rk-head{color:var(--lw-text)}
+html[data-color-mode="light"] .rk-copy,html[data-color-mode="light"] .rk-copy h1,html[data-color-mode="light"] .rk-copy h2{color:var(--lw-text)}
+html[data-color-mode="light"] .rk-copy .rk-eyebrow{color:var(--lw-accent-2)}
+html[data-color-mode="light"] .rk-copy p{color:var(--lw-text)}
 
 /* ---------- FX layer ---------- */
 .rk-fx{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden;contain:strict}
@@ -61,7 +61,7 @@ html[data-color-mode="light"] .rk-copy p{color:#e2d7c2}
 .rk-fx canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 /* CSS-only fallback shimmer (used when JS is absent and motion is allowed): very faint */
 .rk-fx-css::after{content:"";position:absolute;inset:-20%;pointer-events:none;opacity:.10;
-  background:radial-gradient(ellipse 30% 60% at 30% 40%,#ffe2a055,transparent 70%);
+  background:radial-gradient(ellipse 30% 60% at 30% 40%,var(--lw-border),transparent 70%);
   animation:rkDrift 26s ease-in-out infinite alternate}
 @keyframes rkDrift{from{transform:translate3d(-4%,0,0)}to{transform:translate3d(6%,-2%,0)}}
 

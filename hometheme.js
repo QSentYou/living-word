@@ -38,14 +38,14 @@ const S={bg:null,layers:[],front:0,order:[],pos:-1,timer:0,running:false,cur:nul
 
 function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 function pick(){if(S.pos+1>=S.order.length){const last=S.order[S.order.length-1];shuffle(S.order);if(S.order.length>1&&S.order[0]===last)[S.order[0],S.order[1]]=[S.order[1],S.order[0]];S.pos=-1}return ART[S.order[++S.pos]]}
-function load(src){if(S.cache.has(src))return S.cache.get(src);const p=new Promise(res=>{const im=new Image();im.decoding='async';im.onload=()=>res(im.naturalWidth>0);im.onerror=()=>res(false);im.src=src});S.cache.set(src,p);return p}
+function load(src){if(S.cache.has(src))return S.cache.get(src);const p=new Promise(res=>{const im=new Image();im.decoding='async';im.onload=()=>res(im.naturalWidth>0);im.onerror=()=>res(false);im.src=src==='art/noah/n10-rainbow-r32.jpg'?src+'?v=02149ca8':src});S.cache.set(src,p);return p}
 async function nextGood(){for(let n=0;n<ART.length;n++){const a=pick();if(await load(a[0]))return a}return null}
 
 function build(){if(S.bg)return;const bg=document.createElement('div');bg.id='htbg';bg.setAttribute('aria-hidden','true');
  bg.innerHTML='<div class="htlay kba"></div><div class="htlay kbb"></div><div class="htscrim"></div>';
  document.body.insertBefore(bg,document.body.firstChild);S.bg=bg;S.layers=[...bg.querySelectorAll('.htlay')];S.order=shuffle(ART.map((_,i)=>i));if(S.order[0]===0&&S.order.length>1)[S.order[0],S.order[1]]=[S.order[1],S.order[0]]}
 function showLayer(a){const idx=S.shown?1-S.front:S.front,nx=S.layers[idx],old=S.layers[S.front];
- nx.style.backgroundImage='url("'+a[0]+'")';nx.dataset.art=a[0];nx.classList.remove('kb');void nx.offsetWidth;nx.classList.add('kb');
+ nx.style.backgroundImage='url("'+(a[0]==='art/noah/n10-rainbow-r32.jpg'?a[0]+'?v=02149ca8':a[0])+')';nx.dataset.art=a[0];nx.classList.remove('kb');void nx.offsetWidth;nx.classList.add('kb');
  nx.classList.add('on');if(S.shown&&nx!==old)old.classList.remove('on');S.front=idx;S.shown=true;S.cur=a;S.bg.dataset.art=a[0]}
 async function step(){S.timer=0;if(!S.running)return;const a=S.next||await nextGood();S.next=null;if(!S.running)return;if(a&&(!S.cur||a[0]!==S.cur[0]))showLayer(a);schedule()}
 function schedule(){clearTimeout(S.timer);S.timer=0;if(!S.running||reduced())return;S.timer=setTimeout(step,HOLD)}

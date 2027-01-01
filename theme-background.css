@@ -77,7 +77,7 @@ html:root:root[data-app-theme][data-color-mode="dark"] #view .lede{
 /* Home hero fades directly into the fixed background. */
 html:root:root[data-app-theme] #view .h2hero{
  background:transparent!important;height:min(66vh,550px);min-height:410px;
- --hero-fade:linear-gradient(180deg,#000 0%,#000 32%,#000000f5 40%,#000000df 48%,#000000bf 56%,#00000099 64%,#00000070 72%,#00000047 80%,#00000024 87%,#0000000d 93%,#00000003 97%,transparent 100%);
+ --hero-fade:linear-gradient(180deg,var(--lw-bg) 0%,var(--lw-bg) 32%,var(--lw-bg) 40%,var(--lw-bg) 48%,var(--lw-scrim) 56%,var(--lw-scrim) 64%,var(--lw-scrim) 72%,var(--lw-surface) 80%,var(--lw-surface) 87%,var(--lw-surface) 93%,var(--lw-surface) 97%,transparent 100%);
 }
 html:root:root[data-app-theme] #view .h2hero :is(.h2art,.h2fx,.h2scrim){
  inset:0;width:100%;height:100%;
@@ -88,11 +88,11 @@ html:root:root[data-app-theme] #view .h2hero :is(.h2art,.h2fx,.h2scrim){
 html:root:root[data-app-theme] #view .h2art{animation:none!important;overflow:hidden;will-change:auto;transform:none!important;}
 html:root:root[data-app-theme][data-theme-fx="full"] #view .h2anim .h2art img{animation:h2drift 36s ease-in-out infinite alternate;}
 html:root:root[data-app-theme] #view .h2scrim{
- background:linear-gradient(180deg,rgba(5,4,6,.62) 0%,rgba(5,4,6,.12) 24%,transparent 42%)!important;
+ background:linear-gradient(180deg,var(--lw-scrim) 0%,var(--lw-surface) 24%,transparent 42%)!important;
 }
 html:root:root[data-app-theme] #view .hh2.h2e a.h2votd{bottom:43px;}
 html:root:root[data-app-theme] #view .h2share{bottom:52px;width:42px;height:42px;background:var(--theme-surface);}
-html:root:root[data-app-theme][data-color-mode="light"] #view .h2share svg{stroke:#63420f;}
+html:root:root[data-app-theme][data-color-mode="light"] #view .h2share svg{stroke:var(--lw-bg-elev);}
 html:root:root[data-app-theme] #view .h2caption{
  position:absolute;left:14px;bottom:10px;z-index:3;display:inline-flex;align-items:center;
  max-width:calc(100% - 28px);min-height:24px;padding:3px 10px;border-radius:999px;
@@ -112,7 +112,7 @@ html:root:root[data-app-theme] #view .h2amb{display:none!important;}
 /* Solid, readable Home title in dark themes. */
 html:root:root[data-app-theme][data-color-mode="dark"] #view .hh2 .h2brand h1{
  background:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;
- color:#fff0cf!important;-webkit-text-fill-color:#fff0cf!important;text-shadow:0 1px 3px #000,0 0 12px #000c!important;
+ color:var(--lw-text-strong)!important;-webkit-text-fill-color:var(--lw-text-strong)!important;text-shadow:0 1px 3px var(--lw-bg),0 0 12px var(--lw-bg)!important;
 }
 
 /* Readable hub, People and settings cards in both modes. */
@@ -133,7 +133,7 @@ html:root:root[data-app-theme][data-color-mode] .thgrid .thmeta :is(b,small){
 html:root:root[data-app-theme] #view .hubs svg{color:var(--gold2);stroke:currentColor;}
 html:root:root[data-app-theme] #view .pfil select option{background:var(--bg);color:var(--ink);}
 html:root:root[data-app-theme][data-color-mode="light"] body :is(.home,.gq,.eyebrow,.vn){
- color:#4b3514!important;-webkit-text-fill-color:#4b3514!important;
+ color:var(--lw-bg-elev)!important;-webkit-text-fill-color:var(--lw-bg-elev)!important;
 }
 html:root:root[data-app-theme][data-color-mode] #view .az button:not(:disabled):not(.on){
  background:var(--theme-surface)!important;color:var(--ink)!important;-webkit-text-fill-color:var(--ink)!important;
@@ -151,42 +151,42 @@ html:root:root[data-app-theme][data-color-mode] #view .htswb button.on{
 html:root:root[data-app-theme][data-color-mode="dark"] #view .pcard:not(.minor){background:var(--theme-surface)!important;}
 
 html:root:root[data-app-theme][data-color-mode="light"] #view .reader .vn{
- color:#4b3514!important;-webkit-text-fill-color:#4b3514!important;
+ color:var(--lw-bg-elev)!important;-webkit-text-fill-color:var(--lw-bg-elev)!important;
 }
 
 /* Timeline: Light mode controls and trail. */
 html:root:root[data-app-theme][data-color-mode="light"] body #view .tl2page :is(.tl2tg,.tl2lt,.ftcrumbs .ftcr,.ftcrumbs a,.ftcrumbs button){
- background:var(--theme-surface)!important;color:#302719!important;-webkit-text-fill-color:#302719!important;
+ background:var(--theme-surface)!important;color:var(--lw-bg-elev)!important;-webkit-text-fill-color:var(--lw-bg-elev)!important;
  border-color:color-mix(in srgb,var(--ink) 35%,transparent)!important;text-shadow:none!important;opacity:1!important;
 }
 html:root:root[data-app-theme][data-color-mode="light"] body #view .tl2page .ftcrumbs,
 html:root:root[data-app-theme][data-color-mode="light"] body #view .tl2page .ftcrumbs *{
- color:#302719!important;-webkit-text-fill-color:#302719!important;text-shadow:none!important;opacity:1!important;
+ color:var(--lw-bg-elev)!important;-webkit-text-fill-color:var(--lw-bg-elev)!important;text-shadow:none!important;opacity:1!important;
 }
 
 /* Additional themes: dark and light palettes. */
-html:root:root[data-app-theme="pillar-of-fire"][data-color-mode="dark"]{--bg:#100f17;--ink:#e8dfd5;--dim:#e8dfd5;--gold:#ffe0a3;--gold2:#f5d6b0;--card-bg:#100f17;--card-bd:1px solid color-mix(in srgb,#ffe0a3 35%,transparent);}
-html:root:root[data-app-theme="pillar-of-fire"][data-color-mode="light"]{--bg:#fbf4e9;--ink:#281e16;--dim:#281e16;--gold:#80501b;--gold2:#664015;--card-bg:#fbf4e9;--card-bd:1px solid color-mix(in srgb,#80501b 35%,transparent);}
-html:root:root[data-app-theme="galilee-dawn"][data-color-mode="dark"]{--bg:#0d1b23;--ink:#dce8eb;--dim:#dce8eb;--gold:#e9d3bb;--gold2:#f1e2d3;--card-bg:#0d1b23;--card-bd:1px solid color-mix(in srgb,#e9d3bb 35%,transparent);}
-html:root:root[data-app-theme="galilee-dawn"][data-color-mode="light"]{--bg:#f1f7f5;--ink:#152a30;--dim:#152a30;--gold:#385d62;--gold2:#294c50;--card-bg:#f1f7f5;--card-bd:1px solid color-mix(in srgb,#385d62 35%,transparent);}
-html:root:root[data-app-theme="upper-room"][data-color-mode="dark"]{--bg:#17110e;--ink:#f0e3d2;--dim:#f0e3d2;--gold:#f0ce93;--gold2:#f5dfb7;--card-bg:#17110e;--card-bd:1px solid color-mix(in srgb,#f0ce93 35%,transparent);}
-html:root:root[data-app-theme="upper-room"][data-color-mode="light"]{--bg:#faf3e7;--ink:#2c2118;--dim:#2c2118;--gold:#79511f;--gold2:#604018;--card-bg:#faf3e7;--card-bd:1px solid color-mix(in srgb,#79511f 35%,transparent);}
-html:root:root[data-app-theme="treasures-of-the-snow"][data-color-mode="dark"]{--bg:#101c2b;--ink:#e1eaf3;--dim:#e1eaf3;--gold:#c5dcec;--gold2:#e0edf5;--card-bg:#101c2b;--card-bd:1px solid color-mix(in srgb,#c5dcec 35%,transparent);}
-html:root:root[data-app-theme="treasures-of-the-snow"][data-color-mode="light"]{--bg:#f3f7fb;--ink:#182838;--dim:#182838;--gold:#36566e;--gold2:#29465c;--card-bg:#f3f7fb;--card-bd:1px solid color-mix(in srgb,#36566e 35%,transparent);}
-html:root:root[data-app-theme="bow-in-the-cloud"][data-color-mode="dark"]{--bg:#13232a;--ink:#e0e9e5;--dim:#e0e9e5;--gold:#d9d7ad;--gold2:#eee9cf;--card-bg:#13232a;--card-bd:1px solid color-mix(in srgb,#d9d7ad 35%,transparent);}
-html:root:root[data-app-theme="bow-in-the-cloud"][data-color-mode="light"]{--bg:#f3f7f3;--ink:#1c2d2b;--dim:#1c2d2b;--gold:#455e50;--gold2:#354e43;--card-bg:#f3f7f3;--card-bd:1px solid color-mix(in srgb,#455e50 35%,transparent);}
-html:root:root[data-app-theme="gethsemane-moonlight"][data-color-mode="dark"]{--bg:#0a151b;--ink:#e0e8e1;--dim:#e0e8e1;--gold:#c1d6c6;--gold2:#dce8dd;--card-bg:#0a151b;--card-bd:1px solid color-mix(in srgb,#c1d6c6 35%,transparent);}
-html:root:root[data-app-theme="gethsemane-moonlight"][data-color-mode="light"]{--bg:#f1f5f0;--ink:#182b25;--dim:#182b25;--gold:#3c5b4c;--gold2:#2e4a3d;--card-bg:#f1f5f0;--card-bd:1px solid color-mix(in srgb,#3c5b4c 35%,transparent);}
-html:root:root[data-app-theme="evening-and-morning"][data-color-mode="dark"]{--bg:#142330;--ink:#e5e5eb;--dim:#e5e5eb;--gold:#eed4b7;--gold2:#f5e5d1;--card-bg:#142330;--card-bd:1px solid color-mix(in srgb,#eed4b7 35%,transparent);}
-html:root:root[data-app-theme="evening-and-morning"][data-color-mode="light"]{--bg:#f6f2e9;--ink:#252735;--dim:#252735;--gold:#4c506d;--gold2:#3d415c;--card-bg:#f6f2e9;--card-bd:1px solid color-mix(in srgb,#4c506d 35%,transparent);}
-html:root:root[data-app-theme="evening-and-morning"][data-tod="dawn"][data-color-mode="dark"]{--bg:#182238;--ink:#f4eee7;--dim:#f4eee7;--gold:#f4d8c5;--gold2:#f4d8c5;--card-bg:#182238;}
-html:root:root[data-app-theme="evening-and-morning"][data-tod="dawn"][data-color-mode="light"]{--bg:#faefed;--ink:#202438;--dim:#202438;--gold:#69472f;--gold2:#69472f;--card-bg:#faefed;}
-html:root:root[data-app-theme="evening-and-morning"][data-tod="day"][data-color-mode="dark"]{--bg:#253a43;--ink:#f4eee7;--dim:#f4eee7;--gold:#f5e5bd;--gold2:#f5e5bd;--card-bg:#253a43;}
-html:root:root[data-app-theme="evening-and-morning"][data-tod="day"][data-color-mode="light"]{--bg:#f6f3e7;--ink:#202438;--dim:#202438;--gold:#5e5028;--gold2:#5e5028;--card-bg:#f6f3e7;}
-html:root:root[data-app-theme="evening-and-morning"][data-tod="dusk"][data-color-mode="dark"]{--bg:#241d2b;--ink:#f4eee7;--dim:#f4eee7;--gold:#f5d4a5;--gold2:#f5d4a5;--card-bg:#241d2b;}
-html:root:root[data-app-theme="evening-and-morning"][data-tod="dusk"][data-color-mode="light"]{--bg:#faf0e8;--ink:#202438;--dim:#202438;--gold:#75491e;--gold2:#75491e;--card-bg:#faf0e8;}
-html:root:root[data-app-theme="evening-and-morning"][data-tod="night"][data-color-mode="dark"]{--bg:#080e20;--ink:#f4eee7;--dim:#f4eee7;--gold:#dce3fa;--gold2:#dce3fa;--card-bg:#080e20;}
-html:root:root[data-app-theme="evening-and-morning"][data-tod="night"][data-color-mode="light"]{--bg:#eef0f8;--ink:#202438;--dim:#202438;--gold:#454e78;--gold2:#454e78;--card-bg:#eef0f8;}
+html:root:root[data-app-theme="pillar-of-fire"][data-color-mode="dark"]{--bg:var(--lw-bg);--ink:var(--lw-text);--dim:var(--lw-text);--gold:var(--lw-accent-2);--gold2:var(--lw-text);--card-bg:var(--lw-bg);--card-bd:1px solid color-mix(in srgb,var(--lw-accent-2) 35%,transparent);}
+html:root:root[data-app-theme="pillar-of-fire"][data-color-mode="light"]{--bg:var(--lw-text-strong);--ink:var(--lw-bg-elev);--dim:var(--lw-bg-elev);--gold:var(--lw-bg-elev);--gold2:var(--lw-bg-elev);--card-bg:var(--lw-text-strong);--card-bd:1px solid color-mix(in srgb,var(--lw-bg-elev) 35%,transparent);}
+html:root:root[data-app-theme="galilee-dawn"][data-color-mode="dark"]{--bg:var(--lw-bg-elev);--ink:var(--lw-text);--dim:var(--lw-text);--gold:var(--lw-text);--gold2:var(--lw-text);--card-bg:var(--lw-bg-elev);--card-bd:1px solid color-mix(in srgb,var(--lw-text) 35%,transparent);}
+html:root:root[data-app-theme="galilee-dawn"][data-color-mode="light"]{--bg:var(--lw-text-strong);--ink:var(--lw-bg-elev);--dim:var(--lw-bg-elev);--gold:var(--lw-bg-elev);--gold2:var(--lw-bg-elev);--card-bg:var(--lw-text-strong);--card-bd:1px solid color-mix(in srgb,var(--lw-bg-elev) 35%,transparent);}
+html:root:root[data-app-theme="upper-room"][data-color-mode="dark"]{--bg:var(--lw-bg);--ink:var(--lw-text);--dim:var(--lw-text);--gold:var(--lw-accent-2);--gold2:var(--lw-text);--card-bg:var(--lw-bg);--card-bd:1px solid color-mix(in srgb,var(--lw-accent-2) 35%,transparent);}
+html:root:root[data-app-theme="upper-room"][data-color-mode="light"]{--bg:var(--lw-text-strong);--ink:var(--lw-bg-elev);--dim:var(--lw-bg-elev);--gold:var(--lw-bg-elev);--gold2:var(--lw-bg-elev);--card-bg:var(--lw-text-strong);--card-bd:1px solid color-mix(in srgb,var(--lw-bg-elev) 35%,transparent);}
+html:root:root[data-app-theme="treasures-of-the-snow"][data-color-mode="dark"]{--bg:var(--lw-bg-elev);--ink:var(--lw-text);--dim:var(--lw-text);--gold:var(--lw-text);--gold2:var(--lw-text);--card-bg:var(--lw-bg-elev);--card-bd:1px solid color-mix(in srgb,var(--lw-text) 35%,transparent);}
+html:root:root[data-app-theme="treasures-of-the-snow"][data-color-mode="light"]{--bg:var(--lw-text-strong);--ink:var(--lw-bg-elev);--dim:var(--lw-bg-elev);--gold:var(--lw-bg-elev);--gold2:var(--lw-bg-elev);--card-bg:var(--lw-text-strong);--card-bd:1px solid color-mix(in srgb,var(--lw-bg-elev) 35%,transparent);}
+html:root:root[data-app-theme="bow-in-the-cloud"][data-color-mode="dark"]{--bg:var(--lw-bg-elev);--ink:var(--lw-text);--dim:var(--lw-text);--gold:var(--lw-accent-2);--gold2:var(--lw-text);--card-bg:var(--lw-bg-elev);--card-bd:1px solid color-mix(in srgb,var(--lw-accent-2) 35%,transparent);}
+html:root:root[data-app-theme="bow-in-the-cloud"][data-color-mode="light"]{--bg:var(--lw-text-strong);--ink:var(--lw-bg-elev);--dim:var(--lw-bg-elev);--gold:var(--lw-bg-elev);--gold2:var(--lw-bg-elev);--card-bg:var(--lw-text-strong);--card-bd:1px solid color-mix(in srgb,var(--lw-bg-elev) 35%,transparent);}
+html:root:root[data-app-theme="gethsemane-moonlight"][data-color-mode="dark"]{--bg:var(--lw-bg);--ink:var(--lw-text);--dim:var(--lw-text);--gold:var(--lw-text-dim);--gold2:var(--lw-text);--card-bg:var(--lw-bg);--card-bd:1px solid color-mix(in srgb,var(--lw-text-dim) 35%,transparent);}
+html:root:root[data-app-theme="gethsemane-moonlight"][data-color-mode="light"]{--bg:var(--lw-text-strong);--ink:var(--lw-bg-elev);--dim:var(--lw-bg-elev);--gold:var(--lw-bg-elev);--gold2:var(--lw-bg-elev);--card-bg:var(--lw-text-strong);--card-bd:1px solid color-mix(in srgb,var(--lw-bg-elev) 35%,transparent);}
+html:root:root[data-app-theme="evening-and-morning"][data-color-mode="dark"]{--bg:var(--lw-bg-elev);--ink:var(--lw-text);--dim:var(--lw-text);--gold:var(--lw-text);--gold2:var(--lw-text);--card-bg:var(--lw-bg-elev);--card-bd:1px solid color-mix(in srgb,var(--lw-text) 35%,transparent);}
+html:root:root[data-app-theme="evening-and-morning"][data-color-mode="light"]{--bg:var(--lw-text-strong);--ink:var(--lw-bg-elev);--dim:var(--lw-bg-elev);--gold:var(--lw-bg-elev);--gold2:var(--lw-bg-elev);--card-bg:var(--lw-text-strong);--card-bd:1px solid color-mix(in srgb,var(--lw-bg-elev) 35%,transparent);}
+html:root:root[data-app-theme="evening-and-morning"][data-tod="dawn"][data-color-mode="dark"]{--bg:var(--lw-bg-elev);--ink:var(--lw-text-strong);--dim:var(--lw-text-strong);--gold:var(--lw-text);--gold2:var(--lw-text);--card-bg:var(--lw-bg-elev);}
+html:root:root[data-app-theme="evening-and-morning"][data-tod="dawn"][data-color-mode="light"]{--bg:var(--lw-text-strong);--ink:var(--lw-bg-elev);--dim:var(--lw-bg-elev);--gold:var(--lw-bg-elev);--gold2:var(--lw-bg-elev);--card-bg:var(--lw-text-strong);}
+html:root:root[data-app-theme="evening-and-morning"][data-tod="day"][data-color-mode="dark"]{--bg:var(--lw-bg-elev);--ink:var(--lw-text-strong);--dim:var(--lw-text-strong);--gold:var(--lw-text);--gold2:var(--lw-text);--card-bg:var(--lw-bg-elev);}
+html:root:root[data-app-theme="evening-and-morning"][data-tod="day"][data-color-mode="light"]{--bg:var(--lw-text-strong);--ink:var(--lw-bg-elev);--dim:var(--lw-bg-elev);--gold:var(--lw-bg-elev);--gold2:var(--lw-bg-elev);--card-bg:var(--lw-text-strong);}
+html:root:root[data-app-theme="evening-and-morning"][data-tod="dusk"][data-color-mode="dark"]{--bg:var(--lw-bg-elev);--ink:var(--lw-text-strong);--dim:var(--lw-text-strong);--gold:var(--lw-accent-2);--gold2:var(--lw-accent-2);--card-bg:var(--lw-bg-elev);}
+html:root:root[data-app-theme="evening-and-morning"][data-tod="dusk"][data-color-mode="light"]{--bg:var(--lw-text-strong);--ink:var(--lw-bg-elev);--dim:var(--lw-bg-elev);--gold:var(--lw-bg-elev);--gold2:var(--lw-bg-elev);--card-bg:var(--lw-text-strong);}
+html:root:root[data-app-theme="evening-and-morning"][data-tod="night"][data-color-mode="dark"]{--bg:var(--lw-bg);--ink:var(--lw-text-strong);--dim:var(--lw-text-strong);--gold:var(--lw-text);--gold2:var(--lw-text);--card-bg:var(--lw-bg);}
+html:root:root[data-app-theme="evening-and-morning"][data-tod="night"][data-color-mode="light"]{--bg:var(--lw-text-strong);--ink:var(--lw-bg-elev);--dim:var(--lw-bg-elev);--gold:var(--lw-bg-elev);--gold2:var(--lw-bg-elev);--card-bg:var(--lw-text-strong);}
 
 html:root:root[data-app-theme="evening-and-morning"] #cfbg{transition:background-color 1.5s ease-in-out;}
 html:root:root[data-app-theme] #cfbg .cf-tod-fade{
@@ -216,7 +216,7 @@ html:root:root[data-app-theme][data-color-mode="light"] body #view .dk2-page :is
  color:var(--ink)!important;-webkit-text-fill-color:var(--ink)!important;text-shadow:none!important;
 }
 html:root:root[data-app-theme][data-color-mode="light"] body #view .dk2-page :is(.dk2-pill,.dk2-btn:not(.gold)){
- background:var(--theme-surface)!important;color:#302719!important;-webkit-text-fill-color:#302719!important;
+ background:var(--theme-surface)!important;color:var(--lw-bg-elev)!important;-webkit-text-fill-color:var(--lw-bg-elev)!important;
 }
 html:root:root[data-app-theme][data-color-mode="light"] body #view .dk2-page .dk2-pill.on{
  border-color:var(--gold)!important;outline:1px solid var(--gold);
@@ -244,14 +244,14 @@ html:root:root[data-app-theme] #view button.dk-toggle.btn{
 }
 
 /* Bare text over Galilee Dawn and Upper Room. Cards retain their own surfaces. */
-html:root:root:root[data-app-theme]:is([data-app-theme="galilee-dawn"],[data-app-theme="upper-room"]) body [data-theme-scrim]{
+html:root:root:root[data-app-theme]:is([data-app-theme="galilee-dawn"],[data-app-theme="upper-room"]) body [data-theme-scrim]:not(.hh2 a.votd *){
  background:color-mix(in srgb,var(--bg) 88%,transparent)!important;
 
  border-radius:10px;box-decoration-break:clone;-webkit-box-decoration-break:clone;
  color:var(--ink)!important;-webkit-text-fill-color:var(--ink)!important;
 }
 
-html:root:root[data-app-theme] #view .ftrib{background:#14110b!important;}
+html:root:root[data-app-theme] #view .ftrib{background:var(--lw-bg)!important;}
 html:root:root[data-app-theme][data-color-mode="light"] body #view details.mlgen{
  background:var(--theme-surface)!important;color:var(--ink)!important;
 }
@@ -261,7 +261,7 @@ html:root:root[data-app-theme][data-color-mode="light"] body #view details.mlgen
 
 
 /* Translucent page-level cards, panels and tiles. Only the surface is transparent. */
-html:root:root[data-app-theme]{--surface-alpha:.68;--surface-blur:blur(7px);}
+html:root:root[data-app-theme]{--surface-alpha:.28;--surface-blur:blur(7px);}
 html:root:root[data-app-theme]:not([data-surface-original]) body #view [data-theme-surface="card"]:not(:is(#sheet,#modal,#lwfeel,#thpop,#tsheet,#ach-modal,[role="dialog"],[aria-modal="true"],dialog) *){
  background:color-mix(in srgb,var(--surface-color,var(--theme-surface)) calc(var(--surface-alpha)*100%),transparent)!important;
  -webkit-backdrop-filter:var(--surface-blur)!important;backdrop-filter:var(--surface-blur)!important;
@@ -271,7 +271,7 @@ html:root:root[data-app-theme]:not([data-surface-original]) body #view [data-the
  -webkit-backdrop-filter:var(--surface-blur)!important;backdrop-filter:var(--surface-blur)!important;
 }
 html:root:root[data-app-theme] body #view .h2tile>.theme-tile-art{
- position:absolute;inset:0;display:block;pointer-events:none;background:#0d0a07;overflow:hidden;border-radius:inherit;
+ position:absolute;inset:0;display:block;pointer-events:none;background:var(--lw-bg);overflow:hidden;border-radius:inherit;
 }
 html:root:root[data-app-theme]:not([data-surface-original]) body #view [data-theme-surface="art"]>.theme-tile-art{opacity:var(--surface-alpha);}
 html:root:root[data-app-theme] body #view .h2tile>.theme-tile-art>:is(img,.h2col){
@@ -296,26 +296,26 @@ html:root:root:root[data-app-theme][data-color-mode] body #view [data-theme-surf
  text-shadow:var(--surface-text-shadow)!important;
 }
 html:root:root[data-app-theme] body #view [data-theme-surface="art"] .h2tt{
- text-shadow:0 1px 3px #000,0 0 5px #000,0 0 9px #000;
+ text-shadow:0 1px 3px var(--lw-bg),0 0 5px var(--lw-bg),0 0 9px var(--lw-bg);
 }
 
 /* Local scrims strengthen text where needed without making the whole card opaque. */
-html:root:root:root:root[data-app-theme]:not([data-surface-text-original]) body #view [data-surface-text-scrim]{
+html:root:root:root:root[data-app-theme]:not([data-surface-text-original]) body #view [data-surface-text-scrim]:not(.hh2 a.votd *){
  background:color-mix(in srgb,var(--surface-local-scrim,var(--surface-color,var(--bg))) 94%,transparent)!important;
  border-radius:6px;-webkit-box-decoration-break:clone;box-decoration-break:clone;
  text-shadow:0 0 2px var(--surface-local-scrim,var(--surface-color,var(--bg))),0 0 4px var(--surface-local-scrim,var(--surface-color,var(--bg)))!important;
 }
 
-html:root:root[data-app-theme][data-surface-low="on"]{--surface-alpha:.72;--surface-blur:none;}
+html:root:root[data-app-theme][data-surface-low="on"]{--surface-alpha:.28;--surface-blur:none;}
 html:root:root:root[data-app-theme][data-surface-low="on"] body #view [data-theme-surface]{
  -webkit-backdrop-filter:none!important;backdrop-filter:none!important;
 }
 @supports not ((backdrop-filter:blur(7px)) or (-webkit-backdrop-filter:blur(7px))){
- html:root:root:root[data-app-theme]{--surface-alpha:.85;}
+ html:root:root:root[data-app-theme]{--surface-alpha:.28;}
  html:root:root:root[data-app-theme] body #view [data-theme-surface]{
   -webkit-backdrop-filter:none!important;backdrop-filter:none!important;
  }
- html:root:root:root:root[data-app-theme][data-surface-low="on"]{--surface-alpha:.72;}
+ html:root:root:root:root[data-app-theme][data-surface-low="on"]{--surface-alpha:.28;}
 }
 
 /* Sample original colors without capturing an intermediate transition. */
@@ -325,13 +325,13 @@ html:root:root:root:root[data-app-theme] body #view [data-theme-surface]{
 }
 
 /* Evening and Morning: solid scrims at dawn/day, soft scrims at dusk, none at night. */
-html:root:root:root[data-app-theme="evening-and-morning"]:is([data-tod="dawn"],[data-tod="day"]) body [data-theme-scrim]{
+html:root:root:root[data-app-theme="evening-and-morning"]:is([data-tod="dawn"],[data-tod="day"]) body [data-theme-scrim]:not(.hh2 a.votd *){
  background:var(--bg)!important;
 
  border-radius:10px;box-decoration-break:clone;-webkit-box-decoration-break:clone;
  color:var(--ink)!important;-webkit-text-fill-color:var(--ink)!important;
 }
-html:root:root:root[data-app-theme="evening-and-morning"][data-tod="dusk"] body [data-theme-scrim]{
+html:root:root:root[data-app-theme="evening-and-morning"][data-tod="dusk"] body [data-theme-scrim]:not(.hh2 a.votd *){
  background:color-mix(in srgb,var(--bg) 88%,transparent)!important;
 
  border-radius:10px;box-decoration-break:clone;-webkit-box-decoration-break:clone;
@@ -345,10 +345,10 @@ html:root:root[data-app-theme="evening-and-morning"][data-color-mode="dark"]:is(
 html:root:root:root:root[data-app-theme="evening-and-morning"] body #view .h2hero .h2brand [data-theme-scrim]{
  width:fit-content;max-width:100%;margin-left:auto;margin-right:auto;padding:0 12px;
 }
-html:root:root:root:root[data-app-theme="evening-and-morning"][data-color-mode="dark"] body #view .h2hero .h2brand [data-theme-scrim]{
+html:root:root:root:root[data-app-theme="evening-and-morning"][data-color-mode="dark"] body #view .h2hero .h2brand [data-theme-scrim]:not(.hh2 a.votd *){
  background:var(--bg)!important;color:var(--ink)!important;-webkit-text-fill-color:var(--ink)!important;
 }
-html:root:root:root:root[data-app-theme="evening-and-morning"][data-color-mode="dark"][data-tod="dusk"] body #view .h2hero .h2brand [data-theme-scrim]{
+html:root:root:root:root[data-app-theme="evening-and-morning"][data-color-mode="dark"][data-tod="dusk"] body #view .h2hero .h2brand [data-theme-scrim]:not(.hh2 a.votd *){
  background:color-mix(in srgb,var(--bg) 88%,transparent)!important;
 }
 
@@ -357,10 +357,10 @@ html:root:root:root:root[data-app-theme="evening-and-morning"][data-color-mode="
  color:var(--ink)!important;-webkit-text-fill-color:var(--ink)!important;
 }
 html:root:root:root:root[data-app-theme="evening-and-morning"][data-tod="night"][data-color-mode="dark"] body #view .rl{
- color:#ffb0a6!important;-webkit-text-fill-color:#ffb0a6!important;
+ color:var(--lw-red-letter)!important;-webkit-text-fill-color:var(--lw-red-letter)!important;
 }
 html:root:root:root:root[data-app-theme="evening-and-morning"][data-tod="night"][data-color-mode="light"] body #view .rl{
- color:#94121a!important;-webkit-text-fill-color:#94121a!important;
+ color:var(--lw-bg-elev)!important;-webkit-text-fill-color:var(--lw-bg-elev)!important;
 }
 html:root:root:root:root[data-app-theme="evening-and-morning"][data-tod="night"][data-color-mode="dark"] body #view .dk2-series-hd>span{
  color:var(--ink)!important;-webkit-text-fill-color:var(--ink)!important;
@@ -404,13 +404,13 @@ html:root:root[data-app-theme] #view .h2vactions .h2pray{width:44px;height:44px}
 
 /* 0.1.132: shared translucent controls and cards over active theme backgrounds. */
 html:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]){
- --surface-alpha:.65;
+ --surface-alpha:.28;
  --theme-control-alpha:var(--surface-alpha,.65);
  --theme-control-surface:var(--theme-surface);
  --theme-control-blur:var(--surface-blur,blur(7px));
 }
 html:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"])[data-surface-low="on"]{
- --surface-alpha:.68;--theme-control-blur:none;
+ --surface-alpha:.28;--theme-control-blur:none;
 }
 html:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]):not([data-surface-original]) body #view [data-theme-surface="control"]:not(:is(#sheet,#modal,#lwfeel,#thpop,#tsheet,#ach-modal,#bugpanel,[role="dialog"],[role="alertdialog"],[aria-modal="true"],dialog,.overlay,.modal,.popover,.thpop-card,.thsheet,.pssheet,.rtsheet,.dk2-modal,.lt-dialog) *){
  background:color-mix(in srgb,var(--surface-color,var(--theme-control-surface)) calc(var(--theme-control-alpha)*100%),transparent)!important;
@@ -428,10 +428,10 @@ html:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([
 }
 
 /* Theme text scrims on controls use the same transparency. */
-html:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body #view :is(button,a,[role="button"],summary,.chip,.fchip,.fichip,.gq):not([data-theme-surface])[data-theme-scrim]:not(:is(#sheet,#modal,#lwfeel,#thpop,#tsheet,#ach-modal,#bugpanel,[role="dialog"],[role="alertdialog"],[aria-modal="true"],dialog,.overlay,.modal,.popover,.thpop-card,.thsheet,.pssheet,.rtsheet,.dk2-modal,.lt-dialog) *){
+html:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body #view :is(button,a,[role="button"],summary,.chip,.fchip,.fichip,.gq):not([data-theme-surface])[data-theme-scrim]:not(.hh2 a.votd *):not(:is(#sheet,#modal,#lwfeel,#thpop,#tsheet,#ach-modal,#bugpanel,[role="dialog"],[role="alertdialog"],[aria-modal="true"],dialog,.overlay,.modal,.popover,.thpop-card,.thsheet,.pssheet,.rtsheet,.dk2-modal,.lt-dialog) *){
  background:color-mix(in srgb,var(--bg) calc(var(--theme-control-alpha)*100%),transparent)!important;
 }
-html:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]):not([data-surface-original]) body #view [data-theme-surface][data-theme-scrim]:not(:is(#sheet,#modal,#lwfeel,#thpop,#tsheet,#ach-modal,#bugpanel,[role="dialog"],[role="alertdialog"],[aria-modal="true"],dialog,.overlay,.modal,.popover,.thpop-card,.thsheet,.pssheet,.rtsheet,.dk2-modal,.lt-dialog) *){
+html:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]):not([data-surface-original]) body #view [data-theme-surface][data-theme-scrim]:not(.hh2 a.votd *):not(:is(#sheet,#modal,#lwfeel,#thpop,#tsheet,#ach-modal,#bugpanel,[role="dialog"],[role="alertdialog"],[aria-modal="true"],dialog,.overlay,.modal,.popover,.thpop-card,.thsheet,.pssheet,.rtsheet,.dk2-modal,.lt-dialog) *){
  background:color-mix(in srgb,var(--surface-color,var(--bg)) calc(var(--theme-control-alpha)*100%),transparent)!important;
 }
 html:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]):not([data-surface-original]) body #view .reader [data-theme-surface="card"].seg button.on:not(:is(#sheet,#modal,#lwfeel,#thpop,#tsheet,#ach-modal,#bugpanel,[role="dialog"],[role="alertdialog"],[aria-modal="true"],dialog,.overlay,.modal,.popover,.thpop-card,.thsheet,.pssheet,.rtsheet,.dk2-modal,.lt-dialog) *){
@@ -452,25 +452,25 @@ html:root:root:root:root:root:root:root:root:root:root:root:root.theme-backgroun
  background:transparent!important;
 }
 html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body #view a.votd.rk-votdcard[data-theme-surface="card"] > .rk-votdbg{
- background:#0d0b09;opacity:var(--surface-alpha);
+ background:var(--lw-bg);opacity:var(--surface-alpha);
 }
 html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body #view a.votd.rk-votdcard[data-theme-surface="card"]:has(> .rk-votdbg)::after{
- background:linear-gradient(90deg,rgba(10,12,18,.28),rgba(10,12,18,.12))!important;
+ background:linear-gradient(90deg,var(--lw-surface),var(--lw-surface))!important;
 }
 html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body #view a.votd.rk-votdcard[data-theme-surface="card"]:has(> .rk-votdbg),
 html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body #view a.votd.rk-votdcard[data-theme-surface="card"]:has(> .rk-votdbg) :is(q,.votdt,small,cite),
 html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body #view a.votd.rk-votdcard[data-theme-surface="card"]:has(> .rk-votdbg) > .rk-head > span{
- color:#fff4d6!important;-webkit-text-fill-color:#fff4d6!important;
- text-shadow:0 1px 2px #000,0 0 3px #000,0 0 6px #000!important;
+ color:var(--lw-text-strong)!important;-webkit-text-fill-color:var(--lw-text-strong)!important;
+ text-shadow:0 1px 2px var(--lw-bg),0 0 3px var(--lw-bg),0 0 6px var(--lw-bg)!important;
 }
 html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body #view [data-theme-surface="art"] .h2tt b,
 html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body #view [data-theme-surface="art"] .h2tt small{
- color:#fff8e8!important;-webkit-text-fill-color:#fff8e8!important;
- text-shadow:0 1px 2px #000,0 0 3px #000,0 0 6px #000,0 0 10px #000!important;
+ color:var(--lw-text-strong)!important;-webkit-text-fill-color:var(--lw-text-strong)!important;
+ text-shadow:0 1px 2px var(--lw-bg),0 0 3px var(--lw-bg),0 0 6px var(--lw-bg),0 0 10px var(--lw-bg)!important;
 }
 html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body #view a.pcplace[data-theme-surface] small{
- color:#fff4d6!important;-webkit-text-fill-color:#fff4d6!important;
- text-shadow:0 1px 2px #000,0 0 4px #000!important;
+ color:var(--lw-text-strong)!important;-webkit-text-fill-color:var(--lw-text-strong)!important;
+ text-shadow:0 1px 2px var(--lw-bg),0 0 4px var(--lw-bg)!important;
 }
 
 /* 0.1.133: one seamless page scrim; plain text has no individual boxes. */
@@ -483,7 +483,7 @@ html:root:root:root:root:root:root:root:root:root:root:root:root.theme-backgroun
  color-mix(in srgb,var(--bg) 42%,transparent) 100%);
 }
 html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"])[data-color-mode="dark"] body #view#view#view :is(h1,h2,h3,h4,h5,h6,p,label,legend,figcaption,.eyebrow,.h2caption):not(:is(#sheet,#modal,#lwfeel,#thpop,#tsheet,#ach-modal,#bugpanel,#lw-suggestions,#toast,#bnav,#lt-bar,dialog,[role="dialog"],[role="alertdialog"],[aria-modal="true"],.overlay,.modal,.popover,.thpop-card,.thsheet,.pssheet,.rtsheet,.dk2-modal,.lt-dialog) *){
- text-shadow:0 1px 2px rgba(0,0,0,.95),0 0 4px rgba(0,0,0,.8),0 0 8px rgba(0,0,0,.6);
+ text-shadow:0 1px 2px var(--lw-surface-overlay),0 0 4px var(--lw-scrim),0 0 8px var(--lw-scrim);
 }
 html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body #view#view#view :is(h1,h2,h3,h4,h5,h6,p,label,legend,figcaption,.eyebrow,.h2caption):not(:is(button,a[href],[role="button"],[role="tab"],[role="switch"],[role="option"],summary,select,[class*="chip"])):not(:is(#sheet,#modal,#lwfeel,#thpop,#tsheet,#ach-modal,#bugpanel,#lw-suggestions,#toast,#bnav,#lt-bar,dialog,[role="dialog"],[role="alertdialog"],[aria-modal="true"],.overlay,.modal,.popover,.thpop-card,.thsheet,.pssheet,.rtsheet,.dk2-modal,.lt-dialog) *),
 html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body>.foot :is(p,.eyebrow){
@@ -496,17 +496,17 @@ html:root:root:root:root:root:root:root:root:root:root:root:root.theme-backgroun
  background:none!important;box-shadow:none!important;border-radius:0!important;
 }
 html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"])[data-color-mode="light"] body #view#view#view :is(h1,h2,h3,h4,h5,h6,p,label,legend,figcaption,.eyebrow,.h2caption):not(:is(button,a[href],[role="button"],[role="tab"],[role="switch"],[role="option"],summary,select,[class*="chip"])):not(:is(#sheet,#modal,#lwfeel,#thpop,#tsheet,#ach-modal,#bugpanel,#lw-suggestions,#toast,#bnav,#lt-bar,dialog,[role="dialog"],[role="alertdialog"],[aria-modal="true"],.overlay,.modal,.popover,.thpop-card,.thsheet,.pssheet,.rtsheet,.dk2-modal,.lt-dialog) *){
- text-shadow:0 0 3px rgba(255,252,245,.95),0 0 7px rgba(255,252,245,.85),0 0 12px rgba(255,252,245,.6)!important;
+ text-shadow:0 0 3px var(--lw-text),0 0 7px var(--lw-text),0 0 12px var(--lw-text)!important;
 }
 html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"])[data-color-mode="dark"] body #view#view#view :is(h1,h2,h3,h4,h5,h6,p,label,legend,figcaption,.eyebrow,.h2caption):not(:is(button,a[href],[role="button"],[role="tab"],[role="switch"],[role="option"],summary,select,[class*="chip"])):not(:is(#sheet,#modal,#lwfeel,#thpop,#tsheet,#ach-modal,#bugpanel,#lw-suggestions,#toast,#bnav,#lt-bar,dialog,[role="dialog"],[role="alertdialog"],[aria-modal="true"],.overlay,.modal,.popover,.thpop-card,.thsheet,.pssheet,.rtsheet,.dk2-modal,.lt-dialog) *){
- text-shadow:0 1px 2px rgba(0,0,0,.95),0 0 4px rgba(0,0,0,.8),0 0 8px rgba(0,0,0,.6)!important;
+ text-shadow:0 1px 2px var(--lw-surface-overlay),0 0 4px var(--lw-scrim),0 0 8px var(--lw-scrim)!important;
 }
 
 /* Preserve highlights that the reader explicitly saved. */
-html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body #view#view#view#view p.v.hl-gold{background:#d9b56a30!important;}
-html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body #view#view#view#view p.v.hl-rose{background:#e58aa040!important;}
-html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body #view#view#view#view p.v.hl-sky{background:#79b8ee40!important;}
-html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body #view#view#view#view p.v.hl-sage{background:#6fa07a38!important;}
+html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body #view#view#view#view p.v.hl-gold{background:var(--lw-border-subtle)!important;}
+html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body #view#view#view#view p.v.hl-rose{background:var(--lw-danger-soft)!important;}
+html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body #view#view#view#view p.v.hl-sky{background:var(--lw-info-soft)!important;}
+html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body #view#view#view#view p.v.hl-sage{background:var(--lw-success-soft)!important;}
 
 /* Saved verse cards. */
 html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body #view#view#view .sitem{border:1px solid color-mix(in srgb,var(--gold) 35%,transparent);}
@@ -532,3 +532,8 @@ html:root:root:root:root:root:root:root:root:root:root:root:root:root:root.theme
 html:root:root:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body:has(#view .h2hero) #cfbg .cf-vignette::after{
  opacity:.3;
 }
+
+html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body #view#view#view .lw-toggle-card > a,html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body #view#view#view .lw-toggle-card > a:hover{background:transparent!important;border:0!important;box-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;}
+html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body #view#view#view .lw-toggle-card{border:1px solid color-mix(in srgb,var(--gold) 35%,transparent);background:color-mix(in srgb,var(--gold) 8%,transparent);}
+html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body #view#view#view .lw-toggle-card > a::before,html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body #view#view#view .lw-toggle-card > a::after{background:none!important;}
+html:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root[data-app-theme] body #view#view#view#view#view .lw-toggle-card > a[href][data-surface-text-scrim]{background:transparent!important;text-shadow:none!important;color:var(--ink)!important;-webkit-text-fill-color:var(--ink)!important;}

@@ -1,7 +1,8 @@
-import { renderDesk2, migrateDeskState } from './desk2.js?v=0.1.134-e910ad5c';
-import { initDeskToggle, deskChangeSource } from './desk-toggle.js?v=0.1.134-e910ad5c';
-import { emitStudy, identifyPassage } from './desk-common.js?v=0.1.134-e910ad5c';
-import { findChainsForVerse, loadRichBookIntros, getOutlineForChapter, findParallelsForVerse, openCompareSheet, rangeHref, rangeLabel, rangeContains, findQuotationsForVerse, loadKjvPreview, openQuotationCompare } from './wave2.js?v=0.1.134-e910ad5c';
+import { renderWordsTab } from './words-tab.js?v=0.1.136-c0b94db1';
+import { renderDesk2, migrateDeskState } from './desk2.js?v=0.1.136-c0b94db1';
+import { initDeskToggle, deskChangeSource } from './desk-toggle.js?v=0.1.136-c0b94db1';
+import { emitStudy, identifyPassage } from './desk-common.js?v=0.1.136-c0b94db1';
+import { findChainsForVerse, loadRichBookIntros, getOutlineForChapter, findParallelsForVerse, openCompareSheet, rangeHref, rangeLabel, rangeContains, findQuotationsForVerse, loadKjvPreview, openQuotationCompare } from './wave2.js?v=0.1.136-c0b94db1';
 /* Wave 1 Theology UI: Reader Binder (Passage Study tabs), Word Lab, Strong\'s verse search, Study Desk (lw_study_desk). */
 let C = null;
 const DESK_KEY = 'lw_study_desk';
@@ -17,7 +18,7 @@ export function initDesk(ctx) {
   C = ctx;
   const beginToggle = () => initDeskToggle(C, { getState: deskState, saveState: saveDesk });
   if (document.body) beginToggle(); else document.addEventListener('DOMContentLoaded', beginToggle, { once: true });
-  import('./desk-teach.js?v=0.1.134-e910ad5c').then(m => m.initTeachDesk(C, { getState: deskState, saveState: saveDesk }))
+  import('./desk-teach.js?v=0.1.136-c0b94db1').then(m => m.initTeachDesk(C, { getState: deskState, saveState: saveDesk }))
     .catch(e => console.error('Study Desk tools could not load', e));
 }
 
@@ -439,7 +440,7 @@ export function deskRoute() {
     const it = e.detail;
     const queue = hasDeskItem(it.kind, itemSig(it));
     if (!queue) addToDesk(it);
-    C.toast('Added to ' + activeStudy().name);
+    C.toast('Added to Study Desk');
     deskDraft = { id: activeStudy().id, text: noteBox.value };
     deskSearchRestore = { id: activeStudy().id, q: searchInp.value, y: scrollY };
     deskRoute();
@@ -452,7 +453,7 @@ export function deskRoute() {
       if (['person', 'place', 'topic'].includes(copy.kind)) { copy.sourceId = copy.id; delete copy.id; }
       addToDesk(copy);
     }
-    C.toast('Added to ' + activeStudy().name);
+    C.toast('Added to Study Desk');
     deskDraft = { id: activeStudy().id, text: noteBox.value };
     deskSearchRestore = { id: activeStudy().id, q: searchInp.value, y: scrollY };
     deskRoute();
@@ -536,7 +537,7 @@ export function deskRoute() {
       const txt = ta.value.trim();
       if (!txt) { C.toast('Write a note first'); return; }
       addToDesk({ kind: 'note', text: txt });
-      C.toast('Note added to Study Desk');
+      C.toast('Note saved');
       deskRoute();
       return;
     }
@@ -671,7 +672,7 @@ export async function openWordLab(code, word, opts) {
       });
       dk.textContent = 'In Study Desk';
       dk.classList.add('on');
-      C.toast(res.added ? 'Saved to ' + res.studyName : 'Already in ' + res.studyName);
+      C.toast(res.added ? 'Added to Study Desk' : 'Already in ' + res.studyName);
     }
   });
 }
@@ -734,7 +735,7 @@ export async function renderStrongsSearch(code, box, infoEl, isCurrent) {
       });
       deskBtn.textContent = 'In Study Desk';
       deskBtn.classList.add('on');
-      C.toast(res.added ? 'Saved to ' + res.studyName : 'Already in ' + res.studyName);
+      C.toast(res.added ? 'Added to Study Desk' : 'Already in ' + res.studyName);
     });
   }
 
@@ -889,7 +890,6 @@ export async function openPassageStudy(b, c, v, initialTab) {
     + '<button type="button" class="psact" data-a="mark" aria-pressed="' + !!mk + '">' + PS_ICO.mark + '<span>' + (mk ? 'Bookmarked' : 'Bookmark') + '</span></button>'
     + '<button type="button" class="psact" data-a="copy">' + PS_ICO.copy + '<span>Copy</span></button>'
     + '<button type="button" class="psact' + (inDesk ? ' on' : '') + '" data-ps-desk="verse" data-desk-ref="' + esc(key) + '" data-desk-tr="' + esc(String(tr).toUpperCase()) + '">' + PS_ICO.desk + '<span>' + (inDesk ? 'In Study Desk' : 'Study Desk') + '</span></button>'
-    + '<button type="button" class="psact" data-ps-note>' + PS_ICO.note + '<span>Note</span></button>'
     + '</div>'
     + '<h3 class="sh3">Notes' + (NL.length ? ' (' + NL.length + ')' : '') + '</h3>'
     + (NL.length ? '<div class="nlist">' + NL.map((x, i) => '<div class="nitem"><p>' + esc(x) + '</p><button class="btn sm" data-a="delnote" data-i="' + i + '" aria-label="Delete note ' + (i + 1) + '">Delete</button></div>').join('') + '</div>' : '')
@@ -921,10 +921,9 @@ export async function openPassageStudy(b, c, v, initialTab) {
     if (!panel || C.sheet.dataset.key !== key) return;
     const B = C.bm(b);
     const L = B && B.testament === 'OT' ? 'H' : 'G';
-    const [kjvBk, snBk, wsMap] = await Promise.all([
+    const [kjvBk, snBk] = await Promise.all([
       C.loadBook('kjv', b).catch(() => null),
-      C.loadSN(b).catch(() => null),
-      loadWordStudies()
+      C.loadSN(b).catch(() => null)
     ]);
     if (C.sheet.dataset.key !== key) return;
     const kjvText = kjvBk && kjvBk.ch && kjvBk.ch[c - 1] ? (kjvBk.ch[c - 1][v - 1] || '') : '';
@@ -934,33 +933,7 @@ export async function openPassageStudy(b, c, v, initialTab) {
       return;
     }
     const words = kjvText.split(/\s+/);
-    const tagged = [];
-    for (let i = 0; i < words.length; i++) {
-      const num = nums[i];
-      if (num && num > 0) tagged.push({ kjv: words[i], code: L + num, num });
-    }
-    if (!tagged.length) {
-      panel.innerHTML = '<p class="dim">No Strong\'s-tagged words in this verse.</p>';
-      return;
-    }
-    const uniqCodes = [...new Set(tagged.map(x => x.code))];
-    const entries = Object.fromEntries(await Promise.all(uniqCodes.map(async cd => [cd, await loadStrongEntry(cd)])));
-    if (C.sheet.dataset.key !== key) return;
-
-    const note = tr === 'bsb' ? '<p class="dim tiny">Strong\'s numbers are aligned to the KJV text.</p>' : '';
-    panel.innerHTML = note + '<div class="wlist">' + tagged.map(item => {
-      const e = entries[item.code];
-      const gloss = e && e[3] ? String(e[3]).split(/[:;]/)[0].slice(0, 90) : '';
-      const deep = wsMap.get(item.code);
-      return '<div class="wcard" role="button" tabindex="0" data-wcode="' + esc(item.code) + '" data-wkjv="' + esc(item.kjv) + '">'
-        + '<div class="wcard-top"><b>' + esc(item.kjv.replace(/^[^\w']+|[^\w']+$/g, '') || item.kjv) + '</b>'
-        + '<span class="wcode">' + esc(item.code) + '</span>'
-        + (deep ? '<a class="wdeep-pill" href="#/words/' + esc(deep.id) + '" data-stop="1">Deep study</a>' : '')
-        + '</div>'
-        + (e ? '<div class="wcard-orig">' + (e[0] ? '<span lang="' + (L === 'H' ? 'he' : 'el') + '">' + esc(e[0]) + '</span> ' : '') + '<i>' + esc(e[1] || '') + '</i></div>' : '')
-        + (gloss ? '<p class="wcard-gloss">' + esc(gloss) + '</p>' : '')
-        + '</div>';
-    }).join('') + '</div>';
+    await renderWordsTab({ C, panel, key, kjvText, nums, L, tr, loadStrongEntry, loadOcc });
   }
 
   async function loadCommentaryTab() {
@@ -1225,7 +1198,16 @@ export async function openPassageStudy(b, c, v, initialTab) {
     sbody.addEventListener('click', e => {
       if (e.target.closest('[data-stop]')) return;
       const tab = e.target.closest('[data-pstab]');
-      if (tab) { activateTab(tab.dataset.pstab); return; }
+      if (tab) {
+        const depth = history.state && history.state.lwWordRoot || 0;
+        if (depth) {
+          const next = tab.dataset.pstab;
+          window.addEventListener('popstate', () => setTimeout(() => activateTab(next), 0), { once: true });
+          history.go(-depth);
+          return;
+        }
+        activateTab(tab.dataset.pstab); return;
+      }
 
       const wcard = e.target.closest('[data-wcode]');
       if (wcard) {
@@ -1255,7 +1237,7 @@ export async function openPassageStudy(b, c, v, initialTab) {
         if (res.added && location.hash.startsWith('#/read/')) window.lw?.ach?.emit('study:reader-passage-added', { studyId: res.studyId, ref: key });
         dv.classList.add('on'); const sp = dv.querySelector('span'); if (sp) sp.textContent = 'In Study Desk'; else dv.textContent = 'In Study Desk';
         dv.classList.add('on');
-        C.toast(res.added ? 'Saved to ' + res.studyName : 'Already in ' + res.studyName);
+        C.toast(res.added ? 'Added to Study Desk' : 'Already in ' + res.studyName);
         return;
       }
 
@@ -1272,7 +1254,7 @@ export async function openPassageStudy(b, c, v, initialTab) {
         if (res.added && location.hash.startsWith('#/read/')) window.lw?.ach?.emit('study:reader-passage-added', { studyId: res.studyId, ref: dx.dataset.psXref });
         dx.textContent = 'Saved';
         dx.classList.add('on');
-        C.toast(res.added ? 'Saved cross-ref to ' + res.studyName : 'Already in ' + res.studyName);
+        C.toast(res.added ? 'Added to Study Desk' : 'Already in ' + res.studyName);
         return;
       }
     });

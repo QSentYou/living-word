@@ -1,0 +1,20 @@
+/* Living Word Words Tab (0.1.136) — Full-width expandable rows in verse order, token-only */
+#sheet [data-panel="words"]{min-width:0;max-width:100%;width:100%;overflow-wrap:anywhere}
+#sheet .ws-main,#sheet .ws-rootview{width:100%;min-width:0;box-sizing:border-box}
+#sheet [data-panel="words"] [hidden]{display:none!important}
+#sheet .ws-list{display:flex;flex-direction:column;gap:10px;width:100%;margin:8px 0 12px}
+#sheet .ws-row{display:block;width:100%;padding:0;overflow:hidden;border-radius:var(--lw-radius-md);border:1px solid var(--lw-border-subtle);background:var(--lw-surface)}
+#sheet .ws-row.is-open{border-color:var(--lw-border-strong)}
+#sheet .ws-row-btn{display:block;width:100%;text-align:left;padding:12px 14px;background:transparent;border:0;color:var(--lw-text);min-height:var(--lw-tap)}
+#sheet .ws-row-top{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px;width:100%}
+#sheet .ws-row-eng{font-family:var(--lw-serif);font-size:17px;font-weight:600;color:var(--lw-text-strong)}
+#sheet .ws-row-orig{font-size:20px;line-height:1.25;color:var(--lw-accent-2)}
+#sheet .ws-row-tr{font-family:var(--lw-sans);font-size:13px;font-style:italic;color:var(--lw-text-dim)}
+#sheet .ws-code{font-family:var(--lw-sans);font-size:11px;color:var(--lw-text-dim);margin-left:auto;background:transparent;border:0;padding:0}
+#sheet .ws-row-gloss{margin:6px 0 0;font-family:var(--lw-serif);font-size:14px;line-height:1.45;color:var(--lw-text)}
+#sheet .ws-expand{padding:0 14px 14px;border-top:1px solid var(--lw-border-subtle)}
+#sheet .ws-sec{margin:10px 0 0;font-family:var(--lw-sans);font-size:13px;line-height:1.5;color:var(--lw-text)}
+#sheet .ws-sec strong{color:var(--lw-accent-2);font-weight:600}
+#sheet .ws-occ-wrap{margin-top:12px}
+#sheet .ws-occ-list{margin-top:10px;line-height:1.9;font-size:14px}
+#sheet .ws-cite{margin:8px 0 0;font-size:11px;color:var(--lw-text-dim)}

@@ -21,8 +21,9 @@ async function load(){if(D)return;
 }
 let IDX=new Set(),EX={},BY={},PAR={},KID={},SIDE={},REL={},MSG=new Set(),PEBY={};
 const mono=n=>{const w=String(n).replace(/[^A-Za-zÀ-ÿ ]/g,'').split(/\s+/).filter(x=>x&&!/^(the|of)$/i.test(x));return ((w[0]||'?')[0]+(w.length>1?w[w.length-1][0]:'')).toUpperCase()};
-function portrait(n){const p=n.p;if(!p)return null;const c=CAT[p];if(c&&c.card)return c.card;const f=FULL[p];const st=(f&&f.lifeStages)||[];
- const m=st.find(s=>s.portrait&&/-main\./.test(s.portrait))||st.find(s=>s.portrait);if(m)return m.portrait;if(f&&f.portrait)return f.portrait;return null}
+/* Tree portraits are primary portraits only; people without one keep their initials. */
+const PRIMARY_PORTRAITS=new Set(["aaron","abraham","adam","benjamin","daniel","david","elijah","enos","eve","ham","hams-wife","isaac","isaiah","jacob","japheth","japheths-wife","jesus","john","joseph","judah","mary","miriam","moses","noah","noahs-wife","paul","peter","pharaoh","reuben","sarah","shem","shems-wife"]);
+function portrait(n){const p=n.p;return p&&PRIMARY_PORTRAITS.has(p)?'art/people/'+p+'.jpg':null}
 function roleOf(n){const c=CAT[n.p]||{};const s=((c.role||'')+' '+(c.title||'')+' '+(c.label||'')).toLowerCase();
  if(/\bking\b/.test(s))return 'king';if(/\bprophet(ess)?\b/.test(s))return 'prophet';if(/woman of faith/.test(s))return 'faith';return null}
 const ROLE_SVG={king:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17h18l-1.5-9-4.5 4-3-6-3 6-4.5-4z"/></svg>',
@@ -49,7 +50,7 @@ const lineTag=k=>k==='m'?'<small class="ftln m">Matthew 1</small>':k==='l'?'<sma
 
 function stageHTML(id){const n=BY[id];const ps=PAR[id]||[],ks=KID[id]||[],ss=SIDE[id]||[];
  let h='<svg class="ftlines" aria-hidden="true"></svg>';
- h+='<div class="ftrow ftpar" data-row="p">'+(ps.length?ps.map(p=>'<div class="ftcell">'+medallion(BY[p.id],'ftsmall')+(ps.length>1||p.k==='m'||p.k==='l'?lineTag(p.k):'')+'</div>').join(''):'<span class="ftnone">No parents listed</span>')+'</div>';
+ h+='<div class="ftrow ftpar" data-row="p">'+(ps.length?ps.map(p=>'<div class="ftcell">'+medallion(BY[p.id],'ftsmall')+(ps.length>1||p.k==='m'||p.k==='l'?lineTag(p.k):'')+'</div>').join(''):'<span class="ftnone '+(n.id==='adam'||n.id==='eve'?'ftorigin':'')+'">'+(n.id==='adam'?'Created by God (<a href="#/read/Gen/2/7">Gen 2:7</a>)':n.id==='eve'?'Made from Adam\'s rib (<a href="#/read/Gen/2/21">Gen 2:21–22</a>)':'No parents listed')+'</span>')+'</div>';
  h+='<div class="ftrow ftmid">'+(ss.length?'<div class="ftside l">'+ss.filter((_,i)=>i%2===0).map(s=>medallion(BY[s],'ftsmall ftsd')).join('')+'</div>':'<div class="ftside l"></div>')
   +'<div class="ftcell ftfocus">'+medallion(n,'ftbig',' aria-current="true"')+'</div>'
   +'<div class="ftside r">'+ss.filter((_,i)=>i%2===1).map(s=>medallion(BY[s],'ftsmall ftsd')).join('')+'</div></div>';

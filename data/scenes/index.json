@@ -13,7 +13,8 @@
       ]
     ],
     "deepLink": "#/scene/gen-1-creation",
-    "file": "data/scenes/gen-1-creation.json"
+    "file": "data/scenes/gen-1-creation.json",
+    "thumb": "art/d0-void.jpg"
   },
   {
     "id": "gen-2-eden",
@@ -29,7 +30,8 @@
       ]
     ],
     "deepLink": "#/scene/gen-2-eden",
-    "file": "data/scenes/gen-2-eden.json"
+    "file": "data/scenes/gen-2-eden.json",
+    "thumb": "art/eden/e1-dust.jpg"
   },
   {
     "id": "gen-4-cain-abel",
@@ -45,7 +47,8 @@
       ]
     ],
     "deepLink": "#/scene/gen-4-cain-abel",
-    "file": "data/scenes/gen-4-cain-abel.json"
+    "file": "data/scenes/gen-4-cain-abel.json",
+    "thumb": "art/cain/c1-p.jpg"
   },
   {
     "id": "gen-6-noah",
@@ -61,7 +64,8 @@
       ]
     ],
     "deepLink": "#/scene/gen-6-noah",
-    "file": "data/scenes/gen-6-noah.json"
+    "file": "data/scenes/gen-6-noah.json",
+    "thumb": "art/noah/n1-corrupt-p.jpg"
   },
   {
     "id": "gen-11-babel",
@@ -77,7 +81,8 @@
       ]
     ],
     "deepLink": "#/scene/gen-11-babel",
-    "file": "data/scenes/gen-11-babel.json"
+    "file": "data/scenes/gen-11-babel.json",
+    "thumb": "art/babel/k1-shinar.jpg"
   },
   {
     "id": "gen-12-call-of-abram",
@@ -93,7 +98,8 @@
         9
       ]
     ],
-    "deepLink": "#/scene/gen-12-call-of-abram"
+    "deepLink": "#/scene/gen-12-call-of-abram",
+    "thumb": "art/abram/ab1-ur.jpg"
   },
   {
     "id": "gen-18-19-sodom",
@@ -109,7 +115,8 @@
         29
       ]
     ],
-    "deepLink": "#/scene/gen-18-19-sodom"
+    "deepLink": "#/scene/gen-18-19-sodom",
+    "thumb": "art/sodom/sd1-mamre.jpg"
   },
   {
     "id": "gen-28-jacobs-ladder",
@@ -125,7 +132,8 @@
         22
       ]
     ],
-    "deepLink": "#/scene/gen-28-jacobs-ladder"
+    "deepLink": "#/scene/gen-28-jacobs-ladder",
+    "thumb": "art/ladder/jl1-toward-haran.jpg"
   },
   {
     "id": "gen-32-jacob-wrestles",
@@ -141,7 +149,8 @@
         32
       ]
     ],
-    "deepLink": "#/scene/gen-32-jacob-wrestles"
+    "deepLink": "#/scene/gen-32-jacob-wrestles",
+    "thumb": "art/peniel/pn1-ford.jpg"
   },
   {
     "id": "exod-3-burning-bush",
@@ -157,7 +166,8 @@
         17
       ]
     ],
-    "deepLink": "#/scene/exod-3-burning-bush"
+    "deepLink": "#/scene/exod-3-burning-bush",
+    "thumb": "art/bush/bb1-desert.jpg"
   },
   {
     "id": "exod-7-12-plagues-passover",
@@ -173,7 +183,8 @@
         51
       ]
     ],
-    "deepLink": "#/scene/exod-7-12-plagues-passover"
+    "deepLink": "#/scene/exod-7-12-plagues-passover",
+    "thumb": "art/plagues/pp1-audience.jpg"
   },
   {
     "id": "exod-14-red-sea",
@@ -189,7 +200,8 @@
       ]
     ],
     "deepLink": "#/scene/exod-14-red-sea",
-    "file": "data/scenes/exod-14-red-sea.json"
+    "file": "data/scenes/exod-14-red-sea.json",
+    "thumb": "art/redsea/r1-depart.jpg"
   },
   {
     "id": "exod-19-32-sinai-golden-calf",
@@ -226,7 +238,8 @@
         35
       ]
     ],
-    "deepLink": "#/scene/exod-19-32-sinai-golden-calf"
+    "deepLink": "#/scene/exod-19-32-sinai-golden-calf",
+    "thumb": "art/sinai/sg2-bounds.jpg"
   },
   {
     "id": "gen-22-abraham-isaac",
@@ -242,7 +255,8 @@
       ]
     ],
     "deepLink": "#/scene/gen-22-abraham-isaac",
-    "file": "data/scenes/gen-22-abraham-isaac.json"
+    "file": "data/scenes/gen-22-abraham-isaac.json",
+    "thumb": "art/isaac/ai1-call.jpg"
   },
   {
     "id": "josh-6-jericho",
@@ -258,7 +272,8 @@
       ]
     ],
     "deepLink": "#/scene/josh-6-jericho",
-    "file": "data/scenes/josh-6-jericho.json"
+    "file": "data/scenes/josh-6-jericho.json",
+    "thumb": "art/jericho/josh-6-jericho-b1.jpg"
   },
   {
     "id": "josh-7-8-ai",
@@ -274,7 +289,8 @@
       ]
     ],
     "deepLink": "#/scene/josh-7-8-ai",
-    "file": "data/scenes/josh-7-8-ai.json"
+    "file": "data/scenes/josh-7-8-ai.json",
+    "thumb": "art/ai/josh-7-8-ai-b1.jpg"
   },
   {
     "id": "judg-4-5-deborah",
@@ -290,7 +306,8 @@
       ]
     ],
     "deepLink": "#/scene/judg-4-5-deborah",
-    "file": "data/scenes/judg-4-5-deborah.json"
+    "file": "data/scenes/judg-4-5-deborah.json",
+    "thumb": "art/deborah/judg-4-5-deborah-b1.jpg"
   },
   {
     "id": "judg-6-7-gideon",
@@ -306,7 +323,8 @@
       ]
     ],
     "deepLink": "#/scene/judg-6-7-gideon",
-    "file": "data/scenes/judg-6-7-gideon.json"
+    "file": "data/scenes/judg-6-7-gideon.json",
+    "thumb": "art/gideon/judg-6-7-gideon-b1.jpg"
   },
   {
     "id": "judg-13-16-samson",
@@ -322,7 +340,8 @@
       ]
     ],
     "deepLink": "#/scene/judg-13-16-samson",
-    "file": "data/scenes/judg-13-16-samson.json"
+    "file": "data/scenes/judg-13-16-samson.json",
+    "thumb": "art/samson/judg-13-16-samson-b1.jpg"
   },
   {
     "id": "ruth-1-4-ruth",
@@ -338,7 +357,8 @@
       ]
     ],
     "deepLink": "#/scene/ruth-1-4-ruth",
-    "file": "data/scenes/ruth-1-4-ruth.json"
+    "file": "data/scenes/ruth-1-4-ruth.json",
+    "thumb": "art/ruth/ruth-1-4-ruth-b1.jpg"
   },
   {
     "id": "1sam-1-3-samuel-call",
@@ -354,7 +374,8 @@
       ]
     ],
     "deepLink": "#/scene/1sam-1-3-samuel-call",
-    "file": "data/scenes/1sam-1-3-samuel-call.json"
+    "file": "data/scenes/1sam-1-3-samuel-call.json",
+    "thumb": "art/samuel-call/1sam-1-3-samuel-call-b1.jpg"
   },
   {
     "id": "1sam-16-david-anointed",
@@ -370,7 +391,8 @@
       ]
     ],
     "deepLink": "#/scene/1sam-16-david-anointed",
-    "file": "data/scenes/1sam-16-david-anointed.json"
+    "file": "data/scenes/1sam-16-david-anointed.json",
+    "thumb": "art/david-anointed/1sam-16-david-anointed-b1.jpg"
   },
   {
     "id": "1sam-17-david-goliath",
@@ -386,7 +408,8 @@
       ]
     ],
     "deepLink": "#/scene/1sam-17-david-goliath",
-    "file": "data/scenes/1sam-17-david-goliath.json"
+    "file": "data/scenes/1sam-17-david-goliath.json",
+    "thumb": "art/goliath/dg1-elah.jpg"
   },
   {
     "id": "1kgs-3-8-solomon",
@@ -409,7 +432,8 @@
       ]
     ],
     "deepLink": "#/scene/1kgs-3-8-solomon",
-    "file": "data/scenes/1kgs-3-8-solomon.json"
+    "file": "data/scenes/1kgs-3-8-solomon.json",
+    "thumb": "art/solomon/solomon-b1.jpg"
   },
   {
     "id": "1kgs-18-elijah-carmel",
@@ -425,7 +449,8 @@
       ]
     ],
     "deepLink": "#/scene/1kgs-18-elijah-carmel",
-    "file": "data/scenes/1kgs-18-elijah-carmel.json"
+    "file": "data/scenes/1kgs-18-elijah-carmel.json",
+    "thumb": "art/elijah-carmel/elijah-carmel-b1.jpg"
   },
   {
     "id": "esth-2-8-esther",
@@ -448,7 +473,8 @@
       ]
     ],
     "deepLink": "#/scene/esth-2-8-esther",
-    "file": "data/scenes/esth-2-8-esther.json"
+    "file": "data/scenes/esth-2-8-esther.json",
+    "thumb": "art/esther/esther-b1.jpg"
   },
   {
     "id": "dan-3-fiery-furnace",
@@ -464,7 +490,8 @@
       ]
     ],
     "deepLink": "#/scene/dan-3-fiery-furnace",
-    "file": "data/scenes/dan-3-fiery-furnace.json"
+    "file": "data/scenes/dan-3-fiery-furnace.json",
+    "thumb": "art/fiery-furnace/fiery-furnace-b1.jpg"
   },
   {
     "id": "dan-6-daniel",
@@ -480,7 +507,8 @@
       ]
     ],
     "file": "data/scenes/dan-6-daniel.json",
-    "deepLink": "#/scene/dan-6-daniel"
+    "deepLink": "#/scene/dan-6-daniel",
+    "thumb": "art/daniel/dan-6-daniel-b1.jpg"
   },
   {
     "id": "jonah-1-jonah",
@@ -496,7 +524,8 @@
       ]
     ],
     "file": "data/scenes/jonah-1-jonah.json",
-    "deepLink": "#/scene/jonah-1-jonah"
+    "deepLink": "#/scene/jonah-1-jonah",
+    "thumb": "art/jonah/jonah-1-jonah-b1.jpg"
   },
   {
     "id": "luke-2-nativity",
@@ -512,7 +541,8 @@
       ]
     ],
     "deepLink": "#/scene/luke-2-nativity",
-    "file": "data/scenes/luke-2-nativity.json"
+    "file": "data/scenes/luke-2-nativity.json",
+    "thumb": "art/nativity/nat1-journey.jpg"
   },
   {
     "id": "matt-3-4-baptism-temptation",
@@ -528,7 +558,8 @@
       ]
     ],
     "deepLink": "#/scene/matt-3-4-baptism-temptation",
-    "file": "data/scenes/matt-3-4-baptism-temptation.json"
+    "file": "data/scenes/matt-3-4-baptism-temptation.json",
+    "thumb": "art/baptism-temptation/baptism-temptation-b1.jpg"
   },
   {
     "id": "matt-14-feeding-walking-water",
@@ -544,7 +575,8 @@
       ]
     ],
     "deepLink": "#/scene/matt-14-feeding-walking-water",
-    "file": "data/scenes/matt-14-feeding-walking-water.json"
+    "file": "data/scenes/matt-14-feeding-walking-water.json",
+    "thumb": "art/feeding-walking-water/feeding-walking-water-b1.jpg"
   },
   {
     "id": "john-11-lazarus",
@@ -560,7 +592,8 @@
       ]
     ],
     "deepLink": "#/scene/john-11-lazarus",
-    "file": "data/scenes/john-11-lazarus.json"
+    "file": "data/scenes/john-11-lazarus.json",
+    "thumb": "art/lazarus/lazarus-b1.jpg"
   },
   {
     "id": "john-20-resurrection",
@@ -604,7 +637,8 @@
         11
       ]
     ],
-    "deepLink": "#/scene/john-20-resurrection"
+    "deepLink": "#/scene/john-20-resurrection",
+    "thumb": "art/resurrection/rz1-dawn.jpg"
   },
   {
     "id": "acts-2-pentecost",
@@ -620,7 +654,8 @@
       ]
     ],
     "deepLink": "#/scene/acts-2-pentecost",
-    "file": "data/scenes/acts-2-pentecost.json"
+    "file": "data/scenes/acts-2-pentecost.json",
+    "thumb": "art/pentecost/pentecost-b1.jpg"
   },
   {
     "id": "acts-9-damascus-road",
@@ -636,7 +671,8 @@
       ]
     ],
     "deepLink": "#/scene/acts-9-damascus-road",
-    "file": "data/scenes/acts-9-damascus-road.json"
+    "file": "data/scenes/acts-9-damascus-road.json",
+    "thumb": "art/damascus-road/damascus-road-b1.jpg"
   },
   {
     "id": "acts-16-philippi-prison",
@@ -652,7 +688,8 @@
       ]
     ],
     "deepLink": "#/scene/acts-16-philippi-prison",
-    "file": "data/scenes/acts-16-philippi-prison.json"
+    "file": "data/scenes/acts-16-philippi-prison.json",
+    "thumb": "art/philippi-prison/philippi-prison-b1.jpg"
   },
   {
     "id": "acts-19-ephesus",
@@ -668,7 +705,8 @@
         41
       ]
     ],
-    "deepLink": "#/scene/acts-19-ephesus"
+    "deepLink": "#/scene/acts-19-ephesus",
+    "thumb": "art/ephesus/ep1-miracles.jpg"
   },
   {
     "id": "acts-27-paul-shipwreck",
@@ -684,7 +722,8 @@
       ]
     ],
     "deepLink": "#/scene/acts-27-paul-shipwreck",
-    "file": "data/scenes/acts-27-paul-shipwreck.json"
+    "file": "data/scenes/acts-27-paul-shipwreck.json",
+    "thumb": "art/paul-shipwreck/paul-shipwreck-b1.jpg"
   },
   {
     "id": "gen-37-45-joseph",
@@ -707,7 +746,8 @@
         15
       ]
     ],
-    "deepLink": "#/scene/gen-37-45-joseph"
+    "deepLink": "#/scene/gen-37-45-joseph",
+    "thumb": "art/joseph/jo1-coat.jpg"
   },
   {
     "id": "matt-26-27-crucifixion",
@@ -723,7 +763,8 @@
         66
       ]
     ],
-    "deepLink": "#/scene/matt-26-27-crucifixion"
+    "deepLink": "#/scene/matt-26-27-crucifixion",
+    "thumb": "art/passion/cx1-arrest.jpg"
   },
   {
     "id": "rev-21-new-jerusalem",
@@ -739,6 +780,7 @@
       ]
     ],
     "deepLink": "#/scene/rev-21-new-jerusalem",
-    "file": "data/scenes/rev-21-new-jerusalem.json"
+    "file": "data/scenes/rev-21-new-jerusalem.json",
+    "thumb": "art/new-jerusalem/new-jerusalem-b1.jpg"
   }
 ]

@@ -97,8 +97,22 @@ async function todayHTML() {
   + (ser ? '<a class="sp2-tcard" href="#/watch/' + esc(ser.id) + '"><small>Sermon of the day</small><b>' + esc(ser.title) + '</b></a>' : '')
   + '</div></section>';
 }
+
+function feelGroupsHTML() {
+  const groups = [
+    { name: 'Struggling', items: [['anxious','Anxious'],['sad','Sad'],['overwhelmed','Overwhelmed'],['lonely','Lonely'],['afraid','Afraid'],['discouraged','Discouraged']] },
+    { name: 'Seeking', items: [['confused','Seeking wisdom'],['tempted','Tempted'],['weak','Feeling weak'],['guilty','Need forgiveness'],['grieving-loved-one','Grieving'],['restless','Restless']] },
+    { name: 'Thankful', items: [['grateful','Grateful'],['joyful','Joyful'],['hopeful','Hopeful'],['peaceful','Peaceful']] }
+  ];
+  return '<div class="sp2-feel-groups" aria-label="How are you feeling?">'
+    + groups.map(g => '<div class="sp2-fg"><h3 class="lw-sec-head">' + esc(g.name) + '</h3><div class="sp2-fg-grid">'
+      + g.items.map(([id, lbl]) => '<button type="button" class="lw-chip sp2-feel" data-sp2feel="' + esc(id) + '">' + esc(lbl) + '</button>').join('')
+      + '</div></div>').join('')
+    + '</div>';
+}
+
 async function emptyHTML() {
- return '<div class="sp2-empty">' + recentHTML() + doorsHTML()
+ return '<div class="sp2-empty">' + feelGroupsHTML() + recentHTML() + doorsHTML()
   + (FILTER && FILTER !== 'feelings' ? '<p class="sp2-fnote">Showing ' + esc(FILTER) + ' only. <button type="button" data-sp2clearf>Show all</button></p>' : '')
   + await todayHTML() + '</div>';
 }
@@ -189,7 +203,7 @@ async function decorate() {
  try {
   const q = routeQ();
   stampDesk(r);
-  const tc = r.querySelector('.sp2-tcard'); if (tc) { let n = tc.nextElementSibling; while (n && n.classList.contains('dkadd')) { const nx = n.nextElementSibling; tc.appendChild(n); n = nx } }
+  r.querySelectorAll('.sp2-tcard [data-desk-ref],.sp2-tcard [data-dkadd],.sp2-tcard [data-lw-bookmark]').forEach(b=>b.remove());
   const form = r.querySelector('.sform');
   if (form && !form.dataset.sp2) {
    form.dataset.sp2 = '1'; r.classList.add('sp2');

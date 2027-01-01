@@ -1,0 +1,52 @@
+/* Shared switch: visual track 36×20, invisible padded hit area 42×42. */
+html:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root body button.lw-switch[role="switch"]{
+ --lw-switch-gold:var(--lw-accent);
+ box-sizing:border-box!important;display:inline-flex!important;flex-direction:row!important;
+ flex-wrap:nowrap!important;align-items:center!important;justify-content:center!important;gap:10px!important;
+ width:42px!important;min-width:42px!important;max-width:100%!important;
+ height:42px!important;min-height:42px!important;max-height:none!important;
+ flex:0 0 auto;padding:11px 3px!important;margin:0!important;position:relative;
+ border:0!important;border-radius:8px!important;background:transparent!important;background-image:none!important;
+ box-shadow:none!important;filter:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;
+ vertical-align:middle;cursor:pointer;appearance:none;-webkit-appearance:none;
+ color:var(--ink,var(--lw-text))!important;
+}
+html:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root[data-color-mode="light"] body button.lw-switch[role="switch"]{--lw-switch-gold:var(--lw-bg-elev)}
+html:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root body :is(.setrow,.ach-rw-row):has(button.lw-switch){display:flex!important;flex-direction:row!important;flex-wrap:nowrap!important;align-items:center!important;justify-content:space-between!important;gap:10px}
+html:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root body :is(.setrow,.ach-rw-row):has(button.lw-switch)>div:first-child{min-width:0;flex:1 1 auto}
+html:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root body .ach-rw-actions{display:flex;flex-wrap:nowrap;align-items:center}
+html:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root body button.lw-switch[role="switch"]:is(.rtrow,.hmode-btn,.thbgtog,[data-ach-use]){
+ display:flex!important;width:100%!important;justify-content:space-between!important;
+ height:auto!important;min-height:42px!important;padding:10px 4px!important;text-align:left;
+}
+html:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root body button.lw-switch[role="switch"] > .lw-switch-track{
+ box-sizing:border-box!important;display:block!important;position:relative!important;inset:auto!important;
+ width:36px!important;min-width:36px!important;max-width:36px!important;
+ height:20px!important;min-height:20px!important;max-height:20px!important;flex:0 0 36px!important;
+ margin:0!important;padding:0!important;border:1px solid var(--lw-switch-gold)!important;border-radius:999px!important;
+ background:transparent!important;background-image:none!important;box-shadow:none!important;
+ transform:none!important;pointer-events:none;backface-visibility:hidden;
+}
+html:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root body button.lw-switch[role="switch"][aria-checked="true"] > .lw-switch-track{background:var(--lw-switch-gold)!important}
+html:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root body button.lw-switch[role="switch"] > .lw-switch-track > .lw-switch-knob{
+ box-sizing:border-box!important;display:block!important;position:absolute!important;top:3px!important;left:3px!important;
+ right:auto!important;bottom:auto!important;width:12px!important;min-width:0!important;max-width:12px!important;
+ height:12px!important;min-height:0!important;max-height:12px!important;padding:0!important;margin:0!important;
+ border:0!important;border-radius:50%!important;background:var(--lw-switch-gold)!important;background-image:none!important;
+ box-shadow:none!important;transform:none!important;transition:transform .15s;
+}
+html:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root body button.lw-switch[role="switch"][aria-checked="true"] > .lw-switch-track > .lw-switch-knob{
+ transform:translateX(16px)!important;background:var(--lw-bg-elev)!important;
+}
+html:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root[data-color-mode="light"] body button.lw-switch[role="switch"][aria-checked="true"] > .lw-switch-track > .lw-switch-knob{background:var(--lw-text-strong)!important}
+html:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root body button.lw-switch[role="switch"]::before,html:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root body button.lw-switch[role="switch"]::after{content:none!important;display:none!important}
+html:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root body button.lw-switch[role="switch"]:focus-visible{outline:2px solid var(--lw-switch-gold)!important;outline-offset:1px!important}
+html:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root body button.lw-switch[role="switch"]:disabled{opacity:.55;cursor:default}
+html:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root body button.lw-switch[role="switch"][hidden]{display:none!important}
+html:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root body .thswr > label.thswl{
+ display:flex!important;flex-direction:row!important;flex-wrap:nowrap!important;align-items:center!important;
+ justify-content:space-between!important;width:100%;max-width:360px;gap:12px;min-height:42px;cursor:pointer;
+}
+html:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root body .thswr .lw-switch{order:1}
+html:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root body .thswc{min-height:0}
+@media(prefers-reduced-motion:reduce){html:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root body button.lw-switch[role="switch"] > .lw-switch-track > .lw-switch-knob{transition:none!important}}

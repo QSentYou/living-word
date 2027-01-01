@@ -1,3 +1,5 @@
+import {initPlacement} from './action-placement.js?v=0.1.136-c0b94db1';
+import {initTranslucent,scheduleTranslucent} from './translucent.js?v=0.1.136-c0b94db1';
 /* Living Word App-wide Theme System (THEMES-PREEM-3 + NATURE-THEMES-WIRE-3):
    7 themes: classic, grace-rose, radiant-crimson, campfire, stable, heavens, still-waters
    Persisted in localStorage 'lw.appTheme' & 'lw.colorMode' ('dark' | 'light').
@@ -1157,7 +1159,7 @@ let LAST_THEME = null;
 
 /* Translucent page-level surfaces; overlays and nested cards are left unchanged. */
 const SURFACE_OVERLAY='#sheet,#modal,#lwfeel,#thpop,#tsheet,#ach-modal,#bugpanel,#lw-suggestions,#toast,#bnav,#lt-bar,dialog,[role="dialog"],[role="alertdialog"],[aria-modal="true"],.thpop-card,.thsheet,.pssheet,.tagcard,.tour,.gtour,.rtsheet,.spsheet,.dk2-modal-bg,.dk2-modal,.lt-dialog,.ach-modal,.overlay,.modal,.popover';
-const SURFACE_KNOWN='.sitem,.h2cont,.h2pod,.h2sod,a.h2votd,.hubs>a,.hubs>button,.pcard:not(.minor),.pcard.minor,.setrow,.ghint,.thgrid>.thcard,.ficc,a.pli,a:has(> .plct),.plans :has(> .plct),.tl2card,.tl2side,.tl2mini,.ftstage,.ftrib,details.mlgen,details.mldiff,.dk2-scard,.scard2,.plc,.pass,.phero,.pcstill,.penr-section,.pcsurf,.pcrels a.rel,.pcgrp,.pcquote,.jy-card,.jy-theme,.jy-tcard,.jy-step,.sp2-tcard';
+const SURFACE_KNOWN='.lw-toggle-card,.sitem,.h2cont,.h2pod,.h2sod,a.h2votd,.hubs>a,.hubs>button,.pcard:not(.minor),.pcard.minor,.setrow,.ghint,.thgrid>.thcard,.ficc,a.pli,a:has(> .plct),.plans :has(> .plct),.tl2card,.tl2side,.tl2mini,.ftstage,.ftrib,details.mlgen,details.mldiff,.dk2-scard,.scard2,.plc,.pass,.phero,.pcstill,.penr-section,.pcsurf,.pcrels a.rel,.pcgrp,.pcquote,.jy-card,.jy-theme,.jy-tcard,.jy-step,.sp2-tcard';
 const SURFACE_ART='.h2tile';
 const SURFACE_CONTROL='button,a[href],[role="button"],[role="tab"],[role="switch"],summary,select,.btn,.chip,.fchip,.fichip,.ficc,.gq,.cog,[class*="chip"],[class*="tile"]';
 const SURFACE_PLAIN_TEXT='h1,h2,h3,h4,h5,h6,p,label,legend,figcaption,.eyebrow,.h2caption';
@@ -1219,7 +1221,7 @@ function markThemeSurfaces(){
    const plainCard=art||known||(e.matches('div,a,article,section,details,aside,li,blockquote,ol,ul')&&
      !e.matches('.h2hero,.h2scrim,.h2fx,.h2in:not(.h2cont),.h2tg,.h2tt'));
    if(activeTheme&&plainThemeText(e))continue;
-   if(activeTheme&&!art&&e.matches('.sitem > .xr,.sitem > [data-a="srm"]'))continue;
+   if(activeTheme&&!art&&e.matches('.sitem > .xr,.sitem > [data-a="srm"],.lw-toggle-card > a'))continue;
    const control=activeTheme&&!art&&e.matches(SURFACE_CONTROL)&&!e.matches('.pin,.sw,.x,.xclose');
    if(control){
     const cc=styleOf(e);
@@ -1304,7 +1306,7 @@ function markThemeSurfaces(){
    }
    let color=null;
    if(art){targets.set(e,{kind:'art',color:'rgb(13,10,7)'});continue;}
-   if(activeTheme&&e.matches('.sitem')){
+   if(activeTheme&&e.matches('.sitem,.lw-toggle-card')){
     const existing=parse(c.backgroundColor);
     const value=existing[3]>.1?existing:themeBg;
     targets.set(e,{kind:'card',color:'rgb('+value.slice(0,3).map(Math.round).join(',')+')'});
@@ -1366,7 +1368,7 @@ function markSurfaceTextScrims(parse){
   const surf=e.closest('[data-theme-surface]');
   if(!surf||surf.getAttribute('data-theme-surface')==='art')continue;
   if(surf===e&&surf.getAttribute('data-theme-surface')!=='control'&&!root.classList.contains('theme-background-active'))continue;
-  if(e.closest('svg,script,style,[hidden],button:disabled,option'))continue;
+  if(e.closest('svg,script,style,[hidden],button:disabled,option,.hh2 a.votd'))continue;
   if(root.classList.contains('theme-background-active')&&surf.matches('a.votd.rk-votdcard')&&surf.querySelector(':scope > .rk-votdbg'))continue;
   const c=getComputedStyle(e);
   if(c.display==='none'||c.visibility==='hidden')continue;
@@ -1485,6 +1487,7 @@ function scheduleThemeSurfaces(){
  if(!SURFACE_TIMER)SURFACE_TIMER=setTimeout(()=>{
   markThemeSurfaces();
   if(themeScrimsOn())scheduleThemeScrims();
+  if(window.lwTranslucent)scheduleTranslucent();
  },60);
 }
 function initThemeSurfaces(){
@@ -1536,7 +1539,7 @@ function markThemeScrims(){
   while((n=walk.nextNode())){
    if(!n.textContent.trim())continue;
    let e=n.parentElement;
-   if(!e||e.closest('script,style,noscript,svg,option,textarea,.plmap,.ftrib,[hidden],.h2hide'))continue;
+   if(!e||e.closest('script,style,noscript,svg,option,textarea,.plmap,.ftrib,[hidden],.h2hide,.hh2 a.votd'))continue;
    if(e.closest('.h2hero')&&!(currentTheme()==='evening-and-morning'&&TOD_NOW!=='night'&&e.closest('.h2brand')))continue;
    if(covered(e))continue;
    const block=e.closest('h1,h2,h3,h4,h5,h6,p,label,button,a,summary,li,legend,figcaption,select,td,th');
@@ -1552,6 +1555,7 @@ function markThemeScrims(){
  }
  previous.forEach(e=>{if(!targets.has(e))e.removeAttribute('data-theme-scrim');});
  targets.forEach(e=>{if(!e.hasAttribute('data-theme-scrim'))e.setAttribute('data-theme-scrim','');});
+ if(window.lwTranslucent)scheduleTranslucent();
 }
 function scheduleThemeScrims(){
  if(!themeScrimsOn()&&!SCRIM_OBS)return;
@@ -1591,6 +1595,10 @@ function syncAll() { initParallax(); pxSync();
   if(switched&&CF.prev){CF.prev.style.backgroundImage='none';CF.prev.style.opacity='0';}
   applyCampfireScene();
   initThemeSurfaces();
+  if(document.body)initPlacement();
+  else document.addEventListener('DOMContentLoaded',initPlacement,{once:true});
+  if(document.body)initTranslucent();
+  else document.addEventListener('DOMContentLoaded',initTranslucent,{once:true});
   scheduleThemeSurfaces();
   if(switched||themeScrimsOn()||SCRIM_OBS)scheduleThemeScrims();
   startEmbers();

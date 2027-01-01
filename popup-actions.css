@@ -1,0 +1,60 @@
+
+/* Saved-item toggles are available only in the action row of a pop-up. */
+html body :is(button[data-desk-ref],button[data-lw-bookmark],button[data-dkadd],button[data-ps-xref],button[data-ps-desk],button[data-wl-desk],button.lwsg-add,button.xrdk,[data-a="mark"]):not(.lw-popup-actions *){
+ display:none!important;
+}
+html body [data-lw-popup]{cursor:pointer}
+html body .lw-popup-actions{
+ display:flex;align-items:center;justify-content:flex-start;gap:4px;flex-wrap:nowrap;
+ margin:8px 0;padding:0;background:transparent;border:0;box-shadow:none;
+}
+html:root:root:root body .lw-popup-actions > button.lw-save-toggle,
+html:root:root:root body .lw-popup-actions > button{
+ --save-gold:var(--lw-accent);
+ box-sizing:border-box!important;display:inline-flex!important;align-items:center;justify-content:center;
+ flex:0 0 44px!important;width:44px!important;min-width:44px!important;max-width:44px!important;
+ height:44px!important;min-height:44px!important;margin:0!important;padding:0!important;
+ border:0!important;border-radius:8px!important;background:transparent!important;background-image:none!important;
+ box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
+ color:var(--save-gold)!important;
+}
+html:root:root:root body .lw-popup-actions > button[hidden]{display:none!important}
+html:root:root:root body .lw-popup-actions > button:focus-visible{outline:2px solid var(--save-gold)!important;outline-offset:-2px!important}
+html:root:root:root body .lw-popup-actions > button::before,html:root:root:root body .lw-popup-actions > button::after{display:none!important;content:none!important}
+html:root:root:root body .lw-popup-actions .lw-save-icon{border:0!important;background:transparent!important;box-shadow:none!important}
+html:root:root:root[data-color-mode="light"] body #sheet .lw-popup-actions > button{--save-gold:var(--lw-bg-elev)}
+html body #vprev .lw-quick{padding:20px 18px 18px;box-sizing:border-box}
+html body #vprev{z-index:11000}
+html body .lw-quick-title{font:500 16px/1.35 var(--sans,system-ui);letter-spacing:.03em;color:var(--lw-accent-2);margin:4px 44px 14px 0}
+html body .lw-quick-text{font:18px/1.5 var(--serif,Georgia),serif;color:var(--lw-text-strong)}
+html body .lw-quick-text p{margin:0 0 9px}
+html body .lw-quick-text sup{font:11px system-ui;color:var(--lw-accent)}
+html body .lw-quick-portrait{display:block;width:92px;height:112px;object-fit:cover;border-radius:10px;margin:0 0 12px}
+html:root:root:root body :is(#vprev,#sheet,[role="dialog"]) a.lw-reader-link,
+html:root:root:root body a.lw-reader-link{
+ box-sizing:border-box;display:inline-flex!important;align-items:center;justify-content:center;
+ width:auto!important;max-width:100%;min-width:0!important;height:32px!important;min-height:32px!important;
+ padding:0 12px!important;margin:4px 0 0;flex:0 0 auto;
+ border:1px solid var(--lw-border-strong)!important;border-radius:999px!important;
+ background:transparent!important;background-image:none!important;box-shadow:none!important;
+ color:var(--lw-accent)!important;-webkit-text-fill-color:var(--lw-accent)!important;
+ font:500 12px/1 var(--sans,system-ui)!important;letter-spacing:normal!important;text-transform:none!important;
+ text-decoration:none!important;vertical-align:middle;
+}
+html body a.lw-reader-link:focus-visible{outline:2px solid var(--lw-accent);outline-offset:2px}
+html:root:root:root[data-color-mode="light"] body #sheet a.lw-reader-link{color:var(--lw-bg-elev)!important;-webkit-text-fill-color:var(--lw-bg-elev)!important}
+html body .lw-note-editor{display:flex;flex-direction:column;align-items:flex-start;gap:6px;margin:8px 0}
+html body .lw-note-editor textarea{box-sizing:border-box;width:100%;padding:10px;border:1px solid var(--lw-border);border-radius:10px;background:var(--lw-surface);color:inherit;font:16px/1.4 system-ui;resize:vertical}
+html body .player .p-cap cite .lw-beat-more{
+ pointer-events:auto;position:relative;z-index:4;display:inline-flex;align-items:center;justify-content:center;
+ flex:none;width:40px;height:40px;margin:0;padding:0;border:0;background:transparent;box-shadow:none;
+ color:var(--lw-accent-2);font:20px/1 system-ui;letter-spacing:0;cursor:pointer;touch-action:manipulation;
+}
+html body .nvv{display:flex;align-items:center;justify-content:space-between;gap:8px}
+html body .fiv:not(.fialtw){display:grid;grid-template-columns:minmax(0,1fr) 40px;align-items:center}
+html body .fiv:not(.fialtw) > .fib{grid-column:1;grid-row:1}
+html body .fiv:not(.fialtw) > .vshare{grid-column:2;grid-row:1;justify-self:end}
+html body .fiv:not(.fialtw) > .fit{grid-column:1/-1}
+html body .psacts:has(> .lw-popup-actions){flex-wrap:wrap;align-items:center}
+html body .psacts > .lw-popup-actions{order:-1;margin:0 8px 0 0}
+html body .lw-popup-actions > [data-lw-note] .lw-save-label{display:none!important}
