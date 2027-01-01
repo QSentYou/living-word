@@ -1,6 +1,6 @@
 /* Living Word — Reader and teaching tools for Study Desk. All data stays on this device. */
-import { deskUI } from './desk2.js?v=0.1.139-77d32295';
-import { localDate, formatDate, loadPassage, joinPassage, scriptureRef, fillTokens, validFill, emitStudy, prepareOutput, notesFor } from './desk-common.js?v=0.1.139-77d32295';
+import { deskUI } from './desk2.js?v=0.1.140-1bd7c1c8';
+import { localDate, formatDate, loadPassage, joinPassage, scriptureRef, fillTokens, validFill, emitStudy, prepareOutput, notesFor } from './desk-common.js?v=0.1.140-1bd7c1c8';
 
 let C = null, getState = null, saveState = null;
 let reader = null;
@@ -1304,7 +1304,7 @@ function seriesList() {
 }
 
 /* ---------- Illustration and application ---------- */
-function slotDialog(studyId, kind, itemId = '', sectionId = '') {
+function slotDialog(studyId, kind, itemId = '', sectionId = '', pointId = '') {
   const s = getStudy(studyId);
   if (!s) return;
   const it = itemId ? s.items.find(x => x.id === itemId) : null;
@@ -1331,8 +1331,15 @@ function slotDialog(studyId, kind, itemId = '', sectionId = '') {
         const cur = st.items.find(x => x.id === it.id);
         if (cur) Object.assign(cur, values, { hl: [] });
       } else {
-        st.items.splice(endOf(st.items, $('#lt-slot-sec', dlg).value), 0,
-          { id: uid('i'), kind, ...values, added: Date.now(), note: '', hl: [] });
+        const added = { id: uid('i'), kind, ...values, added: Date.now(), note: '', hl: [] };
+        const target = $('#lt-slot-sec', dlg).value;
+        let at = pointId && target === sectionId ? st.items.findIndex(x => x.id === pointId) : -1;
+        if (at >= 0) {
+          added.pointId = pointId;
+          at++;
+          while (at < st.items.length && (st.items[at].kind === 'xref' && st.items[at].parentId === pointId || ['illustration', 'application'].includes(st.items[at].kind))) at++;
+        } else at = endOf(st.items, target);
+        st.items.splice(at, 0, added);
       }
     });
     dlg.remove();
@@ -1407,9 +1414,13 @@ function timeText(ms) {
   return sign + (h ? h + ':' + String(m).padStart(2, '0') : String(m).padStart(2, '0')) + ':' + String(sec).padStart(2, '0');
 }
 function clockHost() {
-  return $('.dk2-slides') || document.body;
+  return document.body;
 }
 function openClock(studyId) {
+  if (document.querySelector('.dk2-slides')) {
+    document.dispatchEvent(new CustomEvent('lw-open-speaker'));
+    return;
+  }
   const s = getStudy(studyId);
   if (!s) return;
   if (clock.studyId !== studyId) {
@@ -1466,6 +1477,7 @@ function tickClock() {
     if (!clock.running && clock.timer) { clearInterval(clock.timer); clock.timer = 0; }
     return;
   }
+  if (document.querySelector('.dk2-slides')) { el.remove(); return; }
   const host = clockHost();
   if (el.parentElement !== host) host.appendChild(el);
   const used = elapsedClock();
@@ -2095,11 +2107,15 @@ function decorateDesk() {
       for (const card of $$('#dk2-list > article[data-id]', editor)) {
         const it = s.items.find(x => x.id === card.dataset.id);
         if (!it) continue;
-        if (it.kind === 'section' && !$('.lt-sec-slots', card)) {
+        if (['verse', 'teaching-note', 'fill-in', 'word', 'note'].includes(it.kind) && !it.parentId && !it.margin && !$('.lt-sec-slots', card)) {
+          let sectionId = '';
+          const at = s.items.indexOf(it);
+          for (let j = 0; j < at; j++) if (s.items[j].kind === 'section') sectionId = s.items[j].id;
           const box = document.createElement('div');
-          box.className = 'lt-sec-slots';
-          box.innerHTML = ['illustration','application'].map(k => '<button type="button" class="dk2-btn lt-mini" data-lt-slot="' + k + '" data-lt-sec="' + esc(it.id) + '">+ ' + (k === 'illustration' ? 'Illustration' : 'Application') + '</button>').join('');
-          ($('.dk2-sec-extra', card) || card).appendChild(box);
+          box.className = 'lt-sec-slots lt-point-slots';
+          box.innerHTML = '<button type="button" class="lt-point-slot" data-lt-point-slot="' + esc(it.id) + '" data-lt-sec="' + esc(sectionId) + '" aria-haspopup="dialog">Add illustration / application</button>';
+          const menu = $('.dk2-menu', card);
+          if (menu) menu.insertAdjacentElement('beforebegin', box); else card.appendChild(box);
         } else if (['illustration','application'].includes(it.kind) && !$('.lt-edit-slot', card)) {
           const b = document.createElement('button');
           b.type = 'button'; b.className = 'dk2-btn lt-mini lt-edit-slot';
@@ -2340,6 +2356,16 @@ function onClick(e) {
       }
       return;
     }
+    const pointSlot = t.closest('[data-lt-point-slot]');
+    if (pointSlot) {
+      stop(e);
+      const dlg = dialog('Illustration or application', '<div class="lt-actions"><button type="button" class="dk2-btn" data-lt-choose="illustration">Illustration</button><button type="button" class="dk2-btn" data-lt-choose="application">Application</button></div>');
+      dlg.querySelectorAll('[data-lt-choose]').forEach(b => b.onclick = () => {
+        dlg.remove();
+        slotDialog(sid, b.dataset.ltChoose, '', pointSlot.dataset.ltSec || '', pointSlot.dataset.ltPointSlot);
+      });
+      return;
+    }
     const slot = t.closest('[data-lt-slot]');
     if (slot) {
       stop(e);
@@ -2536,7 +2562,8 @@ function sync() {
     if (o.itemId) o.itemId = '';
   }
   const clockEl = $('#lt-clock');
-  if (clockEl && clockEl.parentElement !== clockHost()) clockHost().appendChild(clockEl);
+  if (clockEl && document.querySelector('.dk2-slides')) clockEl.remove();
+  else if (clockEl && clockEl.parentElement !== clockHost()) clockHost().appendChild(clockEl);
 }
 let keepTranslationVerse = 0, incomingRange = null;
 
@@ -2545,7 +2572,7 @@ export function initTeachDesk(ctx, api) {
   C = ctx; getState = api.getState; saveState = api.saveState;
 
   const link = document.createElement('link');
-  link.rel = 'stylesheet'; link.href = 'desk-teach.css';
+  link.rel = 'stylesheet'; link.href = 'desk-teach.css' + new URL(import.meta.url).search;
   document.head.appendChild(link);
 
   window.addEventListener('click', onClick, true);

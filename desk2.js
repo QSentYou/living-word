@@ -2,8 +2,9 @@
  * Shelf, Study Editor, Bulk Ref Parser, Sections, Long-Press Drag Reorder,
  * Tap-to-Highlight Words, Cover Scene Picker, Export Sheet, and Slides Mode.
  */
-import { EXPORT_TEMPLATES, exportStudyPdf, exportStudyImages, ExportError } from './desk-export.js?v=0.1.139-77d32295';
-import { localDate, formatDate, notesFor, defaultNotes, loadPassage, joinPassage, identifyPassage, scriptureRef, validFill, fillTokens, fillHtml, prepareOutput, emitStudy, matchesPassage } from './desk-common.js?v=0.1.139-77d32295';
+import { createSpeakerView } from './speaker-view.js?v=0.1.140-1bd7c1c8';
+import { EXPORT_TEMPLATES, exportStudyPdf, exportStudyImages, ExportError } from './desk-export.js?v=0.1.140-1bd7c1c8';
+import { localDate, formatDate, notesFor, defaultNotes, loadPassage, joinPassage, identifyPassage, scriptureRef, validFill, fillTokens, fillHtml, prepareOutput, emitStudy, matchesPassage } from './desk-common.js?v=0.1.140-1bd7c1c8';
 
 const SCTH = {
   'gen-1-creation':'creation','gen-2-eden':'eden','gen-4-cain-abel':'cain','gen-6-noah':'noah',
@@ -183,7 +184,7 @@ export function migrateDeskState(d) {
       footerChurch: '',
       footerLogo: '',
       studies: [{
-        id: 'default', name: 'Current Study', subtitle: '', date: '',
+        id: 'default', name: 'Current Study', subtitle: '', date: nextSunday(),
         speaker: '', series: '', coverSceneId: '', updated: Date.now(), items: []
       }]
     };
@@ -193,7 +194,7 @@ export function migrateDeskState(d) {
     id: s.id || uid('s'),
     name: String(s.name || 'Untitled Study'),
     subtitle: String(s.subtitle || ''),
-    date: String(s.date || ''),
+    date: String(s.date || (!(Array.isArray(s.items) && s.items.some(it => it && it.kind !== 'section')) && (s.id === 'default' || !s.id) ? nextSunday() : '')),
     speaker: String(s.speaker || ''),
     series: String(s.series || ''),
     coverSceneId: String(s.coverSceneId || ''),
@@ -478,6 +479,7 @@ function openDialog(title, body, cls = '') {
   bg.innerHTML = '<div class="dk2-modal ' + cls + '" role="dialog" aria-modal="true" aria-label="' + String(title).replace(/"/g, '&quot;') + '">'
     + '<button type="button" class="dk2-modal-x" data-mclose aria-label="Close">' + X_SVG + '</button>'
     + '<div class="dk2-modal-hd"><h3>' + title + '</h3></div>' + body + '</div>';
+  window.LWOverlay?.mount(bg);
   document.body.appendChild(bg);
   bg.addEventListener('click', e => {
     if (e.target === bg || e.target.closest('[data-mclose]')) bg.remove();
@@ -825,6 +827,68 @@ async function openNewStudy(C, api) {
 }
 
 /* ==================== Study Editor ==================== */
+const studyDetailsOpen = new Set();
+document.addEventListener('lw-study-details', e => {
+  const { id, open } = e.detail || {};
+  if (!id) return;
+  if (open) studyDetailsOpen.add(id); else studyDetailsOpen.delete(id);
+});
+let studyEditorContext = null;
+document.addEventListener('click', e => {
+  const t = e.target instanceof Element ? e.target : null;
+  const settings = t && t.closest('[data-dk-settings]');
+  const clear = t && t.closest('[data-dk-clear]');
+  if (!settings && !clear) return;
+  const ctx = studyEditorContext;
+  if (!ctx) return;
+  const { C, api, id } = ctx;
+  const current = () => { const d = api.getState(); return { d, s: d.studies.find(x => x.id === id) }; };
+  const { s } = current();
+  if (!s) return;
+  const esc = window.LWOverlay.esc;
+  if (settings) {
+    window.LWOverlay.open('Study settings',
+      '<div class="lw-shared-fields">'
+      + '<label>Title<input class="dk2-input" data-setting="name" value="' + esc(s.name) + '"></label>'
+      + '<label>Date<input class="dk2-input" type="date" data-setting="date" value="' + esc(s.date || '') + '"></label>'
+      + '<label>Speaker<input class="dk2-input" data-setting="speaker" value="' + esc(s.speaker || '') + '"></label>'
+      + '<label>Series<input class="dk2-input" data-setting="series" value="' + esc(s.series || '') + '"></label>'
+      + '</div>',
+      [{ label: 'Save', primary: true, id: 'save', run: bg => {
+        const cur = current();
+        if (cur.s) {
+          bg.querySelectorAll('[data-setting]').forEach(f => {
+            const k = f.dataset.setting;
+            if (k === 'name' && !f.value.trim()) return;
+            cur.s[k] = f.value.trim();
+          });
+          api.saveState(cur.d);
+          renderStudyEditor(C, api, id);
+        }
+      } }]);
+    return;
+  }
+  window.LWOverlay.open('Clear Study',
+    '<p>Remove all items from “' + esc(s.name) + '”? You can undo this afterward.</p>',
+    [{ label: 'Cancel', id: 'cancel' },
+     { label: 'Clear Study', danger: true, id: 'confirm-clear', run: () => {
+       const cur = current();
+       if (!cur.s) return;
+       const before = cur.s.items;
+       cur.s.items = [];
+       if (!cur.s.date) cur.s.date = nextSunday();
+       api.saveState(cur.d);
+       renderStudyEditor(C, api, id);
+       undoToast('Study cleared', () => {
+         const back = current();
+         if (!back.s) return;
+         back.s.items = before;
+         api.saveState(back.d);
+         if (document.querySelector('.dk2-editor')?.dataset.sid === id) renderStudyEditor(C, api, id);
+       });
+     } }]);
+});
+
 function renderStudyEditor(C, api, studyId) {
   const wantHl = sessionStorage.getItem('lw.hlWords');
   if (wantHl) {
@@ -847,6 +911,13 @@ function renderStudyEditor(C, api, studyId) {
     api.saveState(d);
   }
 
+  studyEditorContext = { C, api, id: s.id };
+  const emptyStudy = !(s.items || []).some(it => it.kind !== 'section');
+  if (emptyStudy && !s.date) {
+    s.date = nextSunday();
+    api.saveState(d);
+  }
+  const detailsOpen = studyDetailsOpen.has(s.id);
   const art = sceneArtUrl(s.coverSceneId);
   const heroBg = art ? ' style="background-image:url(' + esc(art) + ')"' : '';
 
@@ -860,22 +931,27 @@ function renderStudyEditor(C, api, studyId) {
     + '<a class="dk2-btn" href="#/desk/slides/' + encodeURIComponent(s.id) + '">Slides</a>'
     + '<button type="button" class="dk2-btn gold" data-dk-export>Export</button>'
     + '<button type="button" class="dk2-btn" data-dk-dup>Duplicate</button>'
+    + '<button type="button" class="dk2-btn lw-sd-hide" data-dk-settings>Settings</button>'
+    + '<button type="button" class="dk2-btn lw-sd-hide" data-dk-clear>Clear Study</button>'
     + '</div>'
     + '<button type="button" class="dk2-xclose" data-dk-close aria-label="Close">' + X_SVG + '</button>'
     + '</div>'
-    + '<div class="dk2-hero">'
-    + '<div class="dk2-hero-art"' + heroBg + '>'
+    + '<div class="dk2-hero' + (emptyStudy ? ' dk2-hero-compact' : '') + '">'
+    + (emptyStudy && !art ? '' : '<div class="dk2-hero-art"' + heroBg + '>'
     + '<span class="dk2-eyebrow" style="margin:0">' + (s.series ? esc(s.series) : 'Study') + '</span>'
     + '<button type="button" class="dk2-cover-btn" data-dk-cover>' + (art ? 'Change cover' : 'Pick cover scene') + '</button>'
-    + '</div>'
+    + '</div>')
     + '<div class="dk2-meta-box">'
+    + (emptyStudy ? '<div class="dk2-compact-row">' : '')
     + '<input class="dk2-in-title" data-meta="name" value="' + esc(s.name) + '" placeholder="Study title" aria-label="Study title">'
+    + (emptyStudy ? '<button type="button" class="dk2-details-toggle" data-dk-details aria-expanded="' + detailsOpen + '" aria-controls="dk2-details">Details</button></div>' : '')
+    + (emptyStudy ? '<div id="dk2-details" class="dk2-details"' + (detailsOpen ? '' : ' hidden') + '>' : '')
     + '<input class="dk2-in-sub" data-meta="subtitle" value="' + esc(s.subtitle || '') + '" placeholder="Subtitle (optional)" aria-label="Subtitle">'
     + '<div class="dk2-meta-grid">'
     + '<div class="dk2-field"><label for="dk2-date">Date</label><input id="dk2-date" class="dk2-input" type="date" data-meta="date" value="' + esc(s.date || '') + '"><small class="dk2-date-read" id="dk2-date-read">' + esc(formatDate(s.date)) + '</small></div>'
     + '<div class="dk2-field"><label for="dk2-speaker">Speaker</label><input id="dk2-speaker" class="dk2-input" data-meta="speaker" value="' + esc(s.speaker || '') + '" placeholder="Optional"></div>'
     + '<div class="dk2-field"><label for="dk2-series">Series</label><input id="dk2-series" class="dk2-input" data-meta="series" value="' + esc(s.series || '') + '" placeholder="Optional"></div>'
-    + '</div></div></div>'
+    + '</div>' + (emptyStudy ? '</div>' : '') + '</div></div>'
     + '<div class="dk2-add-wrap">'
     + '<div class="dk2-add-tabs">'
     + '<button type="button" class="dk2-tab' + (activeAddTab === 'search' ? ' on' : '') + '" data-add-tab="search">Search &amp; Add</button>'
@@ -2184,10 +2260,10 @@ function renderSlidesMode(C, api, studyId) {
       art: coverArt
     }];
     let curArt = coverArt;
-    for (const it of prepareOutput(s, 'slides')) {
+    for (const it of prepareOutput(s, 'slides', { includeNotes: false })) {
       if (it.kind === 'section') {
         if (it.sceneId) curArt = sceneArtUrl(it.sceneId) || curArt;
-        const items = prepareOutput(s, 'slides');
+        const items = prepareOutput(s, 'slides', { includeNotes: false });
         const at = items.indexOf(it);
         let has = false;
         for (let k = at + 1; k < items.length; k++) {
@@ -2234,8 +2310,7 @@ function renderSlidesMode(C, api, studyId) {
     + '<div class="dk2-slide-top">'
     + '<span class="dk2-slide-count" id="dk2-scnt"></span>'
     + '<div class="dk2-slide-tools">'
-    + '<label class="dk2-check dk2-slide-notes"><input type="checkbox" data-slide-notes' + (notesFor(s, 'slides') ? ' checked' : '') + '> Teaching notes</label>'
-    + '<button type="button" class="dk2-btn" data-slide-clock title="Message clock" aria-label="Message clock">Clock</button>'
+    + '<button type="button" class="dk2-btn" data-slide-speaker>Speaker view</button>'
     + '<button type="button" class="dk2-btn" data-slide-full>Fullscreen</button>'
     + '</div>'
     + '<button type="button" class="dk2-xclose" style="position:static" data-slide-close aria-label="Close Slides">' + X_SVG + '</button>'
@@ -2249,6 +2324,7 @@ function renderSlidesMode(C, api, studyId) {
     + '<div class="dk2-slide-blank" hidden aria-hidden="true"></div>';
   document.body.appendChild(root);
   document.body.classList.add('dk2-slides-on');
+  document.querySelector('#lt-clock')?.remove();
   slideFullscreenPending = false;
 
   document.title = (s.name || 'Study') + ' · Slides';
@@ -2259,6 +2335,15 @@ function renderSlidesMode(C, api, studyId) {
   const prevBtn = root.querySelector('[data-slide-prev]');
   const nextBtn = root.querySelector('[data-slide-next]');
   const blankEl = root.querySelector('.dk2-slide-blank');
+  const openSpeakerEvent = () => speaker.open();
+  const speaker = createSpeakerView({
+    study: () => api.getState().studies.find(x => x.id === s.id) || s,
+    state: () => ({ slides, idx, blank }),
+    step: delta => step(delta),
+    toast: msg => C.toast(msg),
+    saveMinutes: n => { const st = api.getState(); const target = st.studies.find(x => x.id === s.id); if (target) { target.minutes = n; api.saveState(st); } }
+  });
+  document.addEventListener('lw-open-speaker', openSpeakerEvent);
 
   function sizes() {
     const w = root.clientWidth || window.innerWidth;
@@ -2453,6 +2538,7 @@ function renderSlidesMode(C, api, studyId) {
     prevBtn.disabled = idx === 0;
     nextBtn.disabled = idx === slides.length - 1;
     blankEl.hidden = !blank;
+    speaker.sync();
     viewedSlides.add(idx);
     if (!slidesRecorded && slides.length >= 2 && idx === slides.length - 1 && slides.every((_, i) => viewedSlides.has(i))) {
       slidesRecorded = true;
@@ -2516,20 +2602,9 @@ function renderSlidesMode(C, api, studyId) {
       else requestSlideFullscreen(document.documentElement);
       return;
     }
-    if (e.target.closest('[data-slide-clock]')) {
-      document.dispatchEvent(new CustomEvent('lw-desk-clock', { detail: { root, studyId: s.id } }));
-    }
+    if (e.target.closest('[data-slide-speaker]')) speaker.open();
   });
 
-  root.querySelector('[data-slide-notes]').addEventListener('change', e => {
-    const st = api.getState();
-    const target = st.studies.find(x => x.id === s.id);
-    if (!target) return;
-    target.outputNotes = { ...defaultNotes(), ...(target.outputNotes || {}), slides: e.target.checked };
-    api.saveState(st);
-    s = target;
-    rebuild(true);
-  });
 
   let resizeTimer = 0;
   let lastSize = root.clientWidth + 'x' + root.clientHeight;
@@ -2561,6 +2636,8 @@ function renderSlidesMode(C, api, studyId) {
   document.addEventListener('fullscreenchange', updateFull);
   document.addEventListener('lw-desk-hydrated', onHydrated);
   slidesCleanup = () => {
+    speaker.close();
+    document.removeEventListener('lw-open-speaker', openSpeakerEvent);
     clearTimeout(resizeTimer);
     window.removeEventListener('keydown', onKey, true);
     window.removeEventListener('keyup', onKeyUp, true);

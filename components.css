@@ -387,6 +387,18 @@ html body #view .tl2page .tl2bubble{
  white-space:normal;overflow-wrap:anywhere;pointer-events:none;z-index:20;isolation:isolate;
 }
 
+/* 0.1.140: shared sheet, modal and action-sheet component. */
+html body [data-lw-shared-overlay]{
+ background:var(--lw-surface-overlay)!important;
+ background-color:var(--lw-surface-overlay)!important;
+ background-image:none!important;
+ -webkit-backdrop-filter:var(--lw-overlay-filter)!important;
+ backdrop-filter:var(--lw-overlay-filter)!important;
+ box-shadow:var(--lw-overlay-shadow)!important;
+ isolation:isolate!important;filter:none!important;color:var(--ink)!important;
+}
+html body #lw-sd-sheet:not([data-lw-shared-overlay]),html body .lw-shared-modal{background:var(--lw-scrim)!important;background-image:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;box-shadow:none!important}
+
 /* 0.1.138: separate translucent content cards from legible floating layers. */
 html body [data-lw-overlay]{
  background-color:var(--lw-surface-overlay)!important;

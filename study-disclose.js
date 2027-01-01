@@ -2,18 +2,23 @@
 const GROUPS = ['Build', 'Present', 'Share', 'Manage'];
 
 function studyRoute(){
-  const h = location.hash || '';
-  return h === '#/study' || h.startsWith('#/study/') || h.startsWith('#/study?') || h === '#/desk' || h.startsWith('#/desk/');
+  const h = (location.hash || '').split('?')[0];
+  return /^#\/(study|desk|study-desk|hub-study)(\/|$)/.test(h);
 }
 
 function ensureBg(){
+  if (!document.body) return;
+  let box = document.getElementById('lwstudybg');
+  if (!box) {
+    box = document.createElement('div');
+    box.id = 'lwstudybg';
+    box.setAttribute('aria-hidden', 'true');
+    box.innerHTML = '<div class="lw-study-port"></div>';
+  }
   const cf = document.getElementById('cfbg');
-  if (!cf || document.getElementById('lwstudybg')) return;
-  const box = document.createElement('div');
-  box.id = 'lwstudybg';
-  box.setAttribute('aria-hidden', 'true');
-  box.innerHTML = '<div class="lw-study-fill"></div><div class="lw-study-port"></div>';
-  cf.insertBefore(box, cf.firstChild);
+  if (cf && cf.parentElement === document.body) {
+    if (cf.nextElementSibling !== box) cf.after(box);
+  } else if (box.parentElement !== document.body) document.body.insertBefore(box, document.body.firstChild);
 }
 
 function syncBg(){
@@ -56,16 +61,18 @@ function collectEditor(editor){
   add(editor.querySelector('[data-dk-dup]'), 'Manage', 'Duplicate');
   add(editor.querySelector('a[href^="#/desk/slides/"]'), 'Present', 'Slides');
   add(editor.querySelector('[data-dk-cover]'), 'Build', 'Pick cover scene');
+  add(editor.querySelector('[data-dk-settings]'), 'Manage', 'Settings');
+  add(editor.querySelector('[data-dk-clear]'), 'Manage', 'Clear Study');
   editor.querySelectorAll('[data-lt-desk]').forEach(b => {
     const k = b.dataset.ltDesk;
     const g = k === 'reader' || k === 'clock' || k === 'ready' ? 'Present' : k === 'export' || k === 'handoff' ? 'Share' : k === 'duplicate' ? 'Manage' : 'Build';
     add(b, g);
   });
-  editor.querySelectorAll('[data-add-tab="bulk"], [data-add-block], [data-lt-slot]').forEach(b => add(b, 'Build'));
-  editor.querySelectorAll('.lt-sec-slots [data-lt-slot]').forEach(b => {
-    const sec = b.closest('article');
-    const title = sec && (sec.querySelector('h2,h3,.dk2-sec-title') || {}).textContent;
-    add(b, 'Build', labelOf(b) + (title ? ' · ' + title.trim() : ''));
+  editor.querySelectorAll('.dk2-add-tabs [data-lt-slot]').forEach(hide);
+  editor.querySelectorAll('[data-add-tab="bulk"], [data-add-block]').forEach(b => add(b, 'Build'));
+  editor.querySelectorAll('.dk2-add-tabs [data-lt-slot]').forEach(b => {
+    if (editor.querySelector('#dk2-list > article[data-id]') && [...document.querySelectorAll('#dk2-list [data-lt-point-slot]')].length) hide(b);
+    else add(b, 'Build');
   });
   return items;
 }
@@ -102,10 +109,8 @@ function collectStudy(page){
 
 function collectSlides(root){
   const items = [];
-  const notes = root.querySelector('.dk2-slide-notes');
-  if (notes) items.push({ el: notes, group: 'Present', label: 'Teaching notes' });
-  const clock = root.querySelector('[data-slide-clock]');
-  if (clock) items.push({ el: clock, group: 'Present', label: 'Message clock' });
+  const speaker = root.querySelector('[data-slide-speaker]');
+  if (speaker) items.push({ el: speaker, group: 'Present', label: 'Speaker view' });
   const full = root.querySelector('[data-slide-full]');
   if (full) items.push({ el: full, group: 'Present', label: 'Fullscreen' });
   return items;
@@ -186,12 +191,25 @@ function openSheet(source){
   html += '</div>';
   sheet.innerHTML = html;
   sheet._items = items;
+  window.LWOverlay?.mount(sheet);
   document.body.appendChild(sheet);
   sheet.querySelector('[data-lw-sd-close]').focus();
 }
 
 function closeSheet(){ document.getElementById('lw-sd-sheet')?.remove(); }
 
+document.addEventListener('click', e => {
+  const t = e.target instanceof Element ? e.target : null;
+  const toggle = t && t.closest('[data-dk-details]');
+  if (!toggle) return;
+  e.preventDefault(); e.stopPropagation();
+  const box = document.getElementById('dk2-details');
+  if (!box) return;
+  box.hidden = !box.hidden;
+  toggle.setAttribute('aria-expanded', String(!box.hidden));
+  const editor = toggle.closest('.dk2-editor');
+  document.dispatchEvent(new CustomEvent('lw-study-details', { detail: { id: editor && editor.dataset.sid, open: !box.hidden } }));
+}, true);
 document.addEventListener('click', e => {
   const t = e.target instanceof Element ? e.target : null;
   if (!t) return;

@@ -4,7 +4,7 @@
  * Optional: data-desk-label, data-desk-text, data-desk-tr, data-desk-study, data-desk-section.
  */
 import { deskUI } from './desk2.js';
-import { initPopupActions, popupRefresh } from './popup-actions.js?v=0.1.139-77d32295';
+import { initPopupActions, popupRefresh } from './popup-actions.js?v=0.1.140-1bd7c1c8';
 import { loadPassage, joinPassage, emitStudy } from './desk-common.js';
 
 let C, getState, saveState;
@@ -763,7 +763,7 @@ export function initDeskToggle(ctx, api) {
   if (C) return;
   C = ctx; getState = api.getState; saveState = api.saveState;
   const link = document.createElement('link');
-  link.rel = 'stylesheet'; link.href = 'desk-toggle.css';
+  link.rel = 'stylesheet'; link.href = 'desk-toggle.css' + new URL(import.meta.url).search;
   document.head.appendChild(link);
 
   initPopupActions(C,{normalize,create:createSavedToggle,render:renderSavedToggle,refresh});

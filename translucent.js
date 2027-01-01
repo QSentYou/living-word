@@ -146,7 +146,7 @@ function normalizePunctuation(host){
 function alphaOwn(c){return surface(c).combined;}
 
 /* Floating layers use the nearly opaque overlay token in every theme. */
-const OVERLAY_WRAPPERS='#sheet,#modal,#vprev,#thpop,#tsheet,#ach-modal,.ach-modal,.thsheet,.p-pop,.tagcard,.dk2-modal-bg,.gp-amen';
+const OVERLAY_WRAPPERS='#sheet,#modal,#vprev,#thpop,#tsheet,#ach-modal,.ach-modal,.thsheet,.p-pop,.tagcard,.dk2-modal-bg,.gp-amen,#lw-sd-sheet,#bugpanel,.lw-shared-modal';
 const OVERLAY_SURFACES='#sheet > .scard,#modal > .card,#vprev > .vpc,.p-pop > .ppc,.thpop-card,.thsheet .thcard,#tsheet .tcard,.dk2-modal,.dk2-menu,#toast,#ph-toast,.ach-toast,.ach-ch-seal,.dk2-undo,.lwsg,#lw-suggestions,#bnav,#lt-bar,#lt-drawer,#lt-nav,#lt-return.lt-floating,#bugpanel,#lwqa,#trban,.tbar,#tselbar,#lwgetapp,.tour,.ftpeek,.spsheet,#lwfeel,.tl2bubble,[role="menu"],[role="listbox"],[role="tooltip"],[popover]:popover-open,dialog[open],.lw-popup-actions';
 const OVERLAY_SKIP='#cfbg,#htbg,#lwfx,#rdveil,#ach-ambience,.lw-ptfx,#lt-ghost,#bugbtn,.x,.xclose,.dk2-xclose,[data-lw-close],svg,canvas,img,picture,script,style';
 const SCRIM_RE=/(^|[-_\s])(scrim|backdrop|veil|vignette|overlay-bg|modal-bg|background|bg)([-_\s]|$)/i;
@@ -167,6 +167,7 @@ function markOverlays(){
   if(!e.getClientRects().length)continue;
   const c=getComputedStyle(e);
   if(c.display==='none'||c.visibility==='hidden')continue;
+  if(e.hasAttribute('data-lw-shared-overlay')){found.add(e);continue;}
   if(e.matches(OVERLAY_WRAPPERS)){
    for(const ch of e.children){
     if(!ch.getClientRects().length)continue;

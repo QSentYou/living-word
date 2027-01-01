@@ -1,8 +1,8 @@
-import { renderWordsTab } from './words-tab.js?v=0.1.139-77d32295';
-import { renderDesk2, migrateDeskState } from './desk2.js?v=0.1.139-77d32295';
-import { initDeskToggle, deskChangeSource } from './desk-toggle.js?v=0.1.139-77d32295';
-import { emitStudy, identifyPassage } from './desk-common.js?v=0.1.139-77d32295';
-import { findChainsForVerse, loadRichBookIntros, getOutlineForChapter, findParallelsForVerse, openCompareSheet, rangeHref, rangeLabel, rangeContains, findQuotationsForVerse, loadKjvPreview, openQuotationCompare } from './wave2.js?v=0.1.139-77d32295';
+import { renderWordsTab } from './words-tab.js?v=0.1.140-1bd7c1c8';
+import { renderDesk2, migrateDeskState } from './desk2.js?v=0.1.140-1bd7c1c8';
+import { initDeskToggle, deskChangeSource } from './desk-toggle.js?v=0.1.140-1bd7c1c8';
+import { emitStudy, identifyPassage } from './desk-common.js?v=0.1.140-1bd7c1c8';
+import { findChainsForVerse, loadRichBookIntros, getOutlineForChapter, findParallelsForVerse, openCompareSheet, rangeHref, rangeLabel, rangeContains, findQuotationsForVerse, loadKjvPreview, openQuotationCompare } from './wave2.js?v=0.1.140-1bd7c1c8';
 /* Wave 1 Theology UI: Reader Binder (Passage Study tabs), Word Lab, Strong\'s verse search, Study Desk (lw_study_desk). */
 let C = null;
 const DESK_KEY = 'lw_study_desk';
@@ -18,7 +18,7 @@ export function initDesk(ctx) {
   C = ctx;
   const beginToggle = () => initDeskToggle(C, { getState: deskState, saveState: saveDesk });
   if (document.body) beginToggle(); else document.addEventListener('DOMContentLoaded', beginToggle, { once: true });
-  import('./desk-teach.js?v=0.1.139-77d32295').then(m => m.initTeachDesk(C, { getState: deskState, saveState: saveDesk }))
+  import('./desk-teach.js?v=0.1.140-1bd7c1c8').then(m => m.initTeachDesk(C, { getState: deskState, saveState: saveDesk }))
     .catch(e => console.error('Study Desk tools could not load', e));
 }
 
@@ -141,9 +141,12 @@ function defaultDesk() {
 export function deskState() {
   try {
     const raw = C.Store.get(DESK_KEY);
-    if (!raw) return migrateDeskState(defaultDesk());
-    const d = JSON.parse(raw);
-    return migrateDeskState(d);
+    const parsed = raw ? JSON.parse(raw) : null;
+    const d = migrateDeskState(parsed || defaultDesk());
+    const before = parsed && Array.isArray(parsed.studies) && parsed.studies.length ? parsed.studies : null;
+    const missing = !before || d.studies.some((s, i) => s.date && before[i] && !before[i].date);
+    if (missing) C.Store.set(DESK_KEY, JSON.stringify(d));
+    return d;
   } catch (e) {
     return migrateDeskState(defaultDesk());
   }
@@ -315,269 +318,6 @@ let deskDraft = null, deskSearchRestore = null;
 
 export function deskRoute() {
   return renderDesk2(C, { getState: deskState, saveState: saveDesk });
-  const d = deskState();
-  const s = d.studies.find(x => x.id === d.activeId) || d.studies[0];
-  const lastRead = C.Store.get('lw.last') || 'Gen/1';
-  const kindLabel = { verse: 'Verse', word: 'Word', xref: 'Cross-ref', note: 'Note', person: 'Person', place: 'Place', topic: 'Topic' };
-
-  const itemsHtml = s.items.length
-    ? s.items.map((it, idx) => {
-        let body = '';
-        if (it.kind === 'verse') {
-          const [b, c, v] = String(it.ref || '').split('.');
-          body = '<a class="dklink" data-tgo="1" href="#/read/' + esc(b) + '/' + esc(c) + '/' + esc(v) + '"><b>' + esc(it.label || it.ref) + '</b><span>' + esc(it.text || '') + '</span></a>';
-        } else if (it.kind === 'word') {
-          body = '<button type="button" class="dklink dkword" data-dk-word="' + esc(it.code) + '"><b>' + esc(it.code) + (it.lemma ? ' · <span lang="' + (it.code[0] === 'H' ? 'he' : 'el') + '">' + esc(it.lemma) + '</span>' : '') + (it.translit ? ' <i>' + esc(it.translit) + '</i>' : '') + '</b><span>' + esc(it.gloss || '') + '</span></button>';
-        } else if (it.kind === 'xref') {
-          const [b, c, v] = String(it.ref || '').split('.');
-          body = '<a class="dklink" data-tgo="1" href="#/read/' + esc(b) + '/' + esc(c) + '/' + esc(v) + '"><b>' + esc(it.label || it.ref) + (it.fromLabel ? ' <small class="dim">from ' + esc(it.fromLabel) + '</small>' : '') + '</b><span>' + esc(it.text || '') + '</span></a>';
-        } else if (['person', 'place', 'topic'].includes(it.kind)) {
-          const href = String(it.href || '').startsWith('#/') ? it.href : '#/search';
-          body = '<a class="dklink" href="' + esc(href) + '"><b>' + esc(it.label || '') + '</b><span>' + esc(it.text || '') + '</span></a>';
-        } else {
-          body = '<div class="dklink"><b>Study note</b><span class="dknote-t">' + esc(it.text || '') + '</span></div>';
-        }
-        return '<article class="dkitem" data-idx="' + idx + '">'
-          + '<div class="dkitem-top"><span class="dkbadge dk-' + esc(it.kind) + '">' + esc(kindLabel[it.kind] || 'Item') + '</span>'
-          + '<span class="dkacts">'
-          + '<button type="button" class="dkmv" data-dk="up" data-idx="' + idx + '" aria-label="Move up"' + (idx === 0 ? ' disabled' : '') + '>↑</button>'
-          + '<button type="button" class="dkmv" data-dk="dn" data-idx="' + idx + '" aria-label="Move down"' + (idx === s.items.length - 1 ? ' disabled' : '') + '>↓</button>'
-          + '<button type="button" class="dkmv dkrm" data-dk="rm" data-idx="' + idx + '" aria-label="Remove item">×</button>'
-          + '</span></div>'
-          + body + '</article>';
-      }).join('')
-    : '<p class="dim dkempty">No items in this study yet. Tap any verse in the Reader, any Strong\'s word, or any cross-reference and tap <b>Add to Study Desk</b>.</p>';
-
-  C.view.innerHTML = '<section class="page pset dkpage">'
-    + '<a class="xclose" href="#/read/' + esc(lastRead) + '" aria-label="Close">' + C.I.x + '</a>'
-    + C.top()
-    + '<p class="eyebrow">Theology Study Binder</p>'
-    + '<h1 class="display sm">Study Desk</h1>'
-    + '<div class="dkbar">'
-    + '<label class="sr-only" for="dksel">Active study</label>'
-    + '<select id="dksel" class="dksel" aria-label="Select study">'
-    + d.studies.map(st => '<option value="' + esc(st.id) + '"' + (st.id === s.id ? ' selected' : '') + '>' + esc(st.name) + ' (' + st.items.length + ')</option>').join('')
-    + '</select>'
-    + '<button type="button" class="btn sm" data-dk="new-open">+ New</button>'
-    + '<button type="button" class="btn sm" data-dk="ren-open">Rename</button>'
-    + (d.studies.length > 1 ? '<button type="button" class="btn sm" data-dk="del-study">Delete</button>' : '')
-    + '</div>'
-    + '<div id="dkform" class="dkform" hidden>'
-    + '<input id="dkname" type="text" maxlength="60" placeholder="Study name" aria-label="Study name">'
-    + '<button type="button" class="btn gold sm" data-dk="form-save">Save</button>'
-    + '<button type="button" class="btn sm" data-dk="form-cancel">Cancel</button>'
-    + '</div>'
-    + '<div class="dksearch"><label class="sr-only" for="dksearch">Search and add to this study</label>'
-    + '<input id="dksearch" type="search" autocomplete="off" enterkeyhint="search" placeholder="Search and add to this study">'
-    + '<div id="dksearch-results" class="dksearch-results" aria-live="polite" hidden></div></div>'
-    + '<div class="dkadd dknoteadd">'
-    + '<textarea id="dknote" rows="2" aria-label="Personal study note" placeholder="Add a personal study note to “' + esc(s.name) + '”…"></textarea>'
-    + '<div class="row l"><button type="button" class="btn gold sm" data-dk="add-note">Add note</button></div>'
-    + '</div>'
-    + '<h2 class="h2">Collected items (' + s.items.length + ')</h2>'
-    + '<div class="dklist">' + itemsHtml + '</div>'
-    + (s.items.length ? '<div class="dkexp">'
-      + '<button type="button" class="btn sm" data-dk="copy-md">Copy formatted</button>'
-      + '<button type="button" class="btn sm" data-dk="copy-txt">Copy Text</button>'
-      + '<button type="button" class="btn sm" data-dk="exp-md">Export .md</button>'
-      + '<button type="button" class="btn sm" data-dk="exp-txt">Export .txt</button>'
-      + '</div>' : '')
-    + '</section>';
-
-  document.title = 'Study Desk · Living Word';
-  scrollTo(0, 0);
-
-  const sec = C.view.querySelector('.dkpage');
-  const noteBox = sec.querySelector('#dknote');
-  const growNote = () => { noteBox.style.height = 'auto'; noteBox.style.height = Math.min(240, Math.max(64, noteBox.scrollHeight + 2)) + 'px'; };
-  noteBox.addEventListener('input', growNote);
-  if (deskDraft && deskDraft.id === s.id) { noteBox.value = deskDraft.text; deskDraft = null; }
-  growNote();
-
-  const searchInp = sec.querySelector('#dksearch');
-  const searchOut = sec.querySelector('#dksearch-results');
-  let searchTimer = 0, searchSeq = 0, searchResults = [];
-  async function runDeskSearch() {
-    clearTimeout(searchTimer);
-    const q = searchInp.value.trim(), n = ++searchSeq;
-    if (!q) { searchOut.hidden = true; searchOut.innerHTML = ''; searchResults = []; return; }
-    searchOut.hidden = false;
-    searchOut.innerHTML = '<p class="dim tiny">Searching…</p>';
-    try {
-      const found = await C.universalSearch(q);
-      if (n !== searchSeq || !sec.isConnected) return;
-      searchResults = found;
-      searchOut.innerHTML = found.length ? found.map((it, i) => {
-        const added = hasDeskItem(it.kind, itemSig(it));
-        return '<div class="dksearch-row"><div><span class="dkbadge dk-' + esc(it.kind) + '">' + esc(kindLabel[it.kind]) + '</span><b>' + esc(it.label) + '</b>'
-          + (it.text ? '<small>' + esc(it.text.length > 150 ? it.text.slice(0,149) + '…' : it.text) + '</small>' : '')
-          + '</div><button type="button" class="dkplus dk-toggle-compact" data-dkplus="' + i + '" data-desk-ref="' + esc((it.kind === 'verse' || it.kind === 'xref' ? it.ref : it.kind === 'word' ? 'word:' + it.code : it.kind + ':' + (it.sourceId || it.id))) + '" data-desk-label="' + esc(it.kind === 'verse' || it.kind === 'xref' ? '' : (it.label || '')) + '" data-desk-text="' + esc(it.kind === 'verse' || it.kind === 'xref' ? '' : (it.text || '')) + '" data-desk-href="' + esc(it.href || '') + '" aria-label="' + esc(it.label) + '">' + (added ? '✓' : '+') + '</button></div>';
-      }).join('') : '<p class="dim tiny">No verses, people, places, or topics found.</p>';
-    } catch (e) {
-      console.error(e);
-      if (n === searchSeq && sec.isConnected) searchOut.innerHTML = '<p class="dim tiny">Search could not finish. Try again.</p>';
-    }
-  }
-  if (deskSearchRestore && deskSearchRestore.id === s.id) {
-    const restore = deskSearchRestore; deskSearchRestore = null;
-    searchInp.value = restore.q;
-    runDeskSearch();
-    scrollTo(0, restore.y);
-  }
-  searchInp.addEventListener('input', () => {
-    clearTimeout(searchTimer); ++searchSeq;
-    searchResults = [];
-    searchOut.hidden = false;
-    searchOut.innerHTML = '<p class="dim tiny">Searching…</p>';
-    if (!searchInp.value.trim()) { searchOut.hidden = true; searchOut.innerHTML = ''; searchResults = []; return; }
-    searchTimer = setTimeout(runDeskSearch, 220);
-  });
-  searchInp.addEventListener('keydown', e => {
-    if (e.key === 'Enter') { e.preventDefault(); runDeskSearch(); }
-    else if (e.key === 'Escape' && searchInp.value) { e.preventDefault(); e.stopPropagation(); searchInp.value = ''; runDeskSearch(); }
-  });
-  searchInp.addEventListener('lwsuggest-add', async e => {
-    const it = e.detail;
-    const queue = hasDeskItem(it.kind, itemSig(it));
-    if (!queue) addToDesk(it);
-    C.toast('Added to Study Desk');
-    deskDraft = { id: activeStudy().id, text: noteBox.value };
-    deskSearchRestore = { id: activeStudy().id, q: searchInp.value, y: scrollY };
-    deskRoute();
-  });
-  searchOut.addEventListener('click', e => {
-    const b = e.target.closest('[data-dkplus]'); if (!b) return;
-    const it = searchResults[+b.dataset.dkplus]; if (!it) return;
-    if (!hasDeskItem(it.kind, itemSig(it))) {
-      const copy = { ...it };
-      if (['person', 'place', 'topic'].includes(copy.kind)) { copy.sourceId = copy.id; delete copy.id; }
-      addToDesk(copy);
-    }
-    C.toast('Added to Study Desk');
-    deskDraft = { id: activeStudy().id, text: noteBox.value };
-    deskSearchRestore = { id: activeStudy().id, q: searchInp.value, y: scrollY };
-    deskRoute();
-  });
-
-  const sel = sec.querySelector('#dksel');
-  const form = sec.querySelector('#dkform');
-  const nameInp = sec.querySelector('#dkname');
-  let formMode = '';
-
-  sel.addEventListener('change', () => {
-    const st = deskState();
-    st.activeId = sel.value;
-    saveDesk(st);
-    deskRoute();
-  });
-
-  sec.addEventListener('click', e => {
-    const wbtn = e.target.closest('[data-dk-word]');
-    if (wbtn) {
-      openWordLab(wbtn.dataset.dkWord, '');
-      return;
-    }
-    const b = e.target.closest('[data-dk]');
-    if (!b) return;
-    const act = b.dataset.dk;
-    if (act === 'new-open') {
-      formMode = 'new';
-      nameInp.value = '';
-      nameInp.placeholder = 'New study name (e.g. Romans 8)';
-      form.hidden = false;
-      nameInp.focus();
-      return;
-    }
-    if (act === 'ren-open') {
-      formMode = 'rename';
-      nameInp.value = activeStudy().name;
-      nameInp.placeholder = 'Rename study';
-      form.hidden = false;
-      nameInp.focus();
-      return;
-    }
-    if (act === 'form-cancel') {
-      form.hidden = true;
-      formMode = '';
-      return;
-    }
-    if (act === 'form-save') {
-      const nm = nameInp.value.trim();
-      if (!nm) { C.toast('Enter a study name'); return; }
-      const st = deskState();
-      if (formMode === 'new') {
-        const id = 's' + Date.now().toString(36);
-        st.studies.push({ id, name: nm, updated: Date.now(), items: [] });
-        window.lw?.ach?.emit('study:created', { id });
-        st.activeId = id;
-        saveDesk(st);
-        C.toast('Created “' + nm + '”');
-      } else if (formMode === 'rename') {
-        const curS = st.studies.find(x => x.id === st.activeId);
-        if (curS) curS.name = nm;
-        saveDesk(st);
-        C.toast('Renamed to “' + nm + '”');
-      }
-      deskRoute();
-      return;
-    }
-    if (act === 'del-study') {
-      const st = deskState();
-      if (st.studies.length <= 1) return;
-      const curS = st.studies.find(x => x.id === st.activeId);
-      st.studies = st.studies.filter(x => x.id !== st.activeId);
-      st.activeId = st.studies[0].id;
-      saveDesk(st);
-      C.toast('Deleted “' + (curS ? curS.name : 'study') + '”');
-      deskRoute();
-      return;
-    }
-    if (act === 'add-note') {
-      const ta = sec.querySelector('#dknote');
-      const txt = ta.value.trim();
-      if (!txt) { C.toast('Write a note first'); return; }
-      addToDesk({ kind: 'note', text: txt });
-      C.toast('Note saved');
-      deskRoute();
-      return;
-    }
-    if (act === 'up' || act === 'dn' || act === 'rm') {
-      const idx = parseInt(b.dataset.idx, 10);
-      const st = deskState();
-      const curS = st.studies.find(x => x.id === st.activeId);
-      if (!curS || isNaN(idx) || idx < 0 || idx >= curS.items.length) return;
-      if (act === 'rm') {
-        curS.items.splice(idx, 1);
-        C.toast('Item removed');
-      } else if (act === 'up' && idx > 0) {
-        const tmp = curS.items[idx - 1];
-        curS.items[idx - 1] = curS.items[idx];
-        curS.items[idx] = tmp;
-      } else if (act === 'dn' && idx < curS.items.length - 1) {
-        const tmp = curS.items[idx + 1];
-        curS.items[idx + 1] = curS.items[idx];
-        curS.items[idx] = tmp;
-      }
-      curS.updated = Date.now();
-      saveDesk(st);
-      deskRoute();
-      return;
-    }
-    if (act === 'copy-md') { copyText(formatDeskExport(activeStudy(), 'md'), 'Copied formatted study'); return; }
-    if (act === 'copy-txt') { copyText(formatDeskExport(activeStudy(), 'txt'), 'Copied plain-text study sheet'); return; }
-    if (act === 'exp-md') {
-      const curS = activeStudy();
-      const slug = curS.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'study';
-      downloadFile(formatDeskExport(curS, 'md'), 'living-word-' + slug + '.md', 'text/markdown', curS);
-      return;
-    }
-    if (act === 'exp-txt') {
-      const curS = activeStudy();
-      const slug = curS.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'study';
-      downloadFile(formatDeskExport(curS, 'txt'), 'living-word-' + slug + '.txt', 'text/plain', curS);
-      return;
-    }
-  });
 }
 
 /* ==================== Word Lab (upgraded Strong\'s sheet) ==================== */

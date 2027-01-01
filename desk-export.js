@@ -1,4 +1,4 @@
-import { formatDate, prepareOutput, scriptureRef, fillTokens, validFill, emitStudy } from './desk-common.js?v=0.1.139-77d32295';
+import { formatDate, prepareOutput, scriptureRef, fillTokens, validFill, emitStudy } from './desk-common.js?v=0.1.140-1bd7c1c8';
 /* Living Word — Study Desk Client-Side Export Engine (PDF 1.4 + 1080x1350 Images)
  * Zero app branding/watermarks/URLs/ads in exported artifacts.
  */
@@ -481,13 +481,17 @@ export async function renderStudyPages(study, opts = {}) {
   let limit = bottomLimit;
   let currentSection = null;
   let answerMode = false;
-  const notesSpace = isFill ? Math.round(fNote * 1.4 + 3 * 0.35 * inch + 18) : 0;
-  if (isFill) limit -= notesSpace;
+  const filled = v => typeof v === 'string' && v.trim() !== '';
+  const hasUserNotes = (study.items || []).some(it => it && (filled(it.note) || (['teaching-note', 'note'].includes(it.kind) && filled(it.text))))
+    || (Array.isArray(study.margins) && study.margins.some(m => m && filled(m.text)));
+  const showNotes = isFill && hasUserNotes;
+  const notesSpace = showNotes ? Math.round(fNote * 1.4 + 3 * 0.35 * inch + 18) : 0;
+  if (showNotes) limit -= notesSpace;
   let notesDrawn = new Set();
   let currentPageHadContent = false;
 
   function drawPersonalNotes() {
-    if (!isFill || answerMode || !currentPageHadContent) return;
+    if (!showNotes || answerMode || !currentPageHadContent) return;
     if (canvases.some(c => c.canvas === page.canvas && c.notesDone)) return;
     const rec = canvases.find(c => c.canvas === page.canvas);
     if (rec) rec.notesDone = true;
@@ -863,6 +867,7 @@ export async function renderStudyPages(study, opts = {}) {
         const capacity = limit - topY - 44;
         need += next.total + 14 <= capacity - need ? next.total + 14 : next.startNeed + 14;
       }
+      if (isFill && !next) { i = j - 1; continue; }
       if (isFill && !opts.savePaper && renderedAny) newPage(false);
       else if (y + need > limit && y > topY + 46) newPage(false);
       else if (isFill && opts.savePaper && renderedAny) {
@@ -884,7 +889,7 @@ export async function renderStudyPages(study, opts = {}) {
   }
   drawPersonalNotes();
 
-  if (isFill && opts.notesPage) {
+  if (showNotes && opts.notesPage) {
     newPage(false);
     answerMode = true;
     canvases[canvases.length - 1].notesDone = true;
