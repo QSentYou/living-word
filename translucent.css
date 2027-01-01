@@ -117,8 +117,9 @@ html body #lwfeel .feelshare .feelstat{
 }
 @keyframes lw-export-spin{to{transform:rotate(360deg);}}
 
-/* While a dialog is open, show only the themed canvas behind its translucent surface. */
-html body:has(> #sheet:not([hidden]),> #thpop:not([hidden]),> #modal:not([hidden]),> #vprev:not([hidden]),> #lwfeel:not([hidden])) > #view,html body:has(> #sheet:not([hidden]),> #thpop:not([hidden]),> #modal:not([hidden]),> #vprev:not([hidden]),> #lwfeel:not([hidden])) > .foot,html body:has(> #sheet:not([hidden]),> #thpop:not([hidden]),> #modal:not([hidden]),> #vprev:not([hidden]),> #lwfeel:not([hidden])) > #bnav,html body:has(> #sheet:not([hidden]),> #thpop:not([hidden]),> #modal:not([hidden]),> #vprev:not([hidden]),> #lwfeel:not([hidden])) > #lt-bar,html body:has(> #sheet:not([hidden]),> #thpop:not([hidden]),> #modal:not([hidden]),> #vprev:not([hidden]),> #lwfeel:not([hidden])) > #bugbtn{visibility:hidden!important;opacity:0!important;}
+/* Keep the underlying page visible under verse pop-ups; hide navigation controls. */
+html body:has(> #sheet:not([hidden]),> #thpop:not([hidden]),> #modal:not([hidden]),> #vprev:not([hidden]),> #lwfeel:not([hidden])) > #bnav,html body:has(> #sheet:not([hidden]),> #thpop:not([hidden]),> #modal:not([hidden]),> #vprev:not([hidden]),> #lwfeel:not([hidden])) > #lt-bar,html body:has(> #sheet:not([hidden]),> #thpop:not([hidden]),> #modal:not([hidden]),> #vprev:not([hidden]),> #lwfeel:not([hidden])) > #bugbtn{visibility:hidden!important;opacity:0!important;}
+html body:has(> #lwfeel:not([hidden])) > #view,html body:has(> #lwfeel:not([hidden])) > .foot{visibility:hidden!important;opacity:0!important;}
 html body:has(> #thpop:not([hidden]),> #modal:not([hidden]),> #vprev:not([hidden]),> #lwfeel:not([hidden])) > #sheet{visibility:hidden!important;opacity:0!important;}
 html body:has(> #modal:not([hidden]),> #vprev:not([hidden]),> #lwfeel:not([hidden])) > #thpop{visibility:hidden!important;opacity:0!important;}
 html body:has(> #vprev:not([hidden]),> #lwfeel:not([hidden])) > #modal{visibility:hidden!important;opacity:0!important;}

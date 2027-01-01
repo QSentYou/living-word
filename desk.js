@@ -1,8 +1,8 @@
-import { renderWordsTab } from './words-tab.js?v=0.1.137-8f12a261';
-import { renderDesk2, migrateDeskState } from './desk2.js?v=0.1.137-8f12a261';
-import { initDeskToggle, deskChangeSource } from './desk-toggle.js?v=0.1.137-8f12a261';
-import { emitStudy, identifyPassage } from './desk-common.js?v=0.1.137-8f12a261';
-import { findChainsForVerse, loadRichBookIntros, getOutlineForChapter, findParallelsForVerse, openCompareSheet, rangeHref, rangeLabel, rangeContains, findQuotationsForVerse, loadKjvPreview, openQuotationCompare } from './wave2.js?v=0.1.137-8f12a261';
+import { renderWordsTab } from './words-tab.js?v=0.1.138-3cfbd8c8';
+import { renderDesk2, migrateDeskState } from './desk2.js?v=0.1.138-3cfbd8c8';
+import { initDeskToggle, deskChangeSource } from './desk-toggle.js?v=0.1.138-3cfbd8c8';
+import { emitStudy, identifyPassage } from './desk-common.js?v=0.1.138-3cfbd8c8';
+import { findChainsForVerse, loadRichBookIntros, getOutlineForChapter, findParallelsForVerse, openCompareSheet, rangeHref, rangeLabel, rangeContains, findQuotationsForVerse, loadKjvPreview, openQuotationCompare } from './wave2.js?v=0.1.138-3cfbd8c8';
 /* Wave 1 Theology UI: Reader Binder (Passage Study tabs), Word Lab, Strong\'s verse search, Study Desk (lw_study_desk). */
 let C = null;
 const DESK_KEY = 'lw_study_desk';
@@ -18,7 +18,7 @@ export function initDesk(ctx) {
   C = ctx;
   const beginToggle = () => initDeskToggle(C, { getState: deskState, saveState: saveDesk });
   if (document.body) beginToggle(); else document.addEventListener('DOMContentLoaded', beginToggle, { once: true });
-  import('./desk-teach.js?v=0.1.137-8f12a261').then(m => m.initTeachDesk(C, { getState: deskState, saveState: saveDesk }))
+  import('./desk-teach.js?v=0.1.138-3cfbd8c8').then(m => m.initTeachDesk(C, { getState: deskState, saveState: saveDesk }))
     .catch(e => console.error('Study Desk tools could not load', e));
 }
 
@@ -893,7 +893,13 @@ export async function openPassageStudy(b, c, v, initialTab) {
     + '</div>'
     + '<h3 class="sh3">Notes' + (NL.length ? ' (' + NL.length + ')' : '') + '</h3>'
     + (NL.length ? '<div class="nlist">' + NL.map((x, i) => '<div class="nitem"><p>' + esc(x) + '</p><button class="btn sm" data-a="delnote" data-i="' + i + '" aria-label="Delete note ' + (i + 1) + '">Delete</button></div>').join('') + '</div>' : '')
-    + '<div class="psnote"><textarea id="note" rows="2" placeholder="Add a personal note on this verse…" aria-label="New note"></textarea><button type="button" class="psok" data-a="savenote" aria-label="Save note" title="Save note">&#10003;</button></div>';
+    + '<div class="psnote"><textarea id="note" rows="2" placeholder="Add a personal note on this verse…" aria-label="New note"></textarea><button type="button" class="psok" data-a="savenote" aria-label="Save note" title="Save note">&#10003;</button></div>'
+  + '<details class="lw-prayer-more"><summary>⋯ more</summary>'
+ + (location.hash.startsWith('#/read/' + b + '/' + c) && (location.hash === '#/read/' + b + '/' + c || location.hash.startsWith('#/read/' + b + '/' + c + '/')) ? '' :
+   '<a class="lw-verse-more-row" data-verse-reader href="#/read/' + esc(b + '/' + c + '/' + v) + '">Open in Reader</a>')
+ + '<a class="lw-verse-more-row" data-verse-attach href="#/prayer-hymns/prayer/list?attach=' + encodeURIComponent(key) + '">Attach this verse</a>'
+ + '<a class="lw-verse-more-row" data-verse-hymns href="#/prayer-hymns/hymns?verse=' + encodeURIComponent(key) + '">Hymns on this verse</a>'
+ + '</details>';
 
   const html = '<p class="eyebrow">' + esc(C.refLabel(b, c, v)) + ' · ' + tr.toUpperCase() + '</p>'
     + '<div class="pstabs" role="tablist" aria-label="Passage Study">'

@@ -28,6 +28,8 @@
   --lw-surface-subtle: rgba(255, 255, 255, 0.06);
   --lw-surface-overlay: rgba(14, 17, 25, 0.92);
   --lw-surface-overlay-2: rgba(10, 12, 18, 0.96);
+  --lw-overlay-filter: blur(12px);
+  --lw-overlay-shadow: var(--lw-shadow);
   --lw-scrim: rgba(0, 0, 0, 0.62);
   --lw-border: rgba(217, 181, 106, 0.28);
   --lw-border-subtle: rgba(217, 181, 106, 0.16);

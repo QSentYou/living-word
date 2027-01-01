@@ -145,6 +145,84 @@ function normalizePunctuation(host){
 
 function alphaOwn(c){return surface(c).combined;}
 
+/* Floating layers use the nearly opaque overlay token in every theme. */
+const OVERLAY_WRAPPERS='#sheet,#modal,#vprev,#thpop,#tsheet,#ach-modal,.ach-modal,.thsheet,.p-pop,.tagcard,.dk2-modal-bg,.gp-amen';
+const OVERLAY_SURFACES='#sheet > .scard,#modal > .card,#vprev > .vpc,.p-pop > .ppc,.thpop-card,.thsheet .thcard,#tsheet .tcard,.dk2-modal,.dk2-menu,#toast,#ph-toast,.ach-toast,.ach-ch-seal,.dk2-undo,.lwsg,#lw-suggestions,#bnav,#lt-bar,#lt-drawer,#lt-nav,#lt-return.lt-floating,#bugpanel,#lwqa,#trban,.tbar,#tselbar,#lwgetapp,.tour,.ftpeek,.spsheet,#lwfeel,.tl2bubble,[role="menu"],[role="listbox"],[role="tooltip"],[popover]:popover-open,dialog[open],.lw-popup-actions';
+const OVERLAY_SKIP='#cfbg,#htbg,#lwfx,#rdveil,#ach-ambience,.lw-ptfx,#lt-ghost,#bugbtn,.x,.xclose,.dk2-xclose,[data-lw-close],svg,canvas,img,picture,script,style';
+const SCRIM_RE=/(^|[-_\s])(scrim|backdrop|veil|vignette|overlay-bg|modal-bg|background|bg)([-_\s]|$)/i;
+
+function visibleElement(e){
+ if(!e||!e.isConnected||!e.getClientRects().length)return false;
+ const c=getComputedStyle(e);
+ return c.display!=='none'&&c.visibility!=='hidden';
+}
+function overlayName(e){
+ return (e.id||'')+' '+(typeof e.className==='string'?e.className:'');
+}
+function markOverlays(){
+ const found=new Set();
+ const all=[...document.body.querySelectorAll('*')];
+ for(const e of all){
+  if(e.namespaceURI!=='http://www.w3.org/1999/xhtml'||e.closest(SKIP))continue;
+  if(!e.getClientRects().length)continue;
+  const c=getComputedStyle(e);
+  if(c.display==='none'||c.visibility==='hidden')continue;
+  if(e.matches(OVERLAY_WRAPPERS)){
+   for(const ch of e.children){
+    if(!ch.getClientRects().length)continue;
+    const n=overlayName(ch);
+    if(SCRIM_RE.test(n)||/scrim/i.test(n)||ch.matches('[data-lw-close],.x,.xclose'))continue;
+    if(!ch.textContent.trim())continue;
+    found.add(ch);
+   }
+   continue;
+  }
+  if(e.matches(OVERLAY_SKIP))continue;
+  const r=e.getBoundingClientRect();
+  if(!r.width||!r.height||!e.textContent.trim())continue;
+  if(e.matches(OVERLAY_SURFACES)){found.add(e);continue;}
+  const pos=c.position;
+  if(pos!=='fixed'&&pos!=='sticky'&&pos!=='absolute'){
+   if(e.matches('[role="dialog"],[aria-modal="true"],[role="alertdialog"]'))found.add(e);
+   continue;
+  }
+  const n=overlayName(e);
+  if(/scrim|backdrop|veil|vignette|-bg\b/i.test(n))continue;
+  if(e.matches('[role="dialog"],[role="alertdialog"],[aria-modal="true"]')){
+   const inner=[...e.children].find(ch=>ch.matches('[role="dialog"],.card,.scard,.modal'));
+   const full=r.width>=innerWidth*.92&&r.height>=innerHeight*.92;
+   if(full&&inner&&!e.matches('#lwfeel'))found.add(inner);else found.add(e);
+   continue;
+  }
+  if(pos==='sticky'||pos==='fixed'){
+   if(e.matches('#lwfeel *')&&pos==='sticky'){found.add(e);continue;}
+   // Layout containers can be positioned without being a floating surface.
+   if(pos==='fixed'&&c.zIndex!=='auto'&&+c.zIndex<0)continue;
+   found.add(e);continue;
+  }
+  if(/(menu|dropdown|drop-down|popover|popout|popup|toast|tooltip|suggestions|autocomplete|listbox|picker-panel|picklist|peek|drawer|sheet|toolbar)/i.test(n)
+      &&!e.matches('button,a,input,select,summary,svg')){
+   // Avoid styling an entire inline content section merely named after a tool.
+   found.add(e);
+  }
+ }
+ for(const e of document.querySelectorAll('[data-lw-overlay]')){
+  if(!found.has(e)){
+   // Keep styling on hidden overlays so they do not flash when reopened.
+   if(e.getClientRects().length&&getComputedStyle(e).visibility!=='hidden'){
+    e.removeAttribute('data-lw-overlay');e.removeAttribute('data-lw-overlay-auto-z');
+   }
+  }
+ }
+ for(const e of found){
+  const c=getComputedStyle(e);
+  if(c.position!=='static'&&c.zIndex==='auto')setAttr(e,'data-lw-overlay-auto-z','');
+  if(c.position==='static')setAttr(e,'data-lw-overlay','static');
+  else setAttr(e,'data-lw-overlay','');
+  reset(e);
+ }
+}
+
 export function applyTranslucent(force=false){
  if(timer){clearTimeout(timer);timer=0;}
  if(!document.body)return;
@@ -203,6 +281,7 @@ export function applyTranslucent(force=false){
  const ordered=[...ancestors].sort((a,b)=>depth(a)-depth(b));
  const cumulative=new Map();
 
+ markOverlays();
  for(const e of ordered){
    let c=getComputedStyle(e);
    const parent=e.parentElement;
@@ -210,7 +289,8 @@ export function applyTranslucent(force=false){
    if(e.matches('.hh2 a.votd')){
      cumulative.set(e,1-(1-before)*(1-.28));continue;
    }
-   const inline=e.matches('a')&&(e.hasAttribute('data-lw-inline-link')||e.matches(KNOWN_LINKS));
+   if(e.hasAttribute('data-lw-overlay')){cumulative.set(e,0);continue;}
+const inline=e.matches('a')&&(e.hasAttribute('data-lw-inline-link')||e.matches(KNOWN_LINKS));
    let s=surface(c);
    const clipped=c.backgroundClip==='text'||c.webkitBackgroundClip==='text';
    // Anything nested must leave the combined background at or below the limit.
@@ -221,7 +301,7 @@ export function applyTranslucent(force=false){
        const plain=e.matches(PLAIN)&&!e.matches(CONTROLS);
        const pageLevel=e===view||(parent===view&&e.matches('section,.hh,.hh2,.reader,.page,.dk2-page,.jy,.plans'));
        if(isScrim||plain||pageLevel||remaining<.04){
-         if(e.hasAttribute('data-lw-surface')&&e.getAttribute('data-lw-surface')==='tint'&&!isScrim&&!plain&&remaining>=0){
+         if(e.hasAttribute('data-lw-surface')&&['tint','card'].includes(e.getAttribute('data-lw-surface'))&&!isScrim&&!plain&&remaining>=0){
            setVar(e,'--lw-surface','transparent');
          }else setAttr(e,'data-lw-surface','clear');
        }else{
@@ -230,7 +310,8 @@ export function applyTranslucent(force=false){
          // Classic pages share one theme base; other themes provide --bg.
          if(classic)base=light?[244,236,220,1]:[20,18,15,1];
          setVar(e,'--lw-surface',rgba(base,a));
-         setAttr(e,'data-lw-surface','tint');
+         const isCard=!e.matches(CONTROLS)&&e.matches('.lw-card,.card,.dk2-card,.dk2-scard,.pcard,.mcard,.h2votd,.votd,.tl2card,.nvv,.sp2-tcard,article');
+setAttr(e,'data-lw-surface',isCard&&before<.04?'card':'tint');
          if(c.backgroundImage.includes('url('))setVar(e,'--lw-surface-image',c.backgroundImage);
        }
        c=getComputedStyle(e);s=surface(c);
@@ -301,6 +382,7 @@ export function initTranslucent(){
        }
        scheduleTranslucent();return;
      }
+   if(el===document.body||(el&&el.parentElement===document.body)){scheduleTranslucent();return;}
    }
  }).observe(document.documentElement,{subtree:true,childList:true,attributes:true,attributeFilter:['class','hidden','open','aria-pressed','data-theme-surface','data-theme-scrim','data-surface-text-scrim','data-app-theme','data-color-mode','data-tod','data-bg-pic','data-surface-low']});
  document.addEventListener('load',e=>{if(e.target&&e.target.tagName==='LINK'&&e.target.id!=='lw-translucent-css')applyTranslucent(true);},true);

@@ -279,7 +279,27 @@ async function renderSongs(kind, q) {
   const feeling = q.get('feeling') || '';
   const theme = q.get('theme') || '';
   const verse = q.get('verse') ? q.get('verse').split('.') : null;
-  const body = searchBlock(kind, '') + chips(songKind, feeling, theme) + '<div id="ph-songs">' + songRows(songKind, feeling, theme, verse) + '</div>';
+  let songsHtml = songRows(songKind, feeling, theme, verse);
+  let heading = '';
+  if (verse) {
+    heading = '<h1 class="display sm">Hymns on ' + esc(refLabel([verse[0], +verse[1], +verse[2]])) + '</h1>';
+    const matches = s => s.kind === songKind && (s.scriptureBasis || []).some(sb => {
+      const r = sb.r || []; return r[0] === verse[0] && +r[1] === +verse[1] && +verse[2] >= +r[2] && +r[2] <= +(r[3] || r[2]) && +verse[2] <= +(r[3] || r[2]);
+    });
+    if (!(catalog.songs || []).some(matches)) {
+      const all = (catalog.songs || []).filter(s => s.kind === songKind);
+      const base = songKind === 'worship' ? '#/prayer-hymns/worship/' : '#/prayer-hymns/hymns/';
+      const book = all.filter(s => (s.scriptureBasis || []).some(sb => (sb.r || [])[0] === verse[0]));
+      const chapter = book.filter(s => (s.scriptureBasis || []).some(sb => (sb.r || [])[0] === verse[0] && +(sb.r || [])[1] === +verse[1]));
+      const related = (chapter.length ? chapter : book.length ? book : all).slice(0, 30);
+      const note = chapter.length ? 'No hymns are linked directly to this verse. These hymns are linked to this chapter.' :
+        book.length ? 'No hymns are linked directly to this verse. These hymns are linked to this book.' :
+        'No hymns are linked directly to this verse. Here are other hymns you can read.';
+      songsHtml = '<p class="dim">' + note + '</p><div class="phlist">' + related.map(s => '<a class="phrow" href="' + base + encodeURIComponent(s.id) + '"><b>' + esc(s.title) + '</b><small>' + esc(songWriters(s).join(', ')) + '</small></a>').join('') + '</div>' +
+        '<p><a class="btn" href="' + base.slice(0,-1) + '">Browse all hymns</a></p>';
+    }
+  }
+  const body = heading + searchBlock(kind, '') + chips(songKind, feeling, theme) + '<div id="ph-songs">' + songsHtml + '</div>';
   view().innerHTML = shell(kind, body, '#/');
   const input = document.getElementById('phq');
   input.addEventListener('input', () => renderSuggest(input.value, songKind));
@@ -559,6 +579,11 @@ function renderList(answeredOnly, attach) {
       '<button type="button" class="btn" data-ph-del="' + esc(x.id) + '">Delete</button>' +
       '</div><div class="phanswer" hidden></div></article>';
   }).join('') || '<p class="dim">' + (answeredOnly ? 'No answered prayers yet.' : 'No prayers on your list yet.') + '</p>';
+  const attachMatch = /^([1-3]?[A-Za-z]+)[.:](\d+)[.:](\d+)$/.exec(attach || '');
+  const attachLabel = attachMatch ? refLabel([attachMatch[1], +attachMatch[2], +attachMatch[3], +attachMatch[3]]) : (attach || '');
+  const attachExisting = attachMatch && !answeredOnly ? '<section class="phattach"><h2 class="h2">Attach ' + esc(attachLabel) + ' to a prayer</h2>' +
+    (open.length ? open.map(x => '<button type="button" class="btn ph-attach-existing" data-ph-attach-existing="' + esc(x.id) + '" data-ref="' + esc(attach.replace(/:/g,'.')) + '">' + esc(x.title) + '</button>').join('') :
+    '<p class="dim">Create a prayer below and this verse will be attached to it.</p>') + '</section>' : '';
   const tools = '<div class="phacts"><button type="button" class="btn" data-ph-backup>Back up</button>' +
     '<button type="button" class="btn" data-ph-restore>Restore</button>' +
     '<button type="button" class="btn" data-ph-print>Print list</button>' +
@@ -567,18 +592,22 @@ function renderList(answeredOnly, attach) {
   const form = answeredOnly ? '' : '<form class="phform" id="phadd">' +
     '<label>Title<input name="title" required maxlength="120"></label>' +
     '<label>Note (optional)<textarea name="note" rows="2"></textarea></label>' +
-    '<label>Attach verses<input name="verses" placeholder="Psalm 23:1-3" value="' + esc(attach || '') + '"></label>' +
+    '<label>Attach verses<input name="verses" placeholder="Psalm 23:1-3" value="' + esc(attachLabel) + '"></label>' +
     '<button class="btn gold" type="submit">Add prayer</button></form>';
   view().innerHTML = '<section class="page phpage">' + closeBtn('#/prayer-hymns/prayer') +
     '<p class="eyebrow">Prayer</p><h1 class="display sm">' + (answeredOnly ? 'He answered' : 'My prayer list') + '</h1>' +
-    '<p class="dim">Kept only on this device.</p>' + tools + form + '<div class="phlist">' + rows + '</div></section>';
+    '<p class="dim">Kept only on this device.</p>' + attachExisting + tools + form + '<div class="phlist">' + rows + '</div></section>';
 }
 
 function parseVerseInput(text) {
   const out = [];
   String(text || '').split(/;|,| and /i).map(s => s.trim()).filter(Boolean).forEach(part => {
     const m = /^(.+?)\s+(\d+)(?::(\d+)(?:\s*[-–]\s*(\d+))?)?$/.exec(part);
-    if (!m) return;
+    if (!m) {
+      const dotted = /^([1-3]?[A-Za-z]+)[.:](\d+)[.:](\d+)(?:-(\d+))?$/.exec(part);
+      if (dotted && (books || []).some(x => x.id === dotted[1])) out.push([dotted[1], +dotted[2], +dotted[3], +(dotted[4] || dotted[3])]);
+      return;
+    }
     const name = norm(m[1]);
     const b = (books || []).find(x => norm(x.name) === name || norm(x.id) === name || norm(x.name).startsWith(name));
     if (!b) return;
@@ -836,14 +865,19 @@ document.addEventListener('click', e => {
   if (e.target.closest && e.target.closest('[data-ph-backup]')) { backup(); return; }
   if (e.target.closest && e.target.closest('[data-ph-restore]')) { document.getElementById('phfile').click(); return; }
   if (e.target.closest && e.target.closest('[data-ph-print]')) { printList(); return; }
-  const attach = e.target.closest && e.target.closest('[data-ph-attach]');
-  if (attach) {
-    location.hash = '#/prayer-hymns/prayer/list?attach=' + encodeURIComponent(attach.dataset.phAttach);
-    return;
-  }
-  const hymns = e.target.closest && e.target.closest('[data-ph-hymns]');
-  if (hymns) {
-    location.hash = '#/prayer-hymns/hymns?verse=' + encodeURIComponent(hymns.dataset.phHymns);
+  const existingAttach = e.target.closest && e.target.closest('[data-ph-attach-existing]');
+  if (existingAttach) {
+    const items = listItems();
+    const item = items.find(x => String(x.id) === existingAttach.dataset.phAttachExisting);
+    const [b, c, v] = existingAttach.dataset.ref.split('.');
+    if (item && b && c && v) {
+      item.verses = item.verses || [];
+      if (!item.verses.some(r => r[0] === b && +r[1] === +c && +r[2] === +v)) item.verses.push([b, +c, +v, +v]);
+      saveList(items);
+      renderList(false);
+      const msg = document.getElementById('phmsg');
+      if (msg) msg.textContent = 'Verse attached to ' + item.title + '.';
+    }
   }
 });
 
@@ -881,36 +915,6 @@ document.addEventListener('input', e => {
   saveJSON(NOTE_KEY, notes);
 });
 
-function injectVerseActions() {
-  document.querySelectorAll('[data-vshare]').forEach(btn => {
-    if (btn.parentElement.querySelector('[data-ph-attach]')) return;
-    const actionRow=btn.closest('.lw-popup-actions');
-    if(actionRow&&actionRow.parentElement.querySelector('[data-ph-attach]'))return;
-    const key = btn.dataset.vshare;
-    const label = key.split('.').slice(0, 3).join('.');
-    const a = document.createElement('button');
-    a.type = 'button';
-    a.className = btn.className;
-    a.dataset.phAttach = label;
-    a.textContent = 'Attach this verse';
-    btn.insertAdjacentElement('afterend', a);
-    const h = document.createElement('button');
-    h.type = 'button';
-    h.className = btn.className;
-    h.dataset.phHymns = label;
-    h.textContent = 'Hymns on this verse';
-    a.insertAdjacentElement('afterend', h);
-    if(actionRow){
-      const more=document.createElement('details');
-      more.className='lw-prayer-more';
-      const summary=document.createElement('summary');
-      summary.textContent='⋯ more';
-      more.append(summary,a,h);
-      a.className=h.className='lw-link';
-      actionRow.insertAdjacentElement('beforebegin',more);
-    }
-  });
-}
 function injectFeelings() {
   document.querySelectorAll('.feelcard[data-feel]').forEach(card => {
     if (card.querySelector('.phfeel-links')) return;
@@ -922,7 +926,7 @@ function injectFeelings() {
     card.appendChild(box);
   });
 }
-const obs = new MutationObserver(() => { injectVerseActions(); injectFeelings(); });
+const obs = new MutationObserver(() => { injectFeelings(); });
 obs.observe(document.documentElement, { childList: true, subtree: true });
 
 addEventListener('hashchange', () => {

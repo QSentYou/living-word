@@ -1,5 +1,4 @@
 /* Study Desk and bookmark controls belong only in pop-ups and detail sheets. */
-import { loadPassage, joinPassage } from './desk-common.js?v=0.1.137-8f12a261';
 
 let C,api;
 const TOGGLES='button[data-desk-ref],button[data-lw-bookmark],button[data-dkadd],button[data-ps-xref],button[data-ps-desk],button[data-wl-desk],button[data-lw-entity-bookmark],button.lwsg-add,button.xrdk,[data-a="mark"],[data-lw-action="desk"],[data-lw-action="bookmark"]';
@@ -330,33 +329,12 @@ async function content(data){
    }else if(kind==='place'&&C.plName){label=data.label||C.plName(id);}
    return {label,text:text?[{text}]:[],image,link:data.href||readHref(ref)};
  }
- const tr=data.scene?'kjv':(C.trans&&C.trans()==='bsb'?'bsb':'kjv');
- const refs=ref.split(';').filter(Boolean),parts=[],labels=[];
- for(const part of refs){
-   const whole=part.match(/^([1-3]?[A-Za-z]+)\.(\d+)$/);
-   if(whole){
-     const book=await C.loadBook(tr,whole[1]);
-     const ch=book?.ch?.[+whole[2]-1]||[];
-     parts.push({label:C.refLabel(whole[1],+whole[2]),text:ch[0]||''});
-     labels.push(C.refLabel(whole[1],+whole[2]));
-     continue;
-   }
-   const vs=await loadPassage(C,part,tr);
-   const first=vs[0],last=vs[vs.length-1],b=part.split('.')[0];
-   let label=part;
-   if(first){
-     label=C.refLabel(b,first.c,first.v);
-     if(last.c!==first.c)label+='–'+last.c+':'+last.v;
-     else if(last.v>first.v)label+='–'+last.v;
-   }
-   labels.push(label);
-   if(vs.length<=12)for(const v of vs)parts.push({n:vs.length>1?(first.c!==last.c?v.c+':'+v.v:v.v):'',text:v.text});
-   else parts.push({text:joinPassage(vs)});
- }
- return {label:labels.join('; '),text:parts,link:readHref(ref),tr};
+ throw new Error('Only people and places use detail cards.');
 }
 export async function openQuick(data){
- if(!data||!data.ref||!window.lwQuickHost)return;
+ if(!data||!data.ref)return;
+ if(!entity(data.ref)){++seq;return window.lwOpenVerse(data.ref);}
+ if(!window.lwQuickHost)return;
  const token=++seq;
  let c;
  try{c=await content(data);}catch(e){C.toast('Could not load this passage.');return;}
@@ -479,7 +457,7 @@ function click(e){
  if(host&&host.hasAttribute('data-lw-beat')){activateHost(e,host);return;}
 
  if(a){
-   if(a.classList.contains('home')||a.hasAttribute('data-vsb')||a.hasAttribute('data-tgo')||a.classList.contains('bsgo')||a.classList.contains('lw-reader-link')||a.hasAttribute('data-vpgo'))return;
+   if(a.classList.contains('home')||a.hasAttribute('data-verse-reader')||a.hasAttribute('data-vsb')||a.hasAttribute('data-tgo')||a.classList.contains('bsgo')||a.classList.contains('lw-reader-link')||a.hasAttribute('data-vpgo'))return;
    const href=a.getAttribute('href')||'';
    if(a.matches('.h2pod,.sp2-tpod')&&href.startsWith('#/person/')){
      stop(e);openQuick({ref:'person:'+href.slice(9).split('/')[0],label:a.querySelector('b')?.textContent.trim()||'',href});return;

@@ -1,5 +1,5 @@
 /* Timeline redesign (focus view). Uses only data/timeline-events.json, data/chrono.json, existing cited data and existing art. */
-import {loadRoles,roleOfPerson,roleBadge,roleText} from './familytree.js?v=0.1.137-8f12a261';
+import {loadRoles,roleOfPerson,roleBadge,roleText} from './familytree.js?v=0.1.138-3cfbd8c8';
 let C=null,D=null,EV=[],ERAS=[],THB={},PLACES={},TREE={},CAT={},PE={},BATTLES=[],NOTES=[],OUTLINES={},BOOKS={},KJV={};
 const E=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;','\'':'&#39;'}[c]));
 const RM=matchMedia('(prefers-reduced-motion: reduce)');
@@ -174,13 +174,19 @@ function scrubPos(e){const k=ERAS.findIndex(r=>r.id===e.era);if(k<0)return (e._i
 function scrubWindow(e){const n=matchMedia('(min-width:700px)').matches?5:3;const k=Math.max(0,ERAS.findIndex(r=>r.id===e.era));const start=Math.max(0,Math.min(ERAS.length-n,k-Math.floor((n-1)/2)));return{start,n}}
 let scrubWin=null;
 function scrubInfo(e){if(!S.lanes&&e._i===S.i)return '<b>'+E(eraShort(e.era)||'Timeline')+'</b><span>Event '+(e._i+1)+' of '+EV.length+'</span>';return '<b>'+E(e.name)+'</b><span>'+E(datePlain(e))+'</span>'}
-function scrubInner(e){
- const w=scrubWin,es=ERAS.slice(w.start,w.start+w.n);
- const k=ERAS.findIndex(r=>r.id===e.era),items=EV.filter(x=>x.era===e.era);
- const p=(k-w.start+(items.indexOf(e)+.5)/items.length)/w.n*100;
- return '<div class="tl2bands" style="grid-template-columns:repeat('+w.n+',minmax(0,1fr))">'+es.map(r=>'<span class="tl2band'+(r.id===e.era?' on':'')+'" data-band="'+E(r.id)+'" style="--era:'+(ERA_TINT[r.id]||'#5c4b30')+'"><span class="tl2bandname">'+E(w.n<5?eraShort(r.id):r.name)+'</span><i></i><span class="tl2tick">'+E(eraRange(r))+'<small>approx.</small></span></span>').join('')
- +'<i class="tl2marker" style="left:'+p+'%" aria-hidden="true"></i></div>';
-}
+ function scrubInner(e){
+  const w=scrubWin,es=ERAS.slice(w.start,w.start+w.n);
+  const k=ERAS.findIndex(r=>r.id===e.era),items=EV.filter(x=>x.era===e.era);
+  const p=(k-w.start+(items.indexOf(e)+.5)/items.length)/w.n*100;
+  const year=e.y==null?'Date not given':(e.label||yr(e.y));
+  const bubble=DRAG?'<span class="tl2bubble" aria-hidden="true" style="--thumb:'+p+'%;--thumb-n:'+(p/100)+'">'+E(e.name+' · '+year)+'</span>':'';
+  return '<div class="tl2bands" style="grid-template-columns:repeat('+w.n+',minmax(0,1fr))">'+es.map(r=>{
+   const events=EV.filter(x=>x.era===r.id);
+   const ticks=events.map((x,j)=>'<b class="tl2eventtick" data-event-index="'+x._i+'" style="left:'+((j+.5)/events.length*100)+'%"></b>').join('');
+   return '<span class="tl2band'+(r.id===e.era?' on':'')+'" data-band="'+E(r.id)+'"><span class="tl2bandname">'+E(w.n<5?eraShort(r.id):r.name)+'</span><i class="tl2track">'+ticks+'</i><span class="tl2tick">'+E(eraRange(r))+'<small>approx.</small></span></span>';
+  }).join('')
+  +'<i class="tl2marker" style="left:'+p+'%" aria-hidden="true">'+bubble+'</i></div>';
+ }
 function miniHTML(selected=S.i){const e=EV[selected];scrubWin=scrubWindow(e);
  return '<div class="tl2mini"><div class="tl2minihead"><div class="tl2miniinfo">'+scrubInfo(e)+'</div><span class="tl2approx">Dates: approx.</span></div>'
  +'<div class="tl2scrub" role="slider" tabindex="0" aria-label="Era scrubber" aria-valuemin="1" aria-valuemax="'+EV.length+'" aria-valuenow="'+(selected+1)+'" aria-valuetext="'+E(e.name+', '+datePlain(e))+'">'+scrubInner(e)+'</div></div>'}
@@ -272,17 +278,26 @@ function haptic(){try{if(navigator.vibrate)navigator.vibrate(8)}catch(z){}}
 function updateScrub(i){const e=EV[i],mini=page()&&page().querySelector('.tl2mini');if(!e||!mini)return;
  mini.querySelector('.tl2miniinfo').innerHTML=scrubInfo(e);
  const s=mini.querySelector('.tl2scrub');s.innerHTML=scrubInner(e);
- s.setAttribute('aria-valuenow',String(i+1));s.setAttribute('aria-valuetext',e.name+', '+datePlain(e));}
+ s.setAttribute('aria-valuenow',String(i+1));s.setAttribute('aria-valuetext',e.name+', '+datePlain(e));positionBubble();}
 function stopEdge(){if(DRAG&&DRAG.timer){clearInterval(DRAG.timer);DRAG.timer=null}}
 function selectScrub(i){if(!DRAG||i<0||i>=EV.length)return;if(i!==DRAG.i){DRAG.i=i;updateScrub(i);haptic()}}
-function scrubPick(x){if(!DRAG)return;const el=page()&&page().querySelector('.tl2bands');if(!el)return;const r=el.getBoundingClientRect();
- const f=Math.max(0,Math.min(.999999,(x-r.left)/r.width));
- const w=scrubWin,k=Math.min(ERAS.length-1,w.start+Math.floor(f*w.n)),er=ERAS[k];
- let es=EV.filter(e=>e.era===er.id);
- if(!es.length){let best=EV[0],bd=1e9;EV.forEach(e=>{const q=Math.abs(ERAS.findIndex(r=>r.id===e.era)-k);if(q<bd){bd=q;best=e}});selectScrub(best._i);return}
- const n=Math.max(0,Math.min(es.length-1,Math.floor((f*w.n-Math.floor(f*w.n))*es.length)));
- selectScrub(es[n]._i);
-}
+ function scrubPick(x){if(!DRAG)return;const el=page()&&page().querySelector('.tl2bands');if(!el)return;
+  const ticks=[...el.querySelectorAll('.tl2eventtick')];
+  let best=-1,dist=Infinity;
+  for(const tick of ticks){
+   const r=tick.getBoundingClientRect(),d=Math.abs(x-(r.left+r.width/2));
+   if(d<dist){dist=d;best=+tick.dataset.eventIndex;}
+  }
+  if(best>=0)selectScrub(best);
+ }
+ function positionBubble(){
+  const s=page()&&page().querySelector('.tl2scrub');if(!s)return;
+  const b=s.querySelector('.tl2bubble');if(!b)return;
+  b.style.removeProperty('left');
+  const sr=s.getBoundingClientRect(),m=s.querySelector('.tl2marker').getBoundingClientRect(),br=b.getBoundingClientRect();
+  const x=Math.max(sr.left,Math.min(sr.right-br.width,m.left+m.width/2-br.width/2));
+  b.style.left=(x-m.left)+'px';
+ }
 function edgeScrub(x){if(!DRAG)return;const el=page()&&page().querySelector('.tl2bands');if(!el)return;const r=el.getBoundingClientRect();
  const dir=x<r.left+12?-1:x>r.right-12?1:0;
  if(!dir){stopEdge();return}
@@ -304,9 +319,9 @@ function edgeScrub(x){if(!DRAG)return;const el=page()&&page().querySelector('.tl
   else updateScrub(DRAG.i);
  },650);
 }
-document.addEventListener('pointerdown',e=>{const s=e.target.closest('.tl2page .tl2scrub');if(!s||e.button>0)return;e.preventDefault();s.focus({preventScroll:true});DRAG={id:e.pointerId,i:S.i,s};try{s.setPointerCapture(e.pointerId)}catch(z){}scrubPick(e.clientX)});
-document.addEventListener('pointermove',e=>{if(DRAG&&e.pointerId===DRAG.id){e.preventDefault();scrubPick(e.clientX);edgeScrub(e.clientX)}});
-document.addEventListener('pointerup',e=>{if(!DRAG||e.pointerId!==DRAG.id)return;stopEdge();const i=DRAG.i;DRAG=null;go(i)});
+document.addEventListener('pointerdown',e=>{const s=e.target.closest('.tl2page .tl2scrub');if(!s||e.button>0)return;e.preventDefault();s.focus({preventScroll:true});DRAG={id:e.pointerId,i:S.i,s,startX:e.clientX,thumb:(()=>{const m=e.target.closest('.tl2marker');if(!m)return false;const r=m.getBoundingClientRect();return e.clientX>=r.left&&e.clientX<=r.right&&e.clientY>=r.top&&e.clientY<=r.bottom;})(),moved:false};try{s.setPointerCapture(e.pointerId)}catch(z){}if(DRAG.thumb)updateScrub(S.i);else scrubPick(e.clientX)});
+document.addEventListener('pointermove',e=>{if(DRAG&&e.pointerId===DRAG.id){e.preventDefault();if(DRAG.thumb&&!DRAG.moved&&Math.abs(e.clientX-DRAG.startX)<3)return;DRAG.moved=true;scrubPick(e.clientX);edgeScrub(e.clientX)}});
+document.addEventListener('pointerup',e=>{if(!DRAG||e.pointerId!==DRAG.id)return;stopEdge();if(!DRAG.thumb||DRAG.moved)scrubPick(e.clientX);const i=DRAG.i;DRAG=null;updateScrub(i);go(i)});
 document.addEventListener('pointercancel',e=>{if(!DRAG||e.pointerId!==DRAG.id)return;stopEdge();DRAG=null;scrubWin=scrubWindow(EV[S.i]);updateScrub(S.i)});
 
 document.addEventListener('click',e=>{
