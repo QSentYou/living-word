@@ -1159,6 +1159,7 @@ let LAST_THEME = null;
 const SURFACE_OVERLAY='#sheet,#modal,#lwfeel,#thpop,#tsheet,#ach-modal,#bugpanel,#lw-suggestions,#toast,#bnav,#lt-bar,dialog,[role="dialog"],[role="alertdialog"],[aria-modal="true"],.thpop-card,.thsheet,.pssheet,.tagcard,.tour,.gtour,.rtsheet,.spsheet,.dk2-modal-bg,.dk2-modal,.lt-dialog,.ach-modal,.overlay,.modal,.popover';
 const SURFACE_KNOWN='.h2cont,.h2pod,.h2sod,a.h2votd,.hubs>a,.hubs>button,.pcard:not(.minor),.pcard.minor,.setrow,.ghint,.thgrid>.thcard,.ficc,a.pli,a:has(> .plct),.plans :has(> .plct),.tl2card,.tl2side,.tl2mini,.ftstage,.ftrib,details.mlgen,details.mldiff,.dk2-scard,.scard2,.plc,.pass,.phero,.pcstill,.penr-section,.pcsurf,.pcrels a.rel,.pcgrp,.pcquote,.jy-card,.jy-theme,.jy-tcard,.jy-step,.sp2-tcard';
 const SURFACE_ART='.h2tile';
+const SURFACE_CONTROL='button,a[href],[role="button"],[role="tab"],[role="switch"],summary,select,.btn,.chip,.fchip,.fichip,.ficc,.gq,.cog,[class*="chip"],[class*="tile"]';
 let SURFACE_OBS=null,SURFACE_TIMER=0;
 
 function markThemeSurfaces(){
@@ -1209,6 +1210,70 @@ function markThemeSurfaces(){
   let e;
   while((e=walk.nextNode())){
    const art=e.matches(SURFACE_ART),known=e.matches(SURFACE_KNOWN);
+   const activeTheme=root.classList.contains('theme-background-active');
+   const plainCard=art||known||(e.matches('div,a,article,section,details,aside,li,blockquote,ol,ul')&&
+     !e.matches('.h2hero,.h2scrim,.h2fx,.h2in:not(.h2cont),.h2tg,.h2tt'));
+   const control=activeTheme&&!art&&e.matches(SURFACE_CONTROL)&&!e.matches('.pin,.sw,.x,.xclose');
+   if(control){
+    const cc=styleOf(e);
+    if(cc.display!=='none'&&cc.position!=='fixed'){
+     let blockedByFixed=false,parentSurface=false;
+     for(let x=e.parentElement;x&&x!==view;x=x.parentElement){
+      if(blockedSet.has(x))blockedByFixed=true;
+      if(targets.has(x)&&targets.get(x).kind!=='control-transparent')parentSurface=true;
+     }
+     const bg0=parse(cc.backgroundColor);
+     let g0=[];
+     if(cc.backgroundImage.includes('gradient'))g0=(cc.backgroundImage.match(/rgba?\([^)]*\)|color\(srgb[^)]*\)/g)||[]).map(parse).filter(v=>v[3]>(e.matches('button,[role="button"],.btn,.chip,.fchip,.fichip')?.04:.05));
+     const opacity0=Math.max(bg0[3],...g0.map(v=>v[3]),0);
+     // Preserve ordinary cards already handled below; process controls inside cards
+     // and smaller controls that the card detector does not cover.
+     const smallOrNested=parentSurface||!plainCard||!e.textContent.trim()||parseFloat(cc.borderTopLeftRadius)<6||e.offsetWidth<100||e.offsetHeight<40;
+     if(!blockedByFixed&&(smallOrNested||(!known&&e.matches('button,[role="button"],select,summary,[class*="chip"]')))&&
+        opacity0>.04&&!cc.backgroundImage.includes('url(')&&cc.backgroundClip!=='text'&&e.offsetWidth>0){
+      let col=bg0[3]>0?bg0:null;
+      const gs=g0.length?(cc.backgroundImage.match(/rgba?\([^)]*\)|color\(srgb[^)]*\)/g)||[]).map(parse):[];
+      if(gs.length){
+       const avg=[0,1,2,3].map(i=>gs.reduce((n,v)=>n+v[i],0)/gs.length);
+       if(avg[3]>=.25)col=avg;
+      }
+      const faintButton=(bg0[3]>.04||g0.length)&&e.matches('button,[role="button"],.btn,.chip,.fchip,.fichip');
+      if(!col&&faintButton)col=[...themeBg.slice(0,3),.05];
+      if(col&&(col[3]>=.25||faintButton)){
+       const a=col[3]<.25?0:col[3];
+       const solid=[0,1,2].map(i=>Math.round(col[i]*a+themeBg[i]*(1-a)));
+       targets.set(e,{kind:'control',color:'rgb('+solid.join(',')+')'});
+       continue;
+      }
+    }
+    }
+   }
+   // Nested content panels otherwise hide the theme behind an opaque second layer.
+   if(activeTheme&&!art&&e.matches('div,article,section,details,aside,li,blockquote,ol,ul,p')&&
+      e.textContent.trim()&&e.offsetWidth>=80&&e.offsetHeight>=28){
+    let parent=null,blockedPanel=false;
+    for(let x=e.parentElement;x&&x!==view;x=x.parentElement){
+     if(!parent&&targets.has(x))parent=x;
+     if(blockedSet.has(x))blockedPanel=true;
+    }
+    if(parent&&!blockedPanel&&targets.get(parent).kind!=='art'){
+     const c=styleOf(e),bg=parse(c.backgroundColor);
+     let col=bg;
+     if(c.backgroundImage.includes('gradient')){
+      const gs=(c.backgroundImage.match(/rgba?\([^)]*\)|color\(srgb[^)]*\)/g)||[]).map(parse);
+      if(gs.length){
+       const avg=[0,1,2,3].map(i=>gs.reduce((n,v)=>n+v[i],0)/gs.length);
+       if(avg[3]>col[3])col=avg;
+      }
+     }
+     if(c.display!=='none'&&c.position!=='fixed'&&!c.backgroundImage.includes('url(')&&
+        c.backgroundClip!=='text'&&col[3]>=.5){
+      const a=col[3],solid=[0,1,2].map(i=>Math.round(col[i]*a+themeBg[i]*(1-a)));
+      targets.set(e,{kind:'inset',color:'rgb('+solid.join(',')+')'});
+      continue;
+     }
+    }
+   }
    if(!art&&!known){
     if(!e.matches('div,a,article,section,details,aside,li,blockquote,ol,ul'))continue;
     if(e.matches('.h2hero,.h2scrim,.h2fx,.h2in:not(.h2cont),.h2tg,.h2tt'))continue;
@@ -1272,6 +1337,9 @@ function markSurfaceTextScrims(parse){
  const bg=parse(getComputedStyle(root).backgroundColor);
  const veil=parseFloat(getComputedStyle(root).getPropertyValue('--theme-veil'))||.62;
  const previous=new Set(view.querySelectorAll('[data-surface-text-scrim]'));
+ const inkPrevious=new Set(view.querySelectorAll('[data-control-ink]'));
+ const inkTargets=new Map();
+ inkPrevious.forEach(e=>{e.removeAttribute('data-control-ink');e.style.removeProperty('--control-ink');});
  // Read text styles without the local scrim backgrounds.
  root.setAttribute('data-surface-text-original','');
  try{
@@ -1283,8 +1351,10 @@ function markSurfaceTextScrims(parse){
   const e=n.parentElement;
   if(!e||seen.has(e))continue;seen.add(e);
   const surf=e.closest('[data-theme-surface]');
-  if(!surf||surf===e||surf.getAttribute('data-theme-surface')==='art')continue;
+  if(!surf||surf.getAttribute('data-theme-surface')==='art')continue;
+  if(surf===e&&surf.getAttribute('data-theme-surface')!=='control'&&!root.classList.contains('theme-background-active'))continue;
   if(e.closest('svg,script,style,[hidden],button:disabled,option'))continue;
+  if(root.classList.contains('theme-background-active')&&surf.matches('a.votd.rk-votdcard')&&surf.querySelector(':scope > .rk-votdbg'))continue;
   const c=getComputedStyle(e);
   if(c.display==='none'||c.visibility==='hidden')continue;
   let chain=[],op=1,skip=false;
@@ -1297,7 +1367,22 @@ function markSurfaceTextScrims(parse){
     // The local scrim itself had no original background.
    }
    if(!previous.has(x)&&parse(cs.backgroundColor)[3]>=.999)break;
-   if(cs.backgroundImage!=='none'){skip=true;break;}
+   if(cs.backgroundImage!=='none'){
+    const gradient=root.classList.contains('theme-background-active')&&!cs.backgroundImage.includes('url(')&&cs.backgroundImage.includes('gradient')&&cs.backgroundClip!=='text';
+    const stops=gradient?(cs.backgroundImage.match(/rgba?\([^)]*\)|color\(srgb[^)]*\)/g)||[]).map(parse):[];
+    if(stops.length&&previous.has(x)===false){
+     const base=parse(cs.backgroundColor);
+     // Check the least favorable stop by recording both the base and overlay below.
+     const overlay=stops.reduce((a,b)=>a[3]>=b[3]?a:b,stops[0]);
+     let combined;
+     const alpha=overlay[3]+base[3]*(1-overlay[3]);
+     if(alpha>0){
+      const rgb=[0,1,2].map(i=>Math.round((overlay[i]*overlay[3]+base[i]*base[3]*(1-overlay[3]))/alpha));
+      combined='rgba('+rgb.join(',')+','+alpha.toFixed(3)+')';
+     }else combined='transparent';
+     chain[chain.length-1]={backgroundColor:combined};
+    }else{skip=true;break;}
+   }
   }
   if(skip||op<.1)continue;
   const hero=!!surf.closest('.h2hero');
@@ -1311,6 +1396,39 @@ function markSurfaceTextScrims(parse){
    fg[3]*=op;
    if(ratio(blend(fg,back),back)<need){ok=false;break;}
   }
+  if(!ok&&root.classList.contains('theme-background-active')){
+   // Keep surfaces translucent: prefer higher-contrast text before adding a scrim.
+   const fg=[...parse(c.webkitTextFillColor||c.color)];
+   const scoreOf=candidate=>{
+    let score=99;
+    for(const start of extremes){
+     let back=start;
+     for(let i=chain.length-1;i>=0;i--)back=blend(parse(chain[i].backgroundColor),back);
+     score=Math.min(score,ratio(blend([...candidate.slice(0,3),fg[3]*op],back),back));
+    }
+    return score;
+   };
+   let chosen=null,best=null,bestScore=scoreOf(fg);
+   for(const end of [[255,255,255,1],[13,11,9,1]]){
+    for(const mix of [.5,.75,1]){
+     const candidate=[0,1,2].map(i=>Math.round(fg[i]*(1-mix)+end[i]*mix)).concat(1);
+     const score=scoreOf(candidate);
+     if(score>bestScore){bestScore=score;best=candidate;}
+     if(score>=need&&(!chosen||mix<chosen.mix||(mix===chosen.mix&&score>chosen.score)))chosen={candidate,mix,score};
+    }
+   }
+   // Preserve red Jesus words with a contrasting local background instead.
+   const red=fg[0]>fg[1]+55&&fg[0]>fg[2]+55&&e.closest('.rl,.rw,.wj,.red,.words-red');
+   if(chosen&&!red){
+    inkTargets.set(e,'rgb('+chosen.candidate.slice(0,3).join(',')+')');
+    continue;
+   }
+   if(surf===e&&surf.getAttribute('data-theme-surface')!=='control')continue;
+   if(surf===e&&!red&&best){
+    inkTargets.set(e,'rgb('+best.slice(0,3).map(Math.round).join(',')+')');
+    continue;
+   }
+  }else if(surf===e&&surf.getAttribute('data-theme-surface')!=='control')continue;
   if(!ok){
    let nested=false;
    for(let x=e.parentElement;x&&x!==surf;x=x.parentElement)if(targets.has(x)){nested=true;break;}
@@ -1318,6 +1436,7 @@ function markSurfaceTextScrims(parse){
   }
  }
  }finally{root.removeAttribute('data-surface-text-original');}
+ inkTargets.forEach((color,e)=>{e.style.setProperty('--control-ink',color);e.setAttribute('data-control-ink','');});
  previous.forEach(e=>{if(!targets.has(e)){e.removeAttribute('data-surface-text-scrim');e.style.removeProperty('--surface-local-scrim');}});
  targets.forEach(e=>{
   const surf=e.closest('[data-theme-surface]');
@@ -1351,6 +1470,8 @@ function initThemeSurfaces(){
   if(records.some(r=>r.type==='childList'||(r.type==='attributes'&&r.target instanceof Element&&!r.target.matches('#cfbg'))))scheduleThemeSurfaces();
  });
  SURFACE_OBS.observe(view,{childList:true,subtree:true,attributes:true,attributeFilter:['open']});
+ view.addEventListener('click',()=>setTimeout(scheduleThemeSurfaces,0));
+ view.addEventListener('change',scheduleThemeSurfaces);
  const link=document.getElementById('theme-background-css');
  if(link)link.addEventListener('load',scheduleThemeSurfaces,{once:true});
  view.addEventListener('animationend',e=>{if(e.target instanceof Element&&(e.target.matches('.h2in,[data-theme-surface]')||e.target.querySelector('[data-theme-surface]')))scheduleThemeSurfaces();});
@@ -1426,6 +1547,7 @@ function syncAll() { initParallax(); pxSync();
   const mode = currentMode();
   const root = document.documentElement;
   root.dataset.appTheme = t;
+  root.classList.toggle('theme-background-active',t!=='classic');
   root.dataset.colorMode = mode;
   if(lowEnd())root.dataset.surfaceLow='on';else delete root.dataset.surfaceLow;
   updateMetaThemeColor(t, mode);

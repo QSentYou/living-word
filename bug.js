@@ -12,14 +12,40 @@ const uid=p=>p+'-'+Date.now().toString(36)+'-'+(window.crypto&&crypto.randomUUID
 const memory=new Map();
 let useMemory=false;
 
+function timed(promise,ms,label){
+  let timer;
+  return Promise.race([
+    Promise.resolve(promise),
+    new Promise((_,no)=>{timer=setTimeout(()=>{const e=new Error(label+' timed out');e.code='timeout';no(e)},Math.max(1,ms))})
+  ]).finally(()=>clearTimeout(timer));
+}
+const delay=ms=>new Promise(r=>setTimeout(r,ms));
+
 function openDB(){
   return new Promise((ok,no)=>{
     if(!('indexedDB' in window))return no(new Error('no idb'));
-    const r=indexedDB.open(DB_NAME,1);
+    let done=false;
+    const fail=e=>{if(done)return;done=true;clearTimeout(timer);no(e||new Error('storage unavailable'))};
+    const timer=setTimeout(()=>fail(new Error('Saved reports timed out')),5000);
+    let r;
+    try{r=indexedDB.open(DB_NAME,1)}catch(e){fail(e);return}
     r.onupgradeneeded=()=>{const d=r.result;if(!d.objectStoreNames.contains(STORE_NAME))d.createObjectStore(STORE_NAME,{keyPath:'id'})};
-    r.onsuccess=()=>ok(r.result);
-    r.onerror=()=>no(r.error);
+    r.onblocked=()=>fail(new Error('Saved reports are blocked'));
+    r.onsuccess=()=>{
+      const db=r.result;
+      if(done){db.close();return}
+      done=true;clearTimeout(timer);
+      db.onversionchange=()=>db.close();
+      ok(db);
+    };
+    r.onerror=()=>fail(r.error);
   });
+}
+function storedLocal(){
+  try{
+    const a=JSON.parse(localStorage.getItem(LS_KEY)||'[]');
+    return new Map((Array.isArray(a)?a:[]).filter(r=>r&&r.id).map(r=>[r.id,r]));
+  }catch(_){return new Map()}
 }
 
 /* Read and change the whole report store in one transaction. */
@@ -29,59 +55,119 @@ async function mutateStore(fn){
     useMemory=true;
   }
   if(db){
+    let tx,timer;
     try{
       return await new Promise((ok,no)=>{
-        const tx=db.transaction(STORE_NAME,'readwrite'),st=tx.objectStore(STORE_NAME);
+        tx=db.transaction(STORE_NAME,'readwrite');
+        const st=tx.objectStore(STORE_NAME);
         let result;
+        timer=setTimeout(()=>{try{tx.abort()}catch(_){}no(new Error('Saving reports timed out'))},6000);
         const rq=st.getAll();
         rq.onsuccess=()=>{
           try{
+            const before=new Map((rq.result||[]).map(r=>[r.id,JSON.stringify(r)]));
             const map=new Map((rq.result||[]).map(r=>[r.id,r]));
             result=fn(map);
-            const before=new Map((rq.result||[]).map(r=>[r.id,JSON.stringify(r)]));
-            // Objects may be mutated in place, so rewrite all changed records.
-            for(const [id,r] of map)st.put(r);
+            for(const [id,r] of map)if(before.get(id)!==JSON.stringify(r))st.put(r);
             for(const id of before.keys())if(!map.has(id))st.delete(id);
-          }catch(e){tx.abort();no(e)}
+          }catch(e){try{tx.abort()}catch(_){}no(e)}
         };
         tx.oncomplete=()=>ok(result);
-        tx.onerror=()=>no(tx.error);
+        tx.onerror=()=>no(tx.error||new Error('storage error'));
         tx.onabort=()=>no(tx.error||new Error('storage aborted'));
       });
-    }finally{db.close()}
+    }finally{clearTimeout(timer);db.close()}
   }
-  let map=memory;
-  try{
-    const a=JSON.parse(localStorage.getItem(LS_KEY)||'[]');
-    if(a.length)map=new Map(a.map(r=>[r.id,r]));
-  }catch(_){}
+  const map=storedLocal();
+  for(const [k,v] of memory)if(!map.has(k))map.set(k,v);
   const result=fn(map);
-  try{localStorage.setItem(LS_KEY,JSON.stringify([...map.values()]))}
-  catch(_){memory.clear();for(const [k,v] of map)memory.set(k,v);}
+  try{
+    localStorage.setItem(LS_KEY,JSON.stringify([...map.values()]));
+    memory.clear();
+  }catch(_){
+    memory.clear();for(const [k,v] of map)memory.set(k,v);
+  }
   return result;
 }
 
-async function allRows(){
+async function migrateLocal(){
+  const legacy=storedLocal();
+  for(const [k,v] of memory)if(!legacy.has(k))legacy.set(k,v);
+  if(!legacy.size)return;
+  let db=await openDB();db.close();
+  await mutateStore(m=>{
+    // IndexedDB is authoritative; keep every additional fallback or legacy report.
+    for(const [id,r] of legacy){
+      if(!m.has(id))m.set(id,r);
+      else if(id===SUB_KEY){
+        const current=m.get(id);
+        if(!current||!Array.isArray(current.ids))m.set(id,r);
+      }
+    }
+  });
+  // Do not remove fallback data unless the database is available.
+  db=await openDB();db.close();
+  localStorage.removeItem(LS_KEY);
+  memory.clear();
+  useMemory=false;
+}
+
+async function dbRows(){
   let db;
   try{db=await openDB()}catch(_){
-    try{const a=JSON.parse(localStorage.getItem(LS_KEY)||'[]');return a.length?a:[...memory.values()]}catch(__){return [...memory.values()]}
+    const map=storedLocal();
+    for(const [k,v] of memory)if(!map.has(k))map.set(k,v);
+    return [...map.values()];
   }
+  let timer;
   try{
     return await new Promise((ok,no)=>{
       const tx=db.transaction(STORE_NAME,'readonly');
       const rq=tx.objectStore(STORE_NAME).getAll();
+      timer=setTimeout(()=>{try{tx.abort()}catch(_){}no(new Error('Reading saved reports timed out'))},5000);
       rq.onsuccess=()=>ok(rq.result||[]);
-      rq.onerror=()=>no(rq.error);
+      rq.onerror=()=>no(rq.error||new Error('storage error'));
+      tx.onabort=()=>no(tx.error||new Error('storage aborted'));
     });
-  }finally{db.close()}
+  }finally{clearTimeout(timer);db.close()}
 }
-const isReport=r=>r&&!r.kind;
+async function allRows(){
+  const rows=await dbRows();
+  const map=new Map(rows.map(r=>[r.id,r]));
+  for(const [k,v] of storedLocal())if(!map.has(k))map.set(k,v);
+  for(const [k,v] of memory)if(!map.has(k))map.set(k,v);
+  return [...map.values()];
+}
+const isReport=r=>r&&!r.kind&&r.id!==SUB_KEY;
 async function listReports(){
   return (await allRows()).filter(isReport).sort((a,b)=>(a.ts||0)-(b.ts||0));
 }
 
 function loadImage(url){
-  return new Promise((ok,no)=>{const im=new Image();im.onload=()=>ok(im);im.onerror=()=>no(new Error('image'));im.src=url});
+  return new Promise((ok,no)=>{
+    if(!url){no(new Error('image missing'));return}
+    const im=new Image();let done=false;
+    const finish=e=>{if(done)return;done=true;clearTimeout(timer);im.onload=im.onerror=null;if(e){try{im.removeAttribute('src')}catch(_){}no(e)}else ok(im)};
+    const timer=setTimeout(()=>finish(new Error('Screenshot timed out')),5000);
+    im.onload=()=>finish();im.onerror=()=>finish(new Error('image'));
+    try{im.src=url}catch(e){finish(e)}
+  });
+}
+function fallbackImage(text){
+  const cv=document.createElement('canvas');cv.width=800;cv.height=450;
+  const ctx=cv.getContext('2d');
+  ctx.fillStyle='#0a0c12';ctx.fillRect(0,0,cv.width,cv.height);
+  ctx.fillStyle='#efe6d2';ctx.font='24px sans-serif';
+  ctx.fillText('Screenshot unavailable',40,70);
+  ctx.font='20px sans-serif';
+  const words=String(text||'').split(/\s+/);let line='',y=120;
+  for(const w of words){
+    const next=line?line+' '+w:w;
+    if(ctx.measureText(next).width>720){ctx.fillText(line,40,y,720);line=w;y+=30;if(y>420)break}
+    else line=next;
+  }
+  if(y<=420&&line)ctx.fillText(line,40,y,720);
+  return cv.toDataURL('image/png');
 }
 function imageBytes(url){
   if(!url||!url.includes(','))return 0;
@@ -149,7 +235,7 @@ function drawImgFit(ctx,img,r,fit){
 }
 
 /* Lightweight self-contained viewport capture (CSP-safe, captures live scene canvases + DOM) */
-function captureScreen(){
+function captureScreen(basic=false){
   const W=Math.max(1,window.innerWidth),H=Math.max(1,window.innerHeight);
   const dpr=Math.min(window.devicePixelRatio||1,1.5);
   const cv=document.createElement('canvas');
@@ -196,8 +282,8 @@ function captureScreen(){
       }
       const tag=el.tagName;
       if(tag==='CANVAS'){
-        try{ctx.drawImage(el,r.left,r.top,r.width,r.height)}catch(_){}
-      }else if(tag==='IMG'&&el.complete&&el.naturalWidth>0){
+        if(!basic)try{ctx.drawImage(el,r.left,r.top,r.width,r.height)}catch(_){}
+      }else if(!basic&&tag==='IMG'&&el.complete&&el.naturalWidth>0){
         try{drawImgFit(ctx,el,r,cs.objectFit)}catch(_){}
       }
     }
@@ -242,7 +328,11 @@ function captureScreen(){
   for(const ch of document.body.children){
     if(!skip(ch)&&ch.tagName!=='SCRIPT'&&ch.tagName!=='STYLE')paintNode(ch);
   }
-  try{return cv.toDataURL('image/png')}catch(e){return ''}
+  try{return cv.toDataURL('image/png')}
+  catch(e){
+    if(!basic){try{return captureScreen(true)}catch(_){}}
+    return fallbackImage('The screen could not be captured.');
+  }finally{cv.width=0;cv.height=0}
 }
 
 function dataUrlToBlob(url){
@@ -264,6 +354,17 @@ let closeFn=null;
 export function closeBug(fromPop){if(closeFn)closeFn(fromPop)}
 
 async function getEndpoint(){
+  try{return await timed(readEndpoint(),6000,'Report settings')}
+  catch(_){
+    try{
+      const cached=localStorage.getItem('lw.bugEndpoint')||'';
+      const u=new URL(cached,location.href);
+      if(cached&&(u.protocol==='https:'||(u.protocol==='http:'&&u.origin===location.origin)))return u.href;
+    }catch(__){}
+    return '';
+  }
+}
+async function readEndpoint(){
   let endpoint='';
   try{
     const r=await fetch('config/bugsend.json',{cache:'no-store'});
@@ -318,9 +419,14 @@ export function initBug({I,toast,pushPanel,dropPanel,build,scene}){
   let strokes=[],drawing=false,baseImage=null,annotationReady=Promise.resolve();
   let sending=null,retryTimer=null,adding=false,noteWrites=Promise.resolve(),message='';
 
+  let openSeq=0;
+  const itemStates=new Map();
   const close=(fromPop)=>{
     if(panel.hidden)return;
+    openSeq++;
     panel.hidden=true;panel.innerHTML='';
+    curShot='';baseImage=null;strokes=[];drawing=false;
+    annotationReady=Promise.resolve();
     document.body.classList.remove('bugon');
     window.scrollTo(0,savedY);
     if(wasPlaying){wasPlaying=false;try{const sc=scene&&scene();if(sc&&sc.resume)sc.resume()}catch(_){}}
@@ -356,14 +462,15 @@ export function initBug({I,toast,pushPanel,dropPanel,build,scene}){
     const add=panel.querySelector('[data-bug=add]'),submit=panel.querySelector('[data-bug=submit]');
     if(add)add.disabled=adding;
     if(submit){
-      submit.textContent='Create & submit report ('+n+')';
+      submit.textContent=sub&&sub.failed&&!sending?'Retry sending ('+n+')':'Create & submit report ('+n+')';
       submit.disabled=!n||!!sending||adding;
     }
     const status=panel.querySelector('#bugstatus');
-    if(status)status.textContent=sending?'Sending…':message||(sub?'Queued · waiting to send':'');
+    if(status)status.textContent=sending?(message&&(message.startsWith('Could not send')||message.startsWith('Send failed'))?message:'Sending…'):message||(sub&&sub.failed?'Send failed: '+(sub.lastError||'Could not send reports')+'. Your reports are saved.':sub?'Queued · waiting to send':'');
     const box=panel.querySelector('#bugsaved');
     if(!box)return;
-    const signature=JSON.stringify([rows.map(r=>[r.id,r.thumb?1:0]),sub&&sub.batchId,history.map(h=>h.id),!!sending]);
+    const subIds=sub&&Array.isArray(sub.ids)?sub.ids:[];
+    const signature=JSON.stringify([rows.map(r=>[r.id,r.thumb?1:0]),sub&&sub.batchId,sub&&sub.done,sub&&sub.failed,history.map(h=>h.id),!!sending,[...itemStates]]);
     if(!force&&box.dataset.signature===signature)return;
     const active=document.activeElement;
     const focusId=active&&box.contains(active)&&active.dataset.note;
@@ -372,10 +479,12 @@ export function initBug({I,toast,pushPanel,dropPanel,build,scene}){
     box.innerHTML='<div class="buglist"><div class="buglisthead"><strong>Queue ('+n+')</strong>'+
       '<details class="bugmenu"><summary aria-label="Queue menu">⋯</summary><button type="button" class="btn sm" data-bug="export"'+(n?'':' disabled')+'>Export queue</button></details></div>'+
       (n?rows.map(r=>{
-        const locked=!!(sub&&sub.ids.includes(r.id));
+        const locked=subIds.includes(r.id);
+        let itemState=itemStates.get(r.id)||(locked?'Queued':'');
+        if(locked&&Array.isArray(sub.chunks)&&Array.isArray(sub.done)&&sub.chunks.some((c,i)=>Array.isArray(c)&&c.includes(r.id)&&sub.done.includes(i)))itemState='Sent ✓';
         return '<div class="bugrow" data-report="'+esc(r.id)+'">'+
           (r.thumb||r.screenshot?'<img class="bugthumb" src="'+esc(r.thumb||r.screenshot)+'" alt="Report screenshot">':'<span class="bugthumb"></span>')+
-          '<div class="bugentry"><div class="bugmeta">'+esc(r.category||'Other')+' · '+esc(r.route||'')+(locked?' · <span class="bugqueued">Queued</span>':'')+'</div>'+
+          '<div class="bugentry"><div class="bugmeta">'+esc(r.category||'Other')+' · '+esc(r.route||'')+(locked?' · <span class="bugqueued" data-state="'+esc(itemState)+'">'+esc(itemState)+'</span>':'')+'</div>'+
           '<textarea class="bugnote bugrownote" data-note="'+esc(r.id)+'" rows="1" maxlength="800" aria-label="Edit note" placeholder="(no note)"'+(locked?' readonly':'')+'>'+esc(r.note||'')+'</textarea>'+
           '<span class="bugnonote"'+(r.note?' hidden':'')+'>(no note)</span></div>'+
           '<button type="button" class="btn sm bugdel" data-bug="del" data-id="'+esc(r.id)+'" aria-label="Delete report"'+(locked?' disabled':'')+'>Delete</button></div>';
@@ -397,81 +506,270 @@ export function initBug({I,toast,pushPanel,dropPanel,build,scene}){
   };
 
   const payloadFor=(r)=>({
-    id:r.id,ts:new Date(r.ts).toISOString(),build:String(r.build||'unknown'),
-    route:String(r.route||'#/'),viewport:String(r.viewport||''),
+    id:r.id,
+    ts:validDate(r.ts)||validDate(r.createdAt)||new Date().toISOString(),
+    build:String(r.build||build||'unknown').slice(0,100),
+    route:String(r.route||'#/').slice(0,2000),
+    viewport:/^\d{1,5}x\d{1,5}$/.test(String(r.viewport||''))?String(r.viewport):window.innerWidth+'x'+window.innerHeight,
     category:CATS.includes(r.category)?r.category:'Other',
-    note:String(r.note||'').trim(),screenshot:r.screenshot||''
+    note:String(r.note||'').trim().slice(0,800),
+    screenshot:r.screenshot||''
   });
+  const validDate=v=>{try{if(v==null||v==='')return '';const d=new Date(v);return isNaN(d.getTime())?'':d.toISOString()}catch(_){return ''}};
   const bodyFor=(sub,part,reports)=>JSON.stringify({
     version:1,clientId:clientId(),batchId:sub.batchId,part:part+1,parts:sub.chunks.length,
     reports:reports.map(payloadFor)
   });
   const byteSize=s=>new TextEncoder().encode(s).length;
 
-  const flushWork=async()=>{
-    let sub=null;
-    try{
-      await noteWrites;
-      let all=await allRows();
-      sub=all.find(r=>r.id===SUB_KEY);
-      if(!sub)return;
-      if(navigator.onLine===false)throw new Error('offline');
-      const endpoint=await getEndpoint();
-      if(!endpoint){message='Queued';return}
+  let activeFlush=null;
+  const FLUSH_LIMIT=90000,LOCK_LEASE='lw.bugSendLock';
+  const leaseRead=()=>{try{return JSON.parse(localStorage.getItem(LOCK_LEASE)||'null')}catch(_){return null}};
+  const leaseWrite=ctx=>{try{localStorage.setItem(LOCK_LEASE,JSON.stringify({id:ctx.id,until:Date.now()+20000}))}catch(_){}};
+  const leaseClear=ctx=>{try{const l=leaseRead();if(l&&l.id===ctx.id)localStorage.removeItem(LOCK_LEASE)}catch(_){}};
 
-      // Normalize legacy reports before freezing the request split.
-      let rows=all.filter(isReport),map=new Map(rows.map(r=>[r.id,r]));
-      if(!sub.chunks){
-        for(const id of sub.ids){
-          const r=map.get(id);
-          if(!r)throw new Error('missing report');
-          const fitted=await fitImage(r.screenshot);
-          if(fitted!==r.screenshot){
-            r.screenshot=fitted;
-            await mutateStore(m=>{if(m.has(id))m.set(id,{...m.get(id),screenshot:fitted})});
+  const acquireLock=async(ctx)=>{
+    const locks=navigator.locks;
+    if(!locks||typeof locks.request!=='function')return ()=>{};
+    const attempt=(steal,wait)=>new Promise((resolve,reject)=>{
+      let settled=false,releaseHold,timer;
+      const hold=new Promise(r=>{releaseHold=r});
+      const ctl=new AbortController();
+      const release=()=>releaseHold();
+      const opts=steal?{steal:true}:{signal:ctl.signal};
+      timer=setTimeout(()=>{
+        if(settled)return;
+        settled=true;
+        try{ctl.abort()}catch(_){}
+        resolve(null);
+      },wait);
+      try{
+        Promise.resolve(locks.request('lw-bug-send',opts,lock=>{
+          if(settled||!ctx.active)return;
+          settled=true;clearTimeout(timer);
+          resolve(release);
+          return hold;
+        })).catch(e=>{
+          clearTimeout(timer);
+          if(!settled){settled=true;reject(e)}
+        });
+      }catch(e){clearTimeout(timer);if(!settled){settled=true;reject(e)}}
+    });
+    let release=await attempt(false,5000);
+    if(!release){
+      const lease=leaseRead();
+      if(!lease||!lease.until||lease.until<Date.now())release=await attempt(true,3000);
+      else release=await attempt(false,5000);
+      if(!release){
+        const latest=leaseRead();
+        if(!latest||!latest.until||latest.until<Date.now())release=await attempt(true,3000);
+      }
+    }
+    if(!release)throw new Error('Another window is sending reports. Try again shortly.');
+    if(!ctx.active){release();throw new Error('Sending timed out')}
+    return release;
+  };
+
+  const prepareSubmission=()=>mutateStore(m=>{
+    const reports=[...m.values()].filter(isReport).sort((a,b)=>(Number(a.ts)||0)-(Number(b.ts)||0));
+    const present=new Map(reports.map(r=>[r.id,r]));
+    let sub=m.get(SUB_KEY);
+    if(sub){
+      const ids=Array.isArray(sub.ids)?[...new Set(sub.ids)].filter(id=>present.has(id)):[];
+      if(!ids.length){m.delete(SUB_KEY);sub=null}
+      else{
+        const validChunks=Array.isArray(sub.chunks)&&sub.chunks.length&&
+          sub.chunks.every(c=>Array.isArray(c)&&c.length&&c.every(id=>present.has(id)))&&
+          sub.chunks.flat().length===ids.length&&new Set(sub.chunks.flat()).size===ids.length&&
+          sub.chunks.flat().every(id=>ids.includes(id));
+        if(!sub.batchId||!ids.length){sub=null}
+        else{
+          sub={...sub,kind:'submission',ids,
+            chunks:validChunks?sub.chunks:null,
+            done:validChunks&&Array.isArray(sub.done)?sub.done:[]};
+          m.set(SUB_KEY,sub);
+        }
+      }
+    }
+    if(!sub){
+      const ids=reports.map(r=>r.id);
+      if(ids.length){
+        sub={id:SUB_KEY,kind:'submission',batchId:uid('batch'),ids,chunks:null,done:[],attempts:0};
+        m.set(SUB_KEY,sub);
+      }
+    }
+    return sub||null;
+  });
+
+  const errorText=e=>{
+    if(!e)return 'Could not send reports.';
+    if(e.name==='AbortError'||e.code==='timeout'||/timed out/i.test(e.message||''))return (e.message&&e.message!=='signal is aborted without reason'?e.message:'Sending timed out');
+    if(e.message==='offline')return 'You are offline.';
+    if(e instanceof TypeError)return 'Network connection failed.';
+    return e.message||'Could not send reports.';
+  };
+
+  const flushWork=async(ctx)=>{
+    const check=()=>{if(!ctx.active)throw Object.assign(new Error('Sending timed out'),{code:'timeout'})};
+    const step=async(work,ms,label)=>{
+      check();
+      const remaining=ctx.deadline-Date.now();
+      if(remaining<=0)throw Object.assign(new Error('Sending timed out'),{code:'timeout'});
+      const value=await timed(Promise.resolve().then(()=>{check();return work()}),Math.min(ms,remaining),label);
+      check();
+      return value;
+    };
+    const save=fn=>step(()=>mutateStore(m=>{check();return fn(m)}),8000,'Saving report queue');
+    let sub=null,currentIds=[];
+    try{
+      try{await step(()=>noteWrites,6000,'Saving notes')}
+      catch(e){check();noteWrites=Promise.resolve();throw e}
+      try{await step(()=>migrateLocal(),8000,'Restoring saved reports')}
+      catch(e){
+        check();
+        // Keep fallback reports intact; do not send a partial view of the queue.
+        if(storedLocal().size||memory.size)throw e;
+      }
+      sub=await step(()=>{check();return prepareSubmission()},8000,'Reading saved reports');
+      if(!sub)return;
+      currentIds=sub.ids.slice();
+      itemStates.clear();
+      for(const id of sub.ids)itemStates.set(id,'Queued');
+      if(navigator.onLine===false)throw new Error('offline');
+      const endpoint=await step(()=>getEndpoint(),7000,'Report settings');
+      if(!endpoint)throw new Error('Report sending is not configured.');
+
+      let all=await step(()=>allRows(),6000,'Reading saved reports');
+      let map=new Map(all.filter(isReport).map(r=>[r.id,r]));
+      const fittedReports=new Map();
+      for(const id of sub.ids){
+        const index=sub.chunks?sub.chunks.findIndex(c=>c.includes(id)):-1;
+        if(index>=0&&sub.done.includes(index))continue;
+        const r=map.get(id);
+        if(!r)throw new Error('A saved report is missing.');
+        let fitted;
+        try{
+          fitted=await step(async()=>{
+            const out=await fitImage(r.screenshot);
+            const m=/^data:image\/(png|jpeg|webp);base64,([A-Za-z0-9+/]+={0,2})$/.exec(out||'');
+            if(!m||m[2].length%4!==0)throw new Error('Invalid screenshot');
+            await loadImage(out);
+            return out;
+          },8000,'Preparing screenshot');
+        }
+        catch(e){
+          check();
+          // Preserve the stored report and send its note if an old image cannot be decoded.
+          try{
+            if(r.thumb)fitted=await step(()=>fitImage(r.thumb),6000,'Preparing thumbnail');
+            else throw e;
+          }catch(_){
+            check();
+            fitted=fallbackImage(r.note||r.route||'');
           }
         }
+        fittedReports.set(id,{...r,screenshot:fitted});
+      }
+
+      if(!sub.chunks){
         const chunks=[];let current=[];
         const temp={...sub,chunks:Array.from({length:99},()=>[])};
         for(const id of sub.ids){
           const candidate=[...current,id];
-          const size=byteSize(bodyFor(temp,0,candidate.map(x=>map.get(x))));
+          const size=byteSize(bodyFor(temp,0,candidate.map(x=>fittedReports.get(x))));
           if(current.length&&(candidate.length>MAX_BATCH_REPORTS||size>MAX_BATCH)){
             chunks.push(current);current=[id];
           }else current=candidate;
         }
         if(current.length)chunks.push(current);
         sub={...sub,chunks,done:[]};
-        await mutateStore(m=>m.set(SUB_KEY,sub));
+      }else{
+        // An older frozen chunk may exceed current limits or use an oversized image.
+        // Keep its partition unless it is actually too large for the receiver.
+        const oversized=sub.chunks.some((c,i)=>!sub.done.includes(i)&&
+          (c.length>MAX_BATCH_REPORTS||byteSize(bodyFor(sub,i,c.map(id=>fittedReports.get(id))))>MAX_BATCH));
+        if(oversized){
+          // Only unsent reports may need a new partition; previously sent parts remain recorded.
+          const remaining=[];
+          sub.chunks.forEach((c,i)=>{if(!sub.done.includes(i))remaining.push(...c)});
+          const kept=sub.chunks.filter((c,i)=>sub.done.includes(i));
+          let current=[];
+          for(const id of remaining){
+            const candidate=[...current,id];
+            if(current.length&&(candidate.length>MAX_BATCH_REPORTS||byteSize(bodyFor({...sub,chunks:Array.from({length:99},()=>[])},0,candidate.map(x=>fittedReports.get(x))))>MAX_BATCH)){
+              kept.push(current);current=[id];
+            }else current=candidate;
+          }
+          if(current.length)kept.push(current);
+          const sentCount=sub.done.filter(i=>i<sub.chunks.length).length;
+          sub={...sub,chunks:kept,done:Array.from({length:sentCount},(_,i)=>i)};
+        }
       }
+      sub={...sub,failed:false,lastError:''};
+      {const snap=sub;await save(m=>m.set(SUB_KEY,snap));}
+
       for(let i=0;i<sub.chunks.length;i++){
         if(sub.done.includes(i))continue;
-        const reports=sub.chunks[i].map(id=>map.get(id));
-        if(reports.some(r=>!r))throw new Error('missing report');
-        const wait=takeRate();
-        if(wait){const e=new Error('rate');e.wait=wait;throw e}
-        const ctl=new AbortController();
-        const timer=setTimeout(()=>ctl.abort(),45000);
-        try{
-          const res=await fetch(endpoint,{
-            method:'POST',headers:{'Content-Type':'text/plain;charset=UTF-8'},
-            body:bodyFor(sub,i,reports),credentials:'omit',redirect:'follow',signal:ctl.signal
-          });
-          if(!res.ok)throw new Error('send failed');
-          const data=await res.json();
-          const ids=sub.chunks[i];
-          if(!data||data.ok!==true||data.batchId!==sub.batchId||!Array.isArray(data.ids)||
-             data.ids.length!==ids.length||ids.some(id=>!data.ids.includes(id))){
-            const e=new Error('not confirmed');
-            if(data&&data.retryAfter)e.wait=Math.min(600000,Math.max(1000,Number(data.retryAfter)*1000||0));
-            throw e;
+        const ids=sub.chunks[i];currentIds=ids.slice();
+        const reports=ids.map(id=>fittedReports.get(id));
+        if(reports.some(r=>!r))throw new Error('A saved report is missing.');
+        let lastError=null;
+        let sent=false;
+        for(let attempt=0;attempt<3;attempt++){
+          check();
+          if(attempt){
+            const wait=attempt*1500;
+            for(const id of ids)itemStates.set(id,'Retrying ('+(attempt+1)+'/3)');
+            message='Could not send: '+errorText(lastError)+' Retrying…';
+            void refresh(true);
+            await step(()=>delay(wait),wait+1000,'Retry');
           }
-        }finally{clearTimeout(timer)}
+          const wait=takeRate();
+          if(wait){const e=new Error('Too many reports sent recently.');e.wait=wait;throw e}
+          for(const id of ids)itemStates.set(id,attempt?'Sending · attempt '+(attempt+1)+'/3':'Sending…');
+          message=attempt?message:'Sending…';
+          void refresh(true);
+          const ctl=new AbortController();ctx.controllers.add(ctl);
+          const timer=setTimeout(()=>ctl.abort(),20000);
+          try{
+            const data=await step(async()=>{
+              const res=await fetch(endpoint,{
+                method:'POST',mode:'cors',headers:{'Content-Type':'text/plain;charset=UTF-8'},
+                body:bodyFor(sub,i,reports),credentials:'omit',redirect:'follow',cache:'no-store',signal:ctl.signal
+              });
+              if(!res.ok)throw new Error('The server returned HTTP '+res.status+'.');
+              let data;
+              try{data=await res.json()}catch(e){
+                if(ctl.signal.aborted)throw Object.assign(new Error('Sending timed out'),{code:'timeout'});
+                throw new Error('The server returned an unreadable response.');
+              }
+              return data;
+            },20000,'Sending');
+            if(!data||data.ok!==true||data.batchId!==sub.batchId||!Array.isArray(data.ids)||
+               data.ids.length!==ids.length||ids.some(id=>!data.ids.includes(id))){
+              const e=new Error(data&&typeof data.message==='string'&&data.message?'Server: '+data.message.slice(0,160):'The server did not confirm the report.');
+              if(data&&data.retryAfter)e.wait=Math.min(600000,Math.max(1000,Number(data.retryAfter)*1000||0));
+              if(data&&['invalid_request','invalid_field','invalid_image','too_large','invalid_json','conflict'].includes(data.error))e.permanent=true;
+              throw e;
+            }
+            sent=true;break;
+          }catch(e){
+            ctl.abort();
+            check();
+            lastError=e;
+            if(e.wait||e.permanent)throw e;
+          }finally{
+            clearTimeout(timer);ctx.controllers.delete(ctl);
+          }
+        }
+        if(!sent)throw lastError||new Error('Could not send reports.');
         sub={...sub,done:[...sub.done,i]};
-        await mutateStore(m=>m.set(SUB_KEY,sub));
+        {const snap=sub;await save(m=>m.set(SUB_KEY,snap));}
+        for(const id of ids)itemStates.set(id,'Sent ✓');
+        void refresh(true);
       }
       const completed=sub;
-      await mutateStore(m=>{
+      await save(m=>{
         for(const id of completed.ids)m.delete(id);
         m.delete(SUB_KEY);
         m.set('history-'+completed.batchId,{
@@ -482,60 +780,121 @@ export function initBug({I,toast,pushPanel,dropPanel,build,scene}){
         for(const h of hs.slice(20))m.delete(h.id);
       });
       clearTimeout(retryTimer);retryTimer=null;
+      itemStates.clear();
       message='';
       toast('Sent ✓ '+completed.ids.length+' report'+(completed.ids.length===1?'':'s'));
-    }catch(_){
-      // Reports remain in IndexedDB until every part of the batch is confirmed.
-      if(sub){
-        try{
-          const failed=await mutateStore(m=>{
-            const s=m.get(SUB_KEY);if(!s)return null;
-            const attempts=(s.attempts||0)+1;
-            m.set(SUB_KEY,{...s,attempts});
-            return {...s,attempts};
-          });
-          if(failed){
-            let wait=Math.min(300000,5000*Math.pow(2,Math.min(failed.attempts-1,6)));
-            try{
-              const a=JSON.parse(localStorage.getItem(RATE_KEY)||'[]').filter(t=>t>Date.now()-RATE_WINDOW);
-              if(a.length>=RATE_MAX)wait=Math.max(wait,Math.min(...a)+RATE_WINDOW-Date.now());
-            }catch(_){}
-            message='Queued · will retry automatically';
-            schedule(wait);
-          }
-        }catch(_){message='Queued';schedule(10000)}
-      }
+      return true;
+    }catch(e){
+      if(!ctx.active)return false;
+      await recordFailure(ctx,e,currentIds);
+      return false;
     }
   };
 
+  const recordFailure=async(ctx,e)=>{
+    // Reports remain stored until the receiver confirms them.
+    const reason=errorText(e);
+    let attempts=1,ids=[];
+    try{
+      const failed=await timed(mutateStore(m=>{
+        const st=m.get(SUB_KEY);
+        if(!st){
+          const queued=[...m.values()].filter(isReport);
+          if(!queued.length)return null;
+          const created={id:SUB_KEY,kind:'submission',batchId:uid('batch'),ids:queued.map(r=>r.id),chunks:null,done:[]};
+          m.set(SUB_KEY,created);
+        }
+        const cur=m.get(SUB_KEY);
+        const next={...cur,attempts:(cur.attempts||0)+1,failed:true,lastError:reason};
+        m.set(SUB_KEY,next);
+        return next;
+      }),5000,'Saving send status');
+      if(failed){attempts=failed.attempts;ids=Array.isArray(failed.ids)?failed.ids:[]}
+    }catch(_){}
+    for(const id of ids)if(itemStates.get(id)!=='Sent ✓')itemStates.set(id,'Failed');
+    let wait=Math.min(300000,5000*Math.pow(2,Math.min(attempts-1,6)));
+    if(e&&e.wait)wait=Math.max(wait,e.wait);
+    try{
+      const a=JSON.parse(localStorage.getItem(RATE_KEY)||'[]').filter(t=>t>Date.now()-RATE_WINDOW);
+      if(a.length>=RATE_MAX)wait=Math.max(wait,Math.min(...a)+RATE_WINDOW-Date.now());
+    }catch(_){}
+    message='Send failed: '+reason.replace(/[.\s]+$/,'')+'. Your reports are saved and will retry automatically.';
+    schedule(wait);
+  };
+
+  // Reports queued before this version loaded are all sent at startup.
+  let drainStartup=false;
   const flush=()=>{
-    if(sending)return sending;
+    if(sending){
+      if(activeFlush&&Date.now()<=activeFlush.deadline+6000)return sending;
+      if(activeFlush)activeFlush.cancel();
+      sending=null;
+    }
     clearTimeout(retryTimer);retryTimer=null;
-    const run=()=>flushWork();
-    sending=(async()=>{
-      // Yield so the UI sees the sending state before rendering.
+    const ctx={id:uid('send'),active:true,deadline:Date.now()+FLUSH_LIMIT,controllers:new Set()};
+    let releaseLock=()=>{};
+    let heartbeat=null;
+    ctx.cancel=()=>{
+      ctx.active=false;
+      for(const c of ctx.controllers){try{c.abort()}catch(_){}}
+      ctx.controllers.clear();
+      if(heartbeat)clearInterval(heartbeat);
+      heartbeat=null;
+      try{releaseLock()}catch(_){}
+      releaseLock=()=>{};
+      leaseClear(ctx);
+    };
+    activeFlush=ctx;
+    let run;
+    run=(async()=>{
       await Promise.resolve();
       try{
-        if(navigator.locks&&navigator.locks.request)await navigator.locks.request('lw-bug-send',run);
-        else await run();
-      }catch(_){}
-    })().finally(()=>{sending=null;void refresh()});
+        releaseLock=await acquireLock(ctx);
+        if(!ctx.active){releaseLock();throw Object.assign(new Error('Sending timed out'),{code:'timeout'})}
+        leaseWrite(ctx);
+        heartbeat=setInterval(()=>{if(ctx.active)leaseWrite(ctx)},5000);
+        const ok=await timed(flushWork(ctx),FLUSH_LIMIT,'Sending');
+        if(ok){
+          if(drainStartup){
+            const remaining=(await timed(allRows(),6000,'Reading saved reports')).filter(isReport);
+            if(remaining.length){
+              await timed(prepareSubmission(),8000,'Reading saved reports');
+              schedule(1000);
+            }else drainStartup=false;
+          }
+        }
+      }catch(e){
+        if(activeFlush===ctx){
+          ctx.cancel();
+          await recordFailure(ctx,e);
+        }
+      }finally{
+        ctx.cancel();
+        if(activeFlush===ctx){
+          activeFlush=null;
+          sending=null;
+        }
+        void refresh(true);
+      }
+    })();
+    sending=run;
     void refresh();
-    return sending;
+    return run;
   };
 
   const submitAll=async()=>{
     if(sending||adding)return;
     try{
-      await noteWrites;
-      await mutateStore(m=>{
-        if(m.has(SUB_KEY))return;
-        const ids=[...m.values()].filter(isReport).sort((a,b)=>a.ts-b.ts).map(r=>r.id);
-        if(ids.length)m.set(SUB_KEY,{id:SUB_KEY,kind:'submission',batchId:uid('batch'),ids,chunks:null,done:[],attempts:0});
-      });
+      try{await timed(noteWrites,6000,'Saving notes')}
+      catch(e){noteWrites=Promise.resolve();throw e}
+      await timed(migrateLocal(),8000,'Restoring saved reports');
+      await timed(prepareSubmission(),8000,'Reading saved reports');
       message='';
       await flush();
-    }catch(_){message='Queued';void refresh()}
+    }catch(e){
+      message='Send failed: '+errorText(e).replace(/[.\s]+$/,'')+'. Your reports are saved. Try again.';
+      void refresh(true);
+    }
   };
 
   const redraw=()=>{
@@ -554,14 +913,21 @@ export function initBug({I,toast,pushPanel,dropPanel,build,scene}){
     panel.querySelectorAll('[data-bug=undo],[data-bug=clear]').forEach(b=>b.disabled=!strokes.length);
   };
 
-  const setupDrawing=async()=>{
+  const setupDrawing=async(seq)=>{
     const shot=curShot;
+    const cv=panel.querySelector('#bugcanvas');
     baseImage=null;
-    if(!shot)return;
+    annotationReady=Promise.resolve();
+    if(!cv)return;
     try{
-      const im=await loadImage(shot);
-      const cv=panel.querySelector('#bugcanvas');
-      if(panel.hidden||curShot!==shot||!cv)return;
+      let im;
+      try{im=await loadImage(shot)}
+      catch(_){
+        if(seq!==openSeq||panel.hidden)return;
+        curShot=fallbackImage(curMeta&&curMeta.route);
+        im=await loadImage(curShot);
+      }
+      if(seq!==openSeq||panel.hidden||panel.querySelector('#bugcanvas')!==cv)return;
       baseImage=im;cv.width=im.naturalWidth;cv.height=im.naturalHeight;
       redraw();
       const point=e=>{
@@ -580,28 +946,34 @@ export function initBug({I,toast,pushPanel,dropPanel,build,scene}){
       });
       const end=()=>{drawing=false};
       cv.addEventListener('pointerup',end);cv.addEventListener('pointercancel',end);cv.addEventListener('lostpointercapture',end);
-    }catch(_){}
+    }catch(_){
+      if(seq===openSeq&&!panel.hidden){
+        const status=panel.querySelector('#bugstatus');
+        if(status)status.textContent='Could not show the screenshot preview.';
+      }
+    }
   };
 
   const addQueue=async()=>{
     if(adding)return;
     adding=true;void refresh();
     try{
-      await annotationReady;
+      try{await timed(annotationReady,11000,'Screenshot preview')}catch(_){}
       const cv=panel.querySelector('#bugcanvas');
       let shot=curShot;
       if(strokes.length){
         if(!cv||!baseImage)throw new Error('capture not ready');
         redraw();shot=cv.toDataURL('image/png');
       }
-      shot=await fitImage(shot);
+      try{shot=await timed(fitImage(shot||fallbackImage(curMeta&&curMeta.route)),8000,'Preparing screenshot')}
+      catch(_){shot=fallbackImage((panel.querySelector('#bugnote')?.value||'').trim())}
       const rec={
         id:uid('bug'),ts:Date.now(),createdAt:new Date().toISOString(),build:build||'unknown',
         route:curMeta.route,title:curMeta.title,viewport:curMeta.viewport,category:curCat,
         note:(panel.querySelector('#bugnote')?.value||'').trim(),
         screenshot:shot,thumb:await thumbnail(shot)
       };
-      await mutateStore(m=>m.set(rec.id,rec));
+      await timed(mutateStore(m=>m.set(rec.id,rec)),12000,'Saving report');
       strokes=[];drawing=false;
       const note=panel.querySelector('#bugnote');if(note)note.value='';
       redraw();
@@ -615,21 +987,26 @@ export function initBug({I,toast,pushPanel,dropPanel,build,scene}){
   };
 
   const open=async()=>{
-    if(panel.hidden===false)return;
-    savedY=window.scrollY;
+    const alreadyOpen=panel.hidden===false;
+    if(alreadyOpen)panel.hidden=true;
+    else savedY=window.scrollY;
+    const seq=++openSeq;
     const sc=scene&&scene();
-    wasPlaying=!!(sc&&sc.playing&&!sc.paused);
+    if(!alreadyOpen)wasPlaying=!!(sc&&sc.playing&&!sc.paused);
+    curShot='';baseImage=null;
     try{curShot=captureScreen()}catch(_){curShot=''}
+    if(!curShot)curShot=fallbackImage(location.hash||'#/');
     curMeta={route:location.hash||'#/',title:document.title||'Living Word',viewport:window.innerWidth+'x'+window.innerHeight};
     if(wasPlaying){try{sc.pause()}catch(_){}}
-    curCat='UI';strokes=[];drawing=false;message='';
-    pushPanel();
+    curCat='UI';strokes=[];drawing=false;
+    if(!sending)message=lastFailureMessage();
+    if(!alreadyOpen)pushPanel();
     panel.innerHTML=
       '<div class="scrim" data-bug="close"></div>'+
       '<div class="bugcard" role="dialog" aria-modal="true" aria-labelledby="bugh">'+
         '<div class="bughead"><h3 id="bugh">Submit bug report</h3><button class="x" type="button" data-bug="close" aria-label="Close">'+I.x+'</button></div>'+
         '<div class="bugbody">'+
-          (curShot?'<div class="bugshot"><canvas id="bugcanvas" aria-label="Screenshot: draw to mark the problem"></canvas><div class="bugdraw"><span class="dim tiny">Draw on the screenshot to mark it</span><button type="button" data-bug="undo" disabled>Undo</button><button type="button" data-bug="clear" disabled>Clear</button></div></div>':'')+
+          '<div class="bugshot"><canvas id="bugcanvas" aria-label="Screenshot: draw to mark the problem"></canvas><div class="bugdraw"><span class="dim tiny">Draw on the screenshot to mark it</span><button type="button" data-bug="undo" disabled>Undo</button><button type="button" data-bug="clear" disabled>Clear</button></div></div>'+
           '<div class="chips bugcats" role="radiogroup" aria-label="Bug category">'+
             CATS.map(c=>'<button type="button" class="chip'+(c===curCat?' on':'')+'" data-bug="cat" data-cat="'+esc(c)+'" aria-pressed="'+(c===curCat?'true':'false')+'">'+esc(c)+'</button>').join('')+
           '</div>'+
@@ -645,9 +1022,11 @@ export function initBug({I,toast,pushPanel,dropPanel,build,scene}){
         '</div>'+
       '</div>';
     panel.hidden=false;document.body.classList.add('bugon');
-    annotationReady=setupDrawing();
+    const card=panel.querySelector('.bugcard');if(card)card.scrollTop=0;
+    annotationReady=setupDrawing(seq);
     await refresh(true);
   };
+  const lastFailureMessage=()=>message.startsWith('Send failed:')?message:'';
 
   panel.addEventListener('input',e=>{
     const el=e.target.closest('[data-note]');
@@ -657,7 +1036,7 @@ export function initBug({I,toast,pushPanel,dropPanel,build,scene}){
     if(empty)empty.hidden=!!value.trim();
     noteWrites=noteWrites.then(()=>mutateStore(m=>{
       const r=m.get(id),s=m.get(SUB_KEY);
-      if(r&&!(s&&s.ids.includes(id)))m.set(id,{...r,note:value.trim()});
+      if(r&&!(s&&(Array.isArray(s.ids)&&s.ids.includes(id))))m.set(id,{...r,note:value.trim()});
     })).catch(()=>{message='Could not save the note. Try again.';void refresh()});
   });
 
@@ -682,7 +1061,7 @@ export function initBug({I,toast,pushPanel,dropPanel,build,scene}){
         await noteWrites;
         await mutateStore(m=>{
           const s=m.get(SUB_KEY);
-          if(!(s&&s.ids.includes(b.dataset.id)))m.delete(b.dataset.id);
+          if(!(s&&(Array.isArray(s.ids)&&s.ids.includes(b.dataset.id))))m.delete(b.dataset.id);
         });
         message='';await refresh(true);
       }
@@ -690,22 +1069,25 @@ export function initBug({I,toast,pushPanel,dropPanel,build,scene}){
   });
 
   window.addEventListener('online',()=>{void flush()});
-  // Migrate reports saved by older versions when IndexedDB was unavailable.
+  // Migrate reports saved by older versions, including drafts never submitted.
   const ready=(async()=>{
-    try{
-      const legacy=JSON.parse(localStorage.getItem(LS_KEY)||'[]');
-      if(legacy.length){
-        let db;
-        try{db=await openDB()}catch(_){}
-        if(db){
-          db.close();
-          await mutateStore(m=>{for(const r of legacy)if(r&&r.id&&!m.has(r.id))m.set(r.id,r)});
-          localStorage.removeItem(LS_KEY);
-        }
-      }
-    }catch(_){}
     await refresh(true);
-    try{if((await allRows()).some(r=>r.id===SUB_KEY))await flush()}catch(_){}
+    try{
+      try{await timed(migrateLocal(),8000,'Restoring saved reports')}catch(_){}
+      const rows=await timed(allRows(),6000,'Reading saved reports');
+      if(rows.some(isReport)){
+        drainStartup=true;
+        await timed(prepareSubmission(),8000,'Reading saved reports');
+        await flush();
+      }else if(rows.some(r=>r.id===SUB_KEY)){
+        await timed(mutateStore(m=>m.delete(SUB_KEY)),8000,'Saving report queue');
+      }
+    }catch(e){
+      message='Send failed: '+errorText(e).replace(/[.\s]+$/,'')+'. Your reports are saved and will retry automatically.';
+      drainStartup=true;
+      schedule(10000);
+      void refresh(true);
+    }
   })();
   void ready;
 }
