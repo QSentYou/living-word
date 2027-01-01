@@ -1,5 +1,5 @@
-import {initPlacement} from './action-placement.js?v=0.1.136-c0b94db1';
-import {initTranslucent,scheduleTranslucent} from './translucent.js?v=0.1.136-c0b94db1';
+import {initPlacement} from './action-placement.js?v=0.1.136-b03f17e8';
+import {initTranslucent,scheduleTranslucent} from './translucent.js?v=0.1.136-b03f17e8';
 /* Living Word App-wide Theme System (THEMES-PREEM-3 + NATURE-THEMES-WIRE-3):
    7 themes: classic, grace-rose, radiant-crimson, campfire, stable, heavens, still-waters
    Persisted in localStorage 'lw.appTheme' & 'lw.colorMode' ('dark' | 'light').
@@ -29,19 +29,19 @@ export const APP_THEMES = [
     id: 'grace-rose',
     name: 'Grace & Rose',
     short: 'Grace',
-    tagline: 'Velvet plum & champagne rose-gold',
+    tagline: 'Deep brown & champagne gold',
     metaDark: '#160d14',
     metaLight: '#fdf6f5',
-    swatches: ['#160d14', '#21131e', '#e5b3a8', '#faf3ef']
+    swatches: ['#160d14', '#211d13', '#e5d3a8', '#faf3ef']
   },
   {
     id: 'radiant-crimson',
     name: 'Radiant Crimson',
     short: 'Crimson',
-    tagline: 'Obsidian, crisp white & ruby-crimson',
+    tagline: 'Obsidian, crisp white & warm gold',
     metaDark: '#0a0a0c',
     metaLight: '#fafafa',
-    swatches: ['#0a0a0c', '#18181f', '#d92638', '#f7f7f8']
+    swatches: ['#0a0a0c', '#18181f', '#d9a326', '#f7f7f8']
   },
   {
     id: 'campfire',
@@ -85,8 +85,8 @@ export const APP_THEMES = [
 /* Bezalel campfire paintings in site/art/themes/campfire/.
    Falls back to warm hearth gradient + live ember canvas if a file is missing. */
 export const CAMPFIRE_SCENES = [
-  { id: 'david-ruth', name: 'David & Ruth', src: 'art/themes/campfire/campfire-david-ruth.jpg', tone: 'radial-gradient(ellipse 85% 65% at 50% 96%, #59260b 0%, #2b1308 42%, #120d09 82%)' },
-  { id: 'moses-elijah', name: 'Moses & Elijah', src: 'art/themes/campfire/campfire-moses-elijah.jpg', tone: 'radial-gradient(ellipse 85% 65% at 50% 96%, #4d210e 0%, #241312 45%, #110c0a 84%)' },
+  { id: 'david-ruth', name: 'David & Ruth', src: 'art/themes/campfire/campfire-david-ruth.jpg', tone: 'radial-gradient(ellipse 85% 65% at 50% 96%, #4e3d16 0%, #281f0b 42%, #120d09 82%)' },
+  { id: 'moses-elijah', name: 'Moses & Elijah', src: 'art/themes/campfire/campfire-moses-elijah.jpg', tone: 'radial-gradient(ellipse 85% 65% at 50% 96%, #473814 0%, #241f12 45%, #110c0a 84%)' },
   { id: 'paul-peter', name: 'Paul & Peter', src: 'art/themes/campfire/campfire-paul-peter.jpg', tone: 'radial-gradient(ellipse 85% 65% at 50% 96%, #52290a 0%, #21180d 45%, #0f0d09 84%)' }
 ];
 
@@ -132,25 +132,25 @@ const isAtmos = id => Object.prototype.hasOwnProperty.call(ATMOS, id);
    both themes keep their pure palette. */
 const ROSE_CRIMSON_SCENIC = true;
 const ROSE_CRIMSON = {
-  'grace-rose': [{ id: 'grace-rose', name: 'Grace & Rose', src: 'art/themes/rose-crimson/grace-rose.jpg', tone: 'radial-gradient(ellipse 85% 65% at 50% 40%, #4a2238 0%, #2a1422 46%, #160d14 86%)' },
-    { id: 'grace-rose-garden', name: 'Rose Garden', src: 'art/themes/rose-crimson/grace-rose-garden.jpg', tone: 'radial-gradient(ellipse 85% 65% at 50% 40%, #4a2238 0%, #2a1422 46%, #160d14 86%)' }],
-  'radiant-crimson': [{ id: 'radiant-crimson', name: 'Radiant Crimson', src: 'art/themes/rose-crimson/radiant-crimson.jpg', tone: 'radial-gradient(ellipse 85% 65% at 50% 40%, #3a0d14 0%, #1c0a0e 46%, #0a0a0c 86%)' },
-    { id: 'radiant-crimson-jerusalem', name: 'Jerusalem at Dawn', src: 'art/themes/rose-crimson/radiant-crimson-jerusalem.jpg', tone: 'radial-gradient(ellipse 85% 65% at 50% 40%, #3a0d14 0%, #1c0a0e 46%, #0a0a0c 86%)' }]
+  'grace-rose': [{ id: 'grace-rose', name: 'Grace & Rose', src: 'art/themes/rose-crimson/grace-rose.jpg', tone: 'radial-gradient(ellipse 85% 65% at 50% 40%, #4a3e22 0%, #2a2314 46%, #160d14 86%)' },
+    { id: 'grace-rose-garden', name: 'Rose Garden', src: 'art/themes/rose-crimson/grace-rose-garden.jpg', tone: 'radial-gradient(ellipse 85% 65% at 50% 40%, #4a3e22 0%, #2a2314 46%, #160d14 86%)' }],
+  'radiant-crimson': [{ id: 'radiant-crimson', name: 'Radiant Crimson', src: 'art/themes/rose-crimson/radiant-crimson.jpg', tone: 'radial-gradient(ellipse 85% 65% at 50% 40%, #372b10 0%, #1c170a 46%, #0a0a0c 86%)' },
+    { id: 'radiant-crimson-jerusalem', name: 'Jerusalem at Dawn', src: 'art/themes/rose-crimson/radiant-crimson-jerusalem.jpg', tone: 'radial-gradient(ellipse 85% 65% at 50% 40%, #372b10 0%, #1c170a 46%, #0a0a0c 86%)' }]
 };
 /* Painted-art themes. Set one bgUrl to replace a theme's gradient placeholder. */
 const NEW_THEME_BG = {
- 'pillar-of-fire':{bgUrl:'art/themes/new/pillar-of-fire-landscape-1920x1080.jpg',portraitUrl:'art/themes/new/pillar-of-fire-portrait-1080x2400.webp',widePortraitUrl:'art/themes/new/pillar-of-fire-portrait-1440x2560.webp',tone:'radial-gradient(ellipse 18% 75% at 82% 85%,#f6b85ce6 0%,#c66c2788 35%,transparent 100%),radial-gradient(ellipse 55% 45% at 70% 100%,#8c431dcc,transparent 75%),linear-gradient(180deg,#090d19 0%,#171522 48%,#352016 100%)'},
- 'galilee-dawn':{bgUrl:'art/themes/new/galilee-dawn-landscape-1920x1080.jpg',portraitUrl:'art/themes/new/galilee-dawn-portrait-1080x2400.webp',widePortraitUrl:'art/themes/new/galilee-dawn-portrait-1440x2560.webp',tone:'radial-gradient(ellipse 45% 25% at 75% 58%,#e9bd8ca6,transparent 72%),linear-gradient(180deg,#17283d 0%,#46566a 38%,#8a7770 60%,#243e49 62%,#102832 100%)'},
- 'upper-room':{bgUrl:'art/themes/new/upper-room-landscape-1920x1080.jpg',portraitUrl:'art/themes/new/upper-room-portrait-1080x2400.webp',widePortraitUrl:'art/themes/new/upper-room-portrait-1440x2560.webp',tone:'radial-gradient(ellipse 45% 30% at 15% 65%,#d59b4c99,transparent 75%),radial-gradient(ellipse 30% 24% at 85% 55%,#b97b3b77,transparent 75%),linear-gradient(180deg,#17110e,#302117 55%,#17100c 100%)'},
+ 'pillar-of-fire':{bgUrl:'art/themes/new/pillar-of-fire-landscape-1920x1080.jpg',portraitUrl:'art/themes/new/pillar-of-fire-portrait-1080x2400.webp',widePortraitUrl:'art/themes/new/pillar-of-fire-portrait-1440x2560.webp',tone:'radial-gradient(ellipse 18% 75% at 82% 85%,#f6b85ce6 0%,#c66c2788 35%,transparent 100%),radial-gradient(ellipse 55% 45% at 70% 100%,#8c6b1dcc,transparent 75%),linear-gradient(180deg,#090d19 0%,#171522 48%,#352c16 100%)'},
+ 'galilee-dawn':{bgUrl:'art/themes/new/galilee-dawn-landscape-1920x1080.jpg',portraitUrl:'art/themes/new/galilee-dawn-portrait-1080x2400.webp',widePortraitUrl:'art/themes/new/galilee-dawn-portrait-1440x2560.webp',tone:'radial-gradient(ellipse 45% 25% at 75% 58%,#e9bd8ca6,transparent 72%),linear-gradient(180deg,#17283d 0%,#46566a 38%,#8a8270 60%,#243e49 62%,#102832 100%)'},
+ 'upper-room':{bgUrl:'art/themes/new/upper-room-landscape-1920x1080.jpg',portraitUrl:'art/themes/new/upper-room-portrait-1080x2400.webp',widePortraitUrl:'art/themes/new/upper-room-portrait-1440x2560.webp',tone:'radial-gradient(ellipse 45% 30% at 15% 65%,#d59b4c99,transparent 75%),radial-gradient(ellipse 30% 24% at 85% 55%,#b97b3b77,transparent 75%),linear-gradient(180deg,#17110e,#302117 55%,#17140c 100%)'},
  'treasures-of-the-snow':{bgUrl:'art/themes/new/treasures-of-the-snow-landscape-1920x1080.jpg',portraitUrl:'art/themes/new/treasures-of-the-snow-portrait-1080x2400.webp',widePortraitUrl:'art/themes/new/treasures-of-the-snow-portrait-1440x2560.webp',tone:'radial-gradient(ellipse 90% 35% at 15% 95%,#8199ac,transparent 75%),radial-gradient(ellipse 80% 30% at 90% 100%,#5d778e,transparent 75%),linear-gradient(180deg,#101c30,#243b53 55%,#40586d 100%)'},
  'bow-in-the-cloud':{bgUrl:'art/themes/new/bow-in-the-cloud-landscape-1920x1080.jpg',portraitUrl:'art/themes/new/bow-in-the-cloud-portrait-1080x2400.webp',widePortraitUrl:'art/themes/new/bow-in-the-cloud-portrait-1440x2560.webp',tone:'radial-gradient(ellipse 55% 25% at 10% 75%,#788b91aa,transparent 75%),radial-gradient(ellipse 60% 28% at 90% 65%,#687b91aa,transparent 75%),linear-gradient(180deg,#182735,#304650 60%,#182c2a 100%)'},
  'gethsemane-moonlight':{bgUrl:'art/themes/new/gethsemane-moonlight-landscape-1920x1080.jpg',portraitUrl:'art/themes/new/gethsemane-moonlight-portrait-1080x2400.webp',widePortraitUrl:'art/themes/new/gethsemane-moonlight-portrait-1440x2560.webp',tone:'radial-gradient(circle at 78% 20%,#e0e5d8 0, #cbd4cc 3%,#82939b55 8%,transparent 23%),radial-gradient(ellipse 90% 40% at 0% 100%,#142d28,transparent 80%),linear-gradient(180deg,#08121e,#122637 55%,#0c1c19 100%)'}
 };
 const TOD_PHASES=['dawn','day','dusk','night'];
 const TOD = {
- dawn:{bgUrl:'art/themes/new/evening-and-morning-dawn-landscape-1920x1080.jpg',portraitUrl:'art/themes/new/evening-and-morning-dawn-portrait-1080x2400.webp',widePortraitUrl:'art/themes/new/evening-and-morning-dawn-portrait-1440x2560.webp',tone:'radial-gradient(ellipse 60% 35% at 80% 75%,#e6ae86aa,transparent 75%),linear-gradient(180deg,#1c2945,#61536b 48%,#967368 80%,#30303b 100%)',light:'linear-gradient(180deg,#ece5f0,#f8e7dc 55%,#f5f0df)'},
+ dawn:{bgUrl:'art/themes/new/evening-and-morning-dawn-landscape-1920x1080.jpg',portraitUrl:'art/themes/new/evening-and-morning-dawn-portrait-1080x2400.webp',widePortraitUrl:'art/themes/new/evening-and-morning-dawn-portrait-1440x2560.webp',tone:'radial-gradient(ellipse 60% 35% at 80% 75%,#e6ae86aa,transparent 75%),linear-gradient(180deg,#1c2945,#61536b 48%,#968868 80%,#30303b 100%)',light:'linear-gradient(180deg,#ece5f0,#f8e7dc 55%,#f5f0df)'},
  day:{bgUrl:'art/themes/new/evening-and-morning-day-landscape-1920x1080.jpg',portraitUrl:'art/themes/new/evening-and-morning-day-portrait-1080x2400.webp',widePortraitUrl:'art/themes/new/evening-and-morning-day-portrait-1440x2560.webp',tone:'radial-gradient(ellipse 55% 35% at 80% 15%,#c9a96188,transparent 75%),linear-gradient(180deg,#263e50,#40545a 55%,#354233 100%)',light:'linear-gradient(180deg,#dcecf1,#f7f1dc 60%,#edf0df)'},
- dusk:{bgUrl:'art/themes/new/evening-and-morning-dusk-landscape-1920x1080.jpg',portraitUrl:'art/themes/new/evening-and-morning-dusk-portrait-1080x2400.webp',widePortraitUrl:'art/themes/new/evening-and-morning-dusk-portrait-1440x2560.webp',tone:'radial-gradient(ellipse 75% 35% at 20% 80%,#d58b3daa,transparent 75%),linear-gradient(180deg,#211d36,#4c3041 50%,#70462c 85%,#241b20 100%)',light:'linear-gradient(180deg,#e8dfeb,#f6dfc5 60%,#f3e5d4)'},
+ dusk:{bgUrl:'art/themes/new/evening-and-morning-dusk-landscape-1920x1080.jpg',portraitUrl:'art/themes/new/evening-and-morning-dusk-portrait-1080x2400.webp',widePortraitUrl:'art/themes/new/evening-and-morning-dusk-portrait-1440x2560.webp',tone:'radial-gradient(ellipse 75% 35% at 20% 80%,#d58b3daa,transparent 75%),linear-gradient(180deg,#211d36,#4c4430 50%,#70462c 85%,#241b20 100%)',light:'linear-gradient(180deg,#e8dfeb,#f6dfc5 60%,#f3e5d4)'},
  night:{bgUrl:'art/themes/new/evening-and-morning-night-landscape-1920x1080.jpg',portraitUrl:'art/themes/new/evening-and-morning-night-portrait-1080x2400.webp',widePortraitUrl:'art/themes/new/evening-and-morning-night-portrait-1440x2560.webp',tone:'radial-gradient(circle at 80% 18%,#b6c0dc55,transparent 18%),linear-gradient(180deg,#070c1d,#101a35 55%,#0a1220 100%)',light:'linear-gradient(180deg,#dee3f2,#e9eaf4 55%,#f0eef5)'}
 };
 NEW_THEME_BG['evening-and-morning']={bgUrl:TOD.day.bgUrl,portraitUrl:TOD.day.portraitUrl,widePortraitUrl:TOD.day.widePortraitUrl,tone:TOD.day.tone};

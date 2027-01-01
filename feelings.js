@@ -1,7 +1,7 @@
-import {drawLoopFx,MOOD_FX,LOOP_S as FX_LOOP_S} from './livingfx.js?v=0.1.136-c0b94db1';
+import {drawLoopFx,MOOD_FX,LOOP_S as FX_LOOP_S} from './livingfx.js?v=0.1.136-b03f17e8';
 /* QF-91 Living Word: "What I'm feeling" verse finder + share image (still + Dawn Break / Living Scene animation). Offline. */
-import { parseBulkRefTokens as parseSceneBeat } from './desk2.js?v=0.1.136-c0b94db1';
-import { addToDesk, hasDeskItem } from './desk.js?v=0.1.136-c0b94db1';
+import { parseBulkRefTokens as parseSceneBeat } from './desk2.js?v=0.1.136-b03f17e8';
+import { addToDesk, hasDeskItem } from './desk.js?v=0.1.136-b03f17e8';
 
 const LS = { get(k){try{return localStorage.getItem(k)}catch(e){return null}}, set(k,v){try{localStorage.setItem(k,v)}catch(e){}} };
 const J = (k, d) => { try { const v = JSON.parse(LS.get(k)); return v == null ? d : v; } catch (e) { return d; } };
@@ -675,7 +675,12 @@ function renderVerseShareUI(){
       : '<button type="button" class="vschip vsadd" data-vsadd>Add verse</button>') : '') + '</div>';
   const moods = '<p class="feellbl">Mood' + (F.mood === F.suggested ? ' <small class="dim">suggested from this verse</small>' : '') + '</p><div class="vsmoods" role="group" aria-label="Mood">'
     + D.map(m => '<button type="button" class="vschip' + (m.id === F.mood ? ' on' : '') + '" data-vsmood="' + esc(m.id) + '" aria-pressed="' + (m.id === F.mood) + '">' + esc(m.label) + '</button>').join('') + '</div>';
-  const prev = body.querySelector('.feelprev'); prev.insertAdjacentHTML('afterend', vlist);
+  const prev = body.querySelector('.feelprev'); prev.insertAdjacentHTML('afterend', vlist + '<button type="button" class="lw-link vs-copy-text" data-vscopy>Copy verse text</button>');
+  const copy=body.querySelector('[data-vscopy]');
+  copy.addEventListener('click',async()=>{
+    const value=F.vv.filter(v=>!F.sel||F.sel.includes(v.ref)).map(v=>v.label+' — '+v.text).join('\n');
+    toastFn(await copyText(value)?'Copied':'Copy not allowed here');
+  });
   const bg = body.querySelector('.feelbgrow'); const bl = bg.previousElementSibling; (bl && bl.classList.contains('feellbl') ? bl : bg).insertAdjacentHTML('beforebegin', moods);
   if (F.adding) { const i = e.querySelector('#vsaddq'); if (i) setTimeout(() => { try { i.focus({ preventScroll: true }); } catch (x) {} }, 30); }
 }
@@ -926,7 +931,7 @@ async function openShared(r, fid, bg){
   if (bg && api && api.BACKGROUNDS.includes(bg)) {
     const card = e.querySelector('.sharedcard');
     card.dataset.sharedBg = bg;
-    const themes = { classic: ['#0a0c12', '#24283a'], 'grace-rose': ['#160d14', '#21131e'], 'radiant-crimson': ['#0a0a0c', '#3d101b'], campfire: ['#120d09', '#59260b'], stable: ['#140e0a', '#2a1c10'], heavens: ['#090d18', '#141c33'], 'still-waters': ['#0b1411', '#14241d'] };
+    const themes = { classic: ['#0a0c12', '#24283a'], 'grace-rose': ['#160d14', '#211d13'], 'radiant-crimson': ['#0a0a0c', '#3c2f11'], campfire: ['#120d09', '#4e3d16'], stable: ['#140e0a', '#2a1c10'], heavens: ['#090d18', '#141c33'], 'still-waters': ['#0b1411', '#14241d'] };
     if (themes[bg]) card.style.background = 'linear-gradient(135deg,' + themes[bg][0] + ',' + themes[bg][1] + ')';
     else {
       const mood = bg.replace(/-\d+$/, '');
@@ -961,7 +966,7 @@ function checkShared(){ const x = sharedFromHash(); if (!x) { lastShared = ''; r
 
 /* ---------- GET-THE-APP prompt (flags in store.js, both OFF by default) ---------- */
 let STORE = { android: { enabled: false, url: '' }, ios: { enabled: false, url: '' } };
-async function loadStore(){ try { const m = await import('./store.js?v=0.1.136-c0b94db1'); if (m.STORE) STORE = Object.assign(STORE, m.STORE); } catch (e) {} if (window.LW_STORE_TEST) STORE = window.LW_STORE_TEST; }
+async function loadStore(){ try { const m = await import('./store.js?v=0.1.136-b03f17e8'); if (m.STORE) STORE = Object.assign(STORE, m.STORE); } catch (e) {} if (window.LW_STORE_TEST) STORE = window.LW_STORE_TEST; }
 function platform(){ const ua = navigator.userAgent || ''; if (/android/i.test(ua)) return 'android'; if (/iphone|ipad|ipod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) return 'ios'; return ''; }
 function inApp(){ try { if (matchMedia('(display-mode: standalone)').matches || navigator.standalone === true) return true; } catch (e) {} return !!(window.LW_APP || window.LWNative || window.AndroidBridge || /LivingWordApp/i.test(navigator.userAgent || '')); }
 const GA_WEEK = 7 * 864e5;

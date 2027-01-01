@@ -269,8 +269,7 @@ export function applyTranslucent(force=false){
        setVar(e,'--lw-ink',rgba(candidate,1));setAttr(e,'data-lw-ink','');fg=candidate;
      }
    }
-   const shadow=lum(fg)>.3?'0 1px 2px rgba(0,0,0,.8),0 0 4px rgba(0,0,0,.55)':'0 0 2px rgba(255,250,238,.95),0 0 5px rgba(255,250,238,.85)';
-   setVar(e,'--lw-shadow',shadow);
+   e.style.removeProperty('--lw-shadow');
    setAttr(e,'data-lw-text','');
  }
 }

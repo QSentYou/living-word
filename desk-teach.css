@@ -69,7 +69,7 @@ body.lt-wordlooking .reader .v .t{cursor:help}
 .lt-two>*{min-width:0}
 .lt-dialog .lt-actions{margin-top:12px}
 .lt-dialog textarea{resize:vertical}
-.lt-error{color:var(--lw-red-letter);margin:6px 0}
+.lt-error{color:var(--lw-accent);margin:6px 0}
 .lt-error:empty{display:none}
 .lt-hr{border:0;border-top:1px solid var(--lw-border-subtle);margin:16px 0}
 .lt-word-list,.lt-dialog{overflow-wrap:anywhere}
@@ -82,15 +82,15 @@ body.lt-wordlooking .reader .v .t{cursor:help}
 .lt-checks li{display:flex;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--lw-surface-subtle)}
 .lt-checks .ok>span:first-child{color:var(--lw-success)}
 .lt-checks .warn>span:first-child{color:var(--lw-accent)}
-.lt-checks .bad>span:first-child{color:var(--lw-red-letter)}
+.lt-checks .bad>span:first-child{color:var(--lw-accent)}
 .lt-check-text{flex:1;min-width:0}
 .lt-check-text small{display:block;color:var(--lw-text-dim)}
 .lt-manual{display:flex;align-items:center;min-height:40px;gap:8px}
 #lt-clock{position:fixed;z-index:10005;right:12px;top:76px;width:min(340px,calc(100vw - 24px));max-height:calc(100dvh - 160px);overflow:auto;border-radius:12px;padding:12px}
 #lt-clock .lt-drawer-head h2{font-size:17px}
 .lt-clock-time{font:600 44px/1.15 var(--sans,sans-serif);text-align:center;font-variant-numeric:tabular-nums;color:var(--lw-accent-2)}
-#lt-clock.lt-warn .lt-clock-time{color:var(--lw-red-letter)}
-#lt-clock.lt-over .lt-clock-time{color:var(--lw-red-letter)}
+#lt-clock.lt-warn .lt-clock-time{color:var(--lw-accent)}
+#lt-clock.lt-over .lt-clock-time{color:var(--lw-accent)}
 #lt-clock-status{text-align:center;margin:4px 0 10px}
 .lt-minutes{display:inline-flex;align-items:center;gap:4px;font-size:13px}
 .lt-minutes input,.lt-time-row input{width:68px;box-sizing:border-box}

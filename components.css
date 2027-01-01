@@ -227,3 +227,72 @@ button:active, a.btn:active, .chip:active, .pill:active {
 .sp2-feel-groups{display:flex;flex-direction:column;gap:14px;margin:14px 0 18px}
 .sp2-fg-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .sp2-fg-grid .sp2-feel{width:100%;justify-content:center}
+
+@layer lw-visual{
+html body,html body *,html body *::before,html body *::after{
+ text-shadow:none!important;
+ -webkit-text-stroke-width:0;
+}
+html body #view :is(.h2votd,a.votd) :is(small,small *,q,q *,.votdt,.votdt *),
+html body :is([data-lw-text],.reader .v .t,.reader .v .t *),.lw-card,.lw-tile,.lw-chip,.lw-text,.lw-sec-head,.lw-rel-card{
+ text-shadow:var(--lw-text-shadow)!important;
+}
+html body .reader :is(.vn,.vnum),html body #sheet .scard > .sbody > .eyebrow,html body #sheet .pssheet .eyebrow{
+ color:var(--lw-accent)!important;-webkit-text-fill-color:var(--lw-accent)!important;
+ text-shadow:none!important;filter:none!important;animation:none!important;
+}
+html body .reader .vn{border-color:var(--lw-border)!important;box-shadow:none!important;filter:none!important;}
+html body #sheet .scard{border-color:var(--lw-border)!important;box-shadow:var(--lw-shadow)!important;filter:none!important;}
+html body .reader .v .rl,html body .reader .v .rl *{color:var(--lw-red-letter)!important;-webkit-text-fill-color:var(--lw-red-letter)!important;}
+
+html body #view .reader .rbar.rbar-compact{
+ display:flex!important;justify-content:flex-end!important;align-items:center!important;
+ padding:0!important;margin:0 0 4px!important;min-height:40px!important;border:0!important;background:transparent!important;
+}
+html body #view .reader .rbar-compact::before,html body #view .reader .rbar-compact::after{content:none!important;display:none!important;}
+html body #view .reader .rbar-compact button.rtools-toggle{
+ display:inline-flex!important;align-items:center!important;justify-content:flex-end!important;gap:5px!important;
+ flex:0 0 auto!important;width:auto!important;min-width:40px!important;max-width:max-content!important;
+ height:40px!important;min-height:40px!important;margin:0 0 0 auto!important;padding:0 4px!important;
+ border:0!important;border-radius:var(--lw-radius-sm)!important;background:transparent!important;background-image:none!important;
+ box-shadow:none!important;color:var(--lw-accent)!important;-webkit-text-fill-color:var(--lw-accent)!important;
+ font:500 12px/1 var(--lw-sans)!important;letter-spacing:normal!important;text-transform:none!important;
+}
+html body #view .reader .rbar-compact button.rtools-toggle svg{width:var(--lw-icon-size)!important;height:var(--lw-icon-size)!important;flex:none;fill:none;stroke:currentColor;stroke-width:1.5;}
+html body #view .reader .rbar-compact button.rtools-toggle:active{box-shadow:0 0 10px var(--lw-accent-glow)!important;}
+
+html body #sheet .sbody > .lw-popup-actions,
+html body #vprev .lw-quick .lw-popup-actions{
+ display:flex!important;flex-flow:row nowrap!important;align-items:center!important;justify-content:flex-start!important;
+ gap:8px!important;position:sticky!important;bottom:0!important;margin:12px 0 0!important;padding:4px 0!important;
+ border-top:1px solid var(--lw-border-subtle)!important;
+}
+html body #sheet .lw-popup-actions[hidden]{display:none!important;}
+html body #sheet .lw-popup-actions > button,
+html body #vprev .lw-quick .lw-popup-actions > button{
+ display:inline-flex!important;align-items:center!important;justify-content:center!important;
+ flex:0 0 40px!important;box-sizing:border-box!important;width:40px!important;min-width:40px!important;max-width:40px!important;
+ height:40px!important;min-height:40px!important;max-height:40px!important;margin:0!important;padding:0!important;
+ background:transparent!important;background-image:none!important;border:0!important;box-shadow:none!important;
+ color:var(--lw-accent)!important;-webkit-text-fill-color:var(--lw-accent)!important;
+}
+html body :is(#sheet,#vprev) .lw-popup-actions > button[hidden]{display:none!important;}
+html body :is(#sheet,#vprev) .lw-popup-actions :is(.dk-toggle,[data-lw-action="desk"],[data-desk-ref]){order:0!important;}
+html body :is(#sheet,#vprev) .lw-popup-actions :is([data-lw-action="bookmark"],[data-lw-bookmark],[data-lw-entity-bookmark],[data-a="mark"]){order:1!important;}
+html body :is(#sheet,#vprev) .lw-popup-actions :is([data-lw-action="note"],[data-lw-note],[data-ps-note]){order:2!important;}
+html body :is(#sheet,#vprev) .lw-popup-actions [data-lw-share]{order:3!important;}
+html body :is(#sheet,#vprev) .lw-popup-actions svg{
+ width:var(--lw-icon-size)!important;height:var(--lw-icon-size)!important;min-width:var(--lw-icon-size)!important;max-width:var(--lw-icon-size)!important;
+ min-height:var(--lw-icon-size)!important;max-height:var(--lw-icon-size)!important;flex:none!important;
+}
+html body :is(#sheet,#vprev) .lw-popup-actions .lw-save-icon{display:inline-flex!important;align-items:center!important;justify-content:center!important;width:var(--lw-icon-size)!important;height:var(--lw-icon-size)!important;}
+html body :is(#sheet,#vprev) .lw-popup-actions [data-lw-share] svg{fill:none!important;stroke:currentColor!important;stroke-width:1.5!important;stroke-linecap:round!important;}
+html body :is(#sheet,#vprev) .lw-popup-actions > button:active{box-shadow:0 0 10px var(--lw-accent-glow)!important;}
+html body .vs-copy-text{min-height:40px!important;margin:4px 0 8px!important;color:var(--lw-accent)!important;}
+html body :is(#sheet,#vprev) .lw-popup-actions svg text.lw-desk-letter{font-size:24px!important;}
+html body #sheet .psnote .psok svg{width:var(--lw-icon-size)!important;height:var(--lw-icon-size)!important;min-width:var(--lw-icon-size)!important;max-width:var(--lw-icon-size)!important;min-height:var(--lw-icon-size)!important;max-height:var(--lw-icon-size)!important;}
+html body .lw-prayer-more{margin:8px 0 0!important;}
+html body .lw-prayer-more > summary{display:flex!important;align-items:center;min-height:40px;width:max-content;color:var(--lw-accent);cursor:pointer;list-style:none;}
+html body .lw-prayer-more > summary::-webkit-details-marker{display:none;}
+html body .lw-prayer-more > button{display:block;min-height:40px;padding:4px 0;border:0;background:transparent;box-shadow:none;color:var(--lw-accent);text-decoration:underline;text-align:left;}
+}

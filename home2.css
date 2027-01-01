@@ -16,7 +16,7 @@ html.ht-scenes:has(.h2e) #htbg{opacity:0;visibility:hidden}
 @keyframes h2drift{from{transform:scale(1.04) translate3d(-1.2%,0,0)}to{transform:scale(1.12) translate3d(1.4%,-1.6%,0)}}
 .h2fx{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;mix-blend-mode:screen}
 .h2scrim{position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,var(--lw-scrim) 0%,var(--lw-surface) 22%,var(--lw-surface) 40%,var(--lw-scrim) 72%,var(--lw-bg) 100%)}
-.h2brand{position:absolute;left:0;right:0;top:calc(14px + env(safe-area-inset-top));text-align:center;pointer-events:none;text-shadow:0 1px 3px var(--lw-bg),0 0 14px var(--lw-bg)}
+.h2brand{position:absolute;left:0;right:0;top:calc(14px + env(safe-area-inset-top));text-align:center;pointer-events:none;text-shadow:var(--lw-text-shadow)}
 .h2brand .eyebrow{margin:0;font-family:var(--sans);font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--lw-accent-2)}
 .h2brand h1{margin:2px 0 0;font-size:30px;font-weight:400;color:var(--lw-text);letter-spacing:.02em}
 .h2brand small{display:block;margin-top:2px;font-family:var(--sans);font-size:11px;letter-spacing:.12em;color:var(--lw-text-dim)}
@@ -54,7 +54,7 @@ html.ht-scenes:has(.h2e) #htbg{opacity:0;visibility:hidden}
 .h2col img{width:100%;height:100%;object-fit:cover;object-position:center 18%}
 .h2tg{position:absolute;inset:0;background:linear-gradient(180deg,var(--lw-surface) 20%,var(--lw-bg) 100%)}
 .h2tt{position:absolute;left:10px;right:8px;bottom:7px}
-.h2tt b{display:block;font-weight:400;font-size:17px;color:var(--lw-accent-2);text-shadow:0 1px 3px var(--lw-bg)}
+.h2tt b{display:block;font-weight:400;font-size:17px;color:var(--lw-accent-2);text-shadow:var(--lw-text-shadow)}
 .h2tt small{display:block;font-family:var(--sans);font-size:11px;color:var(--lw-text-dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .h2tile:active,.h2tile:focus-visible{box-shadow:0 0 0 1px var(--lw-border-strong),0 0 18px var(--lw-border)}
 .h2anim .h2tile:active>img,.h2anim .h2tile:active .h2col{transform:scale(1.05)}

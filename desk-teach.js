@@ -1,6 +1,6 @@
 /* Living Word — Reader and teaching tools for Study Desk. All data stays on this device. */
-import { deskUI } from './desk2.js?v=0.1.136-c0b94db1';
-import { localDate, formatDate, loadPassage, joinPassage, scriptureRef, fillTokens, validFill, emitStudy, prepareOutput, notesFor } from './desk-common.js?v=0.1.136-c0b94db1';
+import { deskUI } from './desk2.js?v=0.1.136-b03f17e8';
+import { localDate, formatDate, loadPassage, joinPassage, scriptureRef, fillTokens, validFill, emitStudy, prepareOutput, notesFor } from './desk-common.js?v=0.1.136-b03f17e8';
 
 let C = null, getState = null, saveState = null;
 let reader = null;

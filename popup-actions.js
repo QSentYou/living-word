@@ -1,5 +1,5 @@
 /* Study Desk and bookmark controls belong only in pop-ups and detail sheets. */
-import { loadPassage, joinPassage } from './desk-common.js?v=0.1.136-c0b94db1';
+import { loadPassage, joinPassage } from './desk-common.js?v=0.1.136-b03f17e8';
 
 let C,api;
 const TOGGLES='button[data-desk-ref],button[data-lw-bookmark],button[data-dkadd],button[data-ps-xref],button[data-ps-desk],button[data-wl-desk],button[data-lw-entity-bookmark],button.lwsg-add,button.xrdk,[data-a="mark"],[data-lw-action="desk"],[data-lw-action="bookmark"]';
@@ -69,6 +69,26 @@ function sceneMenu(cite,data){
  }
  b._lwPopup=data;b.setAttribute('data-lw-popup',data.ref);
 }
+const SHARE_SVG='<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="18" cy="5" r="2.6"/><circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="19" r="2.6"/><path d="M8.3 10.7l7.4-4.4M8.3 13.3l7.4 4.4"/></svg>';
+function mergeVerseActions(scope,row){
+ if(!scope||!row)return;
+ const main=scope.querySelector('.psacts');
+ const legacy=main||[...scope.querySelectorAll(':scope > .row')].find(r=>r.querySelector('[data-vshare]'));
+ if(!legacy)return;
+ const original=legacy.querySelector('[data-vshare]');
+ if(original){
+   const current=row.querySelector('[data-lw-share]');
+   original.className='lw-share-toggle';
+   original.setAttribute('data-lw-share','');
+   original.setAttribute('aria-label','Share this verse');original.title='Share this verse';
+   original.removeAttribute('style');original.removeAttribute('data-lw-surface');
+   original.innerHTML='<span class="lw-save-icon" aria-hidden="true">'+SHARE_SVG+'</span>';
+   if(current)current.replaceWith(original);else row.appendChild(original);
+ }
+ legacy.querySelectorAll('[data-a="copy"]').forEach(b=>b.remove());
+ if(legacy!==main&&!legacy.querySelector('[data-a="copy"],[data-vshare]')&&!legacy.textContent.trim()){legacy.querySelectorAll('button').forEach(b=>b.remove());}
+ if(!legacy.querySelector('button,a[href]'))legacy.remove();
+}
 function actionRow(data,scope){
  const row=document.createElement('div');row.className='lw-popup-actions';row.setAttribute('role','group');row.setAttribute('aria-label','Actions');
  const ref=data.ref;
@@ -92,6 +112,13 @@ function actionRow(data,scope){
  if(!scope||!scope.querySelector('#note,.psnote textarea,textarea[data-note],textarea[data-lw-note-field],[data-lw-note-editor]')){
    row.appendChild(api.create('note',entity(ref)?ref:key));
  }
+ if(key&&!entity(ref)){
+   const share=document.createElement('button');share.type='button';
+   share.className='lw-share-toggle';share.setAttribute('data-vshare',ref);share.setAttribute('data-lw-share','');
+   share.setAttribute('aria-label','Share this verse');share.title='Share this verse';
+   share.innerHTML='<span class="lw-save-icon" aria-hidden="true">'+SHARE_SVG+'</span>';
+   row.appendChild(share);
+ }
  row._lwData=data;
  return row;
 }
@@ -103,6 +130,7 @@ function decorateExisting(scope,mode){
  let row=scope.querySelector('.lw-popup-actions');
  if(row){
    if(inlineNote(scope))row.querySelectorAll('[data-lw-note]').forEach(n=>n.remove());
+   if(scope.matches('#sheet .sbody')||scope.closest('#sheet'))mergeVerseActions(scope,row);
    return;
  }
  let data=null,anchor=null,primary=[];
@@ -163,6 +191,7 @@ function decorateExisting(scope,mode){
  }else if(mode==='person')scope.appendChild(row);
  else if(anchor)anchor.insertAdjacentElement('afterend',row);
  else scope.appendChild(row);
+ if(scope.matches('#sheet .sbody')||scope.closest('#sheet'))mergeVerseActions(scope,row);
 }
 function allowedProfileSave(t){return false;}
 function decorateProfileSaves(){

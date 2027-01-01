@@ -87,7 +87,7 @@
     return sprite('petal', 48, function (g) {
       g.scale(1.7, 1.7);
       var grd = g.createRadialGradient(-2, -2, 1, 0, 0, 10);
-      grd.addColorStop(0, '#fff4f6'); grd.addColorStop(0.55, '#f6c9d4'); grd.addColorStop(1, '#d98aa0');
+      grd.addColorStop(0, '#fff4f6'); grd.addColorStop(0.55, '#f6e9c9'); grd.addColorStop(1, '#d9c18a');
       g.fillStyle = grd;
       g.beginPath(); g.moveTo(-8, 1);
       g.bezierCurveTo(-8, -7, -2, -10, 0, -7);
@@ -520,7 +520,7 @@
       var n = Math.ceil(len / pitch) + 1;
       // backing glow along the root
       ctx.save();
-      ctx.fillStyle = edgeGradient(ctx, q, side, [[0, 'rgba(160,40,8,.55)'], [0.6, 'rgba(120,30,6,.18)'], [1, 'rgba(120,30,6,0)']]);
+      ctx.fillStyle = edgeGradient(ctx, q, side, [[0, 'rgba(160,114,8,0.55)'], [0.6, 'rgba(120,86,6,0.18)'], [1, 'rgba(120,30,6,0)']]);
       ctx.fillRect(q.x, q.y, q.w, q.h);
       ctx.globalCompositeOperation = 'lighter';
       for (var i = 0; i < n; i++) {
@@ -547,7 +547,7 @@
             ctx.quadraticCurveTo(c + ww * 0.9, outer + sgn * hh * 0.55, c + ww, outer);
           }
           ctx.closePath();
-          ctx.fillStyle = L === 0 ? 'rgba(220,60,12,.75)' : L === 1 ? 'rgba(255,140,30,.8)' : 'rgba(255,226,140,.9)';
+          ctx.fillStyle = L === 0 ? 'rgba(220,158,12,0.75)' : L === 1 ? 'rgba(255,140,30,.8)' : 'rgba(255,226,140,.9)';
           ctx.fill();
         }
       }

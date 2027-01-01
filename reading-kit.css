@@ -11,7 +11,7 @@
 .jy-player .rk-moved{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .rk-dup{display:none!important}
 /* gold-ink verse reveal */
-@keyframes rkInk{0%{text-shadow:0 0 14px var(--lw-border-strong),0 0 2px var(--lw-accent);color:var(--lw-accent-2)}100%{text-shadow:none}}
+@keyframes rkInk{0%{text-shadow:var(--lw-text-shadow);color:var(--lw-accent-2)}100%{text-shadow:none}}
 .rk-ink{animation:rkInk 560ms ease-out 1}
 @media (prefers-reduced-motion:reduce){.rk-ink{animation:none}}
 /* chips */
@@ -33,14 +33,14 @@ a.votd.rk-votdcard .rk-votdbg{position:absolute;inset:0;z-index:-3;display:block
 a.votd.rk-votdcard .rk-votdbg img{width:100%;height:100%;object-fit:cover;display:block}
 a.votd.rk-votdcard .rk-fxhost{position:absolute;inset:0;z-index:-2;border:0;border-radius:0;min-height:0;aspect-ratio:auto;background:none;pointer-events:none}
 a.votd.rk-votdcard::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse 70% 80% at 50% 50%,var(--lw-scrim) 0%,var(--lw-scrim) 60%,var(--lw-surface) 100%)}
-a.votd.rk-votdcard .votdt,a.votd.rk-votdcard small{color:var(--lw-text);text-shadow:0 1px 2px var(--lw-bg)}
+a.votd.rk-votdcard .votdt,a.votd.rk-votdcard small{color:var(--lw-text);text-shadow:var(--lw-text-shadow)}
 html[data-color-mode="light"] a.votd.rk-votdcard,html[data-color-mode="light"] a.votd.rk-votdcard .votdt,html[data-color-mode="light"] a.votd.rk-votdcard small{color:var(--lw-text)}
 /* feelings header */
 #lwfeel .feelhd.rk-head{aspect-ratio:5/1;min-height:110px;align-items:center;border-radius:0;border:0}
 #lwfeel .feelhd.rk-head>picture{position:absolute;inset:0;z-index:-3}
 #lwfeel .feelhd.rk-head h2{color:var(--lw-text)}
 /* journey path seals */
-.rk-path .jy-step .jy-num.rk-seal{background:radial-gradient(circle at 35% 30%,var(--lw-accent-2),var(--lw-red-letter) 60%,var(--lw-bg-elev));border:1px solid var(--lw-accent-2);box-shadow:inset 0 0 0 2px var(--lw-surface),0 1px 3px var(--lw-scrim);color:var(--lw-bg-elev);overflow:hidden;border-radius:50%}
+.rk-path .jy-step .jy-num.rk-seal{background:radial-gradient(circle at 35% 30%,var(--lw-accent-2),var(--lw-accent) 60%,var(--lw-bg-elev));border:1px solid var(--lw-accent-2);box-shadow:inset 0 0 0 2px var(--lw-surface),0 1px 3px var(--lw-scrim);color:var(--lw-bg-elev);overflow:hidden;border-radius:50%}
 .rk-path .jy-num.rk-seal img{width:70%;height:70%;object-fit:contain;mix-blend-mode:multiply;opacity:.85}
 .rk-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .jy-step .jy-num{position:relative}
@@ -66,7 +66,7 @@ button.phtag{cursor:pointer}
 .gp-links{text-align:center;margin:6px 0}
 .gp-link{background:none;border:0;color:var(--lw-accent);font:500 14px/1.2 system-ui,sans-serif;min-height:44px;padding:0 14px;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 .gp-amen{position:fixed;inset:0;z-index:90;display:grid;place-content:center;justify-items:center;gap:8px;pointer-events:none;background:var(--lw-scrim)}
-.gp-amen span{font-size:56px;color:var(--lw-accent-2);text-shadow:0 0 18px var(--lw-accent-2),0 0 40px var(--lw-accent);animation:gpAmen 1000ms ease-out both}
+.gp-amen span{font-size:56px;color:var(--lw-accent-2);text-shadow:var(--lw-text-shadow);animation:gpAmen 1000ms ease-out both}
 .gp-amen small{color:var(--lw-accent-2);font:500 14px system-ui,sans-serif}
 @keyframes gpAmen{0%{opacity:0;transform:scale(.92)}30%{opacity:1;transform:scale(1)}100%{opacity:1}}
 @media (prefers-reduced-motion:reduce){.gp-amen span{animation:none}}
@@ -80,7 +80,7 @@ button.phtag{cursor:pointer}
 .pt-tile[disabled]{opacity:.55;cursor:default}
 .ach-rw-always{display:inline-flex;align-items:center;min-height:40px;padding:0 12px;border-radius:999px;border:1px solid var(--lw-border);color:var(--lw-accent-2);font:600 13px system-ui,sans-serif}
 /* BER-R1-005 flame preview animation */
-.ach-fx-prev[data-fx="ambience-flame"].play i{background:radial-gradient(circle,var(--lw-accent-2) 0 2px,transparent 3px) 10% 80%/14px 14px,radial-gradient(circle,var(--lw-red-letter) 0 2px,transparent 3px) 90% 70%/16px 16px,radial-gradient(circle,var(--lw-accent-2) 0 1.5px,transparent 3px) 50% 90%/12px 12px;animation:achFlamePrev 1.2s ease-out infinite}
+.ach-fx-prev[data-fx="ambience-flame"].play i{background:radial-gradient(circle,var(--lw-accent-2) 0 2px,transparent 3px) 10% 80%/14px 14px,radial-gradient(circle,var(--lw-accent) 0 2px,transparent 3px) 90% 70%/16px 16px,radial-gradient(circle,var(--lw-accent-2) 0 1.5px,transparent 3px) 50% 90%/12px 12px;animation:achFlamePrev 1.2s ease-out infinite}
 @keyframes achFlamePrev{0%{opacity:.2;transform:translateY(6px)}40%{opacity:1}100%{opacity:0;transform:translateY(-10px)}}
 .ach-fx-prev[data-fx="ambience-flame"].play span{animation:achFlameGlow 1.2s ease-in-out infinite}
 @keyframes achFlameGlow{0%,100%{opacity:.55}50%{opacity:1}}
@@ -136,7 +136,7 @@ html body section.profile a.pfl{display:inline-block;min-width:40px;min-height:4
 .nvrail span{position:relative}
 /* Light-mode legibility of reading-kit text */
 html:root:root:root[data-color-mode="light"] body #view .rk-head .rk-copy,
-html:root:root:root[data-color-mode="light"] body #view .rk-head .rk-copy :is(h1,h2,h3,p,span,small,div,b,strong){color:var(--lw-text-strong)!important;-webkit-text-fill-color:var(--lw-text-strong)!important;text-shadow:0 1px 3px var(--lw-bg),0 0 8px var(--lw-bg)!important}
+html:root:root:root[data-color-mode="light"] body #view .rk-head .rk-copy :is(h1,h2,h3,p,span,small,div,b,strong){color:var(--lw-text-strong)!important;-webkit-text-fill-color:var(--lw-text-strong)!important;text-shadow:var(--lw-text-shadow)!important}
 html:root:root:root[data-color-mode="light"] body #view .rk-chip,
 html:root:root:root[data-color-mode="light"] body #view .rk-chip small,
 html:root:root:root[data-color-mode="light"] body #view .rk-prompt :is(.rk-plabel,.rk-pref),
@@ -160,7 +160,7 @@ body:not(.playing) #bugbtn:not(.bug-docked),body.shon:not(.playing) #bugbtn{disp
 
 /* Next release: Inspector fixes */
 html:root:root:root:root:root[data-color-mode="light"] body #view a.votd.rk-votdcard,
-html:root:root:root:root:root[data-color-mode="light"] body #view a.votd.rk-votdcard :is(q,.votdt,small,cite,span:not(.rk-fxhost):not(.rk-votdbg):not(.rk-fx)){color:var(--lw-text-strong)!important;-webkit-text-fill-color:var(--lw-text-strong)!important;text-shadow:0 1px 2px var(--lw-bg),0 0 3px var(--lw-bg)!important}
+html:root:root:root:root:root[data-color-mode="light"] body #view a.votd.rk-votdcard :is(q,.votdt,small,cite,span:not(.rk-fxhost):not(.rk-votdbg):not(.rk-fx)){color:var(--lw-text-strong)!important;-webkit-text-fill-color:var(--lw-text-strong)!important;text-shadow:var(--lw-text-shadow)!important}
 html:root[data-color-mode="light"] body #view a.votd.rk-votdcard::after{background:linear-gradient(90deg,var(--lw-bg),var(--lw-scrim))}
 html body #view span.tl2side.prev.empty,html body #view span.tl2side.empty{cursor:default;pointer-events:none}
 html:root:root body #view a.h2tile[href="#/prayer-hymns"] img{object-position:50% 30%!important}

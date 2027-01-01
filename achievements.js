@@ -1,5 +1,5 @@
-import { recordExpansion, evaluateExpansion, backfillExpansion, readerBegin, readerRendered, clearExpansionCache, parseRef, testament } from './ach-expansion.js?v=0.1.136-c0b94db1';
-import * as ENT from './ent.js?v=0.1.136-c0b94db1';
+import { recordExpansion, evaluateExpansion, backfillExpansion, readerBegin, readerRendered, clearExpansionCache, parseRef, testament } from './ach-expansion.js?v=0.1.136-b03f17e8';
+import * as ENT from './ent.js?v=0.1.136-b03f17e8';
 /* Living Word — Achievements & Cosmetic FX Unlocks (offline, localStorage only) */
 /* RC test mode: set emberAlwaysOn to false to restore the achievement unlock gate. */
 window.lw = window.lw || {};

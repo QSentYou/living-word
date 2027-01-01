@@ -88,16 +88,16 @@
 /* Reader Ambience & FX layers (transform & opacity only, never blocks taps) */
 #ach-ambience{position:fixed;inset:0;z-index:5;pointer-events:none;opacity:0;transition:opacity .6s ease}
 #ach-ambience.on{opacity:1}
-.ach-candle-veil{position:fixed;inset:0;z-index:4;pointer-events:none;background:radial-gradient(ellipse at 50% 42%,var(--lw-danger-soft) 44%,var(--lw-danger-soft) 82%,var(--lw-surface) 100%);opacity:0;animation:achCandle 5.5s ease-in-out infinite}
+.ach-candle-veil{position:fixed;inset:0;z-index:4;pointer-events:none;background:radial-gradient(ellipse at 50% 42%,var(--lw-accent-soft) 44%,var(--lw-accent-soft) 82%,var(--lw-surface) 100%);opacity:0;animation:achCandle 5.5s ease-in-out infinite}
 @keyframes achCandle{0%,100%{opacity:.58;transform:scale(1)}35%{opacity:.82;transform:scale(1.01)}65%{opacity:.66;transform:scale(1.005)}}
 
 .ach-flame-turn{position:fixed;inset:0;z-index:60;pointer-events:none;overflow:hidden;contain:strict;opacity:0;animation:achFlameTurn 520ms ease-out forwards}
 .ach-flame-edge{position:absolute;overflow:hidden;pointer-events:none;contain:strict}
-.ach-flame-l{background:linear-gradient(90deg,var(--lw-red-letter) 0,var(--lw-red-letter) 1px,var(--lw-red-letter) 2px,var(--lw-danger-soft) 45%,transparent 100%)}
-.ach-flame-r{background:linear-gradient(270deg,var(--lw-red-letter) 0,var(--lw-red-letter) 1px,var(--lw-red-letter) 2px,var(--lw-danger-soft) 45%,transparent 100%)}
-.ach-flame-t{background:linear-gradient(180deg,var(--lw-red-letter) 0,var(--lw-red-letter) 1px,var(--lw-red-letter) 2px,var(--lw-danger-soft) 45%,transparent 100%)}
-.ach-flame-b{background:linear-gradient(0deg,var(--lw-red-letter) 0,var(--lw-red-letter) 1px,var(--lw-red-letter) 2px,var(--lw-danger-soft) 45%,transparent 100%)}
-.ach-flame-edge .ach-ember{position:absolute;display:block;border-radius:50%;background:radial-gradient(circle,var(--lw-accent-2) 0,var(--lw-red-letter) 24%,var(--lw-danger-soft) 45%,transparent 72%);opacity:0;animation:achEmber 520ms linear forwards}
+.ach-flame-l{background:linear-gradient(90deg,var(--lw-accent) 0,var(--lw-accent) 1px,var(--lw-accent) 2px,var(--lw-accent-soft) 45%,transparent 100%)}
+.ach-flame-r{background:linear-gradient(270deg,var(--lw-accent) 0,var(--lw-accent) 1px,var(--lw-accent) 2px,var(--lw-accent-soft) 45%,transparent 100%)}
+.ach-flame-t{background:linear-gradient(180deg,var(--lw-accent) 0,var(--lw-accent) 1px,var(--lw-accent) 2px,var(--lw-accent-soft) 45%,transparent 100%)}
+.ach-flame-b{background:linear-gradient(0deg,var(--lw-accent) 0,var(--lw-accent) 1px,var(--lw-accent) 2px,var(--lw-accent-soft) 45%,transparent 100%)}
+.ach-flame-edge .ach-ember{position:absolute;display:block;border-radius:50%;background:radial-gradient(circle,var(--lw-accent-2) 0,var(--lw-accent) 24%,var(--lw-accent-soft) 45%,transparent 72%);opacity:0;animation:achEmber 520ms linear forwards}
 @keyframes achFlameTurn{0%{opacity:0}12%{opacity:.5}27%{opacity:.42}38%{opacity:.48}100%{opacity:0}}
 @keyframes achEmber{0%{opacity:.3;transform:translate3d(0,4px,0) scale(.7)}18%{opacity:1;transform:translate3d(0,2px,0) scale(1)}36%{opacity:.45;transform:translate3d(0,0,0) scale(.85)}55%{opacity:.9;transform:translate3d(0,-2px,0) scale(1)}100%{opacity:0;transform:translate3d(0,-5px,0) scale(.6)}}
 

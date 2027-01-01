@@ -13,7 +13,7 @@ html body .nvpage a.xclose.nvx{background:transparent!important;border:0!importa
 .nvflabel{margin:6px 0 4px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--lw-accent)}
 .nvfcards{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scroll-snap-type:x proximity}
 .nvfcard{flex:0 0 104px;height:72px;border-radius:10px;background-size:cover;background-position:center;border:1px solid var(--lw-border);display:flex;align-items:flex-end;padding:6px 8px;box-sizing:border-box;text-decoration:none;scroll-snap-align:start}
-.nvfcard span{color:var(--lw-text);font-size:13px;font-weight:600;text-shadow:0 1px 3px var(--lw-bg)}
+.nvfcard span{color:var(--lw-text);font-size:13px;font-weight:600;text-shadow:var(--lw-text-shadow)}
 .nvcats{display:flex;gap:4px;overflow-x:auto;margin:8px 0 4px;padding-bottom:2px;scrollbar-width:none}
 .nvcat{flex:0 0 auto;min-height:40px;padding:6px 10px;border:0;border-bottom:2px solid transparent;background:transparent;color:var(--lw-accent);font-size:13px;white-space:nowrap;cursor:pointer}
 .nvcat.on{color:var(--lw-accent-2);border-bottom-color:var(--lw-accent)}

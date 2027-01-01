@@ -43,7 +43,7 @@ export function drawLoopFx(c, S, tl){
         c.beginPath(); c.arc(x0 * W, y0 * H * 0.7, (0.8 + sz * 1.4) * k, 0, TAU); c.fill();
       } else if (fx === 'petals') {
         const y = ((y0 + u * sp) % 1) * (H + 30) - 15, x = x0 * W + Math.sin(TAU * (u * sp + ph)) * 30 * k;
-        c.save(); c.translate(x, y); c.rotate(TAU * (u * sp + ph)); c.fillStyle = 'rgba(232,150,166,0.55)'; c.beginPath(); c.ellipse(0, 0, (5 + sz * 4) * k, (3 + sz * 2) * k, 0, 0, TAU); c.fill(); c.restore();
+        c.save(); c.translate(x, y); c.rotate(TAU * (u * sp + ph)); c.fillStyle = 'rgba(232,207,150,0.55)'; c.beginPath(); c.ellipse(0, 0, (5 + sz * 4) * k, (3 + sz * 2) * k, 0, 0, TAU); c.fill(); c.restore();
       } else {
         const up = fx === 'embers' || fx === 'dust';
         const y = ((y0 - u * sp * (fx === 'embers' ? 1 : 0.5)) % 1 + 1) % 1 * (H + 20) - 10, x = x0 * W + Math.sin(TAU * (u * sp + ph)) * 18 * k;

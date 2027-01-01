@@ -1,5 +1,5 @@
 /* Timeline redesign (focus view). Uses only data/timeline-events.json, data/chrono.json, existing cited data and existing art. */
-import {loadRoles,roleOfPerson,roleBadge,roleText} from './familytree.js?v=0.1.136-c0b94db1';
+import {loadRoles,roleOfPerson,roleBadge,roleText} from './familytree.js?v=0.1.136-b03f17e8';
 let C=null,D=null,EV=[],ERAS=[],THB={},PLACES={},TREE={},CAT={},PE={},BATTLES=[],NOTES=[],OUTLINES={},BOOKS={},KJV={};
 const E=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;','\'':'&#39;'}[c]));
 const RM=matchMedia('(prefers-reduced-motion: reduce)');
@@ -8,7 +8,7 @@ const opt=(u,d)=>j(u).catch(()=>d);
 const yr=y=>y>0?y+' BC':(1-y)+' AD';
 const X0=4030,X1=-110;
 const ERA_SHORT={primeval:'Creation','patriarchs':'Patriarchs','egypt-exodus':'Exodus',judges:'Judges','united-kingdom':'Kingdom','divided-kingdom':'Divided Kingdom',exile:'Exile','return':'Return',intertestamental:'Intertestamental','life-of-christ':'Christ','early-church':'Early Church'};
-const ERA_TINT={primeval:'#6b552b',patriarchs:'#3f604b','egypt-exodus':'#78502f',judges:'#654b62','united-kingdom':'#765d2c','divided-kingdom':'#70423d',exile:'#3c5270',return:'#376466',intertestamental:'#53516c','life-of-christ':'#7b6034','early-church':'#45604a'};
+const ERA_TINT={primeval:'#6b552b',patriarchs:'#3f604b','egypt-exodus':'#78502f',judges:'#655d4b','united-kingdom':'#765d2c','divided-kingdom':'#70613d',exile:'#3c5270',return:'#376466',intertestamental:'#53516c','life-of-christ':'#7b6034','early-church':'#45604a'};
 const BANNED=/\b(characters?|pastor|preach\w*|present)\b/i;
 function parseRef(r){const m=String(r||'').match(/^([1-3]?[A-Za-z]+)[.\/](\d+)(?:[.\/:](\d+))?(?:[-–](\d+))?/);if(!m)return null;const v=+(m[3]||1);return{b:m[1],c:+m[2],v,w:+(m[4]||m[3]||200)}}
 function overlap(a,b){const p=parseRef(a),q=parseRef(b);return !!(p&&q&&p.b===q.b&&p.c===q.c&&p.v<=q.w&&p.w>=q.v)}

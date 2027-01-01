@@ -884,6 +884,8 @@ document.addEventListener('input', e => {
 function injectVerseActions() {
   document.querySelectorAll('[data-vshare]').forEach(btn => {
     if (btn.parentElement.querySelector('[data-ph-attach]')) return;
+    const actionRow=btn.closest('.lw-popup-actions');
+    if(actionRow&&actionRow.parentElement.querySelector('[data-ph-attach]'))return;
     const key = btn.dataset.vshare;
     const label = key.split('.').slice(0, 3).join('.');
     const a = document.createElement('button');
@@ -898,6 +900,15 @@ function injectVerseActions() {
     h.dataset.phHymns = label;
     h.textContent = 'Hymns on this verse';
     a.insertAdjacentElement('afterend', h);
+    if(actionRow){
+      const more=document.createElement('details');
+      more.className='lw-prayer-more';
+      const summary=document.createElement('summary');
+      summary.textContent='⋯ more';
+      more.append(summary,a,h);
+      a.className=h.className='lw-link';
+      actionRow.insertAdjacentElement('beforebegin',more);
+    }
   });
 }
 function injectFeelings() {

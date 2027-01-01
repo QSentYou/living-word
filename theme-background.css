@@ -112,7 +112,7 @@ html:root:root[data-app-theme] #view .h2amb{display:none!important;}
 /* Solid, readable Home title in dark themes. */
 html:root:root[data-app-theme][data-color-mode="dark"] #view .hh2 .h2brand h1{
  background:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;
- color:var(--lw-text-strong)!important;-webkit-text-fill-color:var(--lw-text-strong)!important;text-shadow:0 1px 3px var(--lw-bg),0 0 12px var(--lw-bg)!important;
+ color:var(--lw-text-strong)!important;-webkit-text-fill-color:var(--lw-text-strong)!important;text-shadow:var(--lw-text-shadow)!important;
 }
 
 /* Readable hub, People and settings cards in both modes. */
@@ -287,23 +287,23 @@ html:root:root[data-app-theme] body #view [data-theme-surface="card"]:is(.pcstil
 }
 html:root:root[data-app-theme] body #view [data-theme-surface]{
  --surface-text-shadow:0 1px 2px var(--surface-color,var(--bg)),0 0 3px var(--surface-color,var(--bg));
- text-shadow:var(--surface-text-shadow);
+ text-shadow:var(--lw-text-shadow);
 }
 html:root:root:root[data-app-theme][data-color-mode] body #view [data-theme-surface="card"],
 html:root:root:root[data-app-theme][data-color-mode] body #view [data-theme-surface="card"] *,
 html:root:root:root[data-app-theme][data-color-mode] body #view [data-theme-surface="nested"],
 html:root:root:root[data-app-theme][data-color-mode] body #view [data-theme-surface="nested"] *{
- text-shadow:var(--surface-text-shadow)!important;
+ text-shadow:var(--lw-text-shadow)!important;
 }
 html:root:root[data-app-theme] body #view [data-theme-surface="art"] .h2tt{
- text-shadow:0 1px 3px var(--lw-bg),0 0 5px var(--lw-bg),0 0 9px var(--lw-bg);
+ text-shadow:var(--lw-text-shadow);
 }
 
 /* Local scrims strengthen text where needed without making the whole card opaque. */
 html:root:root:root:root[data-app-theme]:not([data-surface-text-original]) body #view [data-surface-text-scrim]:not(.hh2 a.votd *){
  background:color-mix(in srgb,var(--surface-local-scrim,var(--surface-color,var(--bg))) 94%,transparent)!important;
  border-radius:6px;-webkit-box-decoration-break:clone;box-decoration-break:clone;
- text-shadow:0 0 2px var(--surface-local-scrim,var(--surface-color,var(--bg))),0 0 4px var(--surface-local-scrim,var(--surface-color,var(--bg)))!important;
+ text-shadow:var(--lw-text-shadow)!important;
 }
 
 html:root:root[data-app-theme][data-surface-low="on"]{--surface-alpha:.28;--surface-blur:none;}
@@ -424,7 +424,7 @@ html:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([
 }
 html:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body #view :is([data-theme-surface="control"],[data-theme-surface="inset"]),
 html:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body #view :is([data-theme-surface="control"],[data-theme-surface="inset"]) *{
- text-shadow:var(--surface-text-shadow)!important;
+ text-shadow:var(--lw-text-shadow)!important;
 }
 
 /* Theme text scrims on controls use the same transparency. */
@@ -461,16 +461,16 @@ html:root:root:root:root:root:root:root:root:root:root:root:root.theme-backgroun
 html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body #view a.votd.rk-votdcard[data-theme-surface="card"]:has(> .rk-votdbg) :is(q,.votdt,small,cite),
 html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body #view a.votd.rk-votdcard[data-theme-surface="card"]:has(> .rk-votdbg) > .rk-head > span{
  color:var(--lw-text-strong)!important;-webkit-text-fill-color:var(--lw-text-strong)!important;
- text-shadow:0 1px 2px var(--lw-bg),0 0 3px var(--lw-bg),0 0 6px var(--lw-bg)!important;
+ text-shadow:var(--lw-text-shadow)!important;
 }
 html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body #view [data-theme-surface="art"] .h2tt b,
 html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body #view [data-theme-surface="art"] .h2tt small{
  color:var(--lw-text-strong)!important;-webkit-text-fill-color:var(--lw-text-strong)!important;
- text-shadow:0 1px 2px var(--lw-bg),0 0 3px var(--lw-bg),0 0 6px var(--lw-bg),0 0 10px var(--lw-bg)!important;
+ text-shadow:var(--lw-text-shadow)!important;
 }
 html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body #view a.pcplace[data-theme-surface] small{
  color:var(--lw-text-strong)!important;-webkit-text-fill-color:var(--lw-text-strong)!important;
- text-shadow:0 1px 2px var(--lw-bg),0 0 4px var(--lw-bg)!important;
+ text-shadow:var(--lw-text-shadow)!important;
 }
 
 /* 0.1.133: one seamless page scrim; plain text has no individual boxes. */
@@ -483,7 +483,7 @@ html:root:root:root:root:root:root:root:root:root:root:root:root.theme-backgroun
  color-mix(in srgb,var(--bg) 42%,transparent) 100%);
 }
 html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"])[data-color-mode="dark"] body #view#view#view :is(h1,h2,h3,h4,h5,h6,p,label,legend,figcaption,.eyebrow,.h2caption):not(:is(#sheet,#modal,#lwfeel,#thpop,#tsheet,#ach-modal,#bugpanel,#lw-suggestions,#toast,#bnav,#lt-bar,dialog,[role="dialog"],[role="alertdialog"],[aria-modal="true"],.overlay,.modal,.popover,.thpop-card,.thsheet,.pssheet,.rtsheet,.dk2-modal,.lt-dialog) *){
- text-shadow:0 1px 2px var(--lw-surface-overlay),0 0 4px var(--lw-scrim),0 0 8px var(--lw-scrim);
+ text-shadow:var(--lw-text-shadow);
 }
 html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body #view#view#view :is(h1,h2,h3,h4,h5,h6,p,label,legend,figcaption,.eyebrow,.h2caption):not(:is(button,a[href],[role="button"],[role="tab"],[role="switch"],[role="option"],summary,select,[class*="chip"])):not(:is(#sheet,#modal,#lwfeel,#thpop,#tsheet,#ach-modal,#bugpanel,#lw-suggestions,#toast,#bnav,#lt-bar,dialog,[role="dialog"],[role="alertdialog"],[aria-modal="true"],.overlay,.modal,.popover,.thpop-card,.thsheet,.pssheet,.rtsheet,.dk2-modal,.lt-dialog) *),
 html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body>.foot :is(p,.eyebrow){
@@ -496,15 +496,15 @@ html:root:root:root:root:root:root:root:root:root:root:root:root.theme-backgroun
  background:none!important;box-shadow:none!important;border-radius:0!important;
 }
 html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"])[data-color-mode="light"] body #view#view#view :is(h1,h2,h3,h4,h5,h6,p,label,legend,figcaption,.eyebrow,.h2caption):not(:is(button,a[href],[role="button"],[role="tab"],[role="switch"],[role="option"],summary,select,[class*="chip"])):not(:is(#sheet,#modal,#lwfeel,#thpop,#tsheet,#ach-modal,#bugpanel,#lw-suggestions,#toast,#bnav,#lt-bar,dialog,[role="dialog"],[role="alertdialog"],[aria-modal="true"],.overlay,.modal,.popover,.thpop-card,.thsheet,.pssheet,.rtsheet,.dk2-modal,.lt-dialog) *){
- text-shadow:0 0 3px var(--lw-text),0 0 7px var(--lw-text),0 0 12px var(--lw-text)!important;
+ text-shadow:var(--lw-text-shadow)!important;
 }
 html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"])[data-color-mode="dark"] body #view#view#view :is(h1,h2,h3,h4,h5,h6,p,label,legend,figcaption,.eyebrow,.h2caption):not(:is(button,a[href],[role="button"],[role="tab"],[role="switch"],[role="option"],summary,select,[class*="chip"])):not(:is(#sheet,#modal,#lwfeel,#thpop,#tsheet,#ach-modal,#bugpanel,#lw-suggestions,#toast,#bnav,#lt-bar,dialog,[role="dialog"],[role="alertdialog"],[aria-modal="true"],.overlay,.modal,.popover,.thpop-card,.thsheet,.pssheet,.rtsheet,.dk2-modal,.lt-dialog) *){
- text-shadow:0 1px 2px var(--lw-surface-overlay),0 0 4px var(--lw-scrim),0 0 8px var(--lw-scrim)!important;
+ text-shadow:var(--lw-text-shadow)!important;
 }
 
 /* Preserve highlights that the reader explicitly saved. */
 html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body #view#view#view#view p.v.hl-gold{background:var(--lw-border-subtle)!important;}
-html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body #view#view#view#view p.v.hl-rose{background:var(--lw-danger-soft)!important;}
+html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body #view#view#view#view p.v.hl-rose{background:var(--lw-highlight-alt-soft)!important;}
 html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body #view#view#view#view p.v.hl-sky{background:var(--lw-info-soft)!important;}
 html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body #view#view#view#view p.v.hl-sage{background:var(--lw-success-soft)!important;}
 

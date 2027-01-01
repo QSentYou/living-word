@@ -210,7 +210,7 @@ html[data-color-mode="light"] .dk2-btn.danger{color:var(--lw-bg-elev)}
 .ach-fx-prev[data-fx="ambience-dust"] span{background:radial-gradient(circle at 30% 40%,var(--lw-accent-2) 0 2px,transparent 3px),radial-gradient(circle at 70% 60%,var(--lw-accent-2) 0 2px,transparent 3px),var(--lw-bg-elev)}
 .ach-fx-prev[data-fx="ambience-dawn"] span{background:linear-gradient(180deg,var(--lw-accent-2),var(--lw-bg-elev) 70%,var(--lw-bg))}
 .ach-fx-prev[data-fx="ambience-stars"] span{background:radial-gradient(circle at 20% 30%,var(--lw-text-strong) 0 1px,transparent 2px),radial-gradient(circle at 60% 50%,var(--lw-text) 0 1.5px,transparent 2px),radial-gradient(circle at 80% 25%,var(--lw-text-strong) 0 1px,transparent 2px),var(--lw-bg)}
-.ach-fx-prev[data-fx="ambience-flame"] span{background:radial-gradient(circle at 50% 80%,var(--lw-red-letter),var(--lw-red-letter) 28%,transparent 60%),var(--lw-bg)}
+.ach-fx-prev[data-fx="ambience-flame"] span{background:radial-gradient(circle at 50% 80%,var(--lw-accent),var(--lw-accent) 28%,transparent 60%),var(--lw-bg)}
 .ach-fx-prev[data-fx="ambience-waters"] span{background:repeating-radial-gradient(circle at 50% 60%,var(--lw-text-dim) 0 2px,transparent 3px 10px),var(--lw-bg-elev)}
 .ach-fx-prev[data-fx="reveal-golden-ink"] span{background:linear-gradient(90deg,transparent,var(--lw-accent-2),transparent)}
 .ach-fx-prev[data-fx="reveal-cloud-parting"] span{background:linear-gradient(90deg,var(--lw-text) 0 38%,var(--lw-text) 50%,var(--lw-text) 62% 100%)}
@@ -323,7 +323,7 @@ html:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:
  background:transparent!important;background-image:none!important;border:0!important;
  box-shadow:none!important;filter:none!important;
  -webkit-backdrop-filter:none!important;backdrop-filter:none!important;
- text-shadow:0 1px 3px var(--lw-scrim)!important;
+ text-shadow:var(--lw-text-shadow)!important;
  color:var(--lw-text-strong)!important;-webkit-text-fill-color:var(--lw-text-strong)!important;
 }
 html:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root body #view#view#view#view#view#view .hh2 :is(.h2brand,.h2brand *,.hht)::before,
@@ -353,7 +353,7 @@ html:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:
 html:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root body #view#view#view#view#view#view .hh2 a.votd.votd .rk-votdbg{display:none!important}
 html:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root body #view#view#view#view#view#view .hh2 a.votd.votd,html:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root body #view#view#view#view#view#view .hh2 a.votd.votd *{
  color:var(--lw-text-strong)!important;-webkit-text-fill-color:var(--lw-text-strong)!important;
- text-shadow:0 1px 2px var(--lw-scrim)!important;
+ text-shadow:var(--lw-text-shadow)!important;
 }
 html:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root body #view#view#view#view#view#view .hh2 .h2hero :is(.h2art,.h2fx){
  -webkit-mask-image:linear-gradient(180deg,var(--lw-bg) 0%,var(--lw-bg) 80%,transparent 100%)!important;
@@ -372,5 +372,5 @@ html:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:
  background:none!important;background-color:transparent!important;background-image:none!important;
  box-shadow:none!important;border:0!important;
  -webkit-backdrop-filter:none!important;backdrop-filter:none!important;
- text-shadow:0 1px 2px var(--lw-scrim),0 0 3px var(--lw-scrim)!important;
+ text-shadow:var(--lw-text-shadow)!important;
 }

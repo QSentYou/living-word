@@ -4,7 +4,7 @@ html body [data-lw-surface="clear"]{background:transparent!important;background-
 html body [data-lw-surface="tint"]{background-color:var(--lw-surface)!important;background-image:var(--lw-surface-image,none)!important;transition-property:color,border-color,opacity!important;}
 html body [data-lw-before]::before{background:var(--lw-before,transparent)!important;box-shadow:none!important;}
 html body [data-lw-after]::after{background:var(--lw-after,transparent)!important;box-shadow:none!important;}
-html body [data-lw-text]{text-shadow:var(--lw-shadow)!important;}
+html body [data-lw-text]{text-shadow:var(--lw-text-shadow)!important;}
 html body [data-lw-ink]{color:var(--lw-ink)!important;-webkit-text-fill-color:var(--lw-ink)!important;}
 html body a.pfl,
 html body a.pn,
@@ -53,7 +53,7 @@ html body button.lw-profile-save[aria-pressed="true"] .lw-desk-letter{opacity:1!
 html body #view .hh2 a.votd{background:var(--lw-surface)!important;background-image:none!important;-webkit-backdrop-filter:blur(7px)!important;backdrop-filter:blur(7px)!important;box-shadow:none!important;}
 html body #view .hh2 a.votd :is(small,q,div,span,p,cite){background:transparent!important;background-image:none!important;box-shadow:none!important;}
 html body #view .hh2 a.votd,
-html body #view .hh2 a.votd :is(small,q,div,span,p,cite){text-shadow:0 1px 2px var(--lw-surface-overlay),0 0 4px var(--lw-surface-overlay),0 0 8px var(--lw-scrim)!important;}
+html body #view .hh2 a.votd :is(small,q,div,span,p,cite){text-shadow:var(--lw-text-shadow)!important;}
 html body #view .hh2 :is(.h2brand,.h2brand *,.hht){background:transparent!important;background-image:none!important;}
 html body [data-lw-surface]{transition-property:color,border-color,opacity,transform,filter!important;}
 /* Apply theme changes immediately so intermediate colors cannot hide a heavy surface. */

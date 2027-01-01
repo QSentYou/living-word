@@ -902,7 +902,7 @@ export function initBug({I,toast,pushPanel,dropPanel,build,scene}){
     if(!cv||!baseImage)return;
     const ctx=cv.getContext('2d');
     ctx.drawImage(baseImage,0,0,cv.width,cv.height);
-    ctx.strokeStyle='#ff3b30';ctx.fillStyle='#ff3b30';
+    ctx.strokeStyle='#ffc130';ctx.fillStyle='#ffc130';
     ctx.lineWidth=Math.max(3,cv.width/110);ctx.lineCap='round';ctx.lineJoin='round';
     for(const s of strokes){
       if(s.length===1){ctx.beginPath();ctx.arc(s[0][0]*cv.width,s[0][1]*cv.height,ctx.lineWidth/2,0,Math.PI*2);ctx.fill();continue}
