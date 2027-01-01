@@ -1157,9 +1157,14 @@ let LAST_THEME = null;
 
 /* Translucent page-level surfaces; overlays and nested cards are left unchanged. */
 const SURFACE_OVERLAY='#sheet,#modal,#lwfeel,#thpop,#tsheet,#ach-modal,#bugpanel,#lw-suggestions,#toast,#bnav,#lt-bar,dialog,[role="dialog"],[role="alertdialog"],[aria-modal="true"],.thpop-card,.thsheet,.pssheet,.tagcard,.tour,.gtour,.rtsheet,.spsheet,.dk2-modal-bg,.dk2-modal,.lt-dialog,.ach-modal,.overlay,.modal,.popover';
-const SURFACE_KNOWN='.h2cont,.h2pod,.h2sod,a.h2votd,.hubs>a,.hubs>button,.pcard:not(.minor),.pcard.minor,.setrow,.ghint,.thgrid>.thcard,.ficc,a.pli,a:has(> .plct),.plans :has(> .plct),.tl2card,.tl2side,.tl2mini,.ftstage,.ftrib,details.mlgen,details.mldiff,.dk2-scard,.scard2,.plc,.pass,.phero,.pcstill,.penr-section,.pcsurf,.pcrels a.rel,.pcgrp,.pcquote,.jy-card,.jy-theme,.jy-tcard,.jy-step,.sp2-tcard';
+const SURFACE_KNOWN='.sitem,.h2cont,.h2pod,.h2sod,a.h2votd,.hubs>a,.hubs>button,.pcard:not(.minor),.pcard.minor,.setrow,.ghint,.thgrid>.thcard,.ficc,a.pli,a:has(> .plct),.plans :has(> .plct),.tl2card,.tl2side,.tl2mini,.ftstage,.ftrib,details.mlgen,details.mldiff,.dk2-scard,.scard2,.plc,.pass,.phero,.pcstill,.penr-section,.pcsurf,.pcrels a.rel,.pcgrp,.pcquote,.jy-card,.jy-theme,.jy-tcard,.jy-step,.sp2-tcard';
 const SURFACE_ART='.h2tile';
 const SURFACE_CONTROL='button,a[href],[role="button"],[role="tab"],[role="switch"],summary,select,.btn,.chip,.fchip,.fichip,.ficc,.gq,.cog,[class*="chip"],[class*="tile"]';
+const SURFACE_PLAIN_TEXT='h1,h2,h3,h4,h5,h6,p,label,legend,figcaption,.eyebrow,.h2caption';
+const SURFACE_REAL_CONTROL='button,a[href],[role="button"],[role="tab"],[role="switch"],summary,select';
+function plainThemeText(e){
+ return e.matches(SURFACE_PLAIN_TEXT)&&!e.matches(SURFACE_REAL_CONTROL);
+}
 let SURFACE_OBS=null,SURFACE_TIMER=0;
 
 function markThemeSurfaces(){
@@ -1213,6 +1218,8 @@ function markThemeSurfaces(){
    const activeTheme=root.classList.contains('theme-background-active');
    const plainCard=art||known||(e.matches('div,a,article,section,details,aside,li,blockquote,ol,ul')&&
      !e.matches('.h2hero,.h2scrim,.h2fx,.h2in:not(.h2cont),.h2tg,.h2tt'));
+   if(activeTheme&&plainThemeText(e))continue;
+   if(activeTheme&&!art&&e.matches('.sitem > .xr,.sitem > [data-a="srm"]'))continue;
    const control=activeTheme&&!art&&e.matches(SURFACE_CONTROL)&&!e.matches('.pin,.sw,.x,.xclose');
    if(control){
     const cc=styleOf(e);
@@ -1249,7 +1256,7 @@ function markThemeSurfaces(){
     }
    }
    // Nested content panels otherwise hide the theme behind an opaque second layer.
-   if(activeTheme&&!art&&e.matches('div,article,section,details,aside,li,blockquote,ol,ul,p')&&
+   if(activeTheme&&!art&&e.matches('div,article,section,details,aside,li,blockquote,ol,ul')&&
       e.textContent.trim()&&e.offsetWidth>=80&&e.offsetHeight>=28){
     let parent=null,blockedPanel=false;
     for(let x=e.parentElement;x&&x!==view;x=x.parentElement){
@@ -1297,6 +1304,12 @@ function markThemeSurfaces(){
    }
    let color=null;
    if(art){targets.set(e,{kind:'art',color:'rgb(13,10,7)'});continue;}
+   if(activeTheme&&e.matches('.sitem')){
+    const existing=parse(c.backgroundColor);
+    const value=existing[3]>.1?existing:themeBg;
+    targets.set(e,{kind:'card',color:'rgb('+value.slice(0,3).map(Math.round).join(',')+')'});
+    continue;
+   }
    const bg=parse(c.backgroundColor);
    if(c.backgroundImage.includes('url('))continue;
    if(c.backgroundImage.includes('gradient')){
@@ -1429,6 +1442,17 @@ function markSurfaceTextScrims(parse){
     continue;
    }
   }else if(surf===e&&surf.getAttribute('data-theme-surface')!=='control')continue;
+  if(!ok&&root.classList.contains('theme-background-active')){
+   inkTargets.set(e,'var(--ink)');
+   const surface=parse(surf.style.getPropertyValue('--surface-color')||'transparent');
+   const lumSurface=(.2126*surface[0]+.7152*surface[1]+.0722*surface[2]);
+   const value=lumSurface>145?'rgb(13,11,9)':'rgb(255,255,255)';
+   const fg=[...parse(c.webkitTextFillColor||c.color)];
+   const red=fg[0]>fg[1]+55&&fg[0]>fg[2]+55&&e.closest('.rl,.rw,.wj,.red,.words-red');
+   if(red){inkTargets.delete(e);}
+   else inkTargets.set(e,value);
+   continue;
+  }
   if(!ok){
    let nested=false;
    for(let x=e.parentElement;x&&x!==surf;x=x.parentElement)if(targets.has(x)){nested=true;break;}
@@ -1517,6 +1541,9 @@ function markThemeScrims(){
    if(covered(e))continue;
    const block=e.closest('h1,h2,h3,h4,h5,h6,p,label,button,a,summary,li,legend,figcaption,select,td,th');
    if(block&&host.contains(block)&&block!==host&&!covered(block))e=block;
+   // Only actual buttons, chips and breadcrumb links receive a control background.
+   if(!e.matches('button,[role="button"],[role="tab"],select,.btn,.chip,.fchip,.fichip,.rbar a.home'))continue;
+   if(plainThemeText(e))continue;
    targets.add(e);
   }
  }

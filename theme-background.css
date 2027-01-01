@@ -246,7 +246,7 @@ html:root:root[data-app-theme] #view button.dk-toggle.btn{
 /* Bare text over Galilee Dawn and Upper Room. Cards retain their own surfaces. */
 html:root:root:root[data-app-theme]:is([data-app-theme="galilee-dawn"],[data-app-theme="upper-room"]) body [data-theme-scrim]{
  background:color-mix(in srgb,var(--bg) 88%,transparent)!important;
- box-shadow:0 0 10px 5px color-mix(in srgb,var(--bg) 82%,transparent)!important;
+
  border-radius:10px;box-decoration-break:clone;-webkit-box-decoration-break:clone;
  color:var(--ink)!important;-webkit-text-fill-color:var(--ink)!important;
 }
@@ -327,13 +327,13 @@ html:root:root:root:root[data-app-theme] body #view [data-theme-surface]{
 /* Evening and Morning: solid scrims at dawn/day, soft scrims at dusk, none at night. */
 html:root:root:root[data-app-theme="evening-and-morning"]:is([data-tod="dawn"],[data-tod="day"]) body [data-theme-scrim]{
  background:var(--bg)!important;
- box-shadow:0 0 8px 4px var(--bg)!important;
+
  border-radius:10px;box-decoration-break:clone;-webkit-box-decoration-break:clone;
  color:var(--ink)!important;-webkit-text-fill-color:var(--ink)!important;
 }
 html:root:root:root[data-app-theme="evening-and-morning"][data-tod="dusk"] body [data-theme-scrim]{
  background:color-mix(in srgb,var(--bg) 88%,transparent)!important;
- box-shadow:0 0 10px 5px color-mix(in srgb,var(--bg) 82%,transparent)!important;
+
  border-radius:10px;box-decoration-break:clone;-webkit-box-decoration-break:clone;
  color:var(--ink)!important;-webkit-text-fill-color:var(--ink)!important;
 }
@@ -471,4 +471,64 @@ html:root:root:root:root:root:root:root:root:root:root:root:root.theme-backgroun
 html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body #view a.pcplace[data-theme-surface] small{
  color:#fff4d6!important;-webkit-text-fill-color:#fff4d6!important;
  text-shadow:0 1px 2px #000,0 0 4px #000!important;
+}
+
+/* 0.1.133: one seamless page scrim; plain text has no individual boxes. */
+html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) #cfbg .cf-vignette::after{
+ content:"";position:absolute;inset:0;pointer-events:none;
+ background:linear-gradient(180deg,
+ color-mix(in srgb,var(--bg) 42%,transparent) 0%,
+ color-mix(in srgb,var(--bg) 55%,transparent) 18%,
+ color-mix(in srgb,var(--bg) 55%,transparent) 85%,
+ color-mix(in srgb,var(--bg) 42%,transparent) 100%);
+}
+html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"])[data-color-mode="dark"] body #view#view#view :is(h1,h2,h3,h4,h5,h6,p,label,legend,figcaption,.eyebrow,.h2caption):not(:is(#sheet,#modal,#lwfeel,#thpop,#tsheet,#ach-modal,#bugpanel,#lw-suggestions,#toast,#bnav,#lt-bar,dialog,[role="dialog"],[role="alertdialog"],[aria-modal="true"],.overlay,.modal,.popover,.thpop-card,.thsheet,.pssheet,.rtsheet,.dk2-modal,.lt-dialog) *){
+ text-shadow:0 1px 2px rgba(0,0,0,.95),0 0 4px rgba(0,0,0,.8),0 0 8px rgba(0,0,0,.6);
+}
+html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body #view#view#view :is(h1,h2,h3,h4,h5,h6,p,label,legend,figcaption,.eyebrow,.h2caption):not(:is(button,a[href],[role="button"],[role="tab"],[role="switch"],[role="option"],summary,select,[class*="chip"])):not(:is(#sheet,#modal,#lwfeel,#thpop,#tsheet,#ach-modal,#bugpanel,#lw-suggestions,#toast,#bnav,#lt-bar,dialog,[role="dialog"],[role="alertdialog"],[aria-modal="true"],.overlay,.modal,.popover,.thpop-card,.thsheet,.pssheet,.rtsheet,.dk2-modal,.lt-dialog) *),
+html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body>.foot :is(p,.eyebrow){
+ background:none!important;border:0!important;box-shadow:none!important;
+ border-radius:0!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;
+}
+html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body #view#view#view [data-theme-scrim]:not(:is(button,a[href],[role="button"],[role="tab"],select,.btn,.chip,.fchip,.fichip)):not(:is(#sheet,#modal,#lwfeel,#thpop,#tsheet,#ach-modal,#bugpanel,#lw-suggestions,#toast,#bnav,#lt-bar,dialog,[role="dialog"],[role="alertdialog"],[aria-modal="true"],.overlay,.modal,.popover,.thpop-card,.thsheet,.pssheet,.rtsheet,.dk2-modal,.lt-dialog) *),
+html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body #view#view#view [data-surface-text-scrim]:not(:is(button,a[href],[role="button"],[role="tab"],select,.btn,.chip,.fchip,.fichip)):not(:is(#sheet,#modal,#lwfeel,#thpop,#tsheet,#ach-modal,#bugpanel,#lw-suggestions,#toast,#bnav,#lt-bar,dialog,[role="dialog"],[role="alertdialog"],[aria-modal="true"],.overlay,.modal,.popover,.thpop-card,.thsheet,.pssheet,.rtsheet,.dk2-modal,.lt-dialog) *),
+html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body>.foot [data-theme-scrim]{
+ background:none!important;box-shadow:none!important;border-radius:0!important;
+}
+html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"])[data-color-mode="light"] body #view#view#view :is(h1,h2,h3,h4,h5,h6,p,label,legend,figcaption,.eyebrow,.h2caption):not(:is(button,a[href],[role="button"],[role="tab"],[role="switch"],[role="option"],summary,select,[class*="chip"])):not(:is(#sheet,#modal,#lwfeel,#thpop,#tsheet,#ach-modal,#bugpanel,#lw-suggestions,#toast,#bnav,#lt-bar,dialog,[role="dialog"],[role="alertdialog"],[aria-modal="true"],.overlay,.modal,.popover,.thpop-card,.thsheet,.pssheet,.rtsheet,.dk2-modal,.lt-dialog) *){
+ text-shadow:0 0 3px rgba(255,252,245,.95),0 0 7px rgba(255,252,245,.85),0 0 12px rgba(255,252,245,.6)!important;
+}
+html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"])[data-color-mode="dark"] body #view#view#view :is(h1,h2,h3,h4,h5,h6,p,label,legend,figcaption,.eyebrow,.h2caption):not(:is(button,a[href],[role="button"],[role="tab"],[role="switch"],[role="option"],summary,select,[class*="chip"])):not(:is(#sheet,#modal,#lwfeel,#thpop,#tsheet,#ach-modal,#bugpanel,#lw-suggestions,#toast,#bnav,#lt-bar,dialog,[role="dialog"],[role="alertdialog"],[aria-modal="true"],.overlay,.modal,.popover,.thpop-card,.thsheet,.pssheet,.rtsheet,.dk2-modal,.lt-dialog) *){
+ text-shadow:0 1px 2px rgba(0,0,0,.95),0 0 4px rgba(0,0,0,.8),0 0 8px rgba(0,0,0,.6)!important;
+}
+
+/* Preserve highlights that the reader explicitly saved. */
+html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body #view#view#view#view p.v.hl-gold{background:#d9b56a30!important;}
+html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body #view#view#view#view p.v.hl-rose{background:#e58aa040!important;}
+html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body #view#view#view#view p.v.hl-sky{background:#79b8ee40!important;}
+html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body #view#view#view#view p.v.hl-sage{background:#6fa07a38!important;}
+
+/* Saved verse cards. */
+html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body #view#view#view .sitem{border:1px solid color-mix(in srgb,var(--gold) 35%,transparent);}
+html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body #view#view#view .sitem > a.xr{
+ background:none!important;border:0!important;box-shadow:none!important;border-radius:0!important;
+ -webkit-backdrop-filter:none!important;backdrop-filter:none!important;
+}
+html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body #view#view#view .sitem > a.xr b{color:var(--gold2)!important;-webkit-text-fill-color:var(--gold2)!important;}
+html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body #view#view#view .sitem > a.xr > span{color:var(--ink)!important;-webkit-text-fill-color:var(--ink)!important;}
+html:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body #view#view#view .sitem > button[data-a="srm"]{
+ background:none!important;box-shadow:none!important;
+ border:1px solid color-mix(in srgb,var(--gold) 40%,transparent)!important;
+ color:var(--ink)!important;-webkit-text-fill-color:var(--ink)!important;
+ -webkit-backdrop-filter:none!important;backdrop-filter:none!important;
+}
+
+/* Gradient lettering remains visible after removing text backgrounds. */
+html:root:root:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body #view#view#view :is(h1,h2,h3).display:not(.sm):not([data-control-ink]){
+ color:var(--title-c,var(--ink))!important;-webkit-text-fill-color:var(--title-c,var(--ink))!important;
+ -webkit-background-clip:border-box!important;background-clip:border-box!important;
+}
+html:root:root:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]):not([data-color-mode="light"]) body:has(#view .h2hero) #cfbg .cf-vignette::after,
+html:root:root:root:root:root:root:root:root:root:root:root:root:root:root.theme-background-active[data-app-theme]:not([data-app-theme="classic"]) body:has(#view .h2hero) #cfbg .cf-vignette::after{
+ opacity:.3;
 }
