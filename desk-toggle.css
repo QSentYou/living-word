@@ -50,3 +50,77 @@ html[data-color-mode="light"] body .dk-toggle[data-desk-ref]:not(.dk-on){color:#
 .dk-auto-row>[data-desk-ref]{flex:0 1 auto;max-width:46%}
 html[data-color-mode="light"] body .dk-cardref{color:#714f0b}
 html[data-color-mode="light"] body .jy-tcard{background:#fffdf7}
+
+/* Shared Study Desk and bookmark toggle: 40px target, small contained icon. */
+html:root:root body button.lw-save-toggle{
+ --save-gold:#d9b56a;--save-ink:#19140b;
+ box-sizing:border-box!important;width:40px;height:40px;min-width:40px!important;min-height:40px!important;
+ flex:0 0 40px;padding:0!important;border:0!important;border-radius:8px!important;
+ background:transparent!important;box-shadow:none!important;align-items:center;justify-content:center;
+ gap:4px;color:var(--save-gold)!important;-webkit-text-fill-color:currentColor!important;
+ vertical-align:middle;cursor:pointer;opacity:1;appearance:none;
+}
+html:root:root body button.lw-save-toggle:not(.nvall){width:40px!important;height:40px!important;max-width:40px!important}
+html:root:root body button.lw-save-toggle.nvall{width:auto!important;flex:0 1 auto;max-width:100%;padding:0 8px 0 0!important}
+html:root:root body button.lw-save-toggle{display:inline-flex}
+html:root:root[data-color-mode="light"] body button.lw-save-toggle{--save-gold:#805f1d;--save-ink:#fff9e9}
+html:root:root body button.lw-save-toggle > .lw-save-icon{
+ box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;flex:none;
+ width:28px;height:28px;border:1.5px solid var(--save-gold);border-radius:7px;
+ background:transparent!important;color:var(--save-gold)!important;
+}
+html:root:root body button.lw-save-toggle[aria-pressed="true"] > .lw-save-icon{
+ background:var(--save-gold)!important;color:var(--save-ink)!important;
+}
+html:root:root body button.lw-save-toggle > .lw-save-icon > svg{
+ display:block;width:20px;height:20px;fill:none!important;stroke:currentColor!important;
+ stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;opacity:1;pointer-events:none;color:inherit!important;
+}
+html:root:root body button.lw-save-toggle[aria-pressed="true"] > .lw-save-icon svg .lw-bookmark-shape{fill:currentColor!important}
+html:root:root body button.lw-save-toggle:focus-visible{outline:2px solid var(--save-gold);outline-offset:1px}
+html:root:root body button.lw-save-toggle:disabled{opacity:.5;cursor:default}
+html:root:root body button.lw-save-toggle::before,html:root:root body button.lw-save-toggle::after{content:none!important;display:none!important}
+html:root:root body button.lw-save-toggle[hidden]{display:none!important}
+
+html:root:root body .fiv:not(.fialtw):has(> [data-lw-bookmark]){
+ display:grid;grid-template-columns:minmax(0,1fr) 40px 40px 40px;align-items:center;column-gap:0;
+}
+html:root:root body .fiv:not(.fialtw):has(> [data-lw-bookmark]):not(:has(> .vshare)){
+ grid-template-columns:minmax(0,1fr) 40px 40px;
+}
+html:root:root body .fiv:not(.fialtw):has(> [data-lw-bookmark]) > .fib{grid-column:1;grid-row:1;min-width:0;margin:0;overflow-wrap:anywhere}
+html:root:root body .fiv:not(.fialtw):has(> [data-lw-bookmark]) > [data-desk-ref]{grid-column:2;grid-row:1;justify-self:end;margin:0}
+html:root:root body .fiv:not(.fialtw):has(> [data-lw-bookmark]) > [data-lw-bookmark]{grid-column:3;grid-row:1;justify-self:end;margin:0}
+html:root:root body .fiv:not(.fialtw):has(> [data-lw-bookmark]) > .vshare{grid-column:4;grid-row:1;justify-self:end;margin:0;width:40px;min-width:40px}
+html:root:root body .fiv:not(.fialtw):has(> [data-lw-bookmark]) > .fit{grid-column:1/-1}
+
+html:root:root body :is(.feelv,.nvv){display:flex;align-items:center;gap:0}
+html:root:root body .feelv > .feelpick{flex:1;min-width:0}
+html:root:root body .nvv > .nvref{flex:1;min-width:0;overflow-wrap:anywhere}
+html:root:root body :is(.feelv,.nvv,.dk-cardhead,.dk-toggle-row,.dk-auto-row,.jy-refs,.jy-cardhead) > button.lw-save-toggle[data-desk-ref]{margin-left:auto;margin-right:0;flex:0 0 40px}
+html:root:root body .nvv > button[data-lw-bookmark]{margin:0}
+html:root:root body .nvv > .nvshare{margin-left:0;flex:none}
+html:root:root body .sp2-tcard > button.lw-save-toggle{position:absolute;right:2px;top:2px;margin:0}
+
+html:root:root body .thref:has(> button.lw-save-toggle){display:flex;flex-wrap:wrap;align-items:center;gap:4px}
+html:root:root body .thref:has(> button.lw-save-toggle) > a.thrl{flex:1 1 0;min-width:0;display:flex;align-items:center;min-height:40px}
+html:root:root body .thref > :not(a.thrl):not(button.lw-save-toggle){flex:0 0 100%;min-width:0}
+html:root:root body .thref > button.lw-save-toggle{margin:0 0 0 auto}
+html:root:root body .thstop > p.thmeta > .hrefl:first-child:last-child{display:flex;flex-wrap:wrap;align-items:center;gap:4px}
+html:root:root body .thstop > p.thmeta > .hrefl > a.thrl{display:inline-flex;align-items:center;min-height:40px}
+html:root:root body .thstop > p.thmeta > .hrefl > button.lw-save-toggle{margin:0 0 0 auto}
+
+html:root:root body .jy-v:has(> [data-lw-bookmark]){display:grid;grid-template-columns:minmax(0,1fr) 40px 40px;column-gap:4px}
+html:root:root body .jy-v:has(> [data-lw-bookmark]) > [data-desk-ref]{grid-column:2;grid-row:1;justify-self:end;margin:0}
+html:root:root body .jy-v:has(> [data-lw-bookmark]) > [data-lw-bookmark]{grid-column:3;grid-row:1;justify-self:end;margin:0}
+html:root:root body .jy-v:has(> [data-lw-bookmark]) > span:not([class]){grid-column:1/-1;grid-row:2}
+.page.pset>.pass{grid-template-columns:minmax(0,1fr) 40px}
+.jy-dayref{grid-template-columns:minmax(0,1fr) 40px}
+.jy-dayref > [data-desk-ref]{grid-column:2;justify-self:end;margin:0}
+
+html:root:root body .psacts{align-items:center}
+html:root:root body #toast{z-index:12000!important}
+
+html:root:root body .jy-refs > button[data-lw-bookmark]{margin:0}
+html:root:root body .jy-dayref:has(> [data-lw-bookmark]){display:grid;grid-template-columns:minmax(0,1fr) 40px 40px;column-gap:4px}
+html:root:root body .jy-dayref > [data-lw-bookmark]{grid-column:3;justify-self:end;margin:0}

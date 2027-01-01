@@ -37,8 +37,10 @@ async function renderPicker() {
   if (!rw || rw.querySelector('.pt-sec')) return;
   const d = await loadFx();
   if (!rw.isConnected || rw.querySelector('.pt-sec')) return;
-  const sel = selected();
+  const saved = selected();
+  const sel = saved === 'off' ? 'plain' : saved;
   const tiles = [{ id: 'ember', title: 'Ember', small: 'Always on' }].concat((d.effects || []).map(e => ({ id: fxId(e.id), title: e.title, small: unlocked(e) ? (e.verse || '') : e.desc, locked: !unlocked(e) })));
+  tiles.push({ id: 'plain', title: 'Plain', small: 'No creation effect; Ember still plays' });
   const sec = document.createElement('div');
   sec.className = 'pt-sec';
   sec.innerHTML = '<div class="ach-rw-grp">Page-Turn Effects</div><p class="ach-rw-intro">Creation page-turn effects play along the edges of the reader when you turn to another chapter.</p>'

@@ -30,6 +30,8 @@ function normalize(input) {
     try { b = decodeURIComponent(b); } catch (e) {}
     s = b + '.' + read[2] + (read[3] ? '.' + read[3] : '') + (read[4] && +read[4] > +read[3] ? '-' + read[4] : '');
   }
+  const dotted = s.match(/^([1-3]?[A-Za-z]+)\.(\d+)\.(\d+)\.(\d+)$/);
+  if (dotted) s = dotted[1] + '.' + dotted[2] + '.' + dotted[3] + (+dotted[4] > +dotted[3] ? '-' + dotted[4] : '');
   const m = s.match(/^([1-3]?[A-Za-z]+)\.(\d+)(?:\.(\d+)(?:[-–](?:(\d+)\.)?(\d+))?)?$/);
   if (m) {
     const b = m[1], c = +m[2];
@@ -167,7 +169,10 @@ async function toggle(ref, options = {}) {
     return { ok: false, added: false };
   }
   const initial = studyFor(getState(), options.studyId);
-  if (!initial) return { ok: false, added: false };
+  if (!initial) {
+    if (C && C.toast && !options.silent) C.toast('Could not update Study Desk.');
+    return { ok: false, added: false };
+  }
   const sid = initial.id, lock = sid + '|' + key;
   if (pending.has(lock)) return { ok: false, pending: true, added: has(key, { studyId: sid }) };
   pending.add(lock);
@@ -182,7 +187,7 @@ async function toggle(ref, options = {}) {
       });
       s.updated = Date.now();
       persist(d);
-      showUndo(sid, removed);
+      if (!options.silent) toggleMessage(false);
       return { ok: true, added: false, removed: true, studyId: sid, ref: key };
     }
 
@@ -221,7 +226,7 @@ async function toggle(ref, options = {}) {
     if (options.fromReader && ['verse','xref','fill-in'].includes(item.kind) && item.ref) {
       emitStudy('study:reader-passage-added', { studyId: s.id, ref: item.ref });
     }
-    if (C && C.toast && !options.silent) C.toast('Added ' + (item.label || item.code || 'item') + ' to ' + s.name);
+    if (C && C.toast && !options.silent) toggleMessage(true);
     return { ok: true, added: true, removed: false, studyId: sid, ref: key, item };
   } catch (e) {
     if (C && C.toast) C.toast(e.message || 'Could not update Study Desk.');
@@ -391,24 +396,105 @@ function refresh() {
       if (s) cache.set(s.id, set);
     }
     const on = isMulti ? raw.split(';').every(r => set.has(normalize(r))) : !!key && set.has(key);
-    const compact = el.classList.contains('dkadd') || el.classList.contains('dk-toggle-compact');
-    let text;
-    if (el.hasAttribute('data-desk-reader')) text = on ? '✓ In study' : '+ Add to study';
-    else if (compact) text = on ? '✓' : '+';
-    else if (el.hasAttribute('data-sadd')) text = on ? '✓ Added' : '+ Add';
-    else if (el.classList.contains('nvall')) text = on ? '✓ All in Study Desk' : 'Add all to Study Desk';
-    else if (el.hasAttribute('data-lt-addto')) text = on ? '✓ In study' : '+ Add here';
-    else text = on ? '✓ Study Desk' : '+ Study Desk';
-    if (el.textContent !== text || el.children.length) el.textContent = text;
     const label = el.getAttribute('data-desk-label') || el.getAttribute('data-ps-xlbl') || key;
-    const aria = (on ? 'Remove ' : 'Add ') + label + (on ? ' from ' : ' to ') + (s ? s.name : 'Study Desk');
-    if (el.getAttribute('aria-pressed') !== String(on)) el.setAttribute('aria-pressed', String(on));
-    if (el.getAttribute('aria-label') !== aria) el.setAttribute('aria-label', aria);
-    if (el.getAttribute('title') !== aria) el.setAttribute('title', aria);
+    const aria = (on ? 'Remove ' : 'Add ') + label + (on ? ' from ' : ' to ') + 'Study Desk';
+    const bulk = el.classList.contains('nvall') ? (on ? 'All in Study Desk' : 'Add all to Study Desk') : '';
+    renderSavedToggle(el, 'desk', on, aria, bulk);
     if (!el.classList.contains('dk-toggle')) el.classList.add('dk-toggle');
     if (el.classList.contains('dk-on') !== on) el.classList.toggle('dk-on', on);
     if (el.classList.contains('on') !== on) el.classList.toggle('on', on);
   });
+  refreshBookmarks();
+}
+
+/* One visual component for Study Desk and bookmark toggles. */
+function setAttr(el, name, value) {
+  if (el.getAttribute(name) !== value) el.setAttribute(name, value);
+}
+function renderSavedToggle(el, kind, on, aria, bulk = '') {
+  const state = kind + ':' + (on ? 'on' : 'off') + ':' + bulk;
+  const current = el.firstElementChild;
+  if (!current || !current.classList.contains('lw-save-icon') || current.getAttribute('data-state') !== state ||
+      el.children.length !== 1 + (bulk ? 1 : 0) || [...el.childNodes].some(n => n.nodeType === 3 && n.textContent)) {
+    let path;
+    if (kind === 'bookmark') path = '<path class="lw-bookmark-shape" d="M6.5 3.5h11v17l-5.5-4-5.5 4Z"/>';
+    else path = on ? '<path d="m5.5 12.5 4.2 4.2L18.8 7.5"/>' : '<path d="M12 5.5v13M5.5 12h13"/>';
+    el.innerHTML = '<span class="lw-save-icon" aria-hidden="true" data-state="' + esc(state) + '"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">' + path + '</svg></span>' +
+      (bulk ? '<span class="lw-save-label">' + esc(bulk) + '</span>' : '');
+  }
+  if (el.tagName === 'BUTTON') setAttr(el, 'type', 'button');
+  setAttr(el, 'aria-pressed', String(on));
+  setAttr(el, 'aria-label', aria);
+  setAttr(el, 'title', aria);
+  if (!el.classList.contains('lw-save-toggle')) el.classList.add('lw-save-toggle');
+}
+function bookmarkKey(ref) {
+  if (!ref || multiple(ref)) return '';
+  const key = normalize(ref);
+  const m = key.match(/^([1-3]?[A-Za-z]+)\.(\d+)(?:\.(\d+))?/);
+  return m ? m[1] + '.' + m[2] + '.' + (m[3] || 1) : '';
+}
+function refreshBookmarks() {
+  document.querySelectorAll('.fiv:not(.fialtw), .feelv, .nvv, .jy-v, .jy-refs, .jy-dayref').forEach(host => {
+    const dk = host.querySelector(':scope > [data-desk-ref]');
+    if (!dk) return;
+    const key = bookmarkKey(host.matches('.fiv[data-k]') ? host.dataset.k : dk.getAttribute('data-desk-ref'));
+    if (!key) return;
+    let bm = host.querySelector(':scope > [data-lw-bookmark]');
+    if (!bm) {
+      bm = document.createElement('button');
+      bm.type = 'button';
+      dk.insertAdjacentElement('afterend', bm);
+    }
+    setAttr(bm, 'data-lw-bookmark', key);
+  });
+  document.querySelectorAll('#sheet [data-a="mark"]').forEach(bm => {
+    const key = bm.closest('#sheet').dataset.key;
+    if (key) setAttr(bm, 'data-lw-bookmark', key);
+  });
+  const list = document.querySelectorAll('[data-lw-bookmark]');
+  if (!list.length) return;
+  const marks = C.st.get('marks', {}) || {};
+  list.forEach(bm => {
+    const key = bm.getAttribute('data-lw-bookmark');
+    const [b, c, v] = key.split('.');
+    const on = !!marks[key];
+    let label = key;
+    try { label = C.refLabel(b, +c, +v) || key; } catch (e) {}
+    renderSavedToggle(bm, 'bookmark', on, (on ? 'Remove bookmark for ' : 'Bookmark ') + label);
+  });
+}
+function toggleMessage(on) {
+  document.querySelectorAll('.lt-toggle-toast,.dk2-undo').forEach(e => e.remove());
+  if (C && C.toast) C.toast(on ? 'Added to Study Desk' : 'Removed from Study Desk');
+}
+function toggleBookmark(bm) {
+  const key = bm.getAttribute('data-lw-bookmark');
+  try {
+    const marks = C.st.get('marks', {}) || {};
+    const on = !marks[key];
+    if (on) marks[key] = Date.now(); else delete marks[key];
+    localStorage.setItem('lw.marks', JSON.stringify(marks));
+    const [b, c, v] = key.split('.');
+    const route = location.hash.match(/^#\/read\/([^/]+)\/(\d+)/);
+    if (route && decodeURIComponent(route[1]) === b && +route[2] === +c) {
+      document.querySelectorAll('.reader .v[data-v="' + (+v) + '"]').forEach(verse => {
+        const mark = verse.querySelector('.ic-mark');
+        if (!on && mark) mark.remove();
+        if (on && !mark) {
+          const i = document.createElement('i');
+          i.className = 'ic ic-mark'; i.title = 'Bookmarked';
+          const text = verse.querySelector(':scope > .t');
+          if (text) text.insertAdjacentElement('afterend', i); else verse.appendChild(i);
+        }
+      });
+    }
+    refresh();
+    document.querySelectorAll('.lt-toggle-toast,.dk2-undo').forEach(e => e.remove());
+    C.toast(on ? 'Bookmarked' : 'Bookmark removed');
+  } catch (e) {
+    C.toast('This device could not save the change.');
+  }
 }
 function scheduleRefresh() {
   if (observerTimer) return;
@@ -417,6 +503,13 @@ function scheduleRefresh() {
 
 function onClick(e) {
   if (!(e.target instanceof Element)) return;
+  const bm = e.target.closest('[data-lw-bookmark]');
+  if (bm) {
+    e.preventDefault();
+    e.stopImmediatePropagation();
+    if (!bm.disabled) toggleBookmark(bm);
+    return;
+  }
   const el = e.target.closest('[data-desk-ref]');
   if (!el) return;
   e.preventDefault();
@@ -511,6 +604,7 @@ export function initDeskToggle(ctx, api) {
     }
   };
   document.addEventListener('desk:change', changed);
+  window.addEventListener('storage', e => { if (e.key === 'lw.marks') scheduleRefresh(); });
   window.addEventListener('storage', e => { if (e.key === 'lw_study_desk') document.dispatchEvent(new CustomEvent('desk:change', { bubbles: true, detail: { source:'storage' } })); });
   new MutationObserver(scheduleRefresh).observe(document.body, {
     childList: true, subtree: true, attributes: true, attributeFilter: ['data-desk-ref','data-desk-study','data-dkadd','data-wl-desk']
@@ -551,6 +645,7 @@ async function publicToggle(ref, options = {}) {
       if (!out.ok) result = out;
     }
   }
+  if (result.ok) toggleMessage(true);
   return result;
 }
 function toggleGroupRemove(sid, refs) {
@@ -564,7 +659,7 @@ function toggleGroupRemove(sid, refs) {
     });
     s.updated = Date.now();
     persist(d);
-    showUndo(sid, removed);
+    toggleMessage(false);
     refresh();
     return { ok: true, added: false, removed: true, studyId: sid, ref: refs.join(';') };
   } catch (e) {

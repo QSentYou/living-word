@@ -291,9 +291,9 @@ export async function navesList() {
     + '<div class="nvsearch"><input id="nvq" type="search" placeholder="Search topics" autocomplete="off" aria-label="Search topics" value="' + esc(S.q) + '"><div class="nvsug" id="nvsug" role="listbox" aria-label="Suggestions" hidden></div></div>'
     + '<div class="nvfeatured" id="nvfeat"></div>'
     + '<div class="nvcats" role="tablist" aria-label="Topic categories">' + CATS.map(([k, l]) => '<button type="button" role="tab" class="nvcat' + (S.cat === k ? ' on' : '') + '" data-cat="' + k + '" aria-selected="' + (S.cat === k) + '">' + l + '</button>').join('') + '</div>'
+    + '<nav class="nvrail" id="nvrail" aria-label="Jump to letter">' + LETTERS.map(L => '<span data-l="' + L + '">' + L + '</span>').join('') + '</nav>'
     + '<p class="nvinfo dim" id="nvinfo" aria-live="polite"></p>'
     + '<div class="nvlist" id="nvlist"></div>'
-    + '<nav class="nvrail" id="nvrail" aria-label="Jump to letter">' + LETTERS.map(L => '<span data-l="' + L + '">' + L + '</span>').join('') + '</nav>'
     + '<p class="dim tiny nvfoot">Nave\'s Topical Bible (Orville J. Nave, 1896), public domain, via CCEL.</p></section>';
   const inp = v.querySelector('#nvq'), sug = v.querySelector('#nvsug'), list = v.querySelector('#nvlist'), feat = v.querySelector('#nvfeat'), info = v.querySelector('#nvinfo');
   const draw = () => {
@@ -332,14 +332,14 @@ export async function navesList() {
     const el = list.querySelector('#nvL-' + L) || nextLetter(L);
     if (!el) return;
     try { navigator.vibrate && navigator.vibrate(8); } catch (e) {}
-    scrollTo(0, Math.max(0, el.getBoundingClientRect().top + scrollY - 8));
+    scrollTo(0, Math.max(0, el.getBoundingClientRect().top + scrollY - rail.getBoundingClientRect().height - 8));
     rail.dataset.cur = L;
   };
-  const atPoint = (x, y) => { const el = document.elementFromPoint(x, y); const s = el && el.closest && el.closest('#nvrail span'); return s && s.dataset.l; };
-  rail.addEventListener('pointerdown', e => { e.preventDefault(); lastL = ''; try { rail.setPointerCapture(e.pointerId); } catch (z) {} rail.classList.add('drag'); jump(atPoint(e.clientX, e.clientY)); });
-  rail.addEventListener('pointermove', e => { if (rail.classList.contains('drag')) jump(atPoint(e.clientX, e.clientY)); });
-  const end = () => { rail.classList.remove('drag'); lastL = ''; };
-  rail.addEventListener('pointerup', end); rail.addEventListener('pointercancel', end);
+  rail.addEventListener('click', e => {
+    const s = e.target.closest('span[data-l]');
+    if (!s) return;
+    lastL = ''; jump(s.dataset.l); lastL = '';
+  });
   draw(); drawSug();
   document.title = 'Nave\'s Topical Bible · Living Word';
 }
@@ -409,7 +409,7 @@ export async function navesTopic(id) {
       + (headSee ? itemHtml(s.head) : verseRows(s.head.refs) ? '<div class="nvitem nvheadacts">' + verseRows(s.head.refs) + '</div>' : '') + items + '</details>';
   }).join('');
   v.innerHTML = '<section class="page pset nvpage nvtopic">' + XBTN('#/library/nave') + '<p class="eyebrow">Nave\'s Topical Bible' + (catLabel ? ' · ' + esc(catLabel) : '') + '</p><h1 class="display sm">' + esc(displayTitle(term)) + '</h1>'
-    + '<div class="nvtoolbar">' + (all.length ? '<button type="button" class="nvall" data-desk-ref="' + esc(all.join(';')) + '">Add all to Study Desk</button>' : '') + link + '<span class="dim nvcount">' + (all.length ? all.length + (all.length === 1 ? ' reference' : ' references') : 'See also') + '</span></div>'
+    + '<div class="nvtoolbar">' + (all.length ? '<button type="button" class="nvall" data-desk-ref="' + esc(all.join(';')) + '">Add all to Study Desk</button>' : '') + link + (all.length || related.length ? '<span class="dim nvcount">' + (all.length ? all.length + (all.length === 1 ? ' reference' : ' references') : 'See also') + '</span>' : '') + '</div>'
     + ((all.length || secs.some(s => [s.head].concat(s.items).some(it => it && (it.sees || !/^(see( also)?)?$/i.test((it.text || '').trim()))))) ? '<div class="nvsecs">' + body + '</div>' : '')
     + (related.length ? '<h2 class="h2 nvrelh">Related topics</h2><div class="nvrelated">' + related.map(t => '<a class="nvlink nvrel" href="' + topicHref(t) + '">' + esc(displayTitle(t)) + '</a>').join('') + '</div>' : '')
     + '<p class="dim tiny nvfoot">Nave\'s Topical Bible (Orville J. Nave, 1896), public domain, via CCEL.</p></section>';

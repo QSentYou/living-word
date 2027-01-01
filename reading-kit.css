@@ -72,8 +72,7 @@ button.phtag{cursor:pointer}
 @media (prefers-reduced-motion:reduce){.gp-amen span{animation:none}}
 /* page-turn picker */
 .pt-sec{margin:18px 0}
-.pt-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-@media (min-width:700px),(orientation:landscape) and (min-width:600px){.pt-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.pt-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
 .pt-tile{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:2px;min-height:64px;padding:8px 12px;border-radius:12px;border:1px solid #d9b56a66;background:#d9b56a0d;color:inherit;text-align:left;cursor:pointer}
 .pt-tile[aria-checked="true"]{border-color:#d9b56a;background:#d9b56a26;box-shadow:inset 0 0 0 1px #d9b56a}
 .pt-tile b{font-weight:600}
@@ -124,24 +123,17 @@ span.feelback{cursor:default;pointer-events:none}
 /* tap targets >= 40px hit area, visual size kept via ::after where noted */
 a.home{display:inline-flex;align-items:center;min-height:40px}
 label.thswl{display:inline-flex;align-items:center;min-height:40px}
-button#thsw{position:relative}
-button#thsw::after{content:"";position:absolute;left:50%;top:50%;width:max(100%,40px);height:max(100%,40px);transform:translate(-50%,-50%)}
 .p-days{gap:14px}
 button[data-p="day"]{position:relative}
 button[data-p="day"]::after{content:"";position:absolute;left:50%;top:50%;width:40px;height:max(100%,40px);transform:translate(-50%,-50%)}
-.cgr{gap:14px}
+.cgr{gap:4px}
 a.cc{position:relative}
-a.cc::after{content:"";position:absolute;left:50%;top:50%;width:40px;height:40px;transform:translate(-50%,-50%)}
-#paz{gap:12px}
+#paz{gap:4px}
 #paz button{position:relative}
-#paz button::after{content:"";position:absolute;left:50%;top:50%;width:40px;height:40px;transform:translate(-50%,-50%)}
-.thtags{row-gap:12px}
+.thtags{row-gap:6px}
 button.thtag{position:relative}
-button.thtag::after{content:"";position:absolute;left:0;right:0;top:50%;height:40px;transform:translateY(-50%)}
 html body section.profile a.pfl{display:inline-block;min-width:40px;min-height:40px;line-height:40px;padding:0 3px;box-sizing:border-box;vertical-align:middle}
-.nvfcards{margin-right:40px;padding-right:4px}
 .nvrail span{position:relative}
-.nvrail span::after{content:"";position:absolute;right:0;top:0;bottom:0;width:40px}
 /* Light-mode legibility of reading-kit text */
 html:root:root:root[data-color-mode="light"] body #view .rk-head .rk-copy,
 html:root:root:root[data-color-mode="light"] body #view .rk-head .rk-copy :is(h1,h2,h3,p,span,small,div,b,strong){color:#fff0c7!important;-webkit-text-fill-color:#fff0c7!important;text-shadow:0 1px 3px #000,0 0 8px #000d!important}
@@ -165,3 +157,55 @@ html body .player .p-days button[data-p="day"]::after{content:"";position:absolu
 body.playing #bugbtn{display:grid}
 
 body:not(.playing) #bugbtn:not(.bug-docked),body.shon:not(.playing) #bugbtn{display:none}
+
+/* Next release: Inspector fixes */
+html:root:root:root:root:root[data-color-mode="light"] body #view a.votd.rk-votdcard,
+html:root:root:root:root:root[data-color-mode="light"] body #view a.votd.rk-votdcard :is(q,.votdt,small,cite,span:not(.rk-fxhost):not(.rk-votdbg):not(.rk-fx)){color:#fff4d6!important;-webkit-text-fill-color:#fff4d6!important;text-shadow:0 1px 2px #000,0 0 3px #000c!important}
+html:root[data-color-mode="light"] body #view a.votd.rk-votdcard::after{background:linear-gradient(90deg,#0a0c12d9,#0a0c12b3)}
+html body #view span.tl2side.prev.empty,html body #view span.tl2side.empty{cursor:default;pointer-events:none}
+html:root:root body #view a.h2tile[href="#/prayer-hymns"] img{object-position:50% 30%!important}
+html body #view .pt-grid{grid-template-columns:repeat(3,minmax(0,1fr));}
+@media(max-width:600px){html body #view .pt-tile{padding:8px 6px;min-width:0;overflow-wrap:anywhere;font-size:13px}}
+
+html body #view .thswr > label.thswl{display:inline-flex;align-items:center;gap:12px;min-height:40px;cursor:pointer}
+html body #view button#thsw.thsw{width:52px;height:40px;min-width:52px;min-height:40px;flex:none;box-sizing:border-box;border:1.5px solid #d9b56a;border-radius:999px;background:#1a160e;padding:0;position:relative}
+html body #view button#thsw.thsw[aria-checked="true"]{background:#5a4a24}
+html body #view button#thsw .thswk{top:50%;left:4px;transform:translateY(-50%)}
+html body #view button#thsw[aria-checked="true"] .thswk{transform:translate(24px,-50%)}
+html body #view a.cc{display:inline-grid;place-items:center;flex:none;box-sizing:border-box;min-width:40px;min-height:40px;height:40px;padding:0 4px;font-size:13px}
+html body #view #paz button{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;box-sizing:border-box;min-width:40px;min-height:40px;height:40px;padding:0 6px}
+html body #view button.thtag{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;min-width:40px;min-height:40px;height:auto}
+html body #view section.nvpage{padding-right:16px}
+html body #view .nvpage .nvfcards{margin-right:0;padding-right:4px}
+html body #view .nvpage nav#nvrail.nvrail,html body #view .nvpage nav#nvrail.nvrail.drag{position:sticky;top:0;right:auto;left:auto;bottom:auto;transform:none;z-index:15;display:flex;flex-direction:row;align-items:center;gap:4px;width:100%;max-width:100%;box-sizing:border-box;margin:8px 0;padding:4px;border-radius:10px;background:#17130d;overflow-x:auto;overflow-y:hidden;touch-action:pan-x;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch}
+html body #view .nvpage nav#nvrail.nvrail span,html body #view .nvpage nav#nvrail.nvrail.drag span{display:inline-flex;align-items:center;justify-content:center;flex:0 0 40px;width:40px;height:40px;min-width:40px;min-height:40px;box-sizing:border-box;border:1px solid #d9b56a44;border-radius:8px;font-size:14px}
+
+@media(max-width:600px){
+ html body #view .plin[data-z="0"] .pin.hi.lr[data-pl="bithynia"] > span{translate:5px -7px;font-size:11px!important;line-height:13px!important;padding:0 6px!important}
+ html body #view .plin:not([data-z="0"]) .pin.hi.lr[data-pl="bithynia"] > span{translate:0 -6px}
+}
+
+/* Next release: Berean fixes */
+html:root:root:root[data-color-mode="light"] body .vslist > li,
+html:root:root:root[data-color-mode="light"] body .vslist > li > b{color:#4a3508!important;-webkit-text-fill-color:#4a3508!important}
+html:root:root[data-color-mode="light"] body .vslist > li{background:#f1e2bd;border-color:#7a5a16}
+html body .ghint button.tskip{flex:0 0 auto;white-space:nowrap;width:auto;min-width:max-content;min-height:40px;padding:8px 6px;overflow-wrap:normal;word-break:normal}
+html body a.dk-cardref{display:inline-flex;align-items:center;min-height:40px;min-width:40px;box-sizing:border-box;max-width:100%;vertical-align:middle}
+
+/* BER-R3-003: reader controls have 40px tap areas. */
+html:root:root body #view .reader button.vn{
+ box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;
+ min-width:40px;width:auto;height:40px;min-height:40px;padding:0 4px;
+ margin:-4px 6px -2px 0;vertical-align:middle;line-height:1;
+ border:1px solid rgba(217,181,106,.45);border-radius:8px;
+}
+html:root:root body #view .reader button.thmark{
+ box-sizing:border-box;display:inline-block;vertical-align:middle;
+ width:40px;height:40px;min-width:40px;min-height:40px;margin:-4px 0 -2px 6px;padding:0;
+ border:1px solid rgba(201,162,74,.65);border-radius:50%;
+ background:radial-gradient(circle,#c9a24a 0 4px,transparent 5px);
+}
+html:root:root body #view .reader>.reader-tips>summary{
+ box-sizing:border-box;min-width:40px;min-height:40px;padding:8px 12px;line-height:22px;
+ font-size:13px;
+}

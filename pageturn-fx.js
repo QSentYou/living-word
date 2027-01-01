@@ -815,10 +815,7 @@
           // Ember is always-on in RC builds; remove its overlay so only the chosen effect shows.
           var em = document.querySelectorAll('.ach-flame-turn');
           for (var i = 0; i < em.length; i++) em[i].remove();
-        } else if (sel === 'off') {
-          var em2 = document.querySelectorAll('.ach-flame-turn');
-          for (var j = 0; j < em2.length; j++) em2[j].remove();
-        }
+        } /* 'off' / Plain: no creation effect; Ember still plays. */
       }
       return r;
     };
